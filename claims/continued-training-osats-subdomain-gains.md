@@ -57,3 +57,5 @@ Subdomain analysis in the training beyond proficiency group showed significant i
 - [Transparent simulator training yields higher OSATS-rated endourological proficiency than opaque simulator training and than verbal instruction alone](transparent-simulator-higher-osats-than-opaque-and-verbal.md) — related
 - [INVEST shows no significant skill-acquisition benefit for respect for tissue, instrument handling, and knowledge of instruments](invest-no-gain-three-osats-items.md) — related
 - [INVEST yields statistically significant and clinically relevant (ES > 0.80) skill gains on four OSATS items: time and motion, use of assistants, flow of operation, and knowledge of the procedure](invest-significant-four-osats-items.md) — related
+- [Procedural IPC items respond more to short simulation training than conceptual items, with the sterile field item weakest post-workshop](differential-item-responsiveness-ipc-training.md) — related
+- [Procedure duration and number of needle-stick attempts were significantly associated with several global rating scale rubric variables during the cadaveric skills assessment.](grs-duration-attempt-associations.md) — related

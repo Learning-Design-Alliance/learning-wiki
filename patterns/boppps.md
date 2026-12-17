@@ -14,7 +14,7 @@ grain_size: lesson
 # BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (22 for, 6 mixed, 2 against) · 16 studies (12 causal, 3 quant-synthesis, 1 qualitative), `q2`–`q3` · 8 of 16 report an effect size · 30 claims rest on one study
+> **Evidence** · 31 claims (22 for, 7 mixed, 2 against) · 17 studies (13 causal, 3 quant-synthesis, 1 qualitative), `q2`–`q3` · 9 of 17 report an effect size · 31 claims rest on one study
 
 ## Description and scope
 
@@ -104,8 +104,10 @@ This pattern is scoped to one lesson. It does not by itself design a course sequ
 6. **Summary** (consolidate): [Review](../elements/review.md). Teacher and learners recap key points, link them back to the objectives, and preview next steps.
 
 ## Further evidence, not yet read against this model
+
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - None offered beyond those cited above.
+- [Undergraduate occupational therapy interns taught with a multi-component BOPPPS-CBL programme scored significantly higher on post-test theoretical knowledge than interns receiving traditional lecture-based learning](../claims/boppps-cbl-higher-post-test-theoretical-knowledge-ot-interns.md) [~W] — attached 2026-12-17 from Dai Yuhan et al. (2026), which proposed "BOPPPS six-component lesson structure combined with CBL in the Participatory Learning phase".
 
 ## Related Patterns
 - [Gagné's 9 Events of Instruction](gagnes-9-events-of-instruction.md): a longer event list for a lesson; BOPPPS has six phases and places the pre-assessment and post-assessment at fixed points.
@@ -136,6 +138,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Modified BOPPPS model: experiential anchoring of the Bridge-in phase guided by experiential learning and situated cognition theories](../designs/modified-boppps-experiential-anchor-model.md)
 - [\"W + flipped classroom\": course development based on working process systematization fused with flipped classroom activities](../designs/w-flipped-classroom-working-process-systematization.md)
 - [BOPPPS-CBL clinical clerkship sequence: pre-class videos and pre-assessment, in-class case-based participatory learning, post-assessment and summary](../designs/boppps-cbl-clerkship-sequence-pattern.md)
+- [Multi-component BOPPPS-CBL educational programme for occupational therapy clinical placements](../designs/boppps-cbl-ot-clinical-programme-element.md)
 
 ## Key Sources
 - Fan J, Wang M, Lv Q, Li D, Jiang H, Fu G, Zhang W. (2025). Application of the BOPPPS-CBL model in emergency chest pain management teaching for resident physicians: a randomized comparison. BMC Medical Education. https://doi.org/10.1186/s12909-025-06939-9

@@ -56,4 +56,4 @@ Correlational finding from the same algebra study, stated in the abstract: "Sign
 - [Germane load measurement is problematic: GCL-outcome correlations and item understanding show weaknesses across instruments](germane-load-measurement-problems.md) — related
 - [Extraneous cognitive load does not correlate significantly with usability, and germane load does not correlate significantly with post-training knowledge](cognitive-load-usability-null-correlations.md) — related
 - [Subdimension correlations partly support distinct load constructs but show an unexpected negative intrinsic–germane correlation (r = − 0.192)](turkish-clt-tool-intrinsic-germane-negative-correlation.md) — reports the opposite
-- [Informed rating after CLT training validly differentiates intrinsic, extraneous, and germane cognitive load across learning scenarios](informed-rating-valid-differentiated-load.md) — related
+- [Informed rating after CLT training differentiated intrinsic, extraneous and germane cognitive load across learning scenarios as the designs intended, evidence that it seems to be a valid measure](informed-rating-valid-differentiated-load.md) — related

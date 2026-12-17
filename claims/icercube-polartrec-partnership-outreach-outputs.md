@@ -45,5 +45,5 @@ Authors' summary statement in the Summary and Outlook section describing the Pol
 
 
 ## Related Claims
-- [Relational trust and rapid-response adaptation help research-practice partnerships survive acute disruption](rpp-adaptive-practices-sustain-partnerships-during-disruption.md) — a broader claim this one bears on
+- [Reflections from research-practice partnerships credit relational trust and rapid-response adaptation with sustaining them through acute disruption](rpp-adaptive-practices-sustain-partnerships-during-disruption.md) — a broader claim this one bears on
 - [The COVID-19 pandemic disrupted relational and tacit knowledge transfer in the cross-continental project, though explicit knowledge transfer continued via communication technologies](covid-disruption-tacit-knowledge-transfer.md) — related

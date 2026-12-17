@@ -46,4 +46,4 @@ Pre–post comparison of 16 children referred for academic problems in a public 
 
 ## Related Claims
 - [English vocabulary test performance rose from pre-test to post-test among five-year-old Iranian kindergarten children in a one-group pre-test post-test study of storytelling instruction](storytelling-improves-kindergarten-english-vocabulary.md) — related
-- [Faculty self-rated self-efficacy and behavioral intent to support student veterans rose from pretraining to posttraining and 3-month follow-up in one uncontrolled pre-post study of game-based virtual-human role-play training.](voc-training-increases-gatekeeper-self-efficacy-likelihood.md) — related
+- [Faculty, staff and administrators' self-rated self-efficacy and behavioral intent to support student veterans rose from pretraining to posttraining and 3-month follow-up in one uncontrolled pre-post study of game-based virtual-human role-play training.](voc-training-increases-gatekeeper-self-efficacy-likelihood.md) — related

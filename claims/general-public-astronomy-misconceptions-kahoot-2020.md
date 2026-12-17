@@ -9,6 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2023
+source_checked: 2026-12-17
 recheck_by: 2028
 sources:
   - id: postiglione-a-2023
@@ -41,10 +42,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · design `r2` · `q2`
-> **Currency** · newest study 2023 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person · recheck by 2028: baselines and conditions change
+> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 3 of 3 entries) · not reviewed by a person · recheck by 2028: baselines and conditions change
 
 ## Subclaims
-`q2 i?` Among European Researchers' Night 2020 live-broadcast participants, 23% showed the common misconception that in summer the Sun is closer to Earth. [→ Postiglione A. 2023](#postiglione-a-2023)
+`q2 i?` Among the European Researchers' Night 2020 live-broadcast participants who answered the Kahoot! question (about 40 of 70 viewers entered the game), 23% showed the common misconception that in summer the Sun is closer to Earth. [→ Postiglione A. 2023](#postiglione-a-2023)
 `q2 i?` 25% of public participants attributed the alternating months of darkness and light at the poles to Earth's rotation rather than the inclination of Earth's rotation axis. [→ Postiglione A. 2023 (2)](#postiglione-a-2023-2)
 `q2 i?` 83% of public participants' answers correctly stated that the Sun can be found at the zenith at noon only in the region between the Tropics, while the remaining answers split between thinking this holds everywhere and thinking it holds only at the Poles. [→ Postiglione A. 2023 (3)](#postiglione-a-2023-3)
 

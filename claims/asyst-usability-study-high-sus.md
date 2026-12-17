@@ -56,3 +56,4 @@ Small usability study with six teachers experienced in short-answer grading (fou
 - [Students rated AISSA's usability as excellent, with an average SUS score of 83.38 from 30 of 46 pilot students](aissa-sus-usability-83.md) — related
 - [The scale is quickly completed, averaging 4 min, which the authors report as good acceptability](gp-depression-scale-acceptability-4-min-completion.md) — related
 - [Teachers with limited VSAQ experience reviewed each VSAQ in about two minutes and deemed the time acceptable](vsaq-review-time-two-minutes.md) — related
+- [Median task-completion time was 2.47 minutes for instructors and 1.07 minutes for trainees per QR-code-based recording task](short-task-completion-times-qr-attendance.md) — related

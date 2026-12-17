@@ -46,7 +46,7 @@ Wilcoxon signed-rank comparison of SP versus examiner scores on the 10-item rubr
 
 
 ## Related Claims
-- [Standard patients and examiners show moderate scoring consistency (ICC 0.718) on total scores in a dental OSCE communication station](sp-examiner-moderate-consistency-icc-0718-dental-osce.md) — related
+- [Standard patients and examiners show moderate scoring consistency (ICC 0.718) on total scores in a dental OSCE doctor-patient communication and clinical examination station](sp-examiner-moderate-consistency-icc-0718-dental-osce.md) — related
 - [Item-level scoring consistency is poor for several subjective rubric items, with ICCs near or below 0.4](poor-item-level-icc-subjective-osce-items.md) — related
 - [Simulated patients failed more students than physician examiners in three stations, and inter-rater kappa was mostly non-significant](virtual-osce-sp-failures-kappa.md) — related
 - [Trained SPs achieved moderate-to-substantial inter-rater reliability across history-taking subscales, with lowest agreement for Professionalism & Communication](sp-inter-rater-reliability-kappa.md) — related

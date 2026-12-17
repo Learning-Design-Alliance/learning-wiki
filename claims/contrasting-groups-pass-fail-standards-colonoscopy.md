@@ -73,3 +73,4 @@ Standard setting for the phantom-model test using the contrasting-groups method.
 - [A Contrasting Groups' Method pass/fail standard of 34.0 points completely discriminated between novices and experienced surgeons, with no false positives or false negatives](cgm-cut-score-34-complete-discrimination-drf.md) — related
 - [The contrasting groups method yields a 91% pass/fail cutoff, which the authors judged too low and raised to the expert average of 96%](contrasting-groups-cutoff-91-raised-to-expert-average-96.md) — related
 - [Misclassified experts had fewer years of experience than the expert-group average, while novice misclassifications were not explained by experience](misclassification-pattern-years-of-experience.md) — related
+- [Contrasting-groups standard setting established a pass/fail cut-score of 18/21, with pass rates of 100% for experienced clinicians, 63% for course participants, and 13.6% for novices](hnus-biopsy-mcq-cut-score-18-of-21.md) — related

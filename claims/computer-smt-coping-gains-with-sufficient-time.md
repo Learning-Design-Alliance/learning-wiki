@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Among participants who spent at least 3 days completing the program, computer-based stress management training significantly improved problem-solving, avoidance and suppression, and knowledge about stress management
-description: Among participants who spent at least 3 days completing the program, computer-based stress management training significantly improved problem-solving, avoidance and suppression, and knowledge about stress management
+title: Among participants who spent at least 3 days completing the program, computer-based stress management training improved knowledge about stress management, with group × time interactions for problem-solving and avoidance and suppression significant only before the study's Bonferroni correction
+description: Among participants who spent at least 3 days completing the program, computer-based stress management training improved knowledge about stress management, with group × time interactions for problem-solving and avoidance and suppression significant only before the study's Bonferroni correction
 id: computer-smt-coping-gains-with-sufficient-time
 status: review
 generated:
@@ -28,11 +28,11 @@ sources:
     rigour: 2
 ---
 
-# Among participants who spent at least 3 days completing the program, computer-based stress management training significantly improved problem-solving, avoidance and suppression, and knowledge about stress management
+# Among participants who spent at least 3 days completing the program, computer-based stress management training improved knowledge about stress management, with group × time interactions for problem-solving and avoidance and suppression significant only before the study's Bonferroni correction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Excluding the 'dashed study group', significant group × time interactions were found for problem-solving (F=5.029, p=0.007), avoidance and suppression (F=3.171, p=0.043), and knowledge about stress management (F=7.819, p<0.001). [→ UMANODAN Rino 2014](#umanodan-rino-2014)
@@ -46,7 +46,7 @@ UMANODAN Rino, SHIMAZU Akihito, MINAMI Masahide, KAWAKAMI Norito. (2014). Effect
 
 `q3 · i?` · `causal · r2`
 
-Additional analysis excluding the 'dashed study group' (participants who finished in 1–2 days; 40% of the intervention group), using mixed-model repeated measures ANOVA. The article reports the three significant interactions with the quoted F and p values; seeking social support was marginally significant (F=2.784, p=0.063).
+Additional analysis excluding the 'dashed study group' (40% of the intervention group: participants who did not finish all six topics, finished the program in one day, or joined it two days before the study deadline; the discussion adds that this group finished in 1 or 2 days), using mixed-model repeated measures ANOVA. The article reports the three significant interactions with the quoted F and p values; seeking social support was marginally significant (F=2.784, p=0.063). The article applied a Bonferroni-corrected threshold of 0.0038 (0.05/13), which only the knowledge interaction (p<0.001) meets; the problem-solving (p=0.007) and avoidance and suppression (p=0.043) interactions are significant only at the uncorrected 0.05 level.
 
 > "Specifically, there was a significant group × time interaction for “problem-solving”, “avoidance and suppression”, and “knowledge about stress management” (F=5.029, p=0.007; F=3.171, p=0.043; F=7.819, p<0.001, respectively)."
 
@@ -56,7 +56,7 @@ UMANODAN Rino, SHIMAZU Akihito, MINAMI Masahide, KAWAKAMI Norito. (2014). Effect
 
 `q3 · i?` · `causal · r2`
 
-Simple main effects of time in the same ≥3-day analysis: the article reports significant increases in problem-solving and seeking social support for the intervention group only, with the quoted p-values for T0–T1 and T0–T2 contrasts.
+Simple main effects of time in the same ≥3-day analysis: the article reports significant increases in problem-solving and seeking social support for the intervention group only, with the quoted p-values for T0–T1 and T0–T2 contrasts. Against the article's Bonferroni-corrected threshold of 0.0038, only the T0–T1 contrasts (p=0.002; p<0.001) pass; the group × time interaction behind these simple effects was itself significant for problem-solving only at the uncorrected level (p=0.007) and only marginal for seeking social support (p=0.063).
 
 > "For the intervention group, “problem-solving” and “seeking social support” scores significantly increased from T0 to T1 (p=0.002; p<0.001, respectively) and from T0 to T2 (p=0.004; p=0.007, respectively)."
 

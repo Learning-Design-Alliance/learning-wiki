@@ -63,3 +63,4 @@ Random-effects pooling of the 3 included studies that reported comprehensive que
 - [Fifth-year medical students who chose training with the Serious Game EMERGE scored significantly higher on a key feature examination than those who chose small-group PBL](emerge-higher-key-feature-exam-than-pbl.md) — related
 - [PBL effect sizes on examination scores increase with the methodological quality score of the included studies](pbl-effect-larger-higher-quality-studies.md) — related
 - [PBL produces significantly higher examination scores than lecture-based learning in Iranian undergraduate medical courses (pooled SMD=0.80)](pbl-outperforms-lbl-iranian-undergraduate-smd-080.md) — related
+- [CBL improves medical students' case analysis ability more than LBL (pooled SMD 1.29, 3 RCTs)](cbl-improves-case-analysis-smd-1-29.md) — related

@@ -62,3 +62,4 @@ Meta-analysis of 53 studies using a random-effects inverse-variance model found 
 - [GPT-4 achieved 43.9% accuracy on the 2022 Taiwanese TCM licensing examination, below two human TCM resident doctors (70% and 78.4%) and below the 60% pass threshold](gpt4-43-9-accuracy-tcm-licensing-below-humans.md) — a narrower finding that bears on this claim
 - [Across 12 studies, ChatGPT-3.5 performed well in 4 medical exams, average in 4, and badly in 4](chatgpt-35-mixed-performance-twelve-medical-exams.md) — related
 - [Large language models achieve a pooled accuracy of 0.51 on United States Medical Licensing Examination questions](llm-usmle-pooled-accuracy-0-51.md) — related
+- [GPT-4 significantly outperformed GPT-3.5 and medical students on medical licensing exam questions](gpt-4-outperforms-gpt-3-5-licensing-exam.md) — possibly the same claim (merge candidate)

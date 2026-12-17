@@ -56,6 +56,7 @@ The article's method pairs preliminary catalogs developed by specialty Scientifi
 - [Use a Delphi panel with predefined inclusion and stopping criteria to build cross-institution consensus on procedure steps](delphi-consensus-for-procedure-breakdown.md)
 - [Establish an Austrian-wide Competency Catalog for clinical training with supervisor accountability](competency-catalog-clinical-training-strategy.md)
 - [Multi-stage instrument development combining a systematic review, Delphi expert rounds and teacher consultation](ecaq-multi-stage-item-development-strategy.md)
+- [Cross-cultural adaptation procedure combining two-round Delphi expert judgment, semantic pilot testing, and preliminary psychometric evaluation](delphi-semantic-pilot-cross-cultural-adaptation-strategy.md)
 
 ## Examples
 -

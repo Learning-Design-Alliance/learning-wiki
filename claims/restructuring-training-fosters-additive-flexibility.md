@@ -70,4 +70,4 @@ Post-hoc contrasts on flexibility scores show the pretest-to-follow-up growth ad
 - [Training restructuring strategies improves grade-2 students' word problem solving skills at four-week follow-up relative to a control group](restructuring-training-improves-word-problem-solving.md) — related
 - [Descriptively, the experimental group's strongest word problem solving gains from pretest to follow-up appeared for compare problems](strongest-descriptive-gains-compare-problems.md) — related
 - [Training effects on flexibility and word problem solving are delayed, appearing at four-week follow-up but not directly after the training](delayed-training-effects-word-problems.md) — related
-- [Training effects on flexibility and word problem solving do not differ between students with low and high language skills](training-effects-not-moderated-by-language-skills.md) — related
+- [Training effects on flexibility and word problem solving did not differ significantly between students with low and high language skills](training-effects-not-moderated-by-language-skills.md) — related

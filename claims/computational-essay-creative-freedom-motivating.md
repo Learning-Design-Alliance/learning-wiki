@@ -66,7 +66,7 @@ Self-reported time data from the pilot interviews: the replaced mandatory assign
 ## Related Claims
 - [Pilot students appreciated the creative freedom of computational essays but found the openness and notebook non-linearity challenging](student-experiences-creative-freedom-and-challenges.md) — related
 - [Students in a pilot computational-essay project reported that open-ended programming offered creative freedom at both a micro level (varied approaches to sub-tasks) and a macro level (choice of topics and projects)](computational-essays-creative-freedom-micro-macro.md) — related
-- [Students found the openness of the computational-essay project challenging, particularly choosing a topic, but appreciated the provided scaffolds such as example essays and starter simulations](computational-essay-openness-challenging-scaffolds-appreciated.md) — related
+- [Students found the openness of the computational-essay project challenging, particularly choosing a topic, but appreciated the provided guidelines and scaffolds, such as starter simulations](computational-essay-openness-challenging-scaffolds-appreciated.md) — related
 - [Students described the computational essay as more creative and authentic to physics practice than standard assignments, valuing open-ended problems with multiple solution paths](essays-felt-creative-and-authentic.md) — related
 - [AI projects are argued to form a classroom context highly conducive to creativity because they offer many degrees of design freedom and task-appropriate applications](ai-projects-foster-creativity.md) — related
 - [For one pair, explaining work in writing was harder than coding, and essay writing deepened their physics understanding](writing-harder-than-coding-deepened-understanding.md) — related

@@ -10,6 +10,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-05
 sources:
   - id: eric-matthew-hickok-2016
     resource: "https://doi.org/10.48550/arXiv.1602.07740"
@@ -33,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 associational `r1` · `q2`
-> **Currency** · newest study 2025 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 

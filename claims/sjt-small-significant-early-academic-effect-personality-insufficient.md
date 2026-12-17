@@ -73,3 +73,4 @@ Data extraction across included studies found only one effect size for personali
 - [The AAMC promotes holistic review without presenting quantitative evidence of prediction or reliability, contrary to fair-testing validity standards](aamc-holistic-review-lacks-quantitative-validity-evidence.md) — related
 - [UCAT SJT predictive validity appears larger for the 2013 introductory sitting than for later sittings, consistent with practice effects](ucat-sjt-practice-effect-attenuation.md) — related
 - [Meta-analytic evidence supports the use of SJTs in medical selection](sjt-medical-selection-meta-analytic-support.md) — related
+- [CR‐SJT scores show a statistically significant pooled correlation with personal, interpersonal and professional performance outcomes in health professions education](cr-sjt-pooled-validity-correlation.md) — related

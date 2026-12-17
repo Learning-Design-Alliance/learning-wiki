@@ -47,3 +47,4 @@ Content analysis of teacher experiences of participants having cameras off durin
 ## Related Claims
 - [High-tech VAD equipment made some participants feel under observation and stressed, and viewing recorded mistakes before teammates was seen as critical in both VAD forms, a potential threat to psychological safety](vad-stress-psychological-safety-threat.md) — related
 - [Students reported practical barriers including discomfort photographing in public, difficulty photographing children, unequal group participation, and time management difficulties](photovoice-tbl-practical-barriers.md) — related
+- [Camera-on teaching elicits higher perceived stress than camera-off teaching in online microteaching (d = 1.67)](camera-on-higher-perceived-stress-microteaching.md) — related

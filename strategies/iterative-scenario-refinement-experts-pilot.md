@@ -51,6 +51,7 @@ The article demonstrates a concrete refinement recipe: build the scenario from e
 - [Implement four user-suggested improvements when deploying interactive clinical avatar simulations](avatar-implementation-improvement-strategy.md)
 - [Refine the integrated model with richer visual materials, clear team roles, and hyperlinked entry queries](mcd-pbl-improvement-suggestions.md)
 - [Use a consensus-based Delphi process with piloting and expert feedback to develop and refine an instructional or appraisal instrument](delphi-consensus-instrument-development-strategy.md)
+- [Refine a validated intervention with facilitation guides, IPC audit alignment, post-training mentorship and accessible supplementary resources](post-validation-refinement-hand-hygiene-intervention.md)
 
 ## Examples
 -

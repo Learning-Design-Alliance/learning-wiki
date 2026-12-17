@@ -47,3 +47,4 @@ Descriptive survey results across the four case scenarios (e.g., Scenario 1: Bio
 ## Related Claims
 - [Students report MTA as the most frequently used material for direct pulp capping and pulpotomy, and calcium hydroxide for indirect pulp capping](material-selection-mta-calcium-hydroxide.md) — related
 - [With symptoms present, undergraduates preferred pulpectomy and root canal treatment for both young and old patients, whereas postgraduates preferred partial pulpotomy for young patients and RCT for older](vpt-choice-divergence-undergraduates-postgraduates.md) — related
+- [After multiple-testing adjustment, only the Biodentine–MTA knowledge item remained significantly associated with clinical case experience](cl-biodentine-mta-item-significant-after-adjustment.md) — related

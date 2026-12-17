@@ -107,7 +107,7 @@ This pattern is scoped to a unit with a real issue, a willing audience and adult
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Students' planned research proposals drew on observational and intervention methodologies such as prospective cohort studies and randomized controlled trials](../claims/proposal-methodology-distribution-observational-interventional.md) [~M]
-- [Get-started information from PEER gave participants a roadmap from research interest to viable DBER research question and project](../claims/get-started-information-roadmap-dber.md) [+M]
+- [Get-started information from PEER gave participants in a three-person case study a roadmap: for one, from research interest to a viable DBER research question and project; for another, for moving an existing project forward](../claims/get-started-information-roadmap-dber.md) [+M]
 - [PIA groups follow a strategic generate-options-to-implement cycle with fewer random idea attempts, while TFA groups loop through repeated metacognitive interactions and unproductive idea testing](../claims/pia-strategic-cycle-tfa-random-ideas.md) [~M]
 - [A multi-stakeholder design-thinking workshop identifies PAL implementation themes across design, practice, policy, and research](../claims/pal-multi-stakeholder-workshop-themes.md) [~M]
 - [Research priorities include strengthening the PAL evidence base and studying real-world implementation with context-specific tailoring](../claims/pal-research-priorities-evidence-implementation.md) [~M]

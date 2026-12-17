@@ -55,3 +55,4 @@ Standard-setting analysis of the composite score in the validation trial, using 
 - [A contrasting-groups pass/fail score of 71 points on the OSCE produced no false positives or false negatives](osce-tus-pass-fail-71-no-false-classifications.md) — related
 - [Contrasting-groups pass/fail standards were established for both simulator tests with overlapping-score consequences of one misclassified participant each](contrasting-groups-pass-fail-standards-colonoscopy.md) — related
 - [A pass–fail standard of 358 points set by the contrasting groups method misclassifies two of 20 novices and two of 20 experienced surgeons](tablt-pass-fail-358-contrasting-groups.md) — related
+- [Contrasting-groups standard setting established a pass/fail cut-score of 18/21, with pass rates of 100% for experienced clinicians, 63% for course participants, and 13.6% for novices](hnus-biopsy-mcq-cut-score-18-of-21.md) — related

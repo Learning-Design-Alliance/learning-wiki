@@ -45,6 +45,6 @@ Secondary consistency analysis across the five annual cohorts (2015–2019), com
 
 
 ## Related Claims
-- [Standard patients and examiners show moderate scoring consistency (ICC 0.718) on total scores in a dental OSCE communication station](sp-examiner-moderate-consistency-icc-0718-dental-osce.md) — related
+- [Standard patients and examiners show moderate scoring consistency (ICC 0.718) on total scores in a dental OSCE doctor-patient communication and clinical examination station](sp-examiner-moderate-consistency-icc-0718-dental-osce.md) — related
 - [Simulation-based assessment scoring shows strong inter-rater reliability (ICC 0.77–0.84) and internal consistency (Cronbach's alpha 0.83) across raters and scenarios](hfscoring-reliability-icc-alpha.md) — related
 - [Total pre-post scores rise significantly and consistently across two annual cohorts](vps-total-score-increase-two-cohorts.md) — related

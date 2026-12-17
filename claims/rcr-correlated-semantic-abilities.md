@@ -49,6 +49,6 @@ Preliminary correlation analysis combining both groups (n = 95), with p-values c
 - [Oral Language](../learner-variables/oral-language.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [In a double mediation path model, RCR is associated with listening comprehension, which is associated with vocabulary, with the direct vocabulary-to-RCR effect fully mediated](path-model-lc-vocabulary-rcr.md) — related
+- [In a double mediation path model, RCR is associated with listening comprehension, which is associated with vocabulary; the direct vocabulary-to-RCR path was not significant, and neither was the indirect path through listening comprehension](path-model-lc-vocabulary-rcr.md) — related
 - [The RCR index is distinct from reading comprehension level: good comprehenders do not necessarily show high RCR](rcr-index-distinct-from-comprehension.md) — related
 - [Adolescents with dyslexia show higher reading comprehension resiliency index scores than typical readers](dyslexia-higher-rcr-index.md) — related

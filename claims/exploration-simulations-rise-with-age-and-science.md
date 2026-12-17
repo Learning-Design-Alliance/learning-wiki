@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Exploration simulations increased with teaching age level and were concentrated in secondary science subjects
-description: Exploration simulations increased with teaching age level and were concentrated in secondary science subjects
+title: Exploration simulations were more common among prospective middle and high school teachers than among preschool and elementary teachers, especially in science subjects
+description: Exploration simulations were more common among prospective middle and high school teachers than among preschool and elementary teachers, especially in science subjects
 id: exploration-simulations-rise-with-age-and-science
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-10-07
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: ragonis-2026
     resource: "https://doi.org/10.15388/infedu.2506.019"
@@ -20,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Exploration simulations increased with teaching age level and were concentrated in secondary science subjects
+# Exploration simulations were more common among prospective middle and high school teachers than among preschool and elementary teachers, especially in science subjects
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Among secondary teachers, 66% of exact/life-science scripts but 30% of humanities/social-science scripts were demonstration-and-exploration simulations, versus near-zero at preschool and elementary levels. [→ Ragonis 2026](#ragonis-2026)
+`q2 i?` Among secondary teachers, 66% of exact/life-science scripts but 30% of humanities/social-science scripts were demonstration-and-exploration simulations, versus 0% and 7% in the combined preschool-and-elementary group (the study compares two age bands, not each level). [→ Ragonis 2026](#ragonis-2026)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Ragonis, N., & Hazzan, O. (2026). Computational Thinking Across Disciplines: A T
 
 `q2 · i?` · `qualitative · r2`
 
-Descriptive distribution analysis by future teaching age group and subject area (Table 6). Percentages of exploration simulations "increased among the prospective middle and high school teacher population, from 0% to 30% in the humanities and social sciences and from 7% to 66% in the exact sciences and life sciences".
+Descriptive distribution analysis by future teaching age group and subject area (Table 6), which combines preschool with elementary and middle with high school, so it compares two age bands. Percentages of exploration simulations "increased among the prospective middle and high school teacher population, from 0% to 30% in the humanities and social sciences and from 7% to 66% in the exact sciences and life sciences".
 
 > "while 30% developed “for demonstration and exploration” simulations on topics from the humanities and social sciences, 66% created such simulations in the exact sciences and life sciences"
 

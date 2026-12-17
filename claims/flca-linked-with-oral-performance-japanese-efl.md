@@ -89,3 +89,5 @@ Qualitative case study of two Japanese adult EFL learners using reflective journ
 - [Students in three courses reported generally positive reactions to oral exams after initial anxiety](oral-exam-student-feedback-positive.md) — related
 - [The researcher observed reduced speaking anxiety and free expression in the voice-message chat rooms](reduced-anxiety-voice-chat-rooms.md) — related
 - [University EFL students perceived that the Papua app improved oral competences more than other competences and dimensions of learning English](papua-improved-oral-competences-most.md) — related
+- [Eight weeks of emotion regulation training was associated with a multivariate group difference in adjusted speaking anxiety, academic engagement, and oral performance among Chinese undergraduate EFL learners](ert-efl-multivariate-outcome-association.md) — related
+- [Emotion regulation training was associated with lower speaking anxiety after baseline adjustment in Chinese undergraduate EFL learners](ert-efl-speaking-anxiety-reduction.md) — related

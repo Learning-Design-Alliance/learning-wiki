@@ -42,7 +42,7 @@ The examined artifact is a course summative assignment in which prospective teac
 ## Claims
 
 - [Prospective teachers can identify and script computational processes across all knowledge domains, including humanities and social sciences](../claims/ct-process-scripts-feasible-across-fields.md) [+W]
-- [Exploration simulations increased with teaching age level and were concentrated in secondary science subjects](../claims/exploration-simulations-rise-with-age-and-science.md) [~W]
+- [Exploration simulations were more common among prospective middle and high school teachers than among preschool and elementary teachers, especially in science subjects](../claims/exploration-simulations-rise-with-age-and-science.md) [~W]
 - [Inquiry-based exploration simulations were significantly more likely in exact and life sciences than humanities and social sciences](../claims/inquiry-simulations-more-likely-in-sciences.md) [~W]
 - [Most prospective teachers produced dynamic simulations rather than tutoring scripts, with 46% adding inquiry-oriented exploration](../claims/most-prospective-teachers-produce-dynamic-simulations.md) [+W]
 

@@ -46,6 +46,7 @@ The article recommends tailoring classroom practice to students' embodied emotio
 ## Related Strategies
 
 - [Develop gender-specific well-being strategies, especially literacy support for male students](gender-specific-wellbeing-strategies-literacy.md)
+- [Scaffold behavioral engagement for lower-engaged male students while enhancing cognitive and emotional engagement for all](scaffold-behavioral-engagement-gender-gap.md)
 
 ## Examples
 -

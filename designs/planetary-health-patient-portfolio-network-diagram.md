@@ -47,7 +47,7 @@ A module-level design in which small student groups interview a real hospitalize
 - [Ph Module Disease Association Knowledge Gains](../claims/ph-module-disease-association-knowledge-gains.md) [+M]
 - [Perceptions of climate change impact, concern, and topic importance showed no significant gains overall, but first-quartile students gained significantly in all domains](../claims/ph-module-null-perceptions-first-quartile-gains.md) [~W]
 - [Learning outcomes did not differ between the two student classes or across demographic subgroups, except that Class 2 students more specifically learned cardiovascular diseases and depression were planetary-health-related](../claims/ph-module-subgroup-analyses-class-and-demographics.md) [~W]
-- [Most medical students rated the planetary health sessions relevant or highly relevant (83%) and reported significant or extremely significant learning (66.7%)](../claims/ph-module-student-relevance-ratings.md) [+W]
+- [Most medical students in two classes at one Brazilian school rated the planetary health sessions relevant or highly relevant (83%) and reported significant or extremely significant learning (66.7%)](../claims/ph-module-student-relevance-ratings.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

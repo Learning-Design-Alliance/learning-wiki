@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Faculty self-rated self-efficacy and behavioral intent to support student veterans rose from pretraining to posttraining and 3-month follow-up in one uncontrolled pre-post study of game-based virtual-human role-play training.
-description: Faculty self-rated self-efficacy and behavioral intent to support student veterans rose from pretraining to posttraining and 3-month follow-up in one uncontrolled pre-post study of game-based virtual-human role-play training.
+title: Faculty, staff and administrators' self-rated self-efficacy and behavioral intent to support student veterans rose from pretraining to posttraining and 3-month follow-up in one uncontrolled pre-post study of game-based virtual-human role-play training.
+description: Faculty, staff and administrators' self-rated self-efficacy and behavioral intent to support student veterans rose from pretraining to posttraining and 3-month follow-up in one uncontrolled pre-post study of game-based virtual-human role-play training.
 id: voc-training-increases-gatekeeper-self-efficacy-likelihood
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-17
 sources:
   - id: cate-2015
     resource: "https://doi.org/10.24059/olj.v19i1.485"
@@ -28,11 +29,11 @@ sources:
     rigour: 1
 ---
 
-# Faculty self-rated self-efficacy and behavioral intent to support student veterans rose from pretraining to posttraining and 3-month follow-up in one uncontrolled pre-post study of game-based virtual-human role-play training.
+# Faculty, staff and administrators' self-rated self-efficacy and behavioral intent to support student veterans rose from pretraining to posttraining and 3-month follow-up in one uncontrolled pre-post study of game-based virtual-human role-play training.
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Participants showed statistically significant increases in GBS self-efficacy composite scores from pretraining to posttraining to 3-month follow-up, F(2, 725) = 520.37, p < .01. [→ Cate 2015](#cate-2015)
@@ -46,7 +47,7 @@ Cate, C. A., & Albright, G. (2015). Supporting Student Veterans: Utilizing Game-
 
 `q2 · i?` · `causal · r1`
 
-A repeated-measures ANOVA on the GBS self-efficacy subscale (four items on a 4-point scale) showed "statistically significant increases in participants’ GBS composite scores of self-efficacy" across the three time points.
+Faculty, staff and administrators were analysed together, with no faculty-only results. A repeated-measures ANOVA on the GBS self-efficacy subscale (four items on a 4-point scale) showed "statistically significant increases in participants’ GBS composite scores of self-efficacy" across the three time points.
 
 > "The third repeated-measures ANOVA showed statistically significant increases in participants’ GBS composite scores of self-efficacy with regard to helping student veterans in psychological distress between pretraining, posttraining, and follow-up scores F(2, 725) = 520.37, p < . 01."
 
@@ -66,7 +67,7 @@ A repeated-measures ANOVA on the GBS likelihood subscale (two items on a 4-point
 ## Related Claims
 - [Gatekeeper behaviors (identifying, approaching, and referring distressed student veterans) trended upward from before to after training, but did not reach statistical significance on the composite measure, in one uncontrolled pre-post study.](voc-training-gatekeeper-behavior-trend.md) — related
 - [College faculty, staff and administrators rated their preparedness to support student veterans in psychological distress significantly higher after game-based virtual-human role-play training, and still above baseline at 3-month follow-up, in a pre/post study with no control group.](voc-training-increases-gatekeeper-preparedness.md) — related
-- [Faculty military cultural competency scores rose from pretraining to posttraining and remained higher at 3-month follow-up after game-based virtual-human role-play training, in one uncontrolled pre-post study.](voc-training-increases-military-cultural-competency.md) — related
+- [Military cultural competency scores of college faculty, staff and administrators rose from pretraining to posttraining and remained higher at 3-month follow-up after game-based virtual-human role-play training, in one uncontrolled pre-post study.](voc-training-increases-military-cultural-competency.md) — related
 - [Over one third of participants reported increased conversations with colleagues about student veterans they were concerned about, suggesting potential institutional-level culture change.](voc-training-increases-collegial-conversations.md) — related
 - [Participants rated the VOC training highly on means efficacy, usefulness, and satisfaction, suggesting strong perceived value of the tool.](voc-training-high-means-efficacy-satisfaction.md) — related
 - [Controlled GenAI virtual-patient and communication studies reported short-term skill gains, but positive findings were not universal](genai-virtual-patient-short-term-gains-mixed.md) — related

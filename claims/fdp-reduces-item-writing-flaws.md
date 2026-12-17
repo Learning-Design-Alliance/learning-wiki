@@ -9,6 +9,7 @@ generated:
   at: 2026-11-25
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-17
 sources:
   - id: abdulghani-2015
     resource: "https://doi.org/10.1038/srep09556"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2015 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Abdulghani 2015: the intervention came bundled with another change (read from the study by two models, 2026-11-25)
 
 ## Subclaims
@@ -47,9 +48,9 @@ Abdulghani, H.M. et al. (2015). Faculty development programs improve the quality
 
 `q2 · i?` · `causal · r1`
 
-Chi-square comparison of flawed items in 240 pre- versus 240 post-training MCQs across the three courses. The article reports flaws "reduced significantly (n 55)" with χ²=38.04, p<0.0001; Table 2 shows 19.6% versus 2.1%.
+Chi-square comparison of flawed items in 240 pre- versus 240 post-training MCQs across the three courses. The article reports flaws "reduced significantly (n = 5)" with χ²=38.04, p<0.0001; Table 2 shows 19.6% versus 2.1%.
 
-> "The MCQs with item writing flaws (IWFs) were around ten times more in numbers (n 547) before workshop training program and reduced significantly (n 55) after the training program (x2538.04, p ,0.0001)."
+> "The MCQs with item writing flaws (IWFs) were around ten times more in numbers (n = 47) before workshop training program and reduced significantly (n = 5) after the training program (χ2 = 38.04, p <0.0001)."
 
 ### Abdulghani 2015 (2)
 

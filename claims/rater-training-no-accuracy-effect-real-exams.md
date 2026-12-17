@@ -68,3 +68,4 @@ The article's summary of the randomised trial outcome: "Rater training did not h
 - [Frame-of-reference rater training makes raters rate more stringently and shifts group grading toward the observers' reference](rater-training-increases-stringency-toward-observers.md) — related
 - [Rater training raises raters' awareness of the halo effect](rater-training-halo-awareness.md) — related
 - [Students assessed by trained raters more often found their grade inadequate despite high concordance between rater and self-assessment grades](trained-raters-students-discontent-self-assessment.md) — related
+- [Reported effects of examiner training and calibration in SOCCAs on scoring outcomes are inconsistent across studies](socca-examiner-training-calibration-inconsistent-effects.md) — a broader claim this one bears on

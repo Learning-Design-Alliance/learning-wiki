@@ -54,3 +54,4 @@ The article's discussion attributes these figures to prior studies it cites (Qut
 - [ChatGPT's reported accuracy on medical licensing examinations varies widely across countries, from 22% (France) to 73% (Italy)](chatgpt-medical-exam-accuracy-varies-by-country.md) — related
 - [Included studies report ChatGPT-3.5 accuracy from 36% to 77% and GPT-4 accuracy from 64.4% to 100%](accuracy-ranges-35-versus-gpt4-studies.md) — related
 - [Large language models achieve a pooled accuracy of 72% on medical licensing examination questions across 36 studies](llm-pooled-accuracy-72-medical-licensing-exams.md) — related
+- [DUS accuracy varies by clinical discipline, highest in Restorative Dentistry (92.12%) and Periodontology (91.99%) and lowest in Prosthodontics (77.54%), with endodontics (84.06%) in the lower-middle range](dus-llm-accuracy-varies-by-discipline.md) — related

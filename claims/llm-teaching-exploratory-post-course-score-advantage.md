@@ -49,3 +49,4 @@ Exploratory inverse-variance random-effects meta-analysis of 7 studies (248 inte
 - [Exploratory subgroup analysis suggests larger effects in practice courses than theory courses, driven by only 2 practice-oriented studies](llm-teaching-practice-course-subgroup-signal.md) — a narrower finding that bears on this claim
 - [Strict knowledge acquisition shows a smaller positive pooled signal for LLM-based teaching (SMD 0.80)](llm-teaching-strict-knowledge-acquisition-signal.md) — related
 - [Structured clinical performance shows the largest pooled signal (SMD 3.39) but rests on a very small evidence base](llm-teaching-structured-clinical-performance-large-signal.md) — related
+- [AI-assisted surgical training outperforms passive or non-AI training conditions (SMD = 0.94, 95% CI 0.30 to 1.59), an exploratory finding](ai-vs-passive-non-ai-comparators-positive.md) — related

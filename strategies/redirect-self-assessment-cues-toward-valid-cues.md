@@ -40,7 +40,7 @@ Because self-assessment feedback did not improve accuracy in either experiment, 
 ## Claims
 
 - [In Experiment 1, task-selection accuracy during the no-feedback test phase did not differ between feedback and control conditions](../claims/exp1-test-phase-task-selection-null.md) [+W]
-- [In Experiment 2, neither self-assessment feedback plus correct answers nor plus contrasting own with correct answers improved test-phase self-assessment accuracy](../claims/exp2-feedback-correct-answers-no-gain.md) [+W]
+- [In Experiment 2, neither self-assessment feedback plus correct answers nor plus contrasting own with correct answers significantly improved test-phase self-assessment accuracy over no feedback](../claims/exp2-feedback-correct-answers-no-gain.md) [+W]
 - [Across both experiments, self-assessment feedback failed to improve self-assessment accuracy in the absence of feedback, and learners' self-assessments did not track practice-driven performance gains](../claims/self-assessment-feedback-no-benefit-absence-of-feedback.md) [+W]
 
 ## Related Strategies

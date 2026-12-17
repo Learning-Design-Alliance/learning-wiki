@@ -52,3 +52,4 @@ Secondhand finding: the article reports, citing a vignette-based evaluation of C
 - [Electronic prognostic tools used alone performed significantly worse than physicians on the surprise question and did not improve physician accuracy when used alongside them](prognostic-tools-alone-worse-and-no-added-benefit.md) — related
 - [Educational benefits of ChatGPT in health care disciplines were mentioned in seven records (11.7%), including clinical vignette generation and personalized learning](chatgpt-education-benefits-seven-records.md) — related
 - [ChatGPT showed moderate accuracy in determining appropriate imaging steps in breast cancer screening and evaluation of breast pain, but could provide justification for incorrect decisions](chatgpt-radiology-moderate-accuracy.md) — related
+- [Lay readers overtrust fluent AI-generated medical text, rating it as accurate as physicians' own responses](lay-readers-overtrust-fluent-ai-medical-text.md) — reports the opposite

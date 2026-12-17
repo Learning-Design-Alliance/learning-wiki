@@ -13,7 +13,7 @@ recheck_by: 2029
 sources:
   - id: hunter-mcnichols-2026
     resource: "https://doi.org/10.48550/arxiv.2608.11460"
-    title: "Hunter McNichols, Kai Du, Andrew Lan. (2026). PRINCIPAL TRAIT ANALYSIS: TOWARDS DERIVING \"SKILLS\" IN HUMAN-AI COLLABORATION. A preprint - August 13, 2026. https://arxiv.org/abs/2608.11460 [doi:10.48550/arxiv.2608.11460](https://doi.org/10.48550/arxiv.2608.11460)"
+    title: "Hunter McNichols, Kai Du, Andrew Lan. (2026). PRINCIPAL TRAIT ANALYSIS: TOWARDS DERIVING \"SKILLS\" IN HUMAN-AI COLLABORATION. A preprint - August 13, 2026 (arXiv version 1; later versions are retitled \"Principal Trait Analysis: Identifying User Behavioral Traits in Human-AI Collaboration\", add Fareya Ikram as an author, and no longer carry the passage quoted here). https://arxiv.org/abs/2608.11460v1 [doi:10.48550/arxiv.2608.11460](https://doi.org/10.48550/arxiv.2608.11460)"
     author: Hunter McNichols, Kai Du, Andrew Lan
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Hunter McNichols 2026
 
-Hunter McNichols, Kai Du, Andrew Lan. (2026). PRINCIPAL TRAIT ANALYSIS: TOWARDS DERIVING "SKILLS" IN HUMAN-AI COLLABORATION. A preprint - August 13, 2026. https://arxiv.org/abs/2608.11460 [doi:10.48550/arxiv.2608.11460](https://doi.org/10.48550/arxiv.2608.11460)
+Hunter McNichols, Kai Du, Andrew Lan. (2026). PRINCIPAL TRAIT ANALYSIS: TOWARDS DERIVING "SKILLS" IN HUMAN-AI COLLABORATION. A preprint - August 13, 2026 (arXiv version 1; later versions are retitled "Principal Trait Analysis: Identifying User Behavioral Traits in Human-AI Collaboration", add Fareya Ikram as an author, and no longer carry the passage quoted here). https://arxiv.org/abs/2608.11460v1 [doi:10.48550/arxiv.2608.11460](https://doi.org/10.48550/arxiv.2608.11460)
 
 `q2 · i?` · `associational · r2`
 

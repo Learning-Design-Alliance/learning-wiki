@@ -15,6 +15,79 @@ after a container reset wiped the scratch copies along with the ignored queues a
 State lives in `$SWEEP_DIR` (default `eval/runs/sweep/`, ignored): `drive.log`, one log per batch,
 `ATTENTION`, the per-tranche batch counters and `PAUSE`.
 
+| `refresh.sh` | The monthly refresh: a dated addition of new sources per universe, screened and recorded, then the queues rebuilt. |
+
+## The monthly refresh
+
+A universe is a frozen list, so new publications come in as dated additions
+(`eval/screening/<universe>--<YYYY-MM-DD>.ndjson`, from `screen_sources.py --refresh`). Each holds only
+sources no earlier file of that universe has. PubMed Central asks for records PubMed added since the
+universe's last file; ERIC re-runs its query to this year; OpenAlex reads this year and last with no
+citation minimum, since a new paper has had no time to be cited. arXiv is read from DataCite (arXiv's
+own interfaces refuse automated clients), from 45 days before its last file, through the snapshot's
+filter and then the subject-only rescreen. At an arXiv batch's hold, run
+`scripts/sweep/dedupe_preprints.py --apply` and `scripts/sweep/arxiv_dois.py --label <batch> --apply`
+(CLAUDE.md, preprints). An addition's passes go to `sweep-refresh.ndjson` and its split votes to
+`sweep-refresh-split.ndjson`, read before the old queues, in batches labelled `j-ref<YYYYMM>-<n>` and
+`j-refsplit<YYYYMM>-<n>`.
+
+```bash
+git checkout main && git pull && git checkout -b claude/source-refresh-$(date +%Y%m)
+python3 -m pip install -r requirements-eval.txt
+bash scripts/sweep/refresh.sh                      # or: refresh.sh pmc
+git add eval/screening sources/manifest.ndjson && git commit   # the additions, votes and rejections
+SWEEP_ONLY="ref refsplit" bash scripts/sweep/start.sh
+```
+
+A fresh container has none of the ignored caches, so the first batch's load-bearing judge looks up
+the full text of every load-bearing claim's sources again (about 4,800 lookups, several hours, on
+2026-12-17). Later batches in the same container reuse them. A batch stopped there is finished with
+`run_scrape_batch.py --post-only` (add `--verified` once the flagged edits are read).
+
+Then triage each batch at its hold, as below. A run that does not finish carries over: the queues are
+rebuilt from committed data, so the next month's run reads what is left before its own additions.
+
+## Size budget and pruning (2026-12-17)
+
+GitHub Pages fails a site over 1 GB; the deploy warns at 850 MB and fails at 1,000 MB
+(`site-size.json` on `gh-pages`). The published site was 876 MB on 2026-12-16: 140,232 pages, of
+which Pagefind's index was 347 MB. A long-tail page costs about 5-7 KB published, most of it its
+share of the index.
+
+**Expected growth.** A batch article yields about 6.6 pages (December's PubMed refresh: 209 articles,
+1,373 pages). The first OpenAlex refresh passed 1,298 papers; at the 60% fetch rate the earlier OpenAlex
+sweep saw, about 800 will be read, about 5,300 pages and 30 MB. A month at the scheduled cap (six
+batches of 120) is at most about 4,750 pages, 25 MB.
+
+**In order, cheapest loss first:**
+
+1. **A lean index for long-tail claims (applied 2026-12-17).** `build_longtail.py` keeps a claim's
+   evidence entries, discussion and related claims out of Pagefind's index; its title, header lines and
+   subclaims stay searchable, and the page itself is unchanged. On a 3,000-claim sample the index fell
+   from 3.0 KB to 1.2 KB a claim. A full build the same day measured 728 MB (from 876 MB on 2026-12-16,
+   December's PubMed pages included) with Pagefind at 193 MB (from 347 MB). A search now matches a claim
+   on its title, header and subclaims, not on words only its evidence text uses ("retrieval practice":
+   2,383 results, from 4,354). The repository, the MCP server and
+   `search_index.py` are untouched (the maintainer's rule: shrink the site by rendering, never by taking
+   a page out of the repo).
+2. **Tier B pruning, at the threshold.** When a monthly run starts with `site-size.json` at 850 MB or
+   more, before ingesting: claims resting on one study coded `q2` or below that no principle, element,
+   pattern, design, strategy, theory or product cites (21,713 on 2026-12-17; 11,375 sorted
+   `design-choice`, 2,734 `context-general`, 2,328 `component`, 563 `context-local`, 4,868 with a split
+   sort) are asked, by two models, the 2026-10-13 test: could a design decision change because of this
+   claim? Both answering no removes it (`remove_pages.py`, logged in `eval/removed/pages.ndjson`), at
+   most 3,000 a month, oldest first. Exempt, as in Tier A: sources a person or the simulator asked for
+   (`drive*`, `sim*`, `gap*`, `reg-`, `regd-` manifest ids), claims an `observations/` record names, and
+   claims Learning-engineering-research references (the tool cannot read that private repository, so
+   check its list before `--apply`). A split vote keeps the claim. It is a quality rule
+   that also saves space. `scripts/prune_tier_b.py` does it (`--judge`, `--report`, `--apply`; decisions
+   in `eval/prune/tier-b.ndjson`). A 300-claim pilot on 2026-12-17 had both models remove 65 of 299 (22%):
+   one-place statistics, procedure restatements, baseline-equivalence checks, neuroscience facts with no
+   teaching consequence. Across all candidates that is about 4,500 claims and 27 MB.
+3. **Above 950 MB after both, stop ingesting** and tell the maintainer: the long tail then has to move
+   off GitHub Pages (another static host, or object storage behind the same URLs). That is a hosting
+   decision, not an agent's.
+
 ## On a fresh container
 
 ```bash

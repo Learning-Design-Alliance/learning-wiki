@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-17
 sources:
   - id: sjarif-dr-2016
     resource: "https://doi.org/10.1186/s12909-016-0705-2"
@@ -24,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In a quasi-experimental comparison of two rotation groups, a linear mixed effect model showed significantly higher scores for the intervention group than the control group across pre-test, post-test and 3-month retention test measurements (p < 0.001). [→ Sjarif DR 2016](#sjarif-dr-2016)
+`q2 i?` In a quasi-experimental comparison of two rotation groups, a linear mixed effect model over the three measurements was significant (p < 0.001); the intervention group scored higher at post-test (61.65 vs 57.83) and at the 3-month retention test (62.96 vs 59.21) but lower at pre-test (23.68 vs 27.78). [→ Sjarif DR 2016](#sjarif-dr-2016)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Sjarif DR, Yuliarti K, Wahyuni LK, Wiguna T, Prawitasari T, Devaera Y, Triyuniat
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experimental cohort comparison of fifth year medical students at Universitas Indonesia; a linear mixed effect model with random intercept analyzed the repeated pre-test, post-test and retention test scores, demonstrating a "significant higher result ( p < 0.001)" for the intervention group.
+Quasi-experimental cohort comparison of fifth year medical students at Universitas Indonesia; a linear mixed effect model with random intercept analyzed the repeated pre-test, post-test and retention test scores, reported as a "significant higher result ( p < 0.001)" for the intervention group. Table 3 shows the intervention group lower at pre-test (23.68 vs 27.78) and higher at post-test (61.65 vs 57.83) and retention (62.96 vs 59.21), so the text's mention of the pre-test is contradicted by its own table.
 
 > "The mixed effect model demonstrated significant higher result ( p < 0.001) for pre-test, post-test, and reten- tion test in the intervention group compared to control group as shown in Table 3."
 

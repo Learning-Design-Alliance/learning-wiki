@@ -69,3 +69,4 @@ Baseline characteristic comparison of the quasi-experimentally assigned cohorts 
 - [No significant baseline differences in gender, age, or experimental technical background between the TETM and RFETM groups](no-baseline-differences-tetm-rfetm-groups.md) — related
 - [The two compared dental classes did not differ significantly in gender composition or previous scores at baseline](baseline-equivalence-cariology-cohorts.md) — related
 - [Midwifery students' self-directed learning (SRSSDL) scores did not significantly change from pre-test to post-test over one semester of bedside case-based learning, in one group with no comparison group](bcbl-no-significant-srssdl-change.md) — related
+- [Self-directed learning ability scores were significantly higher across all five SRSSDL dimensions in the integrated 7E group than in the control group](7e-ipe-ent-self-directed-learning-higher.md) — related

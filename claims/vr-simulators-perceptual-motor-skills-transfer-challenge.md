@@ -55,3 +55,4 @@ The review reports, citing Dunston et al., that VR training platforms with equip
 - [VR-integrated training outperformed full VR training for difficult welding positions in a reviewed comparison](vr-integrated-beats-full-vr-difficult-positions.md) — related
 - [Skill learning is typically highly specific to the trained task, with little or no transfer even to very similar untrained tasks](specificity-of-skill-learning-limited-transfer.md) — related
 - [Virtual Library Task scores correlate highly with real-world library task performance and differentiate TBI patients from controls where the WCST does not](vlt-real-world-correlation-and-tbi-differentiation.md) — related
+- [Emerging evidence supports transfer of VR-acquired skills to intraoperative and cadaveric performance, though it remains limited](emerging-transfer-evidence-vr-skills-clinical.md) — related

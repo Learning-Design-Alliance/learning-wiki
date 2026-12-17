@@ -9,11 +9,12 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-17
 sources:
   - id: gilar-corbí-r-2018
     title: Gilar-Corbí R 2018
     q: 3
-    i: "?"
+    i: 3
     kind: causal
     rigour: 2
 ---
@@ -21,11 +22,11 @@ sources:
 # The EITP significantly improves university students' emotional intelligence in all three delivery modalities compared with a control group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Currency** · newest study 2018 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The time-of-evaluation × program interaction is significant (p ≤ 0.05) for the classroom, online, and coaching groups compared with the control group on EI measures. [→ Gilar-Corbí R 2018](#gilar-corbi-r-2018)
+`q3 i3` The time-of-evaluation × program interaction is significant (p ≤ 0.05) for the classroom, online, and coaching groups compared with the control group on EI measures (partial η² for the four-group interaction .161–.727 across outcomes). [→ Gilar-Corbí R 2018](#gilar-corbi-r-2018)
 
 ## Evidence
 
@@ -33,9 +34,9 @@ sources:
 
 Gilar-Corbí R, Pozo-Rico T, Sánchez B and Castejón JL (2018) Can Emotional Competence Be Taught in Higher Education? A Randomized Experimental Study of an Emotional Intelligence Training Program Using a Multimethodological Approach. Front. Psychol. 9:1039. https://doi.org/10.3389/fpsyg.2018.01039
 
-`q3 · i?` · `causal · r2`
+`q3 · i3 · partial η² .161–.727 for the time × group interaction` · `causal · r2`
 
-Randomized quasi-experimental study with control group of 192 university students (48 per group). Repeated-measures MANOVA/ANOVA found the pretest-posttest × group interaction "signiﬁcant ( p ≤ 0.05)" for all three experimental modalities versus control; no effect size is printed for this omnibus result.
+Randomized quasi-experimental study with control group of 192 university students (48 per group). Repeated-measures MANOVA/ANOVA found the pretest-posttest × group interaction "signiﬁcant ( p ≤ 0.05)" for all three experimental modalities versus control. Table 2 prints a partial η² for the time × group interaction on each outcome, from .161 to .727 (large); these are four-group omnibus effects, and no effect size is printed for each modality against control on its own.
 
 > "the eﬀect of the interaction between the time of evaluation (pretest and postte st) and the implementation of the program is signiﬁcant ( p ≤ 0.05) among experimental Groups 1 (classroom methodology), 2 (online methodology) and, 3 (coaching methodology) compared with Group 4 (control)"
 

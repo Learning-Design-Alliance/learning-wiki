@@ -66,3 +66,4 @@ Discussion of Table 3 data: among the ten stations, "the greatest improvements i
 ## Related Claims
 - [Self-reported confidence and preparedness rose significantly from pre-test to post-test among newly appointed ENT ST3 registrars after a two-day ENT bootcamp, in one uncontrolled pre-post study](ent-bootcamp-increases-st3-confidence-preparedness.md) — possibly the same claim (merge candidate)
 - [Stations covering frequently practised tasks (ward rounds, tonsillectomy, elective tracheostomy) showed high baseline self-rated confidence and smaller rises in confidence from pre-test to post-test after the bootcamp, in one uncontrolled pre-post study](high-baseline-common-ent-stations-smaller-gains.md) — a narrower finding that bears on this claim
+- [Confidence declined between post-course and 6 months for flexible bronchoscopy and cortical mastoidectomy but not for rigid bronchoscopy or tracheostomy](confidence-decay-bronchoscopy-mastoidectomy-6-months.md) — related

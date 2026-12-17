@@ -47,4 +47,4 @@ Decision-tree analysis of the Sample 2 week-2 training dataset (Fig. 3). The art
 
 ## Related Claims
 - [Combining institutional and in-class data gave the highest DFW classification performance in Sample 2, improving over institutional-only models by 3% in week 1 to 18% in week 8](institutional-plus-inclass-data-highest-dfw-performance.md) — related
-- [Decision trees achieve competitive accuracy with black-box models (LR, RF, SVM), which performed slightly better but lack interpretability](dt-competitive-with-black-box-classifiers.md) — related
+- [Decision trees achieve accuracy competitive with LR, RF and SVM, which performed slightly better but are less interpretable (RF and SVM black-box, LR partially explainable)](dt-competitive-with-black-box-classifiers.md) — related

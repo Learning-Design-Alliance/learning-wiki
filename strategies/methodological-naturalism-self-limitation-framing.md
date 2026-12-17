@@ -17,7 +17,7 @@ sources:
 # Frame science's exclusion of supernatural explanations as a methodological self-limitation, not a metaphysical claim
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (2 design), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 When teaching the nature of science, the author carefully explains that science's restriction to natural explanations is a self-limitation motivated by principle (the supernatural is not observable) and by experience, and stresses that "it is a methodological limitation, not a metaphysical one." This framing is intended to let students hold religious beliefs while understanding why science excludes supernatural explanations, drawing on Gould's Nonoverlapping Magisteria.

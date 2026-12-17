@@ -43,7 +43,7 @@ The article positions hemsball as an alternative sport for hearing-impaired chil
 - [The interaction between groups and time was not significant in the repeated-measures two-way ANOVA on motor proficiency](../claims/hemsball-group-time-interaction-not-significant.md) [-W]
 - [The authors interpret the hemsball training program as improving manual dexterity more than fine motor precision and fine motor integration](../claims/hemsball-manual-dexterity-greatest-gain.md) [+W]
 - [The effect of hemsball shooting techniques on motor proficiency did not differ significantly according to gender, with positive effects on both girls and boys](../claims/hemsball-motor-gains-no-gender-difference.md) [+W]
-- [A 10-week hemsball shooting training program significantly improved fine motor precision, fine motor integration, and manual dexterity in hearing-impaired children aged 7-11](../claims/hemsball-training-improves-fine-motor-hearing-impaired.md) [+W]
+- [Hearing-impaired children aged 7-11 improved in fine motor precision, fine motor integration and manual dexterity over a 10-week hemsball shooting program, but the group-by-time interaction against a control group was not significant](../claims/hemsball-training-improves-fine-motor-hearing-impaired.md) [+W]
 
 ## Related Strategies
 - 

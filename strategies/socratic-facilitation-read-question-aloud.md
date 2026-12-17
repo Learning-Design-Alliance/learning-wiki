@@ -40,7 +40,7 @@ When groups ask for help, the instructor's first move is to have students "read 
 
 - [For material students have prior knowledge of (work-energy theorem), tutorial effectiveness depends significantly on teaching quality, with the ideal Socratic implementation best](../claims/instructor-quality-matters-with-prior-knowledge.md) [+W]
 - [Socratic dialogue by a skilled but inefficient teaching assistant underperformed: lengthy, unsummarized checkpoints may leave students without clear understanding](../claims/socratic-dialogue-needs-efficiency-and-summaries.md) [~W]
-- [Many students wanted Lecture-Tutorial answers provided, and explicit post-tutorial debriefing reduced resistance](../claims/lecture-tutorial-answer-verification-resistance.md) [+W]
+- [Many students wanted Lecture-Tutorial answers provided, and instructors reported less resistance after adding explicit post-tutorial debriefing](../claims/lecture-tutorial-answer-verification-resistance.md) [+W]
 
 ## Related Patterns
 - [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): carries out Group tutorial

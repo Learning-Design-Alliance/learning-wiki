@@ -9,6 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: giulia-messina-dahlberg-susanne-gustavsson-2025
     resource: "https://doi.org/10.1007/s11251-025-09714-x"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The instructional sequence moves students from a simplified simulation (boxes on a flat platform) toward a more complex task (grappling logs on uneven ground) with higher fidelity. [→ Giulia Messina Dahlberg · Susanne Gustavsson 2025](#giulia-messina-dahlberg-susanne-gustavsson-2025)
@@ -45,8 +46,8 @@ Analysis of Excerpt 1, a video-recorded interactional sequence in the simulator-
 
 
 ## Related Claims
-- [Students reconstruct authentic work practices in the simulator even when the simulation has removed the relevant environmental elements.](students-reconstruct-authentic-practice-in-simplified-simulation.md) — related
-- [Simulator feedback responds authentically to student error, e.g. logs fall from the cargo when the grapple is opened incorrectly.](simulator-authentic-error-feedback-log-drops.md) — related
+- [In one analysed interaction, a vocational student reconstructed an authentic work practice in the simulator even though the simulation had removed the relevant environmental elements.](students-reconstruct-authentic-practice-in-simplified-simulation.md) — related
+- [Simulator feedback responds authentically to students' handling, e.g. a log falls from the cargo when a student opens the grapple while positioning another log](simulator-authentic-error-feedback-log-drops.md) — related
 - [VET teachers use body gestures and pointing to recreate the three-dimensional machine space represented two-dimensionally on the simulator screen.](teacher-gestures-recreate-3d-space-on-2d-screen.md) — related
 - [VET teachers use the real machine as the benchmark of legitimacy for simulator instruction and shift between teacher and future-colleague positions.](real-machine-benchmark-and-colleague-positioning.md) — related
 - [Simulator-based VET instruction in this study centres on volume training of routine tasks rather than rehearsing specific high-stakes, risky situations.](vet-simulator-instruction-volume-training-not-high-stakes.md) — related

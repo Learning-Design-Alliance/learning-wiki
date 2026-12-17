@@ -12,7 +12,7 @@ newest_evidence: 2016
 sources:
   - id: shih-yin-lin-and-chandralekha-singh-2016
     resource: "https://doi.org/10.48550/arXiv.1602.06423"
-    title: "Shih-Yin Lin and Chandralekha Singh. (2016). Challenges in Analogical Reasoning. Department of Physics and Astronomy, University of Pittsburgh. Originally published 2008. [doi:10.48550/arXiv.1602.06423](https://doi.org/10.48550/arXiv.1602.06423)"
+    title: "Shih-Yin Lin and Chandralekha Singh. (2016). Challenges in Analogical Reasoning. Department of Physics and Astronomy, University of Pittsburgh. arXiv preprint; the arXiv record links the published version, Lin & Singh (2011), \"Challenges in Using Analogies\", *The Physics Teacher, 49*, 512–513. [doi:10.48550/arXiv.1602.06423](https://doi.org/10.48550/arXiv.1602.06423)"
     author: Shih-Yin Lin and Chandralekha Singh
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Shih-Yin Lin and Chandralekha Singh 2016
 
-Shih-Yin Lin and Chandralekha Singh. (2016). Challenges in Analogical Reasoning. Department of Physics and Astronomy, University of Pittsburgh. Originally published 2008. [doi:10.48550/arXiv.1602.06423](https://doi.org/10.48550/arXiv.1602.06423)
+Shih-Yin Lin and Chandralekha Singh. (2016). Challenges in Analogical Reasoning. Department of Physics and Astronomy, University of Pittsburgh. arXiv preprint; the arXiv record links the published version, Lin & Singh (2011), "Challenges in Using Analogies", *The Physics Teacher, 49*, 512–513. [doi:10.48550/arXiv.1602.06423](https://doi.org/10.48550/arXiv.1602.06423)
 
 `q2 · i?` · `causal · r1`
 

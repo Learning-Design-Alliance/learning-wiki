@@ -61,6 +61,7 @@ The review recommends that "Faculty and student training in rubric use is essent
 - [Improve SBL rubric reliability through rater calibration, detailed domain-level checklists, and formative assessment with a single rater](reliability-improvement-strategies-sbl-rubrics.md)
 - [Provide pre-assessment training to raters before video-based quality assessment](pre-assessment-rater-training-strategy.md)
 - [Improve assessment reliability by training raters, screening video quality, and adding a not-applicable response option](pocus-assessment-reliability-improvement-strategies.md)
+- [Calibrate judgment-based OSCE rubric items using video-anchored exemplars and double scoring at key stations](video-anchored-exemplars-double-scoring-calibration.md)
 
 ## Examples
 -

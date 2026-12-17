@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-10-21
 evidence_strength: moderate
-newest_evidence: 2019
+newest_evidence: 2021
 sources:
   - id: said-metwaly-2019
     resource: "https://doi.org/10.1007/s10648-020-09547-9"
-    title: "Said-Metwaly, S., Fernández-Castilla, B., Kyndt, E., Van den Noortgate, W., & Barbot, B. (2019). Does the Fourth-Grade Slump in Creativity Actually Exist? A Meta-Analysis of the Development of Divergent Thinking in School-Age Children and Adolescents. https://scholar.google.com/scholar?q=Does+the+Fourth-Grade+Slump+in+Creativity+Actually+Exist [doi:10.1007/s10648-020-09547-9](https://doi.org/10.1007/s10648-020-09547-9)"
+    title: "Said-Metwaly, S., Fernández-Castilla, B., Kyndt, E., Van den Noortgate, W., & Barbot, B. (2021). Does the Fourth-Grade Slump in Creativity Actually Exist? A Meta-Analysis of the Development of Divergent Thinking in School-Age Children and Adolescents. https://scholar.google.com/scholar?q=Does+the+Fourth-Grade+Slump+in+Creativity+Actually+Exist [doi:10.1007/s10648-020-09547-9](https://doi.org/10.1007/s10648-020-09547-9)"
     author: "Said-Metwaly, S., Fernández-Castilla, B., Kyndt, E., Van den Noortgate, W., & Barbot, B."
     q: 3
     i: "?"
@@ -31,8 +31,8 @@ sources:
 # The seventh-grade slump is moderated by DT test, task content domain, and gender, with larger drops for WKCT, figural tasks, and a higher proportion of males
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · quant-synthesis `r2`–`r3` · `q3`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 2 studies · 2 quant-synthesis `r2`–`r3` · `q3`
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` For the Grade 6–7 difference, figural tasks showed a significant negative SMD (-0.30, p = .003) versus a non-significant negative SMD for verbal tasks (-0.14, p = .15); no standardized effect size is printed for the moderation itself. [→ Said-Metwaly 2019](#said-metwaly-2019)
@@ -42,7 +42,7 @@ sources:
 
 ### Said-Metwaly 2019
 
-Said-Metwaly, S., Fernández-Castilla, B., Kyndt, E., Van den Noortgate, W., & Barbot, B. (2019). Does the Fourth-Grade Slump in Creativity Actually Exist? A Meta-Analysis of the Development of Divergent Thinking in School-Age Children and Adolescents. https://scholar.google.com/scholar?q=Does+the+Fourth-Grade+Slump+in+Creativity+Actually+Exist [doi:10.1007/s10648-020-09547-9](https://doi.org/10.1007/s10648-020-09547-9)
+Said-Metwaly, S., Fernández-Castilla, B., Kyndt, E., Van den Noortgate, W., & Barbot, B. (2021). Does the Fourth-Grade Slump in Creativity Actually Exist? A Meta-Analysis of the Development of Divergent Thinking in School-Age Children and Adolescents. https://scholar.google.com/scholar?q=Does+the+Fourth-Grade+Slump+in+Creativity+Actually+Exist [doi:10.1007/s10648-020-09547-9](https://doi.org/10.1007/s10648-020-09547-9)
 
 `q3 · i?` · `quant-synthesis · r2`
 

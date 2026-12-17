@@ -47,7 +47,7 @@ Descriptive uptake analysis of platform logs from the randomized field experimen
 
 ## Related Claims
 - [The second-use participation benefit holds under every conversation-duration threshold from four to ten minutes](caisey-benefit-robust-to-duration-threshold.md) — related
-- [After a second assigned use of a voice-based AI discussion partner, students make about 31% more voluntary contributions in later class sessions](caisey-second-use-raises-voluntary-participation.md) — related
+- [A second assigned opportunity to use a voice-based AI discussion partner increases voluntary contributions in later class sessions, by roughly 31% of the mean for students whose qualifying use followed assignment](caisey-second-use-raises-voluntary-participation.md) — related
 - [Log analysis: R&R learners used different teaching strategies, requested little help, and conversational learning took longer than reading](rr-log-analysis-strategies-help-time.md) — related
 - [CAiSEY's participation benefit is lagged and accrues with a second use: no same-session effect and lower participation after a first use](caisey-effect-lagged-second-use-only.md) — related
 - [Later CAiSEY use raises students' self-reported comfort speaking up and perceived learning, but not focus or motivation](caisey-raises-comfort-and-perceived-learning.md) — related

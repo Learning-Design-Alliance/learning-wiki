@@ -54,4 +54,4 @@ The article describes the implemented CBL format: each session ran approximately
 -
 
 ## Key Sources
-- Ahmed, U. A., Abbas, U., Khan, A. M., Memon, A., Farrukh, G. M. & Shah, T. (2026). Undergraduate medical students’ perceptions of case-based learning in preclinical physiology within a resource limited setting: a qualitative study. Scientific Reports. https://doi.org/10.1038/s41598-026-40750-w
+- Uqaili, A. A., Abbas, U., Khan, A. M., Memon, A., Farrukh, G. M. & Shah, T. (2026). Undergraduate medical students’ perceptions of case-based learning in preclinical physiology within a resource limited setting: a qualitative study. Scientific Reports. https://doi.org/10.1038/s41598-026-40750-w

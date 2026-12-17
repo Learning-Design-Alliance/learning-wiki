@@ -58,7 +58,7 @@ Dimension-level teaching satisfaction results in the same assessor-blinded RCT o
 - [Working time and satisfaction do not differ between interactive and passive e-learning groups](e-learning-working-time-satisfaction-no-difference.md) — reports the opposite
 - [Humanistic care-integrated Mini-CEX teaching improves humanistic care ability across cognition, courage, and patience dimensions](mini-cex-humanistic-care-ability-gains.md) — related
 - [CBE-MDT teaching yields higher trainee satisfaction than traditional teaching](cbe-mdt-higher-satisfaction-radiation-oncology.md) — related
-- [CBE-MDT teaching improves final exam scores compared with traditional teaching in radiation oncology rotations](cbe-mdt-improves-exam-scores-radiation-oncology.md) — related
+- [A 2024 cohort taught with CBE-MDT scored higher on final exams than a 2023 cohort taught traditionally in radiation oncology rotations](cbe-mdt-improves-exam-scores-radiation-oncology.md) — related
 - [A significantly larger proportion of integrated-teaching trainees positively evaluate the teaching method (100% vs. 86.0%)](teaching-satisfaction-proportion-chi-square.md) — related
 - [Objective multiple-choice test scores do not differ significantly between 3D-PBL-annotation teaching and traditional lecture-based learning](3d-pbl-annotation-no-objective-score-difference.md) — related
 - [PA-PBL and control students reported comparable course satisfaction and self-evaluated competencies](pa-pbl-control-comparable-subjective-evaluations.md) — reports the opposite
@@ -95,3 +95,5 @@ Dimension-level teaching satisfaction results in the same assessor-blinded RCT o
 - [Students taught under the BPNN-based industry–education integration model reported higher satisfaction with the model than control-group students](bpnn-integration-user-satisfaction-gain.md) — related
 - [Students and instructors in the experimental groups reported higher satisfaction with the digital learning environment across all four subscales than control-group participants](experimental-hybrid-group-higher-digital-environment-satisfaction.md) — related
 - [Questionnaire satisfaction was higher in experimental group 2 than in experimental group 1, and higher in experimental group 1 than in the control group, across the five questionnaire items](satisfaction-exp2-exp1-control-ordering.md) — related
+- [BOPPPS-CBL interns reported significantly higher total teaching satisfaction and higher scores in all five satisfaction subdomains after Bonferroni correction](boppps-cbl-higher-teaching-satisfaction-all-subdomains.md) — related
+- [PBL combined with skeletal simulation training yields higher teaching evaluation (satisfaction) scores than conventional PBL among orthopedic interns](pbl-skeletal-simulation-higher-teaching-evaluation.md) — related

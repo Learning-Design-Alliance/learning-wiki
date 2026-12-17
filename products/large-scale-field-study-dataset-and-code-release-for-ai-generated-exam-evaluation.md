@@ -33,6 +33,7 @@ A publicly released dataset and code package containing field-study student resp
 - [VARIA benchmark package with follow-up harness](varia-benchmark-package-with-follow-up-harness.md)
 - [The Pedagogy Benchmark](the-pedagogy-benchmark.md)
 - [Released dataset of lesson logs, tutor responses, human annotation rubrics, and generative AI prompts](released-dataset-of-lesson-logs-tutor-responses-human-annotation-rubrics-and-generative-ai.md)
+- [Opportunity-standardized bilingual medical MCQ benchmark dataset (1644 items, 10 cohorts, 16,440 planned responses)](opportunity-standardized-bilingual-medical-mcq-benchmark-dataset-1644-items-10-cohorts-164.md)
 
 ## Key Sources
 - Calvin Isley, Joshua Gilbert, Evangelos Kassos, Michaela Kocher, Allen Nie, Emma Brunskill, Ben Domingue, Jake Hofman, Joscha Legewie, Teddy Svoronos, Charlotte Tuminelli, Sharad Goel. (2025). Assessing the Quality of AI-Generated Exams: A Large-Scale Field Study. https://arxiv.org/abs/2508.08314

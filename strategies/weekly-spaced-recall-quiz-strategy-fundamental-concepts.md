@@ -41,7 +41,7 @@ A classroom strategy in which a small portion of weekly class time is used for s
 ## Claims
 
 - [The retention benefit of spaced recall quizzes holds regardless of the hour of the day the class meets](../claims/spaced-recall-effective-regardless-class-hour.md) [+W]
-- [The retention benefit of spaced recall quizzes holds regardless of instructor teaching experience](../claims/spaced-recall-effective-regardless-instructor-experience.md) [+W]
+- [Retention after spaced recall quizzes showed no detectable instructor effect across six instructors of differing experience](../claims/spaced-recall-effective-regardless-instructor-experience.md) [+W]
 - [Weekly spaced recall quizzes on fundamental concepts significantly improve 6-month retention of those concepts in a precalculus course](../claims/spaced-recall-quizzes-improve-long-term-retention-fundamental-math-concepts.md) [+W]
 
 ## Related Strategies

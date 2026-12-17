@@ -64,3 +64,4 @@ The review's own GRADE assessment across nine studies (589 participants for know
 - [GRADE quality of evidence is very low for knowledge and low for skills](aee-grade-quality-very-low-knowledge-low-skills.md)
 - [The evidence base on online versus alternative training for licensed health professionals is limited by small samples, high risk of bias, and imprecise effect estimates](online-training-evidence-base-limited-quality.md) — a narrower finding that bears on this claim
 - [Prior palliative care training studies have shown no impact on clinical outcomes or low methodological quality with high risk of bias](prior-dementia-palliative-training-limited-evidence.md) — a narrower finding that bears on this claim
+- [Certainty of evidence for AI-assisted surgical training effects is low, downgraded for risk of bias and imprecision](low-certainty-ai-surgical-training-evidence.md) — related

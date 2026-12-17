@@ -65,5 +65,5 @@ Same synthesis of the 28 association studies: "higher simulator scores were asso
 
 
 ## Related Claims
-- [Simulator assessment scores correlate strongly and positively with real-patient assessment scores, supporting simulators as competency assessment alternatives](simulator-assessment-scores-correlate-with-real-patient-performance.md) — a narrower finding that bears on this claim
+- [Obstetric ultrasound residents' simulator assessment scores correlated strongly and positively with their scores on assessments with pregnant volunteers](simulator-assessment-scores-correlate-with-real-patient-performance.md) — a narrower finding that bears on this claim
 - [Training and evaluation results on a Japanese otoscopy teaching model are comparable with results attained using real patients](otoscopy-model-comparable-real-patients.md) — related

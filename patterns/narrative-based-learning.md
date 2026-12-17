@@ -14,7 +14,7 @@ grain_size: unit
 # Narrative-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (12 for, 13 mixed, 4 against) · 17 studies (9 causal, 4 qualitative, 3 design, 1 theoretical), `q1`–`q3` · 2 of 17 report an effect size · 29 claims rest on one study
+> **Evidence** · 30 claims (13 for, 13 mixed, 4 against) · 18 studies (9 causal, 4 qualitative, 3 design, 1 quant-synthesis, 1 theoretical), `q1`–`q3` · 3 of 18 report an effect size · 30 claims rest on one study
 
 ## Description and scope
 
@@ -100,6 +100,7 @@ This pattern is scoped to a unit in which the story is a means of interpreting c
 5. **Concept debrief** (Consolidate): [Formative Assessment](../elements/formative-assessment.md). Whole-group discussion connects the student narratives back to the canonical concepts and checks for misconceptions.
 
 ## Further evidence, not yet read against this model
+
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Narrative theory instruction improved students' thematic concept scores for poster design](../claims/narrative-theory-improved-thematic-concept-scores.md) [+M]
 - [Narrative theory instruction improved students' image creativity scores for poster design](../claims/narrative-theory-improved-image-creativity-scores.md) [+M]
@@ -110,12 +111,13 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Students reported that the narrated cases created a perception of reality and supported learning the story organization](../claims/mobile-vp-qualitative-realism-story-organization.md) [+M]
 - [Rehearsal narrative collisions around the concept of force catalyzed the physicist-performer to rethink processes of teaching and learning](../claims/narrative-collisions-rethink-teaching-force-concept.md) [~W]
 - [More than half of students gave satisfactory answers to an essay question on the value of telling the story under exam pressure](../claims/essay-question-story-value-satisfactory-answers.md) [~W]
-- [The Guided Reflection Form elicited narrative, growth, and action statements in nearly all student reflections](../claims/grf-elicits-narrative-growth-action-statements.md) [~M]
+- [The Guided Reflection Form elicited at least one narrative, growth, or action statement in nearly all student reflections](../claims/grf-elicits-narrative-growth-action-statements.md) [~M]
 - [Studying model concept maps after worked/completion example pairs yields higher post-test conceptual knowledge than self-explaining or concept map completion in novice physiotherapy students](../claims/concept-map-study-higher-posttest-conceptual-knowledge.md) [~M]
 - [Self-explanation after worked/completion example pairs yields higher post-test problem-solving (near transfer) performance than concept map completion or model concept map study in novice physiotherapy students](../claims/self-explanation-higher-posttest-problem-solving-physiotherapy.md) [~M]
 - [Five mechanisms supported learning in powerful SBE narratives: verisimilitude; feedback, debriefing and facilitation; observation of self and others; repetition of activities; and role-playing the patient](../claims/sbe-learning-mechanism-themes.md) [~M]
 - [Two contextual differences — case format (serial cue vs. whole cases) and dual-channel information processing — are proposed explanations for why reflection phases are effective with text-based cases but not in simulation-based learning](../claims/case-format-and-channel-explanations-reflection-effectiveness.md) [~W]
 - [Content analysis of student work shows students engaged in complex, non-linear maneuvers between production and critique practices](../claims/students-engage-nonlinear-computational-modeling-practices.md) [~W]
+- [Narrative texts are better recalled and comprehended than expository texts, with an average advantage of just over half a standard deviation](../claims/narrative-advantage-over-expository-meta-analysis.md) [+M] — attached 2026-12-17 from Mar et al. (2021), which proposed "Consider the narrative advantage when designing learning materials in which acquiring and retaining information matters, without forcing all information into narrative form"; tests this page's relationship.
 
 ## Related Patterns
 - [Learning by Producing (multimedia production as learning)](../patterns/learning-by-producing-pattern.md): learners produce an artefact to learn. This pattern requires a story form, analysis of an exemplar first, and an explicit debrief back to the canonical concepts.

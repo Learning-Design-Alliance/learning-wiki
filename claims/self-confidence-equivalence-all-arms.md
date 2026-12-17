@@ -50,3 +50,4 @@ Secondary outcome from online questionnaires (6-point Likert scale) in the rando
 - [Error Management framing refutes the assumption that encouraging errors during training leads learners to make more performance errors](em-not-detrimental-to-performance.md) — related
 - [Error Avoidance instructions produce compression-depth performance equivalent to receiving no error instructions at all](ea-control-cd-equivalence.md) — related
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](real-time-feedback-improves-cpr-quality-simulation.md) — related
+- [Among students in the intervention group, confidence in performing visual acuity measurement rose from pre-test to post-test after viewing the EME visual acuity video.](eme-video-confidence-increase.md) — related

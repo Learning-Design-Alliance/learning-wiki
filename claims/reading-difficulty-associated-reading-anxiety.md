@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-17
 sources:
   - id: soares-2023
     resource: "https://doi.org/10.1002/dys.1738"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2` · `i2`–`i3`
-> **Currency** · newest study 2023 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` A history of reading difficulties is associated with greater social and non-social reading anxiety (r = 0.420 and r = 0.501), and these correlations remain large after controlling for trait anxiety. [→ Soares 2023](#soares-2023)
@@ -56,7 +57,7 @@ Soares, S., Boyes, M. E., Parrila, R., & Badcock, N. A. (2023). Does reading anx
 
 `q2 · i2` · `associational · r2`
 
-In the correlation table, reading comprehension correlated with non-social reading anxiety r = −0.302 (p ≤ 0.001) on one side of the diagonal and −0.314 on the other (Table 6 combines Pearson correlations with partial correlations controlling for trait anxiety and does not say which half is which) and with social reading anxiety r = −0.110 (not significant); the discussion notes the relationship held "with non‐social reading anxiety but not with social reading anxiety".
+In the correlation table, reading comprehension correlated with non-social reading anxiety r = −0.302 (p ≤ 0.001), and −0.314 (p ≤ 0.001) as a partial correlation controlling for trait anxiety (Table 6's note: underlined coefficients are the partial correlations, which the text places between the reading anxiety factors and the reading measures), and with social reading anxiety r = −0.110 (not significant; partial −0.161); these are correlations and cannot show cause; the discussion notes the relationship held "with non‐social reading anxiety but not with social reading anxiety".
 
 > "We found this relationship with non‐social reading anxiety but not with social reading anxiety."
 

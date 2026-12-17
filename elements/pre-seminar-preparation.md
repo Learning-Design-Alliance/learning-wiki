@@ -54,7 +54,7 @@ Preparation before discussion raises the quality of seminar talk because learner
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [Students generally resisted learning topics on their own outside the classroom and preferred instructor-led learning in class](../claims/fc-student-resistance-self-learning.md) [-W]
-- [Before-class online quizzes were used to ensure preparation and to launch class discussion](../claims/pre-class-quizzes-launch-discussion.md) [+W]
+- [Before-class online quizzes were used to increase the likelihood that students came prepared and to launch class discussion](../claims/pre-class-quizzes-launch-discussion.md) [+W]
 - [Intervention adherence in the experimental group is high, with a 96.7% mean micro-video completion rate, 100% online quiz participation, and 93.3% mean seminar attendance](../claims/spoc-blended-package-high-adherence.md) [~W]
 - [Modified directed self-learning with pre-SGD worksheets produced significantly higher median theme assessment scores than traditional directed self-learning in second-year medical students](../claims/mdsl-median-theme-assessment-higher-than-tdsl.md) [+W] — attached 2026-12-11 from Yousaf Ammara et al. (2023), which proposed "Pre–small group discussion worksheets used within modified directed self-learning"; tests this page's relationship.
 

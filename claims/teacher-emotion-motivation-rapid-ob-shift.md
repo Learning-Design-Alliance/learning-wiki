@@ -65,4 +65,4 @@ The commentary attributes to Kim and Pekrun (2014) the contention that emotions 
 
 ## Related Claims
 - [The COVID-19 mandated shift to digital teaching created learning and performance contexts so different that the Philipsen et al. TPD-for-OBL framework's applicability may be limited](covid-context-limits-tpd-ob-framework.md) — a broader claim this one bears on
-- [The pandemic made professional learning about online and blended learning immediately relevant and highly sought after by teachers who had previously been difficult to persuade to prioritise it](pandemic-tpd-relevance-shift.md) — a narrower finding that bears on this claim
+- [Teacher educators observed that, during the pandemic, professional learning about online and blended learning became immediately relevant and highly sought after by teachers who had previously been difficult to persuade to prioritise it](pandemic-tpd-relevance-shift.md) — a narrower finding that bears on this claim

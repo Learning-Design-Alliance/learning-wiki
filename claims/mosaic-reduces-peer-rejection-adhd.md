@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-12-13
 evidence_strength: moderate
-newest_evidence: 2013
+newest_evidence: 2014
 sources:
   - id: evans-2013
     resource: "https://doi.org/10.1080/15374416.2013.850700"
-    title: "Evans, S. W., Owens, J., & Bunford, N. (2013). Evidence-Based Psychosocial Treatments for Children and Adolescents with Attention-Deficit/Hyperactivity Disorder. Journal of Clinical Child & Adolescent Psychology. https://doi.org/10.1080/15374416.2013.850700"
+    title: "Evans, S. W., Owens, J., & Bunford, N. (2014). Evidence-Based Psychosocial Treatments for Children and Adolescents with Attention-Deficit/Hyperactivity Disorder. Journal of Clinical Child & Adolescent Psychology. https://doi.org/10.1080/15374416.2013.850700"
     author: "Evans, S. W., Owens, J., & Bunford, N."
     q: 2
     i: "?"
@@ -24,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Relative to a traditional BCM condition, children with ADHD in the MOSAIC program were significantly less rejected by peers and had more reciprocated friendships, an effect moderated by child sex and stronger for boys than girls. [→ Evans 2013](#evans-2013)
@@ -33,7 +33,7 @@ sources:
 
 ### Evans 2013
 
-Evans, S. W., Owens, J., & Bunford, N. (2013). Evidence-Based Psychosocial Treatments for Children and Adolescents with Attention-Deficit/Hyperactivity Disorder. Journal of Clinical Child & Adolescent Psychology. https://doi.org/10.1080/15374416.2013.850700
+Evans, S. W., Owens, J., & Bunford, N. (2014). Evidence-Based Psychosocial Treatments for Children and Adolescents with Attention-Deficit/Hyperactivity Disorder. Journal of Clinical Child & Adolescent Psychology. https://doi.org/10.1080/15374416.2013.850700
 
 `q2 · i?` · `review · r3`
 

@@ -9,20 +9,20 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-17
 evidence_strength: moderate
-newest_evidence: 2011
-recheck_by: 2016
+newest_evidence: 2012
+recheck_by: 2017
 sources:
   - id: guangtian-zhu-and-chandralekha-singh-2011
-    resource: "https://doi.org/10.1063/1.3515229"
-    title: "Guangtian Zhu and Chandralekha Singh. (2011). Surveying students' understanding of quantum mechanics in one spatial dimension. [doi:10.1063/1.3515229](https://doi.org/10.1063/1.3515229)"
+    resource: "https://doi.org/10.1119/1.3677653"
+    title: "Guangtian Zhu and Chandralekha Singh. (2012). Surveying students' understanding of quantum mechanics in one spatial dimension. *American Journal of Physics, 80*(3), 252–259. [doi:10.1119/1.3677653](https://doi.org/10.1119/1.3677653)"
     author: Guangtian Zhu and Chandralekha Singh
     q: 2
     i: "?"
     kind: associational
     rigour: 2
   - id: guangtian-zhu-and-chandralekha-singh-2011-2
-    resource: "https://doi.org/10.1063/1.3515229"
-    title: "Guangtian Zhu and Chandralekha Singh. (2011). Surveying students' understanding of quantum mechanics in one spatial dimension. [doi:10.1063/1.3515229](https://doi.org/10.1063/1.3515229)"
+    resource: "https://doi.org/10.1119/1.3677653"
+    title: "Guangtian Zhu and Chandralekha Singh. (2012). Surveying students' understanding of quantum mechanics in one spatial dimension. *American Journal of Physics, 80*(3), 252–259. [doi:10.1119/1.3677653](https://doi.org/10.1119/1.3677653)"
     author: Guangtian Zhu and Chandralekha Singh
     q: 2
     i: "?"
@@ -49,8 +49,8 @@ sources:
 # Students hold measurement misconceptions, including that the Hamiltonian acting on a state is an energy measurement and that states return to their pre-measurement form
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (4 entries) · associational `r2` · `q1`–`q2`
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2016**: baselines and conditions change
+> **Evidence** · 2 studies (4 entries) · 2 associational `r2` · `q1`–`q2`
+> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2017**: baselines and conditions change
 
 ## Subclaims
 
@@ -65,7 +65,7 @@ sources:
 
 ### Guangtian Zhu and Chandralekha Singh 2011
 
-Guangtian Zhu and Chandralekha Singh. (2011). Surveying students' understanding of quantum mechanics in one spatial dimension. [doi:10.1063/1.3515229](https://doi.org/10.1063/1.3515229)
+Guangtian Zhu and Chandralekha Singh. (2012). Surveying students' understanding of quantum mechanics in one spatial dimension. *American Journal of Physics, 80*(3), 252–259. [doi:10.1119/1.3677653](https://doi.org/10.1119/1.3677653)
 
 `q2 · i?` · `associational · r2`
 
@@ -75,7 +75,7 @@ QMS item analysis of Question 13 on consecutive measurements: after a position m
 
 ### Guangtian Zhu and Chandralekha Singh 2011 (2)
 
-Guangtian Zhu and Chandralekha Singh. (2011). Surveying students' understanding of quantum mechanics in one spatial dimension. [doi:10.1063/1.3515229](https://doi.org/10.1063/1.3515229)
+Guangtian Zhu and Chandralekha Singh. (2012). Surveying students' understanding of quantum mechanics in one spatial dimension. *American Journal of Physics, 80*(3), 252–259. [doi:10.1119/1.3677653](https://doi.org/10.1119/1.3677653)
 
 `q2 · i?` · `qualitative · r1`
 

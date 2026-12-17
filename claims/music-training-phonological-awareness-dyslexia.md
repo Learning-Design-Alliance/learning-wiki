@@ -50,7 +50,7 @@ RCT post-training comparison of phonological awareness: music exceeded painting 
 ## Related Claims
 - [Music training effects do not generalize to all competences: vocabulary and mathematical skills did not improve more in the music group](music-training-effects-not-generalize.md) — related
 - [Music training improves pseudoword reading accuracy more than active painting training in children with dyslexia](music-training-improves-pseudoword-reading-accuracy-dyslexia.md) — related
-- [AVG training effects are specific to phonemic awareness, with no significant gains in phonological working memory or rapid automatized naming](avg-training-null-pwr-ran.md) — related
+- [AVG training effects are specific to phonemic awareness, with no significant difference between training groups in gains in phonological working memory or rapid automatized naming](avg-training-null-pwr-ran.md) — related
 - [Semantic abilities indirectly predict pseudoword decoding efficiency in children with dyslexia via phonological awareness and rapid naming](semantics-indirect-pseudoword-decoding-dyslexia.md) — related
 - [Music training improves temporal processing (rhythm reproduction and temporal anisochrony detection) more than painting training](music-training-temporal-processing-dyslexia.md) — related
 - [Music training halves the proportion of children still very poor at text reading compared with painting training](music-training-text-reading-accuracy-dyslexia.md) — related

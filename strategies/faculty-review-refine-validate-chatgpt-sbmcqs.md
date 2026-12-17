@@ -47,7 +47,8 @@ The article's central recommendation is human-in-the-loop quality control for AI
 - [AI-generated assessment items frequently need faculty correction, supporting AI as a draft generator within quality assurance](../claims/genai-assessment-items-draft-generator-quality-assurance.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Deploy AI-generated questions only for formative self-assessment with structured expert review before use](expert-review-before-ai-question-deployment.md)
 
 ## Examples
 -

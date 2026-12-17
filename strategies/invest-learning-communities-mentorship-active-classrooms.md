@@ -43,7 +43,7 @@ Drawing on the model's emphasis on peer support, faculty interaction, and hands-
 
 - [Peer mentorship helps women in physics engage with their physics community and fosters a sense of belonging](../claims/peer-mentorship-belonging-physics-community.md) [+W]
 - [In one woman's interview account, recognition from a peer teaching assistant and from the students she later taught as a peer teacher improved her sense of belonging and self-efficacy in physics-adjacent courses](../claims/recognition-boosts-belonging-self-efficacy-women-physics.md) [+W]
-- [Female faculty mentors, role models, and supportive peers provided reassurance and comfort that helped a woman physics major persist](../claims/female-mentorship-supports-persistence-women-physics.md) [+W]
+- [A woman physics major described a female faculty mentor and a female TA as sources of support, and said a friend as lab partner would have kept her in a lab course she dropped](../claims/female-mentorship-supports-persistence-women-physics.md) [+W]
 - [Perceived condescension from male professors activated stereotype threat for a woman physics major, reducing her sense of belonging and discouraging her from asking questions](../claims/condescension-stereotype-threat-disengagement.md) [+W]
 - [Faculty mentorship that encourages women to take challenging courses builds their sense of competence and recognition as physics people](../claims/faculty-mentorship-challenging-courses-competence-recognition.md) [+W]
 - [Recognition from faculty and research mentors fostered students' self-efficacy, choice, and persistence in astronomy](../claims/faculty-recognition-astronomy-persistence.md) [+W]

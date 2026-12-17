@@ -48,7 +48,7 @@ The experimental group received an integrated CBL-MDT intervention structured as
 - [Case-based learning combined with multidisciplinary team teaching yields superior OSCE clinical skills scores, particularly in treatment planning and doctor-patient communication, but not in physical examination.](../claims/cbl-mdt-superior-osce-clinical-skills-treatment-planning-communication.md) [+W]
 - [In a randomised trial of 80 first-year postgraduate oncology trainees, a CBL group that also had PowerPoint teaching reported significantly higher examination scores and satisfaction than lecture-based teaching, though confidence intervals crossed the null for examination results](../claims/bi-rct-cbl-higher-posttest-scores-satisfaction.md) [~W]
 - [CBE-MDT teaching yields higher trainee satisfaction than traditional teaching](../claims/cbe-mdt-higher-satisfaction-radiation-oncology.md) [+W]
-- [CBE-MDT teaching improves final exam scores compared with traditional teaching in radiation oncology rotations](../claims/cbe-mdt-improves-exam-scores-radiation-oncology.md) [+W]
+- [A 2024 cohort taught with CBE-MDT scored higher on final exams than a 2023 cohort taught traditionally in radiation oncology rotations](../claims/cbe-mdt-improves-exam-scores-radiation-oncology.md) [+W]
 
 ## Related Strategies
 
@@ -57,6 +57,7 @@ The experimental group received an integrated CBL-MDT intervention structured as
 - [Implement CBL successfully by ensuring pre-class preparation, authentic progressive cases, dual-competence facilitators, adequate time, and process-plus-outcome assessment](cbl-implementation-success-conditions.md)
 - [Structure MDT-CBL as three modules: preparatory self-study, traditional CBL application, and consolidation by a specialist team](three-module-mdt-cbl-structure.md)
 - [Before/during/after CBL session recipe: pre-class case distribution and student-led preparation, student-facilitated in-class discussion, and post-class self-assessment and homework](three-phase-student-led-cbl-session-strategy.md)
+- [Use an AI-generated Group Clinical Deficiency Report to drive deficiency-focused MDT discussions](ai-deficiency-report-driven-mdt-strategy.md)
 
 ## Examples
 -

@@ -54,3 +54,4 @@ Cross-sectional observational study at Maribor Medical School: scoring sheets of
 - [Inter-assessor agreement on OSCE scores is substantial, with a pooled intraclass correlation coefficient of 0.77](pt-osce-icc-assessors-substantial.md) — related
 - [Simulation scoring of diagnostic performance is objective with high inter-rater agreement](simulation-scoring-objectivity-icc.md) — related
 - [R-OSAT scoring showed excellent inter-rater reliability between the two independent expert assessors](r-osat-excellent-inter-rater-reliability.md) — related
+- [The 17-item pharmacopuncture OSCE checklist shows excellent inter-rater reliability within each rater pair (ICC = 0.972 and 0.986)](pharmacopuncture-osce-checklist-excellent-icc.md) — related

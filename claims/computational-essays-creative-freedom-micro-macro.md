@@ -9,6 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2020
+source_checked: 2026-12-17
 sources:
   - id: tor-ole-b-odden-and-marcos-d-caballero-2020
     resource: "https://doi.org/10.1119/perc.2019.pr.odden"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Interviewed students distinguished micro-level creative freedom (multiple ways to accomplish similar sub-tasks) from macro-level freedom (pursuing a wide variety of topics and projects). [→ Tor Ole B. Odden and Marcos D. Caballero 2020](#tor-ole-b-odden-and-marcos-d-caballero-2020)
@@ -65,7 +66,7 @@ Essay analysis in the pilot: of two groups investigating cyclotrons, one added s
 
 ## Related Claims
 - [Students reported that the creative freedom of the computational-essay project was motivating, and about half spent substantially more time on it than the assignment it replaced](computational-essay-creative-freedom-motivating.md) — related
-- [Students found the openness of the computational-essay project challenging, particularly choosing a topic, but appreciated the provided scaffolds such as example essays and starter simulations](computational-essay-openness-challenging-scaffolds-appreciated.md) — related
+- [Students found the openness of the computational-essay project challenging, particularly choosing a topic, but appreciated the provided guidelines and scaffolds, such as starter simulations](computational-essay-openness-challenging-scaffolds-appreciated.md) — related
 - [Pilot students appreciated the creative freedom of computational essays but found the openness and notebook non-linearity challenging](student-experiences-creative-freedom-and-challenges.md) — related
 - [A computational essay assignment was implemented across two semesters, first as a voluntary pilot (17 students, 11 essays) and then as a mandatory course component](computational-essay-two-semester-implementation.md) — related
 - [Students described the computational essay as more creative and authentic to physics practice than standard assignments, valuing open-ended problems with multiple solution paths](essays-felt-creative-and-authentic.md) — possibly the same claim (merge candidate)

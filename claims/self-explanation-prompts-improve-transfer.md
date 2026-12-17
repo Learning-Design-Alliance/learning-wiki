@@ -13,8 +13,8 @@ newest_evidence: 2012
 sources:
   - id: koedinger-2012
     resource: "https://doi.org/10.1111/j.1551-6709.2012.01245.x"
-    title: "Koedinger, K.R., Corbett, A.C., & Perfetti, C. (2012). The Knowledge-Learning-Instruction (KLI) Framework: Bridging the Science-Practice Chasm to Enhance Robust Student Learning. Cognitive Science, 36(5), 757-798. https://doi.org/10.1111/j.1551-6709.2012.01245.x"
-    author: "Koedinger, K.R., Corbett, A.C., & Perfetti, C."
+    title: "Koedinger, K.R., Corbett, A.T., & Perfetti, C. (2012). The Knowledge-Learning-Instruction Framework: Bridging the Science-Practice Chasm to Enhance Robust Student Learning. Cognitive Science, 36(5), 757-798. https://doi.org/10.1111/j.1551-6709.2012.01245.x"
+    author: "Koedinger, K.R., Corbett, A.T., & Perfetti, C."
     q: 3
     i: "?"
     kind: theoretical
@@ -37,7 +37,7 @@ sources:
 
 ### Koedinger 2012
 
-Koedinger, K.R., Corbett, A.C., & Perfetti, C. (2012). The Knowledge-Learning-Instruction (KLI) Framework: Bridging the Science-Practice Chasm to Enhance Robust Student Learning. Cognitive Science, 36(5), 757-798. https://doi.org/10.1111/j.1551-6709.2012.01245.x
+Koedinger, K.R., Corbett, A.T., & Perfetti, C. (2012). The Knowledge-Learning-Instruction Framework: Bridging the Science-Practice Chasm to Enhance Robust Student Learning. Cognitive Science, 36(5), 757-798. https://doi.org/10.1111/j.1551-6709.2012.01245.x
 
 `q3 · i?` · `theoretical · r3`
 
@@ -65,7 +65,7 @@ The article reports, citing Aleven and Koedinger (2002), an instructional variat
 
 - [Static self-explanation prompts in the Geometry Cognitive Tutor produced greater gains on Reason and Not Enough Info test items than problem-solving practice alone](self-explanation-prompts-geometry-tutor-robust-learning.md) — related
 - [Self-explanation effects hold on far-transfer but not near-transfer questions in a geometry classroom study](self-explanation-far-transfer-geometry-classroom.md) — related
-- [Self-explanation support did not change Answer-item performance even though the explanation condition completed only half as many problems](answer-items-no-difference-self-explanation-tutor.md) — related
+- [Self-explanation support produced no significant difference in Answer-item post-test performance even though the explanation condition completed only half as many problems](answer-items-no-difference-self-explanation-tutor.md) — related
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](self-explanation-improves-conceptual-understanding.md) — a broader claim this one bears on
 - [Adding a self-explanation feature to a base game improved transfer performance](self-explanation-feature-improved-game-transfer.md) — related
 - [Self-explanation prompts did not improve learning more than solving additional practice problems at equal time on task](self-explanation-no-benefit-over-extra-practice.md) — reports the opposite

@@ -50,3 +50,5 @@ Multigroup WLSMV SEM with free structural paths (Nmen=251, Nwomen=255), followin
 - [Servant leadership exhibits complementary partial mediation via self-efficacy, whereas transformational leadership shows a small indirect-only effect](servant-leadership-partial-mediation-transformational-indirect-only.md) — related
 - [Both transformational and servant leadership are negatively associated with workplace harassment among university teachers](transformational-servant-leadership-negatively-associated-workplace-harassment.md) — related
 - Teachers identifying as women or non-binary/third gender reported higher relationship management scores than men, while men reported higher well-being — related
+- [Academic performance associations are gender-differentiated: autonomy-supportive climate and self-efficacy relate to performance among women but not men](gender-differentiated-performance-associations.md) — related
+- [Autonomy-supportive climate is positively associated with academic self-efficacy among STEM students in both the overall model and both gender groups](autonomy-climate-associated-self-efficacy-stem.md) — related

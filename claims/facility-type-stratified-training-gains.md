@@ -46,7 +46,7 @@ Subgroup comparison within the pre-post study of 207 medical officers (29% PHC, 
 
 ## Related Claims
 - [Nurses in tertiary hospitals scored higher on PICC care knowledge than nurses in secondary/primary hospitals](tertiary-hospital-nurses-higher-picc-knowledge.md) — related
-- [Factors associated with PICC care knowledge differ across hospital levels: guidelines and training need were significant only in tertiary hospitals, while education and prior training were significant only in secondary/primary hospitals](hospital-level-stratified-picc-knowledge-factors.md) — related
+- [In separate exploratory regressions by hospital level, guidelines and training need were significantly associated with PICC care knowledge only in tertiary hospitals, and education and prior training only in secondary/primary hospitals; no interaction was tested](hospital-level-stratified-picc-knowledge-factors.md) — related
 - [Medical officers' knowledge scores rose significantly from a mean of 2.86 pre-training to 3.89 post-training after a three-day MASLD training programme, in one uncontrolled pre-post study](masld-tot-training-significant-knowledge-gain.md) — related
 - [Among medical officers in Chhattisgarh, MASLD-guideline knowledge scores rose from pre-test to post-test, while absolute post-test scores remained modest in one uncontrolled pre-post study](modest-absolute-post-test-scores.md) — related
 - [In one single-group pre-post study with no comparison group, correct identification of the estimated MASLD prevalence in India among medical officers rose from 14% before to 15.9% after training, while approximately 84% underestimated the burden](persistent-masld-prevalence-knowledge-gap.md) — related

@@ -81,3 +81,4 @@ The review reports, citing Stieger et al. (2020a, b), a two-week digital coachin
 - [Intervention impacts on both social-emotional and cognitive skills demonstrate fadeout, especially for interventions that produced larger initial effects](fadeout-both-skill-types-larger-effects-fade-more.md) — reports the opposite
 - [Some intensive environmental and clinical interventions produce persistent effects, in contrast to the ubiquity of fadeout in skill-targeted interventions](persistence-in-intensive-environmental-and-clinical-interventions.md) — related
 - [Mathematics gains largely did not persist six weeks after training; only Hands-On place value improvement remained](math-gains-not-durable-at-follow-up.md) — related
+- [Postprogram changes were maintained at 3-month follow-up, with participants reporting ongoing benefits](three-month-followup-maintained-benefits-cand.md) — related

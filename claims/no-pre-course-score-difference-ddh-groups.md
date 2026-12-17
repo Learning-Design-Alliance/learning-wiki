@@ -49,3 +49,4 @@ Baseline comparison in the Results section of the randomized study, with Table 2
 - [Fourth-year medical students taught DDH with 3D-printed models plus CBL scored higher on post-course theoretical knowledge than students taught with conventional CBL alone](3d-cbl-higher-post-course-theory-scores-ddh.md) — related
 - [Students taught DDH with 3D-printed models plus CBL scored higher on post-course practical skills than students taught with conventional CBL alone](3d-cbl-higher-post-course-practical-skills-ddh.md) — related
 - [Within the conventional CBL group, practical skills scores did not improve significantly from pre-course to post-course, while theory and total scores improved in both groups](cbl-group-practical-no-pre-post-difference.md) — related
+- [Clinical theory scores did not differ significantly between CBL-SS and conventional teaching groups after FDR correction](cbl-ss-clinical-theory-no-difference.md) — related

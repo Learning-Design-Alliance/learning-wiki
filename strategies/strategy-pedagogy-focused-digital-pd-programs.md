@@ -62,6 +62,7 @@ The article's practice recommendation is structured training programs that exten
 - [Train teachers through professional development to teach critical and scientific competencies with active, collaborative pedagogical tools](teacher-pd-critical-scientific-competencies.md)
 - [Support CBLMM-style blended learning with structured schedules, progress tracking, mentorship, faculty training, and offline materials](cblmm-implementation-support-strategy.md)
 - [Integrate innovative digital methodological strategies with institutional professional development and technological resources](institutional-support-digital-tools-science-teaching.md)
+- [Implement gamified digital assessment with orientation, facilitator preparation, and experience monitoring](educaplay-implementation-recommendations.md)
 
 ## Examples
 -

@@ -52,3 +52,4 @@ Multi-group CFA of the AGS one-factor model across 935 boys and 959 girls. Altho
 - [The EF measurement model showed configural and metric but not full scalar invariance across gender](ef-scale-configural-metric-invariance-only.md) — related
 - [Measurement invariance of the cognitive load, adaptability, and innovation model holds across teacher subgroups](cl-measurement-invariance-teacher-subgroups.md) — related
 - [The AGS shows scalar measurement invariance across grades 3–6 among Chinese primary school students](ags-scalar-invariance-grades.md) — related
+- [Measurement instruments showed measurement invariance across gender, permitting multigroup SEM comparison](measurement-invariance-gender-stem-sem.md) — related

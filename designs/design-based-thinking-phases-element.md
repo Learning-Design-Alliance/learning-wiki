@@ -54,7 +54,7 @@ The article interprets design-based thinking as an "iterative, problem-solving p
 
 - [Creative Computational Problem Solving (CCPS) model: five interactive phases structuring computational thinking development through creative problem solving with programming and robotics](ccps-model-five-phases.md)
 - [Co-design as a collaborative process of joint inquiry and imagination for developing competency frameworks](codesign-joint-inquiry-imagination-framework-development.md)
-- [WoT4EDP: a five-element Ways of Thinking framework for engineering design-based physics](wot4edp-framework.md)
+- [WoT4EDP: a five-element Ways of Thinking framework for engineering design-based physics](../research-methods/wot4edp-framework.md)
 
 ## Examples
 -

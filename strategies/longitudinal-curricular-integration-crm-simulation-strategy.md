@@ -55,6 +55,7 @@ Participants recommended embedding simulation-based CRM training into standard c
 - [Integrate simulation-based learning into interprofessional curricula to cultivate collaboration early in training](integrate-sbl-into-interprofessional-curricula.md)
 - [Embed short, high-frequency RCDP-based interprofessional simulation sessions early in undergraduate health curricula](embed-rcdp-ipse-sessions-undergraduate.md)
 - [Schedule regular, frequent simulator practice sessions supported by mandatory structured curricula](regular-scheduled-simulator-practice-strategy.md)
+- [Embed frequent simulation and structured feedback into paramedicine curricula regardless of delivery model](embed-frequent-simulation-feedback-curricula.md)
 
 ## Examples
 -

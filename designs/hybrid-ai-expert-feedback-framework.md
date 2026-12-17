@@ -56,7 +56,8 @@ The article proposes a hybrid educational model in which AI-generated feedback i
 - [Formative Assessment](../principles/formative-assessment.md)
 
 ## Related Designs
-- 
+
+- [AI-human collaborative closed-loop teaching model combining virtual-case practice, formative feedback, process data and mentor debriefing](ai-human-collaborative-closed-loop-teaching-model.md)
 
 ## Examples
 -

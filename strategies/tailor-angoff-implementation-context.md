@@ -53,6 +53,8 @@ The review recommends that dental educators tailor standard-setting implementati
 - [Adapt and tailor the triage simulation across program stages, modalities, and cohort needs](adapt-tailor-triage-simulation-blueprint.md)
 - [Use EPAs to standardize student performance expectations and assessment across dental schools](epas-standardize-dental-assessment-strategy.md)
 - [Use the Angoff method to set passing standards for multiple levels of proficiency, not only minimal competence](angoff-method-multi-level-standards-strategy.md)
+- [Use Cohen standard setting as a lower-burden alternative or monitoring benchmark for MCQ assessments when panel-based standard setting is not feasible, with local validation before full replacement](cohen-as-lower-burden-alternative-with-local-validation.md)
+- [Run the AI agent in parallel with traditional standard-setting panels for local validation before incorporating it into summative decision-making](parallel-ai-agent-validation-before-summative-use.md)
 
 ## Examples
 -

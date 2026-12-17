@@ -46,7 +46,7 @@ Evaluation on log data from four large-scale online programming courses (approxi
 
 
 ## Related Claims
-- [Decision trees achieve competitive accuracy with black-box models (LR, RF, SVM), which performed slightly better but lack interpretability](dt-competitive-with-black-box-classifiers.md) — related
+- [Decision trees achieve accuracy competitive with LR, RF and SVM, which performed slightly better but are less interpretable (RF and SVM black-box, LR partially explainable)](dt-competitive-with-black-box-classifiers.md) — related
 - [Random forest algorithms yielded the best classification performance in K–8 MMLA studies comparing multiple machine learning models](mmla-k8-random-forest-best-performance.md) — related
 - [CFS and GR feature selection shrink decision trees to 3.2-4.7 leaf nodes without degrading predictive performance](feature-selection-reduces-tree-size-maintains-accuracy.md) — related
 - [Completion of prior problem slides is the most critical predictor of completing a module's final exercise, consistent with the doer effect](problem-slide-completion-top-predictor-doer-effect.md) — a narrower finding that bears on this claim
@@ -55,4 +55,4 @@ Evaluation on log data from four large-scale online programming courses (approxi
 - [A random forest classified flagged versus non-flagged word problems with the best accuracy of five tested models (AUC = 0.75)](random-forest-best-auc-flagged-problems.md) — related
 - [In decision-tree and random-forest models, academic word list count, word count, and Flesch-Kincaid grade level were among the most important features for predicting cognitive engagement in discussion posts; an SVM ranked different features first](awl-count-word-count-feature-importance-engagement.md) — related
 - [A Decision Tree classifier distinguishes high- from low-quality Wikipedia-based explanations with an F1 score of 80.32% on the validation set](decision-tree-explanation-quality-f1-80.md) — related
-- [Interactivity is the strongest predictor of module success in network-science outreach sessions for teenagers](interactivity-predicts-outreach-module-success.md) — related
+- [In the authors' reflective account of their network-science outreach sessions for teenagers, the most successful modules were the most interactive ones](interactivity-predicts-outreach-module-success.md) — related

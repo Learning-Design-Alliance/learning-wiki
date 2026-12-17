@@ -59,3 +59,4 @@ Thematic analysis of anonymous open-ended responses from VRS participants, coded
 - [Thematic coding of open-ended feedback showed positive learning outcomes reported by 58.54%, 63.64%, and 100.00% of respondents across the three academic years](qlab-qualitative-thematic-positive-outcomes.md) — related
 - [Third-year physics majors and their teachers gave largely positive survey feedback on the EJS U-tube simulation](ejs-u-tube-simulation-positive-survey-feedback.md) — related
 - [Nurses valued the simulation most for its relevance to practice, instructional strategies, and fostering problem solving](web-simulation-valued-themes.md) — related
+- [Most AI-student conversation comments were lexically positive, suggesting generally positive engagement with the simulator](sentiment-majority-positive-ai-conversations.md) — related

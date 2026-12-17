@@ -58,3 +58,4 @@ Cross-tabulation of difficulty and discrimination indices against established th
 - [The study’s histology MCQ test was of optimal quality, with an average difficulty index of 56% and an average discriminative index of 0.68](histology-mcq-test-quality-indices.md) — related
 - [Combining difficulty and discrimination thresholds, 33 of the 50 SJT items were identified as valid](sjt-33-items-identified-valid.md) — related
 - [Educometric item analysis identified and eliminated one inadequate question, and the revised test showed satisfactory difficulty and discrimination indices](educometric-item-analysis-revised-bls-test.md) — related
+- [Item analysis classified 18 of the initial 23 items (78%) as having acceptable difficulty and good discrimination](hnus-biopsy-mcq-item-difficulty-discrimination-classification.md) — related

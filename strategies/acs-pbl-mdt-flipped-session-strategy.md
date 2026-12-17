@@ -62,6 +62,7 @@ An implementable session recipe drawn from the article's experimental group proc
 - [Organize PPOL teams of 3–4 students per solution method with staged data collection](ppol-team-organization-data-collection-strategy.md)
 - [Run the MF + CBL course as a two-period sequence: teacher-led CBL discussion first, student micro-film presentations with expert comments second](two-period-cbl-then-micro-film-presentation.md)
 - [PBL-CBL session structure: pre-class preparation, in-class group case analysis, post-class independent learning](pbl-cbl-icd-encoding-classroom-process.md)
+- [Use an AI-generated Group Clinical Deficiency Report to drive deficiency-focused MDT discussions](ai-deficiency-report-driven-mdt-strategy.md)
 
 ## Examples
 -

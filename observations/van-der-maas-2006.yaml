@@ -1,0 +1,158 @@
+# van der Maas, Dolan, Grasman, Wicherts, Huizenga & Raijmakers (2006): the mutualism model
+# of general intelligence, in which cognitive processes grow logistically and boost one
+# another's growth (dx_i/dt = a_i x_i (1 - x_i/K_i) + a_i sum_j M_ij x_j x_i / K_i).
+#
+# Recorded: the three simulated scenarios' results as the paper states them (no positive
+# manifold without M or correlated K; correlated K gives correlations near .5; uncorrelated
+# K with all M_ij = .05 also gives correlations near .5 and a dominant single factor), the
+# paper's statement that the mutualism model and a one-factor model can be statistically
+# equivalent, and the simulated rise in stability across development (Figure 2c). Family
+# `simulation`: these are properties of the model on simulated data, not observations of
+# learners. The scenarios' correlations are recorded as the text words them ("close to
+# .5"), not as numbers.
+#
+# Read from the publisher's full text, Psychological Review 113(4), 842-861.
+
+schema_version: 2
+study:
+  key: van-der-maas-2006
+  citation: 'van der Maas, H. L. J., Dolan, C. V., Grasman, R. P. P. P., Wicherts, J. M., Huizenga, H. M., &
+    Raijmakers, M. E. J. (2006). A dynamical model of general intelligence: The positive manifold of intelligence
+    by mutualism. Psychological Review, 113(4), 842–861.'
+  doi: 10.1037/0033-295X.113.4.842
+  design:
+    family: simulation
+    design_detail: >-
+      Theoretical model (coupled logistic growth of W cognitive processes with a mutualism matrix M) studied by
+      simulation and analytically (Appendix). Three scenarios, each run for N = 1,000 simulated subjects with
+      W = 16 processes, data taken at the steady state, no measurement error added: (1) all M_ij = 0 and
+      uncorrelated parameters; (2) K drawn with correlation .5 and M = 0 (the g account); (3) uncorrelated K and
+      all M_ij = .05 (mutualism). x0, a and K drawn from normal distributions with means (SDs) .05 (.01), 6 (.5)
+      and 3 (.5) as Figure 2 gives them; the authors call the values "quite arbitrary". Further simulations
+      address development, integration/differentiation, heritability and the Jensen and Flynn effects.
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-16'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+evidence_base:
+  unit: other
+  size:
+    value: 1000
+    unit: other
+    note: simulated subjects (runs) per scenario
+  additional_sizes:
+  - value: 16
+    unit: other
+    note: simulated cognitive processes (observed variables) per subject
+  population:
+    description: Simulated subjects of the mutualism model; no learners were measured
+    age: unreported
+  context:
+    setting: Numerical simulation of the model to its steady state, followed by factor analysis of the simulated
+      scores
+  arms: []
+comparisons:
+- id: scenarios
+  kind: none
+  description: Results of each simulated scenario as the paper reports them; the scenarios are model settings,
+    not instructional configurations.
+observations:
+- id: no-manifold-without-coupling
+  comparison_ref: scenarios
+  outcome: &outcome
+    construct: Positive manifold among simulated cognitive test scores
+    source_language: positive manifold
+    measure: Correlations among the 16 simulated variables, eigenvalues and factor-model fit at the steady state
+    scale: narrative
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time: &steady
+    label: at the model's steady state
+  result:
+    measure_type: qualitative
+    finding: With all M_ij = 0 and uncorrelated parameters (Scenario 1), the correlations between the simulated
+      variables are close to zero and a zero-factor model fits.
+    collection_method: simulation (N = 1,000, W = 16), Figure 3
+  moderators: &mods
+    reported: []
+    candidate: []
+  observability: &obs
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The histogram shows that the correlations between the observed variables x are indeed close to
+    zero.
+  source_location: Scenario 1 section; Figure 3
+- id: correlated-resources-give-manifold
+  comparison_ref: scenarios
+  outcome: *outcome
+  time: *steady
+  result:
+    measure_type: qualitative
+    finding: With resources K correlated .5 and M = 0 (Scenario 2, the g account), the correlations are all
+      positive (about .5) and a one-factor model fits well.
+    collection_method: simulation (N = 1,000, W = 16), Figure 4
+  moderators: *mods
+  observability: *obs
+  source_quote: The correlations between the observed variables (x) are all positive (≈.5) and the eigenvalues
+    suggest a dominant factor
+  source_location: Scenario 2 section; Figure 4
+- id: mutualism-gives-manifold
+  comparison_ref: scenarios
+  outcome: *outcome
+  time: *steady
+  result:
+    measure_type: qualitative
+    finding: With uncorrelated K and all M_ij = .05 (Scenario 3), the correlations are again close to .5, a single
+      common-factor model fits, and all variables load highly on it; the result held with M_ij drawn around a
+      positive mean (.05, SD .03), with sparse M, or with subject-specific M.
+    collection_method: simulation (N = 1,000, W = 16), Figure 5
+  moderators: *mods
+  observability: *obs
+  source_quote: This shows that mutualism may give rise to the positive manifold and a single dominant common
+    factor in factor analysis of the data generated with this model.
+  source_location: Scenario 3 section; Figure 5
+- id: mutualism-and-one-factor-equivalent
+  comparison_ref: scenarios
+  outcome: *outcome
+  time: *steady
+  result:
+    measure_type: qualitative
+    finding: In particular cases the mutualism model and a standard factor model imply the same covariance matrix
+      with equal numbers of parameters; Scenario 3 and the one-factor model with equal loadings are equivalent,
+      while other mutualism variants (for instance beneficial relations arranged in a circle) are not equivalent
+      to any factor model.
+    collection_method: inspection of the covariance formula (Appendix) and the simulations
+  moderators: *mods
+  observability: *obs
+  source_quote: the mutualism model and the standard factor models are statistically equivalent (i.e., implying
+    the same covariance matrixes with equal numbers of parameters) in some particular cases.
+  source_location: Footnote 10 (Scenario 3 section)
+- id: stability-rises-with-development
+  comparison_ref: scenarios
+  outcome:
+    construct: Stability of simulated general ability across development
+    source_language: stability of intelligence scores
+    measure: Correlation of the average of the 16 processes at each time with its asymptotic value
+    scale: narrative
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: across simulated development, from the start to the asymptote
+  result:
+    measure_type: qualitative
+    finding: The correlation between average scores early in simulated development and asymptotic scores is
+      initially very low and increases steadily during development.
+    collection_method: simulation with 16 processes, all M_ij = .05 (Figure 2)
+  moderators: *mods
+  observability: *obs
+  source_quote: The model predicts that the stability of intelligence scores is initially very low but increases
+    steadily during development.
+  source_location: Figure 2 caption

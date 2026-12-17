@@ -45,8 +45,8 @@ A network of five student-created and managed Facebook groups (three cohort-base
 - [Social network site participation enables design learning that breaks the confines of space and time, including pre-enrollment learning and asynchronous ethical discussion](../claims/sns-learning-unbounded-space-time.md) [+W]
 - [Student-created Facebook groups support self-directed design learning and sharing of expertise outside the formal curriculum](../claims/sns-groups-support-informal-design-learning.md) [+W]
 - [Student-generated Facebook groups constitute a hidden curriculum that supports learning outside the formal design studio](../claims/student-generated-hidden-curriculum-sns.md) [+W]
-- [Four types of designerly talk manifest in student-managed social network spaces: tool selection, professional identity, skill-sharing coordination, and ethical design discussion](../claims/four-types-designerly-talk-sns.md) [+W]
-- [Students transition between student and proto-professional roles in informal SNS discourse, bridging learning and design practice](../claims/student-proto-professional-role-transition.md) [+W]
+- [Four exemplar threads show designerly talk in student-managed social network spaces: tool selection, advice on a professional portfolio domain name, skill-sharing coordination, and ethical design discussion](../claims/four-types-designerly-talk-sns.md) [+W]
+- [Students' informal SNS discourse resembled professional design talk, bridging learning and design practice](../claims/student-proto-professional-role-transition.md) [+W]
 - [Longer Facebook threads with more interlocutors show distinct structural characteristics compared to the broader corpus](../claims/thread-structure-designerly-talk-corpus.md) [+W]
 
 ## Related Elements

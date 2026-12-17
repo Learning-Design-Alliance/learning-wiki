@@ -49,5 +49,5 @@ Inter-rater reliabilities computed on the full set of 68 videotaped sessions, ea
 - [Therapist competence on the CTCS-SP significantly predicts patient outcome on the CGI-I in cognitive therapy for social anxiety disorder, explaining 48% of outcome variance](competence-predicts-cgi-outcome-ct-social-anxiety.md) — related
 - [The DOVCS checklist showed high internal consistency and moderate inter-rater reliability for assessing virtual consultation skills](dovcs-checklist-reliability.md) — related
 - [Inter-assessor agreement on OSCE scores is substantial, with a pooled intraclass correlation coefficient of 0.77](pt-osce-icc-assessors-substantial.md) — related
-- [The purpose-developed portrayal instrument showed good inter-rater reliability, with ICCs of 0.62–0.82 across assessor pairs](portrayal-instrument-good-inter-rater-reliability.md) — related
+- [The purpose-developed portrayal instrument showed good inter-rater reliability, with ICCs of 0.62–0.82 for one assessor pair](portrayal-instrument-good-inter-rater-reliability.md) — related
 - [Simulation-based assessment scoring shows strong inter-rater reliability (ICC 0.77–0.84) and internal consistency (Cronbach's alpha 0.83) across raters and scenarios](hfscoring-reliability-icc-alpha.md) — related

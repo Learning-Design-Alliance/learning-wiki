@@ -184,3 +184,18 @@ observations:
 
 not_yet_extracted:
   - "77% of study-phase responses were commission errors. Items answered with an incorrect response at study were later recalled better (M = .71, SD = .15) than items left blank (M = .63, SD = .25), t(36) = 2.62, p < .05, prep = .94, d = 0.42; the authors ask for caution given the null results of Experiments 3 to 5."
+
+# Values CALCULATED from this record's reported results (maintainer, 2026-12-16). None is printed by
+# the source; each is recomputed from its inputs by check_observations.py. See observations/SCHEMA.md,
+# "Derived values".
+derived:
+  - id: ratio-mean-test-final-recall-vs-mean-read-only-final-recall
+    metric: ratio
+    value: 1.15
+    source: computed
+    method: ratio
+    inputs:
+      - {observation: mean-test-final-recall, field: estimate}
+      - {observation: mean-read-only-final-recall, field: estimate}
+    computed_by: claude/unspecified
+    note: "Calculated from the data reported in Kornell et al. (2009) (Experiment 6, Results and Discussion (p. 995)); not reported by the source."

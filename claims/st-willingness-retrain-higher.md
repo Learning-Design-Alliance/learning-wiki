@@ -68,3 +68,4 @@ Overall satisfaction rates after clinical training did not differ significantly 
 - [Most learner-facing studies of technology-enhanced simulation in laparoscopic training report favorable learner responses, mainly confidence, satisfaction, perceived safety and self-efficacy](simulation-laparoscopic-favorable-perceptions.md) — a broader claim this one bears on
 - [Student feedback showed high satisfaction with both simulators, with only one statistically significant questionnaire difference between groups](student-satisfaction-both-simulators-high.md) — related
 - [Blended and pure e-learning groups do not differ on perceived knowledge improvement, confidence, relevance, or willingness to repeat the training](no-group-differences-other-satisfaction-items.md) — reports the opposite
+- [Residents reported high satisfaction with the simulation-based ventilation training course](high-resident-satisfaction-ventilation-simulation-course.md) — related

@@ -45,7 +45,7 @@ In the same SEM analysis of 355 college students, the path from basic psychologi
 
 
 ## Related Claims
-- [Basic psychological needs directly predict successful academic identity](bpn-direct-effect-academic-identity.md) — related
+- [Basic psychological needs have a significant direct association with successful academic identity in a cross-sectional survey](bpn-direct-effect-academic-identity.md) — related
 - [Basic psychological needs positively predict college students' mindfulness](bpn-predict-mindfulness-chinese-college.md) — related
 - [Competence is the strongest independent psychological predictor of AI literacy performance, followed by autonomy; relatedness has no significant independent effect](competence-strongest-predictor-relatedness-null.md) — related
 - [Academic self-efficacy does not significantly mediate or directly predict successful academic identity in this model](self-efficacy-no-mediation-academic-identity.md) — related

@@ -48,3 +48,4 @@ Content analysis of free-text answers to the question asking students to explain
 - [Students who used EVS only for summative assessment reported lower learning benefits and higher challenges than students who used it formatively or in combination](evs-summative-use-negative-impact.md) — a narrower finding that bears on this claim
 - [Subject area is significantly associated with EVS usage patterns including number of modules, students' experience, and level of summative use](evs-subject-area-usage-association.md) — related
 - [EVS usability scores above 'good' benchmark but students become more critical of usability when encountering staff competency or testing problems](evs-usability-context-dependent.md) — related
+- [Tutors' own clinical uncertainty was the most frequent self-reported challenge in their role](own-clinical-uncertainty-top-tutor-challenge.md) — related

@@ -51,3 +51,4 @@ Classical test theory item analysis of posttest responses from the treatment gro
 - [Multiple-choice state tests are prone to ceiling and floor effects and do not measure higher-order skills well](multiple-choice-state-tests-limits-high-low-performers.md) — a broader claim this one bears on
 - [Transfer effects are context-dependent: task-based and self-narrative indicators show ceiling effects or limited group differences, while behavioral-interaction measures discriminate more strongly](transfer-context-dependence-measurement.md) — related
 - [The module improved high-prior-knowledge learners' efficiency (SCORE/TIME) in answering questions correctly from pre-test to post-test](score-time-efficiency-improved-pre-to-post.md) — related
+- [Dynamic scanning criteria were hardest and among the most discriminating, while basic criteria showed ceiling effects (exploratory grouping)](dynamic-criteria-hardest-most-discriminating.md) — related

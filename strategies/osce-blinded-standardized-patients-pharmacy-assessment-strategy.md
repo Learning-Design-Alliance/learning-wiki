@@ -46,7 +46,7 @@ The article describes using an objective structured clinical examination (OSCE) 
 - [The ward-based course's largest effect is on practical OSCE tasks involving patient interaction, rather than theoretical paper-case tasks](../claims/ward-based-course-largest-effect-practical-osce-tasks.md) [+W]
 - [OSCE validity correlations with other measures range from very weak to strong, suggesting OSCEs resemble narrow course examinations more than broad clinical practice](../claims/pt-osce-validity-correlations-mixed.md) [~W]
 - [Oral exam scores correlate only modestly with written exams and OSCEs (r = 0.10–0.74), suggesting oral exams assess distinct skills](../claims/oral-exam-distinct-validity-correlations.md) [~W]
-- [Simulator assessment scores correlate strongly and positively with real-patient assessment scores, supporting simulators as competency assessment alternatives](../claims/simulator-assessment-scores-correlate-with-real-patient-performance.md) [+W]
+- [Obstetric ultrasound residents' simulator assessment scores correlated strongly and positively with their scores on assessments with pregnant volunteers](../claims/simulator-assessment-scores-correlate-with-real-patient-performance.md) [+W]
 
 ## Related Patterns
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove

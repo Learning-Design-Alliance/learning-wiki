@@ -9,6 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2017
+source_checked: 2026-12-17
 sources:
   - id: gregor-feldbauer-und-marcel-steffen-2017
     resource: "https://doi.org/10.48550/arXiv.1708.08838"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students reported that the computer exercises and the research proposal in particular increased their interest in lecture-related topics and research questions (H2.2 confirmed). [→ Gregor Feldbauer und Marcel Steffen 2017](#gregor-feldbauer-und-marcel-steffen-2017)
@@ -65,5 +66,5 @@ Same end-of-semester questionnaire (F2, N = 7): students stated that the interac
 
 ## Related Claims
 - [None of the interactive elements helped a majority of students assess the limitations of the applied methods — the only queried learning objective not supported](interactive-elements-fail-method-limitations-objective.md) — related
-- [Interactive elements (worksheets and computer exercises) helped students better understand the lecture's content, with the worksheet-supported exam question answered about two-thirds correctly versus usually well under half on similar questions](interactive-elements-improve-content-understanding-atomistic-modeling.md) — related
+- [Interactive elements (worksheets and computer exercises) helped students better understand the lecture's content, with students scoring about two-thirds of the points on the worksheet-supported exam question versus usually well under half on similar questions](interactive-elements-improve-content-understanding-atomistic-modeling.md) — related
 - [A majority of students voluntarily took part in the research-proposal element, and the computer exercises and proposals gave students insights into research processes](research-proposal-participation-and-insights.md) — related

@@ -51,3 +51,4 @@ Within-surgeon comparison of 90-day postoperative morbidity before versus after 
 - [Trainee operations show longer hospital stay and higher perioperative blood loss than experienced surgeons, while experienced-surgeon patients report more days of painkillers at home](tvt-resource-outcome-differences.md) — related
 - [A prospective comparison of Hugo RAS versus da Vinci Xi for robotic inguinal hernia repair showed no measurable learning curve in operative time for a da Vinci-experienced surgeon, with significant postoperative quality-of-life improvements](hugo-r-tapp-no-learning-curve-experienced-surgeon.md) — related
 - Postoperative complications and hospital stay do not differ between ESSQS-qualified and non-qualified surgeon groups — related
+- [Meta-analysis found significantly lower major postoperative morbidity after resident-performed loop ileostomy reversal (OR = 0.66)](meta-analysis-resident-ileostomy-lower-major-morbidity.md) — related

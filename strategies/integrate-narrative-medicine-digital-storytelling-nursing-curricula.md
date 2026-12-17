@@ -53,6 +53,7 @@ The authors recommend that nursing education simultaneously develop digital lite
 - [Integrate digital-competency development into nursing curricula through pedagogically guided real-world technology activities](integrate-digital-competencies-nursing-curricula.md)
 - [Improve nurses' narrative medicine competence through systematic training in listening, reading, questioning, writing and reflection, plus workload and scheduling changes](systematic-narrative-nursing-training-strategy.md)
 - [Incorporate focus groups into formal education programs to foster learning about outpatients' narratives](focus-groups-in-formal-education-for-narrative-learning.md)
+- [Integrate narrative medicine training into nurses' standardized and continuing education, with stratified curricula based on clinical experience and training needs](stratified-nm-training-nursing-management-strategy.md)
 
 ## Examples
 -

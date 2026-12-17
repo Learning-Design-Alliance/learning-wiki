@@ -50,3 +50,4 @@ Thematic analysis of three semi-structured focus groups (18 faculty, ~90-minute 
 - [Barriers to soft skills integration: time constraints, systemic obstacles, learner emotional strain, and adapting to new modalities](soft-skills-curricular-barriers-medical-education.md) — related
 - [The intern role is demanding and varied, with long hours and high workload causing some interns to become overwhelmed](intern-role-demanding-overwhelm-wellbeing.md) — related
 - [Well-designed courseware enhances efficiency, supports independent student navigation, and lets faculty focus on teaching rather than technical challenges](courseware-efficiency-usability-gateway-math.md) — related
+- [Perceived administrative workload is not significantly associated with competency integration despite being widely reported as a barrier](administrative-workload-no-association.md) — related

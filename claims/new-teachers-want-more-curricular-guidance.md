@@ -48,3 +48,4 @@ Interview study of 50 first- and second-year Massachusetts teachers. The authors
 - [Most new teachers in Massachusetts received little or no operational curriculum, and at least one-fifth received none at all](new-teachers-little-operational-curriculum.md) — related
 - [Teachers tend to exert more control online while students are underprepared for autonomy, per cited literature](teacher-control-versus-student-autonomy-online.md) — reports the opposite
 - [Most interviewees wished their departments provided more structure and guidance during the research group search, particularly for connecting with faculty and peers](wishing-for-more-structure-group-search.md) — related
+- [Nearly three quarters of tutors did not feel adequately prepared by physician supervision and wished for more of it at the start of their role](inadequate-physician-supervision-perceived-by-tutors.md) — related

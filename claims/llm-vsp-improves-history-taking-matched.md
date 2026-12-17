@@ -59,3 +59,4 @@ Propensity-matched comparison (40 pairs) of end-of-term OSCE scores with real st
 - [Average practical session grades were significantly lower in the VSP-based course than in the paper-based course](vsp-session-grades-lower.md) — related
 - [Previous voluntary history-taking group participation is associated with better self-rated conversational structure](history-taking-groups-better-self-rated-structure.md) — related
 - [Twenty-two of 23 reviewed studies reported an improvement in medical students' history-taking skills after educational interventions](22-of-23-studies-improved-history-taking.md) — a broader claim this one bears on
+- [The AMTES score associates more strongly with the OSCE history-content subscore than with the communication block](amtes-content-vs-communication-association.md) — related

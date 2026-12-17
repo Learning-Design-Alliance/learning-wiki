@@ -49,3 +49,4 @@ Fisher exact tests on surface punctures in the same RCT. IVR group had 22/39 (56
 - [Adding IVR training to e-learning significantly increases the overall proportion of successful US-guided PVC placements on a phantom compared to e-learning alone](ivr-training-increases-successful-us-guided-pvc-placement.md) — related
 - [IVR training does not significantly reduce procedure time (prescan or tip tracking) compared to e-learning alone](ivr-training-no-procedure-time-difference.md) — related
 - [Mental imagery reduces procedural complications and the number of skin punctures in simulated PVC insertion](mental-imagery-complications-punctures-pvc.md) — related
+- [Simulator practice for ventriculostomy improved clinical first-pass cannulation success but was also associated with increased third-ventricle catheter placement](yudkowsky-ventriculostomy-transfer-mixed.md) — related

@@ -64,3 +64,4 @@ TDF-guided directed coding across the 17 included articles coded barriers and fa
 - Clinician barriers to insomnia recognition in family practice fall mainly on the Knowledge, Skills, and Environmental Context and Resources domains — related
 - [Teacher role in team collaboration is the highest-impact factor for social skill development through IBL (88% relevance), with teacher preparedness and limited technology access as barriers](teacher-role-team-collaboration-highest-relevance.md) — related
 - [Time constraints are among the most frequently cited barriers to CPD implementation](cpd-time-constraints-barrier.md) — related
+- [Students most often cited teamwork and motivation as facilitators of the model-making task, while coordination, resources, and knowledge gaps were the leading challenges](cpssm-teamwork-dominant-facilitator.md) — related

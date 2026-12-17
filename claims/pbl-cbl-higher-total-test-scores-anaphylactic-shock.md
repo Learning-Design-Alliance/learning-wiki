@@ -64,3 +64,4 @@ Randomized two-group trial of 100 nursing undergraduates (n=50 per group) compar
 - [Interns taught with 3D printing + PBL achieved significantly higher post-class theoretical examination scores than interns taught with traditional methods](3d-printing-pbl-higher-post-class-theoretical-scores.md) — related
 - [BOPPPS teaching model improves theoretical scores in Fundamentals of Nursing compared with traditional teaching](boppps-improves-theoretical-scores-fundamentals-nursing.md) — related
 - [Course satisfaction was significantly higher in the DDBOO group than in the LBL group](ddboo-higher-course-satisfaction.md) — related
+- [Undergraduate occupational therapy interns taught with a multi-component BOPPPS-CBL programme scored significantly higher on post-test theoretical knowledge than interns receiving traditional lecture-based learning](boppps-cbl-higher-post-test-theoretical-knowledge-ot-interns.md) — related

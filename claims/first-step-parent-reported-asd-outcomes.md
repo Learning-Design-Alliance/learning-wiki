@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Parents of children at risk for ASD reported significantly greater reductions in autism symptoms and gains in empathy after First Step, with medium-to-large but non-significant effects on communication and cooperation
-description: Parents of children at risk for ASD reported significantly greater reductions in autism symptoms and gains in empathy after First Step, with medium-to-large but non-significant effects on communication and cooperation
+title: Parents of children at risk for ASD reported significantly greater reductions in autism symptoms and gains in empathy after First Step, with medium but non-significant effects on communication and cooperation
+description: Parents of children at risk for ASD reported significantly greater reductions in autism symptoms and gains in empathy after First Step, with medium but non-significant effects on communication and cooperation
 id: first-step-parent-reported-asd-outcomes
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-17
 sources:
   - id: frey-2015
     resource: "https://doi.org/10.1177/215416471505000404"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# Parents of children at risk for ASD reported significantly greater reductions in autism symptoms and gains in empathy after First Step, with medium-to-large but non-significant effects on communication and cooperation
+# Parents of children at risk for ASD reported significantly greater reductions in autism symptoms and gains in empathy after First Step, with medium but non-significant effects on communication and cooperation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Parent-reported SSiS Autism subscale reductions (g = -0.77) and Empathy gains (g = 0.57) were significant versus control. [→ Frey 2015](#frey-2015)

@@ -45,6 +45,7 @@ The article proposes concrete mechanisms for bringing quantum information scient
 ## Related Strategies
 
 - [Six program-building actions: gathering subject-matter experts, institutional commitment, industry relationships, laboratory resources, assessment mechanisms, and faculty cluster hires](six-actions-building-qise-programs.md)
+- [Centralize low-volume, high-complexity procedures and build expertise networks to sustain shared retraining infrastructure](centralization-expertise-networks-skill-maintenance.md)
 
 ## Examples
 -

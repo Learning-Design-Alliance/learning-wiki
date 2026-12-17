@@ -68,7 +68,7 @@ Subscale mixed ANOVA in Study 1 (Bonferroni α = .007) found four MSCS dimension
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Emotion regulation, utilization of social resources and objective social support showed no significant improvement under any pedagogy, and Lego did not differ significantly from other approaches, in middle school children](sce-interventions-null-domains-and-limits.md) — related
+- [Emotion regulation did not improve significantly under any pedagogy, utilization of social resources and objective social support did not improve in middle school children (Study 2) though both rose in elementary children (Study 1), and Lego did not differ significantly from other approaches in middle school children](sce-interventions-null-domains-and-limits.md) — related
 - [Both VR and Lego social competence education increased rural elementary children's perceived social support across all three YSSQ domains (Study 1)](vr-and-lego-sce-increase-elementary-social-support.md) — related
 - [In middle school children, VR-assisted SCE produced significantly greater gains than traditional classroom learning in general social competence and nonverbal sending skills (Study 2)](vr-beats-traditional-classroom-social-competence-middle-school.md) — related
 - [The mixed VR intervention and the information-session-only intervention both produced positive effects on phonetographic surface, vocal effort, and self-efficacy](both-interventions-improve-phonetographic-surface-vocal-effort-self-efficacy.md) — related

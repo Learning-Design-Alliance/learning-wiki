@@ -51,3 +51,4 @@ Definitional statement from the Background of this commentary: SBME is described
 - [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) — related
 - [Role play in CST is reported to increase empathy and provide safe practice, but students note artificiality and poor acting authenticity](role-play-benefits-and-artificiality-cst.md) — related
 - [VR-trained radiographers report higher confidence, faster adaptation, valued immediate feedback and advanced scenarios, and needed less initial supervision](qualitative-themes-vr-preparedness-benefits.md) — related
+- [Qualitative findings identify a gap between theoretical instruction and clinical practice, with students seeking experiential and simulation-based learning](cl-theory-practice-gap-qualitative-pi.md) — a narrower finding that bears on this claim

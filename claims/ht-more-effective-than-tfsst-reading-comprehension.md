@@ -37,7 +37,7 @@ Rosyida, F., & Ghufron, M. A. (2018). Herringbone and Tri Focus Steve Snyder Tec
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experiment in one Indonesian junior high school: class IX-A (n=26) taught with HT, class IX-B (n=25) with TFSST, six meetings, then a 30-item multiple-choice post-test analysed by two-way ANOVA. The article reports "Fobs= 436.6268 is higher than Fα= 4.4071" for the teaching-technique factor.
+Quasi-experiment in one Indonesian junior high school: class IX-A (n=26) taught with HT, class IX-B (n=25) with TFSST, six meetings, then a 30-item multiple-choice post-test analysed by two-way ANOVA. The article reports Fobs = 436.6268 against a critical Fα(.05) = 4.0471 for the teaching-technique factor (Table 4 and the abstract; the discussion misprints the critical value as 4.4071).
 
 > "Based on the mean score, students who were taught by using HT obtained 77.5; whereas the students who were taught by using TFSST obtained 68, so it can conclude d that students who were taught by using HT is better than the students who were taught by using TFSST."
 

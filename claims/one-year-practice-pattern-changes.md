@@ -47,5 +47,5 @@ Self-reported 1-year follow-up of the 15 region G physicians only (Table 4). Oth
 ## Related Claims
 - [A one-day dementia training program was followed by significantly higher physician self-rated confidence in dementia care skills at 6 months, with the largest gains in caregiver education and community referrals](dementia-training-confidence-gains-six-months.md) — related
 - [After training, physician use of the Mini-Cog rose from 21% to 93% and AD-8 use from 7% to 57% among region G physicians queried at both time points](mini-cog-ad8-use-increased-post-training.md) — related
-- [Physician-initiated referrals to community dementia services rose from almost none before the project to approximately 160 over two years post-training](physician-community-referrals-increased.md) — related
+- [Physician-initiated referrals to community dementia services rose from almost none before the project to more than 160 over about two years post-training (approximately 60 in two regions and over 100 in a third)](physician-community-referrals-increased.md) — related
 - [Most trained physicians (74%) reported making a community resource referral at least monthly in the 6 months after training](monthly-referral-frequency-post-training.md) — related

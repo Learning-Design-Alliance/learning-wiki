@@ -54,6 +54,7 @@ The authors' forward-looking recommendations for closing the gap between residen
 - [Prioritise adequately powered multicentre comparative studies linked to objective metrics and clinical correlation, and develop standardised competency assessment frameworks](multicentre-objective-metrics-studies-robotic-training.md)
 - [Develop standardized simulation-based leadership curricula with longitudinal evaluation and multi-center randomized comparison of formats](standardized-leadership-simulation-research-agenda.md)
 - [Strengthen vascular simulation research with modern validity frameworks, longer skill-retention follow-up, cost-effectiveness analysis, and more nontechnical-skills and cadaver models](vascular-simulation-research-recommendations.md)
+- [Mandatory pre-service SECD modules, curricular integration, and certification-based competency assessment for special education teachers](mandatory-preservice-secd-module-certification-strategy.md)
 
 ## Examples
 -

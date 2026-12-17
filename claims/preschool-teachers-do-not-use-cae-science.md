@@ -46,4 +46,4 @@ A review-reported finding in the discussion, attributed to Vernadakis et al. (20
 
 ## Related Claims
 - [The article asserts that children learn faster and better with computers and that computers increase children's motivation and interest](computers-increase-children-motivation-learning.md) — related
-- [Exploration simulations increased with teaching age level and were concentrated in secondary science subjects](exploration-simulations-rise-with-age-and-science.md) — related
+- [Exploration simulations were more common among prospective middle and high school teachers than among preschool and elementary teachers, especially in science subjects](exploration-simulations-rise-with-age-and-science.md) — related

@@ -45,7 +45,7 @@ Post-project 30-item Likert questionnaire (Cronbach's alpha 0.902) completed by 
 
 
 ## Related Claims
-- [EFL higher education students who created and listened to mobile podcasts outperformed a control group on listening comprehension after a six-week treatment](podcast-listening-comprehension-gain-saudi-efl.md) — related
+- [EFL higher education students who created and listened to mobile podcasts outperformed a control group on a listening-comprehension and vocabulary proficiency test after a six-week treatment](podcast-listening-comprehension-gain-saudi-efl.md) — related
 - [Participants held predominantly positive perceptions of podcasts as learning tools](positive-learner-perceptions-podcasts.md) — related
 - [Using podcasts as a motivational teaching strategy significantly increased Iranian EFL learners' motivation for listening (ELCMS)](podcasts-increase-listening-motivation-efl.md) — related
 - [Student-produced mobile podcasts showed good uptake among Saudi EFL learners, with most listening to most episodes](podcast-uptake-student-produced-channel.md) — related

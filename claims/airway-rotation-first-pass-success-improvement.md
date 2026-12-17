@@ -66,3 +66,4 @@ The same observational rotation assessment reported improved laryngoscopic view 
 ## Related Claims
 - [An anesthesiology OR rotation during PGY 1 did not improve EM residents' subsequent intubation success or adverse event rates when adequate ED clinical volume was available](or-rotation-no-outcome-benefit-em-residents.md) — reports the opposite
 - [Cumulative endotracheal intubation experience is associated with increased first attempt success among emergency medicine trainees after adjustment for device, indication, and airway difficulty](cumulative-eti-experience-increases-first-attempt-success.md) — a broader claim this one bears on
+- [Standardized residency trainees' knowledge scores rose from 74.47 +/- 7.99 to 92.80 +/- 5.19 over a 2-week integrated hematology rotation, in one single-group pre-post study](srt-knowledge-gain-integrated-hematology-package.md) — related

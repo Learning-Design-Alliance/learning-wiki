@@ -52,3 +52,4 @@ Results section timing analysis across five independent runs per model. Table 1 
 - [Grading time varied systematically with Bloom's taxonomy category: procedural knowledge was fastest to grade and conceptual knowledge slowest](grading-time-varies-with-bloom-taxonomy-category.md) — related
 - [Human scoring and feedback for HDR takes about 11 minutes 30 seconds per learner, while GPT-based scoring and feedback is nearly instant](hdr-human-scoring-time-burden.md) — related
 - [Three of four frontier LLMs exceeded the indicative 74% pass threshold on a simulated FRCS (Urol) Part A examination, while Grok 4.1 failed](three-of-four-llms-pass-simulated-frcs-urol-part-a.md) — related
+- [Response times differ substantially across LLM-based systems on DUS questions, with Claude Sonnet 4 fastest (2.53 s) and Gemini-2.5 Pro slowest (23.08 s)](dus-llm-response-time-differences.md) — related

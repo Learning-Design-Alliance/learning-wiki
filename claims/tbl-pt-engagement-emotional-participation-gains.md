@@ -68,7 +68,7 @@ Total SCEQ comparison in the Results section; total engagement was significantly
 - [Student engagement (SCEQ) correlated positively with theoretical test scores in both cohorts](sceq-correlates-theoretical-scores-both-cohorts.md) — related
 - [TBL + peer teaching cohort outperformed the traditional cohort on complex OSCE procedures (pulpotomy, tooth preparation, incision and suturing, curettage, patient intake) but not on routine skills (rubber dam, periodontal probing)](tbl-pt-osce-complex-not-routine-skills.md) — related
 - [TBL + peer teaching cohort achieved significantly higher total OSCE clinical skills scores than the traditional cohort](tbl-pt-higher-total-osce-score-dental-residency.md) — related
-- [TBL produces significantly higher student engagement and peer/instructor interaction than lecture-based instruction](tbl-higher-engagement-peer-interaction-than-lecture.md) — related
+- [A TBL cohort rated engagement and peer/instructor interaction significantly higher than an earlier lecture-based cohort](tbl-higher-engagement-peer-interaction-than-lecture.md) — related
 - [TBL is associated with improved teamwork measures, including higher team emotional intelligence after clerkship and improved perceived value of team work](tbl-clinical-teamwork-emotional-intelligence-gains.md) — related
 - [TBL + peer teaching cohort reported higher overall satisfaction, specifically on teaching quality, mentoring, and student-centric methods](tbl-pt-higher-student-satisfaction.md) — related
 - [Word cloud analysis of anonymized feedback showed the TBL + PT cohort emphasized collaboration, participation, and innovation more than the traditional cohort](word-cloud-tbl-pt-collaboration-innovation.md) — related

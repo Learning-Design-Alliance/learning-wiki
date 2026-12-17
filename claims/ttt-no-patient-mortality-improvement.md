@@ -73,3 +73,4 @@ The review reports, citing a prior meta-analysis of nine studies, 'a lack of imp
 - [Evidence that NTS training improves clinical or process outcomes in EDs is limited but generally favourable in single-centre studies, including shorter resuscitation times and improved protocol adherence (low to very low certainty).](nts-training-clinical-outcomes-limited-evidence.md) — related
 - [Developing a cineVR-based trauma training curriculum using real patient-care scenarios at an academic medical center is feasible](cinevr-trauma-curriculum-feasible.md) — related
 - [Simulation-trained trauma teams obtain CT scans faster than traditional practice in grade I trauma patients](simulation-team-training-faster-ct-scan.md) — related
+- [Patient mortality after translational simulation initiatives improved in 9 of 17 studies reporting it, with no effect in 7](ts-anaesthesia-mortality-outcomes.md) — related

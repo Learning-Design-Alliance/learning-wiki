@@ -46,5 +46,5 @@ Pilot qualitative study with small groups of high-school students (15-18 years) 
 
 ## Related Claims
 - [Students reported that the simulations improved visualization of invisible or unobservable gravitational concepts](ejs-simulations-improve-visualization-invisible-concepts.md) — a narrower finding that bears on this claim
-- [In one qualitative interview study, science teachers report that AI tools let students experience risky or inaccessible phenomena and practise virtually before real lab work](ai-enables-authentic-contextualized-science-experiences.md) — related
+- [In one qualitative study of interviews and open-ended questionnaires, science teachers report that AI tools let students experience risky or inaccessible phenomena and practise virtually before real lab work](ai-enables-authentic-contextualized-science-experiences.md) — related
 - [WWSL enables students to study effects unobservable in traditional labs, including phenomena requiring simultaneous tests at different geographical points](wwsl-network-studies-unobservable-effects.md) — a narrower finding that bears on this claim

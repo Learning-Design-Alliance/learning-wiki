@@ -56,3 +56,4 @@ Deductive thematic analysis of students' open-ended survey responses collected v
 - [Free-text feedback on the US-PIVC course clusters around technical skills, improved confidence, clinical utility and future use, with praise for interactivity and repeated practice](us-pivc-course-feedback-themes.md) — related
 - [Students report learning a lot, finding the content interesting, and enjoying working like researchers](prise-qualitative-experience-themes.md) — related
 - [Learning engagement positively predicts enhancement of academic self-confidence in a blended flipped course](learning-engagement-positively-predicts-academic-self-confidence-blended.md) — related
+- [Deductive content analysis of students' free-description responses identified four themes: expertise and collaboration, learning strategies, clinical skills, and medical systems](four-themes-free-description-content-analysis.md) — related

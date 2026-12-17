@@ -40,7 +40,7 @@ The article developed a set of four graphical vector addition questions, each as
 ### Claims
 
 - [A question combining a head-to-head arrangement with a grid prompted two students to discuss vector components and consider changing methods](../claims/head-to-head-plus-grid-cue-prompts-components-reasoning.md) [+W]
-- [Interviewed students split across head-to-tail, components, bisector, and general direction methods, with head-to-tail and components users each applying their method to all ten questions](../claims/interview-students-distributed-across-four-vector-methods.md) [+W]
+- [Seven of eight interviewed students used head-to-tail, components, bisector or general-direction methods (the eighth used various methods), with head-to-tail and components users each applying their method to all ten questions](../claims/interview-students-distributed-across-four-vector-methods.md) [+W]
 - [The only student who changed methods switched from bisector to head-to-tail and attributed the switch to recall of the classroom-taught method](../claims/student-h-switched-methods-citing-classroom-method.md) [+W]
 - [In an algebra-based physics class, vector arrangement significantly shifts which methods students draw, with head-to-tail depiction more likely than bisector on aligned questions](../claims/arrangement-shifts-drawn-vector-addition-methods.md) [+W]
 - [Students using the components method persisted with it even when the question did not provide a grid](../claims/components-method-persists-without-grid.md) [+W]
@@ -61,4 +61,4 @@ The article developed a set of four graphical vector addition questions, each as
 -
 
 ## Key Sources
-- Jeffrey M. Hawkins, John R. Thompson, Michael C. Wittmann, Eleanor C. Sayre, Brian W. Frank. (2009). Students’ Responses To Different Representations Of A Vector Addition Question. 2009 Physics Education Research Conference Proceedings. https://doi.org/10.1063/1.3266745
+- Jeffrey M. Hawkins, John R. Thompson, Michael C. Wittmann, Eleanor C. Sayre, Brian W. Frank. (2010). Students’ Responses To Different Representations Of A Vector Addition Question. 2010 Physics Education Research Conference, AIP Conference Proceedings 1289, 165–168. [doi:10.1063/1.3515188](https://doi.org/10.1063/1.3515188)

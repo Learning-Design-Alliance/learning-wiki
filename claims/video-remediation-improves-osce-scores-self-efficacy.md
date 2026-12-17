@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Video-based remediation significantly improves total and subcomponent OSCE scores and self-efficacy of final-year medical students
-description: Video-based remediation significantly improves total and subcomponent OSCE scores and self-efficacy of final-year medical students
+title: Final-year medical students' total and subcomponent OSCE scores and self-efficacy rose significantly across a clerkship with video-based remediation, in an uncontrolled pre/post comparison
+description: Final-year medical students' total and subcomponent OSCE scores and self-efficacy rose significantly across a clerkship with video-based remediation, in an uncontrolled pre/post comparison
 id: video-remediation-improves-osce-scores-self-efficacy
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-17
 sources:
   - id: park-kye-yeung-2024
     resource: "https://doi.org/10.1080/10872981.2024.2392428"
@@ -20,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Video-based remediation significantly improves total and subcomponent OSCE scores and self-efficacy of final-year medical students
+# Final-year medical students' total and subcomponent OSCE scores and self-efficacy rose significantly across a clerkship with video-based remediation, in an uncontrolled pre/post comparison
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` After video-based remediation, the total and subcomponent OSCE scores (history taking, physical examination, patient education, clinical courtesy, and patient–physician interaction) of all students increased significantly. [→ Park Kye-Yeung 2024](#park-kye-yeung-2024)
+`q3 i?` After video-based remediation, the total and subcomponent OSCE scores (history taking, physical examination, patient education, clinical courtesy, and patient–physician interaction) of all students increased significantly; with no no-remediation group and a clerkship rotation between the two OSCEs, the authors note the rise could reflect maturation as well as remediation. [→ Park Kye-Yeung 2024](#park-kye-yeung-2024)
 `q3 i?` Students' self-efficacy in patient encounters increased significantly from 59.2 ± 17.2 to 71.2 ± 17.8 after remediation. [→ Park Kye-Yeung 2024](#park-kye-yeung-2024)
 
 ## Evidence
@@ -38,7 +39,7 @@ Park Kye-Yeung, Kang Ye Ji, Park Hoon-Ki, Hwang Hwan-Sik. (2024). Exploring effe
 
 `q3 · i?` · `causal · r2`
 
-Paired-sample t-test on twelve-station OSCE scores before and after video-based remediation among all participants (N = 107), showing "a significant improvement in the subcomponent OSCE scores"; the total OSCE score rose from 74.9 ± 4.9 to 79.5 ± 4.1. No effect size was printed for the paired comparisons.
+Paired-sample t-test on twelve-station OSCE scores before and after video-based remediation among all participants (N = 107), showing "a significant improvement in the subcomponent OSCE scores"; the total OSCE score rose from 74.9 ± 4.9 to 79.5 ± 4.1. No effect size was printed for the paired comparisons. There was no no-remediation control: the clinical clerkship rotation ran between the pre- and post-remediation OSCEs, and the authors note "the observed increase in OSCE scores could be influenced by both the natural maturation of students and the effect of remediation".
 
 > "After the remediation, the average OSCE score of the students increased from 74.9 ± 4.9 to 79.5 ± 4.1 (Table 3). There was a significant improvement in the subcomponent OSCE scores, including history taking, physical examination, patient education, clinical courtesy, and patient – physician interaction (p < 0.01)."
 

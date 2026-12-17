@@ -54,6 +54,8 @@ The article recommends combining traditional teaching with computer-assisted lea
 - [Combine VR training with hands-on haptic skills training in hybrid BLS lessons](hybrid-vr-haptic-bls-lesson-strategy.md)
 - [Combine a web-based theory seminar with a VR BLS training when hands-on training is not possible](web-seminar-plus-vr-bls-training-strategy.md)
 - [Adopt blended learning in Libyan public schools with comprehensive e-learning tools and teacher training in blended methods and technology use](libyan-public-school-blended-learning-adoption-strategy.md)
+- [Use OFC+CBL for cognitive reasoning development and reserve on-site SBL for psychomotor skill training in a blended approach](blended-ofc-cbl-cognitive-sbl-psychomotor-strategy.md)
+- [During disrupted clinical education, use digital simulations and online lectures for theory, combined with targeted self-learning and enhanced instructor feedback, to complement rather than replace hands-on clinical training](digital-learning-complement-hands-on-clinical-training.md)
 
 ## Examples
 -

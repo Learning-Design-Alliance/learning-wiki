@@ -52,7 +52,8 @@ An OSCE composed of 12 scenarios assessing physiotherapy competences (musculoske
 5. **Circuit of 12 stations** (cycles): no wiki element named. Repeats the briefing–scenario–break cycle across 12 scenarios covering musculoskeletal, respiratory, neuromuscular and obstetrics competences in randomly assigned order.
 
 ## Related Designs
-- 
+
+- [Finger-mounted photoplethysmography HRV measurement protocol (iFeelWell sensor, RMSSD) for simulation-based medical education research](ifeelwell-ppg-rmssd-hrv-protocol.md)
 
 ## Examples
 -

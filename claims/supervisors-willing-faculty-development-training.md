@@ -47,3 +47,4 @@ Census sampling of doctoral faculty supervisors across eight doctoral programs o
 ## Related Claims
 - [A micro-feedback skills workshop produced significant OSTE learning gains in doctoral supervisors' observed feedback skills, with a checklist effect size of r = .51 and a global rating scale effect size of r = .60](micro-feedback-workshop-oste-skill-gains.md) — related
 - [Most Web-based participants rapidly acclimatised to the online environment and were willing to undertake another Web-based program despite pre-course apprehension](web-based-acceptability-post-course.md) — related
+- [Pilot participants universally confirmed the curriculum's relevance and acceptability, and participants (n=18) endorsed the simulation-rich approach](lrp-pilot-acceptability-completion.md) — reports the opposite

@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-16
 evidence_strength: weak
-newest_evidence: 2009
+newest_evidence: 2010
 sources:
   - id: conlin-2009
     resource: "https://doi.org/10.48550/arXiv.1003.0491"
-    title: "Conlin, L., Gupta, A., & Hammer, D. (2009). Where to find the mind: Identifying the scale of cognitive dynamics. [doi:10.48550/arXiv.1003.0491](https://doi.org/10.48550/arXiv.1003.0491)"
+    title: "Conlin, L., Gupta, A., & Hammer, D. (2010). Where to find the mind: Identifying the scale of cognitive dynamics. [doi:10.48550/arXiv.1003.0491](https://doi.org/10.48550/arXiv.1003.0491)"
     author: "Conlin, L., Gupta, A., & Hammer, D."
     q: 2
     i: "?"
@@ -24,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Behavioral and framing transitions in the four-student episode were coordinated at the group level, supporting attribution of the cognitive dynamics to the group rather than to four individuals separately. [→ Conlin 2009](#conlin-2009)
@@ -33,7 +33,7 @@ sources:
 
 ### Conlin 2009
 
-Conlin, L., Gupta, A., & Hammer, D. (2009). Where to find the mind: Identifying the scale of cognitive dynamics. [doi:10.48550/arXiv.1003.0491](https://doi.org/10.48550/arXiv.1003.0491)
+Conlin, L., Gupta, A., & Hammer, D. (2010). Where to find the mind: Identifying the scale of cognitive dynamics. [doi:10.48550/arXiv.1003.0491](https://doi.org/10.48550/arXiv.1003.0491)
 
 `q2 · i?` · `qualitative · r2`
 

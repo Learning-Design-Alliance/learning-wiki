@@ -66,6 +66,6 @@ Same regression model (Table 2, p = 0.026). The running text prints 3.11 ± 1.40
 ## Related Claims
 - [The cluster dominated by in-person education and male students had the lowest final exam scores despite relatively high baseline knowledge and skills](in-person-cluster-lowest-performance-despite-good-baseline.md) — related
 - [Students with online education had higher final exam scores than those with in-person education in pre-clinical medical English coursework](online-education-higher-final-exam-scores-preclinical-medical-english.md) — related
-- [A student subgroup with mostly online/combined education but low baseline skills showed poor academic performance, indicating online education does not work for all medical students](online-education-not-better-for-low-baseline-cluster.md) — related
+- [A subgroup of second-year medical students with mostly online or combined education and low baseline skills showed relatively poor final-exam performance, which the authors read as online education possibly not producing better outcomes for such students](online-education-not-better-for-low-baseline-cluster.md) — related
 - [Male participants performed significantly better than females in final camera navigation and bimanual coordination, but not hand–eye coordination](sex-difference-laparoscopic-final-performance.md) — related
 - [Male sex was the only factor independently associated with lower skills retention one year after simulation training](male-sex-lower-skills-retention-apr.md) — related

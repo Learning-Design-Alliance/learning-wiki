@@ -22,7 +22,7 @@ Two expert-validated 15-item multiple-choice tests developed by Lubis et al. to 
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Senior high students taught with PBL with local wisdom oriented to SSI obtained higher posttest means in environmental literacy (83,555) and conceptual knowledge (84.555) than control students](../claims/pbl-local-wisdom-ssi-higher-posttest-means-both-outcomes.md) [+M]
+- [Senior high students taught with PBL with local wisdom oriented to SSI obtained higher mean scores in environmental literacy (83.5556) and conceptual knowledge (84.5556) than control students (74.0370 and 74.1111)](../claims/pbl-local-wisdom-ssi-higher-posttest-means-both-outcomes.md) [+M]
 
 ## Related Products and Programmes
 -

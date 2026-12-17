@@ -76,7 +76,7 @@ Participants also reported "the lack of emotional connection and dependence on t
 - [The most frequently cited ethical concerns about GenAI in research were hallucinated facts, fabricated references, and misleading content](hallucinated-facts-fabricated-references-top-concerns.md) — related
 - [Limited output accuracy and over-reliance are the most pressing challenges Chinese HSS students report in GenAI use, alongside strong ethical concern](genai-accuracy-overreliance-challenges-hss.md) — related
 - [Qualities metaphors depicted GenAI as unknowable, unreliable and unbounded, with participants unsettled by its opacity](qualities-metaphors-genai-unknowable-unreliable.md) — related
-- [Poorly grounded GenAI self-study risks fabricated content and inferior learning relative to curated resources](genai-self-study-fabrication-curated-resources.md) — related
+- [Poorly grounded GenAI self-study risks fabricated content, and in reviewed comparisons it did no better, and sometimes worse, than internet search, blended teaching, textbooks or video](genai-self-study-fabrication-curated-resources.md) — related
 - [Warning labels alone did not improve performance or reduce reliance on GenAI advice, and students sometimes adopted incorrect AI answers](genai-warning-labels-insufficient-reliance.md) — related
 - [Design students report low trust in GenAI outputs and systematically modify and verify them, with inaccuracy the main deterrent](low-trust-systematic-verification-genai-outputs.md) — a narrower finding that bears on this claim
 - [The most frequent limitation of AI in instructional design is content reliability and transparency (16 of 28 studies, 57.14%)](ai-id-limitation-content-reliability-transparency.md) — related
@@ -168,3 +168,4 @@ Participants also reported "the lack of emotional connection and dependence on t
 - [Hands-on AI tasks enhanced pre-service teachers' technical skills and growing sense of confidence](hands-on-ai-tasks-build-pst-confidence.md) — related
 - [The LLM-based simulation produced no significant safety concerns, and GPT-4 Turbo reduced fabrications to a practical level compared with GPT-3.5 Turbo](llm-simulation-safety-fabrications.md) — related
 - [The article identifies inconsistent, potentially inaccurate ChatGPT answers and overreliance as challenges that may hinder critical thinking and communication skills](chatgpt-inconsistent-answers-overreliance-challenges.md) — related
+- [Nursing students' top reported generative AI barriers are information accuracy, variable output quality, and medical terminology misunderstanding](ai-barriers-accuracy-terminology-nursing.md) — related

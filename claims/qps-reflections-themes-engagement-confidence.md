@@ -52,7 +52,7 @@ Thematic analysis of 300-word written reflections from 151 participants, coded i
 - [Focus group participants described role-play as transformative for conceptual clarity and confidence in consent-taking](role-play-transformative-consent-clarity-confidence.md) — related
 - [IPE interventions show significant improvements in role clarity, communication skills, and teamwork dynamics](ipe-improves-role-clarity-communication-teamwork.md) — related
 - [The collaborative model's results on teamwork competence and transformative learning readiness are mixed: change scores did not differ, while baseline-adjusted ANCOVA favoured it on teamwork competence but not on transformative learning readiness](fsph-3d-model-no-effect-teamwork-transformative-learning.md) — related
-- [All interviewed interns reported that role rotation and teamwork were central benefits of the simulation-with-CBL training](role-rotation-teamwork-central-benefit-simulation-cbl.md) — related
+- [All interviewed interns reported developing teamwork skills as a benefit of the simulation-with-CBL training, which used role rotation](role-rotation-teamwork-central-benefit-simulation-cbl.md) — related
 - [Students expressed intentions to implement communication strategies and recognised the importance of physician-patient communication](reflections-intentions-implement-communication-importance.md) — related
 - [Small-group training in the HMSS was associated with students strengthening communication skills and resolving team conflicts](hmss-small-group-conflict-resolution.md) — related
 - [Collaborative practice develops students' interprofessional communication competency, including conflict resolution and adapting language to patients](ipe-develops-communication-competency.md) — related
@@ -61,3 +61,4 @@ Thematic analysis of 300-word written reflections from 151 participants, coded i
 - [Intern feedback indicated a strong in-person component is needed to build community in a virtual internship](in-person-component-needed-for-community.md) — related
 - [Participant feedback indicated the online Vigyan Vidushi summer school was highly successful, with career-discussion interactions especially appreciated](vigyan-vidushi-participant-feedback-career-mentoring.md) — related
 - [Active strategies with role-play practice and structured feedback, and small-group interactive discussion over lectures, are effective for teaching physicians communication skills](active-strategies-role-play-teach-communication-skills.md) — related
+- [Students identify effective communication, conflict resolution, stress management, resilience, empathy, and mutual understanding as necessary for collaborative interprofessional work](ses-needed-for-collaborative-work.md) — related

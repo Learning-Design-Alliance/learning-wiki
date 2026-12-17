@@ -50,4 +50,4 @@ National online survey of CORU-registered dietitians in Ireland, analysed with d
 - [Years of professional experience was the only significant predictor of current SBE use among Irish dietitians](experience-only-predictor-sbe-use.md) — related
 - [Key barriers to SBE implementation are lack of knowledge or training, lack of awareness of resources, limited time and resources, and limited institutional support](sbe-barriers-knowledge-time-institutional-support.md) — related
 - [Greater familiarity with SBE is associated with more positive attitudes, stronger motivation, and fewer perceived resource and cost barriers](sbe-familiarity-attitudes-motivation-association.md) — related
-- [Dietitians view SBE as a supportive tool that builds confidence but not a replacement for real patient contact](sbe-supportive-not-replacement-view.md) — related
+- [Irish dietitians interviewed view SBE as a supportive tool that can help build student confidence but not a replacement for real patient contact](sbe-supportive-not-replacement-view.md) — related

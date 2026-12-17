@@ -13,7 +13,7 @@ generated:
 # Motivation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 531 claims (337 show a difference, 137 mixed, 57 no difference) · 385 studies (145 associational, 125 causal, 52 review, 18 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 101 of 385 report an effect size · 518 claims rest on one study
+> **Evidence** · 532 claims (337 show a difference, 138 mixed, 57 no difference) · 386 studies (145 associational, 125 causal, 53 review, 18 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 101 of 386 report an effect size · 519 claims rest on one study
 
 ## Description
 Whether a learner will spend effort here, and what makes it feel worth spending. It decides whether a page must earn attention before it can teach, and how much open-endedness is tolerable. The honest state of the evidence is that the mechanisms are well supported and the *interventions* are modest — growth-mindset programmes produce small average effects concentrated in specific subgroups [+W], which is a reason to design for motivation rather than to bolt an intervention on.
@@ -576,7 +576,7 @@ Whether a learner will spend effort here, and what makes it feel worth spending.
 - [The STEAM approach showed no statistically significant effect on internal motivation, grade motivation, career motivation, self-efficacy, or teacher obedience](../claims/steam-no-effect-five-motivation-constructs.md) [-M] — measured as an outcome of the instruction studied
 - [Floods were the disaster students were most interested in preparing for in both groups, with a more even interest distribution in the experimental group](../claims/flood-highest-student-disaster-interest.md) [~M] — measured as an outcome of the instruction studied
 - [Adult-led sociodramatic play improved motor persistence more than the control condition, while motor persistence declined in the Free play and Control groups](../claims/adult-led-play-motor-persistence-gains.md) [~W] — measured as an outcome of the instruction studied
-- [The hybrid TPSR–gamification program did not significantly improve intrinsic motivation, extrinsic motivation or amotivation](../claims/no-motivation-change-hybrid-tpsr-gamification.md) [-M] — measured as an outcome of the instruction studied
+- [The hybrid TPSR–gamification program did not significantly improve intrinsic motivation or reduce amotivation, and among extrinsic-motivation subscales only identified regulation showed a significant time × group interaction](../claims/no-motivation-change-hybrid-tpsr-gamification.md) [-M] — measured as an outcome of the instruction studied
 - [The hypothesis test on the motivation factor rejected H0B, indicating motivation does not have the same effect on learning outcomes (FB = 11.315 > Ftable = 3.988)](../claims/motivation-factor-f-test-rejected-h0b.md) [+M] — learners who differ on it differ in outcomes
 - [Having choice (autonomy support) promotes self-reliance persistence but not help-seeking persistence in online problem-solving](../claims/choice-promotes-self-reliance-persistence-online.md) [~M] — measured as an outcome of the instruction studied
 - [Integrating explicit self-efficacy support with calculation strategy training improved math self-efficacy among low-performing children with initially low math self-efficacy (large effect size)](../claims/integrated-se-intervention-boosts-math-se-low-se-children.md) [~M] — measured as an outcome of the instruction studied
@@ -607,6 +607,7 @@ Whether a learner will spend effort here, and what makes it feel worth spending.
 - [Teacher burnout shows small-to-medium associations with lower quality student motivation, with cynicism linked to lower autonomous motivation](../claims/teacher-burnout-lower-quality-motivation-review.md) [+W] — measured as an outcome of the instruction studied
 - [Catchy situational interest triggers help students low in individual interest but backfire for students with more developed interest](../claims/interest-triggers-moderated-by-individual-interest.md) [~M] — an instructional effect differs with it
 - [Directly communicated utility value benefits students with well-developed interests, while self-generated utility value is more effective for students initially low in interest](../claims/direct-versus-self-generated-utility-value-moderation.md) [~M] — an instructional effect differs with it
+- [TBL's effect on student motivation is context-dependent: high motivation in one study, no significant change in motivation toward science learning in another](../claims/tbl-iran-motivation-effects-context-dependent.md) [~W] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does autonomy-supportive teaching raise motivation and engagement compared with controlling teaching?* [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](../claims/autonomy-supports-intrinsic-motivation.md) [+M]

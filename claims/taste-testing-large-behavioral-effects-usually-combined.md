@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: mixed
 newest_evidence: 2021
+source_checked: 2026-12-17
 sources:
   - id: varman-sumantla-d-2021
     resource: "https://doi.org/10.3390/ijerph182010824"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Taste-testing demonstrated a large effect on behavioral outcomes across both age groups, but was often applied together with sensory evaluation, food preparation, cooking and/or gardening. [→ Varman Sumantla D. 2021](#varman-sumantla-d-2021)
@@ -37,7 +38,7 @@ Varman Sumantla D., Cliff Dylan P., Jones Rachel A., Hammersley Megan L., Zhang 
 
 `q3 · i?` · `quant-synthesis · r2`
 
-Review synthesis: taste-testing (used in 19 of 25 studies) "demonstrated a large effect on behavioral outcomes" but was typically combined with other strategies. Two studies with taste-testing alone reported small effects, attributed to lower intensity, low adherence, combined nutrition education, and smaller samples.
+Review synthesis: taste-testing (used in 19 of 25 studies) "demonstrated a large effect on behavioral outcomes" but was typically combined with other strategies. Two studies that included taste-testing reported small effects; the review notes they had lower intensity, low adherence, combined nutrition education with the experiential activities, and had smaller samples. Because taste-testing was rarely used on its own, the review could not establish its individual effect.
 
 > "Taste-testing was also commonly used in studies across both age groups and demonstrated a large effect on behavioral outcomes [42,61] however, it was often applied together with sensory evaluation, food preparation, cooking and/or gardening."
 

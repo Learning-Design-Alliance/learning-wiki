@@ -1,0 +1,136 @@
+# Kalyuga, Ayres, Chandler & Sweller (2003): the expertise reversal effect, a narrative
+# review of cognitive-load studies in which an instructional technique that helps novices
+# loses its advantage, or reverses, as learners gain experience.
+#
+# Recorded: the review's statements of the reversal for worked examples against problem
+# solving (from Kalyuga, Chandler, Tuovinen & Sweller 2001), for worked examples against
+# exploration (Tuovinen & Sweller 1999), for integrated text against a diagram alone
+# (Kalyuga, Chandler & Sweller 1998), and its general statement. The review prints no
+# effect sizes and no count of reviewed studies, so every observation is qualitative and
+# no size is established here; the primary studies carry the numbers.
+#
+# Read from the publisher's full text (Educational Psychologist 38(1), 23-31).
+
+schema_version: 2
+study:
+  key: kalyuga-2003
+  citation: 'Kalyuga, S., Ayres, P., Chandler, P., & Sweller, J. (2003). The expertise reversal effect.
+    Educational Psychologist, 38(1), 23–31.'
+  doi: 10.1207/S15326985EP3801_4
+  design:
+    family: other
+    design_detail: >-
+      Narrative review of experiments within cognitive load theory (split attention, redundancy, modality,
+      worked examples, isolated and interacting elements, imagination) in which the relative effectiveness of
+      two instructional designs changed with learners' experience. No search protocol, study count or pooled
+      estimate.
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-16'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+evidence_base:
+  unit: studies
+  size:
+    value: 3
+    unit: studies
+    note: the primary studies whose results this record's observations describe (Kalyuga et al. 1998, Tuovinen &
+      Sweller 1999, Kalyuga et al. 2001); the review covers more and prints no count
+  population:
+    description: Learners in the reviewed experiments, mostly technical trade apprentices and trainees,
+      university students and adults (electrical and mechanical trades, databases, spreadsheets, mechanics)
+    age: unreported
+  context:
+    setting: Laboratory and training-course experiments comparing instructional formats at different levels
+      of learner experience
+  arms: []
+comparisons:
+- id: reviewed-interactions
+  kind: none
+  description: The review's narrative account of expertise-by-format interactions; no contrast estimated by
+    the review itself.
+observations:
+- id: worked-examples-reverse-with-experience
+  comparison_ref: reviewed-interactions
+  outcome: &outcome
+    construct: Relative effectiveness of an instructional design by learner expertise
+    source_language: expertise reversal effect
+    measure: Test performance and rated mental load in the reviewed experiments, as the review describes them
+    scale: narrative
+    direction: contextual
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time: &time
+    label: tests after instruction in the reviewed experiments (timing not stated by the review)
+  result:
+    measure_type: qualitative
+    finding: >-
+      Inexperienced mechanical trade apprentices learned more, with lower rated mental load, from studying
+      worked examples than from solving problems; with more experience the advantage disappeared, and with
+      sufficient experience problem solving became superior (Kalyuga, Chandler, Tuovinen & Sweller 2001, as
+      reviewed).
+    collection_method: narrative review
+  moderators: &mods
+    reported: []
+    candidate: []
+  observability: &obs
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: unreported
+  source_quote: Eventually, with sufficient experience, additional learning was facilitated more by problem
+    solving than through studying worked examples. The worked examples became redundant and problem solving
+    proved superior, demonstrating another expertise reversal effect.
+  source_location: section "Interactions between levels of expertise and the worked example effect"
+- id: worked-examples-vs-exploration-familiarity
+  comparison_ref: reviewed-interactions
+  outcome: *outcome
+  time: *time
+  result:
+    measure_type: qualitative
+    finding: >-
+      Students with no previous familiarity with databases benefited more from worked examples than from
+      exploration; for students already familiar with the domain the two approaches did not differ
+      (Tuovinen & Sweller 1999, as reviewed).
+    collection_method: narrative review
+  moderators: *mods
+  observability: *obs
+  source_quote: Students with no previous familiarity with databases benefitted more from worked examples.
+    For students who had previous familiarity with the domain, there were no differences between the two
+    instructional strategies.
+  source_location: section "Interactions between levels of expertise and the worked example effect"
+- id: integrated-text-reverses-to-diagram-only
+  comparison_ref: reviewed-interactions
+  outcome: *outcome
+  time: *time
+  result:
+    measure_type: qualitative
+    finding: >-
+      Inexperienced electrical trainees benefited from text integrated into circuit diagrams; more
+      experienced trainees performed better, with less reported mental effort, with the diagram alone
+      (Kalyuga, Chandler & Sweller 1998, as reviewed).
+    collection_method: narrative review
+  moderators: *mods
+  observability: *obs
+  source_quote: An instructional design that included explanatory material in an integrated format was
+    superior for novices but inferior for more knowledgeable learners, thus demonstrating an expertise
+    reversal effect.
+  source_location: section "Interactions between levels of expertise and the split-attention and redundancy
+    effects"
+- id: general-statement
+  comparison_ref: reviewed-interactions
+  outcome: *outcome
+  time: *time
+  result:
+    measure_type: qualitative
+    finding: >-
+      Instructional techniques that are highly effective with inexperienced learners can lose their
+      effectiveness and even have negative consequences when used with more experienced learners.
+    collection_method: narrative review
+  moderators: *mods
+  observability: *obs
+  source_quote: Instructional techniques that are highly effective with inexperienced learners can lose
+    their effectiveness and even have negative consequences when used with more experienced learners.
+  source_location: Abstract, p. 23

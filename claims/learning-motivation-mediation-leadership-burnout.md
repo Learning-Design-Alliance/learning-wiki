@@ -49,5 +49,5 @@ Bootstrap mediation analysis (5,000 resamples, 95% CI) in AMOS 28.0 on the same 
 
 ## Related Claims
 - [Benevolent and moral leadership positively predict learning motivation, whereas authoritarian leadership negatively predicts it](leadership-dimensions-learning-motivation-srt.md) — related
-- [Benevolent and moral leadership negatively predict learning burnout, whereas authoritarian leadership positively predicts it, among medical students on the SRT](paternalistic-leadership-burnout-prediction-srt.md) — related
+- [Among medical students on the SRT, perceived benevolent and moral leadership are associated with less learning burnout and authoritarian leadership with more, in a cross-sectional survey that cannot show cause](paternalistic-leadership-burnout-prediction-srt.md) — related
 - [Pearson correlations show all three leadership dimensions are significantly associated with both learning burnout and learning motivation](pearson-correlations-leadership-burnout-motivation.md) — related

@@ -44,7 +44,8 @@ Based on the null performance effect and the learning analytics, the authors rec
 - [The intervention did not increase course performance compared to the alternative-treatment control condition](../claims/no-intervention-effect-course-performance.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Extend the module across health professions and add sustained metacognitive training, explicit creativity prompts, and affective outcome assessment](cpssm-future-interprofessional-creativity-prompts.md)
 
 ## Examples
 -

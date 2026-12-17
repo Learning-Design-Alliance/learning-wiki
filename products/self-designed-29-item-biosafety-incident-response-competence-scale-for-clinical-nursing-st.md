@@ -27,6 +27,7 @@ A 29-item, four-dimension, five-point Likert self-report scale developed by Wu C
 ## Related Products and Programmes
 
 - [Science learning motivation scale (29 items, four dimensions, teacher-answered)](science-learning-motivation-scale-29-items-four-dimensions-teacher-answered.md)
+- [CEI-HAIPCPs (Competency Evaluation Index for Healthcare-Associated Infection Prevention and Control Practitioners)](cei-haipcps-competency-evaluation-index-for-healthcare-associated-infection-prevention-and.md)
 
 ## Key Sources
 - Wu Chao, Zha Ning, Zhang Kai, He Shuai, He Jing, Fu Mimi, Zhang Xinyan, Lang Hongjuan. (2025). The relationship between components of the biosafety incident response competence for clinical nursing staff: a network analysis. BMC Psychiatry. https://doi.org/10.1186/s12888-025-07438-3

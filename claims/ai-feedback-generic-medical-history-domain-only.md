@@ -71,3 +71,4 @@ Mann-Whitney U tests on the remaining four domains found no significant differen
 - [In an RCT reviewed by this study, an LLM-based digital patient improved ophthalmology medical history-taking skills relative to control](llm-digital-patient-improves-history-taking-rct.md) — related
 - [Students receiving AI feedback had significantly higher OSCE pass rates (96.7% vs 79.6%; OR 7.55)](ai-feedback-higher-osce-pass-rates.md) — related
 - [AI-generated feedback following social robotic VP interactions improves medical students' total OSCE performance (Cohen d=0.74)](ai-feedback-sari-improves-total-osce.md) — a broader claim this one bears on
+- [Clinical reasoning and history-taking performance shows the most consistent favorable direction, with 7 of 8 studies (88%) favoring AI-enhanced virtual patients](ai-vp-history-taking-performance-favor-ai.md) — related

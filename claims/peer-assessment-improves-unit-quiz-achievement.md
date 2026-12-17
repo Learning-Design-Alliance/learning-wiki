@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Participating in peer assessment produced a statistically significant but negligible improvement (d = .115) in short-term achievement on unit quizzes in a college statistics course
-description: Participating in peer assessment produced a statistically significant but negligible improvement (d = .115) in short-term achievement on unit quizzes in a college statistics course
+title: Participating in peer assessment produced a statistically significant but small improvement (d = .115) in short-term achievement on unit quizzes in a college statistics course
+description: Participating in peer assessment produced a statistically significant but small improvement (d = .115) in short-term achievement on unit quizzes in a college statistics course
 id: peer-assessment-improves-unit-quiz-achievement
 aliases: [peer-assessment-quiz-gain, peer-assessment-improves-unit-quiz-performance]
 status: review
@@ -19,7 +19,7 @@ sources:
     rigour: 2
   - id: dennis-l-sun-2014
     resource: "https://doi.org/10.1371/journal.pone.0143177"
-    title: "Dennis L. Sun, Naftali Harris, Guenther Walther, and Michael Baiocchi. (2014). Peer assessment enhances student learning. [doi:10.1371/journal.pone.0143177](https://doi.org/10.1371/journal.pone.0143177)"
+    title: "Dennis L. Sun, Naftali Harris, Guenther Walther, and Michael Baiocchi. (2015). Peer assessment enhances student learning. [doi:10.1371/journal.pone.0143177](https://doi.org/10.1371/journal.pone.0143177)"
     author: Dennis L. Sun, Naftali Harris, Guenther Walther, and Michael Baiocchi
     q: 3
     i: 0
@@ -27,11 +27,11 @@ sources:
     rigour: 3
 ---
 
-# Participating in peer assessment produced a statistically significant but negligible improvement (d = .115) in short-term achievement on unit quizzes in a college statistics course
+# Participating in peer assessment produced a statistically significant but small improvement (d = .115) in short-term achievement on unit quizzes in a college statistics course
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2`–`r3` · `q3` · `i0` negligible
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 
@@ -49,7 +49,7 @@ Sun DL, Harris N, Walther G, Baiocchi M (2015) Peer Assessment Enhances Student 
 
 `q3 · i0` · `causal · r2`
 
-Matched randomized crossover RCT in a large introductory statistics course; 299 students analyzed for quiz scores after excluding non-compliers. Peer assessment yielded "Cohen's d = .115, t(298) = 2.92, p = .002" versus control students graded by instructors.
+Matched randomized crossover RCT in a large introductory statistics course; 299 students analyzed for quiz scores after excluding non-compliers. Peer assessment yielded "Cohen's d = .115, t(298) = 2.92, p = .002" versus control students graded by instructors. The authors call it a modest increase that "can be practically important" (about 2 to 3 percentage points on an exam in their course).
 
 > "The students who participated in peer assessment during a given unit performed significantly better on the unit quizzes (Cohen's d = .115, t(298) = 2.92, p = .002), as compared with students who did not."
 
@@ -67,13 +67,13 @@ Randomized crossover experiment in a college introductory statistics class; 299 
 
 ### Dennis L. Sun 2014
 
-Dennis L. Sun, Naftali Harris, Guenther Walther, and Michael Baiocchi. (2014). Peer assessment enhances student learning. [doi:10.1371/journal.pone.0143177](https://doi.org/10.1371/journal.pone.0143177)
+Dennis L. Sun, Naftali Harris, Guenther Walther, and Michael Baiocchi. (2015). Peer assessment enhances student learning. [doi:10.1371/journal.pone.0143177](https://doi.org/10.1371/journal.pone.0143177)
 
 `q3 · i0` · `causal · r3`
 
 Crossover RCT in a large introductory statistics class using within-student comparisons across four units with instructor graders blinded to treatment. The result is a statistically significant short-term effect, "Cohen's d = .115, t(298) = 2.92, p = .002".
 
-> "Students who participated in peer assessment during a given unit performed significantly better on the unit quizzes (Cohen's d = .115, t(298) = 2.92, p = .002) than students who did not."
+> "The students who participated in peer assessment during a given unit performed significantly better on the unit quizzes (Cohen's d = .115, t(298) = 2.92, p = .002), as compared with students who did not."
 
 ## Discussion
 

@@ -122,3 +122,8 @@ Meta-analysis of questionnaire surveys (yes/no items, pooled as odds ratios) fro
 - [The review asserts PBL in legal education cultivates problem-solving, self-directed learning, teamwork, interest, and critical thinking](pbl-cultivates-legal-practice-competencies.md) — related
 - [Satisfied and unsatisfied students did not differ significantly in self-perceived skill ratings in either teaching group](no-satisfaction-skill-rating-difference-satisfied-unsatisfied.md) — related
 - [Students rated learning motivation, understanding, interaction, and clinical skills significantly higher in the PBL–CBL group than in the traditional group](pbl-cbl-higher-survey-ratings-than-lecture.md) — related
+- [AI-enabled supervised case-based teaching is associated with higher theory, technical-skill and clinical-reasoning domain scores than lecture-based learning](ai-supervised-case-teaching-higher-domain-scores.md) — related
+- [Teachers express support for improved PBL, with over 83.3% reporting improved clinical teaching quality and student autonomous learning](faculty-support-improved-pbl.md) — related
+- [Residents report generally positive perceptions of improved PBL, especially theoretical understanding and clinical skills](resident-positive-perceptions-improved-pbl.md) — a narrower finding that bears on this claim
+- [Mastery-based instruction and a multimodal problem-oriented teaching strategy outperformed standard formats](cognitive-enrichment-pocus-formats-superior.md) — related
+- [Combined holography-CBL teaching outperformed CBL-only teaching on teaching satisfaction, self-directed learning ability, and seven further post-training competency ratings](holography-cbl-higher-satisfaction-self-directed-learning.md) — related

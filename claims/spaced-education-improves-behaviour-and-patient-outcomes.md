@@ -47,7 +47,7 @@ Narrative synthesis of patient outcomes across three RCTs. Only the email-delive
 ## Related Claims
 
 - [Healthcare professionals report higher satisfaction with digital education than with traditional learning for guideline training](digital-education-guidelines-satisfaction.md)
-- [Digital education on clinical practice guidelines produces little or no change in healthcare professionals' behaviour, except email-delivered spaced education](digital-education-guidelines-behaviour-null-except-spaced.md)
+- [A systematic review concludes that digital education on clinical practice guidelines produces little or no change in healthcare professionals' behaviour, the only intervention it credits with improving behaviour being email-delivered spaced education](digital-education-guidelines-behaviour-null-except-spaced.md)
 - [Digital education on clinical practice guidelines improves healthcare professionals' knowledge more than no intervention (pooled SMD 0.85)](digital-education-guidelines-knowledge-vs-no-intervention.md)
 - [Digital education on clinical practice guidelines is at least as effective as traditional learning for knowledge (pooled SMD 0.23, non-significant)](digital-education-guidelines-knowledge-vs-traditional.md)
 - [Skills outcomes for digital education on guidelines are mixed: simulation modules outperform printed guidelines and no intervention, but video demonstration underperforms peer teaching](digital-education-guidelines-skills-mixed.md)

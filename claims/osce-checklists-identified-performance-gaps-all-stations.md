@@ -9,6 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: wick-alexandra-md-2026
     resource: "https://doi.org/10.15766/mep_2374-8265.11576"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Checklist data revealed specific areas for improvement in every station, including fewer than 50% of interns completely addressing illness severity in sign-out and only 40% using closed-loop communication in the paging station. [→ Wick Alexandra MD 2026](#wick-alexandra-md-2026)
@@ -37,7 +38,7 @@ Wick Alexandra MD, Murray-Bainer Samantha MD, Tischendorf Jessica MD MS, Almasry
 
 `q3 · i?` · `design · r2`
 
-Faculty checklist assessments across the four OSCE stations for 35 interns. For Station D, only "asking the nurse for questions (39.3%)" and "using closed-loop communication (40%)" fell below 80%; in every station more than 70% of assessments included a written comment identifying an area for improvement.
+Faculty checklist assessments across the four OSCE stations for 35 interns. For Station D, four items fell below 80%: stating plans to evaluate patients when appropriate (70.6%), explaining thought process (71.4%), "asking the nurse for questions (39.3%)" and "using closed-loop communication (40%)"; in every station more than 70% of assessments included a written comment identifying an area for improvement.
 
 > "For Station C, 44.4% of interns addressed illness severity completely, 95% provided a patient summary, 78.5% provided an action list, 66.7% addressed situational awareness, and 56.8% ensured synthesis by the receiver."
 

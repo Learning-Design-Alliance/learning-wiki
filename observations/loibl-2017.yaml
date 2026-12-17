@@ -1,0 +1,133 @@
+# Loibl, Roll & Rummel (2017; online 2016): a narrative review of 20 papers comparing
+# problem solving followed by instruction (PS-I) with the reverse order (I-PS), towards
+# a theory of when and how PS-I supports learning.
+#
+# Recorded, as qualitative observations in the authors' words: the review's main
+# pattern (PS-I helps conceptual knowledge and transfer only with contrasting cases or
+# instruction that builds on student solutions), and the finding for the class with
+# neither feature (Table 3, row 4: no clear trend; no or negative effects with rich
+# problems). The review pools no effect sizes; Table 3 classifies each study's result
+# as positive, null or negative, and those per-study codes are not re-counted here.
+#
+# Read from the publisher's full text (pp. 693-715).
+
+schema_version: 2
+study:
+  key: loibl-2017
+  citation: Loibl, K., Roll, I., & Rummel, N. (2017). Towards a theory of when and how problem solving
+    followed by instruction supports learning. Educational Psychology Review, 29(4), 693–715. Published
+    online 2016.
+  doi: 10.1007/s10648-016-9379-x
+  design:
+    family: other
+    design_detail: >-
+      Narrative review. PsycINFO and ERIC searched for papers from the preceding ten years on productive
+      failure, invention activities, initial problem solving, or problem solving with direct or explicit
+      instruction, plus two earlier influential studies; kept only studies comparing PS-I with I-PS and
+      measuring learning. Studies classified by two design features (contrasting cases in the problem-solving
+      phase; instruction building on student solutions) and by the direction of their procedural, conceptual
+      and transfer results (Table 3). No meta-analysis.
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-15'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: ps-i-fosters-learning-only-with-contrasting-cases-or-student-solutions
+  bearing: supports
+  anchor: loibl-2017
+evidence_base:
+  unit: reports
+  size:
+    value: 20
+    unit: reports
+  population:
+    description: Learners in the reviewed PS-I studies; their ages and grades are given per study in Table
+      1 and were not recorded here
+    age: unreported
+  context:
+    setting: Classroom and laboratory studies of PS-I designs (productive failure, invention activities)
+  arms:
+  - id: ps-i
+    description: Problem solving (invention, productive failure) followed by explicit instruction
+  - id: i-ps
+    description: Explicit instruction followed by problem solving (the reverse order)
+comparisons:
+- id: ps-i-vs-i-ps
+  kind: between-groups
+  index_arm: ps-i
+  reference_arm: i-ps
+  description: PS-I against I-PS in each reviewed study, classified by design features.
+observations:
+- id: ps-i-with-contrasting-cases-or-student-solutions
+  comparison_ref: ps-i-vs-i-ps
+  outcome:
+    construct: Conceptual knowledge and transfer
+    source_language: learning outcomes
+    measure: Conceptual and transfer assessments in the reviewed studies
+    scale: direction of the PS-I effect against I-PS (positive, null, negative), per study
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest, as in each reviewed study
+  result:
+    measure_type: qualitative
+    finding: PS-I fosters learning, mainly conceptual knowledge and transfer, only when the problem-solving
+      phase uses contrasting cases or the instruction builds on student solutions; eight of the studies
+      in those classes confound these features with the sequence, but five of six studies with identical
+      materials show the same pattern.
+    collection_method: narrative review and classification of published studies
+  moderators:
+    reported:
+    - variable: Contrasting cases or instruction building on student solutions
+      relationship: 'Present: positive PS-I effects; absent: no clear trend'
+      source_quote: The review shows that PS-I fosters learning only if specific design features (namely
+        contrasting cases or building instruction on student solutions) are implemented.
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: unreported
+  source_quote: The review shows that PS-I fosters learning only if specific design features (namely contrasting
+    cases or building instruction on student solutions) are implemented.
+  source_location: Abstract, p. 693; Table 3, p. 701; pp. 702-703
+- id: ps-i-without-either-feature
+  comparison_ref: ps-i-vs-i-ps
+  outcome:
+    construct: Procedural knowledge, conceptual knowledge and transfer
+    source_language: studies in this category
+    measure: 'Procedural, conceptual and transfer assessments in the studies with neither contrasting
+      cases nor instruction building on student solutions (Table 3, row 4: nos. 2, 3, 5, 9, 12, 13a, 15)'
+    scale: direction of the PS-I effect against I-PS (positive, null, negative), per study
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest, as in each reviewed study
+  result:
+    measure_type: qualitative
+    finding: 'Without contrasting cases and without instruction building on student solutions there is
+      no clear trend: positive effects only with short problems (DeCaro & Rittle-Johnson 2012) or contrasting
+      cases discussed in instruction (Kapur 2014b); with rich problems no or negative effects (Fyfe et
+      al. 2014; Hsu et al. 2015; Loehr et al. 2014; Loibl & Rummel 2014a; Matlen & Klahr 2013).'
+    collection_method: narrative review and classification of published studies
+  moderators:
+    reported: []
+    candidate:
+    - Statistical noise or implementation problems, such as an invention activity in every condition's
+      pretest in Matlen & Klahr (2013), as the authors suggest
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: unreported
+  source_quote: There is no clear trend for studies in this category.
+  source_location: p. 703; Table 3, p. 701
+not_yet_extracted:
+- Table 1 per-study conditions and results; Table 2 and the mechanisms section (activation of prior knowledge,
+  awareness of knowledge gaps, recognition of deep features).

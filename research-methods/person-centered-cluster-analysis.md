@@ -25,7 +25,7 @@ The article frames person-centered analysis as a methodological framework that i
 
 ### Claims
 - [Cluster analysis identified four medical student subgroups with significantly different final exam scores, ranging from 75.1 to 85.8](../claims/four-academic-performance-profiles-medical-students.md) [+M]
-- [A student subgroup with mostly online/combined education but low baseline skills showed poor academic performance, indicating online education does not work for all medical students](../claims/online-education-not-better-for-low-baseline-cluster.md) [+M]
+- [A subgroup of second-year medical students with mostly online or combined education and low baseline skills showed relatively poor final-exam performance, which the authors read as online education possibly not producing better outcomes for such students](../claims/online-education-not-better-for-low-baseline-cluster.md) [+M]
 - [K-means++ clustering of first-year students' spring-semester CES-D scores identifies four depressive symptom trajectory groups: low-stable, increasing, decreasing, and high-stable](../claims/four-depression-trajectory-groups-first-year-spring.md) [+M]
 - [Three distinct clusters of students emerge from prior knowledge, self-concept, and interest profiles](../claims/three-clusters-knowledge-self-concept-interest.md) [+M]
 

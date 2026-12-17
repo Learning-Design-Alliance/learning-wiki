@@ -56,3 +56,4 @@ Correlation analysis of the 936-sample survey (Table 1): dedication correlated r
 - [Academic self-efficacy significantly mediates the relationship between engagement profiles and learning anxiety](self-efficacy-mediation-profiles-anxiety.md) — related
 - [Cognitive-behavioral engagement mediates the negative association between each math anxiety dimension and math achievement](cognitive-behavioral-engagement-mediates-ma-achievement-link.md) — related
 - [Math self-efficacy positively predicted behavioral, cognitive, emotional, and social engagement in math](math-self-efficacy-predicts-all-engagement-dimensions.md) — related
+- [Behavioral engagement showed a significant positive nonlinear relationship with final exam scores, plateauing above approximately 3.5, while cognitive and emotional engagement showed no detectable effect](behavioral-engagement-nonlinear-final-score.md) — related

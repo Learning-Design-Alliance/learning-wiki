@@ -97,3 +97,4 @@ Same study reporting that Truth-seeking, Maturity, and Open-mindedness dimension
 - [The teaching mode raises four CTDI-CV dimensions — Open-Mindedness, Analyticity, Systematicity and Critical Thinking Self-Confidence — relative to traditional teaching](four-ctdi-cv-dimensions-higher-case-scenario-mode.md) — related
 - [Team-based mixed reality CPR simulation increased critical thinking disposition in nurses compared with written CPR materials](mr-team-cpr-simulation-critical-thinking-increase.md) — related
 - [TFC improved critical thinking disposition on the CTDI, with no significant improvement on the systematicity subscale](tfc-improves-critical-thinking-disposition.md) — related
+- [All evaluated critical-thinking disposition domains and the total score were higher in the CBL-SS group and remained significant after FDR correction](cbl-ss-critical-thinking-disposition-higher.md) — related

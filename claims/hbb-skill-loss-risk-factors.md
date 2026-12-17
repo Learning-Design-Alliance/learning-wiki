@@ -51,3 +51,4 @@ Multivariable logistic regression on BAs who passed post-initial OSCE B, modelin
 - [Resuscitation skills deteriorate after one-day HBB workshops, and ongoing low-dose high-frequency practice maintains skills and is associated with reduced mortality](skills-decay-after-workshop-low-dose-high-frequency-practice.md) — related
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — related
 - [Physicians are less likely than nurses to retain OSCE B resuscitation skills before refresher training](physicians-less-likely-retain-osce-b.md) — related
+- [Refresher activities do not guarantee retention: two of 34 studies reported skill deterioration despite refresher availability](refresher-no-guarantee-deterioration.md) — related

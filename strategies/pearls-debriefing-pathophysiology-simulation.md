@@ -52,6 +52,7 @@ Each simulation ends with a debriefing structured on the Promoting Excellence an
 - [Structured post-scenario debriefing after each simulation scenario](post-scenario-debriefing-triage-simulation.md)
 - [Facilitate debriefing as guided reflection linking theory to practice](guided-reflection-debriefing-facilitation.md)
 - [Three-phase debriefing (reaction, analysis, summary) with formative critical-actions feedback](three-phase-debriefing-ecpr-simulation-strategy.md)
+- [Provide aggregate cross-debriefing feedback to instructors at the end of a study period rather than after each individual debriefing](aggregate-end-of-period-ai-feedback-report.md)
 
 ## Examples
 -

@@ -47,5 +47,5 @@ Quantitative frequency analysis of all 375 summative-assignment submissions, cat
 
 ## Related Claims
 - [Prospective teachers can identify and script computational processes across all knowledge domains, including humanities and social sciences](ct-process-scripts-feasible-across-fields.md) — related
-- [Exploration simulations increased with teaching age level and were concentrated in secondary science subjects](exploration-simulations-rise-with-age-and-science.md) — related
+- [Exploration simulations were more common among prospective middle and high school teachers than among preschool and elementary teachers, especially in science subjects](exploration-simulations-rise-with-age-and-science.md) — related
 - [Inquiry-based exploration simulations were significantly more likely in exact and life sciences than humanities and social sciences](inquiry-simulations-more-likely-in-sciences.md) — related

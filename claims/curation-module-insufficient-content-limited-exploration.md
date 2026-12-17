@@ -47,6 +47,6 @@ Case observation from Haru's trial: he rated curation satisfaction 4 but shared 
 ## Related Claims
 - [The framework offers a scalable alternative to manual curation, but the small dataset and label dependence limit current conclusions](scalable-curation-alternative-with-limits.md) — related
 - [Adult learners expect AI to foster involvement by sparking questions, tapping interests, and providing continuous feedback and effort acknowledgment](ai-fosters-adult-learner-involvement.md) — related
-- [Poorly grounded GenAI self-study risks fabricated content and inferior learning relative to curated resources](genai-self-study-fabrication-curated-resources.md) — related
+- [Poorly grounded GenAI self-study risks fabricated content, and in reviewed comparisons it did no better, and sometimes worse, than internet search, blended teaching, textbooks or video](genai-self-study-fabrication-curated-resources.md) — related
 - [Model-level judge quality is non-monotonic in dataset size: the 13,882-pair v1.1 yields the best model (6.39), while both expansion to ~20,000 pairs (6.33) and aggressive curation to 7,130 pairs (6.12) reduce quality](non-monotonic-quality-volume-iks-instruct.md) — related
 - [TikTok creators construct a peer pedagogy of four success pathways: strategic resource curation, relentless practice, systematic memorisation with active recall, and deliberate over-preparation](tiktok-peer-pedagogy-four-pathways.md) — related

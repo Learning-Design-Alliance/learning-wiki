@@ -51,7 +51,7 @@ Explorative analysis of student attitude outcomes across the studies found 16 ef
 - [AI applications in STEM education foster positive affective perception, including attitude, interest, and motivation](ai-stem-positive-affective-perception-effects.md) — a narrower finding that bears on this claim
 - [Cooperative learning has a small, positive, significant effect on attitudes towards mathematics (d++ = 0.16)](cooperative-learning-small-effect-attitude-math.md) — related
 - [Mastery learning improves students' attitudes toward the instruction and toward the subject](mastery-learning-improves-attitudes-toward-instruction.md) — related
-- [Experimental-group students report predominantly positive attitudes toward assessment for learning, especially immediate feedback and reduced exam anxiety](afl-positive-student-attitudes-esp.md) — related
+- [Experimental-group students report predominantly positive attitudes toward assessment for learning, including immediate feedback and reduced exam anxiety](afl-positive-student-attitudes-esp.md) — related
 - [Effect of PBL on attitude does not vary significantly by scientific field (science, mathematics, social sciences)](pbl-attitude-scientific-field-moderator-null.md) — related
 - [Digital tool use in secondary mathematics and science classes has a medium positive effect on student learning outcomes (g = 0.65)](digital-tools-secondary-math-science-positive-effect.md) — related
 - [Digital tool use shows positive effects on student attitudes toward the subject in an explorative analysis](digital-tools-attitude-effects-explorative-analysis.md) — possibly the same claim (merge candidate)

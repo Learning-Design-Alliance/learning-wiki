@@ -8,11 +8,12 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-26
 evidence_strength: moderate
-newest_evidence: 2012
+newest_evidence: 2013
+source_checked: 2026-12-17
 sources:
   - id: burnette-2012
     resource: "https://doi.org/10.1037/a0029531"
-    title: "Burnette, J. L., O'Boyle, E., VanEpps, E. M., Pollack, J. M., & Finkel, E. J. (2012). Mindsets Matter: A Meta-Analytic Review of Implicit Theories and Self-Regulation. Psychological Bulletin. https://doi.org/10.1037/a0029531"
+    title: "Burnette, J. L., O'Boyle, E., VanEpps, E. M., Pollack, J. M., & Finkel, E. J. (2013). Mind-sets matter: A meta-analytic review of implicit theories and self-regulation. *Psychological Bulletin, 139*(3). https://doi.org/10.1037/a0029531"
     author: "Burnette, J. L., O'Boyle, E., VanEpps, E. M., Pollack, J. M., & Finkel, E. J."
     q: 4
     i: "?"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r?` · `q4`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q4 i?` Across achievement domains and populations, implicit theories predicted self-regulatory processes that in turn predicted goal achievement. [→ Burnette 2012](#burnette-2012)
@@ -33,11 +34,11 @@ sources:
 
 ### Burnette 2012
 
-Burnette, J. L., O'Boyle, E., VanEpps, E. M., Pollack, J. M., & Finkel, E. J. (2012). Mindsets Matter: A Meta-Analytic Review of Implicit Theories and Self-Regulation. Psychological Bulletin. https://doi.org/10.1037/a0029531
+Burnette, J. L., O'Boyle, E., VanEpps, E. M., Pollack, J. M., & Finkel, E. J. (2013). Mind-sets matter: A meta-analytic review of implicit theories and self-regulation. *Psychological Bulletin, 139*(3). https://doi.org/10.1037/a0029531
 
 `q4 · i?` · `quant-synthesis · r?`
 
-Random-effects meta-analysis of 113 samples (total unique N = 28,217; 68% academic domains; ages 5-42) demonstrated that "implicit theories predict distinct self-regulatory processes, which, in turn, predict goal achievement." No printed effect size for the achievement link appears in the supplied text.
+Random-effects meta-analysis (k = 113; total unique N = 28,217; 68% academic domains; ages 5-42) demonstrated that "implicit theories predict distinct self-regulatory processes, which, in turn, predict goal achievement." No printed effect size for the achievement link appears in the supplied text.
 
 > "meta-analytic results (total unique N = 28,217; k = 113) across diverse achievement domains (68% academic) and populations (age range = 5-42; 10 different nationalities; 58% from United States; 44% female) demonstrated that implicit theories predict distinct self-regulatory processes, which, in turn, predict goal achievement."
 

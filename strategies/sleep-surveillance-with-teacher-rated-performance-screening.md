@@ -46,7 +46,7 @@ The article recommends monitoring sleep and its school-performance correlates in
 - [Only 22.34% of Chinese school-aged children get sufficient sleep (≥10 hours), while 37.96% have short sleep duration (<9 hours)](../claims/insufficient-sleep-prevalence-chinese-children.md) [+W]
 - [The association between sleep duration and school performance is nonlinear (p = 0.04) in generalized additive models](../claims/nonlinear-sleep-duration-school-performance-association.md) [+W]
 - [Short sleep duration (<9 hours) at follow-up is associated with impaired academic achievement, while baseline sleep duration did not significantly predict later school performance](../claims/short-sleep-duration-academic-achievement-longitudinal.md) [+W]
-- [Persistent sleep problems (DIMS at both ages 7–9 and 11–13) increase the risk of poor academic performance even after adjusting for mental health, gender, pubertal status and SES](../claims/persistent-dims-poor-academic-performance.md) [+W]
+- [Persistent sleep problems (DIMS at both ages 7–9 and 11–13) are associated with higher odds of poor academic performance even after adjusting for mental health, gender, pubertal status and SES (observational; cannot show cause)](../claims/persistent-dims-poor-academic-performance.md) [+W]
 
 ## Related Patterns
 - [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening

@@ -70,3 +70,5 @@ The discussion of Model 2 reports that after entering EPM and SJT scores, the mi
 - [First-sitting MRCP Part 1 pass rates are univariably associated with age, sex, ethnicity, graduate status, parental occupation and school type](mrcp-part1-univariable-sociodemographic-associations.md) — related
 - [Gateway students enter UK medical school with substantially lower A-level attainment and UCAT scores than SEMED students (Cohen's d = 1.254 and 1.066)](gateway-lower-entry-attainment-aptitude.md) — related
 - [SEMED students score higher on EPM at graduation, and course type remains a significant predictor after controlling for entry attainment, though explained variance drops from 6.4% to 1.6%](gateway-lower-epm-outcomes.md) — related
+- [The primary-outcome difference remained similar when sex was added to the model, but the analysis could not fully separate assessment condition from sex](educaplay-sex-sensitivity-analysis.md) — related
+- [Male sex was associated with higher adjusted post-intervention DTI total scores, with no evidence the intervention effect differed by sex](sex-associated-with-dti-total-no-effect-modification.md) — related

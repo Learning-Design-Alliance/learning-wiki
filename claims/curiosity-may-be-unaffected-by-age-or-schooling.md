@@ -8,12 +8,12 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-10-17
 evidence_strength: weak
-newest_evidence: 2011
-recheck_by: 2016
+newest_evidence: 2012
+recheck_by: 2017
 sources:
   - id: jirout-2011
     resource: "https://doi.org/10.1016/j.dr.2012.04.002"
-    title: "Jirout, J. & Klahr, D. (2011). Children's scientific curiosity: In search of an operational definition of an elusive concept. Developmental Review (in press, draft). https://www.sciencedirect.com/journal/developmental-review [doi:10.1016/j.dr.2012.04.002](https://doi.org/10.1016/j.dr.2012.04.002)"
+    title: "Jirout, J. & Klahr, D. (2012). Children's scientific curiosity: In search of an operational definition of an elusive concept. Developmental Review, 32(2), 125-160 (in press, draft). https://www.sciencedirect.com/journal/developmental-review [doi:10.1016/j.dr.2012.04.002](https://doi.org/10.1016/j.dr.2012.04.002)"
     author: "Jirout, J. & Klahr, D."
     q: 2
     i: "?"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r?` · `q2`
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2016**: baselines and conditions change
+> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2017**: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Preliminary cross-sectional analyses of preschool through first-grade children suggest curiosity may be unaffected by age or schooling. [→ Jirout 2011](#jirout-2011)
@@ -34,7 +34,7 @@ sources:
 
 ### Jirout 2011
 
-Jirout, J. & Klahr, D. (2011). Children's scientific curiosity: In search of an operational definition of an elusive concept. Developmental Review (in press, draft). https://www.sciencedirect.com/journal/developmental-review [doi:10.1016/j.dr.2012.04.002](https://doi.org/10.1016/j.dr.2012.04.002)
+Jirout, J. & Klahr, D. (2012). Children's scientific curiosity: In search of an operational definition of an elusive concept. Developmental Review, 32(2), 125-160 (in press, draft). https://www.sciencedirect.com/journal/developmental-review [doi:10.1016/j.dr.2012.04.002](https://doi.org/10.1016/j.dr.2012.04.002)
 
 `q2 · i?` · `associational · r?`
 

@@ -54,3 +54,4 @@ Chi-square analyses of survey responses on restorative material use (Fig. 3, N =
 - [Exploratory gender differences in confidence for three procedures were not statistically significant after Holm adjustment for multiple comparisons.](gender-confidence-differences-nonsignificant-after-holm-adjustment.md) — related
 - [Frequency of MIH patient encounters differs significantly by dentist age group](mih-encounters-age-group-differences.md) — related
 - [Yellow/brown defects are the most commonly observed MIH presentation, with enamel breakdown more often seen than white defects](mih-clinical-presentation-observations.md) — related
+- [Higher MIH knowledge scores independently increased the likelihood of selecting resin composite restoration in the first anterior MIH case](mih-knowledge-predicts-resin-composite-selection-anterior.md) — related

@@ -57,3 +57,4 @@ Meta-analysis comparing XR training to dry lab training on GEARS scores. The res
 - [Novice participants significantly improve dry-lab M-GEARS technical skill scores from attempt 1 to attempt 2 in a four-day core robotic skills curriculum](dry-m-gears-significant-improvement-four-day-curriculum.md) — related
 - [Fellows improved their overall scores on DVSS virtual reality exercises over the 5-day intensive dry- and wet-lab course, with steeper gains for those starting with lower scores](dvss-score-improvement-five-day-course.md) — related
 - [VR simulator training improves tissue-exercise performance only in trainees with low baseline robotic skills, indicating a need for tailored curricula](vr-training-benefit-limited-to-low-baseline-trainees.md) — related
+- [Dry lab training is associated with higher post-test technical performance than virtual reality robotic training in the pooled meta-analysis](dl-higher-posttest-technical-performance-pooled.md) — related

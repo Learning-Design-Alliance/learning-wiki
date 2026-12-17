@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-19
 evidence_strength: moderate
-newest_evidence: 2018
+newest_evidence: 2020
 sources:
   - id: byungsoo-kim-2018
-    resource: "https://doi.org/10.1145/1122445.1122456"
-    title: "Byungsoo Kim, Hongseok Suh, Jaewe Heo, and Youngduck Choi. (2018). AI-Driven Interface Design for Intelligent Tutoring System Improves Student Engagement. In Woodstock '18: ACM Symposium on Neural Gaze Detection, June 03–05, 2018, Woodstock, NY. https://doi.org/10.1145/1122445.1122456"
+    resource: "https://doi.org/10.48550/arXiv.2009.08976"
+    title: "Byungsoo Kim, Hongseok Suh, Jaewe Heo, and Youngduck Choi. (2020). AI-Driven Interface Design for Intelligent Tutoring System Improves Student Engagement. arXiv:2009.08976. [doi:10.48550/arXiv.2009.08976](https://doi.org/10.48550/arXiv.2009.08976)"
     author: Byungsoo Kim, Hongseok Suh, Jaewe Heo, and Youngduck Choi
     q: 2
     i: "?"
@@ -24,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In an A/B test on new Santa users, the page design A with the radar chart increased conversion rate by 22.68%, ARPU by 17.23%, total profit by 25.13% and the average number of free questions consumed by 11.78% relative to the same page without the radar chart. [→ Byungsoo Kim 2018](#byungsoo-kim-2018)
@@ -33,7 +33,7 @@ sources:
 
 ### Byungsoo Kim 2018
 
-Byungsoo Kim, Hongseok Suh, Jaewe Heo, and Youngduck Choi. (2018). AI-Driven Interface Design for Intelligent Tutoring System Improves Student Engagement. In Woodstock '18: ACM Symposium on Neural Gaze Detection, June 03–05, 2018, Woodstock, NY. https://doi.org/10.1145/1122445.1122456
+Byungsoo Kim, Hongseok Suh, Jaewe Heo, and Youngduck Choi. (2020). AI-Driven Interface Design for Intelligent Tutoring System Improves Student Engagement. arXiv:2009.08976. [doi:10.48550/arXiv.2009.08976](https://doi.org/10.48550/arXiv.2009.08976)
 
 `q2 · i?` · `causal · r2`
 

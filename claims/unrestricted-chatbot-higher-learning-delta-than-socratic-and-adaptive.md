@@ -95,3 +95,4 @@ Linear mixed model on all 500 per-question learning-delta change scores with par
 - Students using the redesigned tutor achieved significantly higher post-test scores than control students, controlling for pre-test scores — related
 - [No significant between-group differences in pre-test, post-test, or improvement (delta) performance scores across the three training mixes](no-between-group-delta-differences-pt-cl-mixes.md) — reports the opposite
 - [Intelligent tutoring systems show generally positive effects on learning, whereas naive chatbots delivering pre-digested answers limit reflection and critical engagement](pedagogically-aligned-ai-enhances-outcomes.md) — reports the opposite
+- [Direction of effects varies by AI role: tutor/mentor systems favored AI in 5 of 6 studies (83%) and feedback generators in 8 of 10 (80%), versus simulation-only in 1 of 5 (20%)](ai-vp-effect-varies-by-ai-role.md) — related

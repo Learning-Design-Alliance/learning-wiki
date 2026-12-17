@@ -9,7 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-04
+source_checked: 2026-12-17
 sources:
   - id: yang-2026
     resource: "https://doi.org/10.48550/arxiv.2609.10939"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Students trained with the multi-agent AI standardized patient system achieved higher final examination scores than the structured control group, with a large standardized effect size. [→ Yang 2026](#yang-2026)
@@ -93,7 +93,7 @@ Linear-model analysis of the same randomized comparison confirmed the exam-score
 - [Communication simulation training raises senior medical students' informed consent OSCE scores under the UCD rubric versus standard clinical learning (mean grade C to B+, effect size 0.79)](cst-improves-consent-osce-ucd-rubric.md) — related
 - [Baseline OSCE scores on the generative AI platform did not differ between the podcast and control groups](ai-osce-baseline-scores-equivalent-groups.md) — related
 - [Free practice of physical examinations raises OSCE physical examination scores by about five percentage points, enough for a grade jump](physical-exam-free-practice-grade-jump.md) — related
-- [Video-based remediation significantly improves total and subcomponent OSCE scores and self-efficacy of final-year medical students](video-remediation-improves-osce-scores-self-efficacy.md) — related
+- [Final-year medical students' total and subcomponent OSCE scores and self-efficacy rose significantly across a clerkship with video-based remediation, in an uncontrolled pre/post comparison](video-remediation-improves-osce-scores-self-efficacy.md) — related
 - [Computer-assisted learning (virtual patients, digital lectures, video demonstration) is well received and may improve understanding, while eVoting shows no significant exam impact](computer-assisted-learning-dental-materials.md) — related
 - [Corrective feedback with suggestions on how to improve is associated with higher clinical reasoning performance in final practical examinations](corrective-feedback-with-suggestions-improves-clinical-reasoning.md) — related
 - [Questionnaire-based and LLM-based reflection produced comparable exam performance, apparently better than slide review, with no significant differences (Study 2)](questionnaire-and-llm-reflection-comparable-study2.md) — related

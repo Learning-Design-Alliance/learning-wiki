@@ -64,3 +64,4 @@ Post-program satisfaction questionnaire (N = 71, five-point scale) covering desi
 - [Experimental-group teachers reported high social validity for the brief praise training programme](high-social-validity-brief-praise-training.md) — related
 - [85% of experimental-group students expressed overall satisfaction with the AI-integrated platform's learning experience](85-percent-satisfaction-ai-platform.md) — related
 - [Participants evaluated the Microsim pre-course programme favourably, with 79% willing to recommend it to colleagues](microsim-favourable-user-evaluation.md) — related
+- [Participants rate the AR childbirth simulator favorably on usability and educational value](positive-perception-ar-birth-simulator.md) — related

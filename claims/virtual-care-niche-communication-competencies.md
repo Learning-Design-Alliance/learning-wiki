@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Virtual care placements uniquely developed niche communication skills, including virtual group facilitation and virtual client communication
-description: Virtual care placements uniquely developed niche communication skills, including virtual group facilitation and virtual client communication
+title: Learners and preceptors reported niche communication skills developed through virtual care placements, including virtual group facilitation and virtual client communication
+description: Learners and preceptors reported niche communication skills developed through virtual care placements, including virtual group facilitation and virtual client communication
 id: virtual-care-niche-communication-competencies
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: weak
 newest_evidence: 2024
+source_checked: 2026-12-17
 sources:
   - id: gill-monique-2024
     resource: "https://doi.org/10.1177/00084174231190768"
@@ -20,11 +21,11 @@ sources:
     rigour: 3
 ---
 
-# Virtual care placements uniquely developed niche communication skills, including virtual group facilitation and virtual client communication
+# Learners and preceptors reported niche communication skills developed through virtual care placements, including virtual group facilitation and virtual client communication
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Learners and preceptors in virtual care cases identified skills specific to the virtual context, such as picking up subtle non-verbal cues remotely and moderating virtual groups. [→ Gill Monique 2024](#gill-monique-2024)

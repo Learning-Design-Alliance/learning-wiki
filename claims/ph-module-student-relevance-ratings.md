@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Most medical students rated the planetary health sessions relevant or highly relevant (83%) and reported significant or extremely significant learning (66.7%)"
-description: "Most medical students rated the planetary health sessions relevant or highly relevant (83%) and reported significant or extremely significant learning (66.7%)"
+title: "Most medical students in two classes at one Brazilian school rated the planetary health sessions relevant or highly relevant (83%) and reported significant or extremely significant learning (66.7%)"
+description: "Most medical students in two classes at one Brazilian school rated the planetary health sessions relevant or highly relevant (83%) and reported significant or extremely significant learning (66.7%)"
 id: ph-module-student-relevance-ratings
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Most medical students rated the planetary health sessions relevant or highly relevant (83%) and reported significant or extremely significant learning (66.7%)
+# Most medical students in two classes at one Brazilian school rated the planetary health sessions relevant or highly relevant (83%) and reported significant or extremely significant learning (66.7%)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
@@ -46,7 +46,7 @@ Zandavalli RB, Stein AT, de Camargo TS. (2024). Systems approach in planetary he
 
 `q2 · i?` · `causal · r1`
 
-Qualitative content analysis (Bardin) of open-ended student responses in the mixed-methods evaluation; the article reports the quoted relevance rating, with the methodology praised for active participation, creativity, and interactivity.
+Answers of the 90 students in two classes to the open-ended question "Did you find these PH sessions relevant? How much so?", grouped into categories (Table 3: 75 of 90 relevant or highly relevant), with the qualitative data analysed by Bardin's content analysis; the article reports the quoted relevance rating, with the methodology praised for active participation, creativity, and interactivity.
 
 > "The general perception of the students regarding the relevance of the PH sessions was that the majority (83%) found them relevant or highly relevant (Table 3)."
 

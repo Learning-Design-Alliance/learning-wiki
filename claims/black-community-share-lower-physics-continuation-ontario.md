@@ -45,7 +45,7 @@ Mixed-effects linear regression (RQ1) on eleven years of Ontario school-level en
 
 
 ## Related Claims
-- [Racial demographics other than Indigenous identity show no significant effect on the gender gap in physics continuation, including the proportion of Black residents](racial-demographics-null-gender-gap-effect.md) — related
+- [Community racial demographics other than the Indigenous proportion, including the proportion of Black residents, did not significantly predict the gender gap in physics continuation](racial-demographics-null-gender-gap-effect.md) — related
 - [Community demographics predict the overall physics continuation rate far better than they predict the male-female gender gap in continuation](demographics-predict-scr-better-than-gender-gap.md) — related
 - [A higher proportion of Indigenous residents in a school's community predicts higher physics continuation rates and a smaller male-female gender gap in continuation](indigenous-community-share-higher-physics-continuation.md) — related
 - [Physics has the greatest attrition of any STEM stream: 66% of male and 81% of female grade 10 science students do not continue to grade 12 physics](physics-greatest-attrition-grade-10-to-12.md) — related

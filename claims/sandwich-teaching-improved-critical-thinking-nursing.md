@@ -76,3 +76,4 @@ Domain-level analysis of the same CTDI-CV data: systematization ability improved
 - [PBL-CBL teaching was associated with higher critical thinking disposition scores than LBL across CCTDI-adapted questionnaire traits](pbl-cbl-higher-critical-thinking-dispositions.md) — related
 - [Structured PEARLS debriefing is associated with higher critical thinking disposition across all seven CTDI-CV dimensions](debriefing-higher-critical-thinking-disposition.md) — related
 - [TFC improved critical thinking disposition on the CTDI, with no significant improvement on the systematicity subscale](tfc-improves-critical-thinking-disposition.md) — related
+- [All evaluated critical-thinking disposition domains and the total score were higher in the CBL-SS group and remained significant after FDR correction](cbl-ss-critical-thinking-disposition-higher.md) — related

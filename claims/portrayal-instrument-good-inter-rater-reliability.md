@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The purpose-developed portrayal instrument showed good inter-rater reliability, with ICCs of 0.62–0.82 across assessor pairs
-description: The purpose-developed portrayal instrument showed good inter-rater reliability, with ICCs of 0.62–0.82 across assessor pairs
+title: The purpose-developed portrayal instrument showed good inter-rater reliability, with ICCs of 0.62–0.82 for one assessor pair
+description: The purpose-developed portrayal instrument showed good inter-rater reliability, with ICCs of 0.62–0.82 for one assessor pair
 id: portrayal-instrument-good-inter-rater-reliability
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-17
 sources:
   - id: pritchard-shane-a-2020
     resource: "https://doi.org/10.1186/s12909-020-02382-0"
@@ -20,15 +21,15 @@ sources:
     rigour: 1
 ---
 
-# The purpose-developed portrayal instrument showed good inter-rater reliability, with ICCs of 0.62–0.82 across assessor pairs
+# The purpose-developed portrayal instrument showed good inter-rater reliability, with ICCs of 0.62–0.82 for one assessor pair
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Pritchard Shane A. 2020: no comparison group (read from the study by two models, 2026-11-08)
 
 ## Subclaims
-`q3 i?` ICC agreement ranged from 0.62 to 0.82 for total and sub-group scores, which the authors describe as a good level of reliability justifying use of average assessor ratings. [→ Pritchard Shane A. 2020](#pritchard-shane-a-2020)
+`q3 i?` For assessor pair 1, ICC agreement ranged from 0.62 to 0.82 for total and sub-group scores, which the authors describe as a good level of reliability justifying use of average assessor ratings. [→ Pritchard Shane A. 2020](#pritchard-shane-a-2020)
 
 ## Evidence
 
@@ -55,3 +56,4 @@ Inter-rater reliability analysis using intraclass correlation coefficients on bl
 - [The CTCS-SP shows good inter-rater reliability, with an ICC of .84 for the mean competence score](ctcs-sp-good-inter-rater-reliability.md) — related
 - [VRDC assessments showed strong inter-rater reliability across all five managerial competencies (rwg = 0.82–0.95; ICC(2) = 0.76–0.92)](vrdc-strong-inter-rater-reliability.md) — related
 - [Acceptable reliability of single-encounter work-based assessment instruments can be achieved with a sample of 10 encounters, but assessor sampling matters](mini-cex-reliability-ten-encounters-assessor-sampling.md) — related
+- [Validity evidence for pandemic-adapted assessments was strikingly limited, confined to inter-rater reliability in a minority of studies](covid19-validity-evidence-limited.md) — related

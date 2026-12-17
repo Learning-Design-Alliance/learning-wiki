@@ -45,5 +45,5 @@ From the national instructor interview study, the article reports domain differe
 
 
 ## Related Claims
-- [Instructors identify every Modeling Framework subtask as an important learning outcome for upper-division optics and electronics labs](instructors-identify-all-modeling-subtasks-important.md) — a broader claim this one bears on
+- [Instructors of optics and electronics labs, mostly upper-division, identify every Modeling Framework subtask as an important learning outcome](instructors-identify-all-modeling-subtasks-important.md) — a broader claim this one bears on
 - [Making measurements was the most commonly prioritized subtask and enacting revisions the least](measurements-most-revisions-least-prioritized.md) — related

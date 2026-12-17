@@ -31,7 +31,7 @@ A Delphi-developed checklist created by Kocyigit et al. for expert-observed asse
 - [The proportion of successful attempts on key PBLS actions rose significantly from pre-test to post-test after training, in one uncontrolled pre-post study](../claims/simulation-pbls-increases-successful-attempts.md) [+W]
 - [The created test tasks showed high validity (β = 0,97) via a Delphi procedure with 10 experts](../claims/test-validity-delphi-beta-097.md) [+W]
 - [Caregivers of children with Rett syndrome have limited baseline PBLS proficiency prior to training](../claims/rett-caregivers-low-baseline-pbls-proficiency.md) [+W]
-- [Simulation-based PBLS training increases caregiver confidence and satisfaction with training](../claims/simulation-pbls-increases-caregiver-confidence.md) [+W]
+- [After simulation-based PBLS training, caregivers report high confidence and satisfaction with the training (measured only after training)](../claims/simulation-pbls-increases-caregiver-confidence.md) [+W]
 
 ## Related Products and Programmes
 -

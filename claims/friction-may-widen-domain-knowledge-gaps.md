@@ -46,5 +46,5 @@ Authors' interpretation in the discussion, based on thematic evidence that stude
 
 ## Related Claims
 - [Without explicit guidance and scaffolding, unguided GenAI use may disproportionately benefit already advantaged students and widen performance gaps](unguided-genai-benefits-advantaged-students.md) — related
-- [Justifications for accepting flawed suggestions were dominated by vague endorsement and heuristic reasoning, and most students rejecting the fabricated suggestion did not notice the fabrication](justifications-reveal-superficial-evaluation-gaps.md) — related
+- [Justifications for accepting flawed suggestions were dominated by vague endorsement and heuristic reasoning, and most students who rejected the fabricated suggestion as contradicting their hypothesis did not notice the fabrication](justifications-reveal-superficial-evaluation-gaps.md) — related
 - [Requiring written justification reduces acceptance of flawed AI writing suggestions (65% to 41%) without reducing acceptance of sound suggestions (81% vs. 86%)](written-justification-reduces-flawed-suggestion-acceptance.md) — related

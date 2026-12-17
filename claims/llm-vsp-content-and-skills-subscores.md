@@ -48,3 +48,4 @@ Matched-sample comparison of OSCE subscores. The article reports statistically s
 - [LLM-VSP self-practice improves medical history-taking performance in matched comparison (Cohen d=0.52)](llm-vsp-improves-history-taking-matched.md) — related
 - [Regression confirms robust intervention effect after covariate adjustment (B=3.924)](llm-vsp-regression-robust-effect.md) — related
 - [ITT sensitivity analysis shows effect persists and enlarges (d=0.70)](llm-vsp-itt-sensitivity-effect.md) — related
+- [The AMTES score associates more strongly with the OSCE history-content subscore than with the communication block](amtes-content-vs-communication-association.md) — related

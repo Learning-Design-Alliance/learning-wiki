@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2013
+source_checked: 2026-12-17
 sources:
   - id: benjamin-m-zwickl-2013
     resource: "https://doi.org/10.1119/1.4875924"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Modeling provides a natural way to discuss systematic error in the laboratory: students connect error sources to model assumptions and idealizations and refine models or apparatus to reduce systematic error. [→ Benjamin M. Zwickl 2013](#benjamin-m-zwickl-2013)
@@ -47,4 +48,4 @@ Theoretical argument from the paper's section on the modeling framework: systema
 ## Related Claims
 - [Preliminary observation: in a short lab activity students spent about twice as much time on measurement tools as on the physical system, and students who did not articulate model simplifications struggled to connect to limitations](preliminary-measurement-tool-time-twice-physical-system.md) — related
 - [Students in an upper-division physics lab engage in meaningful modeling of measurement tools, not just knob-turning](students-meaningfully-model-measurement-tools.md) — related
-- [Students in the transformed course show preliminary evidence of internalizing modeling practices in later weeks without explicit prompts](preliminary-internalization-later-weeks.md) — a narrower finding that bears on this claim
+- [Authors report a preliminary, unquantified indication that students in the transformed course compare and refine models in later weeks, with internalization left for future study](preliminary-internalization-later-weeks.md) — a narrower finding that bears on this claim

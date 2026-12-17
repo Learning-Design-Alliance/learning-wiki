@@ -47,11 +47,12 @@ The article's central recommendation is that "combining a targeted physician pra
 - [After training, physician use of the Mini-Cog rose from 21% to 93% and AD-8 use from 7% to 57% among region G physicians queried at both time points](../claims/mini-cog-ad8-use-increased-post-training.md) [+W]
 - [Most trained physicians (74%) reported making a community resource referral at least monthly in the 6 months after training](../claims/monthly-referral-frequency-post-training.md) [+W]
 - [At one year post-training, region G physicians reported changed screening procedures (87%), designated dementia care coordinators (46%), and recent Project C.A.R.E. referrals (93%)](../claims/one-year-practice-pattern-changes.md) [+W]
-- [Physician-initiated referrals to community dementia services rose from almost none before the project to approximately 160 over two years post-training](../claims/physician-community-referrals-increased.md) [+W]
+- [Physician-initiated referrals to community dementia services rose from almost none before the project to more than 160 over about two years post-training (approximately 60 in two regions and over 100 in a third)](../claims/physician-community-referrals-increased.md) [+W]
 
 ## Related Strategies
 
 - [Train an interprofessional workforce for dementia care coordination and care transitions](interprofessional-dementia-care-coordination-training.md)
+- [Offer flexible, accessible geriatrics teaching formats (microlearning, e-learning, case-based videoconferencing) during postgraduate training](flexible-geriatrics-teaching-forms-postgraduate.md)
 
 ## Examples
 -

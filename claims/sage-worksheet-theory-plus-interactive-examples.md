@@ -45,7 +45,7 @@ Descriptive statement from the article's analysis of SageMathCloud resources, il
 
 
 ## Related Claims
-- [Interactive elements (worksheets and computer exercises) helped students better understand the lecture's content, with the worksheet-supported exam question answered about two-thirds correctly versus usually well under half on similar questions](interactive-elements-improve-content-understanding-atomistic-modeling.md) — related
+- [Interactive elements (worksheets and computer exercises) helped students better understand the lecture's content, with students scoring about two-thirds of the points on the worksheet-supported exam question versus usually well under half on similar questions](interactive-elements-improve-content-understanding-atomistic-modeling.md) — related
 - [Some students found the guided-inquiry worksheet activities insufficiently thought-provoking and the data exchange troublesome](students-criticize-inquiry-worksheets-low-thinking.md) — related
 - [GeoGebra instruction with guided discovery worksheets produced significantly higher quadratic functions achievement than textbook-based instruction in a randomized pretest-posttest experiment](geogebra-guided-discovery-quadratic-achievement-gain.md) — related
 - [High school students report they learn best through interactive, hands-on projects, real-world applications, and discussions rather than lectures, note-taking, and worksheets](students-report-hands-on-learning-most-effective.md) — related

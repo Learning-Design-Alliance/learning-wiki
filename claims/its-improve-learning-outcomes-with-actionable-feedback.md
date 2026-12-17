@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2605.09624"
     title: "Dongming Mei, Katherine Moore, and Ben Sayler. (2026). Preparing Students for AI-Powered Materials Discovery: A Workflow-Aligned Framework for AI Literacy, Equity, and Scientific Judgment. https://arxiv.org/abs/2605.09624 [doi:10.48550/arxiv.2605.09624](https://doi.org/10.48550/arxiv.2605.09624)"
     author: Dongming Mei, Katherine Moore, and Ben Sayler
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # Intelligent tutoring systems can improve learning outcomes, particularly with immediate actionable feedback
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r2` · `q2`
+> **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Meta-analytic evidence indicates intelligent tutoring systems can improve learning outcomes, particularly when systems provide immediate, actionable feedback aligned with clear learning objectives. [→ Dongming Mei 2026](#dongming-mei-2026)
+`q1 i?` A conceptual framework paper on AI literacy states, citing meta-analyses by VanLehn and by Kulik and Fletcher rather than evidence of its own, that intelligent tutoring systems can improve learning outcomes, particularly when systems provide immediate, actionable feedback aligned with clear learning objectives. [→ Dongming Mei 2026](#dongming-mei-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Dongming Mei, Katherine Moore, and Ben Sayler. (2026). Preparing Students for AI-Powered Materials Discovery: A Workflow-Aligned Framework for AI Literacy, Equity, and Scientific Judgment. https://arxiv.org/abs/2605.09624 [doi:10.48550/arxiv.2605.09624](https://doi.org/10.48550/arxiv.2605.09624)
 
-`q2 · i?` · `theoretical · r2`
+`q1 · conceptual framework article · i?` · `theoretical · r2`
 
 The paper, a workshop-informed white paper and curriculum-oriented position article rather than a review, attributes this to meta-analyses by VanLehn and by Kulik and Fletcher, stating that 'ITS can improve learning outcomes, particularly when systems provide immediate, actionable feedback.' No pooled effect size is printed in the paper's account.
 
@@ -61,3 +61,4 @@ The paper, a workshop-informed white paper and curriculum-oriented position arti
 - [VanLehn (2011) found step-based intelligent tutoring systems nearly as effective as average human tutors, and both more effective than no tutoring but less effective than expert human tutors](vanlehn-2011-step-based-its-nearly-average-human-tutors.md) — a narrower finding that bears on this claim
 - [A minimalist approach to intelligence and adaptivity can still achieve practical success at scale in real classrooms](a-little-intelligence-can-go-a-long-way.md) — related
 - [Frequent, timely, actionable feedback improves learning, and AI mentors can help provide it under oversight](ai-mentor-frequent-feedback-improves-learning.md) — a broader claim this one bears on
+- [Direction of effects varies by AI role: tutor/mentor systems favored AI in 5 of 6 studies (83%) and feedback generators in 8 of 10 (80%), versus simulation-only in 1 of 5 (20%)](ai-vp-effect-varies-by-ai-role.md) — a narrower finding that bears on this claim

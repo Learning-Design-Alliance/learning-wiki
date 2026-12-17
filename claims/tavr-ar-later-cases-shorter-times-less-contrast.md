@@ -49,3 +49,4 @@ Retrospective comparison of prospectively collected intraoperative measures betw
 - [Device success and 30-day mortality did not differ significantly between early- and late-experience TAVR groups for native AR](tavr-ar-outcomes-not-different-across-learning-curve.md) — related
 - [The late-experience group had a higher comorbidity burden, including pulmonary hypertension, chronic kidney disease, coronary artery disease, and lower LVEF](tavr-ar-later-group-higher-comorbidity-burden.md) — related
 - [Extubation in the operating room was significantly higher in the late-experience group, while ICU and hospital stay did not differ](tavr-ar-extubation-in-or-higher-later-group.md) — related
+- [In controlled trials, simulation improves technical accuracy and reduces contrast volume, but total procedure time is the least responsive outcome](ir-simulation-controlled-trials-mixed-outcomes.md) — related

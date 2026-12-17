@@ -9,6 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2023
+source_checked: 2026-12-17
 sources:
   - id: a-m-phillips-2023
     resource: "https://doi.org/10.1103/physrevphyseducres.19.010121"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Students in the oscillator project maneuvered between production and critique practices in complex, non-linear ways that the metamodel can describe. [→ A. M. Phillips 2023](#a-m-phillips-2023)

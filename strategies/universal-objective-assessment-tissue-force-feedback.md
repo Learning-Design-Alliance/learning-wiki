@@ -55,6 +55,7 @@ The review concludes that focused training on tissue handling, manipulation, and
 - [Develop more sensitive laparoscopic instruments that allow accurate haptic feedback during training](sensitive-instruments-haptic-feedback-laparoscopic-training.md)
 - [Incorporate tool visibility and grip angle sensors into motion-tracked surgical skill assessment setups](add-visibility-grip-sensors-to-skill-assessment.md)
 - [Use haptic devices and direct skill interaction in future VR nursing programs](haptic-devices-future-vr-nursing-strategy.md)
+- [Comparatively evaluate feedback delivered before, during, and after training to determine which timing optimizes robotic skills training](compare-feedback-timing-modalities-robotic-training.md)
 
 ## Examples
 -

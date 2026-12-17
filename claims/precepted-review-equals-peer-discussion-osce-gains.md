@@ -46,7 +46,7 @@ Independent t-tests comparing post-remediation scores between the preceptor feed
 
 
 ## Related Claims
-- [Video-based remediation significantly improves total and subcomponent OSCE scores and self-efficacy of final-year medical students](video-remediation-improves-osce-scores-self-efficacy.md) — a broader claim this one bears on
+- [Final-year medical students' total and subcomponent OSCE scores and self-efficacy rose significantly across a clerkship with video-based remediation, in an uncontrolled pre/post comparison](video-remediation-improves-osce-scores-self-efficacy.md) — a broader claim this one bears on
 - [Students report higher educational satisfaction with precepted video review than with peer discussion](precepted-review-higher-satisfaction-than-peer-discussion.md) — related
 - [Among low-baseline-performing students, preceptor feedback yields a pronounced improvement in patient–physician interaction scores](low-performers-preceptor-feedback-improves-ppi.md) — related
 - [Self-, peer-, and instructor-feedback within SDTS show no statistically significant differences in post-training OSCE performance](feedback-modality-no-significant-difference.md) — related

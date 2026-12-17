@@ -220,3 +220,18 @@ not_yet_extracted:
   - "No student gave the correct ConcepTest answer before discussion more than 80% of the time."
   - "MPEX concept and reality-link clusters, algebra-based 1998: favorable 68% and 67% before and after; unfavorable 11% to 14% and 12% to 15%."
   - "Course evaluations: 4.5 (calculus-based) and 3.4 (algebra-based) on a 1-5 scale."
+
+# Values CALCULATED from this record's reported results (maintainer, 2026-12-16). None is printed by
+# the source; each is recomputed from its inputs by check_observations.py. See observations/SCHEMA.md,
+# "Derived values".
+derived:
+  - id: ratio-incorrect-to-correct-vs-correct-to-incorrect
+    metric: ratio
+    value: 5.333333
+    source: computed
+    method: ratio
+    inputs:
+      - {observation: incorrect-to-correct, field: estimate}
+      - {observation: correct-to-incorrect, field: estimate}
+    computed_by: claude/unspecified
+    note: "Calculated from the data reported in Crouch & Mazur (2001) (Figure 4 label (p. 972; read from the page image); Sec. III C, ConcepTest performance (pp. 972-973; read from the page image, where the text layer splits it around the Figure 4 caption); Figure 4 label 'correct to incorrect (6%)'); not reported by the source."

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-17
 sources:
   - id: dimitri-r-dounas-frazer-2017
     resource: "https://doi.org/10.1119/perc.2017.pr.024"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Four interviewed instructors reported that engaging students in iteration was not a goal of their activities, and three of them articulated a tension between the number of activities covered and the depth of engagement. [→ Dimitri R. Dounas-Frazer 2017](#dimitri-r-dounas-frazer-2017)
@@ -51,4 +52,4 @@ Results theme from the semistructured instructor interviews: "Four instructors s
 - [Almost all interviewed electronics lab instructors identified developing students' ability to troubleshoot as an important learning goal of the electronics course](instructors-value-troubleshooting-learning-goal.md) — related
 - [Instructors described model revisions as fixing computational mistakes and accounting for nonideal photodiode aspects such as finite active area and saturation](model-revisions-fix-errors-nonideal-photodiodes.md) — related
 - [Some instructors described students repeating data collection with unchanged apparatuses and procedures to improve the statistical precision of analyses](repeated-data-collection-improve-statistical-precision.md) — related
-- [Instructors identify every Modeling Framework subtask as an important learning outcome for upper-division optics and electronics labs](instructors-identify-all-modeling-subtasks-important.md) — related
+- [Instructors of optics and electronics labs, mostly upper-division, identify every Modeling Framework subtask as an important learning outcome](instructors-identify-all-modeling-subtasks-important.md) — related

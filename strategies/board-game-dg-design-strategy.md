@@ -17,7 +17,7 @@ sources:
 # Design game-based DG interventions around modeling, progressive challenge, and predictable payoffs
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 against) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 against) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article's game design rests on three evidence-informed facets: DG skills "are more likely to be improved when: (1) they are modeled by others"; (2) they are practiced and progressively challenged; and (3) outcomes are shown to be predictable. In Gem Heroes these were operationalized as adult scripted modeling of sidekick choices, sidekick-to-gem trades that make waiting pay off reliably, and incremental challenges such as the added power-crystal building component.

@@ -53,6 +53,7 @@ The article recommends that 'digital health and informatics should be longitudin
 - [Foster collaboration between medical school training and clinical practice, using clinical examples and practical exercises with digital health technology](clinical-examples-practical-exercises-digital-health-education.md)
 - [Integrate nutrition throughout medical training using a vertical spiral curriculum with practical teaching methods such as cooking lessons](vertical-spiral-nutrition-curriculum.md)
 - [Anchor oral-health content longitudinally across the medical curriculum with a learning spiral and interdisciplinary formats](learning-spiral-oral-health-curriculum-integration.md)
+- [Integrate GbL and NbS into public health curricula through co-production anchored in the Core Competencies framework](coproduction-gbl-nbs-curriculum-integration.md)
 
 ## Examples
 -

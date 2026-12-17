@@ -50,3 +50,4 @@ Feasibility was assessed by GP-reported outcomes in the prospective cohort study
 - [Under real-life conditions, FLUS image quality was rated acceptable or higher in 92.4% of patient examinations after training](gp-flus-image-quality-acceptable-92-percent.md) — related
 - [GPs perceived that FLUS changed tentative diagnosis and/or treatment and/or visitation plans in 32% of patients](gps-perceived-flus-management-impact-32-percent.md) — related
 - [GPs reported increased diagnostic confidence after FLUS in 75.8% of patients](gps-increased-diagnostic-confidence-after-flus-75-8-percent.md) — related
+- [Median task-completion time was 2.47 minutes for instructors and 1.07 minutes for trainees per QR-code-based recording task](short-task-completion-times-qr-attendance.md) — related

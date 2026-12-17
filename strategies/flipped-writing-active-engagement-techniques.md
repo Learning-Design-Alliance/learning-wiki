@@ -53,6 +53,7 @@ The article recommends that flipped writing instruction incorporate "the video s
 - [Provide captions or transcripts alongside videos to support accessibility](video-captions-transcripts-accessibility.md)
 - [Use short screencasts plus flipped-classroom homework to deliver computational tool instruction without lecture time](screencasts-flipped-homework-computation-strategy.md)
 - [Flip the classroom by assigning pre-recorded multimedia lectures rather than textbook readings as the pre-class material](assign-multimedia-prelectures-when-flipping.md)
+- [Incorporate flipped classroom pedagogy into clinical skills teaching for medical students using short interactive instructional videos](flipped-classroom-clinical-skills-teaching-strategy.md)
 
 ## Examples
 -

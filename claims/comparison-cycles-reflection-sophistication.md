@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: mixed
 newest_evidence: 2015
+source_checked: 2026-12-17
 sources:
   - id: ng-holmes-2015
     resource: "https://doi.org/10.1073/pnas.1505329112"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` By week 16, the control group shifted to lower levels of comment sophistication while the experimental group maintained higher levels despite removal of behavioural support. [→ N.G. Holmes 2015](#ng-holmes-2015)
@@ -68,7 +69,7 @@ Poisson-regression follow-up χ2 tests of proportions on maximum comment level. 
 
 ## Related Claims
 - [After comparison-cycle instruction, students were far more likely to identify and correctly interpret disagreements between their data and a physical model, sustained into a sophomore lab course](comparison-cycles-model-critique.md) — related
-- [Repeatedly instructed and graded comparison cycles in an introductory physics lab led over half of students to keep proposing or making changes to their experimental methods even after instructions were removed](comparison-cycles-sustained-method-changes.md) — related
+- [After repeatedly instructed and graded comparison cycles in an introductory physics lab, over half of students kept proposing or making changes to their experimental methods once instructions were removed, against almost none in the previous year's cohort](comparison-cycles-sustained-method-changes.md) — related
 - [The sophomore-lab gains appear not to be selection effects: continuing students were not exceptional in first-year behaviours, and continuing experimental and control students did not differ significantly on MBT or BEMA](sophomore-gains-not-selection-effects.md) — related
 - [Explicit week-2 scaffolding alone did not produce large behavioural change; the gains developed over repeated cycles across the course](support-alone-insufficient-behavioural-change.md) — related
 - [Scaffolded written reflections in physics courses help students reflect at higher levels](scaffolded-reflections-raise-reflection-levels.md) — related

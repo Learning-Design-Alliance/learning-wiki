@@ -54,3 +54,4 @@ The editorial describes Riikonen, Seitamaa-Hakkarainen and Hakkarainen's qualita
 - [Off-task activity appeared more common in the larger six-to-seven-member teams than in the compact teams, though not in every larger team](off-task-more-common-in-larger-making-teams.md) — related
 - [Much bodily-material coordination in touchscreen collaboration occurs in the space off the screen](bodily-material-interaction-off-screen.md) — a narrower finding that bears on this claim
 - [Teams with shared mental models synchronize more easily, while teams with inconsistent models suffer ineffective team processes](shared-models-synchronize-inconsistent-models-suffer.md) — related
+- [Team communication and active participation functioned as mechanisms for collaborative problem-solving in action learning teams](team-communication-collaborative-problem-solving-action-learning.md) — related

@@ -9,12 +9,13 @@ generated:
   at: 2026-12-11
 evidence_strength: weak
 newest_evidence: 2024
+source_checked: 2026-12-17
 sources:
   - id: mao-f-2024
     resource: "https://doi.org/10.3389/fpsyg.2024.1348006"
     title: "Mao F, Li Z, Qiu C and Fang Q (2024). Developing integrative practice on basic soccer skills to stimulate cognitive promotion for children and adolescents. Front. Psychol. 15:1348006. https://doi.org/10.3389/fpsyg.2024.1348006"
     author: Mao F, Li Z, Qiu C and Fang Q
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 2
@@ -23,11 +24,11 @@ sources:
 # A 10-week cognitive-motor training protocol produced better planning and visual search than motor training alone in young soccer players
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r2` · `q2`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 1 study · theoretical `r2` · `q1`
+> **Currency** · newest study 2024 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In a 10-week protocol at a soccer academy with six cognitive-motor drills emphasizing executive functions, attention, and problem solving, the CMT group outperformed controls in planning and visual search. [→ Mao F 2024](#mao-f-2024)
+`q1 i?` In a 10-week protocol at a soccer academy with six cognitive-motor drills emphasizing executive functions, attention, and problem solving, the CMT group outperformed controls in planning and visual search. [→ Mao F 2024](#mao-f-2024)
 
 ## Evidence
 
@@ -35,9 +36,9 @@ sources:
 
 Mao F, Li Z, Qiu C and Fang Q (2024). Developing integrative practice on basic soccer skills to stimulate cognitive promotion for children and adolescents. Front. Psychol. 15:1348006. https://doi.org/10.3389/fpsyg.2024.1348006
 
-`q2 · i?` · `theoretical · r2`
+`q1 · i?` · `theoretical · r2`
 
-The review reports a 10-week cognitive-motor training protocol for young academy players, attributed to Casella et al. (2022), in which "players in the CMT group outperformed their counterparts in the control group in planning and visual search abilities".
+This opinion article (not a review, and not the trial itself) cites a 10-week cognitive-motor training protocol for young academy players, attributed to Casella et al. (2022), in which "players in the CMT group outperformed their counterparts in the control group in planning and visual search abilities".
 
 > "By the end of the training program, players in the CMT group outperformed their counterparts in the control group in planning and visual search abilities, indicating that the integrative training is more eﬀective than motor training alone (Casella et al., 2022)."
 

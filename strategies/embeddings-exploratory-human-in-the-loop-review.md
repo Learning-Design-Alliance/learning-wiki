@@ -51,6 +51,7 @@ The article recommends deploying text embeddings of student solutions for explor
 - [Apply human quality-check supervision before deploying LLM-generated hint content in tutoring systems](human-quality-checks-for-llm-hints.md)
 - [Use independent expert physician review as a governance safeguard before deploying LLM-generated questions to learners](expert-physician-review-governance.md)
 - [Allocate human and AI effort by dimension type: automate explicit-criteria dimensions, retain human review for pedagogical judgment](human-ai-division-of-labor-mcq-generation.md)
+- [Deploy AI-generated questions only for formative self-assessment with structured expert review before use](expert-review-before-ai-question-deployment.md)
 
 ## Examples
 -

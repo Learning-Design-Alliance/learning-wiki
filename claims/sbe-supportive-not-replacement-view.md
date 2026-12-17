@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Dietitians view SBE as a supportive tool that builds confidence but not a replacement for real patient contact
-description: Dietitians view SBE as a supportive tool that builds confidence but not a replacement for real patient contact
+title: Irish dietitians interviewed view SBE as a supportive tool that can help build student confidence but not a replacement for real patient contact
+description: Irish dietitians interviewed view SBE as a supportive tool that can help build student confidence but not a replacement for real patient contact
 id: sbe-supportive-not-replacement-view
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: a-power-2026
     resource: "https://doi.org/10.1111/jhn.70326"
@@ -20,14 +21,14 @@ sources:
     rigour: 3
 ---
 
-# Dietitians view SBE as a supportive tool that builds confidence but not a replacement for real patient contact
+# Irish dietitians interviewed view SBE as a supportive tool that can help build student confidence but not a replacement for real patient contact
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Interview participants viewed SBE as useful for building student confidence and preparing learners for challenging consultations, but cautioned that simulation should not displace real patient contact. [→ A. Power 2026](#a-power-2026)
+`q2 i?` Interview participants (15 CORU-registered dietitians in Ireland) viewed SBE as able to help build student confidence and preparing learners for challenging consultations, but cautioned that simulation should not displace real patient contact. [→ A. Power 2026](#a-power-2026)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ A. Power, C. Lee, C. Corish, and A. Shaw. (2026). Registered Dietitians' Knowled
 
 `q2 · i?` · `qualitative · r3`
 
-Interview data from 15 dietitians analysed thematically; a participant stated they would "never like to see it used to replace the real‐life experience of placement". The authors align this with educators' views in Australia and the United States.
+Interview data from 15 CORU-registered dietitians in Ireland analysed thematically; participants' perceptions, not a measured effect on confidence; a participant stated they would "never like to see it used to replace the real‐life experience of placement". The authors align this with educators' views in Australia and the United States.
 
 > "I think it's useful but I don't think you can use it completely…I would never like to see it used to replace the real‐life experience of placement."
 

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: weak
 newest_evidence: 2016
+source_checked: 2026-12-17
 sources:
   - id: gryczka-et-al-2016
     resource: "http://dx.doi.org/10.3926/jotse.191"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After a pre-quiz showing nearly identical baseline knowledge (70.37% experimental vs 70.83% control), the experimental group using the online module scored 70.37% on the post-quiz while the control group scored 66.67%. [→ Gryczka et al. 2016](#gryczka-et-al-2016)
@@ -37,7 +38,7 @@ Patrick Gryczka, Edward Klementowicz, Chappel Sharrock, Jin Kim Montclare. (2016
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experiment in an all-female high school physics class of approximately 17 students randomly split into control (8) and experimental (9) groups. The article reports the experimental group "demonstrated lower performance" was not the case for the module group; the control scored 66.67% versus 70.37%. No statistical test or effect size is printed.
+Small randomised comparison in an all-female high school physics class of approximately 17 students randomly split into control (8) and experimental (9) groups. The article reports that the control group "demonstrated lower performance": 66.67% against 70.37% for the module group. No statistical test or effect size is printed.
 
 > "The experimental group scored 70.37% overall while the control group demonstrated lower performance as demonstrated by the 66.67% score"
 

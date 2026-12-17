@@ -73,6 +73,7 @@ The article's concluding recommendation is that one-time training is insufficien
 - [Build equitable IVE capacity through faculty training, ambassador roles, institutional incentives, and inclusive technologies](ive-faculty-training-ambassador-inclusive-tech-strategy.md)
 - [Include game-based learning modules in PE teacher training programs, supported by shared practice and action research](gbl-pe-teacher-training-strategy.md)
 - [Integrate innovative digital methodological strategies with institutional professional development and technological resources](institutional-support-digital-tools-science-teaching.md)
+- [Implement gamified digital assessment with orientation, facilitator preparation, and experience monitoring](educaplay-implementation-recommendations.md)
 
 ## Examples
 -

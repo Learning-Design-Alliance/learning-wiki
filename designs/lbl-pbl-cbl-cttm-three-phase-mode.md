@@ -58,7 +58,8 @@ A blended paediatric teaching mode in which students first discuss lecturer-set 
 - [Problem-based Learning](../principles/problem-based-learning.md)
 
 ## Related Designs
-- 
+
+- [Three-stage closed-loop integrated PBL-CBL-CTTM curriculum for endocrine critical illness](pbl-cbl-cttm-closed-loop-curriculum.md)
 
 ## Examples
 -

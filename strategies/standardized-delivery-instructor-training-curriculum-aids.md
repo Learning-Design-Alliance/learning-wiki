@@ -54,6 +54,7 @@ To ensure consistent teaching delivery across groups, the authors implemented th
 - [Use non-expert instructors to deliver simulator feedback to broaden delivery options](non-expert-feedback-delivery-strategy.md)
 - [Comprehensive facilitator training and support program before and during CBL implementation](cbl-facilitator-training-support-program.md)
 - [Deliver case-based learning inside a BOPPPS framework by sending real cases and questions to students before class, quizzing, discussing cases, testing, and having students build mind maps](cbl-boppps-case-delivery-strategy.md)
+- [Future trials should use factorial or multi-arm designs and control for instructor effects before widespread implementation](future-multicentre-factorial-designs-boppps-cbl-strategy.md)
 
 ## Examples
 -

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2021
+source_checked: 2026-12-17
 sources:
   - id: edward-f-redish-2021
     resource: "https://doi.org/10.1119/5.0025840"
@@ -24,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Life-science students activate resources that make toy models seem misleading, while engineering students see them as overly simplified and theoretical. [→ Edward F. Redish 2021](#edward-f-redish-2021)
+`q1 i?` Life-science students activate resources that make toy models seem misleading, while engineering students can also react negatively and may see them as overly simplified and theoretical. [→ Edward F. Redish 2021](#edward-f-redish-2021)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Edward F. Redish. (2021). Using math in physics: 4. Toy models. Preprint, Univer
 
 `q1 · i?` · `theoretical · r2`
 
-The author's interpretation from two decades of teaching a physics class for life-science majors; the article reports no data for this claim. It cites Meredith & Redish and Gupta, Elby & Danielak for deeper discussion of the resource conflict and negative affect.
+The author's interpretation, developed in studying physics learning in a class for life-science majors; the article reports no data for this claim. It cites Meredith & Redish and Gupta, Elby & Danielak for deeper discussion of the resource conflict and negative affect.
 
 > "When our students come from another discipline, they may bring disciplinary epistemological resources that can cause them to be uncomfortable with the ones we are hoping they will learn. For example, my life-science students bring two that suggest to them that toy models are misleading: (1) Life is complex"
 

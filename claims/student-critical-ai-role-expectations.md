@@ -68,7 +68,7 @@ Critical-reflection items of the post-course questionnaire (n=29 respondents). S
 - [Students rated the flipped-learning component highest and the GenAI module lower, with GenAI rated stronger for ideation than for time saving or direct output use](genai-rated-for-ideation-not-time-saving.md) — related
 - [GAI is rated highly effective for supporting cognitive presence by 85.71% of surveyed marketing educators](gai-rated-highly-effective-cognitive-presence.md) — related
 - [AI-generated assessment items frequently need faculty correction, supporting AI as a draft generator within quality assurance](genai-assessment-items-draft-generator-quality-assurance.md) — related
-- [Poorly grounded GenAI self-study risks fabricated content and inferior learning relative to curated resources](genai-self-study-fabrication-curated-resources.md) — related
+- [Poorly grounded GenAI self-study risks fabricated content, and in reviewed comparisons it did no better, and sometimes worse, than internet search, blended teaching, textbooks or video](genai-self-study-fabrication-curated-resources.md) — related
 - [Recurring benefits of GenAI in STEAM education include engagement, teacher productivity, and creativity when supported by sound pedagogy](genai-steam-benefits-engagement-productivity.md) — related
 - [Students reported challenges with generated-model scale fidelity, shared attention in multi-user XR, motion comfort, and control over generation](genarch-challenges-scale-shared-attention-control.md) — related
 - The primary learning challenge shifts from navigating networks to evaluating and integrating AI-generated output whose sources are not visible — related
@@ -129,3 +129,4 @@ Critical-reflection items of the post-course questionnaire (n=29 respondents). S
 - [ChatGPT and DeepSeek show complementary pedagogical strengths in higher education: ChatGPT in creative ideation and motivation, DeepSeek in analytical accuracy](chatgpt-deepseek-complementary-strengths.md) — related
 - [Student perceptions showed no significant group differences in comfort with the assigned resource or perceived retention, while ChatGPT users reported high satisfaction but mixed confidence in AI reliability](student-perceptions-survey-mixed-confidence.md) — related
 - [The article asserts ChatGPT can act as an intelligent tutor within problem-based learning while patient-based learning remains the cornerstone](chatgpt-intelligent-tutor-pbl-assertion.md) — related
+- [Nursing students expect AI training in advanced functions, discipline-specific applications, and case-based guidance, plus teacher support for AI-resourced course design and critical-thinking guidance](ai-training-and-teacher-support-expectations.md) — related

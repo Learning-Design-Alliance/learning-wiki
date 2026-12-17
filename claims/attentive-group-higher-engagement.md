@@ -79,6 +79,6 @@ UES-SF reward factor subscale: significant between-subject Group effect with pri
 - [Attention](../learner-variables/attention.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Learners' attention distribution index in VR lectures changed over weeks, with a significant increase from week 2 to week 3, but did not differ between attentive and non-attentive support groups](adi-changed-over-weeks-no-group-effect.md) — related
+- [Learners' attention distribution index in VR lectures changed over weeks, with a significant difference between week 2 and week 3 (the authors describe it as a decrease in week 3), and no significant difference between attentive and non-attentive support groups](adi-changed-over-weeks-no-group-effect.md) — related
 - [Attentive-group participants reported higher motivation than non-attentive participants on the MSLQ subscales of intrinsic goal orientation, self-efficacy, and task value](attentive-group-higher-motivation-mslq.md) — related
 - [Students' perceived usability of the game declined significantly across lessons while focused attention, aesthetics, and satisfaction remained stable](gbl-perceived-usability-declined-across-lessons.md) — related

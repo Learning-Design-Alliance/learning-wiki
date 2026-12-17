@@ -9,10 +9,11 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-17
 sources:
   - id: silva-2023
     resource: "https://doi.org/10.29333/iji.2023.16315a"
-    title: "Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a"
+    title: "Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group investigation. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a"
     author: "Silva, H., Lopes, J., Morais, E., & Dominguez, C."
     q: 2
     i: 3
@@ -20,7 +21,7 @@ sources:
     rigour: 2
   - id: silva-2023-2
     resource: "https://doi.org/10.29333/iji.2023.16315a"
-    title: "Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a"
+    title: "Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group investigation. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a"
     author: "Silva, H., Lopes, J., Morais, E., & Dominguez, C."
     q: 2
     i: 0
@@ -28,7 +29,7 @@ sources:
     rigour: 1
   - id: silva-2023-3
     resource: "https://doi.org/10.29333/iji.2023.16315a"
-    title: "Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a"
+    title: "Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group investigation. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a"
     author: "Silva, H., Lopes, J., Morais, E., & Dominguez, C."
     q: 2
     i: "?"
@@ -36,7 +37,7 @@ sources:
     rigour: 1
   - id: silva-2023-4
     resource: "https://doi.org/10.29333/iji.2023.16315a"
-    title: "Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a"
+    title: "Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group investigation. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a"
     author: "Silva, H., Lopes, J., Morais, E., & Dominguez, C."
     q: 2
     i: "?"
@@ -48,7 +49,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (4 entries) · causal `r1`–`r2` · `q2` · `i0`–`i3`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` Jigsaw students' CTDS posttest scores were significantly higher than their pretest scores, with a large printed effect size (d = 0.81). [→ Silva 2023](#silva-2023)
@@ -60,7 +61,7 @@ sources:
 
 ### Silva 2023
 
-Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a
+Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group investigation. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a
 
 `q2 · i3` · `causal · r2`
 
@@ -70,7 +71,7 @@ Paired comparison of CTDS total scores in Table 3 of the quasi-experiment: the J
 
 ### Silva 2023 (2)
 
-Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a
+Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group investigation. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a
 
 `q2 · i0` · `causal · r1`
 
@@ -80,7 +81,7 @@ Paired comparison of CTDS total scores for the Group Investigation group in Tabl
 
 ### Silva 2023 (3)
 
-Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a
+Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group investigation. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a
 
 `q2 · i?` · `causal · r1`
 
@@ -90,7 +91,7 @@ CTDS subscale analyses report that for "Pre-Service Teaching students (Jigsaw me
 
 ### Silva 2023 (4)
 
-Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a
+Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group investigation. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a
 
 `q2 · i?` · `causal · r2`
 
@@ -114,3 +115,4 @@ For the Group Investigation group, the article reports that Psychology students 
 - [After the intervention, midwifery students' truth-seeking disposition remained non-positive, and Inquisitiveness and Cognitive maturity did not differ significantly between groups](truth-seeking-remained-non-positive-case-scenario-mode.md) — related
 - [Nobel Prize-based teaching yielded significantly higher truth-seeking, analyticity and maturity in judgment subscale scores than controls](nobel-prize-cbl-raises-truth-seeking-analyticity-maturity.md) — related
 - [The critical thinking course improved the Metacognition, Flexibility, Systematicity, and Perseverance and Patience CTDS subscales between groups, but not Open-mindedness](ct-course-ctds-subscale-gains-between-groups.md) — related
+- [Combined holography-CBL training improved critical thinking dispositions significantly in analyticity, self-confidence, inquisitiveness, and cognitive maturity, but not in open-mindedness, truth-seeking, or systematicity](holography-cbl-critical-thinking-mixed.md) — related

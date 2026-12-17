@@ -56,7 +56,7 @@ Finding from the PAs' activities theme in the interview study: teachers describe
 - [Classroom deployments report faster help and higher perceived understanding when assistance emphasizes explanation, pseudocode, and staged hints while withholding final solutions by default](tutoring-deployment-outcome-signals.md) — related
 - [Students perceived group scaffolding as helpful for initiating solution pathways on non-routine problems](students-perceive-group-scaffolding-initiation-help.md) — related
 - [Peer tutors reported that tutoring developed their problem-solving, critical thinking, communication and patience skills, and some expressed interest in education roles](tutor-skill-development-peer-tutoring-nursing.md) — related
-- [Near-peers tend to answer student questions directly, while faculty better stimulate students to think critically about unanswered questions and how to fill competence gaps](faculty-stimulate-thinking-on-competence-gaps.md) — related
+- [In focus groups, students reported that near-peers tended to answer their questions directly, while faculty stimulated them more to think critically about unanswered questions and how to fill competence gaps](faculty-stimulate-thinking-on-competence-gaps.md) — related
 - [Trainers stimulate collaborative learning and reflection by asking questions, promoting dialog, and encouraging thinking aloud](sbl-collaborative-learning-reflection-questioning.md) — related
 - [Directly showing student risk scores to students, teachers, or administrators can worsen student outcomes](risk-score-disclosure-harms-students.md) — related
 - [Users report that Disha's Socratic hint-based guidance fosters independent thinking and critical problem-solving](disha-socratic-hints-foster-independent-thinking.md) — related
@@ -64,3 +64,4 @@ Finding from the PAs' activities theme in the interview study: teachers describe
 - [A role-engineered Gemini Gem engages students in Socratic dialogue where a standard, non-customized Gemini model provides the complete solution directly](role-engineered-gem-socratic-vs-standard-gemini.md) — related
 - [Scaffolds such as prompts, thinking aloud, checklists, and expert models helped students learn difficult tasks](rosenshine-scaffolds-difficult-tasks.md) — related
 - [At the interpersonal level, pedagogical agents scaffold learning by giving feedback, prompts, hints, and task-related messages](pa-interpersonal-scaffolding-feedback-prompts.md) — related
+- [Nurses across all levels envision a \"Socratic AI\" that questions and prompts rather than provides answers, with personalized pre-assessment and dynamic feedback loops](socratic-ai-nurse-preferences.md) — related

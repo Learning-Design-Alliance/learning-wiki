@@ -44,7 +44,7 @@ The review concludes that "board games and computer games can be used to effecti
 ## Claims
 
 - [Number Board Games Improve Numerical Knowledge](../claims/number-board-games-improve-numerical-knowledge.md) [+M]
-- [Symbolic number comparison performance is robustly and significantly correlated with children's concurrent and future mathematics achievement](../claims/symbolic-comparison-robustly-correlated-math-achievement.md) [+W]
+- [Symbolic number comparison performance is robustly and significantly correlated with children's concurrent and future mathematics achievement, most consistently for overall reaction time](../claims/symbolic-comparison-robustly-correlated-math-achievement.md) [+W]
 
 ## Related Strategies
 

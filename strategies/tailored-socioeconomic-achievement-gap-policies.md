@@ -49,6 +49,7 @@ The article closes with policy recommendations grounded in its finding that soci
 - [Policies improving school attendance, supporting low-income households and expanding early childhood education to raise academic outcomes in low-income urban settings](attendance-income-early-education-policy-strategy.md)
 - [School initiatives targeting vulnerable students' well-being alongside academic performance](school-initiatives-student-wellbeing-initiatives.md)
 - [Tailor future intervention programs to target socioeconomically disadvantaged populations](tailor-programs-to-disadvantaged-populations.md)
+- [Combine income-support policies with enrichment-focused initiatives targeting cognitive stimulation to reduce socioeconomic disparities in academic outcomes](income-support-plus-enrichment-combined-strategy.md)
 
 ## Examples
 -

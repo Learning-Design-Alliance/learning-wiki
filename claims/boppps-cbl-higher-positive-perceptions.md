@@ -53,3 +53,4 @@ Post-course 8-dimension Likert questionnaire (n=64) compared between groups with
 - [BOPPPS-CBL students rate teaching qualities significantly higher than traditionally taught students](boppps-cbl-higher-teaching-quality-ratings.md) — related
 - [Students rated BOPPPS higher than LBL on enthusiasm, language proficiency, diagnostic reasoning/interpretation and interaction after Bonferroni correction](boppps-higher-questionnaire-ratings-bonferroni.md) — related
 - [BOPPPS-CBL students reported significantly higher self-learning enthusiasm, understanding, interaction, satisfaction, self-confidence and interest than LBL students](boppps-cbl-higher-student-attitudes.md) — related
+- [BOPPPS-CBL interns reported significantly higher total teaching satisfaction and higher scores in all five satisfaction subdomains after Bonferroni correction](boppps-cbl-higher-teaching-satisfaction-all-subdomains.md) — related

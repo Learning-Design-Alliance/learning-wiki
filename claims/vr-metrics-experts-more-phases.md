@@ -52,3 +52,4 @@ Same VIST construct validity study (8 consultants vs 10 trainees) assessing proc
 - [Trainee INRs made 42% more handling errors than consultant INRs in the simulated MT procedure](vr-metrics-trainees-more-errors.md) — related
 - [Group differences in contrast agent use and fluoroscopy time in the simulated MT procedure were not statistically significant](mt-contrast-fluoroscopy-null.md) — related
 - [Trainees rate simulator-based virtual thrombectomy training as highly beneficial for learning mechanical thrombectomy and for building confidence before treating patients](simulator-vt-training-learning-benefit-confidence-gain.md) — related
+- [Beginner interventional neuroradiologists performed anterior-circulation mechanical thrombectomy independently with outcomes comparable to intermediate and expert operators](mt-beginners-safe-independent-practice-anterior-circulation.md) — related

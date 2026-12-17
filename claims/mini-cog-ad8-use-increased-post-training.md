@@ -47,4 +47,4 @@ AD-8	7	57	.016"
 
 ## Related Claims
 - [At one year post-training, region G physicians reported changed screening procedures (87%), designated dementia care coordinators (46%), and recent Project C.A.R.E. referrals (93%)](one-year-practice-pattern-changes.md) — related
-- [Physician-initiated referrals to community dementia services rose from almost none before the project to approximately 160 over two years post-training](physician-community-referrals-increased.md) — related
+- [Physician-initiated referrals to community dementia services rose from almost none before the project to more than 160 over about two years post-training (approximately 60 in two regions and over 100 in a third)](physician-community-referrals-increased.md) — related

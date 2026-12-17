@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2014
+source_checked: 2026-12-17
 sources:
   - id: vashti-sawtelle-chandra-turpen-2014
     resource: "https://doi.org/10.48550/arXiv.1409.5471"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Over the NEXUS/Physics course, Violet moved from expecting to hate physics and positioning herself as 'more of a bio person' to a love-hate relationship, seeing herself as more of a symbols person, and valuing multiple pathways for understanding equations. [→ Vashti Sawtelle & Chandra Turpen 2014](#vashti-sawtelle-chandra-turpen-2014)

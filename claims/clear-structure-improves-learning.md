@@ -24,7 +24,7 @@ sources:
     author: "Lorch, R. F., & Lorch, E. P."
     q: 3
     i: "?"
-    n: 139 college students (2 experiments)
+    n: "139 college students (ERIC abstract; the publisher's abstract reports three experiments)"
     kind: causal
     rigour: "?"
 ---
@@ -57,9 +57,9 @@ A meta-analysis of experimental studies comparing multimedia materials with and 
 
 Lorch, R. F., & Lorch, E. P. (1996). Effects of organizational signals on free recall of expository text. *Journal of Educational Psychology, 88*(1), 38–48. [doi:10.1037/0022-0663.88.1.38](https://doi.org/10.1037/0022-0663.88.1.38)
 
-`q3 · peer-reviewed experiments` · `i? · no effect size in the abstract` · `n=139 college students (2 experiments)` · `causal · r?`
+`q3 · peer-reviewed experiments` · `i? · no effect size in the abstract` · `n=139 college students (ERIC abstract; the publisher's abstract reports three experiments)` · `causal · r?`
 
-Two experiments had college students read expository text with or without organizational signaling devices and then freely recall it. Signals frequently did not increase the amount recalled, but they systematically shifted which content was remembered. The authors interpret this as signals helping readers construct a representation of the text's topic structure, rather than simply boosting total recall. Read from the ERIC abstract only.
+College students read expository text with or without organizational signaling devices and then freely recalled it (the publisher's abstract reports three experiments; the ERIC abstract says two, with 139 students). With a simple topic structure (Experiment 1) signaling had no effect; with a complex one (Experiment 2) it affected the distribution and organization of recall. Signals frequently did not increase the amount recalled, but they systematically shifted which content was remembered. The authors interpret this as signals helping readers construct a representation of the text's topic structure, rather than simply boosting total recall. Read from the ERIC and publisher abstracts only.
 
 ## Studies bearing on this claim
 

@@ -53,6 +53,7 @@ Each session follows the Clinical Judgment Model's four phases. Individually, st
 - [Four-phase simulation-with-CBL session design for CPR training](four-phase-simulation-cbl-session-design-cpr.md)
 - [Four-phase progressive ISBAR handover teaching design: didactic instruction, role-play, scenario simulation and OSCE](four-phase-isbar-handover-design.md)
 - [PAL simulation curriculum pattern: four-stage course with team grouping, clinical observation, reverse-selection lesson plan development, and peer-facilitated simulation drills](pal-simulation-four-stage-reverse-selection-pattern.md)
+- [OFC+CBL three-stage flipped structure with scenario videos, small-group discussion, reflection, and structured debriefing](ofc-cbl-four-element-reasoning-pattern.md)
 
 ## Examples
 -

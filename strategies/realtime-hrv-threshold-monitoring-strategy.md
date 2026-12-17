@@ -51,6 +51,7 @@ The authors recommend developing physiological workload monitoring in clinical a
 
 - [Prioritize operational-setting protocols, longitudinal expertise tracking, team dynamics, and real-time monitoring as next steps for educational neuroimaging](neuroimaging-future-research-directions-hpe.md)
 - [Provide real-time multimodal feedback during early training, then withdraw guidance for unassisted assessment to prevent over-reliance](guided-practice-then-unassisted-assessment.md)
+- [Use within-subject, randomized or counterbalanced HRV measurement designs in larger standardized simulation studies](within-subject-hrv-simulation-study-design-strategy.md)
 
 ## Examples
 -

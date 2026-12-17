@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-17
 sources:
   - id: tambunan-2019
     resource: "https://doi.org/10.29333/iejme/5715"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a quasi-experimental non-equivalent pretest-posttest control group study, students taught with problem solving strategy scored significantly higher in mathematical communication than students taught with the scientific approach (t = 8.50, Sig. < 0.025). [→ Tambunan 2019](#tambunan-2019)
@@ -53,4 +54,4 @@ Quasi-experiment with non-equivalent pretest-posttest control group design; expe
 - [Problem solving strategy is more effective than the scientific approach for students' mathematical creativity](problem-solving-strategy-more-effective-creativity.md) — related
 - Students taught college algebra via the scientific heuristic method performed significantly better on the post-test than students taught by direct instruction — related
 - [Experiential learning produces higher problem-solving ability than direct instruction in accounting vocational college students](experiential-learning-beats-direct-instruction-problem-solving.md) — related
-- [Regression analysis indicates a significant positive effect of the scientific approach on problem-solving ability](regression-positive-effect-scientific-approach-problem-solving.md) — related
+- [In a one-group study, scientific-approach scores significantly and positively predicted problem-solving ability in a regression, an association that cannot show the approach caused the improvement](regression-positive-effect-scientific-approach-problem-solving.md) — related

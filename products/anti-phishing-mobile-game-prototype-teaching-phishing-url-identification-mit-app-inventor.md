@@ -23,7 +23,7 @@ A mobile game prototype developed with MIT App Inventor that teaches home comput
 
 ### Claims
 
-- [Scores for participants who played the mobile anti-phishing game rose from pre-test to post-test when identifying phishing and legitimate websites, in one uncontrolled pre-post study](../claims/mobile-game-significant-pre-post-phishing-improvement.md) [+W]
+- [Scores for participants who played the mobile anti-phishing game rose from pre-test to post-test when identifying phishing and legitimate websites, while a randomly assigned website-reading group barely changed, in one small two-group study](../claims/mobile-game-significant-pre-post-phishing-improvement.md) [+W]
 - [The mobile game is somewhat effective in enhancing the user's phishing awareness](../claims/mobile-game-somewhat-effective-phishing-awareness.md) [+W]
 - [The mobile game was more effective than traditional online learning at teaching computer users to identify fraudulent websites](../claims/mobile-game-more-effective-than-website-learning.md) [+W]
 - [Playing the mobile phishing-identification game significantly improved participants' phishing avoidance behaviour from pre-test to post-test](../claims/mobile-phishing-game-improves-avoidance-behaviour.md) [+W]

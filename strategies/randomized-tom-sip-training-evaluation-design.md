@@ -17,7 +17,7 @@ sources:
 # Use random allocation to ToM or SIP training groups with TD comparison groups when evaluating social-cognition training
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article evaluated training effects by allocating preschoolers with EB "at random to two experimental groups (ToM or SIP training)" and comparing them with TD preschoolers "who followed the same procedure." This design allowed the authors to test whether training effects were specific to children with EB.

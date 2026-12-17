@@ -59,3 +59,4 @@ Experimental comparative study running each of 4 LLMs 5 times per prompting cond
 - [Self-consistency mode scores outperform individual grading runs for all three problems](self-consistency-mode-beats-individual-runs.md) — related
 - [Gemini-2.5-Flash showed weaker grading consistency than Claude-3.7-Sonnet (R² = 0.63, residual SD 1.51 vs 1.17), limiting its utility for formal assessment](gemini-flash-grading-inconsistency.md) — related
 - [AI classification accuracy on math cognitive-demand tasks is temporally unstable over a seven-week interval, with Gemini stable at 58% and Coteach declining from 75% to 50%](ai-task-classification-temporal-instability-seven-weeks.md) — related
+- [Repeat AI scoring of the same transcripts is stable for history taking and total score but less stable for communication](ai-scoring-repeat-stability-communication-weaker.md) — a narrower finding that bears on this claim

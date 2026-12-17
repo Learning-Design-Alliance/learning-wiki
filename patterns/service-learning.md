@@ -135,6 +135,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Pair service learning with structured reflection and multi-method pre-post evaluation](../designs/structured-reflection-multimodal-evaluation-service-learning.md)
 - [Wikipedia writing assignments as a service-learning form of Open Educational Practice (Renewable Assignment)](../designs/wikipedia-assignment-service-learning-oep.md)
 - [Service-learning project on digital music competences in secondary music education](../designs/sl-music-ict-secondary-school-project.md)
+- [Curriculum-embedded Service-Learning sequence for nutrition education: diagnostic phase, supervised school interventions, and community feedback with reflection](../designs/sl-nutrition-education-course-embedded-sequence.md)
 
 ## Key Sources
 - Leung, A. Y. M., Chan, S. S. C., Kwan, C. W., Cheung, M. K. T., Leung, S. S. K., Fong, D. Y. T. (2012). Service learning in medical and nursing training: a randomized controlled trial. Adv in Health Sci Educ (2012) 17:529-545. https://doi.org/10.1007/s10459-011-9329-9

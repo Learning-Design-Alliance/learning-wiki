@@ -73,4 +73,4 @@ Paired comparison of support-dimension scores after VS versus AV workshops; Wilc
 - [Virtual simulation stimulated higher self-reported purposefulness (active reflection) than authentic video](vs-higher-purposefulness-reflection.md) — related
 - [Video review scaffolds self-regulated learning, and hands-on activity groups show greater self-regulation than virtual simulation groups](video-review-scaffolds-self-regulated-learning.md) — related
 - [Authentic video enhanced self-reported acuity for detail, though the non-parametric check was marginal](av-higher-acuity-detail-sensitivity.md) — related
-- [Supportive competence grew continuously through Workshop 4 while basic observation ability remained stable across sequential AV workshops](support-growth-observation-stable-longitudinal.md) — related
+- [Supportive competence increased significantly from Workshop 2 to Workshop 4, while basic observation ability showed no significant change between those workshops](support-growth-observation-stable-longitudinal.md) — related

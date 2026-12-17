@@ -45,6 +45,7 @@ Because human memory is susceptible to natural forgetting, the article recommend
 - [Repeating Key Points in Different Ways](repeating_key_points_in_different_ways.md)
 - [Spaced Repetition Scheduling](spaced-repetition-scheduling.md)
 - [Spaced Retrieval Practice](spaced-retrieval-practice.md)
+- [Combine structured Active learning with spaced reinforcement to support longer-term retention](active-learning-spaced-reinforcement-strategy.md)
 
 ## Examples
 -

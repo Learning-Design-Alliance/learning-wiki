@@ -17,7 +17,7 @@ sources:
 # Eight-week PBL versus SDL intervention in an adult nursing course with six outcome instruments
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 unmarked) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A quasi-experimental intervention at Semyung University (April–June 2019) assigning two intact classes of third-year nursing students to PBL (n = 52 analyzed) or SDL (n = 54 analyzed) for eight weeks, with pre- and post-tests. Outcomes were measured with validated five-point Likert instruments for learning motivation, SDLA, self-efficacy, learning confidence, learning satisfaction, and academic performance, plus a 30-question respiratory-system knowledge final exam (scores 0 to 30). Course objectives and content were "designed according to Bloom’s taxonomy".
@@ -49,9 +49,8 @@ A quasi-experimental intervention at Semyung University (April–June 2019) assi
 - [Problem-based Learning](../principles/problem-based-learning.md)
 
 ## Related Designs
-- [Pbl Greater Learning Motivation Gains Than Sdl Nursing](../claims/pbl-greater-learning-motivation-gains-than-sdl-nursing.md)
-- [Pbl Higher Final Knowledge Test Than Sdl](../claims/pbl-higher-final-knowledge-test-than-sdl.md)
-
+- [PBL produces greater gains in learning motivation than SDL in an adult nursing curriculum](../claims/pbl-greater-learning-motivation-gains-than-sdl-nursing.md) [+M]
+- [PBL students score higher on a final respiratory-system knowledge test than SDL students](../claims/pbl-higher-final-knowledge-test-than-sdl.md) [+M]
 ## Examples
 -
 

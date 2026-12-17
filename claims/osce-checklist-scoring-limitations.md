@@ -70,3 +70,4 @@ Continuation of the Scoring issues argument: because final summative judgements 
 - [Minimum-number-of-stations-passed standards in OSCEs are widely required but under-theorised, with an absence of detail on how to set such a standard defensibly](mnsp-standards-under-theorised-in-osces.md) — related
 - [GRS identifies station-level failures that checklist scores do not capture in a high-stakes OSCE](grs-discriminates-station-failures-checklists-miss.md) — related
 - [Checklists show reasonable validity and reliability but have an early ceiling effect and are most appropriate for novice learners in formative settings](checklists-valid-but-ceiling-effect-novice-formative.md) — a broader claim this one bears on
+- [Most students passed the OSCE with a ceiling effect: mean checklist score 34.71 (SD 5.19), 89.9% meeting the 70% threshold, and 16 of 17 items classified as easy](pharmacopuncture-osce-ceiling-effect.md) — related

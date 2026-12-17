@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2011
 sources:
   - id: sarré-2011
-    resource: "https://dx.doi.org/10.14705/rpnet.2011.9781908416001"
-    title: "Sarré, C. (2011). Computer-mediated negotiated interactions: how is meaning negotiated in discussion boards, text chat and videoconferencing? In S. Thouësny & L. Bradley (Eds.), Second language teaching and learning with technology: views of emergent researchers (pp. 189-210). Dublin: Research-publishing.net. https://dx.doi.org/10.14705/rpnet.2011.9781908416001"
+    resource: "https://dx.doi.org/10.14705/rpnet.2011.000012"
+    title: "Sarré, C. (2011). Computer-mediated negotiated interactions: how is meaning negotiated in discussion boards, text chat and videoconferencing? In S. Thouësny & L. Bradley (Eds.), Second language teaching and learning with technology: views of emergent researchers (pp. 189-210). Dublin: Research-publishing.net. https://dx.doi.org/10.14705/rpnet.2011.000012"
     author: Sarré, C.
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Sarré 2011
 
-Sarré, C. (2011). Computer-mediated negotiated interactions: how is meaning negotiated in discussion boards, text chat and videoconferencing? In S. Thouësny & L. Bradley (Eds.), Second language teaching and learning with technology: views of emergent researchers (pp. 189-210). Dublin: Research-publishing.net. https://dx.doi.org/10.14705/rpnet.2011.9781908416001
+Sarré, C. (2011). Computer-mediated negotiated interactions: how is meaning negotiated in discussion boards, text chat and videoconferencing? In S. Thouësny & L. Bradley (Eds.), Second language teaching and learning with technology: views of emergent researchers (pp. 189-210). Dublin: Research-publishing.net. https://dx.doi.org/10.14705/rpnet.2011.000012
 
 `q2 · i?` · `causal · r1`
 
@@ -48,7 +48,7 @@ Per-mode analysis (Table 10) shows videoconferencing with 3.4% of turns as trigg
 - [SCMC interaction shows a small advantage over FTF on overall L2 learning outcomes](scmc-small-advantage-overall-l2-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Completing meaning-focused tasks through CMC fosters negotiated interactions in all three modes (discussion board, text chat, videoconferencing)](cmc-meaning-focused-tasks-foster-negotiated-interactions.md) — related
 - [Content-related problems trigger most negotiation routines, and syntactic triggers are absent from text chat where turns are short](content-triggers-dominate-syntactic-triggers-absent-text-chat.md) — related
-- [Discussion board interactions generated no negative feedback at all, suggesting synchrony is required to foster corrective feedback](discussion-board-no-negative-feedback-synchrony-required.md) — related
+- [In one study, discussion board interactions produced no negative feedback, which the author attributes to their asynchrony](discussion-board-no-negative-feedback-synchrony-required.md) — related
 - [Closed meaning-focused tasks foster more negotiation of meaning and negative feedback than open tasks in CMC](closed-tasks-foster-more-negotiation-than-open-tasks.md) — related
 - [Computer-mediated (videoconferencing) collaboration leads learners to use a wider range of knowledge resources than face-to-face collaboration](videoconferencing-wider-range-of-resources.md) — related
 - [Negative feedback is more specific than positive feedback regardless of clinical outcome](negative-feedback-more-specific-than-positive.md) — related

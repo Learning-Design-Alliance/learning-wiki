@@ -58,3 +58,5 @@ Narrative review of comparative studies on peer-to-peer ultrasound instruction; 
 - [Students rate patient educators significantly higher than physician tutors on ten of fourteen instructor evaluation questions](patient-educators-rated-higher-on-instructor-evaluations.md) — related
 - [Prior comparative studies find peer tutors achieve outcomes comparable to expert or faculty tutors, though evidence is limited](prior-studies-peer-tutors-comparable-to-experts.md) — related
 - [Peer-teaching achieves short-term learner outcomes comparable with faculty-based teaching in highly selective contexts](peer-teaching-comparable-short-term-learner-outcomes.md) — a broader claim this one bears on
+- [Structured ultrasound training produces immediate improvements in knowledge and practical skills across healthcare learner populations](ultrasound-training-immediate-gains.md) — related
+- [Most student ultrasound tutors report pre-teaching training that was provided predominantly by experienced student tutors](ultrasound-tutor-training-mainly-by-peers.md) — related

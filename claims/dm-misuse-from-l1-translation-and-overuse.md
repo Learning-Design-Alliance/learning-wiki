@@ -46,7 +46,7 @@ Authors' interpretation of pre-test and control-group cloze performance, citing 
 
 ## Related Claims
 - [Virtual and face-to-face collaborative writers differ in discourse: control groups use cohesive devices and paragraphing more, virtual groups add more new relevant ideas](discourse-differences-telecollaborative-vs-face-to-face-essays.md) — related
-- [Explicit discourse-markers instruction improves EFL learners' ability to produce cohesive and coherent text on discourse cloze tests](dm-instruction-improves-cohesive-writing.md) — a broader claim this one bears on
+- [Explicit discourse-markers instruction improved EFL learners' scores on discourse cloze tests requiring them to choose discourse markers](dm-instruction-improves-cohesive-writing.md) — a broader claim this one bears on
 - [Post-test cloze means were 15.01 (control) versus 18.75 (experimental) after DM instruction](dm-posttest-means-15-01-vs-18-75.md) — related
 - [Thai students overuse the causal connective because, a pattern the article attributes to L1 influence](thai-overuse-because-l1-influence.md) — a narrower finding that bears on this claim
 - [L2 writers tend to overuse more discourse connectives than they underuse, and both L1 and L2 students have a limited range of DCs at their disposal](l2-overuse-tendency-limited-dc-range.md) — a broader claim this one bears on

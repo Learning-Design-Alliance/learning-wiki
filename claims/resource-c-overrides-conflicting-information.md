@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Twelve of 29 students invoked the resource that CNOT does not change the control qubit unprompted in Question 2, arriving at least initially at an incorrect conclusion. [→ Jonan-Rohi S. Plueger 2026](#jonan-rohi-s-plueger-2026)

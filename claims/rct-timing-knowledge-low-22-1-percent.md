@@ -48,3 +48,4 @@ Discussion section reporting the survey's RCT-timing result: "only 22.1% of the 
 ## Related Claims
 - [Italian dentists answered on average only 52.4% of avulsion-management questions correctly, indicating incomplete guideline knowledge](italian-dentists-avulsion-knowledge-mean-0-524.md) — related
 - [Most Italian dentists incorrectly chose a rigid splint for stabilising a replanted tooth](rigid-splint-misconception-66-8-percent.md) — related
+- [Only 9.9% of professionals felt capable of replanting an avulsed permanent tooth, and longer professional experience was associated with lower knowledge levels](low-replantation-confidence-experience-knowledge-decay.md) — related

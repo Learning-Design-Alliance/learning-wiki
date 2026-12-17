@@ -49,7 +49,7 @@ PLS-SEM analysis of the 301-response Brazilian survey; the satisfaction model ex
 - [Collaboration quality, information quality, and user satisfaction predict e-learning use](collaboration-quality-information-quality-satisfaction-predict-use.md) — related
 - [Perceived usefulness significantly positively influences satisfaction, perceived impact on learning, and attitude towards CSCL](perceived-usefulness-influences-satisfaction-impact-attitude.md) — related
 - [System quality, use, and user satisfaction explain individual impact of e-learning](system-quality-use-satisfaction-explain-individual-impact.md) — related
-- [Supporting user interaction and control in the indicator implementation process positively affects transparency, trust, satisfaction, and acceptance in LA](ssla-user-control-improves-transparency-trust-acceptance.md) — related
+- [In a qualitative user study, participants' accounts suggest that user interaction and control in the indicator implementation process can support transparency, trust, satisfaction, and acceptance in LA](ssla-user-control-improves-transparency-trust-acceptance.md) — related
 - [Eight AI-driven factors positively influence learner satisfaction and engagement in online higher education](eight-ai-factors-positive-engagement-satisfaction.md) — related
 - [Positive interaction with classmates and instructor determined e-learning satisfaction in a reviewed three-year study](interaction-determines-e-learning-satisfaction.md) — related
 - [Service quality shows no significant effect on use, satisfaction, or individual impact in this sample](service-quality-null-effect-brazilian-elearning.md) — related

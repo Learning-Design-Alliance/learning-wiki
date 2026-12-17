@@ -82,3 +82,4 @@ The article reports, citing Shindala et al (2024), an RCT with 30 Family Medicin
 - [Teachers rated SNAPPS students' presentations better than control presentations, while students in the two groups reported similar perceptions except on self-study initiation](snapps-inpatient-teacher-student-perceptions.md) — related
 - [No statistically significant differences between SNAPPS and OMP groups in meaning units related to DD, MP, or LI](no-snapps-omp-difference-dd-mp-li-units.md) — related
 - [SNAPPS residents rated presenting the case efficiently, in the sequence given, and in depth significantly more highly than OMP residents](snapps-higher-self-eval-efficiency-sequence-depth.md) — related
+- [Students perform better on diagnosis and differential diagnoses than on presenting a concise clinical summary](clinical-summary-weaker-than-diagnosis-novices.md) — related

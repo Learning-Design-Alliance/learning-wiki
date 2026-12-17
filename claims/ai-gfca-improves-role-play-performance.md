@@ -65,5 +65,5 @@ Second Mann–Whitney comparison of expert-rated role-play performance in the sa
 
 
 ## Related Claims
-- [AI-GFCA students show better pronunciation, fluency and IELTS speaking predictor scores than AI-C students, but intonation does not differ](ai-gfca-english-speaking-skills.md) — related
+- [AI-GFCA students show better pronunciation, fluency and IELTS speaking predictor scores than AI-C students, but no significant difference in intonation was detected](ai-gfca-english-speaking-skills.md) — related
 - [AI-GFCA students produce fewer L2 errors than AI-C students, with the advantage varying by error type and task](ai-gfca-fewer-l2-errors.md) — related

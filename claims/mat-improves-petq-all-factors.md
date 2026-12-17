@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-17
 sources:
   - id: mei-ling-lin-2024
     resource: "https://doi.org/10.3390/bs14090857"
@@ -40,11 +41,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1`–`r2` · `q2` · `i3` large
-> **Currency** · newest study 2024 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-17 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After adjusting for pretest scores, the MAT group's adjusted post-test means were higher than the control group's on curriculum content, teaching strategies, classroom management, learning assessment, and the overall PETQ scale. [→ Mei-Ling Lin 2024](#mei-ling-lin-2024)
-`q2 i3` ANCOVA F values for all four PETQ factors and the overall scale were statistically significant, with printed effect sizes of η² = 0.15 to 0.30 that the article describes as a medium effect. [→ Mei-Ling Lin 2024 (3)](#mei-ling-lin-2024-3)
+`q2 i3` ANCOVA F values for all four PETQ factors and the overall scale were statistically significant; Table 4 prints η² = 0.30 (CC), 0.19 (TS), 0.15 (CM), 0.57 (LA) and 0.29 (overall), a range of 0.15 to 0.57, although the article's prose gives 0.15 to 0.30 and calls it a medium effect. [→ Mei-Ling Lin 2024 (3)](#mei-ling-lin-2024-3)
 
 ## Evidence
 
@@ -74,7 +75,7 @@ Mei-Ling Lin, Nan-Chi Chen, Yu-Jy Luo, Chun-Chin Liao, and Chun-Chieh Kao. (2024
 
 `q2 · i3` · `causal · r2`
 
-Effect sizes for the between-group PETQ differences were evaluated against Cohen's eta-squared standard: "the η 2 values ranged from 0.15 to 0.30", i.e. η² = 0.15 to 0.30, which the article describes as a medium effect.
+Effect sizes for the between-group PETQ differences were evaluated against Cohen's eta-squared standard: the prose says "the η 2 values ranged from 0.15 to 0.30" and calls this a medium effect, but Table 4 prints η² = 0.30 (curriculum content), 0.19 (teaching strategies), 0.15 (classroom management), 0.57 (learning assessment) and 0.29 (overall PETQ), so the printed range is 0.15 to 0.57.
 
 > "According to the η 2 (eta squared) standard proposed by Cohen [ 21 ], the effect size results of physical education teaching quality obtained in this study had a medium effect; the η 2 values ranged from 0.15 to 0.30."
 

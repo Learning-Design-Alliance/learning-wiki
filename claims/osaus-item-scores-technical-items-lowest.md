@@ -53,3 +53,4 @@ Item-level OSAUS analysis across the 10 applications for the 18 GPs; the lowest 
 - [No between-group differences in changes on any modified OSAUS subcategory, including image optimization](osaus-subcategory-changes-null-between-groups.md) — related
 - [Neither training modality produced measurable improvement beyond the initial workshop; both groups showed a small comparable decline in modified OSAUS performance](no-improvement-beyond-workshop-both-modalities.md) — related
 - [Tutor-rated OSAUS scores improved significantly for image recognition and both in-plane and out-of-plane US-FNA after model training](osaus-scores-improve-after-liver-model-training.md) — related
+- [Tutors' self-assessed confidence in teaching varied by skill, lowest for structured documentation of findings](tutor-confidence-varies-by-skill.md) — related

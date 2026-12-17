@@ -51,3 +51,4 @@ Randomized controlled pilot trial of 19 medical students randomized to IVR (n=10
 - [IVR training significantly reduces the proportion of surface punctures relative to successful cannulations compared to e-learning alone](ivr-training-reduces-surface-punctures.md) — related
 - [IVR training does not significantly reduce procedure time (prescan or tip tracking) compared to e-learning alone](ivr-training-no-procedure-time-difference.md) — related
 - [Adding simulation-based mastery training to standard training does not significantly improve first-attempt or overall cannulation success, needle passes, or global assessment scores during CVC placement](cvc-simulation-no-cannulation-success-difference.md) — related
+- [Simulator practice for ventriculostomy improved clinical first-pass cannulation success but was also associated with increased third-ventricle catheter placement](yudkowsky-ventriculostomy-transfer-mixed.md) — related

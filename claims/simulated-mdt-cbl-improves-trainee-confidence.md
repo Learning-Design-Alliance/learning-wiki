@@ -54,6 +54,7 @@ Educational pilot study (Mackay et al., 2024) with 11 oncology and 8 respiratory
 - [Case-based learning is viewed positively by practicing doctors, with all eligible postgraduate studies reporting favourable perceptions](cbl-viewed-positively-practicing-doctors.md) — related
 - [A case-based learning module on pediatric bacterial meningitis produced statistically significant pre/post knowledge gains in postgraduate learners](cbl-pediatric-meningitis-knowledge-gains.md) — related
 - [CBE-MDT teaching yields higher trainee satisfaction than traditional teaching](cbe-mdt-higher-satisfaction-radiation-oncology.md) — related
-- [Simulation-based PBLS training increases caregiver confidence and satisfaction with training](simulation-pbls-increases-caregiver-confidence.md) — related
-- [CBE-MDT teaching improves final exam scores compared with traditional teaching in radiation oncology rotations](cbe-mdt-improves-exam-scores-radiation-oncology.md) — related
+- [After simulation-based PBLS training, caregivers report high confidence and satisfaction with the training (measured only after training)](simulation-pbls-increases-caregiver-confidence.md) — related
+- [A 2024 cohort taught with CBE-MDT scored higher on final exams than a 2023 cohort taught traditionally in radiation oncology rotations](cbe-mdt-improves-exam-scores-radiation-oncology.md) — related
 - [The authors propose that MDT-CBL's primary pilot-phase value lies in process benefits — engagement and exposure to interdisciplinary dialogue — rather than measured knowledge gains](mdt-cbl-process-benefits-interpretation.md) — related
+- [Undergraduate oncology teaching at the University of Granada is delivered on a system-by-system basis, which the authors link to difficulties learning general principles of pathobiology](granada-oncology-teaching-system-by-system.md) — related

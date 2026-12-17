@@ -50,3 +50,4 @@ The article reports, citing Credé and Phillips (2011), a meta-analytic associat
 ## Related Claims
 - [Pre-actional metacognitive, motivational, and positive-emotional components are positively associated with regulatory behavior in the actional phase, while anger and anxiety are negatively associated](pre-actional-components-predict-actional-regulation.md) — related
 - [Whether an SRL component correlates with GPA depends on how it is assessed: cognition via a strategy knowledge test, motivation via questionnaire, metacognition via an open-ended microanalytic question](different-methods-different-srl-components-achievement.md) — related
+- [Class attendance is a stronger predictor of college grades than any other known factor, per the meta-analysis the article cites](attendance-strongest-predictor-college-grades.md) — related

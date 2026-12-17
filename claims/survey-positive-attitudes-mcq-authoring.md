@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-17
 sources:
   - id: enrique-abad-2015
     resource: "https://doi.org/10.48550/arXiv.1501.06439"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Enrique Abad 2019: no comparison group · Enrique Abad 2019 (2): no comparison group (read from the study by two models, 2026-11-17)
 
 ## Subclaims
@@ -57,7 +58,7 @@ Enrique Abad, Pilar Suárez, Julia Gil. (2015). A game-based educational method 
 
 `q2 · i?` · `causal · r1`
 
-Self-reported perceived benefits from the same anonymous survey of the 11 experimental-group students, reported in the student-satisfaction section. Most students also said the two question-upload deadlines helped them keep up-to-date with course contents; no effect sizes are printed.
+Self-reported perceived benefits from the same anonymous survey of the 11 experimental-group students, reported in the student-satisfaction section. Several students also remarked that the two question-upload deadlines helped them keep up-to-date with course contents; no effect sizes are printed.
 
 > "73% think that the method helped them to improve their level of understanding of the course contents. Interestingly, almost 82% found that the method also helped them to solve problems better"
 

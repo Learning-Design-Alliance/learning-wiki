@@ -46,7 +46,7 @@ Survey question 12 on suggested future training formats; "no one recommended the
 
 ## Related Claims
 - [After training, 85%–92% of nurses self-reported agreeing or strongly agreeing that the VR materials achieved their purpose and that they would recommend them](nurses-positive-responses-vr-materials-85-92-percent.md) — related
-- [Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD=0.73)](vp-blended-knowledge-advantage.md) — related
+- [Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD 0.73 in Kononowicz et al. 2019, 0.62 in Vallée et al. 2020)](vp-blended-knowledge-advantage.md) — related
 - [Trainees report high satisfaction with simulation-based training and willingness to continue using simulators](trainees-satisfied-sbt-lapsim.md) — related
-- [Dietitians view SBE as a supportive tool that builds confidence but not a replacement for real patient contact](sbe-supportive-not-replacement-view.md) — a broader claim this one bears on
+- [Irish dietitians interviewed view SBE as a supportive tool that can help build student confidence but not a replacement for real patient contact](sbe-supportive-not-replacement-view.md) — a broader claim this one bears on
 - [During the COVID-19 pandemic, 84% of surveyed pre-graduated medical students considered future VS training useful in addition to bedside apprenticeship](covid-survey-84-percent-vs-useful.md) — related

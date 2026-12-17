@@ -48,3 +48,4 @@ Retrospective single-center analysis of 23 consecutive patients undergoing the t
 - [Reconstruction time showed minimal variability from the early phase of the series (median 26 min, IQR 22–30 min), which the authors interpret as stable procedural performance without a prolonged learning curve](hj-reconstruction-time-stable-early-phase.md) — related
 - [Operative time decreased significantly across the learning curve, from 27.1 to 20.4 minutes between phases](operative-time-reduction-thd-anolift.md) — related
 - [No learning curve was observed for anastomotic leakage; trainer and trainee maintained stable, comparable AL rates (10.0% vs 7.7%)](mie-no-learning-curve-anastomotic-leakage.md) — related
+- [HJ operative and suturing times decreased significantly with increasing consecutive case number](hj-operative-time-decreases-case-number.md) — related

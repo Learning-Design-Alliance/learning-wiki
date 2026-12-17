@@ -53,6 +53,7 @@ A concrete participatory-learning recipe for clinical courses: "Firstly, the stu
 - [Before/during/after CBL session recipe: pre-class case distribution and student-led preparation, student-facilitated in-class discussion, and post-class self-assessment and homework](three-phase-student-led-cbl-session-strategy.md)
 - [Implement a two-stage integrated PBL process: pre-class preparation, in-class group case discussion, self-study, and next-class group reporting](integrated-pbl-session-implementation-strategy.md)
 - [Pre-class case distribution plus in-class group reporting within a flipped classroom](pre-class-case-distribution-group-reporting-strategy.md)
+- [Flipped case-preparation protocol: distribute case and protocol a week ahead, then discuss in timed phases](flipped-case-preparation-seminar-protocol.md)
 
 ## Examples
 -

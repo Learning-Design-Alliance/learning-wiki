@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Senior high students taught with PBL with local wisdom oriented to SSI obtained higher posttest means in environmental literacy (83,555) and conceptual knowledge (84.555) than control students
-description: Senior high students taught with PBL with local wisdom oriented to SSI obtained higher posttest means in environmental literacy (83,555) and conceptual knowledge (84.555) than control students
+title: Senior high students taught with PBL with local wisdom oriented to SSI obtained higher mean scores in environmental literacy (83.5556) and conceptual knowledge (84.5556) than control students (74.0370 and 74.1111)
+description: Senior high students taught with PBL with local wisdom oriented to SSI obtained higher mean scores in environmental literacy (83.5556) and conceptual knowledge (84.5556) than control students (74.0370 and 74.1111)
 id: pbl-local-wisdom-ssi-higher-posttest-means-both-outcomes
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-10
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-17
 sources:
   - id: lubis-2022
     resource: "https://doi.org/10.29333/iji.2022.15225a"
@@ -28,15 +29,15 @@ sources:
     rigour: 2
 ---
 
-# Senior high students taught with PBL with local wisdom oriented to SSI obtained higher posttest means in environmental literacy (83,555) and conceptual knowledge (84.555) than control students
+# Senior high students taught with PBL with local wisdom oriented to SSI obtained higher mean scores in environmental literacy (83.5556) and conceptual knowledge (84.5556) than control students (74.0370 and 74.1111)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
-> **Currency** · newest study 2022 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The experimental class posttest mean for environmental literacy (83,555) was higher than the control class mean. [→ Lubis 2022](#lubis-2022)
-`q2 i?` The experimental class posttest mean for conceptual knowledge (84.555) was higher than the control class mean. [→ Lubis 2022](#lubis-2022)
+`q2 i?` The experimental class mean for environmental literacy (83.5556) was higher than the control class mean (74.0370); Table 5 does not label these means as pretest or posttest values. [→ Lubis 2022](#lubis-2022)
+`q2 i?` The experimental class mean for conceptual knowledge (84.5556) was higher than the control class mean (74.1111); Table 5 does not label these means as pretest or posttest values. [→ Lubis 2022](#lubis-2022)
 
 ## Evidence
 
@@ -46,7 +47,7 @@ Lubis, S. P. W., Suryadarma, I. G. P., Paidi, & Yanto, B. E. (2022). The Effecti
 
 `q2 · i?` · `causal · r1`
 
-Descriptive posttest comparison in the Findings section: "the average environmental literacy ability was obtained 83,555 and conceptual knowledge was obtained 84.555", both "higher than the average value in the control class".
+Descriptive comparison in the Findings section (Table 5: experiment 83.5556 and 84.5556, control 74.0370 and 74.1111; the article does not say whether these are posttest means, and the surrounding text refers to "the results of this pre-test"): "the average environmental literacy ability was obtained 83,555 and conceptual knowledge was obtained 84.555", both "higher than the average value in the control class".
 
 > "it shows that in the experimental class the average environmental literacy ability was obtained 83,555 and conceptual knowledge was obtained 84.555, both of which were higher than the average value in the control class"
 

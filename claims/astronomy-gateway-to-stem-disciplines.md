@@ -65,5 +65,5 @@ Second-hand finding reported in the Context theme, attributed to Adedokun et al.
 
 ## Related Claims
 - [Mixed-disciplinary teacher making supports transdisciplinary epistemic liberation](mixed-disciplinary-teacher-making-supports-transdisciplinary-epistemic-liberation.md) — related
-- [Extended, frequent interdisciplinary conversation surfaces tacit disciplinary assumptions about content, epistemology, and competencies that surveys or occasional discussion do not reveal.](sustained-cross-disciplinary-dialogue-surfaces-tacit-assumptions.md) — related
+- [In one physicist–biologist collaboration, extended, frequent conversation surfaced tacit disciplinary assumptions about content, epistemology, and competencies that, the authors conclude, surveys or occasional discussion do not reveal.](sustained-cross-disciplinary-dialogue-surfaces-tacit-assumptions.md) — related
 - [Reflexivity, perspective taking, analogical reasoning, and tolerance of ambiguity and uncertainty each positively relate to knowledge integration in inter- and transdisciplinary work](four-competencies-predict-knowledge-integration.md) — related

@@ -54,6 +54,7 @@ A course design pattern in which the pedagogies being taught are themselves used
 - [Six-week co-taught literacy unit embedded in special education methods courses](six-week-co-taught-literacy-unit.md)
 - [Immersion-based embedding of CT skills in systematically designed subject matter instruction](immersion-ct-embedding-pattern.md)
 - [Self-organizing systems approach to course design, with embedded design as the pivotal principle](self-organizing-systems-embedded-design-theory.md)
+- [Curriculum-embedded Service-Learning sequence for nutrition education: diagnostic phase, supervised school interventions, and community feedback with reflection](sl-nutrition-education-course-embedded-sequence.md)
 
 ## Examples
 -

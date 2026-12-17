@@ -13,7 +13,7 @@ generated:
 # EQClinic
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 review), `q2`–`q3` · 0 of 2 report an effect size · 1 claim rests on one study
 
 ## Description
 EQClinic is a web-based teleconsultation-practice platform developed by Liu and colleagues for recording standardized-patient consultations and generating automated nonverbal-behavior feedback for medical communication training.
@@ -30,3 +30,4 @@ EQClinic is a web-based teleconsultation-practice platform developed by Liu and 
 
 ## Key Sources
 - Liu C, Lim RL, McCabe KL, Taylor S, Calvo RA. (2016). A Web-Based Telehealth Training Platform Incorporating Automated Nonverbal Behavior Feedback for Teaching Communication Skills to Medical Students: A Randomized Crossover Study. J Med Internet Res 18(9):e246. https://doi.org/10.2196/jmir.6299
+- Lisbjerg Britt Holst, Mathiesen Louise Meyer Wind, Bagger Bettan, Berring Lene Lauge, Høgsgaard Ditte, Andersen Heidi Myglegård, Thestrup Hansen Stine, Hägi‐Pedersen Mai‐Britt. (2026). Education and Training Programmes for Health Professionals' Competence in Virtual Consultations: A Scoping Review. Journal of Clinical Nursing. https://doi.org/10.1111/jocn.70496

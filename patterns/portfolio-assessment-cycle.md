@@ -115,7 +115,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [The portfolio-principles class scored higher on weighted depth of inquiry than both other Knowledge Forum classes](../claims/portfolio-principles-higher-depth-of-inquiry.md) [+M]
 - [Knowledge-building portfolio scores correlated with database participation, explanation quality, and conceptual understanding](../claims/portfolio-scores-correlate-participation-understanding.md) [+M]
 - [Collective portfolio scores explained additional variance in conceptual understanding beyond achievement, participation, and individual inquiry](../claims/collective-portfolio-scores-predict-understanding.md) [+M]
-- [Experimental-group students report predominantly positive attitudes toward assessment for learning, especially immediate feedback and reduced exam anxiety](../claims/afl-positive-student-attitudes-esp.md) [+M]
+- [Experimental-group students report predominantly positive attitudes toward assessment for learning, including immediate feedback and reduced exam anxiety](../claims/afl-positive-student-attitudes-esp.md) [+M]
 
 ## Related Patterns
 - [Constructive Alignment](../patterns/constructive-alignment.md): aligns outcomes, activities and assessment but does not require an accumulating, curated portfolio or a reflective justification.

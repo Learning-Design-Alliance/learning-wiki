@@ -46,7 +46,7 @@ Card-sorting task administered pre, mid, and post across 16 introductory biology
 
 
 ## Related Claims
-- [Students using the ICB inquiry textbook achieved significantly higher Biology Concept Inventory gains than peers using a traditional textbook, in all six topic categories](icb-textbook-bci-gains-all-categories.md) — related
+- [Students using the ICB inquiry textbook achieved significantly higher overall Biology Concept Inventory gains than peers using a traditional textbook, with a greater percentage increase in all six topic categories](icb-textbook-bci-gains-all-categories.md) — related
 - [ICB students outperformed peers in upper-level physiology the following year, with no significant differences in the other four upper-level courses](icb-longitudinal-physiology-outperformance.md) — related
 - [ICB students scored in the top quintile of 15 years of historical MCAT content posttest performance, indicating no sacrifice in content knowledge](icb-mcat-top-quintile-content-knowledge.md) — related
 - [Taking only a single semester of the ICB curriculum did not harm student performance relative to peers](icb-single-semester-no-harm.md) — related

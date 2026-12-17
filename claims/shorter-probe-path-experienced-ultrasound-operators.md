@@ -50,3 +50,5 @@ Electromagnetically tracked probe motion during phantom biometry; novices travel
 - [Non-dominant camera path length differs significantly across experience groups, with novices travelling furthest](nd-camera-path-length-group-difference.md) — related
 - [Experts dissect pulmonary vessels faster and complete robotic vascular tasks in shorter time than novices, with no difference in path length](expert-novice-speed-time-motion-metrics-rats.md) — related
 - [Kinematic-based metrics such as reduced path length and lower instrument vibration correlate with higher rubric scores and distinguish experts from novices](kinematic-metrics-correlate-rubric-performance.md) — related
+- [Objective kinematic measures differentiated expert from novice performance across robotic surgical tasks](kinematic-parameters-differentiate-novice-expert.md) — a broader claim this one bears on
+- [XR-derived kinematic and gaze metrics differentiate experience levels and correlate with OSCE performance, whereas total time and path length do not at participant level](xr-kinematic-gaze-metrics-differentiate-experience-levels.md) — reports the opposite

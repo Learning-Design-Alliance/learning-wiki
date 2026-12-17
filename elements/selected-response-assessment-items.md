@@ -89,7 +89,7 @@ Other common item-writing mistakes cut across formats: unclear wording (leaving 
 - [Implausible distractors were associated with low perceived difficulty: 80% of questions with implausible distractors were rated Easy](../claims/implausible-distractors-easy-difficulty-association.md) [~W]
 - [The authors interpret LLM-based MCQ generation as better suited to declarative, explicitly stated knowledge than to context-dependent, procedural, or inferential knowledge](../claims/llm-mcg-declarative-knowledge-clearer-items.md) [+W]
 - [The most frequent formal flaw was an unfocused stem (IWF 13, 31.13% of items), usually from indefinite-article wording, though instructors judged such items still usable](../claims/iwf13-unfocused-stem-indefinite-article.md) [~W]
-- [47.08% of the 242 correct MCQs met all evaluated criteria and only four items exhibited three or more flaws](../claims/mcq-flaw-cooccurrence-121-pass-all.md) [+W]
+- [121 of the 242 correct MCQs (47.08% of all 257 generated) met all evaluated criteria and only four items exhibited three or more flaws](../claims/mcq-flaw-cooccurrence-121-pass-all.md) [+W]
 - [No significant difference in item discrimination index or point biserial correlation between ChatGPT 3.5 and human-generated MCQs](../claims/chatgpt-35-human-item-discrimination-no-difference.md) [~W]
 - [Multiple-choice question scores may not fully represent medical students' overall performance](../claims/mcq-scores-limited-assessment-scope.md) [-W]
 - [Blind expert assessment of GPT-4-generated MCQs found the majority valid as exam questions, with problematic-question rates varying by field](../claims/gpt4-blind-assessment-majority-valid.md) [~W]

@@ -45,7 +45,7 @@ Random-effects meta-analysis of 56 studies (N=9943) comparing blended to traditi
 
 
 ## Related Claims
-- [Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD=0.73)](vp-blended-knowledge-advantage.md) — a narrower finding that bears on this claim
+- [Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD 0.73 in Kononowicz et al. 2019, 0.62 in Vallée et al. 2020)](vp-blended-knowledge-advantage.md) — a narrower finding that bears on this claim
 - [Publication bias inflates the blended learning effect estimate: trim-and-fill adjusted SMD is 0.41](publication-bias-trim-fill-adjustment.md) — related
 - [Virtual patients more effectively improve skills than traditional education (pooled SMD=0.90)](vp-traditional-skills-advantage.md) — related
 - [Flipped classrooms produce a small significant improvement in student learning over traditional classrooms in health professions education (SMD = 0.33)](flipped-classroom-small-significant-advantage-health-professions.md) — related
@@ -57,3 +57,4 @@ Random-effects meta-analysis of 56 studies (N=9943) comparing blended to traditi
 - [Blended learning is more effective than or at least as effective as nonblended learning for knowledge acquisition, with the adjusted effect small after publication-bias correction](blended-versus-nonblended-pooled-effect.md) — related
 - [The presence of exercises in blended courses is associated with larger knowledge gains than courses without exercises](exercises-yield-larger-effects.md) — a narrower finding that bears on this claim
 - [Blended education produces large improvements in knowledge and communication skills versus traditional education, but not in patient outcomes](blended-education-large-knowledge-skill-gains.md) — a narrower finding that bears on this claim
+- [Flipped classroom improves student learning outcomes compared with conventional teaching in health professions education](flipped-classroom-improves-outcomes-health-professions.md) — related

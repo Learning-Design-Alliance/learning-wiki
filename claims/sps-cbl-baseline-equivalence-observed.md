@@ -58,3 +58,4 @@ Baseline comparison in the retrospective controlled study found "no significant 
 - [Smartphone-based video feedback did not improve general self-efficacy as measured by the GSE Scale](video-feedback-no-gse-self-efficacy-change.md) — related
 - [The experimental and control groups differed significantly on pre-test scores before instruction](iwb-study-pretest-group-difference.md) — reports the opposite
 - [Experimental and control groups were equivalent in geometry self-efficacy before the intervention, with no significant pre-test differences on any sub-dimension](pretest-equivalence-of-experimental-and-control-groups.md) — related
+- [General self-efficacy (GSES) does not differ between teaching arms after the intervention](gses-null-between-teaching-arms.md) — related

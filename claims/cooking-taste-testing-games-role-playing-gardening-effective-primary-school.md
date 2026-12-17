@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-17
 sources:
   - id: varman-sumantla-d-2021
     resource: "https://doi.org/10.3390/ijerph182010824"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In primary school settings, interventions using food preparation/cooking, taste-testing, games, role-playing, and gardening showed the greatest effects across behaviour, attitude, and knowledge outcomes. [→ Varman Sumantla D. 2021](#varman-sumantla-d-2021)
@@ -37,7 +38,7 @@ Varman Sumantla D., Cliff Dylan P., Jones Rachel A., Hammersley Megan L., Zhang 
 
 `q3 · i?` · `quant-synthesis · r2`
 
-Review synthesis across 19 primary-school studies (18/25 of included studies). The discussion reports that strategies such as "food preparation/cooking, taste-testing, games, role-playing, and gardening, had the greatest effect across the three outcomes" in this age group. No single pooled effect size is printed.
+Review synthesis covering 19 studies with primary-school-aged children (18 of the 25 included studies were conducted in primary schools, one at scout camps). The discussion reports that strategies such as "food preparation/cooking, taste-testing, games, role-playing, and gardening, had the greatest effect across the three outcomes" in this age group. No single pooled effect size is printed.
 
 > "Most of the included intervention studies were conducted in the primary school setting, and those that used strategies such as food preparation/cooking, taste-testing, games, role-playing, and gardening, had the greatest effect across the three outcomes (behaviour, attitude, and knowledge) in this age group."
 

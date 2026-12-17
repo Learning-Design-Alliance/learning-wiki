@@ -51,3 +51,4 @@ Results of the pilot room of horror implementation with first-semester nursing s
 - [Hazard avoidance was strong for most items but only 65% used the correct oral syringe, and 7% of pairs administered the opioid subcutaneously instead of orally](opioid-roh-hazard-avoidance-syringe-gap.md) — related
 - [Double-check performance during opioid preparation was poor, with a median of 1 of 7 items performed and only the dosage check exceeding 30% of pairs](opioid-roh-double-check-suboptimal.md) — related
 - [First-semester nursing students recognized common patient-safety errors such as incorrect patient positioning, an open urinary catheter, and empty hand sanitizer in a room of horror simulation](roh-students-recognized-common-safety-errors.md) — related
+- [Junior physicians detected embedded simulated AI errors at low rates, lowest for time-effect deviations, showing automation bias](low-junior-detection-of-embedded-ai-errors.md) — related

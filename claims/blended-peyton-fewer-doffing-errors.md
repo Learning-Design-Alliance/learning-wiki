@@ -84,6 +84,6 @@ Post hoc Pearson correlation analysis across both study sessions. The article re
 
 ## Related Claims
 - [Blended learning improved PPE doffing skill retention and contaminated-zone knowledge retention four to eight weeks after training](blended-peyton-better-doffing-skill-retention.md) — related
-- [No between-group difference in PPE doffing time or knowledge at acquisition after gamified e-learning alone versus blended learning](no-acquisition-difference-doffing-elearning-vs-blended.md) — related
+- [No statistically significant between-group difference in PPE doffing time or knowledge at acquisition after gamified e-learning alone versus blended learning](no-acquisition-difference-doffing-elearning-vs-blended.md) — related
 - [Adding face-to-face Peyton's four-step teaching to a gamified e-learning module increased correct PPE doffing sequences in student paramedics](blended-peyton-higher-correct-doffing-paramedics.md) — related
 - [About half of student paramedics performed hand disinfection incorrectly, with no significant difference between groups](hand-disinfection-errors-common-paramedic-students.md) — related

@@ -55,3 +55,5 @@ Exploratory between-subject meta-regression of control group characteristics. Ef
 - [Enactment effects are larger in within-subject designs (g = 1.27) than between-subjects designs (g = 0.79)](enactment-larger-within-subject-designs.md) — related
 - [Active-control studies show significantly larger AVG training effects than passive-control studies (d = 0.81 vs 0.33), an effect confounded with age](active-vs-passive-control-avg-effects.md) — related
 - [Study design moderates read-aloud effects: between-subject studies show larger effects (d̄ = .61) than within-subject studies (d̄ = .15, non-significant)](study-design-moderator-between-within-subject.md) — related
+- [The effect of AI-assisted surgical training differs significantly by comparator type in an exploratory subgroup test (χ² = 4.51, df = 1, P = 0.03)](comparator-type-subgroup-interaction.md) — related
+- [AI-assisted surgical training outperforms passive or non-AI training conditions (SMD = 0.94, 95% CI 0.30 to 1.59), an exploratory finding](ai-vs-passive-non-ai-comparators-positive.md) — related

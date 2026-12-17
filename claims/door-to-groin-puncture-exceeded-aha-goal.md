@@ -47,3 +47,4 @@ Discussion-section interpretation of the same observational comparison: door-to-
 ## Related Claims
 - [NIHSS certification for emergency medicine residents did not prolong door-to-CT, door-to-needle, or door-to-groin puncture times in a pre-/post-intervention comparison](em-resident-nihss-training-no-stroke-metric-delay.md) — related
 - [Proportions of patients meeting door-to-CT and door-to-needle targets did not differ significantly between pre- and post-intervention periods](stroke-metric-goal-proportions-no-difference.md) — related
+- [Other procedural metrics (door-to-groin time, passes, first-pass success, mTICI, recanalization) showed no significant association with increasing operator experience](mt-other-procedural-metrics-no-experience-association.md) — related

@@ -48,3 +48,4 @@ Narrative synthesis (SWiM) across the 34 included studies in this systematic rev
 - [Backwall catches are the most frequent needle-passage error, described in 21 of the reviewed articles](backwall-catches-most-frequent-needle-passage-error.md) — related
 - [Severe torsion may reduce patency, but limited torsion (≤180°) often shows no clear early patency penalty, while excessive tension is more consistently associated with failure](torsion-tolerance-versus-tension-failure.md) — related
 - [Intra-operative errors are the most frequently reported microsurgical errors across studies](intraoperative-errors-most-frequently-reported.md) — related
+- [Traditional retention endpoints such as time to completion and patency may be insensitive to early decay; error-based, motion, and force metrics may detect subtle deterioration earlier](sensitive-metrics-early-skill-decay-detection.md) — related

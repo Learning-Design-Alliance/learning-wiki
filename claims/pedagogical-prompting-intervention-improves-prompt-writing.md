@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A scenario-based pedagogical prompting intervention significantly improves CS novices' pedagogical prompt writing across all six prompt components from pre-test to post-test"
-description: "A scenario-based pedagogical prompting intervention significantly improves CS novices' pedagogical prompt writing across all six prompt components from pre-test to post-test"
+title: "CS novices' pedagogical prompt writing improved significantly on all six prompt components from pre-test to post-test after a scenario-based pedagogical prompting intervention (single group, no control)"
+description: "CS novices' pedagogical prompt writing improved significantly on all six prompt components from pre-test to post-test after a scenario-based pedagogical prompting intervention (single group, no control)"
 id: pedagogical-prompting-intervention-improves-prompt-writing
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: ruiwei-xiao-2025
     resource: "https://doi.org/10.48550/arXiv.2506.19107"
@@ -28,14 +29,14 @@ sources:
     rigour: 2
 ---
 
-# A scenario-based pedagogical prompting intervention significantly improves CS novices' pedagogical prompt writing across all six prompt components from pre-test to post-test
+# CS novices' pedagogical prompt writing improved significantly on all six prompt components from pre-test to post-test after a scenario-based pedagogical prompting intervention (single group, no control)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2` · `i3` large
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students (N=22) showed significant learning gains from pre-test to post-test on all 6 intended pedagogical prompt components (p < .001). [→ Ruiwei Xiao 2025](#ruiwei-xiao-2025)
+`q2 i?` In a single-group pre-post study with no control group, students (N=22) showed significant learning gains from pre-test to post-test on all 6 intended pedagogical prompt components (p < .001). [→ Ruiwei Xiao 2025](#ruiwei-xiao-2025)
 `q2 i3` Per-component Wilcoxon tests printed large effect sizes, e.g. Tutoring Protocols gain with effect size 0.82. [→ Ruiwei Xiao 2025 (2)](#ruiwei-xiao-2025-2)
 
 ## Evidence
@@ -46,7 +47,7 @@ Ruiwei Xiao, Xinying Hou, Runlong Ye, Majeed Kazemitabaar, Nicholas Diana, Micha
 
 `q2 · i?` · `design · r2`
 
-User study with 22 undergraduate CS novices who completed a pre-test, a scenario-based learning session, and an isomorphic post-test; two graders scored prompts with Cohen Kappa=0.72. The article reports "significant learning gains from pre-test to post-test forALL 6 intended components (p < .001".
+User study with 22 undergraduate CS novices who completed a pre-test, a scenario-based learning session, and an isomorphic post-test; two graders scored prompts with Cohen Kappa=0.72. There was no control group, so the gains cannot be attributed to the intervention itself. The article reports "significant learning gains from pre-test to post-test forALL 6 intended components (p < .001".
 
 > "Results show students' (N=22) significant learning gains from pre-test to post-test forALL 6 intended components (p < .001 (see Table 1), indicating the initial success of this learning intervention in teaching pedagogical prompt."
 

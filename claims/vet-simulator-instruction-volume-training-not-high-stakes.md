@@ -9,6 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: giulia-messina-dahlberg-susanne-gustavsson-2025
     resource: "https://doi.org/10.1007/s11251-025-09714-x"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Instructional processes in this VET context involve designing activities aimed at volume training rather than handling specific high-stakes and risky situations. [→ Giulia Messina Dahlberg · Susanne Gustavsson 2025](#giulia-messina-dahlberg-susanne-gustavsson-2025)
@@ -47,6 +48,6 @@ The authors' interpretive claim from the abstract of an ethnographic study of si
 ## Related Claims
 - [VET teachers use the real machine as the benchmark of legitimacy for simulator instruction and shift between teacher and future-colleague positions.](real-machine-benchmark-and-colleague-positioning.md) — related
 - [Students in simulator training encounter a progression from simplified low-fidelity tasks to more complex higher-fidelity tasks as a deliberate instructional logic.](simulator-task-progression-low-to-high-fidelity.md) — related
-- [Students reconstruct authentic work practices in the simulator even when the simulation has removed the relevant environmental elements.](students-reconstruct-authentic-practice-in-simplified-simulation.md) — related
-- [In one qualitative interview study, science teachers report that AI tools let students experience risky or inaccessible phenomena and practise virtually before real lab work](ai-enables-authentic-contextualized-science-experiences.md) — related
+- [In one analysed interaction, a vocational student reconstructed an authentic work practice in the simulator even though the simulation had removed the relevant environmental elements.](students-reconstruct-authentic-practice-in-simplified-simulation.md) — related
+- [In one qualitative study of interviews and open-ended questionnaires, science teachers report that AI tools let students experience risky or inaccessible phenomena and practise virtually before real lab work](ai-enables-authentic-contextualized-science-experiences.md) — related
 - [E-learning in VET affects theoretical learning and only computer-media practical learning, not conventional machine-tool practical learning](e-learning-limited-to-theory-and-digital-practical.md) — related

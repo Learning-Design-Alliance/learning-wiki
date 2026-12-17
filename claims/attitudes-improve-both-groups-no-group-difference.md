@@ -52,3 +52,4 @@ GEE analysis of the RCT using the 10-item attitude domain of the Nurse's Assessm
 - [SVVR training is well tolerated, with only mild discomfort and no discontinuation due to adverse effects](svvr-training-well-tolerated-mild-discomfort.md) — related
 - [Learning attitudes toward caring for patients with infectious diseases did not differ significantly between the VRS and control groups at either time point](vrs-no-attitude-difference-between-groups.md) — related
 - [Interactive video control improves learning outcomes and satisfaction compared with noninteractive video](interactive-video-control-improves-learning.md) — related
+- [Existing delirium instruments assess isolated components rather than the integrated capability of comprehensive delirium management](existing-instruments-assess-isolated-delirium-components.md) — related

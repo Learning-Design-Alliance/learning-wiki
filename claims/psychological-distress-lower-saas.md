@@ -52,3 +52,4 @@ Linear regression in the cross-sectional study of 1677 students: "more psycholog
 - [Lower academic achievement is associated with higher odds of mental distress among Ethiopian university students](mental-distress-associated-lower-gpa-ethiopia.md) — related
 - [Psychological distress, particularly depression, consistently predicted poorer academic outcomes among university students across the reviewed literature](distress-predicts-poorer-academic-outcomes-university-students.md) — a broader claim this one bears on
 - [Students with higher academic achievement report less psychological distress and less aggressive behaviour at the individual level](individual-achievement-lower-distress-aggression.md) — related
+- [Perceived stress level was significantly associated with sleep quality among Lebanese university students](stress-sleep-quality-association-lebanese-university-students.md) — related

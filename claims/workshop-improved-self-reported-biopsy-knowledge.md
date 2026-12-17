@@ -48,3 +48,4 @@ Post-workshop Likert questionnaire results from the same 113-student pre-post st
 - [Students reported high educational satisfaction and motivation after the workshop, with 78.6% reporting increased interest in nephrology](high-satisfaction-and-nephrology-interest-after-workshop.md) — related
 - [Most students had minimal prior exposure to renal biopsy before the workshop, and one third observed one during the clerkship](limited-prior-biopsy-exposure-among-students.md) — related
 - [A renal biopsy simulation workshop significantly increased fifth-year medical students' self-perceived ability to perform renal biopsy](renal-biopsy-simulation-workshop-increased-student-confidence.md) — related
+- [Procedural IPC items respond more to short simulation training than conceptual items, with the sterile field item weakest post-workshop](differential-item-responsiveness-ipc-training.md) — related

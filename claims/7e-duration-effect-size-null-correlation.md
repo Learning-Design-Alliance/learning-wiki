@@ -47,3 +47,4 @@ Correlational analysis within the meta-analysis of the relationship between inte
 ## Related Claims
 - [The effect of the 7E learning cycle does not differ significantly by school level, publication type, or intervention duration](7e-effect-no-difference-school-level-publication-duration.md) — possibly the same claim (merge candidate)
 - [Motivation effects were larger for 7E implementations, for enactments lasting at least one month, and smaller for perceived-cost outcomes](motivation-moderators-5e-model.md) — related
+- [Available evidence shows no consistent relationship between calibration duration and improved reliability or accuracy](calibration-duration-no-consistent-relationship.md) — related

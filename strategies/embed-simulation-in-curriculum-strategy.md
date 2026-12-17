@@ -54,6 +54,7 @@ The review recommends that simulation be treated "not as a standalone interventi
 - [Implement VR in clinical education as a complement with robust infrastructure, faculty training, and short adaptive sessions](vr-complementary-implementation-strategy-clinical-education.md)
 - [Embed simulation tools into official curricula as standardized preclinical modules and pursue multi-institutional validation](curricular-integration-of-rpd-simulation.md)
 - [Integrate VR learning applications into broader teaching strategies with teacher introduction and gamification rather than using them standalone](integrate-vr-into-broader-teaching-strategies.md)
+- [Design NIV training as context-adapted multimodal interventions combining theory, simulation, hands-on practice, and clinical workflow integration](context-adapted-multimodal-niv-training-strategy.md)
 
 ## Examples
 -

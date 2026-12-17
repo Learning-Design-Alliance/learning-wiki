@@ -24,7 +24,7 @@ The article cites a framework subdividing fidelity in simulation-based education
 
 ### Claims
 
-- [Students reconstruct authentic work practices in the simulator even when the simulation has removed the relevant environmental elements.](../claims/students-reconstruct-authentic-practice-in-simplified-simulation.md) [~W]
+- [In one analysed interaction, a vocational student reconstructed an authentic work practice in the simulator even though the simulation had removed the relevant environmental elements.](../claims/students-reconstruct-authentic-practice-in-simplified-simulation.md) [~W]
 
 ## Related Research Methods
 -

@@ -41,7 +41,7 @@ The intervention combined two VR applications across eight sessions. Floreo VR "
 - [Vr And Lego Sce Increase Elementary Social Competence](../claims/vr-and-lego-sce-increase-elementary-social-competence.md) [+M]
 - [Both VR and Lego social competence education increased rural elementary children's perceived social support across all three YSSQ domains (Study 1)](../claims/vr-and-lego-sce-increase-elementary-social-support.md) [+W]
 - [In middle school children, VR-assisted SCE produced significantly greater gains than traditional classroom learning in general social competence and nonverbal sending skills (Study 2)](../claims/vr-beats-traditional-classroom-social-competence-middle-school.md) [+W]
-- [Emotion regulation, utilization of social resources and objective social support showed no significant improvement under any pedagogy, and Lego did not differ significantly from other approaches, in middle school children](../claims/sce-interventions-null-domains-and-limits.md) [~W]
+- [Emotion regulation did not improve significantly under any pedagogy, utilization of social resources and objective social support did not improve in middle school children (Study 2) though both rose in elementary children (Study 1), and Lego did not differ significantly from other approaches in middle school children](../claims/sce-interventions-null-domains-and-limits.md) [~W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

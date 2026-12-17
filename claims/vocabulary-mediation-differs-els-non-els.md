@@ -71,7 +71,7 @@ The same alternative-model comparison for the non-EL group favored the partial m
 
 ## Related Claims
 - [Struggling ELs scored lower than non-ELs in reading comprehension and linguistic comprehension but outperformed non-ELs in word reading](group-mean-differences-els-word-reading-advantage.md) — related
-- [In a double mediation path model, RCR is associated with listening comprehension, which is associated with vocabulary, with the direct vocabulary-to-RCR effect fully mediated](path-model-lc-vocabulary-rcr.md) — related
+- [In a double mediation path model, RCR is associated with listening comprehension, which is associated with vocabulary; the direct vocabulary-to-RCR path was not significant, and neither was the indirect path through listening comprehension](path-model-lc-vocabulary-rcr.md) — related
 - [Vocabulary and listening comprehension are distinct rather than unitary constructs for struggling ELs and non-ELs, with a four-factor model fitting better than a three-factor model](four-factor-oral-language-structure-struggling-readers.md) — related
 - [Word reading is a significant direct predictor of reading comprehension for both ELs and non-ELs with reading difficulties in grade 4](word-reading-predicts-comprehension-struggling-els-and-non-els.md) — related
 - [The hypothesized sequential mediation model fits better than parallel, single-mediator, and reverse-causality alternatives](sequential-model-better-fit-alternatives.md) — related

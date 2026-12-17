@@ -59,7 +59,7 @@ Follow-up ANOVAs for Grade 2: transparent-item training effects were not signifi
 
 
 ## Related Claims
-- [Training significantly enhanced meaning of compounds in both grades, with the largest gains of the study](compound-meaning-training-gains-both-grades.md) — related
+- [Experimental groups in both grades improved significantly on the meaning of compounds from pre- to post-test (no control comparison reported for meaning)](compound-meaning-training-gains-both-grades.md) — related
 - [Morphological instruction improves word-level literacy outcomes (decoding, spelling, vocabulary, morphological knowledge) but shows no reliable effect on reading comprehension](morphological-instruction-improves-literacy.md) — a broader claim this one bears on
 - [Morphological Instruction Improves Vocabulary](morphological-instruction-improves-vocabulary.md) — related
 - [No clear differential effects of morphology instruction by child factors: age, reading ability, SES, or linguistic background](morphology-no-child-factor-moderators.md) — reports the opposite

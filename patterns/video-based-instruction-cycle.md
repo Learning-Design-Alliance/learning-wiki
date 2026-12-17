@@ -14,7 +14,7 @@ grain_size: lesson
 # Video-Based Instruction Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (16 for, 12 mixed, 2 against) · 30 studies (21 causal, 3 review, 2 associational, 2 qualitative, 2 design), `q1`–`q3` · 6 of 30 report an effect size · 29 claims rest on one study
+> **Evidence** · 30 claims (16 for, 12 mixed, 2 against) · 30 studies (21 causal, 3 review, 2 associational, 2 qualitative, 2 design), `q1`–`q3` · 7 of 30 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 

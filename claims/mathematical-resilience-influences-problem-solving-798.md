@@ -66,5 +66,5 @@ The fitted linear regression equation "Y=65,066+0,444X" with a significance of "
 ## Related Claims
 - [Students taught with blended learning differ significantly in mathematical problem-solving ability from those taught with problem-based learning when mathematical resilience is considered](blended-vs-pbl-problem-solving-difference-by-resilience.md) — related
 - [Psychosocial factors of motivation, attitude, confidence, and resilience influence attainment of communicative competence via AAC](psychosocial-factors-aac-communicative-competence.md) — related
-- [Regression analysis indicates a significant positive effect of the scientific approach on problem-solving ability](regression-positive-effect-scientific-approach-problem-solving.md) — related
+- [In a one-group study, scientific-approach scores significantly and positively predicted problem-solving ability in a regression, an association that cannot show the approach caused the improvement](regression-positive-effect-scientific-approach-problem-solving.md) — related
 - [Mathematical disposition significantly and linearly predicts mathematical power ability in 8th-grade students (Y = 37.106 + 0.567X)](disposition-predicts-mathematical-power-regression.md) — related

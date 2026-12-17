@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s10648-026-10127-6"
     title: "Mathias Allemand, Brent W. Roberts, Ulrich Trautwein. (2026). Integrating Insights from Volitional Personality Change Interventions to Improve Self-Regulated Learning. Educational Psychology Review. https://doi.org/10.1007/s10648-026-10127-6"
     author: Mathias Allemand, Brent W. Roberts, Ulrich Trautwein
-    q: 3
+    q: 2
     i: "?"
     kind: theoretical
     rigour: 3
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.1007/s10648-026-10127-6"
     title: "Mathias Allemand, Brent W. Roberts, Ulrich Trautwein. (2026). Integrating Insights from Volitional Personality Change Interventions to Improve Self-Regulated Learning. Educational Psychology Review. https://doi.org/10.1007/s10648-026-10127-6"
     author: Mathias Allemand, Brent W. Roberts, Ulrich Trautwein
-    q: 3
+    q: 2
     i: "?"
     kind: theoretical
     rigour: 3
@@ -31,12 +31,12 @@ sources:
 # SRL intervention effects are moderated by delivery agent, duration, domain, and student age, with inconsistent duration findings
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · theoretical `r3` · `q3`
+> **Evidence** · 1 study (2 entries) · theoretical `r3` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Researcher-led programs produced stronger effects than teacher-led ones, and mathematics-focused interventions tended to be especially impactful. [→ Mathias Allemand 2026](#mathias-allemand-2026)
-`q3 i?` In one meta-analysis intervention duration was unrelated to effect sizes, and older students showed smaller effects, contrasting with another meta-analysis where longer interventions showed larger effects. [→ Mathias Allemand 2026 (2)](#mathias-allemand-2026-2)
+`q2 i?` Researcher-led programs produced stronger effects than teacher-led ones, and mathematics-focused interventions tended to be especially impactful. [→ Mathias Allemand 2026](#mathias-allemand-2026)
+`q2 i?` In one meta-analysis intervention duration was unrelated to effect sizes, and older students showed smaller effects, contrasting with another meta-analysis where longer interventions showed larger effects. [→ Mathias Allemand 2026 (2)](#mathias-allemand-2026-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 Mathias Allemand, Brent W. Roberts, Ulrich Trautwein. (2026). Integrating Insights from Volitional Personality Change Interventions to Improve Self-Regulated Learning. Educational Psychology Review. https://doi.org/10.1007/s10648-026-10127-6
 
-`q3 · i?` · `theoretical · r3`
+`q2 · i?` · `theoretical · r3`
 
-The review reports, citing Dignath et al. (2008), a meta-analysis of classroom interventions for Grades 1–6 (average d = 0.73 for cognitive and metacognitive strategies). It states "researcher-led programs produced stronger effects than teacher-led ones" and math-focused interventions were especially impactful.
+A conceptual article with no data of its own; in its narrative review of earlier work it reports, citing Dignath et al. (2008), a meta-analysis of classroom interventions for Grades 1–6 (average d = 0.73 for cognitive and metacognitive strategies). It states "researcher-led programs produced stronger effects than teacher-led ones" and math-focused interventions were especially impactful.
 
 > "As in earlier work, researcher-led programs produced stronger effects than teacher-led ones, and mathematics-focused interventions tended to be especially impactful."
 
@@ -54,9 +54,9 @@ The review reports, citing Dignath et al. (2008), a meta-analysis of classroom i
 
 Mathias Allemand, Brent W. Roberts, Ulrich Trautwein. (2026). Integrating Insights from Volitional Personality Change Interventions to Improve Self-Regulated Learning. Educational Psychology Review. https://doi.org/10.1007/s10648-026-10127-6
 
-`q3 · i?` · `theoretical · r3`
+`q2 · i?` · `theoretical · r3`
 
-Same meta-analysis (Dignath et al., 2008) as reported by the review: "the duration of the intervention was unrelated to effect sizes in this analysis, and older students showed smaller effects", whereas the earlier Dignath & Büttner (2008) synthesis found longer interventions showed larger effects.
+Same meta-analysis (Dignath et al., 2008) as reported by this conceptual article's narrative review: "the duration of the intervention was unrelated to effect sizes in this analysis, and older students showed smaller effects", whereas the earlier Dignath & Büttner (2008) synthesis found longer interventions showed larger effects.
 
 > "Interestingly, the duration of the intervention was unrelated to effect sizes in this analysis, and older students showed smaller effects."
 

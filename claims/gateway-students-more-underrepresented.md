@@ -47,7 +47,7 @@ Chi-square comparisons of demographic variables in Table 1 (N = 4340) with Bonfe
 
 ## Related Claims
 - [Gateway students enter UK medical school with substantially lower A-level attainment and UCAT scores than SEMED students (Cohen's d = 1.254 and 1.066)](gateway-lower-entry-attainment-aptitude.md) — related
-- [Lower socioeconomic background, older age, graduate-entry and non-professional parental background are associated with lower MRCS pass rates and more non-satisfactory ARCP outcomes](socioeconomic-age-background-attainment-gaps.md) — related
+- [Lower socioeconomic background, older age, graduate-entry and non-professional parental background are associated with lower MRCS pass rates, and lower socioeconomic background and older age with more non-satisfactory ARCP outcomes](socioeconomic-age-background-attainment-gaps.md) — related
 - [After adjusting for sociodemographic covariates and medical school clustering, odds of passing MRCP Part 1 at first sitting are greater for men and graduate-entry candidates and lower with increasing age, for minority ethnic candidates and for gateway-year candidates](mrcp-part1-model1-adjusted-odds.md) — related
 - [Univariate analyses show significant first-attempt pass-rate differences at MRCS by gender, ethnicity, age, graduate status and socioeconomic measures (all p < 0.05)](univariate-sociodemographic-associations-mrcs.md) — related
 - [Candidates from minority ethnic backgrounds, especially Black or Black British candidates, are significantly less likely to pass postgraduate medical examinations at first attempt](minority-ethnic-lower-first-attempt-pass-odds.md) — related

@@ -18,8 +18,9 @@ ln -s ../checks.md docs/checks.md
 mkdocs build ${1:-}
 python3 scripts/build_longtail.py --site site
 if [ -z "${SKIP_SEARCH:-}" ]; then
-  # Permalink glyphs and the collapsed metadata and evidence-code panels are not content.
-  python3 -m pagefind --site site --output-subdir pagefind --exclude-selectors ".headerlink" --exclude-selectors "details.info"
+  # In parts of at most 20,000 pages, merged in the browser: one Pagefind run over the whole site
+  # passed 13.6 GB at 140,000 pages and was killed on the 16 GB runner (build_search_index.py).
+  python3 scripts/build_search_index.py --site site
 fi
 if [ -n "${COMPRESS_LONGTAIL:-}" ]; then
   python3 scripts/build_longtail.py --site site --compress

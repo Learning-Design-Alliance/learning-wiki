@@ -54,6 +54,7 @@ The article's implementable recipe: divide students into teams of 5–7 with tra
 - [Run the MF + CBL course as a two-period sequence: teacher-led CBL discussion first, student micro-film presentations with expert comments second](two-period-cbl-then-micro-film-presentation.md)
 - [Run participatory learning as group case discussion with representative answers and teacher commentary](boppps-participatory-group-case-discussion.md)
 - [Flipped-classroom session structure: platform questions, group case discussion, problem-solving consolidation, and a brief self-administered test](micro-course-fc-classroom-session-structure.md)
+- [Flipped case-preparation protocol: distribute case and protocol a week ahead, then discuss in timed phases](flipped-case-preparation-seminar-protocol.md)
 
 ## Examples
 -

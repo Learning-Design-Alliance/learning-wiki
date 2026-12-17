@@ -54,3 +54,4 @@ Thematic analysis of questionnaires from the 17 ASSC participants, triangulated 
 - [Students attributed competencies in teamwork, time management, quick thinking, critical thinking, communication, and confidence to team-based gamified quizzing](student-reported-competencies-gamified-quizzing.md) — related
 - [Attendance at an after school science club significantly improved science performance scores compared to a control group at all four measurement points](assc-improves-science-attainment.md) — related
 - [Students reported gaining coexistence and participation competences most during the Practicum, and contact with families and collaboration with the educational community least](practicum-developed-coexistence-competences-highest-families-lowest.md) — related
+- [Faculty report integrating communication and teamwork skills most frequently and leadership skills least frequently](non-technical-competency-integration-frequencies.md) — related

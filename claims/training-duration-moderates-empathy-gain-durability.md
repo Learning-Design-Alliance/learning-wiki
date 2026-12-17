@@ -52,3 +52,4 @@ Narrative comparison in the Discussion attributing this finding to van Winkle et
 - [Reported benefits of physical activity programs on executive functions depend on program duration and the executive domain analyzed](pa-program-duration-dependent-ef-benefits.md) — related
 - [Effects of the brief gatekeeper training were measured only immediately after the intervention; durability is unknown](gatekeeper-training-durability-unknown.md) — related
 - [The Summer 2015 in-person workshop showed anomalously low gain and effect size, attributed to its shorter one-week duration or improving program implementation](summer-2015-workshop-anomalous-low-gain.md) — related
+- [Available evidence shows no consistent relationship between calibration duration and improved reliability or accuracy](calibration-duration-no-consistent-relationship.md) — related

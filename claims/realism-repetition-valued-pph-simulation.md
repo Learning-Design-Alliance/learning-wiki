@@ -55,3 +55,4 @@ Focus group content analysis at two Tanzanian hospitals; informants across cadre
 - [Students found the real-patient ward setting highly realistic, with filming itself only a minor behavioural confounder](ward-setting-realism-video-supervision.md) — related
 - [Participants perceive mannequins as poor at mimicking reality, with a minority reporting the training built basic technique or confidence](mannequin-low-fidelity-participant-feedback-lma.md) — related
 - [Students reported that repetitive verbalization of professionalism values heightened responsibility perceptions and made PBL tasks feel realistic](pif-verbalization-responsibility-realism.md) — related
+- [In resource-limited settings, learners use simulation as guided rehearsal of competence under constraint, valuing orientation and readiness over high-fidelity realism](guided-rehearsal-competence-under-constraint.md) — related

@@ -23,7 +23,7 @@ ELSA Speak is an AI-powered English speaking-practice app developed by ELSA that
 - **AI-based speaking learning app (ELSA) with multi-turn spoken dialogue, pronunciation checker and fluency reporting**: The study integrated an AI-based speaking learning app, ELSA (https://elsaspeak.com/), into both experimental conditions. The article introduces "a multi-turn spoken dialogue system (SDS), pronunciation checker, and fluency reporting" as its learning features and tasks. Students used it autonomously to check speaking fluency, intonation and pronunciation, and the post-test English speaking assessment was collected from students' log profiles in the app, which reported pronunciation, intonation, fluency and IELTS speaking predictor scores from 15 read sentences. (Darmawansah et al. (2025))
 
 ### Claims
-- [AI-GFCA students show better pronunciation, fluency and IELTS speaking predictor scores than AI-C students, but intonation does not differ](../claims/ai-gfca-english-speaking-skills.md) [+M]
+- [AI-GFCA students show better pronunciation, fluency and IELTS speaking predictor scores than AI-C students, but no significant difference in intonation was detected](../claims/ai-gfca-english-speaking-skills.md) [+M]
 
 ## Related Products and Programmes
 -

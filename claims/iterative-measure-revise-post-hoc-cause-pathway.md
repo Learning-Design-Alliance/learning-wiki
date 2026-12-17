@@ -9,6 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-17
 sources:
   - id: laura-ríos-2019
     resource: "https://doi.org/10.1119/perc.2018.pr.rios"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` When students cannot immediately propose a cause for a discrepancy, they may iteratively and continuously make measurements and revisions, eventually proposing a cause post hoc — a pathway not previously described in the Modeling Framework. [→ Laura Ríos 2019](#laura-rios-2019)
@@ -46,7 +47,7 @@ Qualitative analysis of think-aloud problem-solving interviews in which ten uppe
 
 ## Related Claims
 - [Students are often quick to identify discrepancies but do not initially propose probable causes, instead describing causes post hoc after iterative revisions and measurements](students-identify-discrepancies-but-delay-proposing-causes.md) — possibly the same claim (merge candidate)
-- [Instructors identify every Modeling Framework subtask as an important learning outcome for upper-division optics and electronics labs](instructors-identify-all-modeling-subtasks-important.md) — related
+- [Instructors of optics and electronics labs, mostly upper-division, identify every Modeling Framework subtask as an important learning outcome](instructors-identify-all-modeling-subtasks-important.md) — related
 - [Post hoc proposed causes are often not the exact reason for the discrepancy, even when students draw on correct concepts](post-hoc-causes-often-inexact.md) — possibly the same claim (merge candidate)
 - [All pairs of modeling subtasks occurred in close temporal proximity, with measurement-comparison, measurement-revision, and comparison-revision pairs most prevalent](all-adjacent-subtask-pairs-present-op-amp.md) — related
 - [Students often propose causes for circuit discrepancies that do not follow logically from the observed discrepancy, drawing on experiential knowledge](disconnected-proposed-causes-op-amp-discrepancies.md) — related

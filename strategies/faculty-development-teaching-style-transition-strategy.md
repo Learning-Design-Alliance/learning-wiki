@@ -52,6 +52,7 @@ The article recommends structured faculty development programs in response to it
 - [Develop an EMS-specific simulation best-practices framework and regional/national faculty collaboration groups](ems-simulation-framework-and-workgroups-strategy.md)
 - [Sequence tutor style within PBL: begin facilitative, shift to non-facilitative as students gain PBL experience](sequenced-facilitative-then-nonfacilitative-tutoring.md)
 - [Sequence professional development for lecturing faculty: show active classrooms and establish that pedagogy choice exists before offering training](address-powerlessness-before-pd-sequence.md)
+- [Reintroduce a PBL tutor course and sustain faculty development and inter-institutional cooperation to support PBL under resource constraints](pbl-tutor-course-reintroduction-strategy.md)
 
 ## Examples
 -

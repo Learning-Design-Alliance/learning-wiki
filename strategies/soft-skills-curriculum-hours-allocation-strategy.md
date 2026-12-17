@@ -57,6 +57,7 @@ Based on its findings and institutional case studies, the review proposes operat
 - [Reinforce central OSCE modules and build integrated teaching modules around strongly connected skills](reinforce-central-modules-integrated-skill-teaching.md)
 - [Include a soft skills module and the flipped classroom in the initial training of nursing and health technology students](soft-skills-module-initial-nursing-training-strategy.md)
 - [Schedule laparoscopic skills training during working hours with motivational structures such as competitions, rewards and mandatory requirements](train-during-working-hours-with-incentives-strategy.md)
+- [Mandatory pre-service SECD modules, curricular integration, and certification-based competency assessment for special education teachers](mandatory-preservice-secd-module-certification-strategy.md)
 
 ## Examples
 -

@@ -29,7 +29,7 @@ grain_size: unit
 # Problem-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 213 claims (101 for, 97 mixed, 15 against) · 120 studies (47 causal, 33 quant-synthesis, 14 review, 8 design, 8 theoretical, 7 qualitative, 3 associational), `q1`–`q4` · 30 of 120 report an effect size · 208 claims rest on one study
+> **Evidence** · 214 claims (101 for, 98 mixed, 15 against) · 121 studies (48 causal, 33 quant-synthesis, 14 review, 8 design, 8 theoretical, 7 qualitative, 3 associational), `q1`–`q4` · 31 of 121 report an effect size · 209 claims rest on one study
 
 ## Description and scope
 
@@ -193,6 +193,7 @@ The twelve claims listed here before that wave were read against the model on 20
 - [A 15-week PBL geometry course significantly improved creativity skills compared with traditional instruction](../claims/pbl-improves-creativity-geometric-construction.md) [+W] — attached 2026-12-11 from Tursynkulova E et al. (2023), which proposed "Four-stage PBL cycle for geometric construction problems: problem identification, research and analysis, problem-solving, reflection and evaluation".
 - [PBL students showed significantly greater post-test gains in conceptual understanding and problem-solving than lecture-based controls, with a very large effect size (Cohen's d = 1.85) versus a moderate one (d = 0.72)](../claims/pbl-physics-large-gains-conceptual-problem-solving.md) [+W] — attached 2026-12-12 from Wang C et al. (2025), which proposed "Four course design principles for PBL in university physics: realism and relevance, alignment with curriculum standards, operability and focus, and a supportive environment"; tests this page's relationship.
 - [PBL empowers learners to conduct research, integrate theory and practice, and apply knowledge and skills to a defined problem](../claims/pbl-empowers-research-theory-practice-integration.md) [+W] — attached 2026-12-14 from John R. Savery (2006), which proposed "PBL organized around developing a viable solution to a defined problem".
+- [Improved PBL advantages for rubber dam isolation concentrate in interpersonal domains, with no significant operational-capability difference](../claims/improved-pbl-rdi-interpersonal-advantages.md) [~M] — attached 2026-12-17 from Jiang Wen et al. (2026), which proposed "Improved PBL four-phase model integrating collaborative inquiry, instructor-guided synthesis, discussion, and immediate supervised clinical practice"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

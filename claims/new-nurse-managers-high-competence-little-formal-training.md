@@ -73,3 +73,5 @@ Descriptive survey of 185 new nurse managers; Table 1 characteristics show 63.8%
 - [New nurse managers most request training in risk management and leadership (94.1%) and prefer face-to-face, short-term, in-house training delivered by academic staff with management experience](nurse-manager-training-preferences-risk-leadership.md) — related
 - [Most nurse educators in the validation sample lacked required pedagogical training for their role](nurse-educators-lack-pedagogical-training.md) — related
 - [Nurses reported low confidence in using validated malnutrition screening tools and very low awareness of the regional regulation mandating nutritional screening](low-confidence-malnutrition-screening-tools.md) — related
+- [Prior leadership and management training was associated with higher overall leadership competency and higher The Art dimension scores](prior-leadership-training-higher-competency.md) — related
+- [Nurse managers reported moderate overall leadership competency, with relational skills strongest and financial management weakest](saudi-nurse-manager-competency-profile.md) — related

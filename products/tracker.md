@@ -35,8 +35,8 @@ Tracker is a free video analysis and modeling tool built on the Open Source Phys
 
 ### Claims
 - [Tracker video analysis lets students infer kinematics quantities from real video, yielding values consistent with gravitational acceleration](../claims/tracker-video-analysis-infers-kinematics-values.md) [+M]
-- [Parabola fits of video-analysis data can yield kinematics parameters, but an incorrect assumed video frame rate produced an erroneous gravitational acceleration of g = -4.634 m/s2](../claims/parabola-fit-frame-rate-error-gravitational-acceleration.md) [+W]
-- [Tracker-based computer laboratory lessons produce large within-group learning gains on toss-up and free fall kinematics for secondary students](../claims/tracker-lessons-large-kinematics-gains.md) [+M]
+- [Parabola fits of video-analysis data can yield kinematics parameters; in one worked example a fit gave an erroneous g = -4.634 m/s2, which the author attributes, tentatively, to a misunderstood video frame rate](../claims/parabola-fit-frame-rate-error-gravitational-acceleration.md) [+W]
+- [Secondary students taught with Tracker-based computer laboratory lessons showed large within-group pre-post gains on toss-up and free fall kinematics](../claims/tracker-lessons-large-kinematics-gains.md) [+M]
 
 ## Related Products and Programmes
 -

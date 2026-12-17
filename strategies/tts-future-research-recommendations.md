@@ -51,4 +51,4 @@ The article recommends that future studies measure participants' reading skills 
 -
 
 ## Key Sources
-- Wood, S. G., Moxley, J. H., Tighe, E. L., & Wagner, R. K. (2017). Does Use of Text-to-Speech and Related Read-Aloud Tools Improve Reading Comprehension for Students with Reading Disabilities? A Meta-Analysis. Journal of Learning Disabilities. https://doi.org/10.1177/0022219416688170
+- Wood, S. G., Moxley, J. H., Tighe, E. L., & Wagner, R. K. (2018). Does Use of Text-to-Speech and Related Read-Aloud Tools Improve Reading Comprehension for Students with Reading Disabilities? A Meta-Analysis. Journal of Learning Disabilities. https://doi.org/10.1177/0022219416688170

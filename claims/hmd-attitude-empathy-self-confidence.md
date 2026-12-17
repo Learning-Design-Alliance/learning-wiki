@@ -75,3 +75,4 @@ The review reports that Pulijala et al, studying the impact of VR surgery on the
 - [Training with AR- and VR-based HMDs is perceived as salient, motivating, and engaging](hmd-training-perceived-motivating-engaging.md) — a broader claim this one bears on
 - [Effects of ExR-HMD training on trainee self-confidence are mixed: two studies found significant increases while four found no superiority over traditional methods](exr-hmd-confidence-outcomes-mixed.md) — related
 - [HMD-based VR simulation improves nursing students' learning attitude more than handout self-learning](hmd-vrp-improves-learning-attitude.md) — related
+- [High-fidelity simulation is associated with improvements in self-confidence, self-efficacy, empathy and related affective outcomes in pediatric emergency training](hfs-affective-outcomes-narrative-synthesis.md) — related

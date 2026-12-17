@@ -62,6 +62,7 @@ The article recommends embedding verification behaviors into teacher preparation
 - [Expand supervised practicum experiences in teacher preparation to include AI-focused pedagogies](supervised-practicum-ai-focused-pedagogies.md)
 - [Train teachers in prompt engineering, evaluating AI-generated responses, ethical and privacy considerations, and integrating AI outputs into pedagogical decision-making](teacher-training-ai-tools-prompt-evaluation-ethics.md)
 - [Integrate LLM-based CRP support tools within professional development to encourage teacher reflection beyond template-based outputs](integrate-llm-crp-tools-in-professional-development.md)
+- [Prompt LLM chatbots for explicit justification and source-linked verification so learners use them as metacognitive scaffolds rather than answer keys](llm-scaffold-justification-verification-prompting.md)
 
 ## Examples
 -

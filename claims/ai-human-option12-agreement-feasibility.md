@@ -56,3 +56,5 @@ Validation analysis of 61 chats from the preregistered feasibility study, compar
 - [Medical students achieved higher OPTION-12 shared decision-making performance scores than physicians while reporting similarly positive attitudes](students-outperform-physicians-option12.md) — related
 - [The simulator's automated outcome scoring system agrees excellently with expert raters (Cohen's κ = 0.87, ICC = 0.98)](automated-scoring-agrees-with-experts.md) — related
 - [GenAI-generated driving theory questions show strong model-expert agreement on accuracy and relevancy, with the model slightly outperforming the expert on weighted average](genai-question-accuracy-relevancy-strong-agreement.md) — related
+- [Automated AI scoring shows strong agreement with independent human grading across communication, history taking, clinical reasoning, and total score](ai-consultant-scoring-strong-human-agreement.md) — related
+- [Agreement between software-generated and expert-assigned performance scores was moderate to poor, limiting the system's concurrent validity](software-expert-score-agreement-poor.md) — related

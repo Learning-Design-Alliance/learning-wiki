@@ -183,3 +183,18 @@ observations:
 not_yet_extracted:
   - "89% of study-phase responses were commission errors. Final accuracy after an omission (M = .51, SD = .38) vs a commission error (M = .44, SD = .26), t(22) = 0.84, p = .41."
   - "The authors note the testing advantage, about 12 percentage points, was about the same here as in Experiment 4 (5-min delay)."
+
+# Values CALCULATED from this record's reported results (maintainer, 2026-12-16). None is printed by
+# the source; each is recomputed from its inputs by check_observations.py. See observations/SCHEMA.md,
+# "Derived values".
+derived:
+  - id: ratio-mean-test-final-recall-vs-mean-read-only-final-recall
+    metric: ratio
+    value: 1.342857
+    source: computed
+    method: ratio
+    inputs:
+      - {observation: mean-test-final-recall, field: estimate}
+      - {observation: mean-read-only-final-recall, field: estimate}
+    computed_by: claude/unspecified
+    note: "Calculated from the data reported in Kornell et al. (2009) (Experiment 5, Results and Discussion (p. 995)); not reported by the source."

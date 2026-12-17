@@ -65,7 +65,7 @@ In the same interview study, 15 students were coded as receiving emotional suppo
 
 ## Related Claims
 - [Coaching provided appraisal support to URM PhD students through constructive feedback, validation, and social comparison that normalized stressful experiences](coaching-appraisal-support-urm-phd-students.md) — related
-- [Diverse, noncompetitive coaching groups provided a constant community of support for URM students who lacked supportive peer networks in early graduate school](coaching-group-community-of-support.md) — related
+- [Some URM PhD students who lacked stable support early in graduate school described their diverse, noncompetitive coaching groups as a constant community of support, though not all students found the groups supportive](coaching-group-community-of-support.md) — related
 - [Coaching provided informational support to URM PhD students, including advice on fellowships, grant writing, and diversity issues unavailable at their home institutions](coaching-informational-support-urm-phd-students.md) — related
 - [Coaching support was not always perceived as needed or accessible: some students relied on supportive mentors, and others could not engage due to time constraints and infrequent group meetings](coaching-support-not-always-accessible.md) — related
 - [The community of practice provided peer support, mentoring and access to expertise, but also carried risks for early-career addiction specialists](community-of-practice-gains-and-risks.md) — related

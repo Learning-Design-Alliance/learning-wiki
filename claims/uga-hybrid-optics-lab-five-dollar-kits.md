@@ -66,7 +66,7 @@ The same section reports the outcome of the remote optics labs: "results were co
 
 ## Related Claims
 - [LA-CoNGA physics operated remote physics laboratories accessible over low-bandwidth home connections as a proof of concept during the pandemic](la-conga-remote-labs-low-bandwidth-proof-of-concept.md) — related
-- [During the COVID-19 emergency Lab2Go created Lab2Go@home, promoting experiments with poor materials or low-cost tools such as smartphone apps and Arduino, and continued these activities after the emergency because of school interest](lab2go-home-covid-low-cost-experiments.md) — related
+- [During the COVID-19 emergency Lab2Go created Lab2Go@home, promoting experiments with poor materials or low-cost tools such as smartphone apps and Arduino, and, because of school interest, its coordinators decided to continue these activities after the emergency](lab2go-home-covid-low-cost-experiments.md) — related
 - [Simultaneous use of a smartphone's ambient-light and orientation sensors verifies Malus's law in a way that is very accessible for students](cl-001-malus-law-smartphone-dual-sensors.md) — related
 - [COVID-19 school closures highlighted the need to understand promising remote learning strategies when no classroom alternatives exist](covid-closures-highlight-remote-learning-strategy-need.md) — a broader claim this one bears on
 - [Numeric Huygens-Fresnel simulations help introductory students build intuition about coherent light in diffraction and interference experiments](huygens-fresnel-simulations-build-coherent-optics-intuition.md) — related

@@ -54,3 +54,4 @@ Meta-analysis of 5 RCTs reporting student satisfaction. Found students in the SC
 - [Overall teaching satisfaction was significantly higher in the integrated PBL and medical humanities group than in the LBL group](integrated-pbl-humanities-higher-teaching-satisfaction.md) — related
 - [Perceived gains from SCL followed a U-shaped curve relative to clinical experience, with the 50–80 cases group reporting the lowest satisfaction](scl-perceived-gains-u-shaped-clinical-experience.md) — related
 - [BOPPPS teaching yields significantly higher teaching satisfaction than LBL (OR 3.64)](boppps-higher-teaching-satisfaction-vs-lbl.md) — related
+- [Student-centred learning yields higher overall satisfaction, perceived facilitator expertise, and interaction quality than self-directed learning](scl-higher-satisfaction-facilitator-expertise.md) — a broader claim this one bears on

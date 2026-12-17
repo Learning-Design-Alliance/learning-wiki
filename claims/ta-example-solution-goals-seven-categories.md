@@ -11,16 +11,16 @@ evidence_strength: moderate
 newest_evidence: 2013
 sources:
   - id: shih-yin-lin-2013
-    resource: "https://doi.org/10.1103/PhysRevSTPER.9.020115"
-    title: "Shih-Yin Lin, Charles Henderson, William Mamudi, Chandralekha Singh, and Edit Yerushalmi. (2013). Teaching assistants' beliefs regarding example solutions in introductory physics. https://doi.org/10.1103/PhysRevSTPER.9.020115"
+    resource: "https://doi.org/10.1103/PhysRevSTPER.9.010120"
+    title: "Shih-Yin Lin, Charles Henderson, William Mamudi, Chandralekha Singh, and Edit Yerushalmi. (2013). Teaching assistants' beliefs regarding example solutions in introductory physics. https://doi.org/10.1103/PhysRevSTPER.9.010120"
     author: Shih-Yin Lin, Charles Henderson, William Mamudi, Chandralekha Singh, and Edit Yerushalmi
     q: 2
     i: "?"
     kind: qualitative
     rigour: 2
   - id: shih-yin-lin-2013-2
-    resource: "https://doi.org/10.1103/PhysRevSTPER.9.020115"
-    title: "Shih-Yin Lin, Charles Henderson, William Mamudi, Chandralekha Singh, and Edit Yerushalmi. (2013). Teaching assistants' beliefs regarding example solutions in introductory physics. https://doi.org/10.1103/PhysRevSTPER.9.020115"
+    resource: "https://doi.org/10.1103/PhysRevSTPER.9.010120"
+    title: "Shih-Yin Lin, Charles Henderson, William Mamudi, Chandralekha Singh, and Edit Yerushalmi. (2013). Teaching assistants' beliefs regarding example solutions in introductory physics. https://doi.org/10.1103/PhysRevSTPER.9.010120"
     author: Shih-Yin Lin, Charles Henderson, William Mamudi, Chandralekha Singh, and Edit Yerushalmi
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Shih-Yin Lin 2013
 
-Shih-Yin Lin, Charles Henderson, William Mamudi, Chandralekha Singh, and Edit Yerushalmi. (2013). Teaching assistants' beliefs regarding example solutions in introductory physics. https://doi.org/10.1103/PhysRevSTPER.9.020115
+Shih-Yin Lin, Charles Henderson, William Mamudi, Chandralekha Singh, and Edit Yerushalmi. (2013). Teaching assistants' beliefs regarding example solutions in introductory physics. https://doi.org/10.1103/PhysRevSTPER.9.010120
 
 `q2 · i?` · `qualitative · r2`
 
@@ -52,7 +52,7 @@ Open coding of GAIQ worksheets from 24 TAs produced seven goal categories (G1-G7
 
 ### Shih-Yin Lin 2013 (2)
 
-Shih-Yin Lin, Charles Henderson, William Mamudi, Chandralekha Singh, and Edit Yerushalmi. (2013). Teaching assistants' beliefs regarding example solutions in introductory physics. https://doi.org/10.1103/PhysRevSTPER.9.020115
+Shih-Yin Lin, Charles Henderson, William Mamudi, Chandralekha Singh, and Edit Yerushalmi. (2013). Teaching assistants' beliefs regarding example solutions in introductory physics. https://doi.org/10.1103/PhysRevSTPER.9.010120
 
 `q2 · i?` · `qualitative · r2`
 

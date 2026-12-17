@@ -42,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 1 causal `r?`, 1 quant-synthesis `r?`, 1 review `r2` · `q2`–`q4` · `i2` medium
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 Reflection improves learning and performance when it is prompted by structure — specific questions, frameworks, or prompts — rather than left as an unguided invitation to "think about your learning."
 
@@ -78,7 +78,7 @@ Nückles, M., Roelle, J., Glogger-Frey, I., Waldeyer, J., & Renkl, A. (2020). Th
 
 `q3 · i2` · `review · r2`
 
-Meta-analysis of school-based writing-to-learn task assignments including informational writing types. The review reports the meta-analysis obtained an average effect size of 0.26 standard deviations overall, and that tasks "that included metacognitive prompts" had "a significantly larger effect on learning success (Cohen ’s d = 0.44)".
+Review article (not itself a meta-analysis) presenting the self-regulation view of writing-to-learn; it reports the findings of Bangert-Drowns et al.'s (2004) separate meta-analysis of school-based writing-to-learn task assignments including informational writing types. The review reports that meta-analysis obtained an average effect size of 0.26 standard deviations overall, and that tasks "that included metacognitive prompts" had "a significantly larger effect on learning success (Cohen ’s d = 0.44)".
 
 > "writing tasks that included metacognitive prompts encouraging students to reflect on their knowledge, comprehension difficulties, and learning processes had a significantly larger effect on learning success (Cohen ’s d = 0.44) compared with writing tasks without such prompts"
 
@@ -147,7 +147,7 @@ Meta-analysis of school-based writing-to-learn task assignments including inform
 - [Only the interactive antagonistic agent, not stepwise guidance, significantly shifted novice designers' design thinking relative to self-reflection](agent-enacted-conflict-shifts-design-thinking.md) — a narrower finding that bears on this claim
 - [Both stepwise constructive-conflict guidance and the antagonistic agent led novice designers to reconsider what makes a design effective more than unsupported self-reflection](constructive-conflict-guidance-increases-reconsideration.md) — a narrower finding that bears on this claim
 - [Relevance instructions and guiding questions both improve pre-service teachers' first-order knowledge integration in a reading- and writing-based learning setting with three domain-specific texts](prompts-improve-first-order-knowledge-integration.md) — related
-- [Guided written reflection yields more analytic and integrative paragraphs than free reflection in service learning](guided-reflection-yields-more-higher-order-paragraphs-than-free.md) — a narrower finding that bears on this claim
+- [In one graduate service-learning course, guided written reflection contained more analytic and integrative paragraphs than free reflection](guided-reflection-yields-more-higher-order-paragraphs-than-free.md) — a narrower finding that bears on this claim
 - [Teacher-guided classroom discussion before reflection prompts yields higher learning gains than all other support conditions, especially on application-level items](classroom-discussion-before-prompts-higher-concept-map-learning-gains.md) — a narrower finding that bears on this claim
 - [Strategy prompts strongly increase learners' use of the prompted strategies, and the effect on comprehension is mediated by strategy use](strategy-prompts-increase-strategy-use-mediated-outcomes.md) — a narrower finding that bears on this claim
 - [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) — related
@@ -170,7 +170,7 @@ Meta-analysis of school-based writing-to-learn task assignments including inform
 - [Portfolios do not work by themselves; they only work if conditions such as mentoring, open structure, a supporting learning environment and direct learning gain are fulfilled](portfolio-conditions-for-success-mentoring-open-structure.md) — related
 - [Writing-containing active-learning treatments (writing-only and discussion+writing) yield higher exam essay performance than discussion-only treatment](writing-treatments-higher-exam-essay-than-discussion-only.md) — a narrower finding that bears on this claim
 - [Students who wrote about the GRF in their unguided final reflections described favorable experiences with reflection](final-reflections-positive-on-grf.md) — related
-- [A scenario-based pedagogical prompting intervention significantly improves CS novices' pedagogical prompt writing across all six prompt components from pre-test to post-test](pedagogical-prompting-intervention-improves-prompt-writing.md) — related
+- [CS novices' pedagogical prompt writing improved significantly on all six prompt components from pre-test to post-test after a scenario-based pedagogical prompting intervention (single group, no control)](pedagogical-prompting-intervention-improves-prompt-writing.md) — related
 - [Students wanted a clear explanation of the portfolio's purpose plus written guidance and support](students-want-clear-portfolio-information-and-support.md) — related
 - [In Study 2, scaffolded prompts before error-based self-explanation improved self-explanation quality and monitoring accuracy relative to comparisons, with no comprehension differences across prompt conditions](scaffolded-prompts-error-based-self-explanation-study2.md) — related
 - [Guided LLM use produced significantly higher academic writing quality than both unguided LLM use and no-LLM control in a randomized undergraduate experiment](guided-llm-use-writing-quality-advantage.md) — related

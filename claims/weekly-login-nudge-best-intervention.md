@@ -51,3 +51,4 @@ Model 2 of the preregistered weighted OLS regression compared each of 15 interve
 - [Intervention effects on student math progress persisted without fadeout through the 8-week post-intervention period](nudge-effects-persist-8-weeks.md) — related
 - [Email nudges referencing personalized data about a teacher's own students outperform nudges without personalized data, boosting math progress by 2.26%](personalized-data-emails-outperform.md) — related
 - [Progressively larger treatment estimates among intervention students crossing engagement thresholds are hypothesis-generating only](medly-engagement-threshold-estimates-hypothesis-generating.md) — related
+- [Personalised nudge emails after missed tutorials produced a large and significant attendance increase, per the quasi-natural experiment the article cites](nudge-emails-increase-attendance.md) — related

@@ -47,3 +47,5 @@ Post-hoc analysis of fixation counts by region of interest in the video-viewing 
 ## Related Claims
 - [Experts gaze the blood-loss region significantly longer than novices during simulated PPH observation](experts-gaze-blood-loss-longer.md) — related
 - [Expert anesthetists make more total fixation points than residents while viewing a simulated PPH video](experts-more-fixation-points-pph-video.md) — related
+- [Expert regional anaesthesia practitioners show more efficient gaze behaviour, with fewer and longer fixations on key areas of interest, than novices in simulated procedures](experts-fewer-longer-fixations-regional-anaesthesia.md) — related
+- [Translation of eye tracking from simulation to clinical regional anaesthesia practice remains extremely limited, with only one study touching patient care and none collecting intra-procedural patient gaze data](eye-tracking-simulation-to-bedside-gap.md) — related

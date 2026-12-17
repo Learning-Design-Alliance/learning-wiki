@@ -53,7 +53,8 @@ This instructional pattern sequences a rotation around the six BOPPPS stages: st
 6. **Individualised feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). Receive individualised feedback after the assessments.
 
 ## Related Designs
-- 
+
+- [Multi-component BOPPPS-CBL educational programme for occupational therapy clinical placements](boppps-cbl-ot-clinical-programme-element.md)
 
 ## Examples
 -

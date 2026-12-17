@@ -48,3 +48,4 @@ Descriptive comparison of the 2,152 non-USIMGs and 373 USIMGs in the study (Tabl
 - [Residency specialty match is significantly associated with the combination of USMLE Step 1 and Step 2 CK scores](usmle-scores-associated-with-residency-specialty-manova.md) — related
 - [USMLE Step 2 CK scores differ significantly across residency specialties, though less strongly than Step 1](step2-ck-scores-differ-across-specialties.md) — related
 - [Students matching into Dermatology had the highest mean USMLE scores and students matching into Family Medicine the lowest](dermatology-highest-family-medicine-lowest-usmle-means.md) — related
+- [ACC-MD graduates had a lower mean USMLE Step 2 CK score than TRAD-MD graduates (2 points)](acc-md-lower-mean-step2-ck-score.md) — related

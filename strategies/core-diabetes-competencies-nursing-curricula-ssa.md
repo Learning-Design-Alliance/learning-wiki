@@ -56,6 +56,7 @@ The review recommends strengthening diabetes training for frontline nurses, embe
 - [Include mental health content and clinical learning experiences in undergraduate children's nursing curricula, and use co-designed e-learning for continuing professional development](mental-health-content-nursing-curricula-elearning-cpd.md)
 - [Provide primary care doctors a simplified diabetes management algorithm and specialist mentorship programs](simplified-diabetes-algorithm-and-pcp-mentorship.md)
 - [Embed IBL more fully into national curricula, provide targeted teacher training, and expand access to digital learning tools](embed-ibl-curricula-teacher-training-digital-access.md)
+- [Integrate standardized non-nutritive sucking content into undergraduate nursing curricula, continuing professional development, and standardized clinical guidelines](integrate-nns-content-nursing-education-strategy.md)
 
 ## Examples
 -

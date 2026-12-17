@@ -57,6 +57,7 @@ The article recommends a structured curricular embedding of simulation training 
 - [Integrate the simulator into the formal oculoplastics curriculum with dedicated scheduled practice time early in residency](dedicated-scheduled-simulator-time-early-residency-strategy.md)
 - [Incorporate a 2-week mentored simulation course into vascular resident training](two-week-mentored-vascular-simulation-course.md)
 - [Integrate structured DBS training, neurosurgery observation, and mentorship into pediatric neurology residency curricula](structured-dbs-training-residency-strategy.md)
+- [Integrate the holographic-CBL model as a high-fidelity simulation module and surgical rehearsal tool within urology residency curricula](holographic-cbl-simulation-module-strategy.md)
 
 ## Examples
 -

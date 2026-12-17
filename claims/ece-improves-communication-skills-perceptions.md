@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Most medical students report that early clinical exposure improves their communication skills
-description: Most medical students report that early clinical exposure improves their communication skills
+title: In three studies from Indian medical schools, most medical students reported that early clinical exposure improved their communication skills
+description: In three studies from Indian medical schools, most medical students reported that early clinical exposure improved their communication skills
 id: ece-improves-communication-skills-perceptions
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Most medical students report that early clinical exposure improves their communication skills
+# In three studies from Indian medical schools, most medical students reported that early clinical exposure improved their communication skills
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
@@ -37,7 +37,7 @@ Shaban Eman E., Elmelliti Hussam, Shaban Amira, Shaban Ahmed, Zaki Hany A. (2025
 
 `q2 · i?` · `review · r2`
 
-Systematic review with narrative synthesis of 15 studies of early clinical exposure (ECE) in Asian and African medical schools. Three of the included studies (one quasi-experimental, two non-randomised interventional) reported students' perceptions of ECE's effect on communication skills; averaged across them, "42.16% strongly agreed and 46.48% agreed" that ECE improved their communication skills. These are self-reported perceptions, not measured skill, and no effect size is printed.
+Systematic review with narrative synthesis of 15 studies of early clinical exposure (ECE) in Asian and African medical schools. Three of the included studies, all conducted in India (one quasi-experimental, two non-randomised interventional), reported students' perceptions of ECE's effect on communication skills; averaged across them, "42.16% strongly agreed and 46.48% agreed" that ECE improved their communication skills. These are self-reported perceptions, not measured skill, and no effect size is printed.
 
 > "The average data from these studies showed that the majority of the students agreed that ECE improved their communication skills (42.16% strongly agreed and 46.48% agreed)"
 

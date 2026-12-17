@@ -49,6 +49,7 @@ The course's debriefing followed a standard format applied immediately after eac
 - [Blend the PEARLS debrief with CHAT-guided facilitation to extend debriefing from the individual to the team and system](blended-pearls-chat-debrief-strategy.md)
 - [Under time-limited simulation training, not every student needs to fulfil the leadership role if the course is well designed and debriefing is constructive](time-limited-simulation-leadership-not-required-strategy.md)
 - [Use an advocacy-inquiry approach when debriefing unfamiliar simulation content](advocacy-inquiry-debriefing-unfamiliar-content-strategy.md)
+- [Provide aggregate cross-debriefing feedback to instructors at the end of a study period rather than after each individual debriefing](aggregate-end-of-period-ai-feedback-report.md)
 
 ## Examples
 -

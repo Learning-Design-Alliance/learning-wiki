@@ -52,3 +52,4 @@ Experimental contrasting-groups study of 59 medical students in novice, intermed
 - [Novices achieve significantly lower rubric scores than intermediate and expert providers in simulated WFWB collection and transfusion](novices-lower-rubric-scores-wfwb-simulation.md) — related
 - [The VR scenarios are experienced as mentally demanding (mean NASA-TLX 13.3 of 21), and the experienced group rates its performance significantly higher than the novice group](vr-nasa-tlx-mental-demand-performance.md) — related
 - [A VR simulation-based TTE test distinguishes novice from experienced physicians on all parameters, and novice from intermediate on most parameters](vr-tte-test-distinguishes-experience-levels.md) — related
+- [MCQ scores discriminate between experience levels, with experienced clinicians scoring significantly higher than both course participants and novices](hnus-biopsy-mcq-known-groups-discrimination.md) — related

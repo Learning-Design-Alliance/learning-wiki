@@ -52,7 +52,7 @@ Moderator analyses on immediate posttests found no significant effects for immig
 - [Sample size category (21–40 vs. >40 participants) does not significantly moderate GenAI writing effects](sample-size-nonsignificant-moderator-genai-writing.md) — related
 - [Several candidate moderators show no reliable effects: retention interval, test type, presentation mode, and publication status](interleaving-null-moderators-retention-test-presentation.md) — related
 - [Academic risk status does not significantly moderate the mind-set–achievement correlation](academic-risk-not-moderator-mindset-correlation.md) — related
-- [Implementation quality, shorter program duration, and community-based delivery are associated with lower dropout among treated students](implementation-duration-community-moderators.md) — related
+- [In an interim 2011 meta-regression, implementation quality, shorter program duration and community-based delivery were associated with larger dropout-program effects; the final review confirmed only implementation quality](implementation-duration-community-moderators.md) — related
 - [Participant background (local vs. immigrant) did not significantly moderate the attitude–proficiency association](participant-background-null-moderator.md) — related
 - [No coded study characteristics moderated the emotion–political learning associations in Bayesian regularized meta-analysis](no-moderators-emotion-political-learning.md) — related
 - [Associations with teacher wellbeing are moderated by sample type (in-service vs pre-service) and educational setting, while age and education show nonsignificant associations](moderators-sample-type-educational-setting.md) — related

@@ -9,7 +9,6 @@ generated:
   at: 2026-10-25
 evidence_strength: moderate
 newest_evidence: 1989
-source_checked: 2026-12-13
 sources:
   - id: schmidt-1989
     resource: "https://doi.org/10.1037/0022-0663.81.4.610"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 1989 · checked against its sources 2026-12-13 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 1989 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` College students who discussed the blood cell problem produced significantly more correct propositions about osmosis in free recall than controls who discussed an unrelated airplane problem, more than twice as many. [→ Schmidt 1989](#schmidt-1989)
@@ -51,6 +50,6 @@ Experiment 1, a randomized two-condition experiment with 39 college students (20
 - [Problem-based tutorial discussion of a relevant problem before studying an expository text increases the number of accurate propositions recalled from that text](pbl-discussion-prior-to-text-increases-free-recall.md) — related
 - [Problem analysis through small-group discussion particularly stimulates the production of explanatory propositions, via a significant treatment-by-proposition-type interaction](problem-analysis-favors-explanatory-propositions.md) — related
 - [The recall benefit of prior problem-based discussion applies to both explanatory and descriptive propositions, with no interaction between treatment and proposition type](pbl-recall-benefit-general-not-explanation-specific.md) — related
-- [Problem-based discussion prior to studying a text does not increase the number of inferences during immediate free recall](pbl-discussion-no-increase-in-immediate-inferences.md) — related
+- [Problem-based discussion prior to studying a text did not significantly increase the number of inferences during immediate free recall](pbl-discussion-no-increase-in-immediate-inferences.md) — related
 - [Novices and experts differ in problem representation: novices segment the problem and use surface analogies, while experts apply general underlying principles](novices-segment-experts-generalize-problem-representation.md) — related
 - [Problem-based discussion prior to study does not increase the number of inaccurate propositions recalled](pbl-discussion-no-increase-inaccurate-propositions.md) — related

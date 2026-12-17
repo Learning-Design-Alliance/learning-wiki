@@ -67,7 +67,7 @@ Same paired pre/post analysis; the post average was 3.3 ± 0.3, an intermediate 
 - [Epistemic Beliefs](../learner-variables/epistemic-beliefs.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [The summer program's curriculum and authentic research experience produced large increases in the percent of flowcharts with key input, output, and society connections](spfa-connection-increases-pre-post.md) — related
+- [After a summer program's curriculum and authentic research experience, the percent of 13 students' flowcharts with key input, output, and society connections rose markedly, in an uncontrolled pre/post comparison](spfa-connection-increases-pre-post.md) — related
 - [Pre- to post-instruction flowchart item counts and rubric ratings rose significantly in one group with no comparison group in a summer STEM research program](spfa-pre-post-significant-improvement.md) — related
 - [Pre-to-post term use in one group with no comparison group shifted toward experimental-design terms actually practiced: classic scientific-method terms did not change significantly, data-analysis terms increased significantly, and bias terms did not increase significantly](spfa-term-shifts-data-analysis.md) — related
 - [Separate, unintegrated structures within flowcharts decreased after the summer program intervention, from 31% pre to 15% post](spfa-separate-structures-decrease.md) — related

@@ -54,3 +54,4 @@ Quasi-experimental comparison in which two classes of research methods in a post
 - [TBL students achieve significantly higher post-test final scores than LBL students in medical education](tbl-higher-post-test-scores-than-lbl.md) — related
 - [PBL produces higher examination scores than LBL in undergraduate pharmacology education (SMD = 2.03)](pbl-higher-examination-scores-pharmacology.md) — related
 - [Critique scores did not differ significantly between the blended AI-integrated curriculum group and the traditional lecture group](critique-score-no-significant-difference-blended-ai-curriculum.md) — related
+- [Final exam knowledge scores do not differ significantly between students completing PBL only and students completing PBL plus TBL in a first-year postgraduate medical renal block](tbl-pbl-comparable-exam-scores-pilot.md) — related

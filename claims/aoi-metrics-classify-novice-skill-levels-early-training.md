@@ -9,6 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-17
 recheck_by: 2028
 sources:
   - id: khanfar-aseel-f-2025
@@ -33,10 +34,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` K-means++ clustering of AOI-dependent and motion metrics grouped 18 novices into three clusters that mapped to two skill levels (High, Mid-Low) based on completion-time differences. [→ Khanfar Aseel F. 2025](#khanfar-aseel-f-2025)
+`q2 i?` K-means++ clustering of AOI-dependent and motion metrics grouped the novices' task performances into three clusters that mapped to two skill levels (High, Mid-Low) based on completion-time differences. [→ Khanfar Aseel F. 2025](#khanfar-aseel-f-2025)
 `q2 i?` All extracted metrics differed significantly across visual behavior levels (p < 0.05). [→ Khanfar Aseel F. 2025 (2)](#khanfar-aseel-f-2025-2)
 
 ## Evidence
@@ -47,7 +48,7 @@ Khanfar Aseel F., Motamedi Sanaz, Safford Shawn D., Moore Jason, Menold Jessica,
 
 `q2 · i?` · `associational · r1`
 
-Clustering analysis of 18 novices (medical students and residents) performing the FLS peg transfer task using k-means++ on CV-DL-extracted metrics. The elbow method identified three clusters (N = 5, 14, 5), later mapped to "two skill levels" via completion-time differences.
+Clustering analysis of 18 novices (medical students and residents) performing the FLS peg transfer task using k-means++ on CV-DL-extracted metrics. The elbow method identified three clusters (N = 5, 14, 5). These sum to 24, not 18: six of the 18 novices performed the task on both box trainers, so the clusters appear to count task performances rather than people, though the article does not say so. The clusters were later mapped to "two skill levels" via completion-time differences.
 
 > "Based on the elbow method [72] three clusters were determined by plotting the within-cluster sum of squares (WCSS) against the number of clusters, see Fig. 7. Participants were classified as follows: Cluster 1 (N = 5), Cluster 2 (N = 14), and Cluster 3 (N = 5)."
 

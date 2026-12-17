@@ -50,3 +50,4 @@ Chi-square comparisons across the eight clinical dentistry disciplines in the DU
 - [ChatGPT-4o significantly outperforms Gemini Advanced on clinical dental sciences questions overall](chatgpt4o-outperforms-gemini-clinical-dental-sciences-dus.md) — a broader claim this one bears on
 - [Incorrect chatbot responses concentrate in clinical dental sciences rather than fundamental medical sciences](llm-errors-concentrate-clinical-dental-sciences-dus.md) — related
 - [Both chatbots achieve above-90% accuracy on fundamental medical sciences questions with no significant difference between models or sub-disciplines](llms-fundamental-medical-sciences-dus-high-accuracy.md) — related
+- [LLM accuracy did not differ significantly among the seven models within any individual pediatric dentistry subdomain](no-within-subdomain-model-accuracy-differences.md) — related

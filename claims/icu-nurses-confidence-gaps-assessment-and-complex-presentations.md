@@ -74,3 +74,4 @@ Item‐level descriptive results from the skills subscale (Table 3); the article
 - [Nurses reported low confidence in using validated malnutrition screening tools and very low awareness of the regional regulation mandating nutritional screening](low-confidence-malnutrition-screening-tools.md) — related
 - [Nursing staff scored lowest at baseline on definition-of-delirium questions (74.3), and scores in this category rose by 11.3 from pre-test to post-test in one uncontrolled pre-post study](definition-category-lowest-baseline-highest-gain.md) — related
 - [Most nurses perceive patient education as their responsibility and endorse screening, yet only 18.9% feel confident counseling about osteoporosis](counseling-confidence-gap-nurses.md) — related
+- [Existing delirium instruments assess isolated components rather than the integrated capability of comprehensive delirium management](existing-instruments-assess-isolated-delirium-components.md) — related

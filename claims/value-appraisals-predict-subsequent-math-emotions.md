@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-12-13
 evidence_strength: moderate
-newest_evidence: 2021
+newest_evidence: 2022
 sources:
-  - id: forsblom-et-al-2021
+  - id: forsblom-et-al-2022
     resource: "https://doi.org/10.1037/edu0000671"
-    title: "Lara Forsblom, Reinhard Pekrun, Kristina Loderer, and Francisco Peixoto. (2021). Cognitive Appraisals, Achievement Emotions, and Students' Math Achievement: A Longitudinal Analysis. Journal of Educational Psychology, 114(2), 346–367. https://doi.org/10.1037/edu0000671"
+    title: "Lara Forsblom, Reinhard Pekrun, Kristina Loderer, and Francisco Peixoto. (2022). Cognitive Appraisals, Achievement Emotions, and Students' Math Achievement: A Longitudinal Analysis. Journal of Educational Psychology, 114(2), 346–367. https://doi.org/10.1037/edu0000671"
     author: Lara Forsblom, Reinhard Pekrun, Kristina Loderer, and Francisco Peixoto
     q: 3
     i: "?"
@@ -24,21 +24,21 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r3` · `q3`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Prior perceived positive value positively predicted subsequent enjoyment and negatively predicted subsequent anger and boredom, but the effects on enjoyment and boredom were only significant between the first and second measurement points. [→ Forsblom et al. 2021](#forsblom-et-al-2021)
-`q3 i?` Prior emotions also predicted subsequent value: enjoyment positively, and anger and boredom negatively. [→ Forsblom et al. 2021](#forsblom-et-al-2021)
+`q3 i?` Prior perceived positive value positively predicted subsequent enjoyment and negatively predicted subsequent anger and boredom, but the effects on enjoyment and boredom were only significant between the first and second measurement points. [→ Forsblom et al. 2022](#forsblom-et-al-2022)
+`q3 i?` Prior emotions also predicted subsequent value: enjoyment positively, and anger and boredom negatively. [→ Forsblom et al. 2022](#forsblom-et-al-2022)
 
 ## Evidence
 
-### Forsblom et al. 2021
+### Forsblom et al. 2022
 
-Lara Forsblom, Reinhard Pekrun, Kristina Loderer, and Francisco Peixoto. (2021). Cognitive Appraisals, Achievement Emotions, and Students' Math Achievement: A Longitudinal Analysis. Journal of Educational Psychology, 114(2), 346–367. https://doi.org/10.1037/edu0000671
+Lara Forsblom, Reinhard Pekrun, Kristina Loderer, and Francisco Peixoto. (2022). Cognitive Appraisals, Achievement Emotions, and Students' Math Achievement: A Longitudinal Analysis. Journal of Educational Psychology, 114(2), 346–367. https://doi.org/10.1037/edu0000671
 
 `q3 · i?` · `associational · r3`
 
-Bivariate reciprocal-effects SEM across three annual waves in the same 1,716-student sample, using the perceived positive value of math subscale of the Intrinsic Motivation Inventory. The article reports the time-limited significance, stating the effect "was only significant between the first and second measurement points"; no effect sizes are printed.
+Bivariate reciprocal-effects SEM across three annual waves in the same 1,716-student sample, using the perceived positive value of math subscale of the Intrinsic Motivation Inventory. The article reports the time-limited significance, stating the effect "was only significant between the first and second measurement points"; the standardized path coefficients are given in the article's figures and tables, not in this passage.
 
 > "In the models for perceived positive value and emotion (Figure 2), prior value positively predicted subsequent enjoyment, and negatively predicted subsequent anger and boredom. However, the effect of value on subsequent enjoyment and boredom was only significant between the first and second measurement points."
 

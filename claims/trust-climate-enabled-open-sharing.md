@@ -70,3 +70,4 @@ Participant testimony gathered by R15CC from members of the NDE More Rigorous In
 - [In informal desk critiques, architecture students struggle to evaluate peers' work impartially because social dynamics such as friendships and group hierarchies introduce bias](peer-critique-social-bias-challenge.md) — related
 - [Communication skills and empathy are regarded as interpersonal skills that enable PSC implementation](leader-interpersonal-skills-enable-psc.md) — related
 - [Expert teachers create positive, supportive learning environments and build close relationships marked by mutual respect and trust](expert-teachers-positive-relationships-trust.md) — related
+- [Students at both LiU and MU valued trusting and sharing in PBL tutorial groups as central to collective learning](pbl-trusting-sharing-collective-learning.md) — related

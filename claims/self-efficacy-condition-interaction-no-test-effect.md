@@ -45,6 +45,6 @@ Second regression for research question 2, with post-test as dependent variable;
 
 
 ## Related Claims
-- [Mastery goals had no effect on reading comprehension test scores](mastery-goals-no-effect-test-scores.md) — related
+- [Concept-mapping training had no significant effect on reading comprehension test scores (the article's statement that mastery goals had no effect rests on the condition coefficient)](mastery-goals-no-effect-test-scores.md) — related
 - [The interaction of academic self-efficacy and condition did not increase mastery goal orientation](self-efficacy-condition-interaction-no-mastery-effect.md) — related
 - [Concept mapping training did not significantly increase mastery goal orientation in 5th grade students](concept-mapping-did-not-increase-mastery-goals.md) — related

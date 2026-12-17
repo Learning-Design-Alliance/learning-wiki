@@ -59,8 +59,7 @@ This pattern structures a course so that "traditional lectures are replaced by i
 - [Flipped Learning](../principles/flipped-learning.md)
 
 ## Related Designs
-- [Flipped Course Survey Improvements](../claims/flipped-course-survey-improvements.md)
-
+- [Students' perceived preparedness, participation, and effectiveness improved after the flipped course, while satisfaction changes were insignificant](../claims/flipped-course-survey-improvements.md) [+M]
 ## Examples
 -
 

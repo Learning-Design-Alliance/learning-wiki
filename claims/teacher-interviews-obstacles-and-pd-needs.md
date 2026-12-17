@@ -76,3 +76,4 @@ Same interview study: coded responses on desired professional-development topics
 - [Students perceive LLM chatbots as useful for learning but requiring critical use, reporting hallucinations, overconfidence, and dependency risks](students-view-llms-useful-but-requiring-critical-use.md) — related
 - [Educators use AI tools mainly for personalized learning and language support and frequently use generative AI for lesson planning](educators-ai-use-personalization-lesson-planning.md) — related
 - [Teachers perceived the co-design process as beneficial for collaboration, ownership, professional development, and material quality](teachers-positive-perception-codesign-ai-materials.md) — related
+- [Nursing students expect AI training in advanced functions, discipline-specific applications, and case-based guidance, plus teacher support for AI-resourced course design and critical-thinking guidance](ai-training-and-teacher-support-expectations.md) — related

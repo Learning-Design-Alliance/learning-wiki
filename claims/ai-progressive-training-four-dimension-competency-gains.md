@@ -81,3 +81,6 @@ Table 1 paired comparisons (N = 28) show professional knowledge improved 12.4 po
 - [SIREN participants showed large pre-to-post gains across all 12 assessed skill domains, with Cohen's d ranging from 1.10 to 2.52](siren-pre-post-skill-gains-large-effects.md) — related
 - [Post-training PCSMN competency scores were higher than pre-training but the difference was not statistically significant](pcsmn-gains-not-significant-military-nurse-cpd.md) — related
 - [Learning curves differed by condition: significant Time × Group interactions, with the AI-enhanced cohort improving more steeply during weeks 6–12](time-group-interaction-opera-learning-curves.md) — related
+- [AI-assisted platform training was followed by a substantial pre-to-post diagnostic score gain in the experimental resident group (P = 0.002, Cohen’s d=-1.44)](ai-platform-breast-ultrasound-experimental-gain.md) — related
+- [Between-group differences in diagnostic pathway completeness emerged only after 12 weeks of structured LLM-integrated training](diagnostic-pathway-completeness-diverges-late-training.md) — related
+- [Residents reported that the AI software facilitated learning, enhanced pattern recognition and clinical reasoning, and was an effective tool](resident-satisfaction-ai-ultrasound-platform.md) — a narrower finding that bears on this claim

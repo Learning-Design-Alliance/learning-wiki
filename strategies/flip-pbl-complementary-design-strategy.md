@@ -50,6 +50,7 @@ The article argues that flipped classroom and PBL complement each other and reco
 
 - [Limit pre-class video length to 20 minutes to reduce student burden](limit-pre-class-video-length-20-minutes.md)
 - [Keep pre-class teaching videos short (10–20 minutes), goal-targeted, and followed by checking homework](short-goal-targeted-pre-class-videos.md)
+- [Incorporate flipped classroom pedagogy into clinical skills teaching for medical students using short interactive instructional videos](flipped-classroom-clinical-skills-teaching-strategy.md)
 
 ## Examples
 -

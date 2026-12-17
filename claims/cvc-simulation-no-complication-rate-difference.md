@@ -53,3 +53,4 @@ Complication analysis in the same randomized trial, with complications ascertain
 - [Simulation-based mastery training added to standard training improves composite procedural protocol adherence during central venous catheter placement by internal medicine interns](simulation-mastery-training-improves-cvc-protocol-adherence.md) — related
 - [Integrating simulation-based training into a CLABSI prevention bundle reduced CLABSI rates from 13.9 to 4.7 per 1000 catheter days in a NICU](simulation-clabsi-reduction-nicu.md) — related
 - [CBE training programs for central venous catheterization show return on investment through reduced infection-related costs](cbe-cvc-training-return-on-investment.md) — related
+- [Simulator practice for ventriculostomy improved clinical first-pass cannulation success but was also associated with increased third-ventricle catheter placement](yudkowsky-ventriculostomy-transfer-mixed.md) — related

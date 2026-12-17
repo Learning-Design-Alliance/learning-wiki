@@ -58,3 +58,4 @@ Randomized controlled trial of 118 Paris Descartes medical students randomized t
 - [Interns learning blood cell morphology with an interactive multimedia eBook achieved significantly better post-test scores than interns learning with a traditional PowerPoint atlas](ime-ebook-better-posttest-than-powerpoint.md) — related
 - [Experts judge the web-based simulator superior or equivalent to atlas/lecture-based otoscopy teaching across four domains](ototrain-superior-to-atlas-lecture-expert-ratings.md) — related
 - [Theoretical knowledge test scores did not differ significantly among the three training groups](theoretical-knowledge-no-group-differences.md) — reports the opposite
+- [Virtual laboratory training produced higher theoretical knowledge scores than traditional instruction in the randomized trial](virtual-lab-higher-theory-score-rct.md) — related

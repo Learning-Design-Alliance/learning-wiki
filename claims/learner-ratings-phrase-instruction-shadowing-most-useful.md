@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-01
 evidence_strength: weak
-newest_evidence: 2017
+newest_evidence: 2018
 sources:
   - id: thomson-2017
     resource: "https://doi.org/10.18806/tesl.v34i3.1272"
-    title: "Haidee Thomson. (2017). Building Speaking Fluency with Multiword Expressions. TESL Canada Journal/Revue TESL du Canada, 34(3). https://doi.org/10.18806/tesl.v34i3.1272"
+    title: "Haidee Thomson. (2018). Building Speaking Fluency with Multiword Expressions. TESL Canada Journal/Revue TESL du Canada, 34(3). https://doi.org/10.18806/tesl.v34i3.1272"
     author: Haidee Thomson
     q: 2
     i: "?"
@@ -20,7 +20,7 @@ sources:
     rigour: 2
   - id: thomson-2017-2
     resource: "https://doi.org/10.18806/tesl.v34i3.1272"
-    title: "Haidee Thomson. (2017). Building Speaking Fluency with Multiword Expressions. TESL Canada Journal/Revue TESL du Canada, 34(3). https://doi.org/10.18806/tesl.v34i3.1272"
+    title: "Haidee Thomson. (2018). Building Speaking Fluency with Multiword Expressions. TESL Canada Journal/Revue TESL du Canada, 34(3). https://doi.org/10.18806/tesl.v34i3.1272"
     author: Haidee Thomson
     q: 1
     i: "?"
@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q1`–`q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Phrase instruction and shadowing received the highest perceived-usefulness ratings, with no significant difference between them. [→ Thomson 2017](#thomson-2017)
@@ -42,7 +42,7 @@ sources:
 
 ### Thomson 2017
 
-Haidee Thomson. (2017). Building Speaking Fluency with Multiword Expressions. TESL Canada Journal/Revue TESL du Canada, 34(3). https://doi.org/10.18806/tesl.v34i3.1272
+Haidee Thomson. (2018). Building Speaking Fluency with Multiword Expressions. TESL Canada Journal/Revue TESL du Canada, 34(3). https://doi.org/10.18806/tesl.v34i3.1272
 
 `q2 · i?` · `causal · r2`
 
@@ -52,7 +52,7 @@ Activity feedback surveys on 5-point Likert scales completed by experimental par
 
 ### Thomson 2017 (2)
 
-Haidee Thomson. (2017). Building Speaking Fluency with Multiword Expressions. TESL Canada Journal/Revue TESL du Canada, 34(3). https://doi.org/10.18806/tesl.v34i3.1272
+Haidee Thomson. (2018). Building Speaking Fluency with Multiword Expressions. TESL Canada Journal/Revue TESL du Canada, 34(3). https://doi.org/10.18806/tesl.v34i3.1272
 
 `q1 · i?` · `causal · r2`
 

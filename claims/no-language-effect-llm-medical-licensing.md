@@ -49,3 +49,4 @@ Two-way repeated-measures ANOVA reported in Results, testing language (Chinese, 
 - [Question type significantly affects LLM accuracy on Chinese medical licensing exam questions, with Type A basic-knowledge items answered better than Type B and Type C items](question-type-effect-llm-chinese-medical-licensing.md) — related
 - [Subgroup analyses show significant between-model differences, with Copilot (75.25%) and ChatGPT-4 (72.97%) achieving the highest pooled accuracies](llm-subgroup-copilot-chatgpt4-highest-accuracy.md) — related
 - [GPT-4 achieves the highest pooled accuracy among LLMs (81%), significantly outperforming GPT-3.5 (60%)](gpt4-highest-accuracy-81-outperforms-gpt35.md) — related
+- [LLM accuracy and strict omission on Chinese medical examination items show no significant Chinese-English language difference](no-language-effect-llm-chinese-english-medical-items.md) — a broader claim this one bears on

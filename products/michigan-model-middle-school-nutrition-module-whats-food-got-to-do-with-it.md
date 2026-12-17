@@ -31,4 +31,4 @@ A Michigan Model for Health curriculum module that provides middle-school nutrit
 -
 
 ## Key Sources
-- Fahlman M, McCaughtry N, Martin J, Shen B. (2011). School health educators' self-efficacy, intentions to teach, and implementation of nutrition education increases after in-service training. Am J Health Educ. 2011;42(3):181-190. https://doi.org/10.1080/19325037.2011.10599191
+- Fahlman M, McCaughtry N, Martin J, Shen B. (2011). Efficacy, intent to teach, and implementation of nutrition education increases after training for health educators. Am J Health Educ. 2011;42(3):181-190. https://doi.org/10.1080/19325037.2011.10599185

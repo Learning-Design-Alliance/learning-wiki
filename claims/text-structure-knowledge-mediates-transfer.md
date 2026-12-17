@@ -52,6 +52,6 @@ Multilevel mediation models (Figure 2b) tested 16 X→M→Y pathways with mediat
 - [In a cross-sectional model, math anxiety has both a direct negative path and a WM-mediated indirect path to children's verbal Math Reasoning, but only an indirect path to Numerical Operations](math-anxiety-direct-effect-verbal-math-reasoning.md) — related
 - [Mathematical metacognition statistically mediates the association between mathematics anxiety and children's word problem solving after controlling for IQ](metacognition-mediates-ma-wps-children.md) — related
 - [L1 writing metacognitive strategies facilitate L2 writing performance indirectly via L2 writing metacognitive strategies](cross-language-facilitation-l1-strategies-l2-writing-via-mediation.md) — related
-- [Working memory fully mediates the effects of math anxiety and attention on children's non-verbal Numerical Operations](wm-fully-mediates-anxiety-attention-numerical-operations.md) — related
+- [In a cross-sectional model, working memory fully mediated the associations of math anxiety and attention with children's non-verbal Numerical Operations](wm-fully-mediates-anxiety-attention-numerical-operations.md) — related
 - [WPS text-structure intervention transfers to reading comprehension (cross-domain far transfer versus control)](wps-intervention-transfers-to-rc.md) — related
 - [Structured RC and WPS interventions produced large acquisition effects and medium-to-large transfer effects across delivery modes](large-rc-wps-intervention-effects-across-delivery-modes.md) — related

@@ -71,3 +71,4 @@ Descriptive analysis by ACT score quartile bands (Figure 4) plus a regression mo
 - [Prior GPA correlates significantly with study volume (r = 0.132±0.013) while math test score does not, so a GPAO baseline washes out over half of the measurable study benefit (0.28±0.07 vs 0.77 grade points)](gpao-correlates-with-study-washes-out-gains.md) — related
 - [Most individual students answer a higher fraction of non-CMC than CMC questions correctly](individual-students-perform-better-on-non-cmc.md) — related
 - [Re-quizzing benefits differ by question type: significant for closed-response items regardless of preparation, and for free-response items mainly among lower prior performers](question-type-moderation-requizzing.md) — related
+- [The GPA–CBT association differed by CBT question type: significant interactions for Types A, M, and Q, largest for Type M](gpa-cbt-interaction-by-question-type.md) — related

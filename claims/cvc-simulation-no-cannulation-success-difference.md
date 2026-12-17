@@ -50,3 +50,4 @@ Primary-outcome analysis of the randomized trial (87 observed CVC placements on 
 - [Simulation training improved dynamic needle-tip positioning ability in real patients](simulation-training-improves-dynamic-needle-tip-positioning.md) — related
 - [Adding IVR training to e-learning significantly increases the overall proportion of successful US-guided PVC placements on a phantom compared to e-learning alone](ivr-training-increases-successful-us-guided-pvc-placement.md) — related
 - [IVR training significantly increases successful cannulation rates for the first and second PVC attempts but not for the third, more difficult PVC](ivr-benefit-first-second-pvc-not-third.md) — related
+- [Simulator practice for ventriculostomy improved clinical first-pass cannulation success but was also associated with increased third-ventricle catheter placement](yudkowsky-ventriculostomy-transfer-mixed.md) — related

@@ -45,7 +45,7 @@ Sensitivity analysis of the randomized field experiment varying the qualifying-u
 
 
 ## Related Claims
-- [After a second assigned use of a voice-based AI discussion partner, students make about 31% more voluntary contributions in later class sessions](caisey-second-use-raises-voluntary-participation.md) — related
+- [A second assigned opportunity to use a voice-based AI discussion partner increases voluntary contributions in later class sessions, by roughly 31% of the mean for students whose qualifying use followed assignment](caisey-second-use-raises-voluntary-participation.md) — related
 - [Students took up the assigned voice-based AI preparation readily, with 92.2% to 98.9% submitting at least one conversation per assigned session](caisey-high-uptake-assigned-sessions.md) — related
 - [CAiSEY's participation benefit is lagged and accrues with a second use: no same-session effect and lower participation after a first use](caisey-effect-lagged-second-use-only.md) — related
 - [Exercise-level indicators are robust to the session-gap threshold: exercise ordering is essentially unchanged across 10, 15, 20, and 30 minute caps with a fixed 15-minute closure tail.](session-gap-threshold-sensitivity-robust-ordering.md) — a narrower finding that bears on this claim

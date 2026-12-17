@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-17
 sources:
   - id: vu-thi-ha-2023
     resource: "https://doi.org/10.3390/educsci13030247"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` 5E-STEM significantly increased learning attention means over conventional didactic teaching. [→ Vu Thi Ha 2023](#vu-thi-ha-2023)
@@ -65,7 +66,7 @@ LSD post-hoc comparison of learning attention between the A-5E-STEM class (6A3) 
 
 ## Related Claims
 - [Teaching science using the A-5E-STEM model yielded higher learning achievements than 5E-STEM and conventional didactic methods](a5e-stem-greater-achievement-than-5e-stem-and-didactic.md) — related
-- [A-5E-STEM teaching produced greater learning interest than 5E-STEM and conventional didactic methods across cognitive attention, learning emotion, and thinking activity](a5e-stem-greater-learning-interest.md) — related
+- [A class taught with A-5E-STEM reported greater learning interest than classes taught with 5E-STEM and conventional didactic methods across cognitive attention, learning emotion, and thinking activity](a5e-stem-greater-learning-interest.md) — related
 - [A-5E-STEM teaching produced greater higher-order thinking skills than 5E-STEM and conventional didactic methods across collaboration tendency, critical thinking awareness, and problem-solving tendency](a5e-stem-greater-higher-order-thinking-skills.md) — related
 - [A-5E-STEM raised learning relevance, confidence, and satisfaction, whereas 5E-STEM did not differ from conventional didactic methods](a5e-stem-relevance-confidence-satisfaction-5e-stem-null.md) — related
 - [The neurocognitive-based model (5P) produced significantly better attention accuracy than the conventional model (5E) in Grade 9 students](5p-model-improves-attention-accuracy.md) — related

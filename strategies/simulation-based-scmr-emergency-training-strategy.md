@@ -55,6 +55,7 @@ The authors recommend that institutions implement mandatory simulation-based wor
 - [Embed structured BLS/AED training early in the medical curriculum with spaced simulation-based reinforcement and competency-based assessment](early-structured-bls-aed-training-spaced-simulation.md)
 - [Implement simulation-based refresher drills, visual job aids, mentorship champions, and stocked emergency kits for MgSO4 readiness](mgso4-competency-intervention-package.md)
 - [Build disaster nursing preparedness through a national competency framework, mandatory disaster modules, scenario-based simulation and leadership development](national-disaster-nursing-competency-framework-strategy.md)
+- [Mandatory pre-service SECD modules, curricular integration, and certification-based competency assessment for special education teachers](mandatory-preservice-secd-module-certification-strategy.md)
 
 ## Examples
 -

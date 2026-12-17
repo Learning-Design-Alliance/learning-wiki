@@ -57,3 +57,4 @@ Authors' interpretive discussion of assessment sensitivity in the same quasi-exp
 - [Integrated clinical pathway and case-based teaching yields higher post-training theoretical examination scores than traditional teaching in endocrinology residency](clinical-pathway-cbt-higher-theoretical-scores.md) — related
 - [A virtual 4-week urology course for sub-interns significantly increased confidence and knowledge at seven-month follow-up](virtual-urology-course-sub-interns-outcomes.md) — related
 - [No difference in GAP-test competence scores between vertically integrated and non-vertically integrated curricula](no-curriculum-type-difference-gap-test.md) — related
+- [Five-Step Model instruction is associated with higher OSCE clinical competency across all three stations (Hedges' g = 0.75–1.46)](five-step-model-higher-osce-clinical-competency.md) — related

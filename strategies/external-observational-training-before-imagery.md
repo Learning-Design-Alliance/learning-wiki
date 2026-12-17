@@ -51,6 +51,7 @@ The article recommends that when a surgeon is not familiar with a procedure and 
 - [Combine instructional video viewing with hands-on practice on a 3D-printed procedure-specific model before live performance](video-plus-3d-printed-model-training-strategy.md)
 - [Three-step motor imagery training sessions (external then internal imagery with video priming) after regular workouts](three-step-motor-imagery-session-protocol.md)
 - [Use brief standardized one-on-one mental imagery sessions as a low-technology preoperative preparation for novice procedural trainees](brief-standardized-mental-imagery-preoperative-sessions.md)
+- [Scheduled simulation- or cadaver-based rehearsal at defined intervals plus brief preoperative warm-up before infrequently performed procedures](scheduled-rehearsal-preoperative-warm-up-strategy.md)
 
 ## Examples
 -

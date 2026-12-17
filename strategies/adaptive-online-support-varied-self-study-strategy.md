@@ -57,6 +57,7 @@ A forward-looking implementation strategy the authors derive from their mixed su
 - [Provide instructors a suitable curriculum and sufficient preparation time, and give students information and time for pre-class self-directed learning before adopting TBL](tbl-adoption-support-strategy.md)
 - [Adapt the health literacy module into themed micro-teaching activities or divided sessions to streamline class time](micro-teaching-adaptation-health-literacy-module.md)
 - [Upload more concise pre-class materials and provide presentation tutorial guidance when running the WeChat flipped-TBL blended model](wechat-blended-concise-materials-presentation-guidance.md)
+- [Leverage high-quality online MOOC resources and restructure class time around student-identified weak areas](leverage-mooc-resources-restructure-class-time.md)
 
 ## Examples
 -

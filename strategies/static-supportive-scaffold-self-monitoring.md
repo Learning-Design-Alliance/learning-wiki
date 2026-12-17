@@ -39,7 +39,7 @@ For settings where adaptivity cannot be implemented, the article offers a fallba
 ## Claims
 
 - [The presence of the extended checklist increased self-monitoring regardless of whether it was tailored (post hoc)](../claims/extended-checklist-presence-increased-self-monitoring.md) [+W]
-- [Tailored supportive and procedural information reduced self-monitoring and help-seeking rather than increasing them (exploratory)](../claims/tailored-scaffolding-reduced-self-monitoring-help-seeking.md) [-W]
+- [Tailored supportive information reduced self-monitoring and tailored procedural information reduced help-seeking, rather than increasing them (exploratory)](../claims/tailored-scaffolding-reduced-self-monitoring-help-seeking.md) [-W]
 
 ## Related Patterns
 - [Self-Regulated Learning](../patterns/self-regulated-learning.md): carries out Prompt at natural pauses

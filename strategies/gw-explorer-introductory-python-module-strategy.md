@@ -41,7 +41,7 @@ To reduce barriers to entry, GW Explorer "opens with an introductory Python modu
 ## Claims
 
 - [High school participants' coding confidence rose with the curriculum, with 67% reporting intermediate-level confidence after Notebooks 2 and 3 versus 33% beginner-level confidence after Notebook 1](../claims/gw-explorer-coding-confidence-gains-high-school.md) [+W]
-- [Students in both pilots singled out interactive real-time waveform plotting and parameter exploration as the components most responsible for building understanding and computational comfort](../claims/gw-explorer-visualization-driven-learning.md) [+W]
+- [Students in both pilots singled out interactive real-time plotting as the component most responsible for building understanding and computational comfort, with undergraduates also naming parameter exploration](../claims/gw-explorer-visualization-driven-learning.md) [+W]
 
 ## Related Strategies
 

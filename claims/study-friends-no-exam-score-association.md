@@ -51,3 +51,4 @@ Linear regression of total midterm scores on Week 10 strategy use, demographics,
 - [Students most often value study groups for learning from others (38%) and collaboration (32%), but stated reasons do not predict exam performance](reasons-valuing-study-groups-no-exam-effect.md) — related
 - [Incoming cumulative college GPA significantly and positively predicts exam performance in introductory biology](incoming-gpa-predicts-intro-biology-exam-performance.md) — related
 - [Reported rereading of chapters and notes is positively related to college GPA in a regression controlling for other strategies](rereading-endorsement-related-to-gpa.md) — related
+- [Final-tertile mean score and practice frequency independently predict exam score after adjusting for demographics](regression-tertile3-frequency-predict-exam.md) — related

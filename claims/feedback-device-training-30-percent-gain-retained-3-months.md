@@ -58,3 +58,4 @@ Tukey post hoc comparisons following the significant measurement-sequence main e
 - [CPR feedback devices improve skill retention at 3 months for compliance and overall metrics, but not for mean depth or mean rate](feedback-devices-skill-retention-three-months.md) — related
 - [Theoretical knowledge and practical skills scores improved significantly across pre-test, post-test and 2 months post-training (main effect of time) in both arms](pocus-scores-improved-main-effect-time.md) — related
 - [Both groups retained their GMQ scores three months after the intervention](fit-families-gmq-retention-three-months.md) — related
+- [In one uncontrolled pre-post study, overall chest-compression performance was above baseline but below immediate post-training levels at three months](compression-skills-partial-retention-three-months.md) — related

@@ -70,3 +70,4 @@ Mann-Whitney and Kruskal-Wallis group comparisons in the Results section; the ar
 - [Academic performance and the predictor constructs differ significantly across demographic subgroups, with higher scores among students aged 23–27, medical-field students, and non-working students](demographic-differences-performance-jiroft.md) — related
 - [Positive emotions and motivation are positively associated with medical students' academic achievement, while negative emotions show small negative correlations](positive-emotions-motivation-academic-achievement-medical-students.md) — related
 - [Confidence and task motivation differ significantly across demographic subgroups in non-parametric comparisons](confidence-motivation-differences-familiar-word-problems.md) — related
+- [Social environment impact is a negative predictor of medical school motivation](social-environment-impact-negative-motivation-predictor.md) — related

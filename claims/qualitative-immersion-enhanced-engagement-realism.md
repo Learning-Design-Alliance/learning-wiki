@@ -113,3 +113,6 @@ Semistructured interviews with all 54 experimental-group participants, analyzed 
 - [An immersive first-person simulated MCI experience differs from abstract learning methods such as didactics and tabletop exercises](immersive-first-person-mci-simulation.md) — related
 - [Nursing students overwhelmingly preferred interactive over noninteractive simulation](cl-students-prefer-interactive-simulation.md) — related
 - [Comparisons between different digital education modalities show no significant differences in knowledge, attitudes, or patient outcomes, though feedback increases engagement](digital-versus-digital-no-difference-feedback-engagement.md) — related
+- [Adaptability and resilience are identified as defining attributes enabling graduates to function beyond the structured academic environment](adaptability-resilience-preparedness-attribute.md) — related
+- [Existing delirium instruments assess isolated components rather than the integrated capability of comprehensive delirium management](existing-instruments-assess-isolated-delirium-components.md) — related
+- [Qualitative analysis identified four implementation themes for simulation-based interprofessional learning: realism in action, increased complexity, non-error-less learning, and feedback and re-run](four-ipe-simulation-implementation-themes.md) — related

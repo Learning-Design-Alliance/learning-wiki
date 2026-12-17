@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In one group with no comparison group, vocabulary and pronunciation scores rose from pre-test to post-test after project-based CLIL, while grammar, fluency, and comprehensibility scores did not change
-description: In one group with no comparison group, vocabulary and pronunciation scores rose from pre-test to post-test after project-based CLIL, while grammar, fluency, and comprehensibility scores did not change
+title: In one group with no comparison group, vocabulary and pronunciation scores rose from pre-test to post-test after project-based CLIL, while grammar, fluency, and comprehensibility scores showed no significant pre-post difference
+description: In one group with no comparison group, vocabulary and pronunciation scores rose from pre-test to post-test after project-based CLIL, while grammar, fluency, and comprehensibility scores showed no significant pre-post difference
 id: clil-gains-vocabulary-pronunciation-only
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-17
 sources:
   - id: yufrizal-2017
     resource: "https://doi.org/10.5539/elt.v10n9p131"
@@ -20,11 +21,11 @@ sources:
     rigour: 1
 ---
 
-# In one group with no comparison group, vocabulary and pronunciation scores rose from pre-test to post-test after project-based CLIL, while grammar, fluency, and comprehensibility scores did not change
+# In one group with no comparison group, vocabulary and pronunciation scores rose from pre-test to post-test after project-based CLIL, while grammar, fluency, and comprehensibility scores showed no significant pre-post difference
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Paired t-tests showed significant pre-post differences on vocabulary and pronunciation aspects of oral ability, but not on grammar, fluency, or comprehensibility. [→ Yufrizal 2017](#yufrizal-2017)

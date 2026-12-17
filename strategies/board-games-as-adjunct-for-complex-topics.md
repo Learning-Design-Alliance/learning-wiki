@@ -50,6 +50,7 @@ The article recommends integrating game-based learning into medical curricula â€
 - [Integrate classic African board games into teaching mathematics, STEM skills, and AI topics, with teacher training](integrate-african-board-games-teaching-strategy.md)
 - [Integrate structured, scenario-based game-based learning into clinical nursing internships alongside standard instruction](integrate-gbl-into-nursing-internships.md)
 - [Use faculty development programs to provide structured training in teaching skills and support the transition from teacher to facilitator](faculty-development-teaching-style-transition-strategy.md)
+- [Use gamified mobile-based learning as a complementary adjunct to, not a replacement for, routine laboratory internship training](gamified-mobile-learning-as-complementary-adjunct-strategy.md)
 
 ## Examples
 -

@@ -51,3 +51,4 @@ Baseline survey of the 23 enrolled SOCM trainees before training; comfort averag
 - [Twenty minutes of online learning produced ocular POCUS first-scan quality scores not inferior to a 30-minute hands-on session in novice emergency physicians](online-ocular-pocus-not-inferior-hands-on.md) — related
 - [Participants without prior ultrasound course experience showed greater knowledge gains (26.7 vs 20 points, p = 0.003) despite lower pre- and post-course scores](rush-mooc-novice-greater-gains.md) — related
 - [Novice learners benefit most from e-learning for POCUS](novices-benefit-most-pocus-e-learning.md) — related
+- [Structured ultrasound training produces immediate improvements in knowledge and practical skills across healthcare learner populations](ultrasound-training-immediate-gains.md) — related

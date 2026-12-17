@@ -59,3 +59,4 @@ Quasi-experimental pre-post comparison of 78 first-year nursing students across 
 - [Baseline practice habits among dental students: 79.3% HBV-vaccinated, 96.6% habitual glove use, and 81.6% using the one-handed or scoop needle-capping technique](dental-students-baseline-sharp-safety-practice-habits.md) — related
 - [A brief in-situ simulation intervention mitigated an MRSA outbreak in a newly renovated NICU and improved hand hygiene compliance](in-situ-simulation-mrsa-outbreak-nicu.md) — related
 - [The standardized-patient simulation group outperformed the peer role-play group in the hand hygiene, personal protective equipment, respiratory etiquette, and worker safety performance subdomains, but not in safe injection practices.](sp-group-better-performance-subdomains.md) — related
+- [Both SDL and SCL active training methods significantly increase hand hygiene knowledge scores among fifth-year medical students](sdl-scl-increase-hand-hygiene-knowledge.md) — related

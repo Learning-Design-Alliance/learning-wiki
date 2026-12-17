@@ -63,3 +63,5 @@ Self-report online Likert questionnaires (5-point, Cronbach alpha 0.856 and 0.85
 - [71% of surveyed students expressed a favorable perception of the CBL model in terms of competency development and problem-solving ability](cbl-student-perception-favorable.md) — related
 - [Experimental-group students reported improved efficiency, reduced stress and stronger engagement with the integrated model](mcd-pbl-student-feedback-benefits.md) — related
 - [More flipped-classroom students self-reported improved communication skills and clinical thinking, but not knowledge acquisition, presentations, or scientific thinking](flipped-classroom-communication-clinical-thinking-selfreport.md) — related
+- [Teachers express support for improved PBL, with over 83.3% reporting improved clinical teaching quality and student autonomous learning](faculty-support-improved-pbl.md) — related
+- [Residents report generally positive perceptions of improved PBL, especially theoretical understanding and clinical skills](resident-positive-perceptions-improved-pbl.md) — related

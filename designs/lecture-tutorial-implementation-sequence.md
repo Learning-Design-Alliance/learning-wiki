@@ -39,7 +39,7 @@ The article prescribes a recurring classroom sequence: a tightly focused interac
 ### Claims
 
 - [Implementation Quality Determines Learning Gains](../claims/implementation-quality-determines-learning-gains.md) [+M]
-- [Many students wanted Lecture-Tutorial answers provided, and explicit post-tutorial debriefing reduced resistance](../claims/lecture-tutorial-answer-verification-resistance.md) [+W]
+- [Many students wanted Lecture-Tutorial answers provided, and instructors reported less resistance after adding explicit post-tutorial debriefing](../claims/lecture-tutorial-answer-verification-resistance.md) [+W]
 
 ## Patterns Used
 - [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): running the cycle's in-class arc in Astro 101 — a diagnostic readiness check (TPS) replacing the pretest, small-group guided-inquiry worksheet work, and a whole-class debrief acting as the checkout — adapted to follow a targeted lecture

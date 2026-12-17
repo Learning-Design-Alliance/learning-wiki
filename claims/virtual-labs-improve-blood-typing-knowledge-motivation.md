@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Virtual lab simulations improved blood typing knowledge and motivation but faced technical and language barriers
-description: Virtual lab simulations improved blood typing knowledge and motivation but faced technical and language barriers
+title: Scores rose after virtual lab simulations for blood typing, with reported motivation benefits and technical and language barriers
+description: Scores rose after virtual lab simulations for blood typing, with reported motivation benefits and technical and language barriers
 id: virtual-labs-improve-blood-typing-knowledge-motivation
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: owolabi-joshua-o-2025
     resource: "https://doi.org/10.1186/s12909-025-07819-y"
@@ -20,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Virtual lab simulations improved blood typing knowledge and motivation but faced technical and language barriers
+# Scores rose after virtual lab simulations for blood typing, with reported motivation benefits and technical and language barriers
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Virtual laboratory simulations significantly improved medical biochemistry students' understanding, motivation, and performance (p<0.0001 Wilcoxon signed rank test). [→ Owolabi Joshua O. 2025](#owolabi-joshua-o-2025)
+`q3 i?` In one study included in this scoping review (Soraya et al., 2022, Indonesia), first-year medical students' assessment scores rose significantly after virtual laboratory simulations for medical biochemistry (p<0.0001 Wilcoxon signed rank test), with cognitive and motivational benefits reported in surveys; the vLABs were not compared with in-person laboratory teaching. [→ Owolabi Joshua O. 2025](#owolabi-joshua-o-2025)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Owolabi Joshua O., Gardner Katresa, Agboola Rasheed, Yesudas Rekha R., Shaw Jenn
 
 `q3 · i?` · `review · r2`
 
-Quasi-experimental study of first-year medical students in Indonesia using virtual laboratory simulations (vLABs) for medical biochemistry; "Statistically significant increase in scores (p<0.0001 Wilcoxon signed rank test)" was observed. No effect size printed.
+A scoping review of 18 studies of simulation in biomedical science teaching. Its table summarises one included study (Soraya et al., 2022) of first-year medical students in Indonesia using virtual laboratory simulations (vLABs) for medical biochemistry: a pre/post comparison in which a "Statistically significant increase in scores (p<0.0001 Wilcoxon signed rank test)" was observed, and "virtual lab efficacy was assessed but not compared to in-person lab". No effect size printed.
 
 > "Statistically significant increase in scores (p<0.0001 Wilcoxon signed rank test) on post intervention assessment was observed, also between first and best attempt scores; cognitive and motivational benefits were also reportd via surveys"
 

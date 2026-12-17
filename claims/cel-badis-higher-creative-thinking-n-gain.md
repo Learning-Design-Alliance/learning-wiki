@@ -56,7 +56,7 @@ Atmojo, I. R. W., & Sajidan (2020). Effectiveness of CEL-Badis Learning Model on
 
 `q2 · i?` · `causal · r2`
 
-N-gain analysis with Hake interpretation in the same quasi-experiment: the experimental class averaged 0.65 (medium) and the existing class 0.50 (moderate); "The average gain score of the experimental class is higher than that of the existing class."
+N-gain analysis with Hake interpretation in the same quasi-experiment: the experimental class averaged 0.65 (medium) and the existing class 0.50 (moderate) in Table 2 of the full text (the abstract gives 0.52 for the existing class); "The average gain score of the experimental class is higher than that of the existing class."
 
 > "Table 2 shows that the average gain scores in the experimental class of 0.65 in the medium category and in the existing class of 0.50 in the moderate category, according to Hake (1999)."
 

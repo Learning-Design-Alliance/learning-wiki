@@ -50,3 +50,4 @@ Narrative synthesis found adherence rates ranging from "6.9% to as high as 83.3%
 - [Nurses' knowledge of pressure injury prevention is frequently inadequate, particularly in prevention-specific domains.](nurses-knowledge-pi-prevention-inadequate.md) — related
 - [Common barriers to pressure injury prevention include staff shortages, high workload, limited resources, and insufficient institutional support.](systemic-barriers-pi-prevention.md) — related
 - [Habits tend to override intentions primarily under unfavorable conditions such as stress, time pressure, or low self-control](habits-override-intentions-under-stress.md) — related
+- [Despite generally positive attitudes, nursing students' pressure injury knowledge, skills and competencies are inadequate and self-efficacy for managing PI is low](cl-attitude-knowledge-gap-pi-prevention.md) — related

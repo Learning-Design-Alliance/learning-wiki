@@ -49,4 +49,4 @@ Reflexive thematic analysis of the 30 interviews; theme 4, shared across both gr
 - [Peer feedback promoted critical reflection, collaboration and engagement, but one interviewed student doubted its reliability because peers were statistics beginners](peer-feedback-soft-evaluative-judgement-statistics.md) — related
 - [Peer calibration during TBL acts as both an enabler and a deterrent to medical students' self-confidence](peer-calibration-tbl-confidence-enabler-deterrent.md) — related
 - [Lack of interpersonal engagement, interaction and collaboration, plus reduced social contact and isolation (45%), negatively impacted many students' online learning experience](lost-interaction-community-lockdown.md) — related
-- [TBL produces significantly higher student engagement and peer/instructor interaction than lecture-based instruction](tbl-higher-engagement-peer-interaction-than-lecture.md) — related
+- [A TBL cohort rated engagement and peer/instructor interaction significantly higher than an earlier lecture-based cohort](tbl-higher-engagement-peer-interaction-than-lecture.md) — related

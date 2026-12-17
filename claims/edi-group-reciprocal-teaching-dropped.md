@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: weak
 newest_evidence: 2016
+source_checked: 2026-12-17
 sources:
   - id: mansyur-2016
     resource: "https://doi.org/10.5539/ies.v9n6p32"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The lecturer could not implement the group reciprocal-teaching stage with student thinking-aloud, so it was excluded and the structure revised into the final model. [→ Mansyur 2016](#mansyur-2016)

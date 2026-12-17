@@ -47,7 +47,7 @@ ANOVA on meaning-category responses (Etymology+, Semantics+, Etymology−, Seman
 - [Morphological Awareness](../learner-variables/morphological-awareness.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Training significantly enhanced meaning of compounds in both grades, with the largest gains of the study](compound-meaning-training-gains-both-grades.md) — related
+- [Experimental groups in both grades improved significantly on the meaning of compounds from pre- to post-test (no control comparison reported for meaning)](compound-meaning-training-gains-both-grades.md) — related
 - [Orthographic detectability of derivational affixes is low and highly variable, with pseudo-affixation rare overall but concentrated in some affixes](orthographic-detectability-of-affixes-low-and-variable.md) — related
 - [Morphology instruction produces small-to-moderate improvements in children's reading outcomes at immediate post-test](morphology-instruction-improves-reading-posttest.md) — related
 - [Training effects on spelling varied by morphological transparency: Grade 1 improved on both transparent and opaque compounds while Grade 2 improved significantly only on opaque items](transparency-moderates-spelling-training-gains.md) — related

@@ -53,6 +53,7 @@ The article recommends that AI-generated educational content undergo rigorous in
 - [Expert-in-the-loop pipeline for generating and refining educational content with LLMs](expert-in-loop-llm-education-pipeline.md)
 - [Use embeddings for exploratory organization and human-in-the-loop review of student solutions, with external validation before any grading use](embeddings-exploratory-human-in-the-loop-review.md)
 - [Hybrid LLM translation with human-in-the-loop expert validation for onboarding documentation](hybrid-llm-human-translation-strategy.md)
+- [Deploy AI-generated questions only for formative self-assessment with structured expert review before use](expert-review-before-ai-question-deployment.md)
 
 ## Examples
 -

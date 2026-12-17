@@ -50,7 +50,7 @@ Fully adjusted GEE regression models from the same national cohort. The quote re
 
 ## Related Claims
 - [Summer-born very preterm children who enter school a year earlier are more likely to underachieve at age 5, with male sex also associated with increased risk](birth-season-and-sex-attainment.md) — related
-- [Lower socioeconomic background, older age, graduate-entry and non-professional parental background are associated with lower MRCS pass rates and more non-satisfactory ARCP outcomes](socioeconomic-age-background-attainment-gaps.md) — related
+- [Lower socioeconomic background, older age, graduate-entry and non-professional parental background are associated with lower MRCS pass rates, and lower socioeconomic background and older age with more non-satisfactory ARCP outcomes](socioeconomic-age-background-attainment-gaps.md) — related
 - [Applicants from deprived geographic areas have lower odds of selection into medical programs (pooled OR = 0.69)](geographic-deprivation-reduced-medical-selection.md) — related
 - [Each decreasing week of gestation is associated with a higher proportion of very preterm children not achieving expected educational levels, persisting after adjustment](gestational-age-dose-response-attainment.md) — related
 - [Neonatal brain injuries, particularly periventricular leukomalacia and hydrocephalus, show the highest odds of educational underattainment](neonatal-brain-injury-highest-odds-underattainment.md) — related

@@ -50,3 +50,4 @@ Descriptive analysis of 135 trials of a surgeon's knot by 18 surgeons (4 experts
 - [On a baseline vaginal cuff suturing task, experts perform significantly faster and score significantly better than novices](maisurge-baseline-suturing-experts-faster.md) — related
 - [Gesture-level analysis of surgical task performance is more discriminative of skill than maneuver-level analysis](gesture-level-more-discriminative-than-maneuver-level.md) — related
 - [Transitions among gestures within maneuvers differ quantitatively between expert and novice surgeons (Hellinger distance analysis)](hellinger-distance-gesture-transitions-skill.md) — related
+- [Gesture frequency and transition patterns differentiate experience levels: intermediates gesture most often while experts spend longest per gesture type](sga-gesture-frequency-transition-patterns.md) — related

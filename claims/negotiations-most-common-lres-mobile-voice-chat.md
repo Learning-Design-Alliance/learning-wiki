@@ -66,4 +66,4 @@ Analysis of LRE triggers in the same chat corpus; lexical triggers followed (30%
 ## Related Claims
 - [LRE frequency decreases over the course of the activity as learner proficiency increases](lre-frequency-decreases-over-time.md) — related
 - [Content-related problems trigger most negotiation routines, and syntactic triggers are absent from text chat where turns are short](content-triggers-dominate-syntactic-triggers-absent-text-chat.md) — related
-- [Mobile voice-based WhatsApp chat use produces greater speaking proficiency gains than traditional instruction alone in B1 ESL learners](whatsapp-voice-chat-improves-speaking-proficiency.md) — related
+- [B1 ESL learners using mobile voice-based WhatsApp chat showed greater speaking proficiency gains than a pre-existing group taught traditionally](whatsapp-voice-chat-improves-speaking-proficiency.md) — related

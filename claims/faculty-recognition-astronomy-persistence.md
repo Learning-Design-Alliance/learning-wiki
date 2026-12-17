@@ -45,7 +45,7 @@ Qualitative finding: participant Luis, despite struggling in coursework, gained 
 
 
 ## Related Claims
-- [Female faculty mentors, role models, and supportive peers provided reassurance and comfort that helped a woman physics major persist](female-mentorship-supports-persistence-women-physics.md) — related
+- [A woman physics major described a female faculty mentor and a female TA as sources of support, and said a friend as lab partner would have kept her in a lab course she dropped](female-mentorship-supports-persistence-women-physics.md) — related
 - [Faculty mentorship that encourages women to take challenging courses builds their sense of competence and recognition as physics people](faculty-mentorship-challenging-courses-competence-recognition.md) — related
 - [Self-efficacy develops through self-recognition and other-recognition and leads students to seek new opportunities and develop positive feelings about a future career](self-efficacy-recognition-drives-subfield-choice-actions.md) — a broader claim this one bears on
 - [Peer socialization, including mentoring groups and astronomy clubs, supported persistence in the astronomy major](peer-socialization-persistence-astronomy.md) — related

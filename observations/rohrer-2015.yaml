@@ -454,3 +454,18 @@ not_yet_extracted:
   - "Practice-assignment scores as a compliance measure (self-corrected, so not a learning measure): blocked 81%, interleaved 84%, last eight interleaved problems 82%; review 94% vs 89%."
   - "Baseline equivalence of the two counterbalancing groups on six NAEP Grade-8 items: 76% (SD 22%) vs 79% (SD 22%), t(108) = 0.62, d = 0.12."
   - "Teacher survey (three teachers, Appendix B)."
+
+# Values CALCULATED from this record's reported results (maintainer, 2026-12-16). None is printed by
+# the source; each is recomputed from its inputs by check_observations.py. See observations/SCHEMA.md,
+# "Derived values".
+derived:
+  - id: difference-test-30day-d-vs-test-1day-d
+    metric: difference
+    value: 0.37
+    source: computed
+    method: difference
+    inputs:
+      - {observation: test-30day-d, field: estimate}
+      - {observation: test-1day-d, field: estimate}
+    computed_by: claude/unspecified
+    note: "Calculated from the data reported in Rohrer et al. (2015) (Results); not reported by the source."

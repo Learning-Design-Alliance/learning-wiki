@@ -65,3 +65,4 @@ Qualitative analysis of the third session, a Socratic-type dialogue about forces
 - [Students using the Socratic AI Tutor perceived significantly greater support for critical and reflective thinking than students using an uninstructed chatbot](socratic-tutor-perceived-critical-reflective-thinking.md) — related
 - [ChatGPT can generate complete, materials-specified experiment designs targeted at named physics misconceptions, as illustrated in five worked examples](chatgpt-generates-targeted-experiment-designs.md) — related
 - [The article asserts ChatGPT can act as an intelligent tutor within problem-based learning while patient-based learning remains the cornerstone](chatgpt-intelligent-tutor-pbl-assertion.md) — related
+- [Nurses across all levels envision a \"Socratic AI\" that questions and prompts rather than provides answers, with personalized pre-assessment and dynamic feedback loops](socratic-ai-nurse-preferences.md) — related

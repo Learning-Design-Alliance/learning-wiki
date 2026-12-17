@@ -69,7 +69,7 @@ The review's synthesis across included studies found "no follow-up studies on re
 - [AR training accelerates learning curves, with gains retained when AR is removed](ar-accelerates-learning-curve-retention.md) — reports the opposite
 - [Clinical Application scores increased from Post-test to one-month Follow-up in all three groups](application-scores-increased-at-follow-up.md) — related
 - [Evidence on simulation-based leadership training lacks longitudinal follow-up and objective patient-centered outcomes, limiting causal inference](limited-longitudinal-evidence-simulation-leadership.md) — related
-- [Augmented reality and 3D-printing simulation models improve surgical skill metrics and are cost-effective for resident training](ar-3d-printing-simulation-urology-resident-training.md) — related
+- [Augmented reality training improves surgical skill metrics, and 3D-printing models offer realistic, low-cost simulation, for resident training](ar-3d-printing-simulation-urology-resident-training.md) — related
 - [VR/augmented-reality epidural anesthesia localization systems achieve higher positioning success rates than conventional palpation-based localization](vr-epidural-localization-85-percent-success.md) — related
 - [Simulated communication skills training using augmented reality with real-time feedback increases nursing students' eye contact and empathy versus traditional training](ar-communication-training-eye-contact-empathy.md) — related
 - [An augmented reality bracket navigation system enhanced bracket placement accuracy for novice orthodontists compared with a conventional method](ar-bracket-navigation-enhances-novice-placement-accuracy.md) — related

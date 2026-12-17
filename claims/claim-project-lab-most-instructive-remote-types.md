@@ -65,5 +65,5 @@ Responses to the same two survey questions on the three remote lab types showed 
 
 ## Related Claims
 - [Project-lab format selection showed no significant correlation with student course grade](claim-no-correlation-project-selection-course-grade.md) — related
-- [Interviewed students reported learning the most in the student-defined project lab, and 75% would assign it over the other remote lab types](claim-project-lab-learned-most-interviews.md) — related
+- [Interviewed students reported learning the most in the student-defined project lab; 75% would assign the project lab and the other 25% a mix of the project and virtual-experiment labs](claim-project-lab-learned-most-interviews.md) — related
 - [Older distance students agree more that virtual and remote experiments make practical science enjoyable, while younger students prefer co-location with equipment](age-trend-remote-lab-enjoyment.md) — related

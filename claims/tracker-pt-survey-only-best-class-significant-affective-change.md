@@ -47,5 +47,5 @@ Pre-post Likert-scale perception survey (1-6 scale, middle 3.5) of N=273 Seconda
 ## Related Claims
 - [Student performance-task artifacts (research reports and Tracker *.TRZ files) suggest students behaved like scientists in classroom context](tracker-artifacts-indicate-scientist-like-behaviour.md) — related
 - [In a Singapore Grade 9 physics cohort, only the high-performing mathematically-inclined class showed increased enjoyment of physics after the Tracker performance task, while the whole cohort showed practically no change](tracker-task-enjoyment-gains-only-high-performing-class.md) — possibly the same claim (merge candidate)
-- [Tracker-based computer laboratory lessons produce large within-group learning gains on toss-up and free fall kinematics for secondary students](tracker-lessons-large-kinematics-gains.md) — related
+- [Secondary students taught with Tracker-based computer laboratory lessons showed large within-group pre-post gains on toss-up and free fall kinematics](tracker-lessons-large-kinematics-gains.md) — related
 - [Graph-recall and gradient-interpretation items (Q1-6) improved substantially after Tracker lessons, with gains of 16 to 33 percentage points](tracker-q1-6-positive-gains.md) — related

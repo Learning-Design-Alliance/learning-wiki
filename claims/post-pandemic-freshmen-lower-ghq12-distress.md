@@ -54,3 +54,4 @@ Propensity score matching of two web-survey freshman samples (n = 553 matched pa
 - [60% of post-pandemic freshmen say the pandemic improved their examination grades, with venting, sedative use, and gambling severity positively and intrinsic motivation negatively associated](pandemic-improved-grades-predictors.md) — related
 - [Pooled burnout prevalence was slightly lower during the COVID-19 pandemic (11.5%) than before it (12.2%)](burnout-prevalence-covid-19-pandemic-stratification.md) — related
 - [COVID-related stress exposure was associated with more school burnout symptoms during the pandemic, controlling for pre-pandemic burnout](covid-stress-exposure-school-burnout.md) — related
+- [Psychological distress is common among Palestinian undergraduate medical students, with a mean GHQ-12 score of 15.63 and 66.0% above the study-defined normal/minimal band](palestinian-medical-students-high-distress-burden.md) — related

@@ -50,3 +50,4 @@ Descriptive comparison from Table 1 of 54 public versus 35 private schools. Tabl
 - [Demographic and institutional factors correlated with institutional USMLE scores in bivariate analysis but were not significant after controlling for GPA and MCAT](institutional-factors-nonsignificant-controlling-gpa-mcat.md) — related
 - [Reporting institutions were slightly but not significantly higher than national averages, suggesting national representativeness of the 89-school sample](reporting-institutions-nationally-representative.md) — related
 - [Private schools average about five points higher on Step 1 than public schools](private-schools-higher-step1.md) — possibly the same claim (merge candidate)
+- [ACC-MD graduates had a lower mean USMLE Step 2 CK score than TRAD-MD graduates (2 points)](acc-md-lower-mean-step2-ck-score.md) — related

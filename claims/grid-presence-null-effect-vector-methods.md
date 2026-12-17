@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-16
 evidence_strength: moderate
-newest_evidence: 2009
+newest_evidence: 2010
 sources:
   - id: jeffrey-m-hawkins-2009
-    resource: "https://doi.org/10.1063/1.3266745"
-    title: "Jeffrey M. Hawkins, John R. Thompson, Michael C. Wittmann, Eleanor C. Sayre, Brian W. Frank. (2009). Students’ Responses To Different Representations Of A Vector Addition Question. 2009 Physics Education Research Conference Proceedings. https://doi.org/10.1063/1.3266745"
+    resource: "https://doi.org/10.1063/1.3515188"
+    title: "Jeffrey M. Hawkins, John R. Thompson, Michael C. Wittmann, Eleanor C. Sayre, Brian W. Frank. (2010). Students’ Responses To Different Representations Of A Vector Addition Question. 2010 Physics Education Research Conference, AIP Conference Proceedings, 165–168. https://doi.org/10.1063/1.3515188"
     author: Jeffrey M. Hawkins, John R. Thompson, Michael C. Wittmann, Eleanor C. Sayre, Brian W. Frank
     q: 3
     i: "?"
@@ -24,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Components-method use did not significantly change from pre-test to post-test after a coordinate grid was added in algebra-based students' drawn or written explanations, in one group with no comparison group. [→ Jeffrey M. Hawkins 2009](#jeffrey-m-hawkins-2009)
@@ -33,7 +33,7 @@ sources:
 
 ### Jeffrey M. Hawkins 2009
 
-Jeffrey M. Hawkins, John R. Thompson, Michael C. Wittmann, Eleanor C. Sayre, Brian W. Frank. (2009). Students’ Responses To Different Representations Of A Vector Addition Question. 2009 Physics Education Research Conference Proceedings. https://doi.org/10.1063/1.3266745
+Jeffrey M. Hawkins, John R. Thompson, Michael C. Wittmann, Eleanor C. Sayre, Brian W. Frank. (2010). Students’ Responses To Different Representations Of A Vector Addition Question. 2010 Physics Education Research Conference, AIP Conference Proceedings, 165–168. https://doi.org/10.1063/1.3515188
 
 `q3 · i?` · `causal · r2`
 
@@ -53,5 +53,5 @@ Fisher's exact tests across the grid and no-grid question pairs in the UMaine al
 - [Students using the components method persisted with it even when the question did not provide a grid](components-method-persists-without-grid.md) — related
 - [A question combining a head-to-head arrangement with a grid prompted two students to discuss vector components and consider changing methods](head-to-head-plus-grid-cue-prompts-components-reasoning.md) — related
 - [Students tend to choose one vector addition solution method and apply it across different representations of the question](students-stick-to-one-vector-addition-method-across-representations.md) — related
-- [Interviewed students split across head-to-tail, components, bisector, and general direction methods, with head-to-tail and components users each applying their method to all ten questions](interview-students-distributed-across-four-vector-methods.md) — related
+- [Seven of eight interviewed students used head-to-tail, components, bisector or general-direction methods (the eighth used various methods), with head-to-tail and components users each applying their method to all ten questions](interview-students-distributed-across-four-vector-methods.md) — related
 - [The only student who changed methods switched from bisector to head-to-tail and attributed the switch to recall of the classroom-taught method](student-h-switched-methods-citing-classroom-method.md) — related

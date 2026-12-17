@@ -8,11 +8,12 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-10-22
 evidence_strength: moderate
-newest_evidence: 2017
+newest_evidence: 2018
+source_checked: 2026-12-17
 sources:
   - id: viljaranta-2017
     resource: "https://doi.org/10.1016/j.learninstruc.2018.04.005"
-    title: "Viljaranta, J., Silinskas, G., Lerkkanen, M.-K., Hirvonen, R., Pakarinen, E., Poikkeus, A.-M., & Nurmi, J.-E. (2017). Maternal Homework Assistance and Children’s Task-Persistent Behavior in Elementary School. https://scholar.google.com/scholar?q=Maternal+Homework+Assistance+and+Children%E2%80%99s+Task-Persistent+Behavior+in+Elementary+School. [doi:10.1016/j.learninstruc.2018.04.005](https://doi.org/10.1016/j.learninstruc.2018.04.005)"
+    title: "Viljaranta, J., Silinskas, G., Lerkkanen, M.-K., Hirvonen, R., Pakarinen, E., Poikkeus, A.-M., & Nurmi, J.-E. (2018). Maternal homework assistance and children’s task-persistent behavior in elementary school. *Learning and Instruction, 56*. [doi:10.1016/j.learninstruc.2018.04.005](https://doi.org/10.1016/j.learninstruc.2018.04.005)"
     author: "Viljaranta, J., Silinskas, G., Lerkkanen, M.-K., Hirvonen, R., Pakarinen, E., Poikkeus, A.-M., & Nurmi, J.-E."
     q: 3
     i: "?"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r3` · `q3`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The more autonomy granting mothers reported in Grade 2, the more task-persistent behavior teachers reported children exhibiting in Grade 3, controlling for academic performance. [→ Viljaranta 2017](#viljaranta-2017)
@@ -33,7 +34,7 @@ sources:
 
 ### Viljaranta 2017
 
-Viljaranta, J., Silinskas, G., Lerkkanen, M.-K., Hirvonen, R., Pakarinen, E., Poikkeus, A.-M., & Nurmi, J.-E. (2017). Maternal Homework Assistance and Children’s Task-Persistent Behavior in Elementary School. https://scholar.google.com/scholar?q=Maternal+Homework+Assistance+and+Children%E2%80%99s+Task-Persistent+Behavior+in+Elementary+School. [doi:10.1016/j.learninstruc.2018.04.005](https://doi.org/10.1016/j.learninstruc.2018.04.005)
+Viljaranta, J., Silinskas, G., Lerkkanen, M.-K., Hirvonen, R., Pakarinen, E., Poikkeus, A.-M., & Nurmi, J.-E. (2018). Maternal homework assistance and children’s task-persistent behavior in elementary school. *Learning and Instruction, 56*. [doi:10.1016/j.learninstruc.2018.04.005](https://doi.org/10.1016/j.learninstruc.2018.04.005)
 
 `q3 · i?` · `associational · r3`
 

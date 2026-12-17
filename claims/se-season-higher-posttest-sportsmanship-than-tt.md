@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A Sport Education season produces higher post-test sportsmanship orientation levels than traditional teaching in high school PE students
-description: A Sport Education season produces higher post-test sportsmanship orientation levels than traditional teaching in high school PE students
+title: High school PE students taught a Sport Education season had higher post-test levels than traditionally taught students on four of five sportsmanship orientations, but not on negative approach
+description: High school PE students taught a Sport Education season had higher post-test levels than traditionally taught students on four of five sportsmanship orientations, but not on negative approach
 id: se-season-higher-posttest-sportsmanship-than-tt
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-17
 sources:
   - id: rafael-burgueño-jesús-medina-casaubón-2020
     resource: "https://doi.org/10.3390/ijerph17030837"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# A Sport Education season produces higher post-test sportsmanship orientation levels than traditional teaching in high school PE students
+# High school PE students taught a Sport Education season had higher post-test levels than traditionally taught students on four of five sportsmanship orientations, but not on negative approach
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` At post-test, significant multivariate effects favored the Sport Education group over the Traditional Teaching group on the five sportsmanship orientations (Pillai's trace = 0.38, η2p = 0.38). [→ Rafael Burgueño; Jesús Medina-Casaubón 2020](#rafael-burgueno-jesus-medina-casaubon-2020)
@@ -37,7 +38,7 @@ Rafael Burgueño; Jesús Medina-Casaubón. (2020). Sport Education and Sportsman
 
 `q3 · i3` · `causal · r2`
 
-A 2 x 2 MANOVA on a clustered-randomized pre/post study of 148 high school students (SE n = 74, TT n = 74) found "significant multivariate effects (Pillai's trace = 0.38" favoring SE at post-test, with partial η2p = 0.38, a large effect by the article's criterion.
+A 2 x 2 MANOVA on a clustered-randomized pre/post study of 148 high school students (SE n = 74, TT n = 74) found "significant multivariate effects (Pillai's trace = 0.38" favoring SE at post-test, with partial η2p = 0.38, between the article's benchmarks for medium (close to 0.25) and large (0.50 or higher). The SE group was higher on respect for social conventions, rules and referees, full commitment and respect for opponents; negative approach did not differ significantly (post-test M = 2.54 SE versus 2.62 TT).
 
 > "At post-test, significant multivariate effects (Pillai's trace = 0.38, F(5.00, 140.00) = 16.92, p < 0.001, η2p = 0.38) were found in the level of the five sportsmanship orientations among the two groups."
 

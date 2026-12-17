@@ -9,6 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-17
 sources:
   - id: bloodhart-2020
     resource: "https://doi.org/10.1371/journal.pone.0234685"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`–`q3`
-> **Currency** · newest study 2020 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Women participants selected higher proportions of women than men participants did in all four nomination categories: study partners (59.4% vs. 32.9%), help sources (52.4% vs. 34.3%), most knowledgeable (49.7% vs. 33.7%), and best students (49.5% vs. 32.4%), all p < .001. [→ Bloodhart 2020](#bloodhart-2020)
@@ -46,7 +47,7 @@ Bloodhart, B., Balgopal, M. M., Casper, A. M. A., Sample McMeeking, L. B., & Fis
 
 `q3 · i?` · `associational · r2`
 
-Linear multilevel models of 935 survey participants' peer nominations, controlling for the proportion of women enrolled in each class. The quote reports the study-with and help-seeking contrasts; the same section reports parallel significant contrasts for knowledgeable and best-student nominations (F(1, 553) = 18.71; F(1, 791.88) = 50.75, both p < .001). No standardized effect sizes are printed.
+Linear multilevel models of 935 survey participants' peer nominations, controlling for the total number of women (versus men) in each class. The quote reports the study-with and help-seeking contrasts; the same section reports parallel significant contrasts for knowledgeable and best-student nominations (F(1, 553) = 18.71; F(1, 791.88) = 50.75, both p < .001). No standardized effect sizes are printed.
 
 > "Women (M = 59.4%) were more likely than men (M = 32.9%) to select a higher proportion of women students with whom they chose to study, F (1, 541) = 61.31, p < .001, and women (M = 52.4%) were more likely than men (M = 34.3%) to select a higher proportion of women students from whom they sought help, F (1, 663) = 30.86, p < .001."
 

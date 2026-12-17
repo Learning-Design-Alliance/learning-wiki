@@ -57,4 +57,4 @@ The article recommends introducing programming through concrete, real devices co
 -
 
 ## Key Sources
-- Attila PÁSZTOR, Róbert PAP-SZIGETI, Erika LAKATOS TÖRÖK. (2010). Effects of Using Model Robots in the Education of Programming. Informatics in Education, 9(1), 133–140. https://doi.org/10.15388/infedu.2010.09
+- Attila PÁSZTOR, Róbert PAP-SZIGETI, Erika LAKATOS TÖRÖK. (2010). Effects of Using Model Robots in the Education of Programming. Informatics in Education, 9(1), 133–140. https://doi.org/10.15388/infedu.2010.08

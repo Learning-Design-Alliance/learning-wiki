@@ -12,7 +12,7 @@ newest_evidence: 2016
 sources:
   - id: ilknur-özpinar-2016
     resource: "https://doi.org/10.11114/jets.v4i12.1934"
-    title: "İlknur Özpinar, Arzu Aydoğan Yenmez, Semirhan Gökçe. (2016). Application of Flipped Classroom Model in the Instructional Technologies and Material Development Course. Journal of Education and Training Studies, Vol. 4, No. 12. https://doi.org/10.11114/jets.v4i12.1934"
+    title: "İlknur Özpinar, Arzu Aydoğan Yenmez, Semirhan Gökçe. (2016). An Application of Flipped Classroom Method in the Instructional Technologies and Material Development Course. Journal of Education and Training Studies, Vol. 4, No. 12. https://doi.org/10.11114/jets.v4i12.1934"
     author: İlknur Özpinar, Arzu Aydoğan Yenmez, Semirhan Gökçe
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### İlknur Özpinar 2016
 
-İlknur Özpinar, Arzu Aydoğan Yenmez, Semirhan Gökçe. (2016). Application of Flipped Classroom Model in the Instructional Technologies and Material Development Course. Journal of Education and Training Studies, Vol. 4, No. 12. https://doi.org/10.11114/jets.v4i12.1934
+İlknur Özpinar, Arzu Aydoğan Yenmez, Semirhan Gökçe. (2016). An Application of Flipped Classroom Method in the Instructional Technologies and Material Development Course. Journal of Education and Training Studies, Vol. 4, No. 12. https://doi.org/10.11114/jets.v4i12.1934
 
 `q2 · i?` · `causal · r2`
 

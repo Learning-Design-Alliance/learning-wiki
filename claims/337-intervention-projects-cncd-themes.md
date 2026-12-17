@@ -48,3 +48,4 @@ Descriptive analysis of 337 intervention projects from the Specialization Course
 ## Related Claims
 - [Health education was the most frequent intervention type (37.43%) among graduates' projects, followed by health promotion (32.30%) and health management (15.21%)](intervention-type-distribution-education-promotion-management.md) — related
 - [Scoping review of obesity competency literature identifies competencies spanning eleven key domains](obesity-competencies-eleven-domains-scoping-review.md) — related
+- [Diabetes, cardiovascular disease and hypertension were the most prevalent medical conditions encountered in Tunisian dental practice](diabetes-cardiovascular-hypertension-prevalent-tunisian-dental-practice.md) — related

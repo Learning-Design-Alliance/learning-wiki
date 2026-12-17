@@ -9,6 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2019
+source_checked: 2026-12-17
 sources:
   - id: abhilash-nair-and-vashti-sawtelle-2019
     resource: "https://doi.org/10.1103/physrevphyseducres.15.020121"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r?` · `q2`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Case student Maria identified physics concepts recurring in her prokaryotic physiology course and came to see physics as a tool usable in microbiology, an amplification she attributed to taking the courses alongside each other. [→ Abhilash Nair and Vashti Sawtelle 2019](#abhilash-nair-and-vashti-sawtelle-2019)
@@ -67,7 +68,7 @@ In the paramecium resistive-force activity, Maria reasoned from osmosis that the
 - [Domain Context](../learner-variables/domain-context.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [A life-science student with initially high physics anxiety can come to report using physics to reason through everyday phenomena, contrasting the common deterioration of relevance beliefs](contrasting-case-student-finds-physics-relevant-in-daily-life.md) — related
+- [In one case study, a life-science student who began with high physics anxiety later reported using physics to reason through everyday phenomena, in contrast to the common deterioration of relevance beliefs](contrasting-case-student-finds-physics-relevant-in-daily-life.md) — related
 - [Course design and participatory structures can impact a student's sense of relevance with lasting effects after the course](course-design-participatory-structures-impact-relevance-nicole.md) — related
 - [Disciplinary identity shapes the nature of students' real-world physics connections, with concurrent life-science coursework enabling cross-disciplinary connections](disciplinary-identity-shapes-physics-connections.md) — possibly the same claim (merge candidate)
 - [Life-science students rarely think of or talk about physics in everyday life yet make a variety of connections to the real world](life-science-students-rarely-think-physics-but-connect.md) — related

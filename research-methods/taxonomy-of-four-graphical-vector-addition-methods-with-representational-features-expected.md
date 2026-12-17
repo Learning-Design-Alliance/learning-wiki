@@ -24,7 +24,7 @@ The article defines four graphical vector addition methods — head-to-tail, com
 ### Claims
 
 - [Students tend to choose one vector addition solution method and apply it across different representations of the question](../claims/students-stick-to-one-vector-addition-method-across-representations.md) [+W]
-- [Interviewed students split across head-to-tail, components, bisector, and general direction methods, with head-to-tail and components users each applying their method to all ten questions](../claims/interview-students-distributed-across-four-vector-methods.md) [+W]
+- [Seven of eight interviewed students used head-to-tail, components, bisector or general-direction methods (the eighth used various methods), with head-to-tail and components users each applying their method to all ten questions](../claims/interview-students-distributed-across-four-vector-methods.md) [+W]
 - [The only student who changed methods switched from bisector to head-to-tail and attributed the switch to recall of the classroom-taught method](../claims/student-h-switched-methods-citing-classroom-method.md) [+W]
 - [A question combining a head-to-head arrangement with a grid prompted two students to discuss vector components and consider changing methods](../claims/head-to-head-plus-grid-cue-prompts-components-reasoning.md) [+W]
 - [Students using the components method persisted with it even when the question did not provide a grid](../claims/components-method-persists-without-grid.md) [+W]

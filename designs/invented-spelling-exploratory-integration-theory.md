@@ -17,7 +17,7 @@ sources:
 # Invented spelling as an exploratory process integrating phoneme and orthographic representations
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article proposes that invented spelling is "an exploratory process that involves the integration of phoneme and orthographic representations." On this account, when children attempt to spell words, they coordinate their knowledge of speech sounds with knowledge of letters and written symbols. With guidance and developmentally appropriate feedback, this exploration provides a setting for discovering how oral language maps onto written symbols, which the authors argue can facilitate entry into reading. The theory explains why invented spelling training produced word-reading gains beyond those explainable by phoneme awareness alone.

@@ -51,3 +51,4 @@ dVSS post-test results for the Pick and Place task in the randomized trial. The 
 - [VR-training group outperforms controls on dVSS simulator objective scores for most tasks](dvss-objective-scores-training-group-outperforms.md) — related
 - [Prior PoLaRS training produced no significant difference in dVSS post-test performance compared to controls](priors-polars-training-no-dvss-posttest-difference.md) — reports the opposite
 - [Learning curves showed similar shapes between the PoLaRS and dVSS systems and between the test and control groups](similar-learning-curve-shapes-polars-dvss.md) — related
+- [Execution time decreased from the first to the second simulator run in all three exercises, with larger relative reductions in more complex tasks, attributed to task repetition rather than music](execution-time-repetition-gain-robotic-simulator.md) — related

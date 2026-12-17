@@ -9,6 +9,7 @@ generated:
   at: 2026-10-22
 evidence_strength: weak
 newest_evidence: 2021
+source_checked: 2026-12-17
 sources:
   - id: charlotte-dignath-marcel-v-j-veenman-2021
     resource: "https://doi.org/10.1007/s10648-020-09534-0"
@@ -24,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Kistner et al. found that explicit strategy instruction was associated with a gain in performance, whereas implicit strategy teaching was not. [→ Charlotte Dignath & Marcel V. J. Veenman 2021](#charlotte-dignath-marcel-v-j-veenman-2021)
+`q2 i?` Kistner et al. found that explicit strategy instruction was associated with a gain in performance, in contrast to implicit strategy instruction (as summarised in the review, which reports no separate test for implicit instruction). [→ Charlotte Dignath & Marcel V. J. Veenman 2021](#charlotte-dignath-marcel-v-j-veenman-2021)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Charlotte Dignath & Marcel V. J. Veenman. (2021). The Role of Direct Strategy In
 
 `q2 · i?` · `review · r2`
 
-Observation study using the ATES instrument to code teachers' direct and indirect promotion of SRL and its relation to the development of students' performance. The review reports that "explicit strategy instruction was associated with a gain in performance", while a great amount of strategy teaching took place in an implicit way and supportive learning environments were rare.
+Systematic review of 17 classroom-observation studies; this entry rests on its summary of Kistner et al. (2010), which used the ATES instrument to code teachers' direct and indirect promotion of SRL and its relation to the development of students' performance (not read here). The review reports that "explicit strategy instruction was associated with a gain in performance", while a great amount of strategy teaching took place in an implicit way and supportive learning environments were rare.
 
 > "In contrast to implicit strategy instruction, explicit strategy instruction was associated with a gain in performance."
 

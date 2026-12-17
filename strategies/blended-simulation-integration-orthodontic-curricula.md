@@ -81,6 +81,7 @@ The review recommends that educators integrate simulation-based methods into ort
 - [Introduce new learning technologies to practicing physicians through blended learning combining lectures with matching e-learning sessions](blended-learning-introduction-for-practicing-gps.md)
 - [New education technologies should mimic the key features of face-to-face teaching](mimic-face-to-face-features-in-emerging-technologies.md)
 - [Adopt hybrid educational models that integrate AI tools alongside traditional instruction to support both immediate performance and sustained retention](hybrid-ai-traditional-instruction-models.md)
+- [During disrupted clinical education, use digital simulations and online lectures for theory, combined with targeted self-learning and enhanced instructor feedback, to complement rather than replace hands-on clinical training](digital-learning-complement-hands-on-clinical-training.md)
 
 ## Examples
 -

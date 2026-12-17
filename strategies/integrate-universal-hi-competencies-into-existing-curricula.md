@@ -48,6 +48,7 @@ The article recommends integrating a simplified list of universal HI competency 
 ## Related Strategies
 
 - [Integrate digital health and informatics longitudinally into a compulsory course throughout nursing education, tailored by year and competency framework](longitudinal-digital-health-integration-nursing-curriculum.md)
+- [Adopt-and-adapt stakeholder-driven methodology for integrating an external competency framework into an existing IPE curriculum](adopt-and-adapt-competency-integration-methodology.md)
 
 ## Examples
 -

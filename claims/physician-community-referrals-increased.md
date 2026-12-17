@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Physician-initiated referrals to community dementia services rose from almost none before the project to approximately 160 over two years post-training
-description: Physician-initiated referrals to community dementia services rose from almost none before the project to approximately 160 over two years post-training
+title: Physician-initiated referrals to community dementia services rose from almost none before the project to more than 160 over about two years post-training (approximately 60 in two regions and over 100 in a third)
+description: Physician-initiated referrals to community dementia services rose from almost none before the project to more than 160 over about two years post-training (approximately 60 in two regions and over 100 in a third)
 id: physician-community-referrals-increased
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: moderate
 newest_evidence: 2013
+source_checked: 2026-12-17
 sources:
   - id: lathren-christine-r-2013
     resource: "https://doi.org/10.1186/1471-2318-13-134"
@@ -20,11 +21,11 @@ sources:
     rigour: 1
 ---
 
-# Physician-initiated referrals to community dementia services rose from almost none before the project to approximately 160 over two years post-training
+# Physician-initiated referrals to community dementia services rose from almost none before the project to more than 160 over about two years post-training (approximately 60 in two regions and over 100 in a third)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Project C.A.R.E. records documented approximately 60 new physician-initiated referrals in regions B and Q and over 100 in region G over about 2 years, whereas AAA staff reported physicians had almost never provided aging service referrals beforehand. [→ Lathren Christine R 2013](#lathren-christine-r-2013)

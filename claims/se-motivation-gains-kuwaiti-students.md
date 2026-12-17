@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Sport Education produced significant pre-to-post motivation gains for Kuwaiti secondary students in interest-enjoyment, perceived competence, effort/importance, and pressure/tension, while the traditional classes showed no improvement
-description: Sport Education produced significant pre-to-post motivation gains for Kuwaiti secondary students in interest-enjoyment, perceived competence, effort/importance, and pressure/tension, while the traditional classes show...
+title: Sport Education produced significant pre-to-post motivation gains for Kuwaiti secondary students in interest-enjoyment, perceived competence and effort/importance, and a significant pressure/tension change that the authors read as decreased tension although the reported scores rose, while the traditional class did not improve and declined significantly in effort/importance and pressure/tension
+description: Sport Education produced significant pre-to-post motivation gains for Kuwaiti secondary students in interest-enjoyment, perceived competence and effort/importance, and a significant pressure/tension change that the authors read as decreased tension although the reported scores rose, while the traditional class did not improve and declined significantly in effort/importance and pressure/tension
 id: se-motivation-gains-kuwaiti-students
 status: review
 generated:
@@ -36,11 +36,11 @@ sources:
     rigour: 2
 ---
 
-# Sport Education produced significant pre-to-post motivation gains for Kuwaiti secondary students in interest-enjoyment, perceived competence, effort/importance, and pressure/tension, while the traditional classes showed no improvement
+# Sport Education produced significant pre-to-post motivation gains for Kuwaiti secondary students in interest-enjoyment, perceived competence and effort/importance, and a significant pressure/tension change that the authors read as decreased tension although the reported scores rose, while the traditional class did not improve and declined significantly in effort/importance and pressure/tension
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 4 causal `r1`–`r2` · `q2` · `i0`–`i3`
-> **Currency** · newest study 2024 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i3` Kuwaiti SE students showed a significant Group X Time interaction in interest-enjoyment (η = 0.763) with a significant within-group change (d = 0.69). [→ Albaloul O 2024](#albaloul-o-2024)
@@ -86,7 +86,7 @@ Albaloul O, Kulinna PH and van der Mars H (2024) Comparing the impact of the Spo
 
 `q2 · i0` · `causal · r2`
 
-Follow-up paired t-tests showed a significant change in pressure/tension for Kuwait's SE group, "d = 0.13", and a significant decrease in the control group, d = 0.34.
+Follow-up paired t-tests showed a significant change in pressure/tension for Kuwait's SE group, "d = 0.13", and a significant decrease in the control group, d = 0.34. The descriptive table shows the SE group's pressure/tension score rising from 2.84 to 4.14 and the control's falling from 2.93 to 2.16; the article counts the SE change as an improvement and its discussion says the SE group "improved significantly in terms of decreased tension and pressure", without explaining how that squares with the rising scores.
 
 > "Based on the Follow-up paired t-tests there was a signiﬁcant change in this dimension for Kuwait's SE group [t(18) = −42.4; p < 0.001; d = 0.13] and a signiﬁcant decrease in Kuwait's control group [t(17) = 7.08; p < 0.001; d = 0.34]."
 

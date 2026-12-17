@@ -24,7 +24,7 @@ An e-book learning guide and planetary-health curriculum module for undergraduat
 
 ### Claims
 
-- [Most medical students rated the planetary health sessions relevant or highly relevant (83%) and reported significant or extremely significant learning (66.7%)](../claims/ph-module-student-relevance-ratings.md) [+M]
+- [Most medical students in two classes at one Brazilian school rated the planetary health sessions relevant or highly relevant (83%) and reported significant or extremely significant learning (66.7%)](../claims/ph-module-student-relevance-ratings.md) [+M]
 - [Developing and delivering an integrated CBL/CEL/COIL planetary health course yielded three key lessons on flexibility, structural reform, and equitable partnerships](../claims/planetary-health-course-three-key-lessons.md) [+W]
 
 ## Related Products and Programmes

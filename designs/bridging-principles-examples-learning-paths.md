@@ -17,7 +17,7 @@ sources:
 # Self-explanation and analogical comparison as two learning paths bridging domain principles and worked examples
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (2 causal), `q3` · 2 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The article frames expert understanding as knowing "how the domain principles are instantiated in the problem features" and proposes two learning paths toward it: self-explanation and analogical comparison. Self-explanation prompts learners to generate inferences relating worked examples to the principles and concepts of the problem, while analogical comparison has been shown to facilitate schema abstraction and transfer.

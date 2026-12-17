@@ -52,3 +52,4 @@ In the same one-group pre-post study, change in self-reported confidence was ass
 - [In a single-group pre-post study, learner self-reported confidence in managing coma and status epilepticus rose from pre-test to post-test after multidisciplinary simulation sessions](simulation-raises-coma-se-confidence.md) — related
 - [Trainees' self-rated confidence in performing obstetric ultrasound examinations rose significantly from pre-test to post-test after the simulation course, in one uncontrolled pre-post study](obstetric-sim-confidence-gain.md) — related
 - [Participants most valued the role-play practice component of the I-RANT training and requested coverage of interprofessional microaggressions](irant-post-training-feedback.md) — related
+- [Among students in the intervention group, confidence in performing visual acuity measurement rose from pre-test to post-test after viewing the EME visual acuity video.](eme-video-confidence-increase.md) — related

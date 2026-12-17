@@ -50,3 +50,4 @@ Descriptive statistics for the 22 students' instrument scores at the two measure
 - [The experimental group's average achievement enhancement (28.14 points) exceeded the control group's (19.27 points) despite a lower pre-test mean](cta-module-greater-score-enhancement.md) — related
 - [In the voluntary follow-up, within-session gains were positive across all 5 attempts, with CR and aggregate formative scores rising from attempt 1 to 2 but statistically uncertain later trajectories](maple-cr-followup-repeated-use-patterns.md) — related
 - [Across all four measured HOTS skills, the experimental group's posttest means exceeded the control group's, and pretest-posttest values were significantly linear](experiment-group-higher-means-all-skills.md) — related
+- [Medical students' communication skills OSCE scores increased modestly but nonsignificantly over one academic year](osce-communication-gain-nonsignificant-one-year.md) — related

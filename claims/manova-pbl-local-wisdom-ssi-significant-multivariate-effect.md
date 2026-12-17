@@ -64,7 +64,7 @@ The multivariate test section reports Hotelling's Trace for the group effect and
 
 
 ## Related Claims
-- [Senior high students taught with PBL with local wisdom oriented to SSI obtained higher posttest means in environmental literacy (83,555) and conceptual knowledge (84.555) than control students](pbl-local-wisdom-ssi-higher-posttest-means-both-outcomes.md) — possibly the same claim (merge candidate)
+- [Senior high students taught with PBL with local wisdom oriented to SSI obtained higher mean scores in environmental literacy (83.5556) and conceptual knowledge (84.5556) than control students (74.0370 and 74.1111)](pbl-local-wisdom-ssi-higher-posttest-means-both-outcomes.md) — possibly the same claim (merge candidate)
 - [Before the intervention, only 12.46% of Aceh senior high students mastered conceptual knowledge and only 23.2% mastered environmental literacy, both in the low category](aceh-students-low-baseline-conceptual-knowledge-environmental-literacy.md) — related
 - [PBSL based on the local wisdom of gugur gunung produced significantly higher environmental concern scores than conventional learning](pbsl-gugur-gunung-environmental-concern-effect.md) — related
 - [Inquiry learning using SSI context produced a significant simultaneous difference in students' SHOM and chemical literacy versus the scientific-approach control (MANOVA p = 0.000, 32.3% effective contribution)](ssi-inquiry-manova-omnibus-significant.md) — related

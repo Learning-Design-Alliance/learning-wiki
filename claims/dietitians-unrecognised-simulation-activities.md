@@ -48,7 +48,7 @@ Thematic analysis of 15 semi-structured interviews deductively coded to COM-B do
 
 ## Related Claims
 - [Administrators were identified as the most influential group in decision-making about SBE activities (mean 3.63), followed by educators (mean 2.95)](administrators-most-influential-sbe-decision-making.md) — related
-- [Dietitians view SBE as a supportive tool that builds confidence but not a replacement for real patient contact](sbe-supportive-not-replacement-view.md) — related
+- [Irish dietitians interviewed view SBE as a supportive tool that can help build student confidence but not a replacement for real patient contact](sbe-supportive-not-replacement-view.md) — related
 - [Only 14% of surveyed Irish dietitians report using simulation-based education despite 78% exposure and 85% interest in further training](irish-dietitians-low-sbe-use-high-interest.md) — related
 - [Years of professional experience was the only significant predictor of current SBE use among Irish dietitians](experience-only-predictor-sbe-use.md) — related
 - [Recurring comprehension difficulties with ITEM involved nonspecific referents such as \"activity\" and \"technology\", unfamiliar or abstract terminology, negative wording, temporal ambiguity, and contextual relevance](item-comprehension-difficulty-categories.md) — related

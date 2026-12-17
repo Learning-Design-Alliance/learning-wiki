@@ -52,6 +52,7 @@ An implementable recipe in which nursing students are first taught Gibbs’ six 
 
 - [Integrate structured reflective sessions into clinical curricula, tailored to students' developmental stage](integrate-structured-reflection-clinical-curricula.md)
 - [Implement guided reflective diary writing with weekly entries and individualized teacher feedback](guided-reflective-diary-writing-strategy-nursing.md)
+- [Enhance empathy training through structured communication workshops and guided reflective activities woven into the simulation curriculum](structured-communication-workshops-empathy-training.md)
 
 ## Examples
 -

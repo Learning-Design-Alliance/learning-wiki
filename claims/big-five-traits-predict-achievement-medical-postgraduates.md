@@ -72,3 +72,4 @@ Regression analyses in the cross-sectional survey (Table 2). All five Big Five t
 - [Big Five traits do not predict academic retention; Conscientiousness–retention could not be meta-analyzed for lack of coefficients](big-five-no-retention-prediction.md) — related
 - [Personality traits correlate with GPA: openness, agreeableness and conscientiousness positively, neuroticism negatively, per the review's report](personality-traits-correlate-with-gpa.md) — related
 - [High-neuroticism, high-conscientiousness, low-extraversion 'brooders' show higher perceived stress than low-neuroticism, low-conscientiousness, high-extraversion 'hedonists'.](brooders-hedonists-stress-typologies.md) — related
+- [Conscientiousness shows neither a main effect nor moderation of camera-condition effects on stress or performance](conscientiousness-no-effect-no-moderation.md) — related

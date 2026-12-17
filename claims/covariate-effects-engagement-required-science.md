@@ -51,3 +51,4 @@ Covariate results from the path models (N = 247) showed students taking the cour
 - [At community colleges, ethnicity stigma consciousness positively predicted exam scores for all students, while URM status did not predict ESC](esc-positively-predicted-exam-scores-community-colleges.md) — related
 - [URM students underperformed relative to non-URM students on introductory biology exams at inclusive and selective 4-year institutions, but not at community colleges](urm-performance-gaps-vary-by-institution-type.md) — related
 - [No binary gender performance gaps were observed in introductory biology across community college, inclusive, and selective institution contexts](no-gender-gaps-across-institution-types.md) — related
+- [Emotional engagement differed significantly across academic majors, while behavioral and cognitive engagement did not](emotional-engagement-major-differences.md) — related

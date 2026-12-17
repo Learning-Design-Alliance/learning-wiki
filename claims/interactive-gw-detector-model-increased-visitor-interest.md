@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The interactive gravitational-wave detector model exhibit increased self-reported visitor interest in physics and awareness of gravitational waves at the Royal Society Summer Science Exhibition.
-description: The interactive gravitational-wave detector model exhibit increased self-reported visitor interest in physics and awareness of gravitational waves at the Royal Society Summer Science Exhibition.
+title: Visitors surveyed at the Royal Society Summer Science Exhibition stand featuring an interactive gravitational-wave detector model reported increased interest in physics and awareness of gravitational waves
+description: Visitors surveyed at the Royal Society Summer Science Exhibition stand featuring an interactive gravitational-wave detector model reported increased interest in physics and awareness of gravitational waves
 id: interactive-gw-detector-model-increased-visitor-interest
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2021
+source_checked: 2026-12-17
 sources:
   - id: s-j-cooper-2021
     resource: "https://doi.org/10.1119/10.0003534"
@@ -20,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# The interactive gravitational-wave detector model exhibit increased self-reported visitor interest in physics and awareness of gravitational waves at the Royal Society Summer Science Exhibition.
+# Visitors surveyed at the Royal Society Summer Science Exhibition stand featuring an interactive gravitational-wave detector model reported increased interest in physics and awareness of gravitational waves
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Survey respondents at the 2017 RSSE reported increased interest in physics and increased awareness of gravitational waves and LIGO after visiting the exhibit. [→ S. J. Cooper 2021](#s-j-cooper-2021)
+`q2 i?` Survey respondents at the 2017 RSSE reported increased interest in physics and increased awareness of gravitational waves and LIGO after visiting the Listening to Einstein's Universe stand, of which the detector model was one part; the surveys generally asked about the stand as a whole, so they do not isolate the model's effect. [→ S. J. Cooper 2021](#s-j-cooper-2021)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ S. J. Cooper, A. C. Green, H. R. Middleton, C. P. L. Berry, R. Buscicchio, E. Bu
 
 `q2 · i?` · `design · r2`
 
-Survey of 171 visitors to the RSSE exhibit using electronic and paper questionnaires with Likert-scale items. The authors report that "54% replied Highly or Very highly interested before the visit, rising 83% after" for interest in physics. Appendix C adds that 80% reported a large increase in awareness of gravitational waves and 66% in knowledge of LIGO.
+Survey of 171 visitors to the RSSE Listening to Einstein's Universe stand (which included the detector model; the surveys "generally discussed the exhibit as a whole") using electronic and paper questionnaires with Likert-scale items. The authors report that "54% replied Highly or Very highly interested before the visit, rising 83% after" for interest in physics. Appendix C adds that 80% reported a large increase in awareness of gravitational waves and 66% in knowledge of LIGO.
 
 > "Feedback from 171 exhibit visitors was collected via surveys, as detailed in Appendix C. The results indicate that we had a positive impact on those who attended: of participants who rated their interest in physics, 54% replied Highly or Very highly interested before the visit, rising 83% after."
 

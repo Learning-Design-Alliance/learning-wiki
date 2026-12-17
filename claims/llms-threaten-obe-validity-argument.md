@@ -69,3 +69,4 @@ Authors' interpretation citing external evidence (e.g. poor LLM performance on b
 - [Narrative synthesis: three studies found no significant exam-score difference between OBEs and CBEs, with differences emerging only under specific conditions](narrative-mixed-results-three-studies-no-difference.md) — related
 - [The authors argue UMAT practice effects may inflate performance without improving competence, a distinction requiring item-level analysis to resolve](umat-practice-performance-versus-competence.md) — related
 - [ChatGPT use can inflate subjective mastery without stronger retention (borrowed competence)](borrowed-competence-chatgpt-mastery-retention.md) — related
+- [The review argues written theory tests are particularly exposed to inflation from familiarity with machine-generated text, which would bias the knowledge estimate upward](written-knowledge-tests-vulnerable-to-ai-text-familiarity.md) — related

@@ -41,7 +41,7 @@ The article describes a specific implementable TBL session structure for radiogr
 
 ## Claims
 
-- [TBL produces significantly higher student engagement and peer/instructor interaction than lecture-based instruction](../claims/tbl-higher-engagement-peer-interaction-than-lecture.md) [+W]
+- [A TBL cohort rated engagement and peer/instructor interaction significantly higher than an earlier lecture-based cohort](../claims/tbl-higher-engagement-peer-interaction-than-lecture.md) [+W]
 - [TBL students report higher self-efficacy on selected confidence-related items compared to lecture students](../claims/tbl-higher-self-efficacy-selected-items.md) [+W]
 - [TBL and lecture-based instruction show no statistically significant difference in PA students' chest radiograph interpretation test scores](../claims/tbl-noninferior-lecture-chest-radiograph-interpretation.md) [~W]
 - [TBL students attribute self-efficacy to peer discussion while lecture students attribute it to practice cases and systematic approach](../claims/tbl-peer-discussion-vs-lecture-practice-cases-self-efficacy.md) [+W]

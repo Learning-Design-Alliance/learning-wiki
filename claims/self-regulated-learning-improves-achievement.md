@@ -53,7 +53,7 @@ Learners who plan, monitor, and evaluate their own learning — and who are expl
 
 `q3 i1` In elementary and secondary students, measured self-regulated learning is only weakly correlated with academic achievement (metacognitive processes r = 0.20; cognitive strategies r = 0.11), and the correlation varies by process, subject, grade level and how SRL and achievement are measured. [→ Dent & Koenka 2016](#dent-koenka-2016)
 
-`q3 i?` In online learning environments, a systematic review of 35 studies found that most supports for self-regulated learning (prompts, integrated support systems, prompts combined with feedback) improved learner performance, while the two studies of feedback alone did not; one study of an integrated system found learners performed better only when they used the support, and no pooled effect was computed. [→ Wong et al. 2019](#wong-et-al-2019)
+`q3 i?` In online learning environments, a systematic review of 35 studies found that most supports for self-regulated learning (prompts, integrated support systems, prompts combined with feedback) improved learner performance, while the two studies of feedback alone did not; the review read one integrated-system study (which found gains in reading comprehension for learners who set goals and monitored their progress) as showing such systems work only when learners use the support, and no pooled effect was computed. [→ Wong et al. 2019](#wong-et-al-2019)
 
 ## Evidence
 

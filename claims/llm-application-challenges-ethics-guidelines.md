@@ -52,3 +52,4 @@ The review's application-related challenges section states that "using LLMs in d
 - [Free-text comments raised fairness concerns about pairing with a weaker partner and technical and organizational issues with the digital format](whisper-exam-fairness-and-digital-format-criticisms.md) — related
 - [Educators proactively raise concerns that LLMs could inhibit student learning, especially critical thinking, and most respond by limiting classroom LLM use](educators-concern-llms-inhibit-student-learning.md) — related
 - [Most edtech providers do not explore harms arising from human-LLM interactions such as academic dishonesty](providers-neglect-human-llm-interaction-harms.md) — related
+- [Critical thinking and clinical judgment are identified as central indicators of readiness for autonomous dental hygiene practice](critical-thinking-clinical-judgment-readiness-indicator.md) — related

@@ -17,7 +17,7 @@ sources:
 # Implementation recommendations for WeChat-based PBL: small teams, 1-week advance materials, active facilitation, and workload refinements
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (3 for, 2 mixed) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 5 claims rest on one study
 
 ## Description
 The authors' recommendations for implementing WeChat-based PBL, drawn from their trial experience. "It is advisable to keep the number of students in each team small, as smaller groups facilitate easier administration and instruction. Teachers should contact students at least 1 week in advance to provide questions or case reports." They further recommend that teachers act as a resource and facilitator responding promptly to inquiries, streamline preclass materials to reduce redundancy, schedule periodic guided learning sessions, and receive training for the innovative approach.
@@ -63,6 +63,7 @@ The authors' recommendations for implementing WeChat-based PBL, drawn from their
 - [Allocate at least double the session time and favor oral questions and peer instruction](double-time-oral-questions-peer-instruction.md)
 - [Promote PBL in small classes with a shift from passive learner to learning master and reasonable allocation of teaching resources](pbl-small-class-implementation-strategy.md)
 - [Refine the integrated model with richer visual materials, clear team roles, and hyperlinked entry queries](mcd-pbl-improvement-suggestions.md)
+- [Refine the combined model with instructor-guided grouping, rotating roles, adjusted task difficulty, and platform training](pad-grouping-rotation-platform-guidance-refinements.md)
 
 ## Examples
 -

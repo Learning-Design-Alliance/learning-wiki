@@ -79,3 +79,4 @@ Theme 4 of the qualitative content analysis on barriers to the LDHF/m-mentoring 
 - [The authors hypothesize simulation-based LDHF/m-Mentoring will yield better satisfaction, knowledge and skill outcomes and greater cost-effectiveness than group-based training](ldhf-hypothesis-better-outcomes-cost.md) — related
 - [A cluster randomized trial is planned comparing LDHF/m-Mentoring versus traditional group-based training across 60 Nigerian health facilities (protocol, no results yet)](ldhf-vs-trad-cluster-rct-protocol.md) — related
 - [mLearning did not significantly reduce perinatal mortality or stillbirth rates in the one patient-outcome study](mlearning-patient-outcomes-not-significant.md) — related
+- [Patient mortality after translational simulation initiatives improved in 9 of 17 studies reporting it, with no effect in 7](ts-anaesthesia-mortality-outcomes.md) — related

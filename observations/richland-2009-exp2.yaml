@@ -244,3 +244,18 @@ not_yet_extracted:
 - Within the test and study condition, tested items (M = 71%, SE = 5.6) against untested, italicized-only
   items (M = 53%, SE = 4.3), t(32) = 3.27, p < .003, d = 0.63.
 - 'Pretest accuracy: 22% of questions answered correctly.'
+
+# Values CALCULATED from this record's reported results (maintainer, 2026-12-16). None is printed by
+# the source; each is recomputed from its inputs by check_observations.py. See observations/SCHEMA.md,
+# "Derived values".
+derived:
+  - id: ratio-mean-test-and-study-tested-items-vs-mean-extended-study
+    metric: ratio
+    value: 1.314815
+    source: computed
+    method: ratio
+    inputs:
+      - {observation: mean-test-and-study-tested-items, field: estimate}
+      - {observation: mean-extended-study, field: estimate}
+    computed_by: claude/unspecified
+    note: "Calculated from the data reported in Richland et al. (2009) (Experiment 2, Results (p. 247)); not reported by the source."

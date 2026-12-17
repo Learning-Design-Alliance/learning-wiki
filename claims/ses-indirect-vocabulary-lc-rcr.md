@@ -67,7 +67,7 @@ The path analysis printed a significant total indirect effect of SES on the RCR 
 - [Oral Language](../learner-variables/oral-language.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [In a double mediation path model, RCR is associated with listening comprehension, which is associated with vocabulary, with the direct vocabulary-to-RCR effect fully mediated](path-model-lc-vocabulary-rcr.md) — related
+- [In a double mediation path model, RCR is associated with listening comprehension, which is associated with vocabulary; the direct vocabulary-to-RCR path was not significant, and neither was the indirect path through listening comprehension](path-model-lc-vocabulary-rcr.md) — related
 - [The RCR index is distinct from reading comprehension level: good comprehenders do not necessarily show high RCR](rcr-index-distinct-from-comprehension.md) — related
 - [The association between family SES and children's reading is partially mediated, statistically, in parallel by phonological awareness and vocabulary knowledge](ses-reading-partial-parallel-mediation-linguistic-skills.md) — related
 - The audio-visual intervention program affects language development similarly across high, middle and low socio-economic status levels — reports the opposite

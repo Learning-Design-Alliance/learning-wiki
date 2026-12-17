@@ -46,7 +46,7 @@ The article demonstrates a strategy for studying graduate admissions: collect re
 - [Admissions predictions show a rough physics GRE cutoff around 700 that high GPA can partially compensate below](../claims/rough-physics-gre-cutoff-700-gpa-compensation.md) [+W]
 - [A two-factor model using only undergraduate GPA and physics GRE matches the full model's predictive performance](../claims/two-factor-gpa-physics-gre-model-matches-full-model.md) [+W]
 - [The studied program appears to weight verbal GRE more than the average program, possibly because domestic-only data omit TOEFL effects](../claims/verbal-gre-emphasis-domestic-applicants-toefl-hypothesis.md) [+W]
-- [Decision trees achieve competitive accuracy with black-box models (LR, RF, SVM), which performed slightly better but lack interpretability](../claims/dt-competitive-with-black-box-classifiers.md) [+W]
+- [Decision trees achieve accuracy competitive with LR, RF and SVM, which performed slightly better but are less interpretable (RF and SVM black-box, LR partially explainable)](../claims/dt-competitive-with-black-box-classifiers.md) [+W]
 
 ## Related Strategies
 - 

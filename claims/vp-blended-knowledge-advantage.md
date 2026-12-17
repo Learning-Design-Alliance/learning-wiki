@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD=0.73)
-description: Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD=0.73)
+title: Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD 0.73 in Kononowicz et al. 2019, 0.62 in Vallée et al. 2020)
+description: Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD 0.73 in Kononowicz et al. 2019, 0.62 in Vallée et al. 2020)
 id: vp-blended-knowledge-advantage
 aliases: [vp-blended-knowledge-moderate-effect, vp-blended-knowledge-smd-073, virtual-patient-blended-learning-knowledge-effect]
 status: review
@@ -20,8 +20,8 @@ sources:
     kind: quant-synthesis
     rigour: 2
   - id: kononowicz-a-a-2019
-    resource: "https://doi.org/10.2196/preprints.14676"
-    title: "Kononowicz A A, Woodham L A, Edelbring S, Stathakarou N, Davies D, Saxena N, Tudor Car L, Carlstedt-Duke J, Car J, Zary N. (2019). Virtual Patient Simulations in Health Professions Education: Systematic Review and Meta-Analysis by the Digital Health Education Collaboration. Journal of Medical Internet Research. https://doi.org/10.2196/preprints.14676"
+    resource: "https://doi.org/10.2196/14676"
+    title: "Kononowicz A A, Woodham L A, Edelbring S, Stathakarou N, Davies D, Saxena N, Tudor Car L, Carlstedt-Duke J, Car J, Zary N. (2019). Virtual Patient Simulations in Health Professions Education: Systematic Review and Meta-Analysis by the Digital Health Education Collaboration. Journal of Medical Internet Research, 21(7), e14676. https://doi.org/10.2196/14676"
     author: Kononowicz A A, Woodham L A, Edelbring S, Stathakarou N, Davies D, Saxena N, Tudor Car L, Carlstedt-Duke J, Car J, Zary N.
     q: 3
     i: 2
@@ -37,7 +37,7 @@ sources:
     rigour: 2
 ---
 
-# Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD=0.73)
+# Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD 0.73 in Kononowicz et al. 2019, 0.62 in Vallée et al. 2020)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (3 entries) · 2 quant-synthesis `r2`–`r3` · `q3` · `i2` medium
@@ -80,7 +80,7 @@ Random-effects meta-analysis of 5 studies comparing virtual patient blended lear
 -->
 ### Kononowicz A A 2019
 
-Kononowicz A A, Woodham L A, Edelbring S, Stathakarou N, Davies D, Saxena N, Tudor Car L, Carlstedt-Duke J, Car J, Zary N. (2019). Virtual Patient Simulations in Health Professions Education: Systematic Review and Meta-Analysis by the Digital Health Education Collaboration. Journal of Medical Internet Research. https://doi.org/10.2196/preprints.14676
+Kononowicz A A, Woodham L A, Edelbring S, Stathakarou N, Davies D, Saxena N, Tudor Car L, Carlstedt-Duke J, Car J, Zary N. (2019). Virtual Patient Simulations in Health Professions Education: Systematic Review and Meta-Analysis by the Digital Health Education Collaboration. Journal of Medical Internet Research, 21(7), e14676. https://doi.org/10.2196/14676
 
 `q3 · i2` · `quant-synthesis · r3`
 

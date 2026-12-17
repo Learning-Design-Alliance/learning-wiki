@@ -71,3 +71,4 @@ Null result within the same trial's DOPS assessment: obtaining informed consent 
 - [BOPPPS-CBL teaching produces higher post-class chest pain test scores than lecture-based learning among resident physicians](boppps-cbl-higher-post-class-test-scores-residents.md) — related
 - [Blended PBL-CBL-seminar chairside teaching improves DOPS procedural skill scores versus LBL, except technique and seeking assistance](blended-pbl-cbl-seminar-improves-dops-scores.md) — related
 - [In a comparison of two consecutive cohorts, adding peer role-play and peer assessment was associated with higher scores on non-technical clinical competencies (doctor-patient communication, humanistic care, preoperative preparation)](peer-roleplay-improves-nontechnical-clinical-competencies.md) — related
+- [Both PBL groups show significant within-group DOPS improvement across all assessed dimensions for both procedures](within-group-dops-gains-both-groups.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-10-22
 evidence_strength: mixed
 newest_evidence: 2023
+source_checked: 2026-12-17
 sources:
   - id: guido-makransky-gustav-bøg-petersen-2023
     resource: "https://doi.org/10.1007/s10648-023-09822-5"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · theoretical `r3` · `q2`–`q3`
-> **Currency** · newest study 2023 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Meta-analyses found a small effect size advantage for immersive lessons compared to less immersive technology, yet immersive environments can increase presence without necessarily leading to more learning. [→ Guido Makransky · Gustav Bøg Petersen 2023](#guido-makransky-gustav-bg-petersen-2023)
@@ -56,7 +57,7 @@ Guido Makransky · Gustav Bøg Petersen. (2023). The Theory of Immersive Collabo
 
 `q2 · i?` · `theoretical · r3`
 
-The review reports, citing multiple studies, that using XR without considering instructional design, technology affordances, and desired outcomes "can lead to distraction and less learning" compared to traditional instruction. It also states immersive environments can increase presence without necessarily leading to more learning.
+The theoretical article, which proposes the Theory of Immersive Collaborative Learning, states, citing multiple studies, that using XR without considering instructional design, technology affordances, and desired outcomes "can lead to distraction and less learning" compared to traditional instruction. It also states immersive environments can increase presence without necessarily leading to more learning.
 
 > "However, using XR without considering instructional design (Makransky et al., 2021; Makransky & Mayer, 2022), the affordances of the technology (Petersen et al., 2022), and the desired outcomes (Makransky, Borre-Gude, & Mayer, 2019) can lead to distraction and less learning (Makransky et al., 2021; Makransky, Terkildsen, & Mayer, 2019; Parong & Mayer, 2018) compared to traditional means of instruction."
 

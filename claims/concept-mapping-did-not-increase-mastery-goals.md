@@ -49,6 +49,6 @@ Multiple regression analysis with post-mastery as dependent variable and conditi
 
 ## Related Claims
 - [The interaction of academic self-efficacy and condition did not increase mastery goal orientation](self-efficacy-condition-interaction-no-mastery-effect.md) — related
-- [Mastery goals had no effect on reading comprehension test scores](mastery-goals-no-effect-test-scores.md) — related
+- [Concept-mapping training had no significant effect on reading comprehension test scores (the article's statement that mastery goals had no effect rests on the condition coefficient)](mastery-goals-no-effect-test-scores.md) — related
 - [The interaction of academic self-efficacy and condition had no effect on reading comprehension test scores](self-efficacy-condition-interaction-no-test-effect.md) — related
 - [MPOWER did not significantly change mastery goal orientation](mpower-no-effect-mastery-orientation.md) — related

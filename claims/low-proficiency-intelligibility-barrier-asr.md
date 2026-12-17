@@ -54,3 +54,4 @@ From the interview analysis in the Results and discussion section: some particip
 - [Pre-deep-learning speech recognition was markedly less accurate on non-native speech, undermining automated oral feedback for learners, as the article reports citing prior studies](asr-accuracy-drop-non-native-learner-speech.md) — related
 - [ASR recognition accuracy is degraded by testing environment and network conditions, per learner reports](asr-recognition-environment-network-limits.md) — related
 - [Learners perceive ASR scoring as more objective and fair than teacher assessment](asr-scoring-perceived-objectivity.md) — related
+- [Participants valued collaboration across training levels and did not perceive English-language cases as a major barrier](ccd-oncology-cross-level-collaboration-language.md) — related

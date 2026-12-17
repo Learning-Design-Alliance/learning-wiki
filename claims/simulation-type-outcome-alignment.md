@@ -67,3 +67,4 @@ The review's cross-study synthesis of the included literature found modality–o
 - [Virtual patient simulations enhance nursing students' critical thinking and clinical reasoning by enabling independent high-stakes clinical judgments in safe scenarios](virtual-simulations-enhance-clinical-reasoning.md) — related
 - [HMD-based VR training can foster empathy and increase surgical self-confidence](hmd-attitude-empathy-self-confidence.md) — a narrower finding that bears on this claim
 - [Clinical simulation improves student nurses' self-confidence in carrying out clinical tasks, per most studies in the review](simulation-improves-confidence-clinical-tasks.md) — related
+- [High-fidelity simulation is associated with improvements in self-confidence, self-efficacy, empathy and related affective outcomes in pediatric emergency training](hfs-affective-outcomes-narrative-synthesis.md) — related

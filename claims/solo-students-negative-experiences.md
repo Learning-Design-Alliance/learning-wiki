@@ -46,7 +46,7 @@ Interview and observation data from two case studies of students who worked alon
 
 ## Related Claims
 - [Being the only woman in an introductory physics lab course led one student to work alone, feel excluded, and ultimately withdraw from the course](isolation-only-woman-lab-withdrawal.md) — possibly the same claim (merge candidate)
-- [Female faculty mentors, role models, and supportive peers provided reassurance and comfort that helped a woman physics major persist](female-mentorship-supports-persistence-women-physics.md) — related
+- [A woman physics major described a female faculty mentor and a female TA as sources of support, and said a friend as lab partner would have kept her in a lab course she dropped](female-mentorship-supports-persistence-women-physics.md) — related
 - [Perceived condescension from male professors activated stereotype threat for a woman physics major, reducing her sense of belonging and discouraging her from asking questions](condescension-stereotype-threat-disengagement.md) — related
 - [Negative perceived recognition from instructors/TAs negatively influenced female students' self-efficacy, interest, and desire to persist in STEM](negative-recognition-harms-efficacy-interest-persistence.md) — related
 - [Interviewed women reported belittling instructor comments, unequal praise of men, and contemplating leaving their majors because of negative physics course experiences](interviews-women-belittling-comments-unequal-praise.md) — related

@@ -51,3 +51,4 @@ Narrative synthesis of the review's 'time on task' theme, pooling cross-sectiona
 - [Experts show fewer and longer fixations than residents during ECG interpretation, indicating more targeted visual search](experts-fewer-longer-fixations-ecg.md) — related
 - [Attending ophthalmologists show significantly shorter fixation durations than PGY2 residents when reading fundus images](attendings-shorter-fixation-durations-fundus-reading.md) — related
 - [Attendings fixate a significantly greater percentage of the fundus image area than PGY2 residents, with coverage increasing across experience levels](attendings-greater-image-area-fixated.md) — related
+- [Across multiple expertise levels, increasing expertise correlates with reduced fixation counts and fewer diversions of vision away from the ultrasound screen during block performance](expertise-gradient-reduced-fixation-counts.md) — related

@@ -12,8 +12,8 @@ newest_evidence: 2015
 sources:
   - id: shaffer-2015
     resource: "https://doi.org/10.46504/10201507sh"
-    title: "Shaffer, S. C., Eshbach, B. E., & Santiago-Blay, J. A. (2015). A Dual Approach to Fostering Under-Prepared Student Success: Focusing on Doing and Becoming. InSight: A Journal of Scholarly Teaching, 10. https://www.youtube.com/watch?v=gK5I_68g0X8 [doi:10.46504/10201507sh](https://doi.org/10.46504/10201507sh)"
-    author: "Shaffer, S. C., Eshbach, B. E., & Santiago-Blay, J. A."
+    title: "Shaffer, S. C., Eschbach, B. E., & Santiago-Blay, J. A. (2015). A Dual Approach to Fostering Under-Prepared Student Success: Focusing on Doing and Becoming. InSight: A Journal of Scholarly Teaching, 10. https://www.youtube.com/watch?v=gK5I_68g0X8 [doi:10.46504/10201507sh](https://doi.org/10.46504/10201507sh)"
+    author: "Shaffer, S. C., Eschbach, B. E., & Santiago-Blay, J. A."
     q: 2
     i: "?"
     kind: causal
@@ -34,11 +34,11 @@ sources:
 
 ### Shaffer 2015
 
-Shaffer, S. C., Eshbach, B. E., & Santiago-Blay, J. A. (2015). A Dual Approach to Fostering Under-Prepared Student Success: Focusing on Doing and Becoming. InSight: A Journal of Scholarly Teaching, 10. https://www.youtube.com/watch?v=gK5I_68g0X8 [doi:10.46504/10201507sh](https://doi.org/10.46504/10201507sh)
+Shaffer, S. C., Eschbach, B. E., & Santiago-Blay, J. A. (2015). A Dual Approach to Fostering Under-Prepared Student Success: Focusing on Doing and Becoming. InSight: A Journal of Scholarly Teaching, 10. https://www.youtube.com/watch?v=gK5I_68g0X8 [doi:10.46504/10201507sh](https://doi.org/10.46504/10201507sh)
 
 `q2 · i?` · `causal · r1`
 
-Descriptive statistics tracked exam and overall course grades and retention for the 15 paired-course students; retention was compared with same-year students of similar SAT profiles not in the paired model. No inferential test or effect size was printed for these rates.
+Descriptive statistics tracked exam and overall course grades and retention for the 15 paired-course students; retention was compared with same-year students of similar SAT profiles not in the paired model. No inferential test or effect size was printed for these rates. The article's results give an 84% success rate; its abstract gives 85% for the paired content course.
 
 > "the retention rate from fall to spring was 84% for students in the study group as compared  to 73% for a comparison group from the same entrance class with similar SAT prof iles, and (f) students in the study group had an 84% success rate (grade C or better) in the environmental science course"
 

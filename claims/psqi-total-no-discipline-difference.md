@@ -49,3 +49,4 @@ ANOVA comparing mean PSQI total scores across disciplines (Dentistry highest 9.9
 - [88.1% of surveyed healthcare students exhibited poor sleep quality, with a mean PSQI total score of 9.1](kku-students-88-percent-poor-sleep-quality.md) — related
 - [Subjective sleep measures (PSQI) show no significant differences or correlations with academic performance, contrasting with objective actigraphy](psqi-null-vs-actigraphy-significant.md) — related
 - [Female students report significantly higher sleep disturbance, depressive symptoms, and anxiety than male students](female-students-higher-sleep-depression-anxiety.md) — related
+- [62.1% of university students in Lebanon surveyed reported poor sleep quality](poor-sleep-quality-62-percent-lebanese-university-students.md) — related

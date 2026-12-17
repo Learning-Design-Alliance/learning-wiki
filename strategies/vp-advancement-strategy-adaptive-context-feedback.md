@@ -52,6 +52,7 @@ Based on the framework's Context and Learner-centeredness categories, the author
 - [Support illness-script construction and dual processing in VPs by linking scenarios to underlying illness scripts, offering large pools of short focused cases, and allowing learners to skip steps](vp-illness-script-dual-processing-strategy.md)
 - [Enrich patient presentation, embed provoked errors with feedback, and individualize management decisions in VPs; assess clinical reasoning as a multi-step process with varied methods](vp-patient-centeredness-errors-assessment-strategy.md)
 - [Use the diverse e-learning activity repertoire (microlearning, gamification, adaptive quizzes, virtual patients) matched to learning needs](elearning-activity-repertoire-medical-education.md)
+- [Offer flexible, accessible geriatrics teaching formats (microlearning, e-learning, case-based videoconferencing) during postgraduate training](flexible-geriatrics-teaching-forms-postgraduate.md)
 
 ## Examples
 -

@@ -67,7 +67,7 @@ For the explorative comparison of the name-only and name+diagram conditions (E1.
 - [Metacognition](../learner-variables/metacognition.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Monitoring accuracy predicts comprehension-based regulation accuracy, and cue availability also has an indirect effect on regulation accuracy via monitoring accuracy](monitoring-accuracy-predicts-regulation-accuracy-indirect-effect.md) — related
+- [Monitoring accuracy predicts comprehension-based regulation accuracy, and one contrast in cue availability also has an indirect effect on absolute regulation accuracy via monitoring accuracy](monitoring-accuracy-predicts-regulation-accuracy-indirect-effect.md) — related
 - [Relative comprehension-based regulation accuracy is higher in the diagram-only condition than in the name-only condition (direct effect)](relative-regulation-accuracy-diagram-only-higher-than-name-only.md) — related
 - [Teachers' monitoring accuracy is higher in the name+diagram condition than in the diagram-only condition, opposite to the blinding hypothesis](teacher-monitoring-accuracy-higher-name-plus-diagram-than-diagram-only.md) — related
 - [Adding diagram self-assessment to diagram completion does not increase diagnostic cue utilization or metacomprehension accuracy beyond diagramming alone](self-assessment-scaffold-no-added-benefit.md) — related

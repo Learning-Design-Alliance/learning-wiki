@@ -64,3 +64,4 @@ Inverse-variance random-effects meta-analysis of five RCTs and one quasi-experim
 - [Simulation-based nursing education shows a medium-to-large pooled effect on learning outcomes (SMD = 0.70)](simulation-nursing-education-pooled-effect-070.md) — a broader claim this one bears on
 - [High-fidelity simulation did not outperform medium-fidelity simulation on clinical skills for pressure-injury management (p = 0.853; d = 0.076)](high-fidelity-no-skills-advantage-pressure-injury.md) — related
 - [Lecture, teacher‐guided e‐learning and self‐study take‐home packets produce no significant difference in nurses' knowledge acquisition in a short‐term certification course](no-difference-three-instructional-methods-nurse-knowledge.md) — related
+- [High-fidelity simulation improves pediatric emergency knowledge scores over traditional teaching, with substantial heterogeneity across studies](hfs-knowledge-meta-analysis-pediatric-emergency.md) — related

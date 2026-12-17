@@ -46,7 +46,7 @@ Repeated testing of five pupil groups (e.g. 9 physicists, 7 mathematicians, 20 s
 
 
 ## Related Claims
-- [After four years in the special physics curriculum, pupils' physics skills significantly exceed those of selected mathematicians, with scores roughly doubled relative to first grade](four-years-special-curriculum-doubled-physics-score.md) — related
+- [After four years in a selected special physics class, pupils scored higher on physics tests than selected mathematicians, about double the mathematicians' score on one test](four-years-special-curriculum-doubled-physics-score.md) — related
 - [Pupils from standard classes are unable to solve physics problems, with problem-solving records tending to zero across three generations](standard-class-problem-solving-near-zero.md) — related
 - [In an independent external evaluation, special physics class students scored significantly higher on a science knowledge test than grammar school students and at least 22% higher on physics tasks than both control groups](external-evaluation-knowledge-test-advantage.md) — related
 - [After four years in the specialized physics curriculum, 'physicists' pupils substantially outperform 'mathematicians' and standard-class pupils on physics tests of increasing complexity](physicists-class-outperforms-on-physics-tests.md) — related

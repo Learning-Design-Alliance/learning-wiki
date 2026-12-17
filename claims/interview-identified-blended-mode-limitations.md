@@ -51,3 +51,4 @@ Semi-structured face-to-face interviews with 13 randomly selected students from 
 - [Teachers identified cost, bulky headsets, Wi-Fi connectivity, and technical issues as key challenges to integrating VR into ML2 teaching](vr-challenges-cost-headsets-wifi.md) — related
 - [Qualitative analysis identifies realism, usability, technical performance, social presence, and engagement as key experience themes with the VP system](qualitative-vp-experience-themes.md) — related
 - [Blended-group students reported that the model stimulated their interest in learning biochemistry](wechat-tbl-flipped-stimulated-interest.md) — related
+- [Qualitative analysis identified four implementation themes for simulation-based interprofessional learning: realism in action, increased complexity, non-error-less learning, and feedback and re-run](four-ipe-simulation-implementation-themes.md) — related

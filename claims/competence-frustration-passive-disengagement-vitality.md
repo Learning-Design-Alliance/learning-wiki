@@ -76,3 +76,4 @@ Primary structural model path from the SEM of pupil and teacher questionnaires: 
 - [Team members' judgments of the leader's confidence correlate with their own confidence, while observers' judgments do not](observer-vs-member-judgment-of-leader-confidence.md) — related
 - [Teachers completing astronomy research PD report needing step-by-step guidance and support, without which they may disengage](research-pd-support-prevents-disengagement.md) — related
 - [Control features positively influence engagement; an RCT found participants disengaged more when content was delivered sequentially](control-features-sequential-delivery-disengagement.md) — related
+- [Inclusive elementary teachers report that students with special educational needs often experience anxiety, passivity, or frustration when dealing with abstract numeracy tasks](sen-anxiety-abstract-numeracy-tasks.md) — related

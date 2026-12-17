@@ -47,3 +47,4 @@ Secondary GPA analysis in the same observational study comparing quintile subgro
 ## Related Claims
 - [Sleep regularity (SRI) is positively correlated with academic performance (GPA) in undergraduates, independent of sleep duration](sleep-regularity-index-positive-gpa-correlation.md) — a broader claim this one bears on
 - [A circadian pacemaker model predicts most of the Irregular group's DLMO delay from their light exposure patterns, supporting the light-pattern (null) hypothesis over circadian-physiology differences](model-predicts-circadian-delay-from-light-patterns.md) — related
+- [A very regular sleep schedule is associated with higher GPA than an irregular schedule, unadjusted and adjusted](sleep-regularity-gpa-adjusted.md) — possibly the same claim (merge candidate)

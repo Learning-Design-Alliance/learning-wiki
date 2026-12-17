@@ -58,3 +58,4 @@ Interaction-level Dialogue Authenticity Scale ratings of 16 transcripts (8 group
 - [Medical students perceive an LLM-driven social robotic virtual patient platform as more authentic than a computer-based semilinear virtual patient platform](social-robotic-vp-perceived-more-authentic-than-computer-based.md) — related
 - [Resident-persona dialogues rated higher than poor-medical-student persona for authenticity and experience](resident-persona-outperforms-poor-student-persona.md) — related
 - [Medical students perceive an LLM-enhanced social robotic virtual patient platform as more authentic and engaging than a conventional computer-based virtual patient platform](social-robotic-vp-perceived-more-authentic.md) — related
+- [Medical students report high satisfaction, perceived helpfulness and relevance for an AI-based simulated patient exercise, with mean ratings above 5 on a 1–6 scale](ai-simulated-patient-high-feasibility-ratings.md) — related

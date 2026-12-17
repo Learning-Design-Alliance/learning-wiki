@@ -9,6 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: weak
 newest_evidence: 2025
+source_checked: 2026-12-05
 recheck_by: 2030
 sources:
   - id: babineau-2025
@@ -41,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · qualitative `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2030: baselines and conditions change
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 3 of 3 entries) · not reviewed by a person · recheck by 2030: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Sharp inequities in access to STEM professions persist along lines of race, gender, and socioeconomic status in San Diego and nationally. [→ Babineau 2025](#babineau-2025)

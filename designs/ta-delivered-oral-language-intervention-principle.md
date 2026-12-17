@@ -17,7 +17,7 @@ sources:
 # Train teaching assistants to deliver structured oral language intervention in mainstream nursery and Reception settings
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article concludes that "oral language interventions can be delivered successfully by trained Teaching Assistants to children with oral language difficulties in nursery and Reception classes", noting potentially important policy implications for early education. The principle is to use trained, school-based TAs rather than specialist research staff to deliver a manualised oral language programme at scale.

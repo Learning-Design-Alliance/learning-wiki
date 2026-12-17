@@ -46,7 +46,7 @@ Systematic review (PRISMA) of articles published 2002 to mid-2017 comparing digi
 
 ## Related Claims
 - [Learning with 3D anatomy materials on a glasses-free 3D display does not significantly improve mean understanding of spatial arrangement compared with a 2D display](glasses-free-3d-display-no-mean-gain-advantage.md) — related
-- [3D virtual-reality lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
+- [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
 - [VR-based anatomy teaching moderately improves learners' examination scores compared with traditional or 2D digital methods](vr-anatomy-teaching-improves-test-scores.md) — related
 - [Medical students generally prefer and enjoy 3D visualizations for learning anatomy, though some found them disorienting for complicated anatomical configurations](students-prefer-3d-anatomy-visualizations.md) — related
 - [Computer-based 3D anatomy tools show conflicting effectiveness: several studies found significantly higher scores with 3D models, but other studies found traditional methods equal or better](computer-based-3d-anatomy-tools-mixed-effectiveness.md) — a narrower finding that bears on this claim

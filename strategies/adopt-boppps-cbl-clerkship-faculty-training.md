@@ -55,6 +55,7 @@ The article recommends that educators adopt the combined BOPPPS-CBL approach in 
 - [Phased implementation, rigorous case development, faculty development, and balanced assessment when adopting BOPPPS-CBL](boppps-cbl-implementation-strategies.md)
 - [When implementing DwGJ-based simulation with CBL, structure teaching hours and expand trained instructor capacity](dwgj-cbl-implementation-recommendations.md)
 - [Standardize delivery of a new teaching model via instructor training, standardized curriculum and shared teaching aids](standardized-delivery-instructor-training-curriculum-aids.md)
+- [Incorporate CBL into medical curricula with standardized assessment, faculty development, and attention to implementation features](cbl-curriculum-implementation-strategy.md)
 
 ## Examples
 -

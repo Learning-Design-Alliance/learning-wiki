@@ -50,3 +50,4 @@ Videotaped PBLS performances were scored by two blinded raters for correct algor
 - [VP preparation improves procedural quality scores before training, but the difference is no longer significant after equal hands-on training](vp-procedural-quality-mixed-after-training.md) — related
 - [No significant difference between video, animation-enriched VP, and static VP groups in adherence to the correct PBLS algorithm](no-group-difference-pbls-algorithm-adherence.md) — related
 - [Preparation with Web-based virtual patients yields significantly superior procedural knowledge and clinical decision-making scores before hands-on training](vp-preparation-superior-procedural-knowledge-pbls.md) — related
+- [Students trained through high-fidelity simulation show improved prioritization, algorithm adherence and emergency decision-making compared with traditional teaching](hfs-clinical-decision-making-narrative-synthesis.md) — related

@@ -56,10 +56,11 @@ Subgroup analysis of OSCE stations in the retrospective cohort: the test group s
 - [No significant difference between WBLP and control students in CPR performance at the OSCE](wblp-no-cpr-performance-difference.md) — related
 - [Fourth-year medical students in a workplace-based learning program with mini-CEX and DOPS achieve higher MCQ knowledge scores than standard-clerkship peers](wblp-mini-cex-dops-higher-mcq-scores.md) — related
 - [Station-level analysis showed intervention advantages on Station 1 (examiners) and Station 5 (intervention), with no differences on Stations 2–4](station-level-osce-differences.md) — related
-- [Video-based remediation significantly improves total and subcomponent OSCE scores and self-efficacy of final-year medical students](video-remediation-improves-osce-scores-self-efficacy.md) — related
+- [Final-year medical students' total and subcomponent OSCE scores and self-efficacy rose significantly across a clerkship with video-based remediation, in an uncontrolled pre/post comparison](video-remediation-improves-osce-scores-self-efficacy.md) — related
 - [Peer role-playing simulation improves mini-CEX-rated physical examination and clinical reasoning performance in real MSK outpatient encounters](peer-roleplay-improves-msk-mini-cex-scores.md) — related
 - [All groups show significant retrospective self-rated gains in history-taking skills, with no significant differences between groups in overall learning success](self-rated-gains-all-groups-no-differences.md) — related
 - [UK medical graduates are reasonably well prepared for history taking and performing full physical examinations](uk-graduates-prepared-history-taking-examinations.md) — related
 - [Verbal performance high scores relate to better results on both history and physical examination OSCE stations](verbal-performance-better-history-and-examination-stations.md) — related
 - [A second-year doctor-patient communication course is associated with significant self-assessed learning gains on all seven key learning objectives, largest for history taking (mean difference +1.7 'to know how', +1.8 'to show how')](communication-course-self-assessed-gains-all-objectives.md) — related
 - [Flipped classroom students scored higher than traditional classroom students on average OSCE puncture skill scores](fc-group-higher-average-puncture-osce-score.md) — related
+- [Five-Step Model instruction is associated with higher OSCE clinical competency across all three stations (Hedges' g = 0.75–1.46)](five-step-model-higher-osce-clinical-competency.md) — related

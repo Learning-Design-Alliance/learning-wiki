@@ -47,3 +47,5 @@ Authors' interpretation in the Discussion, offered to reconcile contradictory pr
 ## Related Claims
 - [Candidates with higher pre-training resting HRV (RMSSD) pass a three-year military pilot course at a higher rate than those with lower HRV](higher-pretraining-hrv-predicts-pilot-course-completion.md) — a narrower finding that bears on this claim
 - [Resting HRV moderates the relationship between induced worry and text comprehension in seventh graders, with opposite patterns in high- and low-worry reading conditions](hrv-moderates-worry-comprehension-seventh-graders.md) — related
+- [HRV–performance association direction differs between cohorts measured pre-task versus at resting baseline, but this is hypothesis-generating only](hrv-performance-direction-differs-by-measurement-context.md) — a narrower finding that bears on this claim
+- [In the pre-task cohort, lower HRV recorded immediately before airway simulation is associated with higher supervisor-rated performance](pre-task-hrv-negative-performance-association.md) — a narrower finding that bears on this claim

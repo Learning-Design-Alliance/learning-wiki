@@ -9,6 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: wang-dong-2025
     resource: "https://doi.org/10.2174/0115734056327236250101052226"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Residents in the experimental group scored higher on the practical operation assessment (90.17±3.48) than controls (70.75±5.11), p < 0.0001. [→ Wang Dong 2025](#wang-dong-2025)

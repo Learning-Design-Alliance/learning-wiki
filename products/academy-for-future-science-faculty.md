@@ -24,7 +24,7 @@ A cohort-based coaching and professional-development programme for early-stage b
 
 ### Claims
 - [Career coaching provided emotional support to URM biomedical PhD students, with coaches offering a caring, listening presence and peers offering mutual encouragement](../claims/coaching-emotional-support-urm-phd-students.md) [+M]
-- [Diverse, noncompetitive coaching groups provided a constant community of support for URM students who lacked supportive peer networks in early graduate school](../claims/coaching-group-community-of-support.md) [+M]
+- [Some URM PhD students who lacked stable support early in graduate school described their diverse, noncompetitive coaching groups as a constant community of support, though not all students found the groups supportive](../claims/coaching-group-community-of-support.md) [+M]
 - [Coaching support was not always perceived as needed or accessible: some students relied on supportive mentors, and others could not engage due to time constraints and infrequent group meetings](../claims/coaching-support-not-always-accessible.md) [~M]
 - [Most URM PhD students (71%) perceived their academic career coach relationship as effective at 12-month follow-up, including 90% of those previously dissatisfied with research mentoring](../claims/coaches-perceived-effective-urm-students.md) [+M]
 - [Non-URM coaches with training were perceived as just as useful sources of vicarious learning as URM coaches](../claims/non-urm-coaches-equally-useful.md) [+M]

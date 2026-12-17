@@ -53,6 +53,7 @@ Because a single blended or face-to-face session did not prevent rapid decay of 
 - [Provide easily accessible, low-cost refresher training such as e-learning to maintain BLS/AED skills after initial training](accessible-low-cost-elearning-refresher-bls.md)
 - [Combine e-learning with face-to-face sessions or increase e-learning frequency and duration to achieve lasting attitude change](combine-elearning-face-to-face-attitude-change.md)
 - [Use web-based learning as an on-demand reinforcing agent to maintain newly acquired ECG skills](wbl-on-demand-reinforcement-strategy.md)
+- [Spaced, low-dose high-frequency refresher sessions to strengthen long-term retention of BLS skills in paramedical staff](strategy-spaced-low-dose-high-frequency-bls-refresher.md)
 
 ## Examples
 -

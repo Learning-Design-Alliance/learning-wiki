@@ -69,3 +69,4 @@ Questionnaire item Q7 from the same anonymous survey of modified OSCE respondent
 - [Internal reliability (Cronbach's alpha) remained similar across the unmodified 2019 and the modified 2020 and 2021 OSCEs](osce-reliability-stable-across-modified-formats.md) — related
 - [Spidergram learning-outcome data showed safety practice marks higher in 2020 and communication skills marks higher in 2021](spidergram-safety-communication-year-differences.md) — related
 - [Interns in both groups report high acceptance of OSCE as a fair and ability-reflecting assessment format](osce-questionnaire-high-acceptance-interns.md) — related
+- [Pandemic-adapted assessments prioritized feasibility and acceptability over validity, with high student satisfaction and lower examiner satisfaction](covid19-feasibility-over-validity.md) — a broader claim this one bears on

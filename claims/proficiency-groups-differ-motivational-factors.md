@@ -84,3 +84,4 @@ Independent-samples t-tests comparing 67 lower-proficiency (L) and 30 higher-pro
 - [Positive feedback produces higher self-efficacy for learning and performance than negative feedback.](positive-feedback-higher-self-efficacy.md) — related
 - [Task-oriented students value and use deeper processing study strategies more than ego-oriented students](task-orientation-deep-processing-strategies-lepper-1988.md) — related
 - [High- and low-achieving students differed significantly across post-task psychological indicators in the multivariate analysis](achievement-level-main-effect-posttask-outcomes.md) — related
+- [Eight weeks of emotion regulation training was associated with a multivariate group difference in adjusted speaking anxiety, academic engagement, and oral performance among Chinese undergraduate EFL learners](ert-efl-multivariate-outcome-association.md) — related

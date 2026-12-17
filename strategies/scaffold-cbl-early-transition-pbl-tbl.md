@@ -83,6 +83,9 @@ The authors recommend a "scaffolded integration of these methods": utilizing "Ca
 - [Tailor PBL integration to the specific cognitive skills a course aims to develop](tailor-pbl-to-targeted-cognitive-skills.md)
 - [Implement PBL gradually, from prescriptive approaches in early courses to open-ended projects in later courses](gradual-pbl-implementation-prescriptive-to-open-ended.md)
 - [Integrate ChatGPT with PBL, TBL, and CBL using collaborative exercises and feedback mechanisms to balance individual and team contributions](chatgpt-collaborative-integration-strategy.md)
+- [Incorporate CBL into medical curricula with standardized assessment, faculty development, and attention to implementation features](cbl-curriculum-implementation-strategy.md)
+- [Integrate PBL activities that deliberately target both cognitive and interpersonal dimensions of practice, introduced earlier in the curriculum](pbl-dual-cognitive-interpersonal-integration-strategy.md)
+- [Sequence active learning from guided SCL in early years toward more autonomous SDL in clinical years](scl-to-sdl-progression-across-curriculum.md)
 
 ## Examples
 -

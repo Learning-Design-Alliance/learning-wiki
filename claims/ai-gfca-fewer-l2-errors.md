@@ -65,6 +65,6 @@ Mann–Whitney tests of L2 errors in role-play task T2; morpho-syntactic errors 
 
 
 ## Related Claims
-- [AI-GFCA students show better pronunciation, fluency and IELTS speaking predictor scores than AI-C students, but intonation does not differ](ai-gfca-english-speaking-skills.md) — related
+- [AI-GFCA students show better pronunciation, fluency and IELTS speaking predictor scores than AI-C students, but no significant difference in intonation was detected](ai-gfca-english-speaking-skills.md) — related
 - [Students report morpho-syntactic errors most in corrective feedback, followed by lexical then phonological errors](l2-error-reporting-order-me-le-pe.md) — related
 - [Students using the AI-GFCA learning model outperform AI-supported conventional-learning peers in role-play performance at both measured tasks](ai-gfca-improves-role-play-performance.md) — related

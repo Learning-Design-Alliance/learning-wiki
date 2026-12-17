@@ -57,3 +57,4 @@ Kruskal–Wallis comparison of total summary scores across all students' three a
 - [Skill retention 4–8 weeks after VAD training is superior after practice-based training: theory-trained participants deteriorated significantly while practice-trained participants remained stable](practice-based-vad-training-superior-retention.md) — related
 - [BLS/AED skills decay markedly over the first three months after training regardless of teaching technique](bls-aed-skill-decay-three-months.md) — related
 - [Total practical skills scores decreased in both groups between the post-test and the six-month retention test](bls-practical-skills-decay-six-months.md) — reports the opposite
+- [Among paramedical staff, theoretical knowledge scores rose from pretest to post-test after simulation-based BLS training and were stable at 12 months in a single-group pre-post study](cl-bls-theory-knowledge-gain-retained-12-months.md) — related

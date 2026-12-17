@@ -32,6 +32,137 @@ Done on the maintainer's list after the re-test confirmed the kind filter.
   strategy's six nearest patterns, a second confirmed. 6,048 proposals on 5,891 strategies, 2,815 confirmed; **2,729
   strategy pages gained `## Related Patterns`** naming the phase each carries out. Only the strategy page is written:
   a pattern's `## Examples` stay designs.
+## 2026-12-17 (later) · Known errors fixed; arXiv joins the monthly refresh; a size budget for the site
+
+The maintainer asked to fix the wiki's known errors, then for a clearer plan for the OpenAlex articles with
+arXiv in the monthly refresh and pruning to stay under GitHub Pages' 1 GB.
+
+**Load-bearing failures: 691 open items on 632 claims, now 1.** The 2026-12-15 design linking made about
+7,900 claims load-bearing and most were judged for the first time. Twelve agents read every item against its
+source (the article where cached or fetchable, else Crossref and the abstract) under the runbook in
+`eval/load-bearing/README.md`: 515 fixed, 69 fixed and then dismissed, 106 dismissed as the judge's error or
+the wrong text (175 dismissals in `reviewed.ndjson`), 195 claims retitled with slugs kept. A re-judge of the
+edited claims left 54; a second round took them to 1, which needs the article
+(`pair-c-scaffolding-shows-mixed-evidence-for-emergent-phenomena-instruction`: the page reports p = .059-.095,
+the abstract says "significantly improves"; every copy refused automated access). What was wrong, most often:
+years and author lists from OpenAlex instead of Crossref, figures and words not in the source, causal wording
+on associations, `i` codes without a printed effect size (and printed ones coded `i?`), titles stretched past
+the finding, and DOIs belonging to another paper.
+
+**Wrong DOIs, wiki-wide.** The triage found 17 DOIs pointing at another work (an ACM template placeholder,
+a food-science paper for a physics one, companion papers swapped). A further pass replaced them on 88 pages,
+each replacement checked in Crossref or DataCite on title, first author and year, then worked the citation
+checks: DOI collisions 18 to 0, invented titles to 6 formatting-only variants, split citation conflicts 22 to 6.
+2,158 link texts on other pages that repeated a changed claim title were updated.
+
+**Other counts taken to zero:** 21 unmarked claim citations (claim links filed under Related Designs or Related
+Strategies, now with markers and real titles); `i` codes without a printed statistic; 11 cross-folder
+collisions (6 recorded as different objects, 5 folded across kinds: BIOME, e-GAL, ORaClES, WoT4EDP,
+rapid-cycle deliberate practice); two pages whose author name carried a control character.
+
+**arXiv in the monthly refresh.** export.arxiv.org's robots.txt refuses automated clients, so the refresh
+reads DataCite, which registers every arXiv paper with its categories, abstract and creation date, through the
+snapshot's filter and the subject-only rescreen. First run: 148 new since 2026-09-16, 77 passed. OpenAlex's
+refresh now splits a year past 10,000 results into months; its first run found 1,703 new papers naming a
+synthesis or a trial, 1,301 passed. Both queues wait for the monthly run.
+
+**Size budget** (`scripts/sweep/README.md`). A long-tail claim's evidence, discussion and related claims are
+kept out of Pagefind's index: a full build measured 728 MB (876 MB on 2026-12-16) with the index at 193 MB
+(347 MB). Search matches a claim on its title, header lines and subclaims. Tier B pruning
+(`scripts/prune_tier_b.py`) is built and piloted, not run: claims on one study coded q2 or below that no
+design-side page cites (20,700 after exemptions), judged by two models on whether a designer could act on
+them; the pilot removed 65 of 299. Above 950 MB after both, the long tail has to move hosts.
+
+**Left for a person:** the PAIR-C article; slugs that now contradict their retitled claims (listed in the
+retitles files of this session); evidence headings that keep an old year so their anchors hold; three
+claims whose only work has no DOI (Yurt 2022; the EEF Menzies report, as EEF is not on the evaluation-
+organisation list; Dejonckheere's IEJEE version); two works with two live DOIs (Raaijmakers 2003,
+Turaev 2026); 79 "fill" citation conflicts for `standardize_citations.py`.
+
+## 2026-12-17 · Monthly source refresh built; first run reads 223 new PubMed Central articles
+
+The maintainer asked how articles published since the last scan get in, then asked for a monthly refresh,
+starting with PubMed. The four universes were frozen lists (PMC and ERIC built 2026-10-31, OpenAlex
+2026-11-28, arXiv from a snapshot); the PMC and ERIC queries also stopped at 2026, so from January they would
+have missed every new year's papers. The OpenAlex universe needed 10 citations, which a new paper never has.
+
+**The tool.** `screen_sources.py --refresh <universe>` writes a dated addition,
+`eval/screening/<universe>--<date>.ndjson`, holding only sources no earlier file of the universe has, with the
+query it ran in its header. PubMed Central asks for records PubMed added since the universe's last file
+(Entrez date) with no upper year; ERIC re-runs its query to this year; OpenAlex reads this year and last with
+no citation minimum (about 18,000 works in 2025-2026 against 2,836 with ten citations, so its first refresh
+will be large). Additions are screened and recorded by name. `rebuild_queues.py` sends their passes to
+`sweep-refresh.ndjson` and split votes to `sweep-refresh-split.ndjson`; `drive.sh` reads those first, under
+month-stamped labels (`j-ref202612-1`), and `SWEEP_ONLY` restricts it to them. `scripts/sweep/refresh.sh` runs
+the three sources. A monthly scheduled task (2nd of the month, 19:32 UTC) runs it in a fresh session,
+caps the run at six batches and opens one PR for a person to merge.
+
+**First run (PubMed Central only).** 226 records added since 2026-10-31; 223 new to the universe. Both models
+passed 200, split on 11 and excluded 11. Three batches (`j-ref202612-1`, `-2`, `j-refsplit202612-1`) read
+all 211 passes: 209 ingested, 2 validation errors. They added 1,119 claims, 157 strategies, 61 designs,
+56 products and 13 research methods; 50 pages were removed by the batches' scope and research-practice steps
+and by hand. Two claims both study-validity models flagged were removed: a trial protocol's stated hypothesis
+and an unpublished pilot it mentions in passing. Two of batch 1's claims failed the load-bearing judge and
+were corrected against the article (a printed rank-biserial r of 0.824 coded `i3`; a repeated
+cross-sectional study no longer called a review); both now pass.
+
+**Found on the way, not fixed here.**
+- **632 open load-bearing failures** across the wiki, against 0 on 2026-10-20. Only two were this refresh's.
+  The design linking of 2026-12-15 put about 7,900 claims at three or more design pages, so most were judged
+  for the first time; the judge's `--top 5000 --min-designs 3` reaches them all. They need the procedure in
+  `eval/load-bearing/README.md`, as a separate pass.
+- 21 claim citations without a marker and one `i1` entry whose magnitude is printed in words
+  (`relative-age-lowers-maths-science-scores-grades-4-8`), both already on `main`.
+- A fresh container has none of the ignored caches, so the first batch's load-bearing judge spends hours
+  on about 4,800 full-text lookups (noted in the sweep README).
+- `reverse-index.json` passed GitHub's 50 MB warning (51 MB); the hard limit is 100 MB.
+
+## 2026-12-16 · Docs deploy fixed: search index built in parts, designs moved to the long tail
+
+The maintainer asked why the site showed 54 patterns when `main` had 130. Every Deploy Docs run from 2026-12-02
+to 2026-12-16 (about 60) had failed with "the hosted runner lost communication", so the site stayed on its
+2026-12-01 build; pull requests stayed green and nothing reported it. Reproduced on a 4-CPU, 15 GB machine like
+the runner: mkdocs and the long tail built, and Pagefind, indexing 140,681 pages in one run, passed 13.6 GB and
+was killed for memory. A run over 12,335 pages peaked at 2.0 GB.
+
+- **Search index in parts** (`scripts/build_search_index.py`): at most 20,000 pages a part, a folder larger than
+  that split by its slugs' first character, each part a separate Pagefind run, merged in the browser. 9 parts,
+  140,232 pages indexed, peak 3.7 GB for the index step and 4.3 GB for the whole build. Every page must fall in
+  exactly one part and Pagefind's file count must match each part's, or the build fails. Checked in a browser:
+  results come from every part, and the Main pages list still works.
+- **Designs moved to the long tail**: with the index fixed, the site measured 1,070 MB, over GitHub Pages' 1 GB
+  limit (it was already 911 MB on 2026-12-01). A design page through mkdocs was 31 KB, mostly theme and
+  navigation; as a compressed long-tail page the folder went from 215 MB to 23 MB. Site: **876 MB**. Same URLs.
+- **A failed deploy is now visible**: `deploy-watch.yml` opens or updates a "Deploy Docs is failing" issue
+  after a failed run and closes it after a successful one; the deploy stops with an error at 1,000 MB.
+
+876 MB is past the 850 MB warning. The next step when it grows is the one this file has named since October:
+the long tail moves off GitHub Pages.
+
+## 2026-12-16 · Derived values in observation records: calculated, labelled, recomputed
+
+The maintainer asked for "the calculations we made to fill in missing data" to be added to the wiki, each saying it
+was calculated from the report's data. The learning-graph simulator (LearnerSim) reads 29 of its figures off
+observation records by a calculation the source does not print (a d from two arm means and their SDs or SEs or an
+ANOVA's MSE, the ratio of two arm means, the change in a d between two delays), and until now the record held only
+the inputs.
+
+- **Schema** (`observation_lib.py`, `observations/SCHEMA.md` "Derived values"): an optional `derived:` list beside
+  `observations:`, at the record level because a calculation reads several observations. Each entry has `metric`,
+  `value`, `source: computed` (the only value), `method` (the simulator's derivation kinds: ratio, share,
+  difference, d_from_means_sd / _se / _mse, se_from_ci, half_width, negate, scale), `inputs` (observation and
+  field in the same record), `computed_by` and a fixed-form note ("Calculated from the data reported in <source>;
+  not reported by the source."). The validator recomputes every value from its inputs and refuses a mismatch, an
+  input that does not resolve or is not a reported number, `source` other than `computed`, and any computed marker
+  inside a `result`. Verified by mutation: a changed value, `source: reported`, a field with no number, an unknown
+  observation, a wrong note, `computed_by` in a result and `derived:` on an observation each fail.
+- **Compiler** (`compile_observations.py`, version 6): each derived value is its own `derived_value` line, never a
+  `research_observation`; `--explain` prints it under "CALCULATED FROM THIS RESULT (not reported by the source)".
+- **CLAUDE.md**: the rule "Never convert a metric during ingestion" stands; a labelled computed value in `derived:`
+  is now allowed beside it.
+- **Data**: 26 derived values in 22 records (29 simulator references; three repeat a value), each recomputed here
+  from the record and compared with the simulator's figure after its own remaining steps (scale, bound) at the
+  figure's printed precision: 29 of 29 agree.
 
 ## 2026-12-15 · Designs written as element sequences; rejected pattern links re-judged
 

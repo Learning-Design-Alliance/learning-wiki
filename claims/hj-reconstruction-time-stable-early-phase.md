@@ -51,3 +51,5 @@ Descriptive analysis of reconstruction time across the 23-case consecutive serie
 - [Console time decreased substantially with increasing surgical experience, with an estimated reduction of 33.2 min over the first 14 procedures](console-time-decreases-with-experience-versius.md) — reports the opposite
 - [Operative time in laparoscopic radical prostatectomy reaches a proficiency plateau after the 61st case in this series](lrp-operative-time-plateau-case-61.md) — related
 - [Task completion time worsens after training gaps, with efficiency loss evident by six months](robotic-simulation-efficiency-loss-by-six-months.md) — related
+- [HJ operative and suturing times decreased significantly with increasing consecutive case number](hj-operative-time-decreases-case-number.md) — reports the opposite
+- [Cumulative robotic HJ experience significantly influenced OSATS scores, and prior laparoscopic PD experience was associated with an earlier learning curve decline](surgeon-experience-predicts-osats-robotic-hj.md) — related

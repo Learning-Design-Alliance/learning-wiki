@@ -63,3 +63,4 @@ Baseline multilevel models fitted to partition variance in written composition o
 - [Fourteen percent of variance in academic achievement is attributable to differences between classrooms](classroom-level-achievement-variance-14-percent.md) — related
 - [Course-level features explain 29% of variance in student physics performance, student-level features 71%](course-features-explain-29-percent-variance.md) — related
 - [A substantial share of variance in perceived teacher support and mathematics interest is attributable to classroom membership](classroom-membership-variance-support-interest.md) — related
+- [Teachers' years of teaching experience predicted students' reading skills at Time 2](teacher-experience-predicts-reading-gains.md) — related

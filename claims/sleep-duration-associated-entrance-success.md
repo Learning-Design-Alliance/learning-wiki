@@ -54,3 +54,4 @@ Multivariate logistic regression in the retrospective Rouen cohort survey (523 r
 - [Sleep duration shows an inverted U-shaped association with academic performance in all five subjects, with a peak around 8 hours of nightly sleep](inverted-u-sleep-duration-academic-performance.md) — related
 - [Sleep duration the night before a test positively predicts test scores in both samples](test-eve-sleep-predicts-performance.md) — related
 - [A physics diagnostic test used alongside the college entrance exam is reported as a relevant approach for qualifying astronomy students](physics-diagnostic-test-qualify-astronomy-students.md) — related
+- [Sleeping fewer than five hours was associated with higher adjusted GPA than sleeping more than eight hours — an isolated contrast the authors interpret cautiously](short-sleep-gpa-isolated-contrast.md) — related

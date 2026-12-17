@@ -58,6 +58,7 @@ The article recommends that simulation-based education not merely be available b
 - [Incorporate a 2-week mentored simulation course into vascular resident training](two-week-mentored-vascular-simulation-course.md)
 - [Schedule practical skills training as mandatory, structured sessions rather than voluntary participation](mandatory-structured-scheduling-skills-training.md)
 - [Integrate structured DBS training, neurosurgery observation, and mentorship into pediatric neurology residency curricula](structured-dbs-training-residency-strategy.md)
+- [Integrate the holographic-CBL model as a high-fidelity simulation module and surgical rehearsal tool within urology residency curricula](holographic-cbl-simulation-module-strategy.md)
 
 ## Examples
 -

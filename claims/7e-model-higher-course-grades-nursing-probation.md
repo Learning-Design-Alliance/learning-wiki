@@ -51,3 +51,5 @@ Mutual-control quasi-experiment comparing 171 experimental-group and 159 control
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — related
 - [Nurse anesthesia students taught with the BOPPPS model outperform traditionally taught peers on post-test knowledge and clinical skills in pre-anesthesia care](boppps-posttest-knowledge-skills-superiority.md) — related
 - [The experimental group scored significantly higher than the control group on the practical course operation examination](flipped-virtual-simulation-higher-operation-exam-scores.md) — related
+- [Nursing interns taught with the integrated 7E and ideological-political education model scored higher on theoretical and clinical operational skill exit exams than those taught with traditional methods](7e-ipe-ent-higher-theoretical-skill-scores.md) — related
+- [Nurse job esteem was higher across all five dimensions in the integrated 7E group than in the traditional teaching group](7e-ipe-ent-job-esteem-higher.md) — related

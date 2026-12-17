@@ -49,6 +49,6 @@ Meta-analysis of skill outcomes from Al-Riyami, Averns, Ford, van Duijin, and Ku
 - [GRADE-rated quality of evidence is low for both knowledge and skill outcomes comparing CAI with F2F instruction in physical examination education](grade-low-quality-cai-f2f-pe-evidence.md) — related
 - [Heterogeneity among CAI-vs-F2F physical examination studies is high for knowledge (I2 = 87.06%) and moderate for skills (I2 = 49.98%), suggesting context and design sensitivity](high-heterogeneity-cai-f2f-pe-studies.md) — related
 - [Student achievement level and acceptance of CAI moderate outcomes: medium achievers favored CAI in one study while low achievers favored CAI in skills in another, and low acceptance may depress CAI outcomes](achiever-level-and-acceptance-moderate-cai-outcomes.md) — related
-- [Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD=0.73)](vp-blended-knowledge-advantage.md) — related
+- [Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD 0.73 in Kononowicz et al. 2019, 0.62 in Vallée et al. 2020)](vp-blended-knowledge-advantage.md) — related
 - [Computer-assisted instruction blended learning improves knowledge outcomes over traditional learning (pooled SMD 1.13), with high heterogeneity](cai-blended-learning-knowledge-effect.md) — related
 - [CAI within a blended learning strategy outperforms face-to-face teaching alone for ECG competence acquisition](blended-cai-beats-face-to-face-ecg.md) — related

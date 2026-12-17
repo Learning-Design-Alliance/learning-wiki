@@ -53,3 +53,4 @@ Comparative study using a 14-item, 5-point satisfaction questionnaire developed 
 - [Intervention group achieved significantly higher post-intervention total EBM scores than control group (13.11 vs 10.12)](intervention-group-higher-post-test-total-ebm.md) — related
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — related
 - [Both game-based blended learning and interactive lecture produce significant pre-to-post EBM competency gains](both-groups-significant-ebm-gains.md) — related
+- [Preventive medicine undergraduates in a MOOC-based flipped classroom cohort achieved higher mean final examination scores than the lecture-based cohort](mooc-flipped-higher-mean-exam-score.md) — related

@@ -51,3 +51,4 @@ Within-subjects comparison in an undergraduate programming course: four human ev
 - [Open-weight (DeepSeek) and proprietary (OpenAI) rubrics produced equivalent grading outcomes in every assignment-approach comparison except Assignment 1 free-form](open-weight-proprietary-rubric-equivalence.md) — related
 - [Equivalence failures under human evaluators were confined to five assignment-by-question-type cells, four of them on code questions](five-cells-exceeded-equivalence-margin.md) — related
 - [Under LLM evaluators, structured rubrics produced larger negative deviations from the human baseline than free-form rubrics, the opposite direction of the human-evaluator pattern](structured-free-form-llm-deviation-contrast.md) — related
+- [Knowledge and integrated scenario score differences fell within prespecified equivalence margins](blended-emt-knowledge-scenario-equivalence-met.md) — related

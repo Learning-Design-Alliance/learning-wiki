@@ -56,3 +56,5 @@ This is an author assertion in the discussion section, not a tested result of th
 - [Acquired ultrasound skills decay without repeated practice, supporting longitudinal curricula and periodic re-assessment](ultrasound-skill-decay-longitudinal-curriculum.md) — related
 - [After 365 days of nonuse, average performance on a skill decays by nearly a full standard deviation (d = -0.92)](skill-decay-365-days-nonuse-d-092.md) — related
 - [Degree of overlearning showed only limited differences in skill decay in the meta-analysis, constrained by the narrow range of overlearning manipulations in primary studies](overlearning-moderator-limited-support.md) — related
+- [Trainees proficient in vessel anastomosis after a microsurgical course may show measurable skill decline within weeks to months without reinforcement](anastomosis-proficiency-declines-weeks-to-months.md) — related
+- [Both groups maintain proficiency at a retention session 7–14 days after training without refresher instruction](retention-maintained-seven-to-fourteen-days-endoscopy.md) — related

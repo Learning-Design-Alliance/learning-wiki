@@ -52,3 +52,4 @@ A recurrent theme in the interview analysis: participants described cross-depart
 - [Interprofessional CPR training with MAES is perceived by nursing and medical students to enhance teamwork and nontechnical skill development](maes-ipe-enhances-teamwork-perceptions.md) — related
 - [Recruiting surgeons was the main political challenge in establishing multidisciplinary team training](surgeon-recruitment-political-barrier.md) — related
 - [IPE increases job satisfaction among emergency department nurses and physicians](ipe-increases-job-satisfaction-emergency-department-nurses-physicians.md) — related
+- [Nursing students confuse interprofessional with multidisciplinary work and describe physician-centered practice during internships](students-confuse-interprofessional-multidisciplinary.md) — related

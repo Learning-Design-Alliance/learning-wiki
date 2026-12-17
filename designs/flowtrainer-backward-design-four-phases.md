@@ -49,7 +49,8 @@ The article's planning framework starts from desired learning outcomes and works
 4. **Application** (applies): [Application](../elements/application.md). Has learners perform tasks that mimic real-world work.
 
 ## Related Designs
-- 
+
+- [A-SMART–aligned backward-design framework integrating cognitive load and multimedia learning principles for AI assessment generation](asmart-backward-design-ai-assessment-framework.md)
 
 ## Examples
 -

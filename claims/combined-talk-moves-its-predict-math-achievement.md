@@ -49,5 +49,5 @@ Analysis of 4124 evaluation periods from 1080 9th-graders in small-group tutorin
 - [The talk-move/ITS interaction pattern persists when predicting changes in assessment scores across rounds](talk-moves-its-robust-across-score-changes.md) — related
 - [Extracting a decision tree from a random forest outperformed traditional DT, RFC, and RFR classifiers on this prediction task](dt-from-rfc-outperforms-standard-classifiers.md) — related
 - [ITS metrics alone predict assessment scores moderately, with higher APLS associated with better scores for low-mastery students](its-metrics-alone-predict-assessment.md) — related
-- [Decision trees achieve competitive accuracy with black-box models (LR, RF, SVM), which performed slightly better but lack interpretability](dt-competitive-with-black-box-classifiers.md) — related
+- [Decision trees achieve accuracy competitive with LR, RF and SVM, which performed slightly better but are less interpretable (RF and SVM black-box, LR partially explainable)](dt-competitive-with-black-box-classifiers.md) — related
 - [High tutor use of Revoicing is associated with much higher assessment scores for students with low ITS mastery](revoicing-predictive-low-mastery-students.md) — a narrower finding that bears on this claim

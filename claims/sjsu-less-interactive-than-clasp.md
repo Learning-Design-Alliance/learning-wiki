@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Compared to UC Davis CLASP, both SJSU courses showed much higher Not Interacting time in small-group mode, and SJSU students never shared ideas or presented, leading the author to conclude neither course could fairly be classified as interactive
-description: Compared to UC Davis CLASP, both SJSU courses showed much higher Not Interacting time in small-group mode, and SJSU students never shared ideas or presented, leading the author to conclude neither course could fairly...
+title: Compared to UC Davis CLASP, both SJSU courses showed much higher Not Interacting time in small-group mode, and SJSU students were never given the opportunity to share ideas, never presented lab findings and rarely presented to each other, leading the author to conclude neither course could fairly be classified as interactive
+description: "Compared to UC Davis CLASP, both SJSU courses showed much higher Not Interacting time in small-group mode, and SJSU students were never given the opportunity to share ideas, never presented lab findings and rarely presented to each other, leading the author to conclude neither course could fairly be classified as interactive"
 id: sjsu-less-interactive-than-clasp
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-17
 sources:
   - id: eric-matthew-hickok-2016
     resource: "https://doi.org/10.48550/arXiv.1602.07740"
@@ -36,11 +37,11 @@ sources:
     rigour: 1
 ---
 
-# Compared to UC Davis CLASP, both SJSU courses showed much higher Not Interacting time in small-group mode, and SJSU students never shared ideas or presented, leading the author to conclude neither course could fairly be classified as interactive
+# Compared to UC Davis CLASP, both SJSU courses showed much higher Not Interacting time in small-group mode, and SJSU students were never given the opportunity to share ideas, never presented lab findings and rarely presented to each other, leading the author to conclude neither course could fairly be classified as interactive
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · associational `r1` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-17 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` For both SJSU courses, the percentage of small-group time spent Not Interacting was much higher than in the UC Davis CLASP course. [→ Eric Matthew Hickok 2016](#eric-matthew-hickok-2016)

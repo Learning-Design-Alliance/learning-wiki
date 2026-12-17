@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Student-generated MCQs written for a competency-based progress test show high quality in post-review, with only 5 corrected and 4 excluded of 144 questions
-description: Student-generated MCQs written for a competency-based progress test show high quality in post-review, with only 5 corrected and 4 excluded of 144 questions
+title: "Student-generated MCQs written for a competency-based progress test show high quality in post-review: of 118 student-written items in a 144-item test, 3 were corrected and 4 excluded"
+description: "Student-generated MCQs written for a competency-based progress test show high quality in post-review: of 118 student-written items in a 144-item test, 3 were corrected and 4 excluded"
 id: student-generated-mcq-high-quality-post-review
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-17
 sources:
   - id: wagener-s-2015
     resource: "https://doi.org/10.3205/zma000988"
@@ -20,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Student-generated MCQs written for a competency-based progress test show high quality in post-review, with only 5 corrected and 4 excluded of 144 questions
+# Student-generated MCQs written for a competency-based progress test show high quality in post-review: of 118 student-written items in a 144-item test, 3 were corrected and 4 excluded
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After expert post-review, student-generated MCQs for the competency-based progress test were of very high quality, with only 5 corrected and 4 excluded out of 144 questions. [→ Wagener S 2015](#wagener-s-2015)
+`q2 i?` After expert post-review, student-generated MCQs for the competency-based progress test were of very high quality: of the 118 student-written items in the 144-item test (26 were written by instructors), 3 were corrected and 4 excluded. [→ Wagener S 2015](#wagener-s-2015)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Wagener S, Möltner A, Tımbıl S, Gornostayeva M, Schultz J-H, Brüstle P, Mohr
 
 `q2 · i?` · `design · r2`
 
-Post-review of all 144 MCQs in the multi-centre pilot progress test, evaluating statistical values and content. The authors conclude the trained students' drafting "led to MCQs of a very high quality", with 5 corrected and 4 excluded items; 140 MCQs remained in the analysis.
+Post-review of all 144 MCQs in the multi-centre pilot progress test, evaluating statistical values and content. The authors conclude the trained students' drafting "led to MCQs of a very high quality", with 5 corrected and 4 excluded items out of 144. Of the 5 corrected items, 3 were student-written and 2 instructor-written; all 4 excluded items were student-generated. The 144 items included 26 written by instructors; 140 MCQs remained in the analysis.
 
 > "The drafting of MCQs by trained students based on the blueprint led to MCQs of a very high quality, which is confirmed by the low number of corrected (5) and excluded (4) MCQs out of the 144 questions in the post-review."
 

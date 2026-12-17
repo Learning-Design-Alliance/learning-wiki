@@ -9,6 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: li-kaiyue-2025
     resource: "https://doi.org/10.1186/s12909-025-08025-6"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In a six-week randomized controlled study, the VSE group outperformed the traditional teaching group on instructor-rated operational skills (89.6 ± 5.2 vs. 81.8 ± 6.3, t = 6.343, p < 0.01). [→ Li Kaiyue 2025](#li-kaiyue-2025)
@@ -57,3 +58,4 @@ Randomized controlled experiment with 90 medical students assigned to a VSE expe
 - [Simulation-based concept development activities produced significantly higher chemical kinetics post-activity scores than instructor-centered lecture, with a large effect (Cohen's f = 0.570)](sim-recitation-kinetics-post-activity-large-effect.md) — related
 - [Most experimental-group students judged the combined virtual-and-real teaching method effective for understanding microbiological testing and clinical thinking](combined-method-perceived-effective-clinical-thinking.md) — related
 - [Students taught with the combined virtual simulation and real experiment model scored higher on the experimental skills test than students in the traditional teaching control group](virtual-real-combination-higher-experimental-skills-scores.md) — related
+- [Virtual laboratory training produced higher practical skill scores than traditional instruction, with a smaller effect size than for theoretical knowledge](virtual-lab-higher-skill-score-rct.md) — related

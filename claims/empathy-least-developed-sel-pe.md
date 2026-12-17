@@ -53,3 +53,4 @@ Grounded-theory coding of the three teacher interviews found empathy "developed 
 - [Students value role-play for interpersonal engagement and virtual patients for reducing stress and supporting reflective learning](qualitative-mechanisms-roleplay-vs-virtual-patients.md) — related
 - [Interviewed students frequently reported that outreach developed communication skills, with leadership and teamwork mentioned by nearly 50% and 35% of interviews respectively](outreach-interview-communication-teamwork-skills.md) — related
 - [Cooperative Learning in physical education develops interpersonal skills, empathy, and leadership, occurring alongside academic gains](cl-pe-social-learning-outcomes.md) — reports the opposite
+- [Students most frequently report practising active listening (49%) and motivational techniques (48%) in the AI-simulated patient exercise](ai-simulation-perceived-learning-aspects.md) — related

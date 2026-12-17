@@ -9,6 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: fei-yuda-2026
     resource: "https://doi.org/10.1186/s12909-026-09428-9"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Fei Yuda 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-04)
 
 ## Subclaims
@@ -68,3 +69,6 @@ Multi-cohort quasi-experiment with historical control (2023 LBL n=21; 2024/2025 
 - [No significant difference among CBL, lecture, and reflection groups in patient safety knowledge after the intervention](no-between-group-knowledge-difference-patient-safety.md) — related
 - [BOPPPS-CBL group's theoretical knowledge score was significantly lower than the LBL group's six months after training](boppps-cbl-lower-theoretical-score-six-months.md) — reports the opposite
 - [BOPPPS-CBL retention advantage at six months: higher total and application scores than LBL, while the LBL group's application score showed no significant gain over baseline](boppps-cbl-retention-advantage-six-months.md) — related
+- [BOPPPS-CBL interns scored significantly higher on OSCE clinical skills, with change-score analysis as the primary analysis due to a significant group × pre-test interaction](boppps-cbl-higher-osce-clinical-skills-ot-interns.md) — related
+- [Undergraduate occupational therapy interns taught with a multi-component BOPPPS-CBL programme scored significantly higher on post-test theoretical knowledge than interns receiving traditional lecture-based learning](boppps-cbl-higher-post-test-theoretical-knowledge-ot-interns.md) — related
+- [Nursing students taught via OFC+CBL achieved slightly higher post-test knowledge scores than a historical on-site SBL control group](ofc-cbl-slightly-higher-posttest-knowledge-than-sbl.md) — related

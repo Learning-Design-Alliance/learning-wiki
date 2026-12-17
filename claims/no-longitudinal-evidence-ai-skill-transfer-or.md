@@ -63,3 +63,6 @@ The review identifies a critical evidence gap: almost none of the included studi
 - [Transfer of VR training gains to real clinical practice remains unconfirmed](vr-training-transfer-unconfirmed.md) — possibly the same claim (merge candidate)
 - [Training and evaluation results on a Japanese otoscopy teaching model are comparable with results attained using real patients](otoscopy-model-comparable-real-patients.md) — related
 - [No included RCT evaluated patient survival, real-resuscitation performance, or cost-effectiveness of feedback-device training](no-evidence-patient-outcomes-cost-effectiveness-feedback-training.md) — related
+- [Emerging evidence supports transfer of VR-acquired skills to intraoperative and cadaveric performance, though it remains limited](emerging-transfer-evidence-vr-skills-clinical.md) — reports the opposite
+- [Simulation-based training in neurosurgery supports improvements in selected operative measures during subsequent clinical performance, though findings are not uniformly favourable](sbt-neurosurgery-selected-operative-improvements.md) — related
+- [No included neurosurgical study directly tested whether individual simulator scores predict subsequent independently assessed operative performance](no-direct-simulator-score-predictive-evidence.md) — related

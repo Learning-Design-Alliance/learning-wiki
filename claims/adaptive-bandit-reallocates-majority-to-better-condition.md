@@ -8,6 +8,7 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-19
 evidence_strength: moderate
+source_checked: 2026-12-17
 sources:
   - id: ilya-musabirov-2024
     title: Ilya Musabirov 2024
@@ -27,10 +28,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2`
-> **Currency** · no dated study recorded · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · no dated study recorded · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In the adaptive arm, the algorithm served 262 (82.6%) students the self-explanation prompt condition, which the authors describe as more than a 30% reallocation toward a better outcome. [→ Ilya Musabirov 2024](#ilya-musabirov-2024)
+`q2 i?` In the adaptive arm, the algorithm served 82.6% of its 438 students (the paper prints the count as 262, which does not match its own total; 76, or 17.4%, received the other condition) the self-explanation prompt condition, which the authors describe as more than a 30% reallocation toward a better outcome. [→ Ilya Musabirov 2024](#ilya-musabirov-2024)
 `q2 i?` Accuracy estimates computed in the adaptive arm also favoured the self-explanation prompt (M2 = 0.599 vs M1 = 0.539). [→ Ilya Musabirov 2024 (2)](#ilya-musabirov-2024-2)
 
 ## Evidence
@@ -41,7 +42,7 @@ Ilya Musabirov, Angela Zavaleta Bernuy, Pan Chen, Michael Liut, and Joseph Jay W
 
 `q2 · i?` · `causal · r2`
 
-Allocation outcome of the adaptive Thompson Sampling arm of the side-by-side CS1 deployment: "the algorithm served 262 (82.6%) students with a self-explanation prompt", which the authors call "more than a 30% reallocation toward a better outcome" relative to the almost equal assignments of the traditional arm.
+Allocation outcome of the adaptive Thompson Sampling arm of the side-by-side CS1 deployment: "the algorithm served 262 (82.6%) students with a self-explanation prompt", which the authors call "more than a 30% reallocation toward a better outcome" relative to the almost equal assignments of the traditional arm. The paper's counts do not agree with each other: it reports 438 students in the adaptive arm and 76 (17.4%) assigned to Condition 1, so 82.6% of the arm is about 362 students, not the 262 it prints (262 is 82.6% only of 262 + 76 = 338). The percentages are consistent with 438; the printed 262 appears to be an error.
 
 > "That means that the algorithm served 262 (82.6%) students with a self-explanation prompt (Condition 2, the best option according to our analysis). This corresponds to more than a 30% reallocation toward a better outcome"
 

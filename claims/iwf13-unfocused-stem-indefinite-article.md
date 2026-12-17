@@ -46,4 +46,4 @@ Researcher inspection of formal IWF criteria across the evaluated items found on
 
 ## Related Claims
 - [15 of 257 MCQs (5.84%) were judged incorrect, with issues traced to inaccuracies in the initial concept-extraction step](incorrect-mcqs-concept-extraction-inaccuracies.md) — related
-- [47.08% of the 242 correct MCQs met all evaluated criteria and only four items exhibited three or more flaws](mcq-flaw-cooccurrence-121-pass-all.md) — related
+- [121 of the 242 correct MCQs (47.08% of all 257 generated) met all evaluated criteria and only four items exhibited three or more flaws](mcq-flaw-cooccurrence-121-pass-all.md) — related

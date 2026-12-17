@@ -62,6 +62,7 @@ The article grounds its training design in simulation-based mastery learning com
 
 - [MOOC-HFS complementary integration framework grounded in flipped classroom and deliberate practice](mooc-hfs-complementary-integration-framework.md)
 - [HVRS as a complementary simulation-based learning environment grounded in experiential learning and deliberate practice](hvrs-complementary-simulation-theory.md)
+- [Deliberate practice, cognitive load, and scaffolding frameworks informing the simulation design](deliberate-practice-cognitive-load-scaffolding-ai-simulation.md)
 
 ## Examples
 -

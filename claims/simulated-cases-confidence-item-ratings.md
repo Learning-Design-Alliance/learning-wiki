@@ -51,3 +51,4 @@ Questionnaire results (Table 3, N = 89) show mean confidence ratings; the text r
 - [The highest‐rated EPAs concern patient history, examination, informed consent, disease etiology knowledge, acquiring diagnostic results, and restorative treatment](highest-rated-dental-epas-basic-care.md) — related
 - [Students feel least confident in communication with difficult patient profiles and in specific technical procedures (crack detection, lymph node palpation, nerve block anaesthesia, intraoral drainage)](least-confident-situations-endodontic-emergencies.md) — related
 - [Learning support from simulated patient cases correlates positively with dental student confidence (r s = 0.50, p < .001)](simulated-patient-cases-confidence-correlation.md) — related
+- [Students rarely used magnification systems or rubber dam in clinical practice, with 96.3% non-use for both](cl-rubber-dam-magnification-non-use.md) — related

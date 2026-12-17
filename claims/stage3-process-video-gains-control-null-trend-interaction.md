@@ -9,6 +9,7 @@ generated:
   at: 2026-12-12
 evidence_strength: mixed
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: rogge-2025
     resource: "https://doi.org/10.3390/educsci15091146"
@@ -40,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1`–`r2` · `q3` · `i1`–`i3`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` At Stage III, the Time main effect was large (η2p = 0.30) and the Time × Condition interaction reached only trend level (F(2, 51) = 2.63, p = 0.082, η2p = 0.09). [→ Rogge 2025](#rogge-2025)

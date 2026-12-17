@@ -49,3 +49,4 @@ Main analysis of the randomized trial's primary outcome (performance score at fo
 - [No significant differences between debriefing-timing groups on subjective learning experience or perceived stress](debriefing-timing-no-secondary-outcome-differences.md) — related
 - [Stop-and-go debriefing shows no significant difference from post-scenario debriefing in skill acquisition at four weeks in medical simulation training](stop-and-go-debriefing-no-skill-acquisition-difference.md) — a broader claim this one bears on
 - [Order of feedback condition and instructor identity did not affect performance scores in the trial](order-and-instructor-no-performance-impact.md) — related
+- [Knowledge and integrated scenario score differences fell within prespecified equivalence margins](blended-emt-knowledge-scenario-equivalence-met.md) — related

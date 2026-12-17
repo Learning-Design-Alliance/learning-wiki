@@ -51,3 +51,4 @@ Intra-group Wilcoxon paired rank sum analyses in the randomized cohort showed "a
 - [Both computer-based and paper-based instruction produced statistically significant pre-to-post gains in newly acquired prenatal ultrasound knowledge](both-cbl-and-pbm-significant-prepost-gains.md) — related
 - [After operation training, second theoretical scores improved significantly over the first in the combined groups (V-J and J-V, P < 0.0001)](operation-training-improved-theoretical-scores-combined-groups.md) — related
 - [Reading motivation improved in both groups after the intervention, with a larger (non-significant) gain in the AI-PBL group](arms-both-groups-improved-no-between-group-difference.md) — related
+- [Both cohorts improved on the key-feature examination within groups, while only the intervention cohort improved significantly on the puzzle-based assessment](within-group-reasoning-improvements-both-groups.md) — related

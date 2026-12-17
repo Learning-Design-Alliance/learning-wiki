@@ -61,3 +61,4 @@ Post-course self-made eight-item satisfaction questionnaire (Cronbach's alpha 0.
 - [Most hybrid BOPPPS trainees reported improved self-study ability and stimulated interest in learning](boppps-gyn-interest-selfstudy-satisfaction.md) — related
 - [Blended-group students reported that the model stimulated their interest in learning biochemistry](wechat-tbl-flipped-stimulated-interest.md) — related
 - [Most students credited FantasyClass with greater involvement and interest: 89.2% agreed it made them more involved and 80.0% disagreed that interest would have been the same without gamification](fantasyclass-items-engagement-motivation.md) — related
+- [Residents reported high satisfaction with the virtual laboratory platform, with most agreeing the content was systematic, interest-stimulating, and supportive of autonomous learning](virtual-lab-high-satisfaction-survey.md) — related

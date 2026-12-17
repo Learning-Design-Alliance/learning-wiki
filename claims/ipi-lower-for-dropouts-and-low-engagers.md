@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2014
 sources:
   - id: sinha-2014
-    resource: "https://doi.org/10.3115/v1/w14-4102"
-    title: "Sinha, T. (2014). \"Your click decides your fate\": Leveraging clickstream patterns from MOOC videos to infer students' information processing & attrition behavior. B.Tech project report, School of Computing Science and Engineering, VIT University, Chennai. [doi:10.3115/v1/w14-4102](https://doi.org/10.3115/v1/w14-4102)"
+    resource: "https://doi.org/10.48550/arXiv.1407.7143"
+    title: "Sinha, T. (2014). \"Your click decides your fate\": Leveraging clickstream patterns from MOOC videos to infer students' information processing & attrition behavior. B.Tech project report, School of Computing Science and Engineering, VIT University, Chennai. [doi:10.48550/arXiv.1407.7143](https://doi.org/10.48550/arXiv.1407.7143)"
     author: Sinha, T.
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Sinha 2014
 
-Sinha, T. (2014). "Your click decides your fate": Leveraging clickstream patterns from MOOC videos to infer students' information processing & attrition behavior. B.Tech project report, School of Computing Science and Engineering, VIT University, Chennai. [doi:10.3115/v1/w14-4102](https://doi.org/10.3115/v1/w14-4102)
+Sinha, T. (2014). "Your click decides your fate": Leveraging clickstream patterns from MOOC videos to infer students' information processing & attrition behavior. B.Tech project report, School of Computing Science and Engineering, VIT University, Chennai. [doi:10.48550/arXiv.1407.7143](https://doi.org/10.48550/arXiv.1407.7143)
 
 `q2 · i?` · `associational · r1`
 

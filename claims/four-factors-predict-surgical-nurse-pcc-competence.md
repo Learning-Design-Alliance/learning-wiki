@@ -52,3 +52,4 @@ Cross-sectional web-based questionnaire survey of 437 surgical nurses from 4 ter
 - [Higher self-reported empathy is a positive factor for medical students' mental health](high-empathy-positive-factor-medical-student-mental-health.md) — related
 - [Professional self-concept impacts nursing students' mental health, academic performance and professional values](self-concept-effects-mental-health-academic-values.md) — related
 - [Magnitude of competency change correlated positively with age and job satisfaction and negatively with burnout and complaints](change-magnitude-correlates-sociodemographic-organizational.md) — related
+- [Professional development access is the institutional factor most strongly correlated with competency integration](professional-development-strongest-integration-correlate.md) — related

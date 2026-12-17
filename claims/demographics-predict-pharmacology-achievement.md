@@ -49,3 +49,4 @@ Multiple regression analysis (Table 5) controlling for demographics and academic
 - [In multiple regression, academic year significantly predicted only the materials/organisation dimension, age only lecturer performance, and gender no dimension](regression-year-d1-age-d2-gender-null.md) — related
 - [Formative clinical examination score and male gender predicted BSRE performance in multivariable regression](formative-exam-and-gender-predict-bsre.md) — related
 - [Age 25 years or older is the only significant demographic predictor of simulator score, with older students scoring lower](age-25-plus-lower-simulator-scores.md) — reports the opposite
+- [Exploratory regression models show low explanatory power, with sex, age, education years and undergraduate type not predicting knowledge or SEEQ change overall](regression-low-r2-no-predictors-hematology-rotation.md) — related

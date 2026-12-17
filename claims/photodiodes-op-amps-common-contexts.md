@@ -45,6 +45,6 @@ Authors' experiential justification, tied to their participation in the AAPT Com
 
 
 ## Related Claims
-- [Instructors identify every Modeling Framework subtask as an important learning outcome for upper-division optics and electronics labs](instructors-identify-all-modeling-subtasks-important.md) — related
+- [Instructors of optics and electronics labs, mostly upper-division, identify every Modeling Framework subtask as an important learning outcome](instructors-identify-all-modeling-subtasks-important.md) — related
 - [Instructors described model revisions as fixing computational mistakes and accounting for nonideal photodiode aspects such as finite active area and saturation](model-revisions-fix-errors-nonideal-photodiodes.md) — related
 - [LLMs expressed unjustified confidence in recommendations based on visual inputs, asserting incorrect pin-connection diagnoses with high stated certainty](llm-unjustified-confidence-visual-recommendations.md) — related

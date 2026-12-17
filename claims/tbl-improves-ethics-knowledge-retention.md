@@ -61,3 +61,4 @@ Ozgonul (2017) compared TBL and lecture-based instruction in a medical ethics cl
 - [Active learning and team-based learning interventions have not consistently improved shelf exam scores](active-learning-no-consistent-shelf-improvement.md) — related
 - [Flipped classroom students reported significantly higher understanding of humanistic goals and medical ethics than lecture students](flipped-classroom-humanistic-ethics-understanding-gains.md) — related
 - [Flipped classroom produced higher individual readiness assurance test (IRAT) scores than the lecture format in dental education](flipped-classroom-higher-irat-scores-dental-rct.md) — related
+- [Studies comparing TBL with traditional lectures consistently reported better learning outcomes and knowledge retention in Iranian medical universities, with three exceptions](tbl-iran-better-learning-outcomes-vs-lecture.md) — related

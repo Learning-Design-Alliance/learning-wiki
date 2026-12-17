@@ -48,6 +48,6 @@ Pairwise comparison of pretest, posttest, and follow-up scores in the repeated-m
 - [Oral Language](../learner-variables/oral-language.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [CBPT significantly reduces expressive language disorder severity in bilingual preschool children relative to control and pseudo-control groups](cbpt-improves-expressive-language-bilingual-children.md) — related
+- [CBPT reduces expressive language disorder severity in bilingual preschool children relative to a control group (a significant time × group interaction)](cbpt-improves-expressive-language-bilingual-children.md) — related
 - [The time × group interaction accounts for 17.5% of variance in expressive language disorder scores](cbpt-time-group-interaction-eta-squared.md) — related
 - [Experimental group's expressive language disorder scores declined from pretest through follow-up while control groups' scores intensified](cbpt-group-decline-control-increase-trajectory.md) — related

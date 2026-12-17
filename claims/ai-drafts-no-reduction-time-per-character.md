@@ -45,7 +45,7 @@ Randomized field experiment, analysis restricted to submissions that received fe
 
 
 ## Related Claims
-- [AI-assisted feedback does not reduce student-perceived usefulness of rated feedback](ai-assisted-feedback-preserves-student-usefulness.md) — related
+- [AI-assisted feedback did not detectably reduce student-perceived usefulness of rated feedback](ai-assisted-feedback-preserves-student-usefulness.md) — related
 - [AI-assisted feedback drafts increase discretionary feedback provision by TAs by 10.81 percentage points](ai-drafts-increase-discretionary-feedback-provision.md) — related
 - [AI-assisted feedback drafts increase total feedback length by 39.79 characters per submission](ai-drafts-increase-feedback-length.md) — related
 - [Draft usefulness varies by grading context: higher for submissions with mistakes and applied questions](draft-usefulness-varies-by-grading-context.md) — related

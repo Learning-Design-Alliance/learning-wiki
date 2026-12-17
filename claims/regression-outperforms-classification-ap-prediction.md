@@ -48,3 +48,4 @@ Comparison of trained classification and regression algorithms on 922 postgradua
 ## Related Claims
 - [Ensemble (Soft Voting) is the best regression model for predicting postgraduate public health students' CGPA, with the lowest MAE (0.3383), lowest RMSE (0.4316) and highest R² (0.3832)](ensemble-soft-voting-best-regression-ap.md) — related
 - [Random Forest is the best-performing classification model for predicting postgraduate public health students' CGPA category, with 71.43% accuracy and AUC 0.87](random-forest-best-classifier-ap.md) — related
+- [Option-level majority voting reached 89% X-type accuracy versus 87% for the best single model, a paired margin not distinguishable from zero, while the 96% oracle bound indicates substantial error complementarity](option-level-majority-voting-no-detectable-gain.md) — related

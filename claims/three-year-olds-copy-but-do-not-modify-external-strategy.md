@@ -50,3 +50,4 @@ Preregistered experimental study of 3–8-year-olds (N = 72) in Australia; child
 - [Young children can self-initiate external metacognitive strategies and transfer them across contexts, with flexibility increasing over the preschool and early school years](young-children-self-initiate-external-metacognitive-strategies.md) — a broader claim this one bears on
 - Strategy transfer to social studies content was incomplete without teacher reminders. — related
 - [Speededness on one task rarely transfers to other tasks, even similar ones](speededness-transfer-limited.md) — related
+- [Learners reported uneven strategy use and transfer, with limited-improvement students failing to deploy strategies under high evaluative pressure](ert-efl-uneven-strategy-transfer-qualitative.md) — related

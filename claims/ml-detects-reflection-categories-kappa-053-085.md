@@ -71,3 +71,4 @@ Evaluation of machine learning models trained on a random 80% of labeled sentenc
 - [ML analysis of clinical reasoning in written notes achieved acceptable psychometric properties, with one study reaching a kappa of 0.8 meeting the standard for high-stakes assessment](ml-scoring-clinical-reasoning-notes-kappa-08.md) — related
 - [Expert human evaluators judge most INSTRUCTKG nodes and triplets correct, with substantial inter-annotator agreement](instructkg-human-evaluation-node-triplet-accuracy.md) — related
 - [Most peer reviewing quality measures show moderate to substantial or perfect reliability across reviews, except Improvement](peer-reviewing-measures-reliable-across-reviews.md) — related
+- [Inter-rater agreement for REFLECT-based reflection assessment was very low despite preliminary harmonization training](very-low-interrater-agreement-reflect-assessment.md) — related

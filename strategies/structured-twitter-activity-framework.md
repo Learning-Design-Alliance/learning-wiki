@@ -42,7 +42,7 @@ The article implements and evaluates a framework of Twitter-mediated educational
 
 - [Students' Twitter activity concentrated in comments on peers' tweets, indicating preference for peer interaction over tutor-directed questions](../claims/peer-commenting-dominates-twitter-activity.md) [+W]
 - [In all three case studies, students who participated in the Twitter activities received higher laboratory and final grades than students who did not participate](../claims/twitter-participants-higher-lab-grades.md) [+W]
-- [Twitter activity was related to the final grade only in the first study (r=.49), with no significant relationship in the second and third studies](../claims/twitter-activity-final-grade-first-study.md) [~W]
+- [Questions to the tutor on Twitter correlated with the final grade only in the first study (r=.49), and no Twitter activity measure related significantly to grades in the second and third studies](../claims/twitter-activity-final-grade-first-study.md) [~W]
 - [Students' attitudes toward learning via ICT shifted after the activities in the first study and toward learning via social media in the second, with no shifts in the third study](../claims/attitude-shifts-social-media-ict.md) [~W]
 
 ## Related Strategies

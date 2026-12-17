@@ -53,6 +53,8 @@ The article recommends feasible, theory-aligned steps to improve social-domain c
 - [Combine examiner training, scoring standardization, multiple examiners, and feedback mechanisms to improve oral examination quality](oral-exam-improvement-strategy-set.md)
 - [Improve SBL rubric reliability through rater calibration, detailed domain-level checklists, and formative assessment with a single rater](reliability-improvement-strategies-sbl-rubrics.md)
 - [Multidimensional rater-improvement strategy combining expert training, monitoring and evaluation, quality assurance mechanisms, and item banking](ugmle-multidimensional-rater-improvement-strategy.md)
+- [Future examiner calibration research should disentangle intervention types, specify mechanisms, and extend evaluation to examiner behaviour](future-research-examiner-calibration-mechanisms.md)
+- [Calibrate judgment-based OSCE rubric items using video-anchored exemplars and double scoring at key stations](video-anchored-exemplars-double-scoring-calibration.md)
 
 ## Examples
 -

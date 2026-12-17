@@ -54,3 +54,4 @@ Descriptive observational analysis of postcourse reports from the NetworkZ natio
 - [In-situ simulation identified latent safety threats in all categories, leading to changes in unit protocols](in-situ-simulation-identifies-latent-safety-threats.md) — related
 - [In situ simulations identified latent safety threats on the unit, which were reviewed with leadership and addressed through mitigation strategies](in-situ-simulation-latent-safety-threats.md) — related
 - [Participants observed NetworkZ positively changed operating theatre workplace culture, including relationships, communication and speaking up](networkz-improved-ot-workplace-culture.md) — related
+- [In anaesthesia, translational simulation is used predominantly to identify latent safety threats, spanning environmental, equipment, protocol, and team-coordination hazards](ts-anaesthesia-lst-identification.md) — related

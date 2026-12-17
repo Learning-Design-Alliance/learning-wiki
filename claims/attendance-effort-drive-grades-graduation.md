@@ -77,3 +77,4 @@ The review reports national chronic absenteeism prevalence, citing U.S. Departme
 - [Ninth grade GPAs are the single most predictive indicator of high school graduation, college enrollment, and degree completion for all English Learner groups](gpa-most-predictive-attainment-english-learners.md) — related
 - [Combining GPA or course failure rates with attendance provides the best prediction of high school graduation for most EL groups, while GPA plus test scores best predicts college degree attainment](indicator-combinations-best-prediction-el.md) — related
 - [Selective tutorial class attendance does not appear to be a main factor driving the observed teacher rank changes](selective-attendance-not-driving-teacher-rank-changes.md) — related
+- [Class attendance is a stronger predictor of college grades than any other known factor, per the meta-analysis the article cites](attendance-strongest-predictor-college-grades.md) — related

@@ -73,3 +73,4 @@ Synthesized case-optimization finding; one student suggested a ward environment 
 - [Participants identified five categories of educational needs: training methods, content, objectives, institutional and policy support, and other specific requirements](fgi-five-educational-needs-categories.md) — related
 - [First-year residents describe VR simulation as a safe and flexible learning tool for training in emergency care](residents-perceive-vr-safe-flexible-emergency-care.md) — related
 - [Nursing students want VR-based simulation to offer difficulty-phased scenarios, immediate game-like feedback, emergency and rare cases, and communication practice](student-needs-vr-simulation-scenarios-feedback-communication.md) — related
+- [Competent and proficient nurses report a theory–practice gap and advocate contextualized interactive teaching based on real clinical cases](competent-nurses-contextualized-interactive-teaching.md) — related

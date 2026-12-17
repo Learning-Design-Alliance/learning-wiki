@@ -41,7 +41,7 @@ To address cost, infrastructure, and accessibility barriers, the authors recomme
 
 ## Claims
 
-- [Augmented reality and 3D-printing simulation models improve surgical skill metrics and are cost-effective for resident training](../claims/ar-3d-printing-simulation-urology-resident-training.md) [+W]
+- [Augmented reality training improves surgical skill metrics, and 3D-printing models offer realistic, low-cost simulation, for resident training](../claims/ar-3d-printing-simulation-urology-resident-training.md) [+W]
 - [Three comparative studies reported superior outcomes for distance simulation over traditional training, involving augmented reality telementoring, remote robotic teaching, and a virtual classroom](../claims/distance-simulation-superior-outcomes-three-studies.md) [+W]
 - [Simulation-based training should be incorporated into surgical curricula targeting novice learners](../claims/simulation-training-should-be-incorporated-into-curricula.md) [+W]
 
@@ -52,6 +52,7 @@ To address cost, infrastructure, and accessibility barriers, the authors recomme
 - [Provide remote surgical feedback and virtual didactics when in-person training is restricted](remote-surgical-feedback-virtual-didactics-strategy.md)
 - [Implement surgical coaching in otolaryngology using video-based coaching, addressing barriers of ego, cost, privacy, and logistics](video-based-coaching-otolaryngology-implementation-strategy.md)
 - [Use replayable virtual simulation with integrated feedback as independent repetition and a distance-learning alternative](replayable-virtual-simulation-repetition-strategy.md)
+- [Use high-quality simulation-based education for school-based CPR training when resources allow; use video-based education as a feasible, standardized alternative when simulation resources are limited](hqsbe-preferred-vbe-alternative-school-cpr-training.md)
 
 ## Examples
 -

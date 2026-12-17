@@ -78,6 +78,8 @@ The article states that the observed decline in knowledge and skills at 3 months
 - [Produce and maintain free, on-demand targeted MOOCs at the undergraduate level for AS&E education and recruiting](targeted-asande-moocs-strategy.md)
 - [Regular reminder tags after the intervention to sustain positive behaviour change in pain management](reminder-tags-sustain-pain-management-behaviour.md)
 - [Use quantified decay benchmarks to schedule refresher training before skill proficiency declines](refresher-training-decay-benchmarks.md)
+- [Schedule recurring, posting-targeted IPC refresher training throughout internship rather than a single entry-level session](recurring-posting-targeted-ipc-refresher-training.md)
+- [Spaced, low-dose high-frequency refresher sessions to strengthen long-term retention of BLS skills in paramedical staff](strategy-spaced-low-dose-high-frequency-bls-refresher.md)
 
 ## Examples
 -

@@ -59,6 +59,7 @@ The article's first recommendation is that "Narrated case-based mobile virtual p
 - [Integrate simulation-based education into traditional lecture-based teaching during the clinical apprenticeship phase of medical imaging courses](integrate-sbe-into-tbe-clinical-apprenticeship-phase.md)
 - [Use repeatable virtual standardized patient practice with real-time feedback as a low-cost supplement to bedside and standardized patient teaching](vsp-repeatable-practice-strategy.md)
 - [Use virtual patient simulations in large lecture-hall classes to train clinical reasoning with minimal lecturer supervision](lecture-hall-vps-clinical-reasoning-strategy.md)
+- [Design AI-enhanced virtual patients starting from the intended reasoning outcome, matching AI role to instructional function](ai-vp-design-outcome-first-strategy.md)
 
 ## Examples
 -

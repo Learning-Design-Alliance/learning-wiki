@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Mixed proficiency dyads negotiate for meaning more than matched proficiency dyads, irrespective of time and language
-description: Mixed proficiency dyads negotiate for meaning more than matched proficiency dyads, irrespective of time and language
+title: Mixed proficiency dyads negotiate for meaning more than matched proficiency dyads overall, though a pairing-by-language interaction locates the difference in L2 interaction
+description: Mixed proficiency dyads negotiate for meaning more than matched proficiency dyads overall, though a pairing-by-language interaction locates the difference in L2 interaction
 id: mixed-dyads-negotiate-more-than-matched
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-17
 sources:
   - id: elisabet-pladevall-ballester-2020
     resource: "http://dx.doi.org/10.14746/ssllt.2020.10.3.3"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# Mixed proficiency dyads negotiate for meaning more than matched proficiency dyads, irrespective of time and language
+# Mixed proficiency dyads negotiate for meaning more than matched proficiency dyads overall, though a pairing-by-language interaction locates the difference in L2 interaction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Mixed dyads produced more NoM (M = 10.42) than matched dyads (M = 7.12), a significant proficiency pairing effect. [→ Elisabet Pladevall-Ballester 2020](#elisabet-pladevall-ballester-2020)
@@ -37,7 +38,7 @@ Elisabet Pladevall-Ballester, Alexandra Vraciu. (2020). EFL child peer interacti
 
 `q3 · i?` · `associational · r2`
 
-Generalized linear mixed model results for the overall NoM category from the same two-year longitudinal task study of 20 dyads. Mixed dyads were always high-low pairs, whereas half of matched dyads were low-low and half high-high.
+Generalized linear mixed model results for the overall NoM category from the same two-year longitudinal task study of 20 dyads. Mixed dyads were always high-low pairs, whereas half of matched dyads were low-low and half high-high. The model also found a significant proficiency pairing × language interaction (F(1, 72) = 4.406, p = .039): mixed dyads produced more NoM than matched dyads "but only in the L2" (M = 13.17 vs 7.31).
 
 > "we find a significant proficiency pairing effect, irrespective of time and language ( F(1, 72) = 5.653, p = .020), with mixed dyads negotiating for meaning more (M = 10.42, SD = 6.97) than matched dyads (M = 7.12, SD = 5.96)"
 

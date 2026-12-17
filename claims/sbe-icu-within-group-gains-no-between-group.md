@@ -122,3 +122,4 @@ A scoping review of simulation-based education (SBE) for delirium recognition. I
 - [Total training satisfaction did not differ between the two formats, though 3 satisfaction items differed after the intervention](satisfaction-total-similar-item-differences-tccc-sg.md) — related
 - [Game simulation produced higher post-training TCCC knowledge test scores than a video-based online course](sg-outperformed-video-knowledge-tccc.md) — reports the opposite
 - [Within-group knowledge scores improved significantly from pre- to post-test in both the intervention and control groups, while self-efficacy did not change significantly](within-group-knowledge-gains-both-conditions.md) — related
+- [Included studies reported statistically significant increases in learners' telehealth confidence and telemedicine skills from pretest to posttest](pre-post-gains-confidence-skills-virtual-consultation-training.md) — related

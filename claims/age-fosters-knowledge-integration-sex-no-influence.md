@@ -69,3 +69,4 @@ Binomial linear models of coexistence (Table 2) showed age and educational backg
 - [Older age is associated with lower knowledge revision scores, with each additional year predicting a 0.04-unit reduction](age-negative-predictor-knowledge-revision.md) — related
 - [Significantly more scientific conceptions are expressed for the basic enumeration question than for the complex wood-synthesis question, independent of educational background](question-complexity-reduces-scientific-conceptions.md) — related
 - [Mathematics self-concept was negatively and significantly associated with student age at each time point](math-self-concept-negatively-associated-with-age.md) — related
+- [Exploratory regression models show low explanatory power, with sex, age, education years and undergraduate type not predicting knowledge or SEEQ change overall](regression-low-r2-no-predictors-hematology-rotation.md) — related

@@ -13,7 +13,7 @@ generated:
 # Sleep
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 164 claims (104 show a difference, 38 mixed, 22 no difference) · 75 studies (37 associational, 25 causal, 9 review, 4 quant-synthesis), `q2`–`q3` · 21 of 75 report an effect size · 163 claims rest on one study
+> **Evidence** · 168 claims (106 show a difference, 39 mixed, 23 no difference) · 77 studies (39 associational, 25 causal, 9 review, 4 quant-synthesis), `q2`–`q3` · 22 of 77 report an effect size · 167 claims rest on one study
 
 ## Description
 Sleep is the period in which consciousness is suspended and the body and brain rest and recuperate. During sleep the brain consolidates memories, the body heals and recovers energy, and waste products of brain activity may be cleared. Its quantity, regularity and quality matter for nearly every aspect of cognition, as well as for physical and emotional well-being. When learners do not get enough good sleep, mood and cognitive skills suffer and focus is lost more easily. Sleep is measured with self-report and parent-report questionnaires on sleep habits, timing, quality and daytime sleepiness. The LVN treats it as relevant from pre-kindergarten to adulthood, and suggests extra cognitive supports, such as redirecting attention when a learner's mind wanders, for students who are short of sleep. It overlaps with [physical well-being](physical-wellbeing.md), of which adequate sleep is a part, and with [long-term memory](long-term-memory.md) through consolidation.
@@ -102,8 +102,8 @@ Sleep is the period in which consciousness is suspended and the body and brain r
 - [Each additional hour of nightly sleep was associated with 49% higher odds of entrance exam success](../claims/sleep-duration-associated-entrance-success.md) [+W] — learners who differ on it differ in outcomes
 - [Lower BMI, higher healthy diet score, and better sleep quality are associated with high language performance in girls but not boys](../claims/bmi-diet-sleep-quality-girls-language-performance.md) [~W] — learners who differ on it differ in outcomes
 - [Excellent performers keep earlier weekday and weekend sleep schedules than Average performers](../claims/excellent-performers-earlier-sleep-schedules.md) [+M] — learners who differ on it differ in outcomes
-- [Both conventional and animated video education reduced uncertainty, anxiety, and improved sleep over time, with no baseline differences on these measures](../claims/both-education-forms-improve-patient-outcomes.md) [+M] — measured as an outcome of the instruction studied
-- [Simulated animated video education improved sleep quality more than conventional education in digestive endoscopy patients at post-education and one-month follow-up](../claims/animated-video-improves-sleep-quality-endoscopy.md) [+M] — measured as an outcome of the instruction studied
+- [Uncertainty, anxiety and sleep-problem scores fell over time in patients given conventional or animated video education, with no baseline differences, in a retrospective cohort that cannot show the education caused the decreases](../claims/both-education-forms-improve-patient-outcomes.md) [+M] — measured as an outcome of the instruction studied
+- [Digestive endoscopy patients given simulated animated video education had better sleep-quality scores than those given conventional education at post-education and one-month follow-up](../claims/animated-video-improves-sleep-quality-endoscopy.md) [+M] — measured as an outcome of the instruction studied
 - [A bedtime of 23:00 or later at age 3 is associated with lower first-grade math scores](../claims/age-3-late-bedtime-lower-math-scores.md) [+M] — learners who differ on it differ in outcomes
 - [Bedtime at 3 years of age is not associated with first-grade self-esteem](../claims/age-3-bedtime-not-associated-self-esteem.md) [-M] — learners who differ on it differ in outcomes
 - [Bedtimes of 22:00 or later at age 3 are associated with lower self-reported kindness in first grade](../claims/age-3-late-bedtime-lower-kindness-first-grade.md) [+M] — learners who differ on it differ in outcomes
@@ -201,6 +201,10 @@ Sleep is the period in which consciousness is suspended and the body and brain r
 - [Short-term total sleep deprivation (24–48 hr) significantly reduces performance in all six cognitive domains except processing-speed accuracy and reasoning accuracy](../claims/sd-impairs-all-cognitive-domains-except-two-accuracy-outcomes.md) [~M] — learners who differ on it differ in outcomes
 - [Simple attention/vigilance shows the largest effects of short-term total sleep deprivation, with moderate-to-large effect sizes for both lapses and reaction times](../claims/simple-attention-largest-sd-effect.md) [+M] — learners who differ on it differ in outcomes
 - [Sleep deprivation shows no effect on accuracy in reasoning and crystallized intelligence tests](../claims/sd-no-effect-reasoning-accuracy.md) [-M] — learners who differ on it differ in outcomes
+- [A very regular sleep schedule is associated with higher GPA than an irregular schedule, unadjusted and adjusted](../claims/sleep-regularity-gpa-adjusted.md) [+W] — learners who differ on it differ in outcomes
+- [Composite Sleep Hygiene Index score showed no statistically significant association with GPA](../claims/shi-gpa-null-association.md) [-M] — learners who differ on it differ in outcomes
+- [Sleeping fewer than five hours was associated with higher adjusted GPA than sleeping more than eight hours — an isolated contrast the authors interpret cautiously](../claims/short-sleep-gpa-isolated-contrast.md) [~W] — learners who differ on it differ in outcomes
+- [Students with good sleep quality had a significantly higher mean GPA than students with poor sleep quality (d = 0.628)](../claims/good-sleep-higher-gpa-lebanese-university-students.md) [+M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Sleep Timing Questionnaire** (Monk et al., 2003): self-report of sleep-wake patterns on weekdays and weekends.

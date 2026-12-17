@@ -38,7 +38,7 @@ The article recommends course-embedded near-peer mentorship—pairing first-year
 - transition to university academic expectations, effective study habits, and short-term retention in the major
 
 ### Affordances
-- [Biome Mentorship Conceptual Model](../products/biome-near-peer-mentorship-course.md)
+- [Biome Mentorship Conceptual Model](../designs/biome-near-peer-mentorship-course.md)
 
 ## Claims
 

@@ -54,10 +54,13 @@ Leave-one-out interrater agreement analysis comparing SP scores with a reference
 - [LLM-powered virtual patients generate authentic patient-clinician dialogues rated favorably by blinded physician raters](llm-vp-authentic-dialogues.md) — related
 - [Blinded raters scored higher in Communication and Examination skills at post-test than pre-test in standardized patient encounters, in one uncontrolled pre-post study](sp-encounter-skills-significant-improvement.md) — related
 - [Blinded video-based scoring showed acceptable inter-rater agreement for technical and non-technical performance](inter-rater-agreement-video-performance-scoring-shoulder-dystocia.md) — related
-- [Standard patients and examiners show moderate scoring consistency (ICC 0.718) on total scores in a dental OSCE communication station](sp-examiner-moderate-consistency-icc-0718-dental-osce.md) — related
+- [Standard patients and examiners show moderate scoring consistency (ICC 0.718) on total scores in a dental OSCE doctor-patient communication and clinical examination station](sp-examiner-moderate-consistency-icc-0718-dental-osce.md) — related
 - [SP assessors detect communication details that examiners neglect, such as interruptions and lack of empathy](sps-detect-communication-details-examiners-neglect.md) — related
 - [Examiner and standardized-patient evaluations in an OSCE were blinded and internally consistent, supporting the validity of the attitude assessment](blinded-osce-examiner-sp-assessment-validity.md) — related
 - [Standardized patients' global evaluation correlates moderately with expert global ratings of the same consultations (Spearman's rho = 0.40)](comon-check-moderate-sp-expert-correlation.md) — related
 - [Medical students perform more poorly in standardized patient domestic violence stations than in other patient-encounter stations in the same examination](dv-station-scores-lower-than-other-sp-stations.md) — related
 - [Simulated patient and examiner empathy ratings show substantial inter-rater reliability and internal consistency](empathy-ratings-sp-examiner-reliability.md) — related
 - [Curriculum success rates vary by outcome rater perspective, with third-party raters (88%) detecting improvement more often than trainee self-assessment (45%)](empathy-training-success-varies-by-rater-perspective.md) — related
+- [Agreement between trained near-peer examiners in the brief OSCE is moderate to good, but falls from good to moderate after organ means are subtracted](near-peer-examiner-agreement-moderate-to-good.md) — related
+- [Agreement between software-generated and expert-assigned performance scores was moderate to poor, limiting the system's concurrent validity](software-expert-score-agreement-poor.md) — related
+- [AI ratings of empathy and microcounseling skills showed task-dependent agreement with human ratings in validation studies](ai-human-rating-agreement-task-dependent-psychotherapy.md) — related

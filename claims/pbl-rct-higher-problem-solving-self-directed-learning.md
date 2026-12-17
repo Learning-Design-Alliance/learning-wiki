@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-17
 sources:
   - id: chen-tu-2024
     resource: "https://doi.org/10.1371/journal.pone.0314017"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` On a self-report questionnaire, PBL students rated their problem-solving significantly higher (8.43±1.56) than LBL students (7.02±1.72), p = 0.002. [→ Chen Tu 2024](#chen-tu-2024)
@@ -70,3 +71,7 @@ These four outcomes (problem-solving, self-directed learning, communication skil
 - [PBL is more effective than lecture-based learning for problem-solving and self-learning skills in undergraduate medical education](pbl-superior-problem-solving-self-learning.md) — related
 - [A 15-week PBL geometry course significantly improved creativity skills compared with traditional instruction](pbl-improves-creativity-geometric-construction.md) — related
 - [A 15-week PBL geometry course significantly improved problem-solving skills compared with traditional instruction](pbl-improves-problem-solving-geometric-construction.md) — related
+- [A 14-week community-pharmacy PBL intervention was associated with a significantly different pattern of change in critical thinking disposition than lecture-based instruction, with a large time-by-group interaction](pbl-critical-thinking-disposition-interaction-pharmacy.md) — related
+- [A 14-week community-pharmacy PBL intervention was associated with a significantly different pattern of change in social problem-solving scores than lecture-based instruction](pbl-social-problem-solving-interaction-pharmacy.md) — related
+- [In a parallel-group comparison, PBL students scored significantly higher than lecture-based learners on problem-solving, self-directed learning, and critical thinking](chen-2024-pbl-outperformed-lecture-pharmacy-scores.md) — related
+- [Exposure to PBL is associated with enhanced clinical reasoning, critical thinking, and problem-solving in pharmacy students](pbl-enhances-clinical-reasoning-critical-thinking-pharmacy.md) — a broader claim this one bears on

@@ -46,6 +46,6 @@ Paired sample t-test on draft scores from the experimental study of 44 L1 Malay 
 
 
 ## Related Claims
-- [Online corrective feedback produced larger reductions in sentence structure, grammar and vocabulary errors than conventional corrective feedback, which showed no grammar improvement](ocf-larger-error-reductions.md) — related
+- [In two intact writing classes, the class given online corrective feedback showed larger drops in sentence structure, grammar and vocabulary errors than the class given conventional corrective feedback, which showed no grammar change](ocf-larger-error-reductions.md) — related
 - [Most students preferred receiving corrective feedback online via email, with ease of submission and time saving the leading reasons](students-prefer-online-corrective-feedback.md) — related
 - [The control and experimental groups showed no significant difference in writing performance on the first draft](ocf-ccf-no-draft1-difference.md) — related

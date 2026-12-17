@@ -45,6 +45,6 @@ Pre-post ANOVA comparison of WISC-IV working memory scores across the three grou
 
 
 ## Related Claims
-- [AVG training effects are specific to phonemic awareness, with no significant gains in phonological working memory or rapid automatized naming](avg-training-null-pwr-ran.md) — related
+- [AVG training effects are specific to phonemic awareness, with no significant difference between training groups in gains in phonological working memory or rapid automatized naming](avg-training-null-pwr-ran.md) — related
 - [Off-training cognitive transfer shows gains in working memory and focused attention for the ACT group only, with no significant group-by-session interactions](act-off-training-transfer-mixed.md) — related
 - [Adding musical support to a phonological training program showed no significant benefit over the same program without music in young EFL readers](no-added-benefit-music-support-phonological-training.md) — related

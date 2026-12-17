@@ -53,5 +53,5 @@ Multivariate logistic regression of the five Chinese cognitive–linguistic skil
 ## Related Claims
 - [Dyslexia prevalence does not differ significantly across grades 2 to 5 in Shantou primary school children](dyslexia-prevalence-stable-across-grades-2-5.md) — related
 - [Morphological awareness and reading comprehension were not significantly associated with dyslexia after multivariate adjustment, suggesting they are potential influencing factors rather than core deficits](morphological-awareness-reading-comprehension-not-core-deficits.md) — related
-- [Semantic abilities indirectly predict word decoding efficiency in children with dyslexia via phonological awareness and rapid naming](semantics-indirect-word-decoding-dyslexia.md) — related
+- [Semantic abilities are indirectly associated with word decoding efficiency in children with dyslexia: the total indirect effect is significant, and the path through phonological awareness is, while the printed interval for the path through rapid naming includes zero](semantics-indirect-word-decoding-dyslexia.md) — related
 - [The prevalence of developmental dyslexia among primary school children in Shantou, China is 5.4%, and is significantly higher in boys (8.4%) than in girls (2.3%)](shantou-child-dyslexia-prevalence-5-4-percent.md) — related

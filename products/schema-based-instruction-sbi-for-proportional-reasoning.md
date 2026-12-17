@@ -32,5 +32,5 @@ A 21-lesson mathematics intervention curriculum developed by Jitendra and collea
 -
 
 ## Key Sources
-- Jitendra, A. K., Harwell, M. R., Karl, S. R., Im, S-H., & Slater, S. C. (2017). Investigating a Tier 1 intervention focused on proportional reasoning: A follow-up study. Journal of Learning Disabilities, 83(4), 340-358. https://doi.org/10.1177/0014402917691017
+- Jitendra, A. K., Harwell, M. R., Karl, S. R., Simonson, G. R., & Slater, S. C. (2017). Investigating a Tier 1 intervention focused on proportional reasoning: A follow-up study. Exceptional Children, 83(4), 340-358. https://doi.org/10.1177/0014402917691017
 - Jitendra, A. K., Harwell, M. R., Karl, S. R., Dupuis, D. N., Simonson, G., Slater, S. C., & Lein, A. E. (2016). Schema-based instruction: The effects of experienced and novice teacher implementers on seventh-grade students' proportional problem solving. Learning and Instruction, 44, 53-64. https://doi.org/10.1016/j.learninstruc.2016.03.001

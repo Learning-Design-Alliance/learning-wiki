@@ -53,4 +53,4 @@ The authors propose, as future work, a design that would "combine both learning 
 -
 
 ## Key Sources
-- Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a
+- Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group investigation. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a

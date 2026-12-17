@@ -55,3 +55,4 @@ Pre-post analysis of eight surveys from two skill-based simulation lab sessions 
 - [Simulation-based training shows no significant benefit over non-simulation based training for time-skill in airway management](sbt-no-time-skill-benefit-airway.md) — related
 - [Paired and individual bronchoscopy simulation training show no difference in effectiveness for medical students](dyad-versus-individual-simulation-training-null.md) — related
 - [Self-rated confidence did not change from pre-test to post-test for impossible intubation, impossible oxygenation, or awake intubation after PBL, in one single-group pre-post study](pbl-no-gain-airway-high-experience-topics.md) — related
+- [Access to longitudinal simulation is not universal in Canadian respirology training, particularly for pleural procedures](longitudinal-simulation-access-limited.md) — related

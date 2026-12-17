@@ -13,7 +13,7 @@ sources:
     resource: "https://doi.org/10.3102/00346543057001069"
     title: "Tobin, K. (1987). The Role of Wait Time in Higher Cognitive Level Learning. *Review of Educational Research, 57*(1), 69–95. [doi:10.3102/00346543057001069](https://doi.org/10.3102/00346543057001069)"
     author: Tobin, K.
-    q: 3
+    q: 2
     i: "?"
     n: N/A (narrative synthesis of multiple studies)
     kind: review
@@ -32,15 +32,15 @@ sources:
 # Reviews of classroom studies, read from their abstracts, associate longer teacher wait time with longer, higher-cognitive-level student responses, with no effect size recorded
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 2 review `r?` · `q2`–`q3`
-> **Currency** · newest study 1987 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 2 studies · 2 review `r?` · `q2`
+> **Currency** · newest study 1987 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Increasing Wait Time Improves Response Quality -->
 
 The claim concerns the pause a teacher leaves after asking a question and after a student begins to answer. Two reviews are recorded, both read as abstracts: Tobin (1987) reports that average wait times above about 3 seconds go with changed discourse and higher-cognitive-level responses and achievement, and Rowe (1986) reports "pronounced improvements" in response quality when teachers wait a few seconds more. Neither abstract prints an effect size, and the studies they synthesize are mostly classroom observations and training studies, so the page records an association rather than a tested effect of lengthening wait time. <!-- deprecated (2026-10-05, overstated its evidence): Extending the pause a teacher leaves after asking a question — and after a student begins to answer — yields longer, more complex, and more evidence-based student responses. -->
 
 ## Subclaims
 
-`q3 i?` A synthesis of the classroom-questioning literature reports that longer teacher pauses after asking a question and after a student begins answering are associated with higher-cognitive-level student responses, though the review reports no pooled effect size. [→ Tobin 1987](#tobin-1987)
+`q2 i?` A narrative review of wait-time studies reports that when average wait time exceeded about 3 seconds, teacher and student discourse changed and higher cognitive level achievement was obtained in school science, though the review reports no pooled effect size. [→ Tobin 1987](#tobin-1987)
 
 `q2 i?` A narrative review of wait-time studies reports that, when teachers extend their pauses by a few seconds, response quality and student and teacher attitudes and expectations improve; the abstract does not say how these were measured or compared and in student and teacher attitudes and expectations, though again no effect size is reported. [→ Rowe 1986](#rowe-1986)
 
@@ -50,9 +50,9 @@ The claim concerns the pause a teacher leaves after asking a question and after 
 
 Tobin, K. (1987). The Role of Wait Time in Higher Cognitive Level Learning. *Review of Educational Research, 57*(1), 69–95. [doi:10.3102/00346543057001069](https://doi.org/10.3102/00346543057001069)
 
-`q3 · systematic review of classroom-questioning studies` · `i? · no effect size reported` · `n=N/A (narrative synthesis of multiple studies)` · `review · r?`
+`q2 · narrative review of wait-time studies` · `i? · no effect size reported` · `n=N/A (narrative synthesis of multiple studies)` · `review · r?`
 
-This is a review, not a single experiment: it synthesizes studies of wait time (the pause after a teacher's question and after a student begins answering) across subject areas and grade levels. Its own summary states that wait time "appears to foster higher cognitive level learning by giving teachers and students more time to think" — read here from ERIC's abstract, not the full JSTOR text, since JSTOR access was blocked and no open-access copy could be located via Unpaywall. No quantitative effect size is given in the abstract, so impact is coded `i?` rather than assigned a magnitude.
+This is a review, not a single experiment: it reviews studies of wait time (defined as the duration of pauses separating utterances during verbal interaction) across subject areas and grade levels. When average wait time exceeded a threshold of 3 seconds, the reviewed studies observed changes in teacher and student discourse and higher cognitive level achievement in elementary, middle and high school science, and achievement increases were reported in middle school mathematics. Its own summary states that wait time "appears to facilitate higher cognitive level learning by providing teachers and students with additional time to think" — read here from ERIC's abstract, not the full JSTOR text, since JSTOR access was blocked and no open-access copy could be located via Unpaywall. No quantitative effect size is given in the abstract, so impact is coded `i?` rather than assigned a magnitude.
 
 ### Rowe 1986
 

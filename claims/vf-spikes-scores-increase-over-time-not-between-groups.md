@@ -49,3 +49,4 @@ Repeated-measures ANOVA of 54 medical residents' SPIKES-protocol checklist score
 - [Self-reported SRL questionnaire scores rose over a five-week goal-setting intervention in all conditions, with no differences between conditions](srl-skills-increase-all-conditions.md) — related
 - [In an RCT of ICU nurses summarised by a scoping review, the simulation-based education group improved within-group in knowledge, confidence and competence but did not differ from the video-only control at 6 weeks](sbe-icu-within-group-gains-no-between-group.md) — related
 - [Residents report increased comfort delivering bad news for specific clinical scenarios after simulation training](simulation-training-increases-comfort-specific-obgyn-scenarios.md) — related
+- [Simulated-patient raters showed no statistically significant difference in their SPIKES checklist total and subgroup scores](no-rater-difference-spikes-checklist-scores.md) — related

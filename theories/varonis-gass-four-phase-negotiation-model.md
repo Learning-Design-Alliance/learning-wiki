@@ -50,4 +50,4 @@ The chapter adopts the Varonis and Gass (1985) four-phase model of negotiation r
 - [EXMARaLDA-based annotation scheme for negotiation of meaning and negative feedback in CMC data](../elements/exmaralda-negotiation-annotation-scheme.md)
 
 ## Key Sources
-- Sarré, C. (2011). Computer-mediated negotiated interactions: how is meaning negotiated in discussion boards, text chat and videoconferencing? In S. Thouësny & L. Bradley (Eds.), Second language teaching and learning with technology: views of emergent researchers (pp. 189-210). Dublin: Research-publishing.net. https://dx.doi.org/10.14705/rpnet.2011.9781908416001
+- Sarré, C. (2011). Computer-mediated negotiated interactions: how is meaning negotiated in discussion boards, text chat and videoconferencing? In S. Thouësny & L. Bradley (Eds.), Second language teaching and learning with technology: views of emergent researchers (pp. 189-210). Dublin: Research-publishing.net. https://dx.doi.org/10.14705/rpnet.2011.000012

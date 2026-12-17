@@ -84,3 +84,4 @@ The review reports, citing three prior studies, that PBL appeared more effective
 - [Asking students to engage in prior learning before CBL is likely to enhance their confidence to participate](prior-learning-enhances-confidence-cbl.md) — related
 - [The PBL step-by-step process from problem to solution is credited by the authors with improving learners' systematicity and self-confidence](pbl-stepwise-process-systematicity-self-confidence.md) — a narrower finding that bears on this claim
 - [Observation records indicated that PBL increased students' intragroup and intergroup communication, self-confidence, and presentation and reporting skills](pbl-observation-communication-confidence.md) — related
+- [Final exam knowledge scores do not differ significantly between students completing PBL only and students completing PBL plus TBL in a first-year postgraduate medical renal block](tbl-pbl-comparable-exam-scores-pilot.md) — related

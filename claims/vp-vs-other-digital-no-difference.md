@@ -53,7 +53,7 @@ Narrative synthesis of the few trials comparing virtual patients with other digi
 - [Virtual patient blended learning shows a moderate but non-significant pooled skills effect versus traditional education alone (SMD=0.60, CI crossing zero)](vp-blended-skills-mixed.md) — related
 - [Video review enhances practical skill performance in both modalities and eliminates the hands-on versus virtual simulation difference](video-review-eliminates-modality-performance-gap.md) — related
 - [Video review raises learning interest under virtual simulation but not under hands-on activity](video-review-raises-interest-only-in-virtual-simulation.md) — related
-- [Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD=0.73)](vp-blended-knowledge-advantage.md) — related
+- [Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD 0.73 in Kononowicz et al. 2019, 0.62 in Vallée et al. 2020)](vp-blended-knowledge-advantage.md) — related
 - [Virtual patients more effectively improve skills than traditional education (pooled SMD=0.90)](vp-traditional-skills-advantage.md) — related
 - [Video is more effective for teaching skills than for transmitting knowledge](video-more-effective-for-skills-than-knowledge.md) — related
 - [Virtual patients are as effective as traditional education for knowledge outcomes (pooled SMD=0.11)](vp-traditional-knowledge-no-difference.md) — related
@@ -83,3 +83,5 @@ Narrative synthesis of the few trials comparing virtual patients with other digi
 - [Offline digital education may have little or no effect on patient-centered outcomes compared with blended learning or no intervention](offline-education-patient-outcomes-little-effect.md) — related
 - [Comparisons between different forms of offline digital education show mixed, inconclusive knowledge effects, with some large single-study advantages](offline-versus-offline-mixed-inconclusive.md) — related
 - [Participants who experienced both modalities rated live standardized patients (3.55) and virtual patients (3.50) equally effective, with no significant difference between the two](vp-sp-equal-rated-effectiveness-cme.md) — related
+- [Knowledge/retention outcomes favored AI-enhanced virtual patients in all studies measuring them (3/3), though based on few studies](ai-vp-knowledge-retention-favor-ai.md) — reports the opposite
+- [Structured education with hands-on practice outperformed no training and theory-only instruction](hands-on-pocus-practice-beats-theory-only.md) — related

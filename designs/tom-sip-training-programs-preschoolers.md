@@ -17,7 +17,7 @@ sources:
 # ToM and SIP training programs for preschoolers
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Two short-term training programs, one targeting Theory of Mind and one targeting social information processing, were administered to preschoolers in groups of three children. Participants took part in "a pre-test session involving direct cognitive and socio-cognitive measures (assessing the understanding of emotions, beliefs and social problem-solving)" followed by a post-test session.

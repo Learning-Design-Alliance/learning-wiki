@@ -48,3 +48,4 @@ Retrospective observational analysis of archived preclinical training samples: 1
 ## Related Claims
 - [Per-criterion adequacy was 82.3% for length, 82.4% for taper, and 77.5% for homogeneity, with homogeneity lowest and mandibular molars lowest on all three criteria](criterion-level-adequacy-length-taper-homogeneity.md) — related
 - [The technical quality of molar root canal treatment provided by undergraduate dental students is generally insufficient, with only 39.6% of treatments deemed sufficient](ug-student-molar-rct-quality-insufficient.md) — related
+- [The Class of 2024, whose preclinical training used only plastic models but whose third- and fourth-year clinical training was uninterrupted, achieved the best results (43.0% adequate)](class-2024-uninterrupted-clinical-training-highest-adequacy.md) — related

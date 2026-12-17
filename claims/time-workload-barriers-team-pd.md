@@ -54,3 +54,4 @@ Organizational-level theme in the review's synthesis, supported by multiple stud
 - [Implementing the blended course strained a small team that lacked blended-learning competencies and faced a larger-than-expected workload](blended-implementation-competency-and-workload-challenges.md) — a narrower finding that bears on this claim
 - [Time, perceived value and lack of incentives are key challenges to faculty evaluating the intrinsic roles](time-value-incentive-challenges.md) — related
 - [Preschool educators face implementation challenges including misalignment between home and preschool values, cultural diversity, administrative burdens, and a lack of professional development](ve-implementation-challenges-preschool-educators.md) — related
+- [Perceived administrative workload is not significantly associated with competency integration despite being widely reported as a barrier](administrative-workload-no-association.md) — related

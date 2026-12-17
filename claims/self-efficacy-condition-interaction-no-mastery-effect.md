@@ -49,7 +49,7 @@ Multiple regression analysis for research question 2, part one, with post-master
 
 ## Related Claims
 - [Concept mapping training did not significantly increase mastery goal orientation in 5th grade students](concept-mapping-did-not-increase-mastery-goals.md) — related
-- [Mastery goals had no effect on reading comprehension test scores](mastery-goals-no-effect-test-scores.md) — related
+- [Concept-mapping training had no significant effect on reading comprehension test scores (the article's statement that mastery goals had no effect rests on the condition coefficient)](mastery-goals-no-effect-test-scores.md) — related
 - [Self-efficacy did not significantly moderate the mediation of the value-to-mastery relation through SRL](no-efficacy-moderation-value-path.md) — related
 - [Self-efficacy moderates the mediating role of SRL between school belonging and mastery, with the strongest mediation for low-efficacy students](moderated-mediation-belonging-srl-efficacy.md) — related
 - [The interaction of academic self-efficacy and condition had no effect on reading comprehension test scores](self-efficacy-condition-interaction-no-test-effect.md) — related

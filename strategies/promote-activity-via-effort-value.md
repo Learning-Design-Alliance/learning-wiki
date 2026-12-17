@@ -17,7 +17,7 @@ sources:
 # Promote physical activity by emphasizing the inherent value of effort and highlighting previously exerted effort
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 2 studies (1 review, 1 theoretical), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (3 for, 2 mixed) · 2 studies (1 review, 1 theoretical), `q1`–`q2` · 0 of 2 report an effect size · 5 claims rest on one study
 
 ## Description
 The review recommends shifting interventions away from purely instrumental outcomes toward effort's value-generating functions: 'shifting the focus from instrumental effort outcomes to promoting the inherent value of physical effort itself', and 'Strategies that continuously emphasize previously exerted physical effort could enhance physical effort's perceived value'. These approaches target sustained engagement in physical activity and healthier lifestyles.

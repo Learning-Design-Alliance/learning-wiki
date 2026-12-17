@@ -68,6 +68,7 @@ Fear-driven avoidance suppresses the practice and help-seeking behaviors on whic
 - [Manage pre-task expectation anxiety with cognitive restructuring or relaxation alongside gradual exposure to mathematics](manage-anticipatory-math-anxiety-strategy.md)
 - [Future research should explore emotion management strategies and exposure to emotionally evocative scenarios to support clinician performance and well-being](future-research-emotion-management-strategies.md)
 - [Combine exposure therapy with response prevention to reduce maladaptive avoidance](exposure-plus-response-prevention-strategy.md)
+- [Provide nonpunitive safety error analysis training and fault-tolerant simulation scenarios for novice nurses high in avoidance of failure](nonpunitive-error-analysis-fault-tolerant-simulation.md)
 
 ## Examples
 - **Toastmasters International** ([https://www.toastmasters.org](https://www.toastmasters.org)) — a formalized fear hierarchy for public speaking: members progress from short prepared speeches in a supportive club to impromptu speaking, with structured feedback after each attempt.

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Discussion board interactions generated no negative feedback at all, suggesting synchrony is required to foster corrective feedback
-description: Discussion board interactions generated no negative feedback at all, suggesting synchrony is required to foster corrective feedback
+title: In one study, discussion board interactions produced no negative feedback, which the author attributes to their asynchrony
+description: In one study, discussion board interactions produced no negative feedback, which the author attributes to their asynchrony
 id: discussion-board-no-negative-feedback-synchrony-required
 status: review
 generated:
@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2011
 sources:
   - id: sarré-2011
-    resource: "https://dx.doi.org/10.14705/rpnet.2011.9781908416001"
-    title: "Sarré, C. (2011). Computer-mediated negotiated interactions: how is meaning negotiated in discussion boards, text chat and videoconferencing? In S. Thouësny & L. Bradley (Eds.), Second language teaching and learning with technology: views of emergent researchers (pp. 189-210). Dublin: Research-publishing.net. https://dx.doi.org/10.14705/rpnet.2011.9781908416001"
+    resource: "https://dx.doi.org/10.14705/rpnet.2011.000012"
+    title: "Sarré, C. (2011). Computer-mediated negotiated interactions: how is meaning negotiated in discussion boards, text chat and videoconferencing? In S. Thouësny & L. Bradley (Eds.), Second language teaching and learning with technology: views of emergent researchers (pp. 189-210). Dublin: Research-publishing.net. https://dx.doi.org/10.14705/rpnet.2011.000012"
     author: Sarré, C.
     q: 2
     i: "?"
@@ -20,24 +20,24 @@ sources:
     rigour: 1
 ---
 
-# Discussion board interactions generated no negative feedback at all, suggesting synchrony is required to foster corrective feedback
+# In one study, discussion board interactions produced no negative feedback, which the author attributes to their asynchrony
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Discussion board interactions produced zero occurrences of explicit correction, recasts and self-correction, and the authors suggest the asynchronous nature of the mode accounts for this total absence. [→ Sarré 2011](#sarre-2011)
+`q2 i?` Discussion board interactions produced zero occurrences of explicit correction, recasts and self-correction, and the author suggests the asynchronous nature of the mode accounts for this total absence. [→ Sarré 2011](#sarre-2011)
 
 ## Evidence
 
 ### Sarré 2011
 
-Sarré, C. (2011). Computer-mediated negotiated interactions: how is meaning negotiated in discussion boards, text chat and videoconferencing? In S. Thouësny & L. Bradley (Eds.), Second language teaching and learning with technology: views of emergent researchers (pp. 189-210). Dublin: Research-publishing.net. https://dx.doi.org/10.14705/rpnet.2011.9781908416001
+Sarré, C. (2011). Computer-mediated negotiated interactions: how is meaning negotiated in discussion boards, text chat and videoconferencing? In S. Thouësny & L. Bradley (Eds.), Second language teaching and learning with technology: views of emergent researchers (pp. 189-210). Dublin: Research-publishing.net. https://dx.doi.org/10.14705/rpnet.2011.000012
 
 `q2 · i?` · `causal · r1`
 
-Negative feedback counts per mode (Table 11) show 61 occurrences in text chat (2.7% of turns), 58 in videoconferencing (6.4%), and none in discussion board interactions; asynchronous contributions can be carefully checked for language before posting.
+Negative feedback counts per mode (Table 11) show 61 occurrences in text chat (2.7% of turns), 58 in videoconferencing (6.4%), and none in discussion board interactions; asynchronous contributions can be carefully checked for language before posting. The attribution to asynchrony is the author's suggestion from one set of course data; the study did not test whether synchrony is required, and its author cautions against generalizing the results to other settings.
 
 > "It is thus suggested that the nature itself of discussion board interaction is accountable for the total absence of negative feedback, as synchrony seems to be required to foster all types of negative feedback, namely explicit correction, recasts and self-correction."
 

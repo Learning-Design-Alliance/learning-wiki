@@ -50,6 +50,7 @@ The article recommends strengthening STI prevention and counseling in Saudi prim
 ## Related Strategies
 
 - [Provide in-service physicians compulsory hands-on training in health promotion through continuing medical education](compulsory-hands-on-health-promotion-cme.md)
+- [Targeted continuing professional development, risk-based diagnostic guidance, and accessible notification protocols to strengthen primary-care management of IPIs](targeted-cpd-risk-based-guidance-notification-protocols-ipi.md)
 
 ## Examples
 -

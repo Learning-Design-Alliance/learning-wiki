@@ -54,3 +54,4 @@ Descriptive analysis of CINS sub-dimension scores among 249 newly graduated nurs
 - [Helping role is the highest self-assessed competence domain among newly graduated nurses over the transition period](helping-role-highest-competence-domain.md) — related
 - [New nurses' emergency response competence is at a moderate level, lower than previously reported for nurses overall](moderate-emergency-response-competence-new-nurses.md) — related
 - [Technical and cognitive competencies (Clinical Biomedical Knowledge, Critical Thinking and Reasoning, Lifelong Learning) show weaker links with patients' care perceptions](technical-competencies-weaker-links-patient-perceptions.md) — related
+- [Dual-incentivized faculty report the highest competency integration and research-incentivized faculty the lowest](incentive-profile-integration-differences.md) — related

@@ -52,3 +52,4 @@ Narrative synthesis of the review's 'eye movement characteristics of experts' th
 - [Only radiologists increased fixations on the lymph-node area when enlarged nodes were actually present](experts-increase-fixations-eln-area.md) — related
 - [Experts gaze the blood-loss region significantly longer than novices during simulated PPH observation](experts-gaze-blood-loss-longer.md) — related
 - [No statistically significant differences in mean fixation duration across areas of interest, despite large differences in total fixation duration](no-mean-fixation-duration-differences-aois.md) — related
+- [Expert regional anaesthesia practitioners show more efficient gaze behaviour, with fewer and longer fixations on key areas of interest, than novices in simulated procedures](experts-fewer-longer-fixations-regional-anaesthesia.md) — reports the opposite

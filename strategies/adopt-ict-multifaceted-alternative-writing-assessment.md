@@ -48,6 +48,7 @@ The article recommends that educators adopt ICT-based alternative assessments co
 ## Related Strategies
 
 - [Plan multifaceted feedback combining corrective and cognitive feedback, expert worksheet models, and peer observation under rubrics](planned-corrective-cognitive-feedback-case-flipped.md)
+- [Implement anonymous app-based peer assessment in PBL using mark limits, averaging and structured final-week feedback](anonymous-app-peer-assessment-pbl-strategy.md)
 
 ## Examples
 -

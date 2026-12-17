@@ -85,3 +85,4 @@ The review's thematic synthesis of challenges across the included studies identi
 - [Parents converting a group programme to game format preferred first-person role play, a home setting, realistic characters and positively framed feedback](conversion-preferences-role-play-home-realistic.md) — related
 - [Students' perceptions of the simulated learning environment cluster into three positive themes (preparation for professional practice, exposure to different body types, positive challenge) and two negative themes (lack of feedback, stressful situation)](sp-perceptions-five-themes.md) — related
 - [An immersive first-person simulated MCI experience differs from abstract learning methods such as didactics and tabletop exercises](immersive-first-person-mci-simulation.md) — related
+- [The written format of the AI simulation is perceived as facilitating reflection while simultaneously reducing realism](written-format-reflection-realism-tradeoff.md) — related

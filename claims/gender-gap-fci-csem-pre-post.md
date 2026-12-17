@@ -69,3 +69,4 @@ Observational analysis across two years of data from over 3300 Pitt and over 900
 - [Male and female students in EBAE introductory physics courses outperform their counterparts in LB courses on FCI/CSEM posttests despite no pretest difference](ebae-outperforms-lb-conceptual-posttest.md) — related
 - [The FCI gender gap in algebra-based courses is more pronounced at higher ability levels based on pretest scores](fci-gender-gap-larger-high-ability.md) — a narrower finding that bears on this claim
 - [The gender gap on FCI/CSEM conceptual surveys persisted in EBAE courses and was not reduced relative to LB courses](gender-gap-persists-ebae-physics.md) — a narrower finding that bears on this claim
+- [Female students outperformed male students across all assessment metrics in both groups, showed significantly higher behavioral engagement, but did not differ significantly in overall engagement](female-advantage-blended-cbl-outcomes.md) — reports the opposite

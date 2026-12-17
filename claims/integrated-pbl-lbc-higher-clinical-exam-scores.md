@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-17
 sources:
   - id: zhan-h-q-2023
     resource: "https://doi.org/10.1097/MD.0000000000034792"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` An experimental group taught with integrated PBL plus LBC scored significantly higher than an LBC control group in Clinical Skills, Internal Medicine I and II, Introduction to Surgery, General Surgery, Specialty Surgery, and Clinical Medical Level Test (all P < .01). [→ Zhan H-Q 2023](#zhan-h-q-2023)
@@ -37,7 +38,7 @@ Zhan H-Q, Zhang X-X, Qin R, Fei J, Dong G-Y, Hao J-H. (2023). Application of int
 
 `q2 · i?` · `causal · r2`
 
-Randomized comparison of 118 undergraduates (experimental n = 60, control n = 58) at Anhui Medical University; means with 95% CIs printed for each subject, all P < .01. "the experimental group scored significantly higher than the control group in Clinical Skills" with CI 4.19–5.89. No effect sizes printed.
+Randomized comparison of 118 undergraduates (experimental n = 60, control n = 58) at Anhui Medical University; group means printed as mean ± standard error of the mean, with 95% CIs for the between-group differences, all P < .01. "the experimental group scored significantly higher than the control group in Clinical Skills" with CI 4.19–5.89. No effect sizes printed.
 
 > "the experimental group scored significantly higher than the control group in Clinical Skills (94.20 ± 0.10 vs 89.16 ± 0.41, 95% confidence interval [CI] 4.19–5.89), Internal Medicine I (83.38 ± 1.25 vs 77.49 ± 1.62, 95% CI: 1.85–9.93)"
 
@@ -60,3 +61,4 @@ Randomized comparison of 118 undergraduates (experimental n = 60, control n = 58
 - [PBL graduates achieved better average grades in the final written national board examination than conventional graduates](pbl-graduates-better-board-exam-grades.md) — related
 - [Final examination performance did not differ between conditions, placing a boundary at the pathway from prompting skill to achievement](final-exam-null-difference.md) — reports the opposite
 - [Integrating the Medical Cloud Dictionary with PBL yielded significantly higher overall module scores than traditional PBL](mcd-pbl-higher-overall-scores.md) — related
+- [Nursing interns receiving CBL combined with scenario simulation had higher post-internship clinical skills scores than those receiving conventional teaching](cbl-ss-higher-clinical-skills-nursing-interns.md) — related

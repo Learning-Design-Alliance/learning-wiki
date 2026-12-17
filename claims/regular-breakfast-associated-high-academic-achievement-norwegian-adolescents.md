@@ -9,6 +9,7 @@ generated:
   at: 2026-10-17
 evidence_strength: moderate
 newest_evidence: 2014
+source_checked: 2026-12-17
 sources:
   - id: stea-th-2014
     resource: "https://doi.org/10.1186/1471-2458-14-829"
@@ -24,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Girls who ate breakfast daily had higher adjusted odds of high academic achievement (AOR 3.30) than those who did not, and boys had higher odds (AOR 1.76). [→ Stea TH 2014](#stea-th-2014)
+`q3 i?` Girls who ate breakfast daily (7 times a week) had higher adjusted odds of high academic achievement (AOR 3.30) than girls who ate it fewer than 7 times a week, and boys had higher odds (AOR 1.76); this is a cross-sectional association and cannot show cause. [→ Stea TH 2014](#stea-th-2014)
 
 ## Evidence
 
@@ -78,3 +79,4 @@ Cross-sectional survey of 2,432 Norwegian adolescents (1258 girls, 1187 boys) ag
 - [Not consuming breakfast daily is associated with lower GPA among university students](breakfast-skipping-lower-gpa-university-students.md) — related
 - [Healthier dietary habits are associated with better academic performance in middle school students, while chips, sweets and soft drink consumption are associated with worse performance](dietary-habits-associated-academic-performance-adolescents.md) — related
 - [Breakfast consumption is significantly and positively associated with educational performance in 9–11-year-old children, adjusted for gender and individual- and school-level FSM entitlement](breakfast-consumption-associated-better-sats.md) — related
+- [A very regular sleep schedule is associated with higher GPA than an irregular schedule, unadjusted and adjusted](sleep-regularity-gpa-adjusted.md) — related

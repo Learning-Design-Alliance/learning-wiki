@@ -9,6 +9,7 @@ generated:
   at: 2026-10-19
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-17
 sources:
   - id: schillinger-2021
     resource: "https://doi.org/10.1007/s10648-021-09601-0"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Worry was not significantly related to any performance measure in multiple regressions and did not explain unique variance in the mathematics grade. [→ Schillinger 2021](#schillinger-2021)
@@ -37,7 +38,7 @@ Schillinger, F. L., Mosbacher, J. A., Brunner, C., Vogel, S. E., & Grabner, R. H
 
 `q3 · i?` · `associational · r2`
 
-In the regression analyses of 730 university students, worry estimates were non-significant across all four performance measures (e.g., t = -1.11, p = .264 for intelligence) and in the ordinal grade model (z = 0.61, p = .538). The authors conclude "the present results, in contrast, suggest that worries cannot explain the lower test performance of test-anxious students."
+In the regression analyses of a final sample of 730 university students (N = 720 for the intelligence test and N = 710 for the mathematics grade, because of missing data), worry estimates were non-significant across all four performance measures (e.g., t = -1.11, p = .264 for intelligence) and in the ordinal grade model (z = 0.61, p = .538). The authors conclude "the present results, in contrast, suggest that worries cannot explain the lower test performance of test-anxious students."
 
 > "The present results, in contrast, suggest that worries cannot explain the lower test performance of test-anxious students. Instead, interference by test-irrelevant thoughts and lack of confidence seem to be the driving forces behind the inverse relationship between test anxiety and test performance."
 

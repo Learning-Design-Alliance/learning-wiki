@@ -43,7 +43,7 @@ The authors distill their first-time implementation into concrete guidance for e
 
 ## Claims
 
-- [Undergraduate engineering students most prefer group work combined with AI over individual AI use, with preferences differing by course](../claims/gci-group-work-ai-most-preferred.md) [+W]
+- [In two undergraduate engineering courses at Qatar University, group work combined with AI was the most preferred learning method overall (50%) over individual AI use (29%), with preferences differing by course](../claims/gci-group-work-ai-most-preferred.md) [+W]
 - [Thematic analysis of student reflections identifies four themes on AI integration, including human-AI synergy and over-reliance risks](../claims/gci-reflections-four-themes.md) [+W]
 - [Students report high baseline GenAI usage frequency, with 61% using AI tools Often or Always](../claims/high-baseline-genai-usage-frequency.md) [+W]
 - [90% of students recognize that the timing of AI consultation makes at least some difference to learning effectiveness](../claims/students-recognize-ai-timing-matters.md) [+W]

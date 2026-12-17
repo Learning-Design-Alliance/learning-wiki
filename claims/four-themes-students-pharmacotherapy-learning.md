@@ -48,3 +48,4 @@ Manifest content analysis of open-ended questionnaire replies from all 274 parti
 ## Related Claims
 - [Systematic review distils 205 descriptions of medical students' unprofessional behaviours into 30 descriptors in four themes](review-205-descriptions-30-descriptors-four-themes.md) — related
 - [Participant feedback yielded four central themes: engagement, clinical reasoning development, collaborative learning, and professional relevance](cbcl-feedback-four-themes-radiology-residency.md) — related
+- [Almost all intervention-group students reported they would reuse the EME video resource, and free-text feedback clustered into four themes](eme-video-acceptability-feedback.md) — related

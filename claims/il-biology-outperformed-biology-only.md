@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: weak
 newest_evidence: 2014
+source_checked: 2026-12-17
 sources:
   - id: arendale-2014
     resource: "https://doi.org/10.5430/ijhe.v3n4p1"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` IL-plus-biology students earned a mean final course grade of 83% compared with 70% for biology-only students, and a larger share earned grades of A. [→ Arendale 2014](#arendale-2014)
@@ -46,5 +47,5 @@ Correlational 2002 and 2003 study comparing TRIO SSS students enrolled in an IL 
 
 ## Related Claims
 - [IL course attendance and grades correlated strongly with biology course attendance and final grades (r = 0.588 to 0.848), and were stronger predictors than preentry AAR scores](il-attendance-grade-correlations-biology.md) — related
-- [TRIO students enrolled in the IL course linked to introductory psychology earned statistically significantly higher final course grades than matched and TRIO control students](il-course-higher-psychology-final-grades.md) — related
+- [TRIO students enrolled in the IL course linked to introductory psychology earned higher final course grades than matched and TRIO control students, significantly so against the TRIO controls](il-course-higher-psychology-final-grades.md) — related
 - [Unconditionally, students who self-enroll in the paired lab are more likely to complete nonmajors introductory biology and earn higher grades than students who do not](lab-enrollment-unconditional-outcome-advantage.md) — related

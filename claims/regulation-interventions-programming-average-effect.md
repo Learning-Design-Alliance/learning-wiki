@@ -9,13 +9,14 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-17
 sources:
   - id: leonardo-silva-2023
     resource: "https://doi.org/10.1007/s11412-023-09388-y"
-    title: "Leonardo Silva, António Mendes, Anabela Gomes, Gabriel Fortes. (2023). Fostering regulation of learning processes among programming students using computational scaffolding. Intern. J. Comput.-Support. Collab. Learn (2023) 18:67–100. https://doi.org/10.1007/s11412-023-09388-y"
+    title: "Leonardo Silva, António Mendes, Anabela Gomes, Gabriel Fortes. (2023). Fostering regulatory processes using computational scaffolding. *International Journal of Computer-Supported Collaborative Learning, 18*(1), 67–100. https://doi.org/10.1007/s11412-023-09388-y"
     author: Leonardo Silva, António Mendes, Anabela Gomes, Gabriel Fortes
     q: 3
-    i: "?"
+    i: 2
     kind: causal
     rigour: 2
 ---
@@ -23,21 +24,21 @@ sources:
 # Regulation-of-learning interventions in programming education show an average effect of 0.59 on programming learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
+> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` A random-effects meta-analysis of seven intervention studies yielded an average effect of 0.59 (C.I. [0.28, 0.89]). [→ Leonardo Silva 2023](#leonardo-silva-2023)
+`q3 i2` A random-effects meta-analysis of seven intervention studies yielded an average effect of 0.59 (C.I. [0.28, 0.89]). [→ Leonardo Silva 2023](#leonardo-silva-2023)
 
 ## Evidence
 
 ### Leonardo Silva 2023
 
-Leonardo Silva, António Mendes, Anabela Gomes, Gabriel Fortes. (2023). Fostering regulation of learning processes among programming students using computational scaffolding. Intern. J. Comput.-Support. Collab. Learn (2023) 18:67–100. https://doi.org/10.1007/s11412-023-09388-y
+Leonardo Silva, António Mendes, Anabela Gomes, Gabriel Fortes. (2023). Fostering regulatory processes using computational scaffolding. *International Journal of Computer-Supported Collaborative Learning, 18*(1), 67–100. https://doi.org/10.1007/s11412-023-09388-y
 
-`q3 · i?` · `causal · r2`
+`q3 · i2 · medium (pooled effect size 0.59, metric not named)` · `causal · r2`
 
-Random-effects meta-analysis of studies from three systematic reviews of regulation-grounded interventions in programming education, with "a total sample size of 844 students": "an average effect of 0.59 with a confidence interval (C.I) of [0.28, 0.89]". The article prints the pooled estimate but does not label it with a standardized-effect-size symbol, so impact is coded null.
+Random-effects meta-analysis of studies from three systematic reviews of regulation-grounded interventions in programming education, with "a total sample size of 844 students": "an average effect of 0.59 with a confidence interval (C.I) of [0.28, 0.89]". The article does not name the metric, but it presents the pooled estimate as an effect size ("consistent with the effect size of SRL interventions in other domains"), so impact is coded from 0.59 (medium).
 
 > "The findings point to an average effect of 0.59 with a confidence interval (C.I) of [0.28, 0.89], which is consistent with the effect size of SRL interventions in other domains"
 

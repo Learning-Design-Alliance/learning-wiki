@@ -50,3 +50,4 @@ Small study of 468 participants in Japan comparing graduates from two tracts (PB
 - [Three studies reported a significantly increased number of PBL graduates working in primary care compared to non-PBL graduates](pbl-increased-primary-care-three-studies.md) — reports the opposite
 - [One study found significantly fewer PBL graduates working in primary care, with the authors suggesting medical school admission as a confounding factor](tolnai-fewer-pbl-primary-care.md) — reports the opposite
 - [Woodward et al. found no significant difference in specialty choice but PBL graduates held a greater number of certificates in family medicine](woodward-no-difference-more-family-medicine-certificates.md) — related
+- [ACC-MD graduates predominantly entered GME in primary care specialty categories, unlike their TRAD-MD peers](acc-md-graduates-predominantly-primary-care-specialties.md) — reports the opposite

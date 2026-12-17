@@ -54,3 +54,4 @@ Univariate ANOVA on Step 2 CK scores in the same retrospective dataset (N = 1054
 - [The authors interpret the specialty-score pattern as maintained by self-selection and admission pressure](self-selection-interpretation-of-specialty-score-pattern.md) — related
 - [Non-USIMGs had higher Step 2 CK scores and slightly higher patient volume than USIMGs](non-usimgs-higher-step2-scores.md) — related
 - [Neither Step 1 nor Step 2 CK correlates with ACGME competency-domain resident assessments](step-scores-no-association-acgme-competency-domains.md) — related
+- [ACC-MD graduates had a lower mean USMLE Step 2 CK score than TRAD-MD graduates (2 points)](acc-md-lower-mean-step2-ck-score.md) — related

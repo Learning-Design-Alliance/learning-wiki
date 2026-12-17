@@ -61,3 +61,4 @@ Multicenter prospective study in which 60 participants across three experience g
 - [A regression model using all four sensor streams (time, tip motion, visibility, grip) best predicted summed OSATS scores of unseen trials, within 4 points 89% of the time with correlation 0.85](tmvg-model-best-unseen-trial-osats-prediction.md) — related
 - [Spring force on the robot fingers follows Hooke's law, letting students change grip force by joystick pressure](hooke-law-spring-finger-force.md) — related
 - [Expert-rated quality scores of TPTE response lists to the prompt \"force\" correlate with students' course exam performance](tpte-quality-scores-correlate-with-exams.md) — related
+- [Objective kinematic measures differentiated expert from novice performance across robotic surgical tasks](kinematic-parameters-differentiate-novice-expert.md) — related

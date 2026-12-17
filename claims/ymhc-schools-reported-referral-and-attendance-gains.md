@@ -47,3 +47,4 @@ Aggregated Year 1 results from grantee progress reports (August 2024-July 2025) 
 ## Related Claims
 - [Relationship-centered near-peer support from young adults (ages 18-24) creates conditions for student engagement with mental health support across YMHC sites](near-peer-support-drives-youth-engagement-ymhc.md) — related
 - [YMHC members completed more than 130 certifications by March 2025, and 46% found certifications instrumental in securing employment](ymhc-certifications-employment-outcomes.md) — related
+- [Increases in individual mental health supports, MHC referrals, and attendance counseling are associated with improvements in school-wide average attendance rate](mhwb-support-increases-attendance-association.md) — related

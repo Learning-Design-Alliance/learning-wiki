@@ -51,3 +51,4 @@ Perceived educational utility was evaluated by physicians based on the suitabili
 - [Qwen3-32B–based framework achieved the highest role-playing competency score of 39.67](qwen3-32b-highest-role-playing-score-39-67.md) — related
 - [All methods achieved accuracy rates exceeding 94 percent on dental case dialogues](all-methods-accuracy-exceeding-94-percent.md) — related
 - [Multiagent framework showed limited discriminative power against leading questions in low-quality inquiry analysis](limited-discriminative-power-leading-questions.md) — related
+- [Junior physicians adopted 65% of DeepSeek-R1 suggestions and modified 35%](65-percent-adoption-of-deepseek-suggestions.md) — related

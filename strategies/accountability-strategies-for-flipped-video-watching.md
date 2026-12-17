@@ -40,7 +40,7 @@ Because this study could not verify which students watched the pre-class videos 
 ## Claims
 
 - [Flipped classroom grammar students scored higher on the post-test than traditional-class students, but the difference was not statistically significant](../claims/flipped-classroom-grammar-posttest-not-significant-saudi-secondary.md) [-W]
-- [Before-class online quizzes were used to ensure preparation and to launch class discussion](../claims/pre-class-quizzes-launch-discussion.md) [+W]
+- [Before-class online quizzes were used to increase the likelihood that students came prepared and to launch class discussion](../claims/pre-class-quizzes-launch-discussion.md) [+W]
 
 ## Related Strategies
 

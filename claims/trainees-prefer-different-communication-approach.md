@@ -54,3 +54,4 @@ Self-report survey item in the COSTRUIRE study. The article reports that "only 2
 - [Residents most often identified increased clinical patient reception as the most effective route to better diagnostic and treatment abilities, and preferred operating independently with the teacher observing and summarizing afterward](residents-prefer-independent-operation-with-post-hoc-teacher-summary.md) — related
 - [Participants reported lacking communication skills for emotionally difficult, conflictive and inter-professional situations](nqn-communication-difficult-situations-gap.md) — related
 - [Most students reported learning to manage difficult communication situations after the role-play course](students-report-difficult-situation-learning-gains.md) — related
+- [Nearly three quarters of tutors did not feel adequately prepared by physician supervision and wished for more of it at the start of their role](inadequate-physician-supervision-perceived-by-tutors.md) — related

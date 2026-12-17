@@ -46,4 +46,4 @@ Pearson's correlation analysis in the quasi-experimental clerkship study (n = 51
 
 ## Related Claims
 - [Neither video cases nor text-based material changed medical students' attitudes towards psychiatry](video-cases-no-change-attitudes-psychiatry.md) — related
-- [Interactive video cases in preparatory lectures significantly increased medical students' self-efficacy in patient-centredness during a psychiatry clerkship](video-cases-increase-patient-centredness-self-efficacy.md) — related
+- [Medical students given interactive video cases in preparatory lectures showed a significant within-group rise in self-efficacy in patient-centredness during a psychiatry clerkship, but did not end higher than a text-based group](video-cases-increase-patient-centredness-self-efficacy.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-10-28
 evidence_strength: weak
 newest_evidence: 2016
+source_checked: 2026-12-17
 sources:
   - id: goodman-2016
     resource: "https://doi.org/10.1007/s40593-015-0041-4"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q1`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Statements proposing, continuing, or posing alternatives to solution steps, and explicit agreement or disagreement, were taken as evidence of deliberative discussion; the authors hypothesized dialogue acts are indicators of it. [→ Goodman 2016](#goodman-2016)

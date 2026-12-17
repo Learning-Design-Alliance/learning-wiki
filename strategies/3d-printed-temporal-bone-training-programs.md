@@ -44,7 +44,7 @@ The authors recommend integrating 3D-printed temporal bone models into surgical 
 - [Residents rate SAPIENS 3D-printed models as very similar to fresh-frozen human temporal bone across all surgical steps (4/5 and 4.2/5)](../claims/sapiens-similar-to-fresh-frozen-temporal-bone.md) [+W]
 - [The transparent SAPIENS model is considered ideal for inexperienced surgeons because it visualizes hidden anatomical structures](../claims/transparent-model-ideal-for-inexperienced-surgeons.md) [+W]
 - [Novice trainees who trained on case-specific 3D-printed temporal bone models scored lower in subsequent cadaveric mastoidectomy than those who trained on generic-anatomy models](../claims/case-specific-3d-printed-training-lower-cadaver-transfer-novices.md) [~W]
-- [Augmented reality and 3D-printing simulation models improve surgical skill metrics and are cost-effective for resident training](../claims/ar-3d-printing-simulation-urology-resident-training.md) [+W]
+- [Augmented reality training improves surgical skill metrics, and 3D-printing models offer realistic, low-cost simulation, for resident training](../claims/ar-3d-printing-simulation-urology-resident-training.md) [+W]
 - [The chorda tympani replica was interrupted in every training session, with residents damaging it earlier than specialists, and it was the least appreciated structure in participant feedback](../claims/3dst-chorda-tympani-fragility-limitation.md) [~W]
 - [Trainees rated both case-specific and generic-anatomy 3D-printed models highly for realism, planning, and preparedness despite objective transfer differences](../claims/high-perceived-realism-both-model-types.md) [~W]
 

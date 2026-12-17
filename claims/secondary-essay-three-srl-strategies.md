@@ -9,6 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: gloria-fernández-nieto-2026
     resource: "https://doi.org/10.48550/arXiv.2605.14228"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Process mining of trace data from 188 student-sessions identified three SRL strategies: Read first, write next; Read and write simultaneously; and Write intensively, read selectively. [→ Gloria Fernández-Nieto 2026](#gloria-fernandez-nieto-2026)

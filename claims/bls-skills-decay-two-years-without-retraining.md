@@ -51,3 +51,4 @@ Authors' interpretation of the pre-retraining baseline in their one-group pretes
 - [Among first-year MBBS students, mean DOPS skill scores were comparable at one month but worse at six months and one year than immediately after BLS training, in a single-group pre-post study](bls-skill-retention-one-month-decay-six-months-one-year.md) — a broader claim this one bears on
 - [Knowledge and skills decline significantly at 3 months after both training modalities](knowledge-and-skills-decline-significantly-at-3-months.md) — a broader claim this one bears on
 - [BLS/AED skills decay markedly over the first three months after training regardless of teaching technique](bls-aed-skill-decay-three-months.md) — related
+- [Overall basic life support technique scores improved significantly after simulation training and were maintained at 12 months](cl-bls-overall-technique-gain-retained-12-months.md) — related

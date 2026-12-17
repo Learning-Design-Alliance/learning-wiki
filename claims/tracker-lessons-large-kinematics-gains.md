@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Tracker-based computer laboratory lessons produce large within-group learning gains on toss-up and free fall kinematics for secondary students
-description: Tracker-based computer laboratory lessons produce large within-group learning gains on toss-up and free fall kinematics for secondary students
+title: Secondary students taught with Tracker-based computer laboratory lessons showed large within-group pre-post gains on toss-up and free fall kinematics
+description: Secondary students taught with Tracker-based computer laboratory lessons showed large within-group pre-post gains on toss-up and free fall kinematics
 id: tracker-lessons-large-kinematics-gains
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-17
 sources:
   - id: loo-kang-wee-2015
     resource: "https://doi.org/10.1088/0031-9120/50/4/436"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# Tracker-based computer laboratory lessons produce large within-group learning gains on toss-up and free fall kinematics for secondary students
+# Secondary students taught with Tracker-based computer laboratory lessons showed large within-group pre-post gains on toss-up and free fall kinematics
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After two Tracker computer laboratory lessons infused into three weeks of traditional lessons, students' pre-posttest gains corresponded to Cohen's d = 0.79 (large effect) and normalized gain <g>total = 0.42 (medium gain), above the traditional non-interactive baseline of 0.23. [→ Loo Kang WEE 2015](#loo-kang-wee-2015)
@@ -37,7 +38,7 @@ Loo Kang WEE, Kim Kia TAN, Tze Kwang LEONG, & Ching TAN. (2015). Using Tracker t
 
 `q2 · i?` · `design · r2`
 
-Case study of N=123 express-pure physics students in three classes, each co-taught by a pair of teachers, using an 8-item multiple-choice pre-posttest. The article reports "Cohen's effect size d = 0.79" and "< g > total = 0.42", interpreted as large effect and medium gain above the traditional baseline.
+Case study of N=123 express-pure physics students in three classes, each co-taught by a pair of teachers, using an 8-item multiple-choice pre-posttest, with no comparison group, so the gains cannot be attributed to the Tracker lessons rather than to instruction in general. The article reports "Cohen's effect size d = 0.79" and "< g > total = 0.42", interpreted as large effect and medium gain above the traditional baseline.
 
 > "We found within experimental group gains with Cohen's effect size d = 0.79 0.23 (large effect) and normalized gains with a gradient of < g > total = 0.42 0.08 (medium gain) above the traditional baseline value"
 
@@ -49,7 +50,7 @@ Case study of N=123 express-pure physics students in three classes, each co-taug
 - [The misconception that acceleration is zero at the top of toss-up motion persisted despite gains on the highest-point velocity item](zero-acceleration-apex-misconception-persists.md) — a narrower finding that bears on this claim
 - [Application items on higher initial velocity and lower gravitational acceleration showed near-zero and negative gains (Q7 +4%, Q8 -10%)](tracker-q7-q8-application-items-not-improved.md) — a narrower finding that bears on this claim
 - [Student video analysis of vertical jumps yields a free-fall acceleration estimate close to the local value of g](video-jump-analysis-estimates-g-near-local-value.md) — related
-- [Parabola fits of video-analysis data can yield kinematics parameters, but an incorrect assumed video frame rate produced an erroneous gravitational acceleration of g = -4.634 m/s2](parabola-fit-frame-rate-error-gravitational-acceleration.md) — related
+- [Parabola fits of video-analysis data can yield kinematics parameters; in one worked example a fit gave an erroneous g = -4.634 m/s2, which the author attributes, tentatively, to a misunderstood video frame rate](parabola-fit-frame-rate-error-gravitational-acceleration.md) — related
 - [Tracker video analysis lets students infer kinematics quantities from real video, yielding values consistent with gravitational acceleration](tracker-video-analysis-infers-kinematics-values.md) — related
 - [Teachers reported improved mathematical and graphical understanding of motion and judged video modeling suitable for active and deep learning](teachers-report-improved-understanding-video-modeling.md) — related
 - [Among 273 Secondary Three students doing the Tracker performance task, only the best class registered a significant positive pre-post change in affective perceptions of physics](tracker-pt-survey-only-best-class-significant-affective-change.md) — related

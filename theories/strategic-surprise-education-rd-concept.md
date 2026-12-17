@@ -38,7 +38,7 @@ The paper defines strategic surprise as an exogenous or emergent shift that outr
 ### Claims
 
 - [Operation Warp Speed illustrates that purpose-built agile R&D structures can compress time-to-impact during systemic disruption](../claims/ows-agile-rd-compressed-vaccine-timeline.md) [+W]
-- [Relational trust and rapid-response adaptation help research-practice partnerships survive acute disruption](../claims/rpp-adaptive-practices-sustain-partnerships-during-disruption.md) [+W]
+- [Reflections from research-practice partnerships credit relational trust and rapid-response adaptation with sustaining them through acute disruption](../claims/rpp-adaptive-practices-sustain-partnerships-during-disruption.md) [+W]
 
 ## Related Theories
 

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: weak
 newest_evidence: 2023
+source_checked: 2026-12-17
 sources:
   - id: hinzmann-dominik-2023
     resource: "https://doi.org/10.1186/s12909-023-04638-x"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Interviewees perceived the appearance of the living will as a clarifying event that relieved them of the decision-making, yet uncertainties about its validity and the patient's comprehension made them doubt the AD. [→ Hinzmann Dominik 2023](#hinzmann-dominik-2023)
@@ -48,3 +49,4 @@ Focus group finding on the advanced directive theme. The same interviews also re
 - [Students' narratives frame simulations ambivalently: anxiety and performance insecurity coexist with perceived safe space for learning from mistakes](ambivalent-narratives-simulation-anxiety-safe-space.md) — related
 - [Unexpected simulated patient death evokes varying degrees of emotional distress, with the active renunciation of life-sustaining measures felt as particularly formative](simulated-death-emotional-distress-active-renunciation.md) — related
 - [The unexpected character of the confrontation with death was considered the key to the simulation's success](unexpected-death-confrontation-key-to-success.md) — related
+- [The study's findings characterise attitudinal acceptance of the possibility of simulated death, not the lived reaction to an experienced death](attitudinal-not-experiential-limitation.md) — related

@@ -37,7 +37,7 @@ Hock, M. F., Brasseur-Hock, I. F., Hock, A. J., & Duvel, B. (2017). The Effects 
 
 `q3 · i0` · `causal · r2`
 
-Large randomized controlled trial conducted as part of a Striving Readers project and evaluated independently by SRI, with intent-to-treat analysis of Year 1 only. The impact on "the Sight Word Efficiency (SWE) subtest" was significant with Glass Δ = 0.11, a very small effect.
+This article's own study is a quasi-experimental matched-group comparison; in its background it summarises an earlier large (n = 871) randomized controlled trial of Fusion Reading, conducted as part of a Striving Readers project and evaluated independently by SRI (Schiller et al., 2012), with intent-to-treat analysis of Year 1 only. The impact on "the Sight Word Efficiency (SWE) subtest" was significant with Glass Δ = 0.11, a very small effect.
 
 > "A statistically significant impact was found for the intervention on the Sight Word Efficiency (SWE) subtest of the Test of Word Reading Efficiency (TOWRE), with an effect size (Glass Δ) of 0.11."
 

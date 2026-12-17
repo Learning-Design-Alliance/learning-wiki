@@ -49,3 +49,4 @@ Randomized controlled study of 60 orthopedic interns; practical skills assessmen
 - [Most students report that the MDT-CDIO model enhances interdisciplinary collaboration and clinical reasoning skills](mdt-cdio-students-report-enhanced-collaboration-reasoning.md) — related
 - [MDT-CDIO integrated teaching yields higher student satisfaction across all five evaluated dimensions than traditional teaching](mdt-cdio-higher-satisfaction-all-dimensions.md) — related
 - [MDT-CDIO integrated teaching yields higher theoretical assessment scores than traditional teaching in orthopedic clinical education](mdt-cdio-higher-theoretical-assessment-scores.md) — related
+- [Teaching satisfaction was significantly higher in the DeepSeek-enhanced scenario-based MDT group across all seven measured dimensions](deepseek-scenario-mdt-higher-satisfaction.md) — related

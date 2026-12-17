@@ -49,6 +49,7 @@ The authors recommend a design agenda for strengthening SMS microlearning resear
 ## Related Strategies
 
 - [Evaluate microlearning effectiveness with an RCT adding objective outcomes to self-report measures](planned-rct-microlearning-evaluation-strategy.md)
+- [Future virtual CME efforts should add longitudinal follow-up, objective practice-change measures, and multilingual, adaptive access features](cme-longitudinal-followup-and-multilingual-access-strategy.md)
 
 ## Examples
 -

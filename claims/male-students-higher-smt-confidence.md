@@ -45,7 +45,7 @@ Cross-sectional study of 149 chiropractic students performing SMT on a force-sen
 
 
 ## Related Claims
-- [Time spent practising in the force-sensing table laboratory increased students' confidence but did not translate into higher competence in SMT force–time characteristics](fstt-practice-time-confidence-not-competence.md) — related
+- [Time spent practising in the force-sensing table laboratory was associated with slightly higher confidence but not with higher competence in SMT force–time characteristics](fstt-practice-time-confidence-not-competence.md) — related
 - [Taller students were more likely to achieve the 800 N peak thrust force, with height remaining significant in multivariable models](height-associated-800n-peak-force-competence.md) — related
 - [Upper-year chiropractic students are generally more confident than first-year students in performing SMT force–time characteristics](upper-year-students-higher-smt-confidence.md) — related
 - [Male and later-year students show higher competence in fast time-to-peak force, and males in achieving the 800 N peak thrust force, with no other strong competence associations](sex-year-competence-time-to-peak-800n.md) — related

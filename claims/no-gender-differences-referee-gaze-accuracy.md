@@ -69,3 +69,4 @@ Conclusions summarizing the overall gender contrast in decision accuracy (Table 
 - [Higher- and lower-level referees show no significant differences in fixation and saccade measures](no-expertise-differences-referee-gaze-behavior.md) — related
 - [Higher-level handball referees make more accurate rule-based decisions than lower-level referees overall (Cohen's d = 0.678)](referee-expertise-decision-accuracy-advantage.md) — related
 - [The expertise gap in decision accuracy is largest in punishment scenarios (Cohen's d = 1.407)](punishment-scenario-expertise-accuracy-gap.md) — related
+- [Male students scored significantly higher than female peers on social responsibility/leadership and on decision-making, with no gender difference in total 21st-century skills](male-genz-nursing-students-higher-srls-and-decision-making.md) — related

@@ -73,3 +73,4 @@ Secondary association analyses on the same 78-video cohort: greater retraction p
 - [Pass/fail levels based on both automated performance metrics and surgical gestures fully distinguish novice from experienced robotic surgeons in simulated RARP, with 100% sensitivity and specificity](apm-and-gestures-fully-distinguish-novices-experienced-simulated-rarp.md) — related
 - [VR simulation performance for robot-assisted radical prostatectomy correlates with live surgical performance and postoperative outcomes](vr-rarp-performance-correlates-live-surgery.md) — related
 - [Fluctuation index β correlated moderately negatively with operating time (Spearman rho = -0.616), and unlike total time, β can be calculated in real time during surgery](beta-correlates-with-operating-time-realtime.md) — related
+- [Gesture-based scores correlate positively with VATSAT expert ratings and inversely with simulator metrics](sga-scores-correlate-vatsat-simulator.md) — related

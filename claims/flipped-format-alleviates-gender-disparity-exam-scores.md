@@ -60,3 +60,4 @@ Gross D, Pietri ES, Anderson G, Moyano-Camihort K, Graham MJ. (2015). Increased 
 - [Flipped-teaching students outperformed controls in retained learning effectiveness on national model exams taken after the course ended](flipped-electronics-retained-effectiveness.md) — related
 - [Vocabulary gains differed across course-gender groups, with flipped-course males improving most while within-group gender differences were not significant](cl-voc-gender-course-interaction.md) — related
 - [The flipped classroom improvement in respiratory pathophysiology was significant in male students but not in female students, and males outperformed females in 2018](fc-gender-difference-improvement.md) — reports the opposite
+- [Female students outperformed male students across all assessment metrics in both groups, showed significantly higher behavioral engagement, but did not differ significantly in overall engagement](female-advantage-blended-cbl-outcomes.md) — reports the opposite

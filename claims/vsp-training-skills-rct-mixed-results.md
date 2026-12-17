@@ -43,7 +43,7 @@ sources:
 > **Currency** · newest study 2024 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In an RCT of 102 health care professionals, the VSP intervention group demonstrated significantly improved posttest skills in alcohol screening and brief intervention compared to a no-training control, with moderate and small effect sizes. [→ Sten CW 2024](#sten-cw-2024)
+`q3 i?` In an RCT of 102 health professionals and health professional students, the VSP intervention group demonstrated significantly improved posttest skills in alcohol screening and brief intervention compared to a no-training control, with moderate and small effect sizes. [→ Sten CW 2024](#sten-cw-2024)
 `q3 i?` In a posttest-only RCT of 30 family physicians, both VR training groups showed significantly better diagnostic accuracy for major depressive disorder than the text-based program, with large effect sizes; for PTSD the fixed avatar intervention showed a large and the choice avatar a moderate to large effect size. [→ Sten CW 2024 (2)](#sten-cw-2024-2)
 `q3 i?` In an RCT of 67 medical students comparing a VSP intervention to a video module for suicide risk assessment, minimal to small effect sizes favored the VSP intervention but did not achieve statistical significance for any outcomes. [→ Sten CW 2024 (3)](#sten-cw-2024-3)
 
@@ -55,7 +55,7 @@ Steen CW, Söderström K, Stensrud B, Nylund IB, Siqveland J. (2024). The effect
 
 `q3 · i?` · `review · r3`
 
-RCT of 102 health care professionals randomized to a VSP intervention or no training; three standardized patients rated participants with a checklist. The review reports "significantly improved posttest skills" with moderate and small effect sizes; no numeric effect sizes are printed.
+RCT (Fleming et al., 2009) of 102 health professionals and health professional students (the review's table; its text says "health care professionals") randomized to a VSP intervention or no training; three standardized patients rated participants with a checklist. The review reports "significantly improved posttest skills" with moderate and small effect sizes; no numeric effect sizes are printed.
 
 > "The VSP intervention group demonstrated significantly improved posttest skills in alcohol screening and brief intervention compared to the control group, with moderate and small effect sizes, respectively."
 

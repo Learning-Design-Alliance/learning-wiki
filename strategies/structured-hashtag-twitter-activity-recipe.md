@@ -43,7 +43,7 @@ This strategy organises Twitter use in a course around one question per laborato
 - [Students' Twitter commenting activity correlates positively with final exam grades in a structured four-week course intervention](../claims/twitter-activity-correlates-final-exam-grade.md) [+W]
 - [Twitter commenting activity and perceived question understandability correlate positively with laboratory grades](../claims/twitter-activity-correlates-laboratory-grade.md) [+W]
 - [Students' Twitter activity concentrated in comments on peers' tweets, indicating preference for peer interaction over tutor-directed questions](../claims/peer-commenting-dominates-twitter-activity.md) [+W]
-- [Twitter activity was related to the final grade only in the first study (r=.49), with no significant relationship in the second and third studies](../claims/twitter-activity-final-grade-first-study.md) [~W]
+- [Questions to the tutor on Twitter correlated with the final grade only in the first study (r=.49), and no Twitter activity measure related significantly to grades in the second and third studies](../claims/twitter-activity-final-grade-first-study.md) [~W]
 - [Higher-performing students engaged more with Twitter and were more favourable to extending it to other subjects](../claims/higher-performers-more-twitter-engagement.md) [~W]
 - [Change in internet self-efficacy correlates negatively with laboratory performance in the Twitter-supported course](../claims/self-efficacy-change-negative-lab-correlation.md) [~W]
 

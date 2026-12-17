@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "47.08% of the 242 correct MCQs met all evaluated criteria and only four items exhibited three or more flaws"
-description: "47.08% of the 242 correct MCQs met all evaluated criteria and only four items exhibited three or more flaws"
+title: "121 of the 242 correct MCQs (47.08% of all 257 generated) met all evaluated criteria and only four items exhibited three or more flaws"
+description: "121 of the 242 correct MCQs (47.08% of all 257 generated) met all evaluated criteria and only four items exhibited three or more flaws"
 id: mcq-flaw-cooccurrence-121-pass-all
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-10-29
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: giacomo-cassano-2026
     resource: "https://doi.org/10.1007/s11423-026-10646-7"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# 47.08% of the 242 correct MCQs met all evaluated criteria and only four items exhibited three or more flaws
+# 121 of the 242 correct MCQs (47.08% of all 257 generated) met all evaluated criteria and only four items exhibited three or more flaws
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Aggregating unmet binary criteria per item, 121 questions (47.08%) met all criteria, 208 (80.93%) failed at most one, and 238 (92.60%) failed fewer than three. [→ Giacomo Cassano 2026](#giacomo-cassano-2026)
@@ -37,7 +38,7 @@ Giacomo Cassano, Daniel Ebbert, Negin Mirriahi, Nicoletta Di Blas. (2026). Instr
 
 `q2 · i?` · `design · r2`
 
-Flaw co-occurrence analysis over the 242 MCQs deemed correct, counting violations across IWF criteria plus contextual specificity and answerability; relevance and difficulty were excluded as three-point scales. The study reports "121 questions (47.08%) met all criteria". Descriptive counts only.
+Flaw co-occurrence analysis over the 242 MCQs deemed correct, counting violations across IWF criteria plus contextual specificity and answerability; relevance and difficulty were excluded as three-point scales. The study reports "121 questions (47.08%) met all criteria". The counts are of the 242 correct items, but the percentages use all 257 generated MCQs as denominator (121/257 = 47.08%); among the 242 correct items the shares are about 50%, 86% and 98%. Descriptive counts only.
 
 > "Overall, 121 questions (47.08%) met all criteria, 208 (80.93%) failed at most one criterion, and 238 (92.60%) failed fewer than three criteria, with only four MCQs exhibiting three or more flaws."
 

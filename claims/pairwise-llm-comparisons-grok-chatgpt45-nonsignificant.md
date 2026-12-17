@@ -53,3 +53,4 @@ Pairwise chi-square analyses across all model pairs for the 208-question dataset
 - [No statistically significant difference was found in any chatbot's performance between Day-0 and Month-1](no-significant-chatbot-performance-change-one-month.md) — related
 - [Pairwise inter-model agreement showed no statistically significant differences among the five AI models (all p > 0.05)](no-significant-inter-model-agreement-differences.md) — related
 - [Pearson chi-square tests indicated a statistically significant association between the answers of all four chatbots (P<.001 to P=.04)](chi-square-significant-association-between-chatbot-answers.md) — related
+- [LLM accuracy did not differ significantly among the seven models within any individual pediatric dentistry subdomain](no-within-subdomain-model-accuracy-differences.md) — related

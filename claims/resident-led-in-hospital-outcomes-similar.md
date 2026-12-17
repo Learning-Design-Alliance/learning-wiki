@@ -57,3 +57,4 @@ Results-table comparison of the matched cohort (803 pairs). Matched hospital mor
 - [Postoperative hospital stay was shorter in trainee cases than consultant cases, reflecting case mix rather than trainee performance](shorter-stay-trainee-cases.md) — related
 - [Postoperative hemorrhage rates are similar for trainees and consultants after sutureless thyroid surgery](trainee-consultant-postoperative-hemorrhage-similar.md) — related
 - [Postoperative complication rates were low and did not differ significantly between resident- and attending-performed procedures, though resident-performed CL showed a numerically higher rate](complication-rates-resident-attending-comparable.md) — related
+- [After propensity matching, trainee primary operator CABG cases had longer bypass and cross-clamp times but were not associated with higher in-hospital mortality, dialysis, or return to theatre](trainee-cabg-matched-outcomes-longer-times-no-worse-mortality.md) — related

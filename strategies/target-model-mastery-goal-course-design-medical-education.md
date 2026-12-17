@@ -48,7 +48,8 @@ The article recommends designing medical learning environments with the TARGET m
 - [Performance-approach goal orientation predicts low frustration tolerance among medical students, while performance-avoidance adds little](../claims/performance-approach-goals-predict-low-frustration-tolerance.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Provide nonpunitive safety error analysis training and fault-tolerant simulation scenarios for novice nurses high in avoidance of failure](nonpunitive-error-analysis-fault-tolerant-simulation.md)
 
 ## Examples
 -

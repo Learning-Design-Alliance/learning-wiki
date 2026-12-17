@@ -64,4 +64,4 @@ Same descriptive baseline analysis; the maximum-performance factor scales "exhib
 
 
 ## Related Claims
-- [A 12-session imagery and self-efficacy intervention significantly improved alpine skiers' imagery abilities and physical self-efficacy (p ≤ 0.05)](imagery-self-efficacy-intervention-improved-pst-indicators.md) — related
+- [In seven alpine skiers with no control group, imagery abilities and physical self-efficacy rose significantly from before to after a 12-session imagery and self-efficacy intervention (p ≤ 0.05)](imagery-self-efficacy-intervention-improved-pst-indicators.md) — related

@@ -45,7 +45,7 @@ Multiple case study of three faculty (Olivia, Madison, Akemi) participating in a
 
 
 ## Related Claims
-- [Get-started information from PEER gave participants a roadmap from research interest to viable DBER research question and project](get-started-information-roadmap-dber.md) — related
+- [Get-started information from PEER gave participants in a three-person case study a roadmap: for one, from research interest to a viable DBER research question and project; for another, for moving an existing project forward](get-started-information-roadmap-dber.md) — related
 - [Project mapping at PEER refined participants' short-term plans for their first DBER projects](project-mapping-refines-short-term-plans.md) — related
 - [Self-determination theory needs of competence, relatedness, and autonomy drive participants' motivation to engage in DBER](sdt-needs-drive-dber-motivation.md) — related
 - [Joiners conceptualize DBER as a new primary research field they want to fully engage in and grow in as professionals](joiners-dber-new-primary-research-field.md) — related

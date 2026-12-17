@@ -1,7 +1,7 @@
 ---
 type: claim
-title: After a six-month TGfU-based PE program, pupils obtain significantly higher post-test scores than pupils in traditional sports PE on all components of physical fitness, with low effect sizes for cardiorespiratory fitness and low-limb power and medium-to-large effect sizes for the other components
-description: After a six-month TGfU-based PE program, pupils obtain significantly higher post-test scores than pupils in traditional sports PE on all components of physical fitness, with low effect sizes for cardiorespiratory fitn...
+title: After a six-month TGfU-based PE program, pupils obtain significantly higher post-test scores than pupils in traditional sports PE on all components of physical fitness, with small effect sizes for cardiorespiratory fitness, low-limb power and handgrip strength and medium-to-large effect sizes for flexibility, abdominal endurance and speed
+description: After a six-month TGfU-based PE program, pupils obtain significantly higher post-test scores than pupils in traditional sports PE on all components of physical fitness, with small effect sizes for cardiorespiratory fitness, low-limb power and handgrip strength and medium-to-large effect sizes for flexibility, abdominal endurance and speed
 id: tgfu-ancova-fitness-superiority
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-17
 sources:
   - id: cocca-2020
     resource: "https://doi.org/10.3390/ijerph17155532"
@@ -20,15 +21,15 @@ sources:
     rigour: 2
 ---
 
-# After a six-month TGfU-based PE program, pupils obtain significantly higher post-test scores than pupils in traditional sports PE on all components of physical fitness, with low effect sizes for cardiorespiratory fitness and low-limb power and medium-to-large effect sizes for the other components
+# After a six-month TGfU-based PE program, pupils obtain significantly higher post-test scores than pupils in traditional sports PE on all components of physical fitness, with small effect sizes for cardiorespiratory fitness, low-limb power and handgrip strength and medium-to-large effect sizes for flexibility, abdominal endurance and speed
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i1` small
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` EG pupils scored significantly higher than CG pupils on all six fitness components at post-test (ANCOVA adjusting for pre-test scores). [→ Cocca 2020](#cocca-2020)
-`q2 i1` The inter-group differences carried low effect sizes for cardiorespiratory fitness (η = 0.021) and low-limb power (η = 0.025) and medium-to-large effect sizes for the remaining components. [→ Cocca 2020](#cocca-2020)
+`q2 i1` The inter-group differences carried low effect sizes for cardiorespiratory fitness (η = 0.021) and low-limb power (η = 0.025), and the authors describe the remaining components as medium to large, although by the study's own thresholds (0.01 small, 0.06 medium, 0.14 large) handgrip strength (η = 0.050) is small; flexibility (0.139), abdominal endurance (0.333) and speed (0.170) are medium to large. [→ Cocca 2020](#cocca-2020)
 
 ## Evidence
 
@@ -38,7 +39,7 @@ Cocca, A.; Carbajal Baca, J.E.; Hernández Cruz, G.; Cocca, M. (2020). Does A Mu
 
 `q2 · i1` · `causal · r2`
 
-Quasi-experimental pre-post study of eight primary schools in Sonora, Mexico (188 pupils, age 10.22 ± 0.76), comparing a TGfU-based program with traditional PE; inter-group post-test differences were assessed by ANCOVAs with pre-test scores as covariates, showing "significant differences in all components of physical fitness".
+Quasi-experimental pre-post study of eight primary schools in Sonora, Mexico (188 pupils, age 10.22 ± 0.76), comparing a TGfU-based program with traditional PE; inter-group post-test differences were assessed by ANCOVAs with pre-test scores as covariates, showing "significant differences in all components of physical fitness". The partial η² values in the post-test table are flexibility 0.139, abdominals 0.333, handgrip 0.050, cardiorespiratory fitness 0.021, low-limb power 0.025 and speed 0.170, so handgrip is small by the study's stated thresholds (small 0.01, medium 0.06, large 0.14), not medium to large as the quoted summary says.
 
 > "the ANCOVAs showed significant differences in all components of physical fitness; EG participants obtaining higher scores than those in the CG. While these differences were supported by low effect sizes in cardiorespiratory fitness and low-limb power (η = 0.021 and 0.025, respectively), the effect size for the remaining components was from medium to large."
 

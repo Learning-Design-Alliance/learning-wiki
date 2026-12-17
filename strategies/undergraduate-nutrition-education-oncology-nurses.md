@@ -62,6 +62,7 @@ The article recommends building nutritional competency through a layered educati
 - [Interprofessional learning formats connecting dental students with nursing and geriatric care programmes](interprofessional-learning-formats-dop-oral-care.md)
 - [Build spiritual care competency through team learning and multidisciplinary collaboration with religious/spiritual care professionals](multidisciplinary-team-approach-spiritual-care.md)
 - [Include mental health content and clinical learning experiences in undergraduate children's nursing curricula, and use co-designed e-learning for continuing professional development](mental-health-content-nursing-curricula-elearning-cpd.md)
+- [Integrate standardized non-nutritive sucking content into undergraduate nursing curricula, continuing professional development, and standardized clinical guidelines](integrate-nns-content-nursing-education-strategy.md)
 
 ## Examples
 -

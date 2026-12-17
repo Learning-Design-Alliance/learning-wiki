@@ -50,3 +50,4 @@ Chi-square analysis of eight LLMs' correct/incorrect responses to 100 Turkish DU
 - [LLM performance differs significantly on case-based oral pathology questions (p = 0.034), where ChatGPT o1 and Claude excelled](llm-case-based-question-performance.md) — related
 - [Newer Anthropic and DeepSeek models approach GPT‐4o–o1 accuracy on biomedical MCQs, while Google Gemini and Microsoft Copilot trail the leading companies](llm-company-comparison-biomedical-mcq-accuracy.md) — related
 - [By topic, LLM accuracy differed significantly only for Mucosal and Tongue Diseases questions (p < 0.001), where ChatGPT o1 answered all correctly and Copilot performed worst](llm-topic-level-mucosal-tongue-differences.md) — related
+- [Overall accuracy on DUS Clinical Sciences questions differs significantly across eight deployed LLM-based systems, with ChatGPT-5 Thinking highest (94.26%) and DeepSeek-v3.1 lowest (80.92%)](dus-llm-accuracy-varies-by-model.md) — related

@@ -45,7 +45,8 @@ A concrete SDL recipe the article describes: the facilitator briefly introduces 
 - [First-year medical students score higher on immediate post-session MCQs after a self-directed learning session than after a didactic lecture on the same clinical anatomy topics](../claims/sdl-posttest-scores-exceed-didactic-lecture-clinical-anatomy.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Sequence active learning from guided SCL in early years toward more autonomous SDL in clinical years](scl-to-sdl-progression-across-curriculum.md)
 
 ## Examples
 -

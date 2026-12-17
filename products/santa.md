@@ -31,5 +31,5 @@ Santa is a multi-platform mobile AI tutoring service for TOEIC preparation, deve
 -
 
 ## Key Sources
-- Byungsoo Kim, Hongseok Suh, Jaewe Heo, and Youngduck Choi. (2018). AI-Driven Interface Design for Intelligent Tutoring System Improves Student Engagement. In Woodstock '18: ACM Symposium on Neural Gaze Detection, June 03–05, 2018, Woodstock, NY. https://doi.org/10.1145/1122445.1122456
+- Byungsoo Kim, Hongseok Suh, Jaewe Heo, and Youngduck Choi. (2020). AI-Driven Interface Design for Intelligent Tutoring System Improves Student Engagement. arXiv:2009.08976. [doi:10.48550/arXiv.2009.08976](https://doi.org/10.48550/arXiv.2009.08976)
 - Barry W. Fitzgerald, Patrick Emonts, and Jordi Tura. (2024). A Christmas Story about Quantum Teleportation. https://arxiv.org/abs/2312.01891

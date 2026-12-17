@@ -51,3 +51,4 @@ Cross-lagged panel analyses (both models) in the four-wave sample of 672 adolesc
 - [Positive risk-taking behaviors show a transient negative effect on subsequent academic engagement (T2→T3) with no other significant cross-lagged paths](positive-risk-taking-transient-negative-effect-academic-engagement.md) — related
 - [Parental involvement and early adolescents' academic performance are reciprocally associated over one year in China](reciprocal-parental-involvement-academic-performance-china.md) — related
 - [Behavioural engagement positively predicts subsequent mathematics achievement controlling for prior achievement and engagement](behavioural-engagement-predicts-achievement.md) — related
+- [Adolescents' own deviant behaviours negatively predict their academic performance](adolescent-deviant-behaviours-lower-academic-performance.md) — related

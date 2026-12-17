@@ -54,3 +54,4 @@ In the same randomized two-group study, the practical assessment covered history
 - [Residents taught with CBL plus 3D reconstruction report higher satisfaction than residents taught with traditional lectures across all five survey domains](cbl-3d-reconstruction-higher-satisfaction-liver-ultrasound.md) — related
 - [Residents taught with integrated 3D visualization and PBL report higher teaching satisfaction across most survey items](3d-visualization-pbl-higher-satisfaction-pcc.md) — related
 - [The two groups did not differ significantly on pre-course theory, practical or total scores before the DDH teaching intervention](no-pre-course-score-difference-ddh-groups.md) — related
+- [Urology residents trained with 3D holography plus CBL scored significantly higher than CBL-only peers on post-training theoretical, practical, and total assessments](holography-cbl-higher-post-training-scores.md) — related

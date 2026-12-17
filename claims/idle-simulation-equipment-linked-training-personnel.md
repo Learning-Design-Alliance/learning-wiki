@@ -52,3 +52,4 @@ Chi-square analyses from the census survey relating reported faculty education a
 - [Key barriers to SBE implementation are lack of knowledge or training, lack of awareness of resources, limited time and resources, and limited institutional support](sbe-barriers-knowledge-time-institutional-support.md) — related
 - [Reported barriers to simulation-based education implementation are lack of time, lack of teacher training, and cost of equipment and/or space](sbe-implementation-barriers-time-training-cost.md) — related
 - [Programs that only have access to a simulation resource use it less frequently than programs that have it](simulation-access-versus-ownership-use-gap.md) — related
+- [Organizational constraints (resource availability, workload, time) are key barriers to implementing NIV training programs](organizational-barriers-niv-training-implementation.md) — related

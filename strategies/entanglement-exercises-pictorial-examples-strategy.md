@@ -38,7 +38,7 @@ Each instructional section of the article ends with short exercises in which stu
 
 ## Claims
 
-- [Students in both pilots singled out interactive real-time waveform plotting and parameter exploration as the components most responsible for building understanding and computational comfort](../claims/gw-explorer-visualization-driven-learning.md) [+W]
+- [Students in both pilots singled out interactive real-time plotting as the component most responsible for building understanding and computational comfort, with undergraduates also naming parameter exploration](../claims/gw-explorer-visualization-driven-learning.md) [+W]
 - [Computer simulations visualize dynamic model components and student exercises applying the models support learning to handle models](../claims/computer-simulation-supports-model-construction.md) [+W]
 
 ## Related Strategies

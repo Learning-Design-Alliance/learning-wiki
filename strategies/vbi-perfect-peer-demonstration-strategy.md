@@ -53,6 +53,7 @@ The article recommends incorporating a short instructional video into resuscitat
 - [Incorporate formal video-based education curricula and structured video-based education programs into surgical training](structured-video-based-surgical-education-programs.md)
 - [Integrate Peyton's structured four-step approach into CPR training programs, particularly for critical procedural skills, and consider combining it with Kolb's experiential cycle](integrate-peyton-structured-approach-in-cpr-training.md)
 - [Invest in high-quality prescripted vodcasts and consider combining vodcasts with live teaching (e.g., flipped classroom)](high-quality-vodcasts-flipped-combination.md)
+- [Incorporate flipped classroom pedagogy into clinical skills teaching for medical students using short interactive instructional videos](flipped-classroom-clinical-skills-teaching-strategy.md)
 
 ## Examples
 -

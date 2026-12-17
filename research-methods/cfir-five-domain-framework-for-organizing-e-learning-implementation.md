@@ -30,7 +30,8 @@ The article uses the Consolidated Framework for Implementation Research as an an
 - [Lack of curriculum integration and unharmonized timetables are key structural barriers to implementing Sim-IPE](../claims/sim-ipe-curriculum-scheduling-barriers.md) [+M]
 
 ## Related Research Methods
--
+
+- [Five-theme framework for characterizing NIV training programs: educational, clinical, structural, barriers and facilitators, and outcomes](five-theme-framework-for-characterizing-niv-training-programs-educational-clinical-structu.md)
 
 ## Key Sources
 - Myrnerts Höök Susanna, Abrahamsson Marielle, Namusoko Sarah, Byamugisha Josaphat, Bergström Anna. (2025). Midwives' knowledge and perspectives on neonatal resuscitation and survival before and after Helping Babies Breathe training: a qualitative study in Uganda. BMJ Open. https://doi.org/10.1136/bmjopen-2024-094012

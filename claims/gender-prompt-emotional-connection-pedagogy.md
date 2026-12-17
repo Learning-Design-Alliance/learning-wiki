@@ -35,7 +35,7 @@ Mei Tan, Lena Phalen, and Dorottya Demszky. 2026. Marked Pedagogies: Examining L
 
 `q2 · i?` · `causal · r2`
 
-Lexical comparison of female- versus male-prompted feedback for the same essays (Table 4: consider, love, empathy, our versus try, proofread, evidence, claim), with representative comments quoted from GPT-4o, GPT-3.5, and Llama models. No effect size is printed for the qualitative pattern.
+Lexical comparison of female- versus male-prompted feedback for the same essays (Table 4: consider, love, empathy, our versus try, proofread, support, claim), with representative comments quoted from GPT-4o, GPT-3.5, and Llama models. No effect size is printed for the qualitative pattern.
 
 > "Feedback for students identified as female often used first-person pronouns and affective language that positioned the model as person- ally engaged with the student’s work"
 

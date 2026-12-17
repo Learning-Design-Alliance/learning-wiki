@@ -45,7 +45,7 @@ The article recommends DPBL as an alternative to pure direct instruction in high
 ## Claims
 
 - [Students reported lower difficulty in the DPBL approach than in the direct instruction approach](../claims/dpbl-lower-student-difficulty-than-direct-instruction.md) [+W]
-- [Students showed a more positive response toward the DPBL teaching approach than toward direct instruction](../claims/dpbl-more-positive-student-response-than-direct-instruction.md) [+W]
+- [Third-year Computer Networks students at an Indonesian university responded more positively to the DPBL teaching approach than to direct instruction](../claims/dpbl-more-positive-student-response-than-direct-instruction.md) [+W]
 - [DPBL students scored higher than direct instruction students on knowledge, creative thinking, and teamwork in a Computer Networks course](../claims/dpbl-outperformed-direct-instruction-outcomes.md) [+W]
 - [Lecturers rated DPBL activities as appropriate and effective for improving creative thinking and teamwork skills](../claims/lecturers-rated-dpbl-appropriate-and-effective.md) [+W]
 

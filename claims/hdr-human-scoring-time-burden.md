@@ -75,3 +75,4 @@ Time analysis (Table 8): five graders spent 138 minutes scoring 117 responses pl
 - [Form-recognition marking enabled return of workshop-test feedback within 30 minutes of the end of an assessment session for a class of 240 students](rapid-marking-feedback-within-30-minutes-class-of-240.md) — related
 - [Grading one efficient-design unit test takes about 6 minutes or less, about 3 hours for a class of about 30 students](six-minutes-grading-per-student-test.md) — related
 - [Once trained, the ML models annotate student responses far faster than manual application of the measurement scheme (under 1 minute versus about 5 hours per ~100 responses for one problem)](ml-annotation-faster-than-manual-coding.md) — related
+- [An LLM prompted with the DASH framework produced a complete structured evaluation across all 6 DASH elements for 100% of 30 real postsimulation debriefings](llm-dash-debriefing-analysis-feasibility.md) — related

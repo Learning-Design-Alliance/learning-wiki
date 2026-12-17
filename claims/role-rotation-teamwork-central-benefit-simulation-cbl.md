@@ -1,7 +1,7 @@
 ---
 type: claim
-title: All interviewed interns reported that role rotation and teamwork were central benefits of the simulation-with-CBL training
-description: All interviewed interns reported that role rotation and teamwork were central benefits of the simulation-with-CBL training
+title: All interviewed interns reported developing teamwork skills as a benefit of the simulation-with-CBL training, which used role rotation
+description: All interviewed interns reported developing teamwork skills as a benefit of the simulation-with-CBL training, which used role rotation
 id: role-rotation-teamwork-central-benefit-simulation-cbl
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: zhang-li-dan-2026
     resource: "https://doi.org/10.1186/s12909-026-09050-9"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# All interviewed interns reported that role rotation and teamwork were central benefits of the simulation-with-CBL training
+# All interviewed interns reported developing teamwork skills as a benefit of the simulation-with-CBL training, which used role rotation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` 100% of interviewed participants highlighted the importance of team collaboration, and 91.7% reported the model reinforced individual technical skills while building a coherent clinical sequence. [→ Zhang Li-dan 2026](#zhang-li-dan-2026)

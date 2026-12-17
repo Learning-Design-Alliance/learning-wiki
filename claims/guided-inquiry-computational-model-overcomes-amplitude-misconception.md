@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A demonstration-plus-guided-inquiry-plus-computational-model sequence helped most students predict increasing gravitational-wave frequency, but only about half predicted increasing amplitude
-description: A demonstration-plus-guided-inquiry-plus-computational-model sequence helped most students predict increasing gravitational-wave frequency, but only about half predicted increasing amplitude
+title: After a demonstration and guided-inquiry worksheet most students predicted increasing gravitational-wave frequency but only about half predicted increasing amplitude, a misconception the authors report a computational model and class discussion then addressed
+description: After a demonstration and guided-inquiry worksheet most students predicted increasing gravitational-wave frequency but only about half predicted increasing amplitude, a misconception the authors report a computational model and class discussion then addressed
 id: guided-inquiry-computational-model-overcomes-amplitude-misconception
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-09-25
 evidence_strength: moderate
 newest_evidence: 2011
+source_checked: 2026-12-17
 sources:
   - id: farr-2011
     resource: "https://doi.org/10.48550/arxiv.1109.3720"
@@ -20,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# A demonstration-plus-guided-inquiry-plus-computational-model sequence helped most students predict increasing gravitational-wave frequency, but only about half predicted increasing amplitude
+# After a demonstration and guided-inquiry worksheet most students predicted increasing gravitational-wave frequency but only about half predicted increasing amplitude, a misconception the authors report a computational model and class discussion then addressed
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Over 80% of students were able to predict and explain why the frequency of the gravitational wave increases with time during inspiral, while only about half deduced that the amplitude also increases. [→ Farr 2011](#farr-2011)
+`q2 i?` After the demonstration and guided-inquiry worksheet, over 80% of students were able to predict and explain why the frequency of the gravitational wave increases with time during inspiral, while only about half deduced that the amplitude also increases. [→ Farr 2011](#farr-2011)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Farr, Schelbert, & Trouille. (2011). Gravitational-wave science in the high scho
 
 `q2 · i?` · `design · r2`
 
-Classroom implementation across 8 mixed junior/senior, honors and non-honors classes of about 25 students. The authors report that "over 80% of students were able to predict and explain" the increasing frequency after the demonstration and guided inquiry worksheet; no statistical test is reported.
+Classroom implementation across 8 mixed junior/senior, honors and non-honors classes of about 25 students. The authors report that "over 80% of students were able to predict and explain" the increasing frequency after the demonstration and guided inquiry worksheet, when only about half deduced that the amplitude also increases. The authors report that manipulating a computational model then let students with the constant-amplitude misconception recognise the increase, and that the rest understood its cause only after a final full-class discussion; these later stages are described, not counted. No statistical test is reported.
 
 > "We found that through the demonstration and the guided inquiry worksheet, over 80% of students were able to predict and explain why the frequency of the gravitational wave will increase with time as the binary system inspira ls."
 

@@ -48,7 +48,7 @@ Sobel test of mediation in the PLS SEM of 290 students; the indirect effect of m
 - [Motivation's effect on later mathematical performance is indirect, mediated by executive functioning and early numeracy skills](motivation-indirect-effect-mediated-by-ef-and-numeracy.md) — related
 - [Processing speed affects math achievement directly and both reading and math indirectly through working memory](ps-direct-math-indirect-wm-academic-effects.md) — related
 - [The mediating role of executive functions remains significant when children's temperament and vocabulary are modeled as alternative mediators](ef-mediation-robust-to-temperament-vocabulary.md) — related
-- [Working memory fully mediates the effects of math anxiety and attention on children's non-verbal Numerical Operations](wm-fully-mediates-anxiety-attention-numerical-operations.md) — related
+- [In a cross-sectional model, working memory fully mediated the associations of math anxiety and attention with children's non-verbal Numerical Operations](wm-fully-mediates-anxiety-attention-numerical-operations.md) — related
 - [Students' adaptability positively and significantly affects their academic achievement (β = 0.57)](adaptability-positively-affects-academic-achievement-sem.md) — related
 - [Mindfulness, adaptability, and academic achievement are positively correlated (r = 0.594, 0.613, 0.557)](mindfulness-adaptability-achievement-correlations.md) — related
 - [Students' mindfulness positively and significantly affects their academic achievement (β = 0.59)](mindfulness-positively-affects-academic-achievement-sem.md) — related

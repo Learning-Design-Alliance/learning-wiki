@@ -40,7 +40,7 @@ Teachers devised reflection prompts centred on three questions—what happened (
 
 ## Claims
 
-- [VSDR helped students reflect on and adopt alternative problem-solving approaches to tasks](../claims/vsdr-alternative-problem-solving-reflection.md) [+W]
+- [VSDR helped students reflect on alternative problem-solving approaches to tasks and suggest improvements to their own](../claims/vsdr-alternative-problem-solving-reflection.md) [+W]
 
 ## Related Strategies
 

@@ -52,6 +52,7 @@ Looking ahead, the article recommends "implementing regular qualification review
 - [Decentralise BLS training at scale with periodic retraining and certification tracking in performance management](decentralised-bls-training-retraining-strategy.md)
 - [Introduce a rigid renewal system of the teaching certificate requiring natural-science exams, with retry opportunities and self-study support](rigid-teaching-certificate-renewal-science-exams.md)
 - [Lecturers should regularly renew teaching materials to match student motivation, curiosity, independence, and needs](renew-teaching-materials-to-student-needs.md)
+- [Institutional periodic simulation programs integrated into hospital certification and competency-maintenance policies](strategy-institutional-periodic-simulation-program.md)
 
 ## Examples
 -

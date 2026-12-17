@@ -47,4 +47,4 @@ Word-level analysis (Section 4.7, Table 5) reversing the prediction approach: th
 
 ## Related Claims
 - [LLMs can identify the intended EVP meaning of polysemous words in context, with accuracy decreasing as the number of candidate meanings increases](llm-evp-sense-disambiguation-accuracy.md) — related
-- [LLMs outperform a PoS-based baseline and a random baseline on word-level CEFR prediction of L2 learner writing, with the largest gains on ambiguous words](llms-beat-pos-baseline-word-level-cefr.md) — related
+- [LLMs outperform a PoS-based baseline and a random baseline on word-level CEFR prediction in OneStopEnglish sentences graded for L2 learners, with the largest gains on ambiguous words](llms-beat-pos-baseline-word-level-cefr.md) — related

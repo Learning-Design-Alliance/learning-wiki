@@ -58,3 +58,4 @@ Self-designed satisfaction survey distributed to all 34 experimental group stude
 - Experimental-group students rated the simulation course as improving enthusiasm, practical operation ability, and teamwork, with weaker gains in doctor-patient communication — related
 - [eCREST was highly acceptable to students, with acceptability higher in the integrated cohort](ecrest-high-student-acceptability.md) — related
 - [Most student respondents perceived that SDL sessions improved their performance of the specific skills practised](students-perceive-sdl-improves-practised-skills.md) — related
+- [Over 90% of final-year medical students agree that the simulated patient may die if the clinical scenario evolves in that direction](final-year-students-accept-simulated-death.md) — related

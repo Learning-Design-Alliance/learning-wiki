@@ -9,6 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-17
 sources:
   - id: jessica-van-brummelen-and-phoebe-lin-2021
     resource: "https://doi.org/10.1145/3411764.3445377"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` During the co-design, teachers connected AI with core subject material by (1) relating an AI tool or concept to the core subject, (2) relating content from the core subject to AI, and (3) noticing overlapping concepts in AI and the core subject. [→ Jessica Van Brummelen and Phoebe Lin 2021](#jessica-van-brummelen-and-phoebe-lin-2021)

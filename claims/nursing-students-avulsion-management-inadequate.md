@@ -51,3 +51,6 @@ Survey item on avulsion first-aid approach; Table 1 reports 48.8% would refer im
 - [Medical students show low clinical decision accuracy in dental trauma scenarios, particularly for tooth avulsion](medical-students-low-decision-accuracy-dental-trauma.md) — related
 - [Health vocational students in Turkey show limited knowledge of dental trauma emergency management, with only 7.2% receiving first aid training that included dental trauma content](limited-dental-trauma-knowledge-turkish-vocational-students.md) — related
 - [Students' weakest knowledge areas are replantation timing and appropriate transport media for avulsed teeth](weakest-areas-replantation-and-transport-medium.md) — related
+- [Conceptual dental-trauma items showed high accuracy while operative, action-based items showed markedly low accuracy](conceptual-versus-operative-knowledge-gap-dental-trauma.md) — related
+- [Only 28.3% of surveyed emergency physicians identified cold milk as the most suitable readily available storage medium for an avulsed permanent tooth, and 34.5% reported no prior knowledge](ed-physicians-avulsion-storage-medium-gap.md) — related
+- [Only 9.9% of professionals felt capable of replanting an avulsed permanent tooth, and longer professional experience was associated with lower knowledge levels](low-replantation-confidence-experience-knowledge-decay.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2013
+source_checked: 2026-12-17
 sources:
   - id: denton-2013
     resource: "https://doi.org/10.1037/a0032581"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Students randomized to the Tier 3 research intervention made significantly greater reading gains than students receiving typical school instruction on word identification, word attack, sight word efficiency, and WJ III Passage Comprehension. [→ Denton 2013](#denton-2013)
@@ -37,7 +38,7 @@ Denton, C. A., Tolar, T. D., Fletcher, J. M., Barth, A. E., Vaughn, S., & Franci
 
 `q3 · i?` · `causal · r2`
 
-Randomized controlled trial with 72 students with persistent reading difficulties randomized 2:1 within schools to Tier 3 intervention (n = 47) or typical school instruction (n = 25); repeated-measures ANOVA showed "significant time-by-treatment interactions" for the named word reading and comprehension measures.
+Randomized controlled trial: 103 students with persistent reading difficulties were randomized 2:1 within schools; after 28 were lost to attrition and 3 did not receive their assigned treatment, the analysed sample was 72 (Tier 3 intervention n = 47, typical school instruction n = 25); repeated-measures ANOVA showed "significant time-by-treatment interactions" for the named word reading and comprehension measures.
 
 > "Analyses indicated significant time-by-treatment interactions for the WJ III Basic Reading Skills cluster (and for both WJ III Letter–Word Identification and Word Attack individually), the TOWRE composite (and for TOWRE Sight Word Efficiency but not Phonemic Decoding Efficiency), and WJ III Passage Comprehension (see Table 3)."
 

@@ -12,7 +12,7 @@ newest_evidence: 2010
 sources:
   - id: gupta-2010
     resource: "https://doi.org/10.48550/arXiv.1003.0461"
-    title: "Gupta, A., & Elby, A. (2010). Beyond epistemological deficits: Incorporating flexible epistemological views into fine-grained cognitive dynamics. Originally published 2008. [doi:10.48550/arXiv.1003.0461](https://doi.org/10.48550/arXiv.1003.0461)"
+    title: "Gupta, A., & Elby, A. (2010). Beyond epistemological deficits: Incorporating flexible epistemological views into fine-grained cognitive dynamics. arXiv preprint. [doi:10.48550/arXiv.1003.0461](https://doi.org/10.48550/arXiv.1003.0461)"
     author: "Gupta, A., & Elby, A."
     q: 1
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Gupta 2010
 
-Gupta, A., & Elby, A. (2010). Beyond epistemological deficits: Incorporating flexible epistemological views into fine-grained cognitive dynamics. Originally published 2008. [doi:10.48550/arXiv.1003.0461](https://doi.org/10.48550/arXiv.1003.0461)
+Gupta, A., & Elby, A. (2010). Beyond epistemological deficits: Incorporating flexible epistemological views into fine-grained cognitive dynamics. arXiv preprint. [doi:10.48550/arXiv.1003.0461](https://doi.org/10.48550/arXiv.1003.0461)
 
 `q1 · i?` · `qualitative · r2`
 

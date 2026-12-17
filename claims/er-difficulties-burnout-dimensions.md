@@ -65,3 +65,4 @@ Pooled random-effects correlations between ER difficulties and the three burnout
 - [Pooled effect sizes for all outcome variables ranged between .34 and .68, described as relatively strong](pooled-effect-sizes-034-to-068.md) — related
 - [Changes in teacher burnout parameters correlate with negative affect and perceived stress](burnout-change-correlates-negative-affect-perceived-stress.md) — related
 - [A 12-week IBSR program reduces teacher emotional exhaustion more than a passive control over the same period](ibsr-reduces-teacher-emotional-exhaustion.md) — related
+- [Emotional burnout and atychiphobia are each negatively correlated with clinical skill performance among nursing students](burnout-atychiphobia-negatively-correlated-clinical-skill.md) — related

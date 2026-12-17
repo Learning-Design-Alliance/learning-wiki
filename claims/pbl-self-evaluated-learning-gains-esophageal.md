@@ -63,3 +63,5 @@ Self-evaluation questionnaire (0–10 Likert) in the same cohort. PBL interns re
 - [PBL did not significantly improve critical thinking, logical reasoning, or decision-making skills](pbl-no-significant-gain-critical-thinking-logical-reasoning-decision-making.md) — related
 - [In a comparative study, STEM-based instruction outperformed traditional teaching on communication, teamwork, problem-solving, and critical thinking](stem-instruction-outperforms-traditional-soft-skills.md) — related
 - [GPT-group students reported greater self-directed learning, enthusiasm, communication-feedback gains, and interview logical reasoning, and lower interview anxiety, than control students](gpt-group-higher-engagement-lower-anxiety.md) — related
+- [In a parallel-group comparison, PBL students scored significantly higher than lecture-based learners on problem-solving, self-directed learning, and critical thinking](chen-2024-pbl-outperformed-lecture-pharmacy-scores.md) — related
+- [Exposure to PBL is associated with enhanced clinical reasoning, critical thinking, and problem-solving in pharmacy students](pbl-enhances-clinical-reasoning-critical-thinking-pharmacy.md) — related

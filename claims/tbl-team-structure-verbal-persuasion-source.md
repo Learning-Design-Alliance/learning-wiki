@@ -51,3 +51,4 @@ The authors' interpretive analysis drawing on end-of-semester team-satisfaction 
 - [The TBL readiness assessment process provides immediate feedback that may drive mastery-experience and verbal-persuasion self-efficacy gains](tbl-readiness-assessment-immediate-feedback-mastery-source.md) — related
 - [She-identifying students gain in physiological state and test-taking self-efficacy but do not close the gap to he-identifying peers in these dimensions](she-students-gain-but-not-catch-up-physio-test-taking.md) — related
 - [Real multidisciplinary teams support motivation and preparedness for learning better than improvised teams in simulated training](real-teams-support-self-efficacy-sim-training.md) — related
+- [Focus groups identify five themes mapped onto Bandura's four self-efficacy sources, converging on three sources with partial divergence on verbal persuasion](focus-group-themes-self-efficacy-sources.md) — related

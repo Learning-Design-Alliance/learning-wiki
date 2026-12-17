@@ -45,6 +45,6 @@ Discussion section of the six-interview qualitative study states that "five of t
 
 
 ## Related Claims
-- [Female faculty mentors, role models, and supportive peers provided reassurance and comfort that helped a woman physics major persist](female-mentorship-supports-persistence-women-physics.md) — related
+- [A woman physics major described a female faculty mentor and a female TA as sources of support, and said a friend as lab partner would have kept her in a lab course she dropped](female-mentorship-supports-persistence-women-physics.md) — related
 - [A cited longitudinal study found astronomy REU participation had relatively little impact on women's pursuit of astronomy, attributed to prior mentor relationships](reu-limited-long-term-impact-slater-2010.md) — related
 - [Hearing coaches' experiences validated students' doubts and enhanced their self-efficacy toward academic careers](coach-stories-validate-enhance-self-efficacy.md) — related

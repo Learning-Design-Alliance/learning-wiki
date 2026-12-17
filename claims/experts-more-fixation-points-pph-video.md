@@ -49,3 +49,5 @@ Eye-tracking analysis (EyeTribe tracker, OGAMA software, 17 regions of interest)
 - [Experts gaze the blood-loss region significantly longer than novices during simulated PPH observation](experts-gaze-blood-loss-longer.md) — related
 - [Experts show fewer and longer fixations than residents during ECG interpretation, indicating more targeted visual search](experts-fewer-longer-fixations-ecg.md) — related
 - [Self-reported cognitive load (NASA TLX) is high and does not differ between expert and resident anesthetists in simulated PPH](nasa-tlx-no-group-difference-pph.md) — related
+- [Expert regional anaesthesia practitioners show more efficient gaze behaviour, with fewer and longer fixations on key areas of interest, than novices in simulated procedures](experts-fewer-longer-fixations-regional-anaesthesia.md) — reports the opposite
+- [Translation of eye tracking from simulation to clinical regional anaesthesia practice remains extremely limited, with only one study touching patient care and none collecting intra-procedural patient gaze data](eye-tracking-simulation-to-bedside-gap.md) — related

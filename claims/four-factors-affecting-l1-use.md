@@ -49,6 +49,6 @@ Meta-synthesis of 34 qualitative studies coded in NVivo 12.05; the article repor
 - [Student L2 proficiency shapes L1 switching, with low-proficiency learners benefiting from L1 to reduce anxiety](student-proficiency-drives-l1-switching.md) — a narrower finding that bears on this claim
 - [EFL primary children's meaning negotiation during a spot-the-differences task is low in amount but significantly higher in the L2 than in the L1](efl-child-nom-low-l2-higher-than-l1.md) — related
 - [Strategy-specific effects: time affects self-repetitions and marginally clarification requests; proficiency pairing affects confirmation checks and negative feedback; language affects other-repetitions and negative feedback](strategy-specific-factor-effects.md) — related
-- [Mixed proficiency dyads negotiate for meaning more than matched proficiency dyads, irrespective of time and language](mixed-dyads-negotiate-more-than-matched.md) — related
+- [Mixed proficiency dyads negotiate for meaning more than matched proficiency dyads overall, though a pairing-by-language interaction locates the difference in L2 interaction](mixed-dyads-negotiate-more-than-matched.md) — related
 - [Within-language strategy profiles differ: other-repetition prevails in the L2 while clarification requests prevail in the L1, with negative feedback least used](strategy-profiles-l2-other-repetition-l1-clarification.md) — related
 - [All meaning negotiation strategies appear in child EFL peer interaction except comprehension checks, which are absent](no-comprehension-checks-child-efl-nom.md) — related

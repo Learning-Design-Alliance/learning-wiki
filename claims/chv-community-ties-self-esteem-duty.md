@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Interventions creating close, trusting ties between community members and CHVs through clear community positioning trigger self-esteem, pride, duty and community recognition
-description: Interventions creating close, trusting ties between community members and CHVs through clear community positioning trigger self-esteem, pride, duty and community recognition
+title: Where communities value volunteering and a socially desirable achievement is on offer, interventions creating close, trusting ties between community members and CHVs can trigger self-esteem, pride, duty and community recognition
+description: Where communities value volunteering and a socially desirable achievement is on offer, interventions creating close, trusting ties between community members and CHVs can trigger self-esteem, pride, duty and community recognition
 id: chv-community-ties-self-esteem-duty
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-17
 sources:
   - id: vareilles-gaëlle-2017
     resource: "https://doi.org/10.1186/s13012-017-0554-3"
@@ -28,11 +29,11 @@ sources:
     rigour: 2
 ---
 
-# Interventions creating close, trusting ties between community members and CHVs through clear community positioning trigger self-esteem, pride, duty and community recognition
+# Where communities value volunteering and a socially desirable achievement is on offer, interventions creating close, trusting ties between community members and CHVs can trigger self-esteem, pride, duty and community recognition
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q3`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In contexts where community members value volunteering as a morally good behaviour, interventions creating close, trusting ties and clear positioning of CHVs within the community can produce positive outcomes. [→ Vareilles Gaëlle 2017](#vareilles-gaelle-2017)
@@ -46,7 +47,7 @@ Vareilles Gaëlle, Pommier Jeanine, Marchal Bruno, Kane Sumit. (2017). Understan
 
 `q3 · i?` · `review · r2`
 
-Synthesis of community-positioning configurations across the included studies. The review reports that an intervention creating "close, trusting ties between community members and CHVs" through clear positioning within the community "can produce positive outcomes".
+Synthesis of community-positioning configurations across the included studies. The review reports that, in a context where community members value volunteering as a morally good behaviour and a socially desirable outcome or achievement exists, an intervention creating "close, trusting ties between community members and CHVs" through clear positioning within the community "can produce positive outcomes".
 
 > "an intervention which creates opportunities for developing close, trusting ties between community members and CHVs through providing opportunities to meet this socially desirable outcome or achievement and through clear positioning of the CHVs within the community can produce positive outcomes"
 
@@ -56,7 +57,7 @@ Vareilles Gaëlle, Pommier Jeanine, Marchal Bruno, Kane Sumit. (2017). Understan
 
 `q3 · i?` · `review · r2`
 
-Mechanism identification during the review's synthesis stage. The review "identified the mechanisms of self-esteem/sense of pride/sense of duty/sense of community recognition as a driver of CHVs".
+Mechanism identification during the review's synthesis stage. The review "identified the mechanisms of self-esteem/sense of pride/sense of duty/sense of community recognition as a driver of CHVs", adding that "success is facilitated if there is a stable and supportive social, material and political context and a strong history of social organisation". These are explanatory configurations from a realist synthesis, conditional on that context, not a tested effect of the intervention.
 
 > "We identified the mechanisms of self-esteem/sense of pride/sense of duty/sense of community recognition as a driver of CHVs"
 

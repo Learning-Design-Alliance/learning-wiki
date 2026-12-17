@@ -49,3 +49,4 @@ Quasi-experimental semester-wise cohort comparison of 138 students (control n = 
 - [Replacing face-to-face lectures and seminars with fully online teaching did not significantly change first real-patient root canal treatment quality compared with face-to-face teaching plus e-learning](online-teaching-maintains-treatment-quality.md) — related
 - [Preclinical HVRS training significantly improves endodontic access cavity preparation scores on real patients](hvrs-training-improves-access-cavity-scores.md) — related
 - [Virtual simulation training improved dental students' theoretical knowledge of root canal irrigation (mean increase 9.3%, d = 0.65)](vs-irrigation-theory-score-gain.md) — related
+- [Improved PBL residents outperform conventional PBL residents in operational capability for complex root canal treatment (p = 0.027, d = 0.41)](improved-pbl-rct-operational-capability.md) — related

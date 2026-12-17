@@ -57,6 +57,7 @@ The review recommends treating ALS competence maintenance as an ongoing workplac
 - [Combine knowledge-based BLS instruction with hands-on and simulation-based training.](combine-knowledge-instruction-with-simulation-bls.md)
 - [Use standalone VR for repeated self-directed skill maintenance between certification cycles](standalone-vr-skill-maintenance-strategy.md)
 - [Embed structured BLS/AED training early in the medical curriculum with spaced simulation-based reinforcement and competency-based assessment](early-structured-bls-aed-training-spaced-simulation.md)
+- [Institutional periodic simulation programs integrated into hospital certification and competency-maintenance policies](strategy-institutional-periodic-simulation-program.md)
 
 ## Examples
 -

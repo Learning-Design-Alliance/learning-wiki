@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Female faculty mentors, role models, and supportive peers provided reassurance and comfort that helped a woman physics major persist
-description: Female faculty mentors, role models, and supportive peers provided reassurance and comfort that helped a woman physics major persist
+title: A woman physics major described a female faculty mentor and a female TA as sources of support, and said a friend as lab partner would have kept her in a lab course she dropped
+description: A woman physics major described a female faculty mentor and a female TA as sources of support, and said a friend as lab partner would have kept her in a lab course she dropped
 id: female-mentorship-supports-persistence-women-physics
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Female faculty mentors, role models, and supportive peers provided reassurance and comfort that helped a woman physics major persist
+# A woman physics major described a female faculty mentor and a female TA as sources of support, and said a friend as lab partner would have kept her in a lab course she dropped
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Paulette described her research internship with a female professor, deliberately sought out, as a source of weekly support, and said a female professor or a friend as lab partner would have kept her in the lab course. [→ Danny Doucette and Chandralekha Singh 2020](#danny-doucette-and-chandralekha-singh-2020)
+`q1 i?` Paulette described her research internship with a female professor, deliberately sought out, as a source of weekly support, said she would feel more comfortable talking to a female professor, and said a friend as lab partner would have kept her in the lab course. [→ Danny Doucette and Chandralekha Singh 2020](#danny-doucette-and-chandralekha-singh-2020)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Danny Doucette and Chandralekha Singh. (2020). Why are there so few women in phy
 
 `q1 · i?` · `qualitative · r2`
 
-Case-study interview evidence: Paulette's counterfactual about peer partnership in the lab, alongside her positive account of weekly meetings with her female faculty mentor who talked her through problems.
+Case-study interview evidence: Paulette's counterfactual about peer partnership in the lab, alongside her positive account of weekly meetings with her female faculty mentor who talked her through problems. This is one student's self-report in an interview, and the peer statement is a hypothetical; the study does not test whether mentors, role models or peers affected her persistence.
 
 > "I know, almost for a fact, that if my friend Amy had been in that class I would have stayed in that class because we would have partnered on pretty much everything."
 

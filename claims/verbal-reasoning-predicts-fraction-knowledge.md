@@ -68,7 +68,7 @@ Same mediation model: the visual-reasoning mediator did not significantly predic
 
 ## Related Claims
 - [The basketball context yields higher-level verbal reasoning than the color mixing context, mediating better fraction outcomes](basketball-context-better-verbal-reasoning-fractions.md) — a narrower finding that bears on this claim
-- [Providing empirical feedback in the digital fraction environment shows no effect on strategies or fraction understanding](no-empirical-feedback-effect-fraction-inquiry.md) — related
+- [Providing empirical feedback in the digital fraction environment showed no significant effect on strategies or fraction understanding](no-empirical-feedback-effect-fraction-inquiry.md) — related
 - [Prompting mandatory use of digital fraction-bar tools improves fifth graders' fraction understanding indirectly via higher-level visual and verbal strategies](mandatory-digital-tool-prompts-fraction-conceptual-change.md) — related
 - [Prior knowledge has a significant indirect effect on fraction outcomes via verbal reasoning, smaller than the context effect](prior-knowledge-indirect-effect-fraction-posttest.md) — related
 - [Visual attention to the highest performance level (PL4) predicts task performance, whereas verbal references to performance levels do not](visual-attention-to-pl4-predicts-performance.md) — related

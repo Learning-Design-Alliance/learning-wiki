@@ -46,7 +46,7 @@ In the 2 x 2 MANOVA with covariates, the article reports "Nonsignificant multiva
 
 ## Related Claims
 - [A Sport Education season does not significantly reduce negative approach in high school students](se-no-significant-reduction-negative-approach.md) — related
-- [A Sport Education season produces higher post-test sportsmanship orientation levels than traditional teaching in high school PE students](se-season-higher-posttest-sportsmanship-than-tt.md) — related
+- [High school PE students taught a Sport Education season had higher post-test levels than traditionally taught students on four of five sportsmanship orientations, but not on negative approach](se-season-higher-posttest-sportsmanship-than-tt.md) — related
 - [Within-group pre-to-post gains in four sportsmanship orientations occur under Sport Education but not under traditional teaching](se-within-group-gains-four-orientations-tt-null.md) — related
 - [Demographic covariates showed modest baseline differences by age, ethnicity, and gender but no difference in rate of change](demographic-covariates-baseline-no-change-rate-difference.md) — related
 - [Exploratory moderation analyses found no significant moderators (age, gender, SES, baseline self-control, baseline life events) of the life events–self-control relation](no-moderators-life-events-self-control.md) — related

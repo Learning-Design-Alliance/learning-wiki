@@ -49,3 +49,4 @@ The review reports a NICU study in which simulation-based training was added to 
 - [After introducing skill assessment and outcome-based simulation training, the institutional mechanical complication rate for central venous catheter placement decreased from 2.2% in 2015 to 1.2% in 2023](outcome-based-simulation-training-mechanical-complications-decreased.md) — related
 - [The VSG group outperformed the control group on all four CAUTI-prevention skill procedures at post-test](vsg-higher-scores-all-four-procedures.md) — related
 - [Adding simulation-based mastery training to standard training does not significantly reduce central venous catheter complication rates](cvc-simulation-no-complication-rate-difference.md) — related
+- [Simulation workshops combined with a perioperative care bundle improved EVD placement and reduced displacement, but simulation's independent contribution could not be determined](dasgupta-evd-bundle-multifaceted-outcomes.md) — related

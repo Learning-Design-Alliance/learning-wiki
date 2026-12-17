@@ -48,3 +48,4 @@ Adjusted mixed-effects regression from the KaziAfya trial (n = 559): no interven
 - [Boys and girls show no gender difference in overall early math achievement on the TEMA-3](no-gender-difference-tema3-overall-math-achievement.md) — reports the opposite
 - [In fully adjusted models, girls attain lower marks in mathematics while boys perform better in physical education](gender-effects-fully-adjusted-models.md) — related
 - [Sex, hemoglobin level, age, and baseline scores were significant predictors of cognitive and academic outcomes](kazifya-sex-hb-baseline-predictors.md) — related
+- [In the adjusted model, gender was significantly associated with learning outcomes while age was not](gender-age-covariates-learning-outcomes.md) — reports the opposite

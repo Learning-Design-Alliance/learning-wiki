@@ -29,7 +29,7 @@ A University of Chicago Consortium framework that treats research as public, rel
 - **Research-practice partnership model treating research as public, relational, and adaptive infrastructure**: The UChicago Consortium's model treats research "as an active force for continuous improvement, not a static product," using mixed-methods inquiry embedded in practice rather than expecting practitioners to implement programs proven effective elsewhere with fidelity. Knowledge production is reciprocal: inquiry shapes practice and practice shapes inquiry, through co-design, participatory inquiry, and cross-disciplinary synthesis. The model rests on long-term, place-based engagement and trust-based partnerships with students, families, educators, and system leaders, positioning research as "public, relational, and adaptive infrastructure." (Porter et al. (2026))
 
 ### Claims
-- [Relational trust and rapid-response adaptation help research-practice partnerships survive acute disruption](../claims/rpp-adaptive-practices-sustain-partnerships-during-disruption.md) [+W]
+- [Reflections from research-practice partnerships credit relational trust and rapid-response adaptation with sustaining them through acute disruption](../claims/rpp-adaptive-practices-sustain-partnerships-during-disruption.md) [+W]
 
 ## Related Products and Programmes
 
@@ -65,7 +65,7 @@ The UChicago Consortium's model treats research "as an active force for continuo
 
 ### Claims
 
-- [Relational trust and rapid-response adaptation help research-practice partnerships survive acute disruption](../claims/rpp-adaptive-practices-sustain-partnerships-during-disruption.md) [+W]
+- [Reflections from research-practice partnerships credit relational trust and rapid-response adaptation with sustaining them through acute disruption](../claims/rpp-adaptive-practices-sustain-partnerships-during-disruption.md) [+W]
 
 ## Related Theories
 

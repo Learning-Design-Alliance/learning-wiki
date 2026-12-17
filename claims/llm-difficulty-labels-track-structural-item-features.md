@@ -59,3 +59,4 @@ Stage 1 analysis of the 378 authored items (126 per label) showed mean stem leng
 - [AKT's learned Rasch difficulty parameters order questions within a concept and match intuitive difficulty levels](akt-learned-difficulty-parameters-match-intuition.md) — related
 - [AI-generated feedback length and readability increase with question difficulty](feedback-length-readability-increase-with-difficulty.md) — related
 - [Pacing granularity must match heterogeneity: pooling contexts that learn at different rates under one label collapses the hard band, which per-context pacing handles](pacing-granularity-matches-heterogeneity.md) — related
+- [Medium-difficulty AI-generated questions showed the highest expert acceptance rate, with easy items accepted least often](medium-difficulty-questions-highest-acceptance-rate.md) — related

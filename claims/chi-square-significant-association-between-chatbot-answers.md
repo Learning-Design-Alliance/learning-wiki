@@ -47,3 +47,4 @@ Pearson chi-square tests comparing chatbot performance against each other, chose
 
 ## Related Claims
 - [Pairwise chi-square comparisons found no significant difference only between Grok and ChatGPT 4.5, while all other model pairs differed significantly](pairwise-llm-comparisons-grok-chatgpt45-nonsignificant.md) — related
+- [LLM accuracy did not differ significantly among the seven models within any individual pediatric dentistry subdomain](no-within-subdomain-model-accuracy-differences.md) — related

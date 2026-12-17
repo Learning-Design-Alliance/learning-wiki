@@ -78,3 +78,7 @@ Questionnaire survey of all 109 students (100% response rate, Cronbach's alpha 0
 - [Students strongly agreed the flipped classroom was enjoyable and enhanced problem-solving, analytical ability, teamwork, and work planning](flipped-students-strongly-agree-enjoyable-skills.md) — related
 - [Most TFC students found pre-class preparation efficient and reported improved teamwork, communication, presentation, clinical problem-solving and accountability](tfc-student-experience-reported-competency-gains.md) — related
 - [More flipped-classroom students self-reported improved communication skills and clinical thinking, but not knowledge acquisition, presentations, or scientific thinking](flipped-classroom-communication-clinical-thinking-selfreport.md) — related
+- [Teachers express support for improved PBL, with over 83.3% reporting improved clinical teaching quality and student autonomous learning](faculty-support-improved-pbl.md) — related
+- [Nursing students in the combined group reported high acceptance of the PAD class, with 95.00% liking the model and 100.00% perceiving support for independent thinking](pad-class-positive-perceptions-nursing-morphology.md) — related
+- [PBL is associated with increased engagement, motivation, and learning management skills such as organization and accountability](pbl-raises-engagement-motivation-learning-management.md) — related
+- [PBL is associated with improved communication, discussion, and teamwork skills in pharmacy students](pbl-strengthens-communication-teamwork-pharmacy.md) — related

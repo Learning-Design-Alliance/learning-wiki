@@ -65,6 +65,7 @@ Co-constructing criteria converts assessment from something done *to* learners i
 - [Self-Assessment](../elements/self-assessment.md) — the criteria become the instrument learners apply to their own drafts
 - [Teachers can scaffold knowledge co-construction by focusing on conversation quality, timing, and cross-pollination of ideas](teacher-scaffolding-of-clicker-co-construction.md)
 - [Co-construct clear quality criteria with students via brainstorming and have them select goals from a goal-setting chart](co-construct-quality-criteria-brainstorming-goal-chart.md)
+- [Design camera-on teaching assessments intentionally with clear criteria, anchor examples, and staged rehearsal](intentional-camera-on-assessment-design.md)
 
 ## Examples
 **Writing workshops (elementary/secondary)** — Teachers display three anonymous student essays, learners name what the strongest does that the others don't, and the resulting criteria chart ("hook in the first sentence," "evidence for every claim") hangs beside the drafting area and drives revision conferences.

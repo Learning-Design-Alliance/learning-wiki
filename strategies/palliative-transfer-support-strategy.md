@@ -51,6 +51,7 @@ The authors recommend that palliative care education should not be treated as a 
 - [Incorporate palliative care into nursing curricula and provide regular palliative care training and continuing education for nurses](regular-palliative-care-training-and-curriculum-incorporation.md)
 - [Support EBP education with mentorship, protected time, and continuity of initiatives rather than isolated courses](ebp-institutional-support-strategy.md)
 - [Treat post-course mentoring and institutional supports as a core implementation requirement when running innovation courses for novice nurses](post-course-mentoring-core-implementation-requirement.md)
+- [Incorporate structured reinforcement combining refresher education with clinical application into ultrasound training programs](structured-reinforcement-refresher-plus-clinical-use.md)
 
 ## Examples
 -

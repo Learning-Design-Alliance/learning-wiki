@@ -29,7 +29,7 @@ sources:
 
 ## Subclaims
 `q2 i?` First-generation students from historically marginalized (HM) groups have exam items uncollected at about twice the rate of non-1stGen, non-HM students in CourseI classes. [→ Cassandra Paul 2026](#cassandra-paul-2026)
-`q2 i?` The effects of belonging to more than one marginalized demographic group are compounding. [→ Cassandra Paul 2026](#cassandra-paul-2026)
+`q2 i?` The gaps compound: rates of uncollected items are higher still for students who belong to more than one marginalized demographic group (the authors call these effects compounding; group membership marks circumstances and treatment, not a cause). [→ Cassandra Paul 2026](#cassandra-paul-2026)
 
 ## Evidence
 

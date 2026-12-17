@@ -49,3 +49,4 @@ Constant-comparison coding of expert raters' written comments by two independent
 - [Qualitative error analysis yields five recurring error types, with over-inference most prevalent (33.5%), followed by evidence misidentification (23.4%) and hallucination (19.8%)](five-error-types-llm-diagnosis-vague-evidence.md) — related
 - [Inter-rater reliability between human experts and AI coding is very low](low-irr-experts-vs-ai-coding.md) — related
 - [AI agent comment patterns include validation (22%) at rates comparable to human peer learning communities, with validation-before-extension sequences structurally resembling collaborative knowledge building](ai-agent-validation-rate-within-human-range.md) — related
+- [XR-derived performance metrics cluster into probe handling and image quality domains, with gaze behaviour emerging as a distinct construct](xr-metrics-two-domains-gaze-distinct-construct.md) — related

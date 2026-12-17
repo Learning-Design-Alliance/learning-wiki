@@ -62,6 +62,7 @@ The review identifies key methodological gaps in the current evidence base and s
 - [Design standards for future studies of surgical team performance in minimally invasive surgery](future-team-performance-study-design-standards.md)
 - [Design critical procedure simulation studies with larger samples, evidence-based benchmarks, and translational outcomes](design-recommendations-procedure-retention-research.md)
 - [Gather validity evidence for evaluation instruments early in study design and prioritize multi-institutional studies with higher-level outcomes](gather-validity-evidence-early-strategy.md)
+- [Future virtual CME efforts should add longitudinal follow-up, objective practice-change measures, and multilingual, adaptive access features](cme-longitudinal-followup-and-multilingual-access-strategy.md)
 
 ## Examples
 -

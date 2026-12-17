@@ -40,7 +40,7 @@ The article evaluates the 3D-lab by combining "Four research tools in a Pre-Post
 
 ## Claims
 
-- [Omani students taught with the 3D-lab show statistically significant higher achievement than control-group students](../claims/3dl-achievement-favors-experimental-group-oman.md) [+W]
+- [Omani students taught with the 3D-lab improved in achievement from pretest to posttest, as did control-group students; no between-group achievement test is reported](../claims/3dl-achievement-favors-experimental-group-oman.md) [+W]
 - [Improvements in logical and visual thinking are observed with 3D-lab use](../claims/3dl-logical-visual-thinking-improvements.md) [+W]
 - [Omani students hold positive attitudes towards using the 3D-lab in teaching](../claims/3dl-positive-student-attitudes-oman.md) [+W]
 

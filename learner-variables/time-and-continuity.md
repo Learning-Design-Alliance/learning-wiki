@@ -13,7 +13,7 @@ generated:
 # Time and Continuity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 304 claims (191 show a difference, 75 mixed, 38 no difference) · 256 studies (112 causal, 63 associational, 27 review, 22 quant-synthesis, 15 design, 11 qualitative, 6 theoretical), `q1`–`q4` · 46 of 256 report an effect size · 299 claims rest on one study
+> **Evidence** · 307 claims (194 show a difference, 75 mixed, 38 no difference) · 259 studies (112 causal, 64 associational, 27 review, 22 quant-synthesis, 15 design, 12 qualitative, 7 theoretical), `q1`–`q4` · 46 of 259 report an effect size · 302 claims rest on one study
 
 ## Description
 How much uninterrupted time a learner actually gets, and whether progress survives the gap to the next session. It sets page length, whether a task finishes in one sitting, and whether a multi-week deliverable survives a bad month. The awkward part is that the schedule which produces the best retention is the one learners reliably judge worst: spacing feels harder and less effective while producing more durable learning [~S], so this dimension cannot be designed by learner preference.
@@ -369,7 +369,7 @@ How much uninterrupted time a learner actually gets, and whether progress surviv
 - [Seven of eight early Covid-19 studies recorded student learning loss among at least some participants](../claims/seven-of-eight-studies-learning-loss.md) [+M] — learners who differ on it differ in outcomes
 - [Time pressure moderates the relative effectiveness of induced achievement goals on task performance](../claims/time-pressure-moderates-goal-effects.md) [+M] — an instructional effect differs with it
 - [Timing condition significantly moderates sex differences: timed tasks show larger male advantages than untimed tasks, but in verbal-instruction tasks timed conditions produced a female advantage](../claims/timing-moderates-navigation-sex-differences.md) [~M] — an instructional effect differs with it
-- [In the LEIP trial, treatment pupils who attended fewer than 10 of both group and one-to-one sessions self-reported more exclusions than controls, while high attenders and non-attenders did not differ from controls](../claims/leip-low-attendance-higher-self-reported-exclusion.md) [~W] — learners who differ on it differ in outcomes
+- [In the LEIP trial, treatment pupils who attended fewer than 10 of both group and one-to-one sessions self-reported more exclusions than controls, while high attenders and non-attenders did not differ significantly from controls](../claims/leip-low-attendance-higher-self-reported-exclusion.md) [~W] — learners who differ on it differ in outcomes
 - [At 12-month follow-up, 67% of participants no longer met the 10% absenteeism inclusion criterion](../claims/b2s-12month-attendance-categorization.md) [+M] — measured as an outcome of the instruction studied
 - [B2S participation was associated with a significant large reduction in school absenteeism from baseline to 12-month follow-up](../claims/b2s-reduced-school-absenteeism.md) [+M] — measured as an outcome of the instruction studied
 - [Longer time on learning tasks and higher feedback-hint ratios were associated with lower normalized learning gains](../claims/time-and-hint-ratio-negatively-associated-gains.md) [+W] — learners who differ on it differ in outcomes
@@ -382,7 +382,7 @@ How much uninterrupted time a learner actually gets, and whether progress surviv
 - [Interrupted time series analyses suggest absence reductions in UBC attendance-priority schools can be attributed to UBC participation](../claims/its-attributes-absence-reductions-to-ubc.md) [+M] — measured as an outcome of the instruction studied
 - [Attendance at classroom phonics lessons did not significantly predict letter-name knowledge gains](../claims/attendance-no-predict-letter-name-gains.md) [-M] — learners who differ on it differ in outcomes
 - [Online students in hybrid classes spend more time on non-digital off-task activities than on-site students](../claims/online-students-more-nondigital-offtask-time.md) [+M] — measured as an outcome of the instruction studied
-- [Dosage predicted growth in WIAT-III Word Reading, intervention regular word reading, and SfV in the SfV condition only](../claims/dosage-predicts-growth-word-reading-sfv.md) [+M] — learners who differ on it differ in outcomes
+- [Dosage predicted growth in intervention regular word reading and, in the SfV condition only, in SfV, and was a near-significant predictor of WIAT-III Word Reading growth](../claims/dosage-predicts-growth-word-reading-sfv.md) [+M] — learners who differ on it differ in outcomes
 - [CAP Head Start attendance showed essentially no significant high school outcomes, with only marginally better attendance](../claims/tulsa-head-start-high-school-null-outcomes.md) [~M] — measured as an outcome of the instruction studied
 - [In the SE-Coach evaluation, the experimental group's average time on task significantly exceeded the control group's, and time on task showed no significant correlation with post-test scores](../claims/se-coach-time-on-task-difference.md) [+M] — measured as an outcome of the instruction studied
 - [A Safe Delivery mHealth application supports continuous learning about childbirth complications without interrupting health services](../claims/safe-delivery-mhealth-app-continuous-learning-rwanda.md) [+M] — measured as an outcome of the instruction studied
@@ -394,6 +394,9 @@ How much uninterrupted time a learner actually gets, and whether progress surviv
 - [Incentivized students were less likely to attend zero PASS sessions and more likely to attend 8+ sessions, with attendance of 1–4 or 5–7 sessions unaffected](../claims/pass-incentive-attendance-bunching-thresholds.md) [~M] — measured as an outcome of the instruction studied
 - [The gain in fluid intelligence is dosage-dependent: longer working-memory training yields larger Gf gains](../claims/gf-gain-dosage-dependent.md) [+M] — an instructional effect differs with it
 - [GenAI use introduces three new metacognitive difficulties: Interruption, Mislead, and Progression](../claims/genai-new-metacognitive-difficulties.md) [+M] — measured as an outcome of the instruction studied
+- [Digital simulation was described as a way to address limited continuity in clinical placements by enabling time manipulation and virtual follow-ups for longitudinal clinical reasoning](../claims/ds-time-manipulation-virtual-follow-ups-longitudinal-reasoning.md) [+M] — measured as an outcome of the instruction studied
+- [Letting students choose whether attendance counts toward their grade yielded about 90 per cent uptake, while straightforward mandates saw attendance decline over term](../claims/optional-mandatory-attendance-policy-uptake.md) [+W] — measured as an outcome of the instruction studied
+- [Students attending 4–6 clinical impulses achieved higher biology MCQ scores than students attending 0–3 impulses](../claims/biology-mcq-higher-with-greater-impulse-exposure.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 

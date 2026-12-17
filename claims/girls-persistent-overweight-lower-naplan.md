@@ -48,6 +48,6 @@ Weight-change-category regression (Table 4; referent 'always healthy weight', gi
 - [Change in BMI z-score between preschool and primary school was associated with lower NAPLAN scores at age 9 for both boys and girls](bmi-z-change-lower-naplan-both-sexes.md) — related
 - [Boys who became affected by overweight between preschool and primary school had lower spelling and total achievement at age 9](boys-became-overweight-lower-spelling-total.md) — related
 - [Girls who became healthy weight between preschool and primary school had lower reading scores at age 9 than girls always at healthy weight](girls-became-healthy-weight-lower-reading.md) — related
-- [Obesity is associated with lower maths attainment in adolescent girls but not younger girls or boys](obesity-associated-lower-maths-adolescent-girls.md) — related
+- [Obesity is associated with lower maths attainment in adolescent girls, while the evidence for preschool-aged girls and for boys is null or mixed](obesity-associated-lower-maths-adolescent-girls.md) — related
 - [For girls, BMI z-score at age 6–8 years is more strongly associated with lower Year 3 NAPLAN scores than preschool BMI z-score](girls-primary-school-bmi-z-lower-naplan.md) — related
 - [Psychosocial factors (bullying, interpersonal skills) and executive cognitive functions may mediate the obesity–achievement association](psychosocial-executive-mediation-obesity-achievement.md) — related

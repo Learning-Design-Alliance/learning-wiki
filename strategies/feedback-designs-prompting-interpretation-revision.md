@@ -39,7 +39,7 @@ The authors' forward-looking design recommendation arising from their null feedb
 
 ## Claims
 
-- [Providing empirical feedback in the digital fraction environment shows no effect on strategies or fraction understanding](../claims/no-empirical-feedback-effect-fraction-inquiry.md) [+W]
+- [Providing empirical feedback in the digital fraction environment showed no significant effect on strategies or fraction understanding](../claims/no-empirical-feedback-effect-fraction-inquiry.md) [+W]
 
 ## Related Strategies
 

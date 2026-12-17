@@ -17,7 +17,7 @@ sources:
 # Have learners compare and contrast two worked examples, writing out the similarities and differences between them
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (2 causal), `q3` · 2 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 After reading worked examples, students are asked to "compare and contrast the two examples writing out the similarities and differences between them". The compare and contrast questions "were designed to focus the learner on various aspects of the underlying concepts". In the experiment, analogy-condition students then solved one isomorphic practice problem and repeated the procedure for the remaining two sets of worked examples.

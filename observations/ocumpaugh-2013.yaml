@@ -1,0 +1,226 @@
+# Ocumpaugh, Baker, Gaudino, Labrum & Dezendorf (2013): BROMP field observations of
+# behaviour and affect in elementary maths classrooms using Reasoning Mind.
+#
+# Recorded: Table 1's behaviour shares (on task, on-task conversation, off task, gaming)
+# and two affect shares (engaged concentration, boredom), with the counts Table 1 prints.
+# Behaviour counts sum to 296 observations and affect counts to 273; the table prints
+# neither total, so each sample below is the sum of its column, said in its note.
+#
+# Not recorded: the coders' kappas (.58-.72 affect, .63-.79 behaviour), which describe training
+# coders, not Table 1. Only the trainer's codes are included (the paper says the secondary coders were still
+# in training). The shares are written as the source prints them (percent).
+#
+# Read from the second author's own copy of the AIED 2013 short paper (4 pages). The DOI
+# 10.1007/978-3-642-39112-5_74 resolves on Crossref to "Field Observations of Engagement
+# in Reasoning Mind", Ocumpaugh, Baker, Gaudino, Labrum, Dezendorf, 2013, pp. 624-627.
+
+schema_version: 2
+
+study:
+  key: ocumpaugh-2013
+  citation: "Ocumpaugh, J., Baker, R. S. J. d., Gaudino, S., Labrum, M. J., & Dezendorf, T. (2013). Field observations of engagement in Reasoning Mind. In H. C. Lane, K. Yacef, J. Mostow, & P. Pavlik (Eds.), Artificial Intelligence in Education (AIED 2013), Lecture Notes in Computer Science 7926, 624-627. Springer."
+  doi: "10.1007/978-3-642-39112-5_74"
+  design:
+    family: observational
+    design_detail: >-
+      Quantitative field observation (BROMP) of students using the Reasoning Mind
+      software in six classes at three schools. Each student observed in turn in a
+      pre-determined order, behaviour and affect coded separately within a window of up
+      to 20 seconds; the first behaviour and affect seen are recorded. No condition was
+      assigned.
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-16
+  extraction_method: manual-from-repository-copy
+  verification: unverified
+
+evidence_base:
+  unit: other
+  size:
+    value: 296
+    unit: other
+    note: "behaviour observations: the sum of Table 1's behaviour counts (243 + 20 + 31 + 2); the table prints no total"
+  additional_sizes:
+    - value: 273
+      unit: other
+      note: "affect observations: the sum of Table 1's affect counts (27 + 24 + 9 + 194 + 19)"
+    - value: 6
+      unit: classes
+      note: "two classes at each of three schools; not a unit of assignment"
+    - value: 3
+      unit: schools
+      note: "two urban schools (about 25 students a class) and one suburban charter school (about 15 a class), Texas Gulf Coast"
+  population:
+    description: >-
+      Elementary-school students using Reasoning Mind for mathematics at three schools
+      in the Texas Gulf Coast region: two urban schools serving predominantly ethnic
+      minority populations (57% and 96% economically disadvantaged) and one suburban
+      charter school with a majority White population (16% economically disadvantaged).
+      The number of students is not reported.
+    age_or_stage: "Elementary school"
+  context:
+    setting: >-
+      Classroom use of Reasoning Mind, a game-based blended mathematics program with an
+      interactive pedagogical agent ("Genie") and a virtual "RM City".
+  arms:
+    - id: reasoning-mind-classes
+      description: "All observed students working in Reasoning Mind; one configuration, no contrast."
+
+comparisons:
+  - id: whole-sample
+    kind: none
+    description: "Shares of all coded observations; no contrast between groups."
+
+observations:
+
+  - id: gaming-share-of-observations
+    sample:
+      value: 296
+      unit: other
+    arm_ref: reasoning-mind-classes
+    outcome: &behaviour
+      construct: "Prevalence of gaming the system"
+      source_language: "gaming the system"
+      measure: "Share of BROMP behaviour observations coded gaming"
+      scale: "percent of observations"
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time: &during
+      label: "during classroom use of the software"
+    result:
+      measure_type: other
+      estimate: 1
+      unit: "percent of observations"
+      note: "2 of the observations (Table 1's count). A share of observation windows, not of attempts."
+    moderators: &nomods
+      reported: []
+      candidate: []
+    observability: &obs
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: "Sample is the sum of Table 1's behaviour counts (296), unit `other`. No interval is printed."
+    source_quote: "Students were on-task 82% of the time, in on-task conversation 7% of the time, off-task 10% of the time, and gaming the system 1% of the time."
+    source_location: "Table 1 and Methods and Results, p. 2"
+
+  - id: on-task-share-of-observations
+    sample: {value: 296, unit: other}
+    arm_ref: reasoning-mind-classes
+    outcome:
+      construct: "Prevalence of on-task behaviour"
+      source_language: "on task"
+      measure: "Share of BROMP behaviour observations coded on task"
+      scale: "percent of observations"
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time: *during
+    result:
+      measure_type: other
+      estimate: 82
+      unit: "percent of observations"
+      note: "243 observations (Table 1's count)."
+    moderators: *nomods
+    observability: *obs
+    source_quote: "Students were on-task 82% of the time"
+    source_location: "Table 1 and Methods and Results, p. 2"
+
+  - id: on-task-conversation-share-of-observations
+    sample: {value: 296, unit: other}
+    arm_ref: reasoning-mind-classes
+    outcome:
+      construct: "Prevalence of on-task conversation"
+      source_language: "on task conversation"
+      measure: "Share of BROMP behaviour observations coded on-task conversation"
+      scale: "percent of observations"
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time: *during
+    result:
+      measure_type: other
+      estimate: 7
+      unit: "percent of observations"
+      note: "20 observations (Table 1's count)."
+    moderators: *nomods
+    observability: *obs
+    source_quote: "in on-task conversation 7% of the time"
+    source_location: "Table 1 and Methods and Results, p. 2"
+
+  - id: off-task-share-of-observations
+    sample: {value: 296, unit: other}
+    arm_ref: reasoning-mind-classes
+    outcome:
+      construct: "Prevalence of off-task behaviour"
+      source_language: "off task"
+      measure: "Share of BROMP behaviour observations coded off task"
+      scale: "percent of observations"
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time: *during
+    result:
+      measure_type: other
+      estimate: 10
+      unit: "percent of observations"
+      note: "31 observations (Table 1's count)."
+    moderators: *nomods
+    observability: *obs
+    source_quote: "off-task 10% of the time"
+    source_location: "Table 1 and Methods and Results, p. 2"
+
+  - id: engaged-concentration-share-of-observations
+    sample: {value: 273, unit: other}
+    arm_ref: reasoning-mind-classes
+    outcome:
+      construct: "Prevalence of engaged concentration"
+      source_language: "engaged concentration"
+      measure: "Share of BROMP affect observations coded engaged concentration"
+      scale: "percent of observations"
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time: *during
+    result:
+      measure_type: other
+      estimate: 71
+      unit: "percent of observations"
+      note: "194 observations (Table 1's count); confusion 9% (24), frustration 7% (19), delight 3% (9)."
+    moderators: *nomods
+    observability: *obs
+    observability_notes: "Sample is the sum of Table 1's affect counts (273), unit `other`. No interval is printed."
+    source_quote: "There was a high proportion of engaged concentration (71% of the time), while boredom was fairly uncommon, occurring in only 10% of observations."
+    source_location: "Table 1 and Methods and Results, p. 2"
+
+  - id: boredom-share-of-observations
+    sample: {value: 273, unit: other}
+    arm_ref: reasoning-mind-classes
+    outcome:
+      construct: "Prevalence of boredom"
+      source_language: "boredom"
+      measure: "Share of BROMP affect observations coded boredom"
+      scale: "percent of observations"
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time: *during
+    result:
+      measure_type: other
+      estimate: 10
+      unit: "percent of observations"
+      note: "27 observations (Table 1's count)."
+    moderators: *nomods
+    observability: *obs
+    source_quote: "boredom was fairly uncommon, occurring in only 10% of observations"
+    source_location: "Table 1 and Methods and Results, p. 2"
+

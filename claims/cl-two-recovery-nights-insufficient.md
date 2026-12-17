@@ -9,6 +9,7 @@ generated:
   at: 2026-12-10
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-17
 recheck_by: 2021
 sources:
   - id: lo-et-al-2016
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2021**: baselines and conditions change
+> **Currency** · newest study 2016 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2021**: baselines and conditions change
 
 ## Subclaims
 `q3 i?` After 7 nights of 5-h TIB, two recovery nights did not restore baseline levels of sustained attention or subjective sleepiness in sleep-restricted adolescents. [→ Lo et al. 2016](#lo-et-al-2016)
@@ -38,7 +39,7 @@ June C Lo, Ju Lynn Ong, Ruth LF Leong, Joshua J Gooley, Michael WL Chee. (2016).
 
 `q3 · i?` · `causal · r2`
 
-Summary of the same 2-week randomized protocol, in which the sleep-restricted group received two 9-h recovery nights. The authors report these were "insufficient to return performance to baseline levels on measures of sustained attention and subjective sleepiness".
+Summary of the same 2-week randomized protocol, in which the 7 restriction nights were followed by three 9-h recovery nights (R1–R3); the outcome reported here was assessed after the first two. The authors report these were "insufficient to return performance to baseline levels on measures of sustained attention and subjective sleepiness".
 
 > "Two nights of recovery sleep were insufficient to return performance to baseline levels on measures of sustained attention and subjective sleepiness (Figure 2)."
 

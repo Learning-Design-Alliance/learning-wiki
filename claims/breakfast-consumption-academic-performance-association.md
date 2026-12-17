@@ -9,6 +9,7 @@ generated:
   at: 2026-11-22
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: vargas-olalla-vanessa-paulina-2026
     resource: "https://doi.org/10.3389/fpubh.2026.1786529"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The article reports a consistent association between breakfast consumption and good academic performance, with all four clusters reporting Always breakfast and GPA 80–89. [→ Vargas Olalla Vanessa Paulina 2026](#vargas-olalla-vanessa-paulina-2026)
@@ -37,7 +38,7 @@ Vargas Olalla Vanessa Paulina, Morales Caluña Edgar Rolando, Novillo Luzuriaga 
 
 `q2 · i?` · `associational · r2`
 
-Summary finding from the MCA and cluster analysis of 325 students; the article lists "consistent association between breakfast consumption and good academic performance" among four revealed patterns. No effect size or test statistic is printed.
+Summary finding from the MCA of 325 students and the k-means clustering of 321 of them into four clusters; the article lists "consistent association between breakfast consumption and good academic performance" among four revealed patterns. No effect size or test statistic is printed.
 
 > "(4) consistent association between breakfast consumption and good academic performance. These findings support differentiated intervention strategies for distinct student profiles."
 

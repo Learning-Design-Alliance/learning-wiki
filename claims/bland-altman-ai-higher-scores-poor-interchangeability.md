@@ -53,3 +53,5 @@ Agreement analysis of the same AI–expert score pairs. The article reports wide
 - [Bland–Altman analysis shows peer and instructor scores agree closely, with limits of agreement from -1.17 to +1.16](bland-altman-agreement-peer-instructor.md) — related
 - [Examiners showed no systematic differences between their live and video-based scoring of the same OSCE performances](no-live-video-scoring-bias-osce.md) — related
 - [Test-retest measurement error of GRAS-DK was acceptable apart from a few extreme outliers](gras-dk-test-retest-acceptable-with-outliers.md) — related
+- [At item level, AI and human SME Angoff estimates show minimal systematic bias (mean difference 0.24) but wide limits of agreement (−17.70 to 18.18)](ai-item-level-agreement-angoff-minimal-bias.md) — related
+- [A single AI-generated Angoff estimate is not interchangeable with an individual human SME judgement (single-measure ICC = 0.391)](single-ai-estimate-not-interchangeable-individual-sme.md) — related

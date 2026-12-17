@@ -63,3 +63,5 @@ The review's synthesis of Table 3 modality data across the 30 included studies. 
 - [Live presentation is the most common delivery method for CBL, followed by computer or web-based and mixed modalities](cbl-delivery-methods-frequencies.md) — related
 - [Students suggested a hybrid online-offline teaching format and higher-fidelity simulators to improve the course](student-suggestions-hybrid-teaching-fidelity.md) — related
 - [High-fidelity mannequin or physical-environment simulation showed larger effects than VR sensory-environment simulation, with VP case-based T-ES showing the largest EMM of any modality](mannequin-physical-simulation-larger-effect-than-vr.md) — related
+- [Expert nurses report that single-disease guidelines fail in multimorbidity cases and demand high-fidelity dynamic simulation training](expert-nurses-multimorbidity-simulation-demand.md) — related
+- [Simulation-based education in low-resource settings predominantly uses low-cost, low-fidelity modalities, and fidelity should not be treated as a proxy for pedagogical effectiveness](low-cost-low-fidelity-modalities-predominate.md) — reports the opposite

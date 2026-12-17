@@ -51,3 +51,4 @@ Cross-sectional comparison of 209 orthopedic MCQs from 2023-2024 summative asses
 - [Newer Anthropic and DeepSeek models approach GPT‐4o–o1 accuracy on biomedical MCQs, while Google Gemini and Microsoft Copilot trail the leading companies](llm-company-comparison-biomedical-mcq-accuracy.md) — related
 - [GPT-4 achieves the highest pooled accuracy among LLMs (81%), significantly outperforming GPT-3.5 (60%)](gpt4-highest-accuracy-81-outperforms-gpt35.md) — related
 - [ChatGPT-4.0 answers orthopedics-related MCQs with 70.60% accuracy across 1051 questions](chatgpt-4-orthopedics-mcq-70-6-percent-accuracy.md) — related
+- [ChatGPT-5 outperformed DeepSeek-V3 on grammatical clarity and distractor reasonableness, with small effect sizes](chatgpt5-superior-grammar-distractors-small-effects.md) — related

@@ -57,3 +57,4 @@ Substudy meta-analysis restricted to USMLE questions, using the same random-effe
 - [Large language models achieve a pooled accuracy of 63.69% (95% CI 60.26%-67.06%) in answering dental examination questions](llm-pooled-accuracy-dental-exam-63-69.md) — related
 - [GPT-4 significantly outperforms ChatGPT-3.5 in accuracy on national health licensing examinations](gpt4-outperforms-chatgpt35-licensing-exams.md) — related
 - [ChatGPT achieves 44-64% accuracy across four USMLE-aligned question sets, exceeding the 60% passing benchmark on NBME-Free-Step1](chatgpt-usmle-accuracy-four-datasets.md) — a narrower finding that bears on this claim
+- [GPT-4 significantly outperformed GPT-3.5 and medical students on medical licensing exam questions](gpt-4-outperforms-gpt-3-5-licensing-exam.md) — a narrower finding that bears on this claim

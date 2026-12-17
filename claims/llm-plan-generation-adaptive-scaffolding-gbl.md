@@ -1,7 +1,7 @@
 ---
 type: claim
-title: LLM-generated student plans in a game-based learning environment are valid, with T5 plans closely matching student-created plans and GPT-3.5 producing more diverse plans, supporting real-time adaptive scaffolding
-description: LLM-generated student plans in a game-based learning environment are valid, with T5 plans closely matching student-created plans and GPT-3.5 producing more diverse plans, supporting real-time adaptive scaffolding
+title: In one game-based learning study, T5-generated student plans closely matched student-created plans and GPT-3.5 produced valid but more diverse plans, which the authors read as potential for real-time adaptive scaffolding
+description: In one game-based learning study, T5-generated student plans closely matched student-created plans and GPT-3.5 produced valid but more diverse plans, which the authors read as potential for real-time adaptive scaffolding
 id: llm-plan-generation-adaptive-scaffolding-gbl
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-10-28
 evidence_strength: weak
 newest_evidence: 2025
+source_checked: 2026-12-17
 recheck_by: 2028
 sources:
   - id: wanli-xing-2025
@@ -21,11 +22,11 @@ sources:
     rigour: 2
 ---
 
-# LLM-generated student plans in a game-based learning environment are valid, with T5 plans closely matching student-created plans and GPT-3.5 producing more diverse plans, supporting real-time adaptive scaffolding
+# In one game-based learning study, T5-generated student plans closely matched student-created plans and GPT-3.5 produced valid but more diverse plans, which the authors read as potential for real-time adaptive scaffolding
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` T5's generated plans closely matched students' plans, while GPT-3.5 generated valid but more diverse plans. [→ Wanli Xing 2025](#wanli-xing-2025)

@@ -56,6 +56,7 @@ A concrete recipe set the article offers for institutions seeking to improve stu
 - [Deploy multifaceted preventive measures — extracurricular activities, stressor reduction, social support, and community service — to reduce medical student burnout](multifaceted-burnout-prevention-medical-students.md)
 - [Make burnout interventions readily accessible to students and promote burnout awareness among educators and students](accessible-burnout-support-and-awareness-programs.md)
 - [Implement support and counseling programs that raise satisfaction and motivation, and integrate engagement-promoting activities into learning experiences](support-counseling-programs-for-engagement-and-retention.md)
+- [Universities should run sleep-awareness campaigns, stress-management programs, and workload-reduction measures to support student sleep and academic performance](university-sleep-awareness-stress-management-strategy.md)
 
 ## Examples
 -

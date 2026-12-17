@@ -41,7 +41,7 @@ A face-to-face workshop implementing Peyton's four-step approach for teaching no
 ## Claims
 
 - [Student paramedics who followed blended learning made fewer PPE doffing errors, and faster doffing correlated with more errors](../claims/blended-peyton-fewer-doffing-errors.md) [+W]
-- [No between-group difference in PPE doffing time or knowledge at acquisition after gamified e-learning alone versus blended learning](../claims/no-acquisition-difference-doffing-elearning-vs-blended.md) [~W]
+- [No statistically significant between-group difference in PPE doffing time or knowledge at acquisition after gamified e-learning alone versus blended learning](../claims/no-acquisition-difference-doffing-elearning-vs-blended.md) [~W]
 - [Blended learning improved PPE doffing skill retention and contaminated-zone knowledge retention four to eight weeks after training](../claims/blended-peyton-better-doffing-skill-retention.md) [+W]
 - [Satisfaction and confidence in using PPE were significantly higher after blended learning](../claims/blended-higher-satisfaction-confidence-ppe.md) [+W]
 - [About half of student paramedics performed hand disinfection incorrectly, with no significant difference between groups](../claims/hand-disinfection-errors-common-paramedic-students.md) [~W]

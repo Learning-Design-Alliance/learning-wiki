@@ -29,7 +29,7 @@ A nursing clinical-judgement framework organized around noticing, interpreting, 
 - [Flipped-learning pre-simulation briefing based on Tanner's clinical judgement model increased nursing students' clinical judgement ability relative to a general pre-simulation briefing](../claims/flipped-tanner-briefing-increased-clinical-judgement.md) [+M]
 - [Standardized-patient simulation teaching improves clinical judgment more than traditional teaching across all four C-LCJR subdomains in Chinese nursing students](../claims/sp-simulation-beats-traditional-teaching-clinical-judgment.md) [+M]
 - [Video analysis of the UGIB simulations found the noticing phase most frequently performed and the reflecting phase least frequently performed](../claims/video-analysis-noticing-most-reflecting-least.md) [+M]
-- [Third-year nursing students' clinical reasoning ability scores rose significantly and gradually across three S-PBL sessions, from pre-test to post-test in one uncontrolled pre-post study](../claims/spbl-increased-clinical-reasoning-scores.md) [+M]
+- [Third-year nursing students' clinical reasoning ability scores rose significantly over three S-PBL sessions, with no significant difference between the second and third, in one uncontrolled pre-post study](../claims/spbl-increased-clinical-reasoning-scores.md) [+M]
 
 ## Related Products and Programmes
 -

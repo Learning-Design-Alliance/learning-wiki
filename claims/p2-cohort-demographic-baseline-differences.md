@@ -49,3 +49,4 @@ Baseline comparison of cohorts using the Wilcoxon rank-sum exact test and Fisher
 - [Pharmacy students' performance in virtual versus face-to-face TBL varies depending on course content, academic year, and type of assessment](virtual-tbl-performance-varies-by-year-course-assessment.md) — related
 - [The virtual and traditional groups did not differ significantly in GPA, age or sex at baseline](groups-matched-gpa-age-sex-baseline.md) — related
 - [Lower cumulative GPA was associated with lower clinical competence scores](lower-cgpa-lower-clinical-competence-ethiopia.md) — related
+- [GPA was significantly higher in the video lectures cohort, a baseline difference limiting causal interpretation](gpa-higher-video-lectures-cohort.md) — related

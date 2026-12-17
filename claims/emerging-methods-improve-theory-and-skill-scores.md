@@ -48,3 +48,4 @@ Subgroup analysis of assessment content (Figure 3A) in the meta-analysis of 29 R
 ## Related Claims
 - [Emerging teaching methods (PBL, CBL, FC) significantly improve dental students' exam scores compared to lecture-based learning](emerging-methods-improve-dental-exam-scores.md) — related
 - [Case-based learning and combined emerging methods show non-significant pooled advantages over lecture-based learning](cbl-combined-methods-nonsignificant-dental.md) — related
+- [Combined CBL interventions yield larger effects than standalone CBL on theoretical knowledge (SMD 1.29 vs 0.44)](combined-cbl-larger-effect-than-standalone.md) — related

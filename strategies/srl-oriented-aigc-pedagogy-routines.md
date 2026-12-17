@@ -67,6 +67,7 @@ The article recommends that instructors scaffold self-regulated learning by desi
 - [Integrate structured guidance on responsible, critical AI use alongside self-directed learning approaches](structured-guidance-responsible-critical-ai-use-nursing.md)
 - [Embed AI tools into disciplinary teaching to develop critical literacies and produce 'maximally intelligent users' rather than uncritical acceptors of AI output.](embed-ai-critical-literacy-disciplinary-context.md)
 - [Scaffold feedback literacy with short modelling activities so learners can translate reflective prompts into action](scaffolded-feedback-literacy-modelling-strategy.md)
+- [Embed teacher-guided, verification-focused AI routines into blended PBL nursing courses](teacher-guided-verification-ai-pbl-nursing.md)
 
 ## Examples
 -

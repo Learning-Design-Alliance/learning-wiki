@@ -52,3 +52,4 @@ Cross-sectional questionnaire study of 118 fourth-year dental students across tw
 - [Students' weakest knowledge areas are replantation timing and appropriate transport media for avulsed teeth](weakest-areas-replantation-and-transport-medium.md) — a narrower finding that bears on this claim
 - [Chinese dental undergraduates and residents have limited knowledge of correct emergency treatment for TDIs in immature permanent teeth](dental-students-limited-tdi-emergency-knowledge.md) — related
 - [Dental students show strongly positive attitudes toward TDI management and want more training](positive-attitudes-toward-tdi-management.md) — related
+- [Only 9.9% of professionals felt capable of replanting an avulsed permanent tooth, and longer professional experience was associated with lower knowledge levels](low-replantation-confidence-experience-knowledge-decay.md) — related

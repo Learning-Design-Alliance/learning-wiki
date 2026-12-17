@@ -51,3 +51,4 @@ Correlational analysis of paired checklist and GRS scores from 36 students acros
 - [Bland-Altman analysis shows a systematic positive bias of about 10 percentage points in favor of GRS over checklists](bland-altman-grs-positive-bias-osce.md) — related
 - [Global rating scores correlate strongly positively with checklist scores (r = 0.78)](global-rating-checklist-correlation-cvc.md) — related
 - [GRS identifies station-level failures that checklist scores do not capture in a high-stakes OSCE](grs-discriminates-station-failures-checklists-miss.md) — reports the opposite
+- [Checklist scores converge strongly with Global Rating Scale ratings (ρ = 0.838; ρ = 0.794 between independent raters)](checklist-grs-convergent-validity-rho.md) — related

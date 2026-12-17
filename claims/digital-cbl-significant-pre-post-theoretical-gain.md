@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Experimental-group trainees' theoretical implantology knowledge scores rose significantly from pre-course to post-course in a single-group pre-post study with no comparison group"
-description: "Experimental-group trainees' theoretical implantology knowledge scores rose significantly from pre-course to post-course in a single-group pre-post study with no comparison group"
+title: "Experimental-group trainees' theoretical implantology knowledge scores rose significantly from pre-course to post-course in a within-group pre-post comparison; the only comparison group was six already-trained doctors tested after the course"
+description: "Experimental-group trainees' theoretical implantology knowledge scores rose significantly from pre-course to post-course in a within-group pre-post comparison; the only comparison group was six already-trained doctors tested after the course"
 id: digital-cbl-significant-pre-post-theoretical-gain
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: cai-z-2025
     resource: "https://doi.org/10.1186/s12909-025-08176-6"
@@ -20,11 +21,11 @@ sources:
     rigour: 1
 ---
 
-# Experimental-group trainees' theoretical implantology knowledge scores rose significantly from pre-course to post-course in a single-group pre-post study with no comparison group
+# Experimental-group trainees' theoretical implantology knowledge scores rose significantly from pre-course to post-course in a within-group pre-post comparison; the only comparison group was six already-trained doctors tested after the course
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Within the experimental group, the post-course standardized test score (9.50 ± 0.84) was significantly higher than the pre-course score (6.33 ± 1.03), t = 5.84, P = 0.002. [→ Cai Z 2025](#cai-z-2025)
@@ -37,7 +38,7 @@ Cai Z, Liu Y. (2025). A pilot study of digital technology combined with case-bas
 
 `q2 · i?` · `causal · r1`
 
-Within-group pre/post comparison in the pilot study of six attending doctors trained with digital navigation plus CBL, scored on a ten-question standardized test. The article reports the significant within-group gain with t = 5.84, P = 0.002; no effect size is printed.
+Within-group pre/post comparison in the pilot study of six attending doctors trained with digital navigation plus CBL, scored on a ten-question standardized test. The article reports the significant within-group gain with t = 5.84, P = 0.002; no effect size is printed. The study also had a non-randomised control group of six attending doctors who had already completed traditional specialist training; it was tested only after the course, and its post-course score did not differ significantly (9.50 ± 0.84 in both), so the knowledge gain rests on the within-group comparison.
 
 > "The average test score before the course in the experimental group was 6.33 ± 1.03, and the average post-course score was 9.50 ± 0.84. The difference was statistically significant (t = 5.84, P = 0.002), indicating a measurable improvement in theoretical knowledge"
 

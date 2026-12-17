@@ -46,5 +46,5 @@ This is the author's conceptual description of the project's main features, not 
 
 ## Related Claims
 - [WWSL gives students around-the-clock access to experimental setups and lets any Internet-connected student participate regardless of location](wwsl-around-the-clock-and-location-independent-access.md) — related
-- [In one qualitative interview study, science teachers report that AI tools let students experience risky or inaccessible phenomena and practise virtually before real lab work](ai-enables-authentic-contextualized-science-experiences.md) — a broader claim this one bears on
+- [In one qualitative study of interviews and open-ended questionnaires, science teachers report that AI tools let students experience risky or inaccessible phenomena and practise virtually before real lab work](ai-enables-authentic-contextualized-science-experiences.md) — a broader claim this one bears on
 - [Direct and interactive visualization of complex invisible phenomena is reported effective for learning in pilot qualitative experiences](direct-interactive-visualization-effective-pilot.md) — a broader claim this one bears on

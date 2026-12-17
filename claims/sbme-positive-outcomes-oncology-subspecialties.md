@@ -65,7 +65,7 @@ Narrative review discussion citing references [31,32] (systematic reviews by Coo
 
 ## Related Claims
 - [VR-based training with radiation field visualization received significantly higher ratings for radiation understanding and visualization than conventional training (r=0.878)](vr-radiation-visualization-higher-understanding-ratings.md) — a narrower finding that bears on this claim
-- [CBE-MDT teaching improves final exam scores compared with traditional teaching in radiation oncology rotations](cbe-mdt-improves-exam-scores-radiation-oncology.md) — a narrower finding that bears on this claim
+- [A 2024 cohort taught with CBE-MDT scored higher on final exams than a 2023 cohort taught traditionally in radiation oncology rotations](cbe-mdt-improves-exam-scores-radiation-oncology.md) — a narrower finding that bears on this claim
 - [In one group measured before and after, learning satisfaction and self-evaluation ratings were significantly higher after VR-based training than after conventional training](vr-training-higher-satisfaction-self-evaluation.md) — a narrower finding that bears on this claim
 - [CBE-MDT teaching improves case analysis and practical performance subcomponents of the exam](cbe-mdt-case-analysis-practical-performance.md) — a narrower finding that bears on this claim
 - [No significant differences between VR-based and conventional training in operational understanding, technical skills, or system usability](no-difference-operational-skills-usability.md) — related
@@ -74,3 +74,4 @@ Narrative review discussion citing references [31,32] (systematic reviews by Coo
 - [SBME significantly improves undergraduate medical students' practical operation performance compared with control practice](sbme-improves-practical-operation-scores.md) — a narrower finding that bears on this claim
 - [Systematic review evidence cited: virtual patient education is more effective than traditional education for acquiring clinical skills and knowledge](virtual-patients-more-effective-than-traditional-education.md) — related
 - [A review reports that all 17 included studies of computer-based communication training showed self-efficacy and knowledge learning effects](review-17-studies-elearning-communication-effects.md) — related
+- [Undergraduate oncology teaching at the University of Granada is delivered on a system-by-system basis, which the authors link to difficulties learning general principles of pathobiology](granada-oncology-teaching-system-by-system.md) — related

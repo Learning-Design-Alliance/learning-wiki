@@ -72,3 +72,4 @@ Subgroup analysis of skill performance by participant seniority (Supplement 5). 
 - [Residents with three or more years of training outperformed first-two-year residents in the Opioid Side Effects domain, but not overall](senior-residents-better-opioid-side-effects-domain.md) — related
 - [Simulation-based training benefits are greater for residents under 26 years old](simulation-benefit-younger-residents-under-26.md) — related
 - [HF and LF simulation training produce equivalent gains in theoretical ALS knowledge in fourth-year medical students](hf-lf-simulation-equivalent-knowledge-gains.md) — related
+- [Third-to-fourth year and final year nursing students generally show higher pressure injury knowledge than first- or second-year students, though scores remain variable](cl-final-year-higher-pi-knowledge-variable.md) — related

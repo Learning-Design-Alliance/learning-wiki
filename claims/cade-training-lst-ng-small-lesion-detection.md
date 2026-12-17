@@ -46,3 +46,4 @@ Secondary LST-morphology analysis in the 6000-patient retrospective cohort: the 
 
 ## Related Claims
 - [AI-trained endoscopists surpassed the aspirational sessile lesion detection rate threshold of 10% (12.5% vs 7.1%) and were almost twofold more likely to achieve high SDR](cade-training-sdr-surpassed-aspirational-threshold.md) — related
+- [AI-assisted training improves SUV measurement, lesion localization, and diagnostic impression, but not lesion size measurement, morphological description, or number of lesions detected](ai-petct-dimension-level-gains-selective.md) — related

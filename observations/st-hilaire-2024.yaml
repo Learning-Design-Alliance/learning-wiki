@@ -1,0 +1,366 @@
+# St. Hilaire, Chan & Ahn (2024): guessing as a learning intervention, a preregistered
+# meta-analysis of the prequestion effect (published online 28 August 2023).
+#
+# Recorded: the overall specific effect (memory for the prequestioned material) and
+# general effect (memory for material no prequestion asked about), and the participant-
+# age moderator of each (Tables 2-3, pp. 429-430). Effect sizes are the authors' Hedges'
+# g against control groups that received no prequestions; QB is the authors' between-
+# levels test. Nothing is converted.
+#
+# The key keeps the issue year (2024, vol. 31) as the citation does.
+#
+# Read from the publisher's open-access PDF.
+
+schema_version: 2
+study:
+  key: st-hilaire-2024
+  citation: 'St. Hilaire, K. J., Chan, J. C. K., & Ahn, D. (2024). Guessing as a learning intervention:
+    A meta-analytic review of the prequestion effect. Psychonomic Bulletin & Review, 31, 411–441. Published
+    online 28 August 2023.'
+  doi: 10.3758/s13423-023-02353-8
+  design:
+    family: meta-analysis
+    design_detail: >-
+      Preregistered meta-analysis of experiments in which learners answered or read prequestions before
+      studying material, against a control condition without prequestions (study only, extended study
+      time or a mock pretest), with a later retention test. Separate pooled effects for prequestioned
+      (specific) and nontested (general) material, categorical moderators tested by QB and continuous
+      ones by meta-regression.
+    preregistration:
+      status: preregistered
+      registry: Open Science Framework (OSF)
+      source_quote: All methods and predictions underlying this meta-analysis were pre-registered on the
+        Open Science Framework (OSF; https://osf.io/69jqx/
+  synthesis:
+    model: Random effects, DerSimonian-Laird; Knapp-Hartung adjusted confidence intervals (R package meta)
+    heterogeneity_statistic: I2, tau2 and Q
+    reporting_guideline: PRISMA (flow diagram, Fig. 3)
+    search:
+      databases:
+      - PsycINFO
+      - ERIC
+      - Scopus
+      - ProQuest Dissertations and Theses
+      - PsycArticles
+      date_range: Searches March 2021 and August 2021; no start date stated
+      records_included: 76
+    inclusion:
+    - At least one condition received prequestions before the study phase
+    - A retention test reported
+    - Prequestion (not pretesting-with-feedback) design
+    - Available in English
+    - Sufficient data to compute the specific and/or general effect
+    data_handling:
+    - One effect size per study where conditions shared one control; separate effects for fully matched
+      controls
+    - Nine research groups asked for unpublished data; five provided data
+    - Effect sizes extracted from figures where descriptives were not printed
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-15'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+evidence_base:
+  unit: reports
+  size:
+    value: 76
+    unit: reports
+  additional_sizes:
+  - value: 7902
+    unit: participants
+    note: participants contributing to the specific-effect analyses
+  - value: 7705
+    unit: participants
+    note: participants contributing to the general-effect analyses
+  - value: 97
+    unit: effect-sizes
+    note: effect sizes in the overall specific-effect model
+  - value: 91
+    unit: effect-sizes
+    note: effect sizes in the overall general-effect model
+  population:
+    description: 'Participants in prequestion experiments: mostly adults (77 of 97 specific-effect sizes),
+      the rest grade-school children.'
+    age_or_stage: coded adults vs grade-school children
+    age: unreported
+  context:
+    setting: Laboratory and classroom studies with text or audiovisual learning materials
+  variation:
+  - dimension: Record type
+    distribution: 42 journal articles, 24 unpublished theses or dissertations, six conference presentations,
+      four unpublished datasets
+  arms:
+  - id: prequestions
+    description: Prequestions given before the study phase, answered (guessed) or read only
+  - id: no-prequestion-control
+    description: 'No prequestions: study only, extended study time, or a mock pretest of unrelated questions'
+comparisons:
+- id: prequestions-vs-control-specific
+  kind: between-groups
+  index_arm: prequestions
+  reference_arm: no-prequestion-control
+  description: Retention of prequestioned material, prequestions against control (between- and within-subjects
+    designs pooled).
+- id: prequestions-vs-control-general
+  kind: between-groups
+  index_arm: prequestions
+  reference_arm: no-prequestion-control
+  description: Retention of material not prequestioned, prequestions against control.
+observations:
+- id: specific-effect-overall
+  comparison_ref: prequestions-vs-control-specific
+  sample:
+    value: 7902
+    unit: participants
+  outcome:
+    construct: Retention of the prequestioned material
+    source_language: the specific prequestion effect
+    measure: Retention-test performance on items asked as prequestions, prequestion condition against
+      no-prequestion control
+    scale: Hedges' g
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time: &id001
+    label: retention test after the study phase; retention intervals from minutes to longer delays across
+      studies
+  result:
+    measure_type: hedges_g
+    estimate: 0.54
+    ci_lower: 0.42
+    ci_upper: 0.66
+    interval_type: confidence
+    k:
+      value: 97
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 80
+      unit: percent
+      interpretation: tau2 = .21, Q = 489.98, p < .001
+    publication_bias:
+      method: Egger's test; PET-PEESE; published vs unpublished
+      p_value: .172 (Egger)
+      finding: No funnel asymmetry; PEESE-adjusted g = 0.45; published 0.59 vs unpublished 0.49, not significantly
+        different
+    model: Random effects, DerSimonian-Laird; Knapp-Hartung adjusted confidence intervals (R package meta)
+    note: p < .001. 85% of the effect sizes were positive.
+  moderators:
+    reported:
+    - variable: Participant age group
+      relationship: Larger for adults (g .62) than grade-school children (g .22)
+      source_quote: The age group moderator showed that adult participants (g = 0.62) tended to produce
+        a large specific effect than grade school children (g = 0.22), p = .020.
+    - variable: Guessing the prequestion answer
+      relationship: Larger when learners guessed (g .65) than when they only read the prequestions (g
+        .22)
+      source_quote: a greater specific effect when participants were asked to guess the answer to the
+        prequestions during the pre-study phase (g = 0.65) than when they were not (g = 0.22), p < .001.
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: The pooled effect size for the specific effect was g = 0.54 [0.42, 0.66], providing solid
+    evidence that prequestions enhance learning of the tested material (k = 97), p < .001.
+  source_location: Results, Overall effect size, p. 425; Table 2, p. 429
+- id: general-effect-overall
+  comparison_ref: prequestions-vs-control-general
+  sample:
+    value: 7705
+    unit: participants
+  outcome:
+    construct: Retention of material not asked as a prequestion
+    source_language: the general prequestion effect
+    measure: Retention-test performance on nontested material, prequestion condition against no-prequestion
+      control
+    scale: Hedges' g
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time: *id001
+  result:
+    measure_type: hedges_g
+    estimate: 0.04
+    ci_lower: -0.04
+    ci_upper: 0.11
+    interval_type: confidence
+    k:
+      value: 91
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 60
+      unit: percent
+      interpretation: tau2 = .07, Q = 225.92
+    publication_bias:
+      method: Egger's test; PET-PEESE
+      p_value: .964 (Egger)
+      finding: No funnel asymmetry; PET-adjusted g = 0.04
+    model: Random effects, DerSimonian-Laird; Knapp-Hartung adjusted confidence intervals (R package meta)
+    note: p = .349. 54% of studies showed positive effects.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: In stark contrast to the specific effect, there was virtually no evidence for the general
+    effect, g = 0.04 [−0.04, 0.11], as 54% of studies showed positive effects and 46% of studies showed
+    either no effect or a negative effect (k = 91; see Fig. 5), p = .349.
+  source_location: Results, Overall effect size, p. 425; Table 3, p. 430
+- id: specific-effect-adults
+  comparison_ref: prequestions-vs-control-specific
+  outcome:
+    construct: Retention of the prequestioned material
+    source_language: the specific prequestion effect
+    measure: Retention-test performance on items asked as prequestions, prequestion condition against
+      no-prequestion control
+    scale: Hedges' g
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time: *id001
+  result:
+    measure_type: hedges_g
+    estimate: 0.62
+    ci_lower: 0.5
+    ci_upper: 0.74
+    interval_type: confidence
+    k:
+      value: 77
+      unit: effect-sizes
+    model: Random effects, DerSimonian-Laird; Knapp-Hartung adjusted confidence intervals (R package meta)
+    note: Level of the participant-age moderator; QB = 5.45, p = .020 for the difference between age groups.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Participant Age 5.45 .020 Adults 77 0.62 [0.50, 0.74] Grade School Children 20 0.22 [-0.11,
+    0.56]
+  source_location: Table 2, p. 429
+- id: specific-effect-grade-school-children
+  comparison_ref: prequestions-vs-control-specific
+  outcome:
+    construct: Retention of the prequestioned material
+    source_language: the specific prequestion effect
+    measure: Retention-test performance on items asked as prequestions, prequestion condition against
+      no-prequestion control
+    scale: Hedges' g
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time: *id001
+  result:
+    measure_type: hedges_g
+    estimate: 0.22
+    ci_lower: -0.11
+    ci_upper: 0.56
+    interval_type: confidence
+    k:
+      value: 20
+      unit: effect-sizes
+    model: Random effects, DerSimonian-Laird; Knapp-Hartung adjusted confidence intervals (R package meta)
+    note: Level of the participant-age moderator; QB = 5.45, p = .020. The authors caution against strong
+      conclusions from the borderline p value and the 20 effect sizes in this category.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Participant Age 5.45 .020 Adults 77 0.62 [0.50, 0.74] Grade School Children 20 0.22 [-0.11,
+    0.56]
+  source_location: Table 2, p. 429; caution p. 427
+- id: general-effect-adults
+  comparison_ref: prequestions-vs-control-general
+  outcome:
+    construct: Retention of material not asked as a prequestion
+    source_language: the general prequestion effect
+    measure: Retention-test performance on nontested material, prequestion condition against no-prequestion
+      control
+    scale: Hedges' g
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time: *id001
+  result:
+    measure_type: hedges_g
+    estimate: 0.02
+    ci_lower: -0.06
+    ci_upper: 0.1
+    interval_type: confidence
+    k:
+      value: 73
+      unit: effect-sizes
+    model: Random effects, DerSimonian-Laird; Knapp-Hartung adjusted confidence intervals (R package meta)
+    note: Level of the participant-age moderator; QB = 0.70, p = .403.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Participant Age 0.70 .403 Adults 73 0.02 [-0.06, 0.10] Grade School Children 18 0.11 [-0.11,
+    0.33]
+  source_location: Table 3, p. 430
+- id: general-effect-grade-school-children
+  comparison_ref: prequestions-vs-control-general
+  outcome:
+    construct: Retention of material not asked as a prequestion
+    source_language: the general prequestion effect
+    measure: Retention-test performance on nontested material, prequestion condition against no-prequestion
+      control
+    scale: Hedges' g
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time: *id001
+  result:
+    measure_type: hedges_g
+    estimate: 0.11
+    ci_lower: -0.11
+    ci_upper: 0.33
+    interval_type: confidence
+    k:
+      value: 18
+      unit: effect-sizes
+    model: Random effects, DerSimonian-Laird; Knapp-Hartung adjusted confidence intervals (R package meta)
+    note: Level of the participant-age moderator; QB = 0.70, p = .403.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Participant Age 0.70 .403 Adults 73 0.02 [-0.06, 0.10] Grade School Children 18 0.11 [-0.11,
+    0.33]
+  source_location: Table 3, p. 430
+not_yet_extracted:
+- The other categorical moderators in Tables 2-3 and the meta-regressions in Tables 4-5.

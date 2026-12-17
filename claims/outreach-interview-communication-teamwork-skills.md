@@ -54,3 +54,4 @@ Qualitative coding of 35 interviews using 64 codes in MAXQDA, with code frequenc
 - [Mixed interprofessional group training promoted mutual respect, understanding of roles, and appreciation of teamwork among ED participants](interprofessional-mixed-groups-mutual-respect-consent-training.md) — related
 - [Students most frequently named collaboration as the competence required for the practice task](collaboration-most-named-required-competence.md) — related
 - [Interpersonal empathy developed to a lesser extent than the other skills in the intervention](empathy-least-developed-sel-pe.md) — related
+- [Faculty report integrating communication and teamwork skills most frequently and leadership skills least frequently](non-technical-competency-integration-frequencies.md) — related

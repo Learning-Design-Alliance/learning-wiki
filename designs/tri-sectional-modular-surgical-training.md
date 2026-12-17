@@ -47,7 +47,8 @@ The SERGS pilot curriculum organizes training into three consecutive modules: a 
 4. **Logbook & video-case certification** (certify competence): [Performance-Based Assessment](../elements/performance-based-assessment.md). Submits logbook and video cases of performed procedures for assessment to obtain certification.
 
 ## Related Designs
-- 
+
+- [Two-day structured surgical skills workshop integrating didactic teaching, live demonstration, and supervised low-fidelity simulation](fthk-two-day-surgical-skills-workshop.md)
 
 ## Examples
 -

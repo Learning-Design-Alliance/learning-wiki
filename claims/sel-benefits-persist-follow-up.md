@@ -25,7 +25,7 @@ sources:
     author: "Bierman, K. L., Heinrichs, B. S., Welsh, J. A., Jones, D. E., & Crowley, D. M."
     q: 3
     i: 1
-    n: "356 randomized; 263 (74%) retained at follow-up"
+    n: "44 classrooms randomized; 356 children enrolled; 263 (74%) retained at follow-up"
     kind: causal
     rigour: 2
   - id: greenberg-2023
@@ -42,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 1 causal `r2`, 1 quant-synthesis `r?`, 1 review `r2` · `q3`–`q4` · `i1` small
-> **Currency** · newest study 2026 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 Students who participate in social-emotional learning (SEL) programs retain gains in skills, attitudes, and behavior after the program ends, rather than showing only immediate post-intervention effects.
 
@@ -68,7 +68,7 @@ This meta-analysis pooled 82 school-based, universal SEL interventions (kinderga
 
 Bierman, K. L., Heinrichs, B. S., Welsh, J. A., Jones, D. E., & Crowley, D. M. (2026). Promoting resilience with social–emotional learning: Young adult follow-up of a preschool randomized-controlled trial. *American Psychologist*. Advance online publication. [doi:10.1037/amp0001765](https://doi.org/10.1037/amp0001765)
 
-`q3 · randomized controlled trial, follow-up analyses pre-registered (Registry of Efficacy and Effectiveness Studies #16840)` · `i1 · small-to-moderate effect, d=.21 to .33` · `n=356 randomized; 263 (74%) retained at follow-up` · `causal · r2`
+`q3 · randomized controlled trial, follow-up analyses pre-registered (Registry of Efficacy and Effectiveness Studies #16840)` · `i1 · small-to-moderate effect, d=.21 to .33` · `n=44 classrooms randomized; 356 children enrolled; 263 (74%) retained at follow-up` · `causal · r2`
 
 This RCT randomly assigned Head Start classrooms to receive an SEL- and language-enriched curriculum (Head Start REDI) or usual practice, enrolling 356 low-income preschoolers (mean age 4.49 years at entry). Outcomes were reassessed when participants were young adults, age 21–22 — roughly 17 years after the preschool intervention ended — with 74% of the original sample retained. The intervention group showed statistically significant advantages on 7 of 11 measures of young adult well-being (including conduct problems, depressive symptoms, loneliness, empathy, emotional support, and life satisfaction), with effect sizes in the small-to-moderate range, and the preschool intervention also buffered the negative impact of adverse childhood experiences on adult social adjustment.
 
@@ -170,5 +170,5 @@ Open questions: how large effects remain beyond the typical 1–2 year follow-up
 - [Universal school-based mental health promotion programs show varied positive outcomes in 27 of 29 reviewed studies](school-mental-health-promotion-varied-positive-outcomes.md) — related
 - [Effects of adolescent SEL programs on self-regulation and interpersonal skills appear greater when evaluation occurs later after the intervention](sel-self-regulation-effects-greater-at-later-evaluation.md) — related
 - [SEL program effects persist at follow-up (ES = 0.27), but conduct problems show no significant follow-up effect](japanese-sel-follow-up-effects.md) — possibly the same claim (merge candidate)
-- [The SEL intervention did not significantly improve positive identity or any other developmental asset or well-being category](sel-intervention-no-positive-identity-gain.md) — reports the opposite
+- [The SEL intervention did not significantly improve positive identity or any other developmental asset or well-being category except social competencies](sel-intervention-no-positive-identity-gain.md) — reports the opposite
 - [Training-related improvements were retained at post-training follow-ups, which were reported in 8/13 articles ranging from 4 days to 7 months](cbat-retention-of-learning-follow-ups.md) — a narrower finding that bears on this claim

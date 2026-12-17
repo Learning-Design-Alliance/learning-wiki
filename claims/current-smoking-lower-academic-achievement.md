@@ -51,3 +51,4 @@ Multivariate logistic regression in the cross-sectional study of 563 adolescents
 - [Higher adherence to the Mediterranean diet is associated with higher odds of high academic achievement among Lebanese adolescents](mediterranean-diet-adherence-academic-achievement-lebanon.md) — related
 - [Non-Jordanian students have lower odds of high academic performance than Jordanian students](non-jordanian-students-lower-odds-high-cgpa.md) — related
 - [Boys show slightly better cognitive performance than girls, with girls less likely to achieve high cognitive performance after adjustment](gender-gap-cognitive-performance-taabo-children.md) — related
+- [Smokers had lower GPA than non-smokers, with the association attenuated in a sensitivity analysis](smoking-gpa-attenuated-sensitivity.md) — related

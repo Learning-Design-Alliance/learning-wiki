@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/xr-metrics-two-domains-gaze-distinct-construct.md
+---
+
+# Revision history: [claims/xr-metrics-two-domains-gaze-distinct-construct](../claims/xr-metrics-two-domains-gaze-distinct-construct.md)
+
+### 2026-12-17 · ingest · process:wiki-ingest
+Ingested from pmc-13746404 (From XR-derived performance metrics to an objective performance score in point-of-care ultrasound.) via eval_harness.py + ingest_extractions.py

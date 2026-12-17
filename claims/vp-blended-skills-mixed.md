@@ -77,7 +77,7 @@ Random-effects meta-analysis of blended-learning skills outcomes. The pooled "SM
 
 ## Related Claims
 
-- [Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD=0.73)](vp-blended-knowledge-advantage.md) — related
+- [Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD 0.73 in Kononowicz et al. 2019, 0.62 in Vallée et al. 2020)](vp-blended-knowledge-advantage.md) — related
 - [Virtual patients are more effective than traditional education for skills outcomes (pooled SMD=0.90)](vp-traditional-skills-advantage.md) — reports the opposite
 - [Virtual patients show larger effects when replacing passive traditional learning (lectures, reading) than active learning (group discussion, mannequin-based)](vp-passive-versus-active-comparison.md) — related
 - [Virtual patients are as effective as traditional education for knowledge outcomes (pooled SMD=0.11)](vp-traditional-knowledge-no-difference.md) — related

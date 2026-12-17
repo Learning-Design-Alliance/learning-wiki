@@ -53,4 +53,4 @@ Survey-based secondary analysis of the VR-trained subgroup (n = 22) using Leppin
 - [Cueing did not reduce learners' self-rated cognitive load in the immersive VR dual-task environment](vr-cueing-no-cognitive-load-reduction.md) — related
 - [Extraneous load showed low internal consistency (α = 0.283), limiting its interpretability in this VR anatomy context](incarne-extraneous-load-poor-reliability.md) — related
 - [Time to complete the VR chest tube simulation decreases progressively across four trials (14.7 to 5.3 minutes)](vr-simulation-learning-curve-time-decrease.md) — related
-- [Informed rating after CLT training validly differentiates intrinsic, extraneous, and germane cognitive load across learning scenarios](informed-rating-valid-differentiated-load.md) — related
+- [Informed rating after CLT training differentiated intrinsic, extraneous and germane cognitive load across learning scenarios as the designs intended, evidence that it seems to be a valid measure](informed-rating-valid-differentiated-load.md) — related

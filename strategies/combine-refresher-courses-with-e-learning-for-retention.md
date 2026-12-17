@@ -49,6 +49,7 @@ A forward-looking recommendation from the Discussion: future studies should pair
 - [Provide easily accessible, low-cost refresher training such as e-learning to maintain BLS/AED skills after initial training](accessible-low-cost-elearning-refresher-bls.md)
 - [Combine RCDP with additional reinforcement methods to sustain long-term skill retention](combine-rcdp-with-reinforcement-for-retention.md)
 - [Schedule top-up or refresher sessions after short SBE workshops to maintain knowledge gains](top-up-sessions-maintain-sbe-gains.md)
+- [Incorporate structured reinforcement combining refresher education with clinical application into ultrasound training programs](structured-reinforcement-refresher-plus-clinical-use.md)
 
 ## Examples
 -

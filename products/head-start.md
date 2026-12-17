@@ -34,7 +34,7 @@ Head Start is a federally funded U.S. programme providing education, health, nut
 - [Head Start shows no discernible effects on social-emotional development for 3- and 4-year-old children](../claims/head-start-no-discernible-social-emotional-effects.md) [-M]
 - [Head Start has potentially positive effects on general reading achievement for 3- and 4-year-old children, based on parent-rated emergent literacy](../claims/head-start-potentially-positive-reading-achievement.md) [+M]
 - [Supplemental analyses show statistically significant positive Head Start effects on one social-emotional subscale and two mothers' race/ethnicity subgroup comparisons for the 3-year-old cohort](../claims/head-start-supplemental-subgroup-subscale-effects.md) [+M]
-- [Among Tulsa students, pre-K attendance but not Head Start attendance was associated with missing less school and with being less likely to fail courses or be retained in grade through high school](../claims/tulsa-prek-high-school-engagement-outcomes.md) [+M]
+- [Among Tulsa students, pre-K attendance but not Head Start attendance was associated with missing less school and with being less likely to fail courses or be retained in grade through the junior year of high school](../claims/tulsa-prek-high-school-engagement-outcomes.md) [+M]
 
 ## Related Products and Programmes
 -

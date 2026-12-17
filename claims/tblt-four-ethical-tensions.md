@@ -59,3 +59,4 @@ Findings from the TBLT section of the thematic analysis. Teachers reported scaff
 - [Advanced technology's hyperinteractivity can intensify social inequality in education](hyperinteractivity-can-intensify-inequality.md) — related
 - [Tasks can be designed to create a perceived trade-off between accuracy and realism that requires sensemaking to resolve](accuracy-realism-task-design.md) — related
 - [In an advanced astrophysics laboratory, students framed a constrained GenAI tutor through five principal functions: interface interpreter, warrant organiser, report scaffold, unstable authority and resource whose traces may appear in downstream reports](genai-five-functions-advanced-lab.md) — related
+- [Novice and advanced beginner nurses report cognitive overload in nutritional care and demand systematic procedural scaffolding](novice-cognitive-overload-procedural-scaffolding-nutritional-care.md) — related

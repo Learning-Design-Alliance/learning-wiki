@@ -136,6 +136,8 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Puzzle-based card-sorting and sequencing activities organizing the sequential EBM decision-making pathway](../designs/puzzle-card-sorting-ebm-sequence-pattern.md)
 - [Stellenbosch 12-week fully online EBM module for Family Medicine registrars](../designs/stellenbosch-12-week-online-ebm-module.md)
 - [TCLEBL: an integrated team-, case-, lecture- and evidence-based learning model for medical postgraduate education](../designs/tclebl-integrated-learning-model.md)
+- [EBVM written assignment and rounds on the DERM and FAMS clinical rotations](../designs/ebvm-clinical-rotation-assignment-derm-fams.md)
+- [Five-step operationalization of evidence-based veterinary medicine as sequential clinical competencies](../designs/ebvm-five-step-operationalization-framework.md)
 
 ## Key Sources
 - Albarqouni Loai, Hoffmann Tammy, Glasziou Paul. (2018). Evidence-based practice educational intervention studies: a systematic review of what is taught and how it is measured. BMC Medical Education. https://doi.org/10.1186/s12909-018-1284-1

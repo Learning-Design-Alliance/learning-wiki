@@ -43,7 +43,7 @@ The article concludes that "Peer discussion following individual video review ca
 - [Among low-baseline-performing students, preceptor feedback yields a pronounced improvement in patient–physician interaction scores](../claims/low-performers-preceptor-feedback-improves-ppi.md) [+W]
 - [Precepted video review and video review with supervised peer discussion produce equivalent post-remediation OSCE scores and self-efficacy gains](../claims/precepted-review-equals-peer-discussion-osce-gains.md) [+W]
 - [Students report higher educational satisfaction with precepted video review than with peer discussion](../claims/precepted-review-higher-satisfaction-than-peer-discussion.md) [+W]
-- [Video-based remediation significantly improves total and subcomponent OSCE scores and self-efficacy of final-year medical students](../claims/video-remediation-improves-osce-scores-self-efficacy.md) [+W]
+- [Final-year medical students' total and subcomponent OSCE scores and self-efficacy rose significantly across a clerkship with video-based remediation, in an uncontrolled pre/post comparison](../claims/video-remediation-improves-osce-scores-self-efficacy.md) [+W]
 
 ## Related Strategies
 

@@ -23,7 +23,7 @@ A physical, modular quantum-computing education toolkit developed by Abhishek Pu
 
 ### Claims
 
-- [Deployment of the ENSAR methodology via the Qureka! Box produced an average grade increase of 3.91 points on a 10-point assessment across seven groups](../claims/qureka-box-ensar-average-grade-increase-3-91-points.md) [+M]
+- [After ENSAR-based sessions with the Qureka! Box, seven groups' grades on a 10-point assessment rose by an average of 3.91 points, in an uncontrolled pre/post comparison](../claims/qureka-box-ensar-average-grade-increase-3-91-points.md) [+M]
 - [Groups starting with little prior knowledge showed notable grade improvements, with undergraduate Groups 3 and 4 showing the greatest increments and quantum-professional Group 6 lower ones](../claims/ensar-gains-largest-for-low-prior-knowledge-groups.md) [+W]
 
 ## Related Products and Programmes

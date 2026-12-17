@@ -67,6 +67,7 @@ A 12-week rotation design in which weekly multidisciplinary teaching sessions ar
 - [Multidisciplinary team teaching as a mechanism for communication, clinical reasoning, and collaborative decision-making](mdt-teaching-collaborative-competencies.md)
 - [Small-group simulation with peer-assisted learning for delineation training](small-group-pal-simulation-delineation.md)
 - [Four-week progressive scaffolded case-based curriculum: foundations, planning, simulation, then evaluation](four-week-scaffolded-cbd-curriculum.md)
+- [Near-peer role distribution with resident physicians as moderators in case-based learning](near-peer-resident-moderator-role-distribution.md)
 
 ## Examples
 -

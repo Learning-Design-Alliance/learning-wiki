@@ -49,7 +49,7 @@ Cross-case analysis across the three identified innovation cases from 28 intervi
 - [Domain Context](../learner-variables/domain-context.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [Virtual care placements uniquely developed niche communication skills, including virtual group facilitation and virtual client communication](virtual-care-niche-communication-competencies.md) — a narrower finding that bears on this claim
+- [Learners and preceptors reported niche communication skills developed through virtual care placements, including virtual group facilitation and virtual client communication](virtual-care-niche-communication-competencies.md) — a narrower finding that bears on this claim
 - [United States case: a grassroots network sustained and scaled active-learning innovations through leadership and networks rather than research, but remained at second-order change](remake-learning-network-scaled-without-research.md) — related
 - [Colorado uses a local-first, state-supported model in which districts and local providers initiate cross-sector work and state policy scales successful innovations](colorado-local-first-state-supported-model.md) — related
 - [Innovative fieldwork placements during the COVID-19 pandemic (administration, intrapreneurship, and virtual care cases) supported competency development in occupational therapy learners, though development was complex and contextually based](innovative-fieldwork-supported-competency-development-pandemic.md) — possibly the same claim (merge candidate)

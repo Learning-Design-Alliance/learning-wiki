@@ -50,3 +50,4 @@ The review reports, from an included study attributed to Weidenbusch et al. (ref
 - [AI-powered PBL/CBL shows favourable but heterogeneous effects on clinical reasoning capability that could not be statistically pooled](ai-pbl-cbl-clinical-reasoning.md) — related
 - [Two weeks after the course, live and video CCD formats no longer differ but both outperform printed cases on clinical reasoning](delayed-post-test-live-video-beat-paper.md) — related
 - [Live clinical case discussions outperform video-recorded and printed case formats on an immediate clinical reasoning post-test](live-ccd-beats-video-and-paper-immediate-post-test.md) — related
+- [Participants overwhelmingly recommend the oncology CCD elective and report strong perceived gains in clinical reasoning](ccd-oncology-high-recommendation-and-reasoning-gains.md) — related

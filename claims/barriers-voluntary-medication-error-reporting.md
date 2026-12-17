@@ -69,3 +69,4 @@ In the Discussion, the authors summarize the reported barriers and state this fi
 - [Focus groups with nurses at four clinical-ladder stages identify five educational needs for medication safety competence](five-educational-needs-medication-safety-nurses.md) — related
 - [A climate of mistrust, blame and lack of management understanding undermines midwives' motivation despite their commitment to patient survival](mistrust-blame-undermine-midwife-motivation.md) — related
 - [A quarter of nurses would omit the final bedside identity check in certain circumstances](omission-of-final-bedside-identity-check.md) — related
+- [Fear of retribution and of being reprimanded is a common denominator for delayed escalation of patient deterioration](fear-retribution-delays-deterioration-escalation.md) — related

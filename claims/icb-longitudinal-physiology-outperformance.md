@@ -48,5 +48,5 @@ Longitudinal cohort analysis of 2164 students tracked into five upper-level STEM
 ## Related Claims
 - [On the Biology Card Sorting Task, ICB students matched peers overall but showed stronger structure/function sorting and weaker evolution triplet sorting](icb-card-sorting-structure-function-gain-evolution-loss.md) — related
 - [Taking only a single semester of the ICB curriculum did not harm student performance relative to peers](icb-single-semester-no-harm.md) — related
-- [Students using the ICB inquiry textbook achieved significantly higher Biology Concept Inventory gains than peers using a traditional textbook, in all six topic categories](icb-textbook-bci-gains-all-categories.md) — related
+- [Students using the ICB inquiry textbook achieved significantly higher overall Biology Concept Inventory gains than peers using a traditional textbook, with a greater percentage increase in all six topic categories](icb-textbook-bci-gains-all-categories.md) — related
 - [ICB students scored in the top quintile of 15 years of historical MCAT content posttest performance, indicating no sacrifice in content knowledge](icb-mcat-top-quintile-content-knowledge.md) — related

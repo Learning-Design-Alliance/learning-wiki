@@ -52,3 +52,4 @@ The review's synthesis of curricula outlined by surgical societies reports that 
 - [The nature and volume of simulation training and mentorship varied widely across the 29 comprehensive RAS curricula.](ras-curricula-simulation-mentorship-varied-widely.md) — related
 - [All 29 comprehensive RAS curricula included simulation training, with VR simulation (n = 16), dry lab (n = 11), and wet lab/bio-tissue/cadaveric (n = 12) as the most common modalities.](ras-curricula-all-include-simulation.md) — related
 - [Simulation-based training should be incorporated into surgical curricula targeting novice learners](simulation-training-should-be-incorporated-into-curricula.md) — related
+- [Fixed-time curricula favor dry lab over VR for technical performance, whereas proficiency-based progression shows no significant difference](fixed-time-curricula-favor-dl-over-vr.md) — related

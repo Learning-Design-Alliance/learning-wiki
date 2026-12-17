@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2018
 sources:
   - id: kadir-demir-2018
-    resource: "http://dx.doi.org/10.17220/mojet.2018.04.004"
-    title: "Kadir DEMIR, Ercan AKPINAR. (2018). The effect of mobile learning applications on students' academic achievement and attitudes toward mobile learning. Malaysian Online Journal of Educational Technology. http://dx.doi.org/10.17220/mojet.2018.04.004"
+    resource: "https://doi.org/10.17220/mojet.2018.02.004"
+    title: "Kadir DEMIR, Ercan AKPINAR. (2018). The effect of mobile learning applications on students' academic achievement and attitudes toward mobile learning. Malaysian Online Journal of Educational Technology. https://doi.org/10.17220/mojet.2018.02.004"
     author: Kadir DEMIR, Ercan AKPINAR
     q: 1
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Kadir DEMIR 2018
 
-Kadir DEMIR, Ercan AKPINAR. (2018). The effect of mobile learning applications on students' academic achievement and attitudes toward mobile learning. Malaysian Online Journal of Educational Technology. http://dx.doi.org/10.17220/mojet.2018.04.004
+Kadir DEMIR, Ercan AKPINAR. (2018). The effect of mobile learning applications on students' academic achievement and attitudes toward mobile learning. Malaysian Online Journal of Educational Technology. https://doi.org/10.17220/mojet.2018.02.004
 
 `q1 · i?` · `causal · r1`
 

@@ -67,3 +67,4 @@ Primary-analysis sample of the crossover study: all “fifty-five (n=55) student
 ## Related Claims
 - [Knowledge acquisition (pre-to-post test improvement) was statistically equivalent between the low-fidelity and high-fidelity simulation groups](knowledge-acquisition-equivalence-simulation-modalities.md) — related
 - [Post-test performance fell within the equivalence margin for each of the four course subjects (shortness of breath, chest pain, abdominal pain, cardiovascular shock)](subject-subgroup-post-test-cis-within-equivalence-margin.md) — a narrower finding that bears on this claim
+- [Knowledge and integrated scenario score differences fell within prespecified equivalence margins](blended-emt-knowledge-scenario-equivalence-met.md) — related

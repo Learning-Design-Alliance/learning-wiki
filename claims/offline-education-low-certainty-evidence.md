@@ -48,3 +48,4 @@ The review's GRADE assessment across all comparisons and primary outcomes. The a
 - [GRADE quality of evidence is very low for knowledge and low for skills](aee-grade-quality-very-low-knowledge-low-skills.md) — related
 - [The evidence base on online versus alternative training for licensed health professionals is limited by small samples, high risk of bias, and imprecise effect estimates](online-training-evidence-base-limited-quality.md) — related
 - [GRADE-rated quality of evidence is low for both knowledge and skill outcomes comparing CAI with F2F instruction in physical examination education](grade-low-quality-cai-f2f-pe-evidence.md) — related
+- [Certainty of evidence for AI-assisted surgical training effects is low, downgraded for risk of bias and imprecision](low-certainty-ai-surgical-training-evidence.md) — related

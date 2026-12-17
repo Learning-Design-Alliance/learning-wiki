@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-17
 sources:
   - id: winarno-et-al-2017
     resource: "https://doi.org/10.5539/ies.v11n1p119"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The majority of students had high difficulties in the direct instruction method whereas students had low difficulties in the DPBL teaching approach. [→ Winarno et al. 2017](#winarno-et-al-2017)
@@ -45,7 +46,7 @@ Student-response evaluation comparing the direct instruction group (N = 140) and
 
 
 ## Related Claims
-- [Students showed a more positive response toward the DPBL teaching approach than toward direct instruction](dpbl-more-positive-student-response-than-direct-instruction.md) — related
+- [Third-year Computer Networks students at an Indonesian university responded more positively to the DPBL teaching approach than to direct instruction](dpbl-more-positive-student-response-than-direct-instruction.md) — related
 - [DPBL students scored higher than direct instruction students on knowledge, creative thinking, and teamwork in a Computer Networks course](dpbl-outperformed-direct-instruction-outcomes.md) — related
 - [The author proposes that students in flipped classes perceive less learning because they experience difficulty during class-time problem solving, whereas lecture students perceive understanding while following lectures](difficulty-in-class-lowers-perceived-learning.md) — related
 - [Medical students' satisfaction scores with DPBL exhibit marked variability ranging from 50 to 100%](dpbl-satisfaction-scores-marked-variability.md) — related

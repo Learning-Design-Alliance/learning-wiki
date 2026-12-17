@@ -51,3 +51,4 @@ AOI analysis of ELN videos (video P1 excluded): a significant Expertise × ELN_P
 - [Experts show longer fixation durations only in ELN videos, with no overall expertise main effect](fixation-duration-expertise-video-interaction.md) — related
 - [Expertise differences in visual attention to abnormalities depend on task type: fixation on lesions decreases in detection-only tasks but increases when interpretation is added](attention-to-abnormalities-task-dependent.md) — related
 - [Experts fixate on abnormalities faster and make more fixations than less proficient observers, while total fixation duration shows no significant expert-level differences](experts-fixate-faster-on-abnormalities.md) — related
+- [The AI-assisted training advantage is concentrated in pulmonary and lymph node diagnosis but absent in skeletal diagnosis](ai-petct-gains-pulmonary-lymph-node-not-skeletal.md) — related

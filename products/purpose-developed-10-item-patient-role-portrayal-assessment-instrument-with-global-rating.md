@@ -22,7 +22,7 @@ A researcher-developed 10-item rating instrument and assessor guide for evaluati
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [The purpose-developed portrayal instrument showed good inter-rater reliability, with ICCs of 0.62–0.82 across assessor pairs](../claims/portrayal-instrument-good-inter-rater-reliability.md) [+M]
+- [The purpose-developed portrayal instrument showed good inter-rater reliability, with ICCs of 0.62–0.82 for one assessor pair](../claims/portrayal-instrument-good-inter-rater-reliability.md) [+M]
 
 ## Related Products and Programmes
 -

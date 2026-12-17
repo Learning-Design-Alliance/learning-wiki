@@ -49,6 +49,6 @@ Post-course administration of the 33-item TBL-SAI (Cronbach's alpha 0.941) to 18
 - [Student preference for CBL, PBL or TBL over traditional teaching was reported in 15 of 22 studies (68.1%), but only two studies used a controlled comparison with lecture](preference-over-lecture-15-studies-only-two-controlled.md) — a broader claim this one bears on
 - [TBL is associated with higher satisfaction, positive attitudes and motivation versus lecture, but preferences are mixed](tbl-feeling-of-learning-satisfaction-mixed.md) — possibly the same claim (merge candidate)
 - [Students in TBL groups report higher satisfaction than students in LBL groups](tbl-higher-student-satisfaction-neurology.md) — related
-- [TBL produces significantly higher student engagement and peer/instructor interaction than lecture-based instruction](tbl-higher-engagement-peer-interaction-than-lecture.md) — related
+- [A TBL cohort rated engagement and peer/instructor interaction significantly higher than an earlier lecture-based cohort](tbl-higher-engagement-peer-interaction-than-lecture.md) — related
 - [Student preference for TBL over traditional lectures improved significantly after the intervention but remained one of the lowest-rated survey items](tbl-preference-improved-but-still-low.md) — related
 - [Students prefer more contact hours for team-based learning and simulation and fewer for large group case-based learning](contact-hour-preferences-tbl-simulation-more.md) — related

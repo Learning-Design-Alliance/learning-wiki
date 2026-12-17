@@ -51,6 +51,7 @@ The study ran three phases: iterative development, initial testing by two fellow
 - [Phase the intervention through cohorts that move from development to usability/feasibility testing to efficacy testing](phased-cohort-development-usability-efficacy-testing.md)
 - [Improve the e-learning package's explanations and feedback, then re-test in an adequately powered trial of 90 participants](improve-lacaep-then-powered-trial-strategy.md)
 - [Blind identifying and demographic information in application evaluation to reduce implicit bias](blinded-application-evaluation-reduce-bias.md)
+- [Refine a validated intervention with facilitation guides, IPC audit alignment, post-training mentorship and accessible supplementary resources](post-validation-refinement-hand-hygiene-intervention.md)
 
 ## Examples
 -

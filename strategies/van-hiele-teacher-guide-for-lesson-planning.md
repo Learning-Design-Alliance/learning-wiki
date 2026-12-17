@@ -17,7 +17,7 @@ sources:
 # Use a teacher's guide structured on the van Hiele model to plan school geometry lessons
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q2`–`q3` · 1 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q3` · 1 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 The study recommends that schools "Get the benefit of the teacher guide book which the researcher prepared for this goal and generalize it on the teachers of geometry in the colleges in order to prepare school plans according to the van Hiele model." The guide operationalizes the five phases — information, directed orientation, explication, free orientation, integration — for the third-grade geometry unit, sequencing tasks so students first discover structures, then verbalize, discuss, self-direct, and integrate.

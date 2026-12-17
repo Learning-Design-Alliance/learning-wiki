@@ -50,7 +50,7 @@ The article's organizing framework for scaling quantum education: a geographical
 
 ## Related Designs
 
-- [Quantum Education Center Six Core Activities](../claims/quantum-education-center-six-core-activities.md)
+- [The workshop identified six core activities a national quantum education center should pursue: educator professional development, curriculum development and curation, evaluation and assessment, laboratory equipment access, network building, and public engagement](../claims/quantum-education-center-six-core-activities.md) [+W]
 - [Modular framework for building an introductory QISE course from interchangeable modules](modular-intro-qise-course-framework.md)
 
 ## Examples

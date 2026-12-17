@@ -49,3 +49,4 @@ Focus group study of 18 Internal Medicine residents (8 R1s, 7 R2s, 3 R3s) conduc
 - [Pediatric residents report poor comfort and confidence with POCUS practice and image interpretation](pediatric-residents-poor-pocus-comfort-confidence.md) — related
 - [Structured POCUS tutoring with scheduled supervision increases the proportion of residents completing at least 25 supervised examinations at 6 months (70% vs 0%)](structured-pocus-tutoring-25-examinations-primary-outcome.md) — reports the opposite
 - [Structured tutoring raises the median number of supervised POCUS examinations performed over 6 months (27 vs 0)](tutoring-increases-supervised-examination-volume.md) — reports the opposite
+- [Validated procedural assessment tools and procedural outcome tracking are infrequently used in Canadian respirology programs](validated-assessment-tools-infrequent.md) — a narrower finding that bears on this claim

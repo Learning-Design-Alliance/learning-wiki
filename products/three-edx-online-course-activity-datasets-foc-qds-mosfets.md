@@ -27,4 +27,4 @@ A dataset released by Yun-Wei Chu et al. containing multimodal activity logs, vo
 -
 
 ## Key Sources
-- Yun-Wei Chu, Seyyedali Hosseinalipour, Elizabeth Tenorio, Laura Cruz, Kerrie Douglas, Andrew Lan, Christopher Brinton. (2018). Mitigating Biases in Student Performance Prediction via Attention-Based Personalized Federated Learning. Proceedings of ACM Conference (Conference'22). https://doi.org/10.1145/1122445.1122456
+- Yun-Wei Chu, Seyyedali Hosseinalipour, Elizabeth Tenorio, Laura Cruz, Kerrie Douglas, Andrew Lan, Christopher Brinton. (2022). Mitigating Biases in Student Performance Prediction via Attention-Based Personalized Federated Learning. Proceedings of the 31st ACM International Conference on Information & Knowledge Management (CIKM '22). [doi:10.1145/3511808.3557108](https://doi.org/10.1145/3511808.3557108)

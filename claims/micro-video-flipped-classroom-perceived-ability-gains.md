@@ -48,3 +48,4 @@ Descriptive questionnaire percentages from the experimental group (n = 69 for Ta
 - [Over 98% of students in the video feedback group were satisfied with the smartphone-based video feedback teaching method](high-student-satisfaction-smartphone-video-feedback.md) — related
 - [Most hybrid BOPPPS trainees reported improved self-study ability and stimulated interest in learning](boppps-gyn-interest-selfstudy-satisfaction.md) — related
 - [Micro-course plus flipped classroom and traditional teaching showed no statistical difference in student-rated capacity for self-study or analysis and problem solving](micro-course-fc-no-gain-self-study-problem-solving.md) — reports the opposite
+- [Residents reported high satisfaction with the virtual laboratory platform, with most agreeing the content was systematic, interest-stimulating, and supportive of autonomous learning](virtual-lab-high-satisfaction-survey.md) — related

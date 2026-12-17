@@ -9,6 +9,7 @@ generated:
   at: 2026-10-26
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-17
 sources:
   - id: b-d-m-hatin-2020
     resource: "https://doi.org/10.1038/s41539-020-00077-1"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After a lecture and a 1-h seminar with the activities, 39 students rated their understanding of the purpose of four key concepts and their ability to explain them to others significantly higher than before the seminar. [→ B. D. M. Hatin 2020](#b-d-m-hatin-2020)
@@ -71,5 +72,5 @@ Paired-sample t-tests on the same 39-student pre-post survey; 14 outliers identi
 - [Experiment-group students reported in interviews that caricature animations helped them understand the subjects better](interviews-students-understand-better-with-caricatures.md) — related
 - [The online seminar with preparatory case processing was rated positively for deepening understanding and enabling active participation](online-seminar-case-preparation-positive-ratings.md) — related
 - [Science students reported that embodying scientific concepts through choreography deepened their understanding of those concepts](embodied-choreography-deepened-science-concept-understanding.md) — related
-- [Bodily activation with gestures and poses deepened student teachers' understanding of physics concepts conveyed in a digitized dance-physics performance](bodily-activation-deepened-physics-understanding-digital-performance.md) — related
+- [Bodily activation with gestures and poses deepened students' and a teacher's understanding of physics concepts conveyed in a digitized dance-physics performance, in a science-teaching seminar](bodily-activation-deepened-physics-understanding-digital-performance.md) — related
 - [Many workshop participants could articulate new scientific concepts post-workshop, often grounded in visual or embodied understanding](workshop-learning-gains-embodied-understanding.md) — related

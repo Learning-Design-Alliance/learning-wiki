@@ -47,6 +47,7 @@ The article recommends that cognitive preparation precede technical skills train
 - [Brief video orientation plus one-on-one hands-on cadaver workshop followed by an independent skills test](video-plus-one-on-one-cadaver-workshop-strategy.md)
 - [Show a video of the simulated procedure before hands-on simulation](presimulation-procedure-video-strategy.md)
 - [Use asynchronous instructional videos as preparatory scaffolding before simulation-based workshops to enable more efficient use of supervised training time.](asynchronous-videos-as-preparatory-scaffolding.md)
+- [Scheduled simulation- or cadaver-based rehearsal at defined intervals plus brief preoperative warm-up before infrequently performed procedures](scheduled-rehearsal-preoperative-warm-up-strategy.md)
 
 ## Examples
 -

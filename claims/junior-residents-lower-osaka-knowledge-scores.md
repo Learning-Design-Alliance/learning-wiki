@@ -52,3 +52,4 @@ Knowledge-score comparison by level of training in the same resident survey; the
 - [After ten training sessions, junior and intermediate groups still scored significantly lower than the senior group](persistent-performance-gap-after-repeated-training.md) — related
 - [Senior residents are more confident than junior residents in identifying OSA patients, managing OSA, and managing CPAP](senior-residents-more-confident-than-junior-osa.md) — related
 - [General medical practitioners show moderate diagnostic awareness of OSA, with 76.8% endorsing neck circumference screening but only 57.6% identifying polysomnography as the gold standard](gps-moderate-diagnostic-awareness-psg-gap.md) — related
+- [Senior pulmonology residents score higher than junior residents on ventilatory management knowledge at baseline](senior-residents-higher-baseline-ventilation-scores.md) — related

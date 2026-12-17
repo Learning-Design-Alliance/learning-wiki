@@ -87,3 +87,5 @@ Under Robotic Control, the review reports expert-novice contrasts: experts show 
 - [Experts dwell relatively longer on relevant parameters (well spacing, d = 0.87) and shorter on the irrelevant tilt parameter (d = 0.80) than novices in Task 2](expert-novice-gaze-relevant-irrelevant-areas.md) — related
 - [Expert surgeons' instrument tip total travel distance was significantly shorter than novices' (343,794 vs 575,721 pixels)](experts-shorter-total-travel-distance.md) — a narrower finding that bears on this claim
 - [The ProMIS simulator shows concurrent validity against the established FLS score for the peg transfer task](promis-concurrent-validity-fls-peg-transfer.md) — related
+- [Objective kinematic measures differentiated expert from novice performance across robotic surgical tasks](kinematic-parameters-differentiate-novice-expert.md) — a narrower finding that bears on this claim
+- [XR-derived kinematic and gaze metrics differentiate experience levels and correlate with OSCE performance, whereas total time and path length do not at participant level](xr-kinematic-gaze-metrics-differentiate-experience-levels.md) — reports the opposite

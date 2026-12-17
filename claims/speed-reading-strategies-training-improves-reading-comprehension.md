@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2014
+source_checked: 2026-12-17
 sources:
   - id: mahmoud-sulaiman-hamad-bani-abdelrahman-muwafaq-saleem-bsharah-2014
     resource: "http://dx.doi.org/10.5539/elt.v7n6p168"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Second secondary literary students trained on speed reading strategies scored significantly higher on a reading comprehension post-test than an equivalent control group at α ≤ 0.05. [→ Mahmoud Sulaiman Hamad Bani Abdelrahman & Muwafaq Saleem Bsharah 2014](#mahmoud-sulaiman-hamad-bani-abdelrahman-muwafaq-saleem-bsharah-2014)
@@ -39,7 +40,7 @@ Mahmoud Sulaiman Hamad Bani Abdelrahman & Muwafaq Saleem Bsharah. (2014). The Ef
 
 Quasi-experiment with two intact sections of 21 male students each at Al-Ashrafieh secondary school for boys; the experimental section was trained on skimming and scanning. The article reports a significant post-test difference favoring the experimental group, with the null hypothesis rejected at (α≤ 0.05).
 
-> "The results showed that there significant difference between the means of both groups due to the use of speed readin g strategies. As a result of that, the Null hypothesis was rejected at (α≤ 0.05)."
+> "The results showed that there significant difference between the means of both groups due to the use of speed reading strategies. As a result of that, the Null hypothesis was rejected at (α≤ 0.05)."
 
 ## Discussion
 

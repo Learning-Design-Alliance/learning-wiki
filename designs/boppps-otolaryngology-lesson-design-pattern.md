@@ -49,6 +49,7 @@ A lesson-level design applying the six BOPPPS stages to an otolaryngology topic,
 - [Six-phase BOPPPS-CBL lesson structure for clinical case teaching](boppps-cbl-six-phase-lesson-structure.md)
 - [BOPPPS combined with flipped classroom: a six-phase closed-loop teaching pattern for clinical practice training](boppps-flipped-classroom-six-phase-pattern.md)
 - [BOPPPS-CBL clinical clerkship sequence: pre-class videos and pre-assessment, in-class case-based participatory learning, post-assessment and summary](boppps-cbl-clerkship-sequence-pattern.md)
+- [Multi-component BOPPPS-CBL educational programme for occupational therapy clinical placements](boppps-cbl-ot-clinical-programme-element.md)
 
 ## Examples
 -

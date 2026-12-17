@@ -48,4 +48,4 @@ An OLS regression-based path analysis with 10,000 bootstrap samples (PROCESS mac
 
 ## Related Claims
 - [In-between explaining enhanced university students' conceptual knowledge more than after-study explaining (Experiment 1)](in-between-explaining-beats-after-study-explaining-conceptual-knowledge.md) — related
-- [Monitoring accuracy predicts comprehension-based regulation accuracy, and cue availability also has an indirect effect on regulation accuracy via monitoring accuracy](monitoring-accuracy-predicts-regulation-accuracy-indirect-effect.md) — related
+- [Monitoring accuracy predicts comprehension-based regulation accuracy, and one contrast in cue availability also has an indirect effect on absolute regulation accuracy via monitoring accuracy](monitoring-accuracy-predicts-regulation-accuracy-indirect-effect.md) — related

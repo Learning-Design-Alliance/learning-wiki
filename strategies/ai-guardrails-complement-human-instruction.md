@@ -47,6 +47,7 @@ The report's fourth use case describes how Indian Prairie SD's governance was gr
 - [Establish comprehensive institutional AI governance frameworks including task forces, roadmaps, and transparent policies](institutional-ai-governance-framework-strategy.md)
 - [Deploy AI-assisted classroom observation as a complementary first-pass screening and reflection tool, with raters retaining interpretive judgment](ai-assisted-observation-complementary-screening-strategy.md)
 - [Complement AI tutoring with group recitations or instructor guidance rather than treating it as a replacement for human instruction](complement-ai-tutoring-with-human-instruction.md)
+- [Deploy AI-assisted systems in surgical education as a complement to, not a replacement for, expert human instruction](ai-as-complement-not-replacement-surgical-training.md)
 
 ## Examples
 -

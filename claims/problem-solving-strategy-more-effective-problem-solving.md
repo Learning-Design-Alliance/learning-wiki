@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-17
 sources:
   - id: tambunan-2019
     resource: "https://doi.org/10.29333/iejme/5715"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students taught with problem solving strategy scored significantly higher in problem solving ability than the scientific-approach group (t = 11.447, Sig. < 0.025). [→ Tambunan 2019](#tambunan-2019)
@@ -56,4 +57,4 @@ Quasi-experimental comparison of the two teaching approaches on problem solving 
 - [Physics students taught with the Inquiry Training model based on JITT show higher problem-solving ability than students taught with cooperative learning in General Physics II](it-jitt-higher-problem-solving-than-cooperative.md) — related
 - [Grade VIII students taught with a contextual learning model show higher increases in mathematical problem-solving ability than students taught with expository learning](contextual-learning-higher-problem-solving-gain.md) — related
 - [The earthcomm learning model significantly improves high school students' environmental problem-solving skills compared to conventional learning](earthcomm-improves-environmental-problem-solving-skills.md) — related
-- [Regression analysis indicates a significant positive effect of the scientific approach on problem-solving ability](regression-positive-effect-scientific-approach-problem-solving.md) — related
+- [In a one-group study, scientific-approach scores significantly and positively predicted problem-solving ability in a regression, an association that cannot show the approach caused the improvement](regression-positive-effect-scientific-approach-problem-solving.md) — related

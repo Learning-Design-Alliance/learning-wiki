@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Distributed presentations are recalled better than massed presentations in free recall (the spacing effect), and requiring likelihood ratings does not alter this effect
-description: Distributed presentations are recalled better than massed presentations in free recall (the spacing effect), and requiring likelihood ratings does not alter this effect
+title: Distributed presentations are recalled better than massed presentations in free recall (the spacing effect), and requiring likelihood ratings did not significantly alter this effect
+description: Distributed presentations are recalled better than massed presentations in free recall (the spacing effect), and requiring likelihood ratings did not significantly alter this effect
 id: spacing-effect-free-recall-dp-beats-mp
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-10-16
 evidence_strength: moderate
 newest_evidence: 1980
+source_checked: 2026-12-17
 sources:
   - id: zechmeister-1980
     resource: "https://doi.org/10.3758/bf03329756"
@@ -20,15 +21,15 @@ sources:
     rigour: 1
 ---
 
-# Distributed presentations are recalled better than massed presentations in free recall (the spacing effect), and requiring likelihood ratings does not alter this effect
+# Distributed presentations are recalled better than massed presentations in free recall (the spacing effect), and requiring likelihood ratings did not significantly alter this effect
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 1980 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 1980 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In free recall, twice-presented distributed items are recalled better than twice-presented massed items. [→ Zechmeister 1980](#zechmeister-1980)
-`q3 i?` Requiring recall-likelihood ratings during study does not alter the MP-DP recall difference (spacing × rating interaction not significant). [→ Zechmeister 1980](#zechmeister-1980)
+`q3 i?` Requiring recall-likelihood ratings during study did not significantly alter the MP-DP recall difference (spacing × rating interaction F < 1), which does not show it had no effect. [→ Zechmeister 1980](#zechmeister-1980)
 
 ## Evidence
 
@@ -38,7 +39,7 @@ Zechmeister, E. B., & Shaughnessy, J. J. (1980). When you know that you know and
 
 `q3 · i?` · `causal · r1`
 
-A free recall experiment with 24 Loyola University students; items presented once or twice (massed or distributed, lags of 3-5 items) at a 6-sec rate, with a 1-min math distractor and 4 min for recall. The article reports "A typical spacing effect was obtained", with the rating requirement not altering it (F < 1).
+A free recall experiment with 24 Loyola University students; items presented once or twice (massed or distributed, lags of 3-5 items) at a 6-sec rate, with a 1-min math distractor and 4 min for recall. The article reports "A typical spacing effect was obtained", with no significant spacing × rating interaction (F < 1).
 
 > "A typical spacing effect was obtained for free recall of twice-presented items [F(l ,23) =5.9, MSe =.82, p < .05] . Further, the difference in recall between MP and DP items was similar for both rated and nonrated items , the interaction between conditions of spacing and rating not being significant (F < 1)."
 

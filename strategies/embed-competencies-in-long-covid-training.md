@@ -55,6 +55,7 @@ The authors recommend implementing the 13 consensus-based competencies in curric
 - [Design CPD programs with hands-on skill development, ongoing reinforcement, and integration into workplace protocols](cpd-hands-on-skills-reinforcement-protocol-integration.md)
 - [Include core diabetes competencies in nursing curricula and expand continuing professional development across SSA](core-diabetes-competencies-nursing-curricula-ssa.md)
 - [Standardize core competencies and expand programs beyond high-income regions to strengthen academic global surgery](ags-standardize-competencies-expand-beyond-hics.md)
+- [Integrate GbL and NbS into public health curricula through co-production anchored in the Core Competencies framework](coproduction-gbl-nbs-curriculum-integration.md)
 
 ## Examples
 -

@@ -12,7 +12,7 @@ newest_evidence: 2023
 sources:
   - id: silva-2023
     resource: "https://doi.org/10.29333/iji.2023.16315a"
-    title: "Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a"
+    title: "Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group investigation. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a"
     author: "Silva, H., Lopes, J., Morais, E., & Dominguez, C."
     q: 2
     i: 2
@@ -33,7 +33,7 @@ sources:
 
 ### Silva 2023
 
-Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a
+Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group investigation. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a
 
 `q2 · i2` · `causal · r1`
 
@@ -50,3 +50,4 @@ Posttest correlation analysis of CCT and CTDS total scores in the quasi-experime
 ## Related Claims
 - [No significant overall difference in critical and creative thinking skills between the Jigsaw and Group Investigation methods](no-cct-difference-jigsaw-group-investigation.md) — related
 - [Cooperative learning via Jigsaw and Group Investigation raised critical and creative thinking skills more than lecture in Portuguese undergraduates](cooperative-methods-raise-cct-skills-over-lecture.md) — related
+- [Within-group correlations between critical-thinking disposition and emergency competence total scores were weak and non-significant in both groups](ctd-emergency-competence-weak-total-correlations.md) — related

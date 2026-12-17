@@ -49,5 +49,5 @@ Questionnaire of 111 first-year osteopathy students (77% response rate) using a 
 - [Most students report 3D-printed bones improved their anatomy viva performance and overall unit experience (80.1% and 89.2% positive)](3dp-bones-improved-viva-performance-reports.md) — related
 - [Students using the 3D model reported higher confidence, greater ability to visualize spatial relationships, and greater enjoyment than textbook-image students](3d-model-higher-confidence-visualization-enjoyment.md) — related
 - [AR and 2D methods boosted knowledge similarly, but the 3D AR method drew greater satisfaction and student preference (Lopez et al.)](lopez-ar-similar-knowledge-higher-satisfaction.md) — related
-- [3D virtual-reality lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
+- [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
 - [The tactile, kinesthetic nature and take-home availability of 3D-printed bones increased students' engagement with class activities and unit content](3dp-bones-tactile-engagement-behavioral-theme.md) — related

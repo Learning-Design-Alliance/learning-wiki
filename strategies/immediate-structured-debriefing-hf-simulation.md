@@ -76,6 +76,7 @@ The review recommends that debriefing be treated as a critical phase of high-fid
 - [Provide three kinds of feedback during simulation-based skill acquisition: automatic simulator feedback, instructor feedback during training, and post-session debriefing](three-source-feedback-simulation-skill-acquisition.md)
 - [Deliver video-based feedback as a composite teaching tool: record the oral presentation, then hold an immediate group debriefing led by a senior physician](vbf-composite-teaching-tool-strategy.md)
 - [Adopt trained peer-led debriefing as a supplementary strategy for high-fidelity simulation teaching](peer-led-debriefing-supplementary-strategy.md)
+- [Provide aggregate cross-debriefing feedback to instructors at the end of a study period rather than after each individual debriefing](aggregate-end-of-period-ai-feedback-report.md)
 
 ## Examples
 -

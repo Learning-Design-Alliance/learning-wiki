@@ -9,13 +9,14 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2012
+source_checked: 2026-12-17
 sources:
   - id: sénéchal-2012
     resource: "https://doi.org/10.1007/s11145-011-9310-2"
     title: "Sénéchal, M., Ouellette, G., Pagan, S., & Lever, R. (2012). The role of invented spelling on learning to read in low-phoneme awareness kindergartners: a randomized-control-trial study. Reading and Writing. https://doi.org/10.1007/s11145-011-9310-2"
     author: "Sénéchal, M., Ouellette, G., Pagan, S., & Lever, R."
     q: 3
-    i: "?"
+    i: 2
     kind: causal
     rigour: 2
 ---
@@ -23,11 +24,11 @@ sources:
 # Guided invented spelling training helps at-risk kindergartners learn to read more words than phoneme segmentation or storybook reading training
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
+> **Currency** · newest study 2012 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` After training, invented spelling children learned to read more words than children in the phoneme-segmentation and storybook-reading conditions. [→ Sénéchal 2012](#senechal-2012)
+`q3 i2` After training, invented spelling children learned to read more words than children in the phoneme-segmentation and storybook-reading conditions (Cohen's d = .50). [→ Sénéchal 2012](#senechal-2012)
 
 ## Evidence
 
@@ -35,9 +36,9 @@ sources:
 
 Sénéchal, M., Ouellette, G., Pagan, S., & Lever, R. (2012). The role of invented spelling on learning to read in low-phoneme awareness kindergartners: a randomized-control-trial study. Reading and Writing. https://doi.org/10.1007/s11145-011-9310-2
 
-`q3 · i?` · `causal · r2`
+`q3 · i2 · medium effect, d = .50` · `causal · r2`
 
-Randomized controlled trial in which 56 kindergarten children with poor phoneme awareness were assigned to invented spelling, phoneme segmentation, or storybook reading; the article reports that "after training, invented spelling children learned to read more words than did the other children." No effect size is printed in the available text.
+Randomized controlled trial in which kindergarten children with poor phoneme awareness were randomly assigned to invented spelling, phoneme segmentation, or storybook reading (19, 19 and 21 children after two experimenter errors; 56 analysed after three outliers were omitted); the article reports that "after training, invented spelling children learned to read more words than did the other children" (Cohen's d = .50 for the learn-to-read contrast).
 
 > "after training, invented spelling children learned to read more words than did the other children"
 

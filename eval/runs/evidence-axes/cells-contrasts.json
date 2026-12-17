@@ -149266,5 +149266,729 @@
  "example-problem-sequencing\tdelayed practice problems after worked examples\timmediate practice problems after worked examples": {
   "label": "delayed vs immediate practice problems",
   "treatment_is_a": false
+ },
+ "active-learning\t12-week structured illness script–based clinical reasoning program\tlecture-based clinical reasoning instruction": {
+  "label": "structured illness-script-based clinical reasoning program vs lecture-based clinical reasoning instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\t14-week problem-based learning using authentic community pharmacy scenarios\t14-week conventional lecture-based instruction": {
+  "label": "problem-based learning vs conventional lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\t14-week problem-based learning with authentic community pharmacy scenarios\tconventional lecture-based instruction": {
+  "label": "problem-based learning vs conventional lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\t14-week problem-based learning with authentic community-pharmacy scenarios\t14-week conventional lecture-based instruction": {
+  "label": "problem-based learning vs conventional lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\t14-week problem-based learning with authentic community-pharmacy scenarios\tconventional lecture-based instruction": {
+  "label": "problem-based learning vs conventional lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tCCD course participation\tpre-course self-assessment": {
+  "label": "CCD course participation vs pre-course baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tCase-Based Learning\tlecture-based learning": {
+  "label": "case-based learning vs lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tCase-Based Learning (CBL)\tlecture-based learning (LBL)": {
+  "label": "case-based learning vs lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tCase-Based Learning (CBL)\ttraditional lecture-based learning (LBL)": {
+  "label": "case-based learning vs lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tClinical Case Discussions\tother case-based seminar formats": {
+  "label": "clinical case discussions vs other case-based seminar formats",
+  "treatment_is_a": true
+ },
+ "active-learning\tClinical Case Discussions\tother case-based seminars": {
+  "label": "clinical case discussions vs other case-based seminar formats",
+  "treatment_is_a": true
+ },
+ "active-learning\tClinical Case Discussions\tparticipants' pre-course self-assessment": {
+  "label": "clinical case discussions vs pre-course baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tClinical Case Discussions\tparticipants’ pre-course expectations or baseline perceptions": {
+  "label": "clinical case discussions vs pre-course baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tClinical Case Discussions\ttraditional lectures": {
+  "label": "clinical case discussions vs traditional lectures",
+  "treatment_is_a": true
+ },
+ "active-learning\tClinical Case Discussions with near-peer teaching\tother case-based seminar formats": {
+  "label": "clinical case discussions with near-peer teaching vs other case-based seminar formats",
+  "treatment_is_a": true
+ },
+ "active-learning\tClinical Case Discussions with near-peer teaching\tparticipants' pre-course expectations or baseline self-assessment": {
+  "label": "clinical case discussions with near-peer teaching vs pre-course baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tClinical Case Discussions with near-peer teaching\ttraditional lectures": {
+  "label": "clinical case discussions with near-peer teaching vs traditional lectures",
+  "treatment_is_a": true
+ },
+ "active-learning\tEME video plus active face-to-face problem-solving\tdidactic lecture": {
+  "label": "flipped or video-supported active problem-solving vs didactic lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\tPBL group\tcontrol group": {
+  "label": "problem-based learning vs control",
+  "treatment_is_a": true
+ },
+ "active-learning\tPBL plus LBL\tLBL alone": {
+  "label": "problem-based learning plus lecture-based learning vs lecture-based learning alone",
+  "treatment_is_a": true
+ },
+ "active-learning\tPBL plus TBL\tPBL only": {
+  "label": "problem-based learning plus team-based learning vs problem-based learning alone",
+  "treatment_is_a": true
+ },
+ "active-learning\tafter the CCD course\tbefore the CCD course": {
+  "label": "post-course vs pre-course",
+  "treatment_is_a": true
+ },
+ "active-learning\tco-taught session with case-based learning and peer role-play\tpre-session baseline": {
+  "label": "co-taught case-based learning with peer role-play vs pre-session baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tcombined case-based learning with other active strategies\tlecture-based learning": {
+  "label": "combined case-based and other active-learning strategies vs lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with EME video and active learning\tdidactic lecture": {
+  "label": "flipped or video-supported active problem-solving vs didactic lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\tintegrated PBL-CBL-CTTM teaching\tLBL alone": {
+  "label": "integrated problem-, case-, and critical-thinking-based teaching vs lecture-based learning alone",
+  "treatment_is_a": true
+ },
+ "active-learning\tinteractive and experiential learning strategies\ttraditional teaching methods": {
+  "label": "interactive and experiential learning strategies vs traditional teaching methods",
+  "treatment_is_a": true
+ },
+ "active-learning\tinteractive teaching based on real clinical scenarios\tdetached didactic theoretical training": {
+  "label": "interactive clinical-scenario-based teaching vs detached didactic theoretical training",
+  "treatment_is_a": true
+ },
+ "active-learning\tmulti-component BOPPPS-CBL programme\ttraditional lecture-based learning": {
+  "label": "multi-component BOPPPS-case-based learning programme vs traditional lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\toncology Clinical Case Discussions\tpre-course self-assessment": {
+  "label": "oncology clinical case discussions vs pre-course baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tproblem-based learning\tconventional lecture-based instruction": {
+  "label": "problem-based learning vs conventional lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tself-directed learning\tpre-test": {
+  "label": "self-directed learning vs pre-test baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tself-directed learning\tstudent-centred learning": {
+  "label": "self-directed learning vs student-centred learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tstandalone case-based learning\tlecture-based learning": {
+  "label": "case-based learning vs lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tstructured illness script-based clinical reasoning program\tlecture-based clinical reasoning instruction": {
+  "label": "structured illness-script-based clinical reasoning program vs lecture-based clinical reasoning instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tstructured illness script–based clinical reasoning program\tlecture-based clinical reasoning instruction": {
+  "label": "structured illness-script-based clinical reasoning program vs lecture-based clinical reasoning instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tstudent-centred learning\tpre-test": {
+  "label": "student-centred learning vs pre-test baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tstudent-centred learning\tself-directed learning": {
+  "label": "student-centred learning vs self-directed learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tteam-based learning\tproblem-based learning": {
+  "label": "team-based learning vs problem-based learning",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tflexible, workflow-embedded microlearning with learner-controlled timing\trigid mandatory check-ins and fixed deadlines": {
+  "label": "learner-controlled timing vs fixed mandatory timing",
+  "treatment_is_a": true
+ },
+ "autonomy-support\thigher autonomy-supportive climate\tlower autonomy-supportive climate": {
+  "label": "higher autonomy-supportive climate vs lower autonomy-supportive climate",
+  "treatment_is_a": true
+ },
+ "autonomy-support\thigher perceived autonomy-supportive climate\tlower perceived autonomy-supportive climate": {
+  "label": "higher autonomy-supportive climate vs lower autonomy-supportive climate",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tinstructor-guided student-centred learning\tself-directed learning": {
+  "label": "instructor-guided student-centred learning vs self-directed learning",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tstudents chose whether attendance counted toward their grade\tstraightforward mandatory attendance policy": {
+  "label": "choice-based attendance policy vs mandatory attendance policy",
+  "treatment_is_a": true
+ },
+ "debriefing\tCIVA-guided video-assisted reflection after SP scenarios\tno comparator reported": {
+  "label": "CIVA-guided video-assisted reflection vs no reported comparator",
+  "treatment_is_a": true
+ },
+ "debriefing\tPoP-CURE implementation followed by reflection in the community of practice\tbefore implementation and reflection": {
+  "label": "Post-implementation community-of-practice reflection vs pre-implementation baseline",
+  "treatment_is_a": true
+ },
+ "debriefing\tPoP-CURE implementation followed by reflection in the community of practice\tinstructors’ entering or pre-professional-development state": {
+  "label": "Post-professional-development community-of-practice reflection vs entering/pre-professional-development baseline",
+  "treatment_is_a": true
+ },
+ "debriefing\tdebriefing focused on future-performance strategies\tdebriefing structure": {
+  "label": "Future-performance-focused debriefing vs structured debriefing",
+  "treatment_is_a": true
+ },
+ "debriefing\tengaging environment, discussion, and performance-gap elements\tdebriefing organization/structure": {
+  "label": "Engaging, discussion- and performance-gap-focused debriefing vs structured debriefing",
+  "treatment_is_a": true
+ },
+ "debriefing\tmastery experiences during PoP-CURE implementation followed by community-of-practice reflection\tother professional-development experiences and TPACK self-efficacy sources": {
+  "label": "Mastery experiences with implementation and community-of-practice reflection vs other professional-development experiences and TPACK self-efficacy sources",
+  "treatment_is_a": true
+ },
+ "debriefing\tnon-judgmental, reflective debriefing\tblaming or shaming debriefing": {
+  "label": "Non-judgmental reflective debriefing vs blaming or shaming debriefing",
+  "treatment_is_a": true
+ },
+ "debriefing\tsequenced video-based multisource feedback debriefing\tinstructor-led debriefing": {
+  "label": "Video-based multisource-feedback debriefing vs instructor-led debriefing",
+  "treatment_is_a": true
+ },
+ "debriefing\tsystematic post-action reflection after simulated patient encounters\tno structured post-action reflection": {
+  "label": "Structured post-action reflection vs no structured post-action reflection",
+  "treatment_is_a": true
+ },
+ "debriefing\tvideo-based peer- and instructor-feedback debriefing\tinstructor-led debriefing": {
+  "label": "Video-based multisource-feedback debriefing vs instructor-led debriefing",
+  "treatment_is_a": true
+ },
+ "debriefing\tvideo-based peer- and instructor-led multisource feedback debriefing\tinstructor-led debriefing": {
+  "label": "Video-based multisource-feedback debriefing vs instructor-led debriefing",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t8-week emotion regulation strategy training integrated into speaking instruction\tregular speaking instruction only": {
+  "label": "Emotion-regulation training integrated into speaking instruction vs speaking instruction alone",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t8-week emotion regulation training integrated into speaking instruction\tregular speaking instruction only": {
+  "label": "Emotion-regulation training integrated into speaking instruction vs speaking instruction alone",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\temotion regulation training condition\tregular speaking instruction condition": {
+  "label": "Emotion-regulation training integrated into speaking instruction vs speaking instruction alone",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tfocused ultrasound training\tpretraining assessment": {
+  "label": "Focused ultrasound training vs pretraining assessment",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tonline module, lecture, and hands-on training\tpretraining": {
+  "label": "Online module, lecture, and hands-on training vs pretraining",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\ttheory-based classes only\tbaseline before intervention": {
+  "label": "Theory-based classes vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tAI simulation with feedback\tordinary medical education with less feedback": {
+  "label": "more feedback vs less feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tAI-enhanced virtual patients with AI-generated feedback\tAI-enhanced virtual patients without AI-generated feedback": {
+  "label": "AI-generated feedback vs no AI-generated feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tAI-enhanced virtual patients without AI-generated feedback\tAI-enhanced virtual patients with AI-generated feedback": {
+  "label": "AI-generated feedback vs no AI-generated feedback",
+  "treatment_is_a": false
+ },
+ "feedback-presence\tAI-generated feedback\tordinary medical education": {
+  "label": "AI-generated feedback vs ordinary medical education",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tconstructive feedback from educators, peers, clinical instructors, or the system\tno specified feedback": {
+  "label": "feedback vs no specified feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\treal-time feedback systems\ttraining without real-time feedback": {
+  "label": "real-time feedback vs no real-time feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tstructured feedback\tno or less structured feedback": {
+  "label": "structured feedback vs unstructured or no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tstructured tutor support and feedback\ttutor absenteeism and inconsistent feedback": {
+  "label": "structured tutor support and feedback vs tutor absenteeism and inconsistent feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tstructured tutor support and feedback at LiU\ttutor absenteeism and inconsistent feedback at MU": {
+  "label": "structured tutor support and feedback vs tutor absenteeism and inconsistent feedback",
+  "treatment_is_a": true
+ },
+ "feedback-timing\tTBL with immediate RAT feedback\tPBL without immediate assessment feedback": {
+  "label": "immediate vs delayed feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tAI-based video feedback\tplacebo video feedback": {
+  "label": "AI-based video feedback vs placebo video feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tfeedback based on commitment and honesty\tother feedback": {
+  "label": "Commitment- and honesty-based feedback vs other feedback",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tAI-generated formative self-assessment questions\tno comparison reported": {
+  "label": "AI-generated formative self-assessment questions vs no comparison reported",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tobjective longitudinal performance assessment and recurrent competency assessment\tprocedural volume, years of experience, or continuing medical education credits as exposure metrics": {
+  "label": "Objective longitudinal and recurrent competency assessment vs proxy exposure metrics",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tpre-training assessment to identify knowledge gaps\ttraining without pre-training assessment": {
+  "label": "Pre-training assessment vs no pre-training assessment",
+  "treatment_is_a": true
+ },
+ "gamification\tEducaPlay gamified digital assessment\ttraditional paper-based assessment": {
+  "label": "gamified digital assessment vs traditional paper-based assessment",
+  "treatment_is_a": true
+ },
+ "gamification\tEducaPlay gamified digital assessment package\ttraditional paper-based assessment": {
+  "label": "gamified digital assessment vs traditional paper-based assessment",
+  "treatment_is_a": true
+ },
+ "gamification\tEducaPlay gamified digital assessment package\ttraditional paper-based assessment package": {
+  "label": "gamified digital assessment vs traditional paper-based assessment",
+  "treatment_is_a": true
+ },
+ "gamification\tGbL activities demonstrating practical NbS applications\tno GbL activity": {
+  "label": "GbL activities vs no GbL activity",
+  "treatment_is_a": true
+ },
+ "gamification\tgamification in digital simulation\tno specified gamification": {
+  "label": "gamification in digital simulation vs no specified gamification",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified mobile learning plus routine internship\troutine internship training": {
+  "label": "gamified mobile learning plus routine internship vs routine internship alone",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified mobile learning plus routine internship training\troutine internship training alone": {
+  "label": "gamified mobile learning plus routine internship vs routine internship alone",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified mobile learning plus routine training\troutine training alone": {
+  "label": "gamified mobile learning plus routine training vs routine training alone",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified mobile-based learning plus routine internship training\troutine internship training alone": {
+  "label": "gamified mobile learning plus routine internship training vs routine internship training alone",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified mobile-based learning plus routine training\troutine training alone": {
+  "label": "gamified mobile learning plus routine training vs routine training alone",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tmastery learning programme\tpre-training performance": {
+  "label": "mastery learning vs pre-training performance",
+  "treatment_is_a": true
+ },
+ "active-learning\t8-hour team-based learning workshop\tlecture": {
+  "label": "team-based learning vs lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\tActive learning\tGamified instruction": {
+  "label": "active learning vs gamified instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tActive learning\tPassive instruction": {
+  "label": "active learning vs passive instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tCBL-based online-offline blended teaching\ttraditional instruction": {
+  "label": "case-based blended learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tMOOC-based flipped classroom\ttraditional lecture-based teaching": {
+  "label": "flipped classroom vs traditional lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\tPAD class with cooperative learning and peer explanation\ttraditional instructor-led practical teaching": {
+  "label": "PAD cooperative learning vs traditional instructor-led teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tPAD class with structured group discussion and presentation\ttraditional instructor-led practical teaching": {
+  "label": "PAD structured discussion vs traditional instructor-led teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tTBL\tWebQuest": {
+  "label": "team-based learning vs WebQuest",
+  "treatment_is_a": true
+ },
+ "active-learning\tTBL\tlecture": {
+  "label": "team-based learning vs lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\tTBL\tstandard group": {
+  "label": "team-based learning vs standard group learning",
+  "treatment_is_a": true
+ },
+ "active-learning\taction learning with collaborative work on authentic community health problems\ttraditional teacher-centered approaches": {
+  "label": "action learning vs teacher-centered instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tcollaborative team-based activities\tcreativity-focused activities": {
+  "label": "collaborative team-based activities vs creativity-focused activities",
+  "treatment_is_a": true
+ },
+ "active-learning\tcreating physical physiology exhibits\tpre-intervention MCQ test": {
+  "label": "physical exhibit creation vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tcreating physical physiology exhibits\tpre-intervention baseline": {
+  "label": "physical exhibit creation vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tcreating physical physiology exhibits\tpre-intervention test": {
+  "label": "physical exhibit creation vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tcreating physical physiology exhibits\tpretest before exhibit creation": {
+  "label": "physical exhibit creation vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tcreating physical physiology exhibits\tsuperficial rote learning": {
+  "label": "physical exhibit creation vs rote learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tinnovative teaching techniques for PI risk assessment\tdidactic education": {
+  "label": "innovative active-learning techniques vs didactic education",
+  "treatment_is_a": true
+ },
+ "active-learning\tinteractive skills-based learning with hands-on practice\tnot stated": {
+  "label": "interactive skills-based learning vs no comparison condition reported",
+  "treatment_is_a": true
+ },
+ "active-learning\tinterdisciplinary oncology seminar using clinical cases and small-group MTB discussion\tno comparison condition reported": {
+  "label": "small-group multidisciplinary tumour-board discussion vs no comparison condition reported",
+  "treatment_is_a": true
+ },
+ "active-learning\tphysical exhibit creation after lectures\tpretest before exhibit creation": {
+  "label": "physical exhibit creation vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tproblem-based learning\tteacher-centered instruction": {
+  "label": "problem-based learning vs teacher-centered instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tproblem-based learning in small groups\tlecture-based, pre-intervention, or other non-PBL conditions": {
+  "label": "problem-based learning vs non-PBL instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tproblem-based learning in small groups\tnon-PBL instruction or baseline": {
+  "label": "problem-based learning vs non-PBL instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tproblem-based learning with small-group collaborative discussion\tlecture-based, pre-intervention, or other non-PBL conditions": {
+  "label": "problem-based learning vs non-PBL instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tsmall-group multidisciplinary tumour-board discussion\tnot stated": {
+  "label": "small-group multidisciplinary tumour-board discussion vs no comparison condition reported",
+  "treatment_is_a": true
+ },
+ "active-learning\tsmall-group roleplay of multidisciplinary tumour-board decision-making\tno comparison condition reported": {
+  "label": "roleplay of multidisciplinary tumour-board decision-making vs no comparison condition reported",
+  "treatment_is_a": true
+ },
+ "active-learning\tteam-based action learning\tnot stated": {
+  "label": "team-based action learning vs no comparison condition reported",
+  "treatment_is_a": true
+ },
+ "active-learning\tteam-based and small-group case-based teaching with flipped preparation\tnot stated": {
+  "label": "team-based case-based teaching with flipped preparation vs no comparison condition reported",
+  "treatment_is_a": true
+ },
+ "active-learning\tteam-based learning\tnon-TBL teaching": {
+  "label": "team-based learning vs non-TBL teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tteam-based learning\ttraditional lecture-based methods": {
+  "label": "team-based learning vs traditional lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\tthree-week physical-exhibit creation\tpretest before the intervention": {
+  "label": "physical exhibit creation vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tvirtual simulation platform plus PAD class\ttraditional practical teaching": {
+  "label": "virtual simulation with PAD vs traditional practical teaching",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tlearner-centered problem-based learning\tnon-PBL instruction or baseline": {
+  "label": "learner-centered problem-based learning vs non-PBL instruction",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcomparing team plans during interim and final presentations\tpresenting plans without comparative reflection": {
+  "label": "comparative reflection vs no comparative reflection",
+  "treatment_is_a": true
+ },
+ "case-comparison\tidentical anatomical models\tvaried anatomical models": {
+  "label": "identical models vs varied models",
+  "treatment_is_a": true
+ },
+ "case-comparison\tvaried anatomical models\tidentical anatomical models": {
+  "label": "identical models vs varied models",
+  "treatment_is_a": false
+ },
+ "case-comparison\tvideo-recorded benchmark performances with facilitated discussion\tno or alternative calibration": {
+  "label": "benchmark calibration with facilitated discussion vs no or alternative calibration",
+  "treatment_is_a": true
+ },
+ "debriefing\tdebriefing after high-fidelity simulation\tnot stated": {
+  "label": "debriefing vs no debriefing",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tPAC education in a PM&R clerkship\tno comparison reported": {
+  "label": "explicit instruction vs no comparison reported",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tPAC eligibility lecture with clinical clerkship experience\tpreintervention baseline": {
+  "label": "explicit instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tPAC eligibility-criteria lecture plus clinical clerkship\tpreintervention baseline": {
+  "label": "explicit instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tPAC lecture plus PM&R clerkship clinical experience\tpreintervention baseline before the clerkship program": {
+  "label": "explicit instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tPAC lecture plus clinical clerkship\tpreintervention baseline": {
+  "label": "explicit instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tPM&R clerkship including a 1-hour PAC eligibility lecture\tpreintervention baseline before the didactic series": {
+  "label": "explicit instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tPM&R clerkship with PAC instruction and clinical experiences\tpreintervention baseline before the clerkship education": {
+  "label": "explicit instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tPM&R clerkship with PAC lecture\tpreclerkship baseline": {
+  "label": "explicit instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tPM&R clerkship with PAC lecture and clinical experiences\tpreintervention baseline": {
+  "label": "explicit instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tPM&R clerkship with a 1-hour PAC didactic lecture and clinical experiences\tpreintervention baseline before the clerkship education": {
+  "label": "explicit instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tPM&R clerkship with a 1-hour PAC eligibility lecture\tpreintervention baseline": {
+  "label": "explicit instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tPM&R clerkship with a 1-hour PAC lecture and clinical experiences\tpreclerkship baseline": {
+  "label": "explicit instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tPM&R clerkship with a 1-hour PAC lecture and clinical experiences\tpreintervention baseline": {
+  "label": "explicit instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tPM&R clerkship with a 1-hour PAC lecture and clinical experiences\tpreintervention baseline before the clerkship intervention": {
+  "label": "explicit instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tPM&R clerkship with a 1-hour PAC lecture, case scenarios, and clinical experiences\tpreintervention baseline": {
+  "label": "explicit instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tStructured video-based PAS ultrasound training with lecture and interactive case exercises\tPre-training assessment": {
+  "label": "explicit instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tconventional breast ultrasound training\tpre-intervention performance": {
+  "label": "explicit instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tinteractive competency-based paediatric telemedicine curriculum\tpre-curriculum baseline": {
+  "label": "explicit instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tlecture, interactive cases, and recorded PAS-marker training\tpre-training marker-recognition assessment": {
+  "label": "explicit instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tsocio-emotional skills integrated into undergraduate education\tsocio-emotional skills treated as secondary or not taught in depth": {
+  "label": "explicit instruction vs limited or non-explicit instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tstructured PAS ultrasound training\tpre-training assessment": {
+  "label": "explicit instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tstructured PAS ultrasound training\tpre-training self-assessed understanding": {
+  "label": "explicit instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tstructured PAS ultrasound training program\tpre-training assessment": {
+  "label": "explicit instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tstructured PAS ultrasound training with marker instruction and case practice\tpre-training assessment": {
+  "label": "explicit instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tstructured training on standardized PAS ultrasound markers\tpre-training marker assessment": {
+  "label": "explicit instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tstructured training with lecture and interactive case exercises\tpre-training assessment": {
+  "label": "explicit instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tstructured video-based PAS ultrasound training\tpre-training assessment": {
+  "label": "explicit instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tstructured video-based PAS ultrasound training with lecture and case exercises\tpre-training assessment": {
+  "label": "explicit instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tAI-based feedback\tcontrol": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tClientBot practice after feedback was removed\tcomparison condition": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": false
+ },
+ "feedback-presence\tClientBot practice with feedback\tcomparison condition without feedback": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tdelayed auditory augmented sensorimotor feedback\tcontrol condition": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\timmediate auditory augmented sensorimotor feedback\tcontrol condition": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tvisual augmented sensorimotor feedback\tcontrol condition": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-timing\timmediate auditory augmented sensorimotor feedback\tdelayed auditory, visual, or control feedback": {
+  "label": "immediate vs delayed feedback",
+  "treatment_is_a": true
+ },
+ "feedback-timing\timmediate auditory feedback\tdelayed auditory feedback": {
+  "label": "immediate vs delayed feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tRP feedback on complex suture tying\tRP feedback on simple bimanual carrying": {
+  "label": "Feedback on complex task vs simple task",
+  "treatment_is_a": true
+ },
+ "feedback-type\tnegative performance feedback\tpositive performance feedback": {
+  "label": "Negative vs positive performance feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\trounds discussion and pharmacologist feedback on linking appraisal quality to recommendations\tnot stated": {
+  "label": "Feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tEBVM assignment with literature appraisal and clinical recommendation\tnot stated": {
+  "label": "EBVM assignment vs no stated comparison",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tEBVM assignment with rounds discussion and opportunity to revise\tno stated comparison": {
+  "label": "EBVM assignment vs no stated comparison",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tEBVM written assignment with rounds and opportunity to revise\tno comparison reported": {
+  "label": "EBVM assignment vs no stated comparison",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tassessment absent from feedback\tassessment present in feedback": {
+  "label": "assessment present in feedback vs assessment absent from feedback",
+  "treatment_is_a": false
+ },
+ "formative-assessment\tassessment framing that enables learning\tassessment framing that constrains learning": {
+  "label": "learning-enabling assessment framing vs learning-constraining assessment framing",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tassessment present in feedback\tassessment absent from feedback": {
+  "label": "assessment present in feedback vs assessment absent from feedback",
+  "treatment_is_a": true
+ },
+ "gamification\tGamified instruction\tPassive instruction": {
+  "label": "Gamified instruction vs conventional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tcollaborative puzzle-based game learning\tconventional lecture-based instruction with clinical cases": {
+  "label": "Puzzle-based game-based learning vs lecture-based instruction with clinical cases",
+  "treatment_is_a": true
+ },
+ "gamification\tcollaborative puzzle-based game-based learning\tconventional lecture-based instruction with illustrative clinical cases": {
+  "label": "Puzzle-based game-based learning vs lecture-based instruction with clinical cases",
+  "treatment_is_a": true
+ },
+ "gamification\tpuzzle-based game-based learning\tconventional lecture-based instruction with illustrative clinical cases": {
+  "label": "Puzzle-based game-based learning vs lecture-based instruction with clinical cases",
+  "treatment_is_a": true
+ },
+ "gamification\tteam-based quizzes and points supplementing RUSH instruction\ttraditional instruction": {
+  "label": "Gamified instruction vs conventional instruction",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tdry lab training\tvirtual reality training": {
+  "label": "dry lab training vs virtual reality training",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tmastery-based instruction with iterative feedback and repeated testing until proficiency\ttraditional lecture-based instruction": {
+  "label": "mastery-based instruction vs traditional lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "media-design\tgradual concrete-to-pictorial-to-symbolic progression\tnot stated": {
+  "label": "gradual concrete-to-pictorial-to-symbolic progression vs no such progression",
+  "treatment_is_a": true
+ },
+ "active-learning\tphysically active lessons (PAL)\tcontrol classes": {
+  "label": "physically active lessons vs control classes",
+  "treatment_is_a": true
+ },
+ "learner-difference\t1 SD above-mean HTKS-EF\tmean HTKS-EF": {
+  "label": "higher vs mean HTKS-EF",
+  "treatment_is_a": true
  }
 }

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: mixed
 newest_evidence: 2024
+source_checked: 2026-12-17
 sources:
   - id: xinya-lin-2024
     resource: "https://doi.org/10.3390/bs14070533"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
-> **Currency** · newest study 2024 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In role-playing games, the experimental group improved significantly from pre-test to post-test on adaptive and organized cooperation, while spontaneous cooperation significantly decreased. [→ Xinya Lin 2024](#xinya-lin-2024)
@@ -56,7 +57,7 @@ Xinya Lin, Yunpeng Wu, Jianfen Wu, Liping Qin. (2024). Enhancing Cooperation in 
 
 `q2 · i?` · `causal · r2`
 
-Group × time repeated measures ANOVAs on the four cooperation-level dimensions coded from role-playing game videos. Three dimensions showed significant interactions, but “intentional cooperation… showed no significant interaction”; equivalence was not tested and no effect size is printed.
+Group × time repeated measures ANOVAs on the four cooperation-level dimensions coded from role-playing game videos. Three dimensions showed significant interactions, but “intentional cooperation… showed no significant interaction”; Table 4 prints the interaction effect sizes: ηp² = .01 for intentional (F = 0.28, p = .599), .07 for spontaneous, .31 for adaptive and .39 for organized cooperation; equivalence was not tested.
 
 > "Significant interactions were observed for spontaneous, adaptive, and organized cooperation types, except for intentional cooperation, which showed no significant interaction (Table 4)."
 

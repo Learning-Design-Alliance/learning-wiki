@@ -69,6 +69,7 @@ The article synthesizes FL literature recommendations that online lectures shoul
 - [Keep pre-recorded flipped-course video lessons as short as possible](limit-flipped-preview-videos-short.md)
 - [Use a very short (under 5 minutes) instructional video teaching a concrete graphical trend-identification procedure to improve novice teachers' prediction of learning progress](short-video-tukey-tri-split-instruction-strategy.md)
 - [Nursing educators should build their own online micro-video resources matched to their teaching content and learners](educator-built-online-microvideo-resources.md)
+- [Incorporate flipped classroom pedagogy into clinical skills teaching for medical students using short interactive instructional videos](flipped-classroom-clinical-skills-teaching-strategy.md)
 
 ## Examples
 -

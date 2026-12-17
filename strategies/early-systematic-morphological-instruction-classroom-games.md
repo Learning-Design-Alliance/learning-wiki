@@ -41,7 +41,7 @@ A teaching strategy recommending that morphological instruction begin in the ear
 
 ## Claims
 
-- [Training significantly enhanced meaning of compounds in both grades, with the largest gains of the study](../claims/compound-meaning-training-gains-both-grades.md) [+W]
+- [Experimental groups in both grades improved significantly on the meaning of compounds from pre- to post-test (no control comparison reported for meaning)](../claims/compound-meaning-training-gains-both-grades.md) [+W]
 - [After training, experimental groups' accurate meaning definitions shifted markedly toward etymology-based responses (Etymology+)](../claims/etymology-based-definitions-increase-after-training.md) [+W]
 - [Training effects on spelling varied by morphological transparency: Grade 1 improved on both transparent and opaque compounds while Grade 2 improved significantly only on opaque items](../claims/transparency-moderates-spelling-training-gains.md) [+W]
 

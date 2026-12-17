@@ -75,3 +75,4 @@ Table 2 records, for study after study, "No follow-up cohort" or "No follow-up,"
 - [Whether RCDP skill gains transfer to real clinical care and are retained over time remains untested](rcdp-transfer-and-retention-untested.md) — related
 - [Prehospital physicians' mOSAUS scores rose from pre-test to post-test after ultrasound training in one uncontrolled pre-post study; clinical benefit and independent practice were not tested](us-training-gain-clinical-benefit-unproven.md) — a narrower finding that bears on this claim
 - [Long-term effects of peer-teaching during medical school remain poorly understood due to short follow-up durations](peer-teaching-long-term-effects-unknown.md) — related
+- [Frequent clinical practice, refresher sessions and structured longitudinal training are associated with better ultrasound skill retention](reinforcement-associated-with-retention.md) — related

@@ -74,3 +74,8 @@ Same knowledge section: 96.5% appreciated the urgency of replantation within a n
 - [Across international surveys, avulsion-management knowledge scores are consistently lower than scores for other dental trauma](avulsion-scores-lower-than-other-trauma-internationally.md) — related
 - [Most Italian dentists incorrectly chose a rigid splint for stabilising a replanted tooth](rigid-splint-misconception-66-8-percent.md) — related
 - [Most dentists identified milk and saline as storage media, but half also chose saliva, which the IADT guidelines do not recommend](storage-media-saliva-misconception.md) — related
+- [Only 28.3% of surveyed emergency physicians identified cold milk as the most suitable readily available storage medium for an avulsed permanent tooth, and 34.5% reported no prior knowledge](ed-physicians-avulsion-storage-medium-gap.md) — related
+- [Knowledge gaps were most pronounced for intrusion injuries, with 58.0% of physicians reporting no prior knowledge and only 25.9% selecting the designated approach](intrusion-injury-knowledge-gap.md) — related
+- [Only 9.9% of professionals felt capable of replanting an avulsed permanent tooth, and longer professional experience was associated with lower knowledge levels](low-replantation-confidence-experience-knowledge-decay.md) — related
+- [Conceptual dental-trauma items showed high accuracy while operative, action-based items showed markedly low accuracy](conceptual-versus-operative-knowledge-gap-dental-trauma.md) — related
+- [Emergency physicians reported low self-perceived competence: 66.2% rated their theoretical knowledge inadequate and 46.2% reported no practical skills](ed-physicians-low-self-perceived-competence.md) — related

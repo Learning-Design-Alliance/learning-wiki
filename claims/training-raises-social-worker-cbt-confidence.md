@@ -51,3 +51,4 @@ Regression analysis of questionnaire-measured self-perceived competence in the R
 - [Physiotherapists' self-reported confidence in supporting patient behaviour change rose from pre-training to post-training and remained higher at 6-month follow-up in one uncontrolled pre-post study](mecc-hcs-increased-physiotherapist-confidence.md) — related
 - [Both CTS competency subscales show significant between-group differences at follow-up after training](cts-subscales-both-improve-after-training.md) — related
 - [Trained teachers reported feeling more competent and self-confident, but their overall satisfaction with the teaching session did not differ from untrained teachers](trained-teacher-self-perception-competence-confidence.md) — related
+- [Among students in the intervention group, confidence in performing visual acuity measurement rose from pre-test to post-test after viewing the EME visual acuity video.](eme-video-confidence-increase.md) — related

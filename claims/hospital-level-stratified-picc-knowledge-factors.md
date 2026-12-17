@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Factors associated with PICC care knowledge differ across hospital levels: guidelines and training need were significant only in tertiary hospitals, while education and prior training were significant only in secondary/primary hospitals"
-description: "Factors associated with PICC care knowledge differ across hospital levels: guidelines and training need were significant only in tertiary hospitals, while education and prior training were significant only in secondar..."
+title: "In separate exploratory regressions by hospital level, guidelines and training need were significantly associated with PICC care knowledge only in tertiary hospitals, and education and prior training only in secondary/primary hospitals; no interaction was tested"
+description: "In separate exploratory regressions by hospital level, guidelines and training need were significantly associated with PICC care knowledge only in tertiary hospitals, and education and prior training only in secondary/primary hospitals; no interaction was tested"
 id: hospital-level-stratified-picc-knowledge-factors
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: xu-binbin-2026
     resource: "https://doi.org/10.1038/s41598-026-55786-1"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# Factors associated with PICC care knowledge differ across hospital levels: guidelines and training need were significant only in tertiary hospitals, while education and prior training were significant only in secondary/primary hospitals
+# In separate exploratory regressions by hospital level, guidelines and training need were significantly associated with PICC care knowledge only in tertiary hospitals, and education and prior training only in secondary/primary hospitals; no interaction was tested
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In secondary/primary hospitals, significant predictors were professional title (B = 4.147), education (B = 2.204), PICC care experience (B = 4.716), and prior training (B = 1.731); in tertiary hospitals, professional title (B = 5.829), PICC care experience (B = 6.693), workplace guidelines (B = 2.140), and training need (B = 2.828) were significant. [→ Xu Binbin 2026](#xu-binbin-2026)
@@ -37,7 +38,7 @@ Xu Binbin, Wang Yan, Mo Yun, Zhang Rong, Chen Hongyan, Zhou Xuezhi, Hu Li. (2026
 
 `q3 · i?` · `associational · r2`
 
-Separate multiple linear regressions for secondary/primary (n = 1957) and tertiary (n = 1571) hospitals. The quote reports the secondary/primary coefficients; the tertiary model additionally showed significant associations for workplace guidelines and self-reported training need, which were non-significant in secondary/primary hospitals.
+Separate multiple linear regressions for secondary/primary (n = 1957) and tertiary (n = 1571) hospitals. The quote reports the secondary/primary coefficients; the tertiary model additionally showed significant associations for workplace guidelines and self-reported training need, which were non-significant in secondary/primary hospitals. The authors call these stratified analyses exploratory and say the differences "should be interpreted with caution, as formal tests of interaction between hospital level and these factors were not conducted"; the data are cross-sectional associations, not causes.
 
 > "In secondary/primary hospitals, significant predictors of higher knowledge scores included being a supervision nurse/co-chief nurse/chief nurse (B = 4.147, 95% CI: 2.567 to 5.727, p < 0.001), holding an undergraduate degree or higher (B = 2.204, 95% CI: 1.002 to 3.406, p < 0.001), having experience in conducting PICC care (B = 4.716, 95% CI: 3.405 to 6.026, p < 0.001), and having experience in attending PICC care training (B = 1.731, 95% CI: 0.457 to 3.005, p = 0.008)"
 

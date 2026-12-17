@@ -20,6 +20,7 @@ A researcher-developed pair of 30-item multiple-choice reading-comprehension tes
 
 ## Components
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
+- **Researcher-developed parallel-form multi-level reading comprehension test**: Because no standardized test suited first-year Ethiopian EFL learners was available, the researchers developed two parallel forms, each with three thematically appropriate passages and 30 multiple-choice items split equally across literal, inferential, and critical sections. Parallel-forms reliability was r = .704; subscale Cronbach's alphas ranged from .685 to .759. Readability was controlled via Flesch Reading Ease (52–62) and Flesch–Kincaid (Grade 10.5–12.5), with pretest passages totaling 882 words and posttest 867 words. (Wordofa Yohannes Joressa (2026))
 
 ### Claims
 - [Explicit reading strategy instruction produced a statistically significant pre-to-post gain in reading comprehension for Ethiopian EFL university students](../claims/strategy-instruction-significant-prepost-gain-efl.md) [+M]
@@ -30,3 +31,4 @@ A researcher-developed pair of 30-item multiple-choice reading-comprehension tes
 
 ## Key Sources
 - Bogale, Y. N. (2018). Conceptualizing Reading to Learn: Strategy Instruction and EFL Students' Reading Comprehension. International Journal of Curriculum and Instruction 10(2), 93–117. http://ijci.wcci-international.org
+- Wordofa Yohannes Joressa, Geleto Bedilu Teka. (2026). Enhancing multi-level reading comprehension through Content-Based Language Teaching: A quasi-experimental study. PLoS One. https://doi.org/10.1371/journal.pone.0363693

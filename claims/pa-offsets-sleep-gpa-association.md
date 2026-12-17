@@ -59,3 +59,4 @@ Visual interpretation of the PSQI-versus-GPA scatterplot (Fig. 2) and the model-
 - [Low physical activity is independently associated with lower GPA among Palestinian university medical students](low-physical-activity-lower-gpa-palestinian-students.md) — related
 - [Native American college students who meet PA guidelines report higher psychological well-being than those who do not](meeting-pa-guidelines-higher-pwb-native-american-students.md) — related
 - [PA and sleep duration are independently associated with PWB, with no significant interaction between them](pa-sleep-independent-pwb-no-interaction.md) — related
+- [Students with good sleep quality had a significantly higher mean GPA than students with poor sleep quality (d = 0.628)](good-sleep-higher-gpa-lebanese-university-students.md) — related

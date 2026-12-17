@@ -45,5 +45,5 @@ Análisis documental del protocolo del liceo Miranda: las autoras enumeran cinco
 
 
 ## Related Claims
-- [Todos los 10 estudiantes del curso de Física, sin experiencia previa de programación, terminaron su videojuego completo y sin errores tras 9 semanas de capacitación](diez-estudiantes-terminan-juego-serio-fisica.md) — related
+- [Estudiantes de Física sin experiencia previa de programación, capacitados en unas 9 semanas, crearon un juego serio en unas 20 semanas, con 100% de eficiencia terminal del proyecto](diez-estudiantes-terminan-juego-serio-fisica.md) — related
 - [El uso del protocolo rígido en las prácticas de laboratorio de física impide desarrollar muchas de las competencias científicas esperadas y es pedagógicamente inadecuado](protocolo-rigido-impide-competencias-laboratorio.md) — a broader claim this one bears on

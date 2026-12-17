@@ -49,3 +49,4 @@ Single-response questionnaire item in the survey of 88 final-year dental student
 - [Students report performing direct pulp capping in mature teeth more frequently than partial or total pulpotomy](direct-pulp-capping-performed-more-than-pulpotomy.md) — related
 - [Students report MTA as the most frequently used material for direct pulp capping and pulpotomy, and calcium hydroxide for indirect pulp capping](material-selection-mta-calcium-hydroxide.md) — related
 - [Students' reported treatment preferences shift with pulp exposure size, from direct pulp capping for small exposures to pulpotomy or root canal treatment for large exposures](vpt-preferences-shift-with-exposure-size.md) — related
+- [Students rarely used magnification systems or rubber dam in clinical practice, with 96.3% non-use for both](cl-rubber-dam-magnification-non-use.md) — related

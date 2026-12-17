@@ -49,6 +49,7 @@ The authors propose that because the landmark learning phase carries significant
 ## Related Strategies
 
 - [Intensify preclinical training, add early clinical exposure, and use simulation (problem-based learning, high-fidelity and virtual reality simulators) to prepare students for endodontic emergencies](preclinical-intensification-early-exposure-simulation-endodontic-emergencies.md)
+- [In future device-skills training curricula, explicitly pair device monitoring with patient-centered observation and add comfort and safety techniques such as positioning and swallowing-coordinated insertion](patient-centered-observation-in-device-training.md)
 
 ## Examples
 -

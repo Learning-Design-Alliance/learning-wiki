@@ -49,3 +49,4 @@ Thematic analysis (Braun and Clarke six-step approach) of audiotaped, transcribe
 - [Professional hierarchy and low student confidence are key barriers to interprofessional education](hierarchy-and-confidence-barriers-ipe.md) — related
 - [Participants identify skilled facilitation, curriculum integration, institutional support, and simulation's safe learning environment as enablers of sim-IPE](sim-ipe-implementation-enablers.md) — related
 - [Barriers to interprofessional socialisation among healthcare educators include resource limitations, lack of awareness, institutional influences, professional tensions, COVID-19 burnout and limited exposure](barriers-to-interprofessional-socialisation.md) — related
+- [A 2026 meta-synthesis identified 15 qualitative studies with 947 participants on learner perspectives of simulation in low-resource settings, yielding three interrelated themes](meta-synthesis-15-studies-947-participants-three-themes.md) — related

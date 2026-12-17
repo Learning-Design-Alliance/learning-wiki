@@ -70,3 +70,4 @@ Same qualitative dataset. Students found it "challenging to provide constructive
 - [Students rated the communication training with simulated patients as very good and especially valued the small-group format](students-rated-small-group-simulated-patient-training-useful.md) — related
 - [Educators and trainees expressed remarkably similar views, with trainees emphasising logbooks, protected time, scenario complexity and feedback detail](educator-trainee-response-similarity.md) — related
 - [Students considered real patients' feedback useful but less beneficial than supervisor or trained-actor feedback](real-patient-feedback-vs-supervisor-feedback.md) — related
+- [Students experience the AI-simulated patient as a psychologically safe environment that lets them practise challenging communication skills more freely than with real patients](ai-simulation-safe-practice-environment.md) — related

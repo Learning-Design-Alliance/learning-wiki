@@ -9,13 +9,14 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-17
 sources:
   - id: sonnenberg-2015
     resource: "https://doi.org/10.18608/jla.2015.21.5"
     title: "Sonnenberg, C., & Bannert, M. (2015). Discovering the Effects of Metacognitive Prompts on the Sequential Structure of SRL-Processes Using Process Mining Techniques. Journal of Learning Analytics, 2(1), 72-100. https://doi.org/10.18608/jla.2015.21.5"
     author: "Sonnenberg, C., & Bannert, M."
     q: 3
-    i: "?"
+    i: 2
     kind: causal
     rigour: "?"
 ---
@@ -23,11 +24,11 @@ sources:
 # Metacognitive prompts increase metacognitive learning events during a computer-based learning task
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 1 study · causal `r?` · `q3` · `i2` medium
+> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Learners supported by metacognitive prompts exhibited significantly more metacognitive learning events than learners who received no support. [→ Sonnenberg 2015](#sonnenberg-2015)
+`q3 i2` Learners supported by metacognitive prompts exhibited significantly more metacognitive learning events than learners who received no support (t(69) = 1.80, p = .038, d = 0.44). [→ Sonnenberg 2015](#sonnenberg-2015)
 
 ## Evidence
 
@@ -35,9 +36,9 @@ sources:
 
 Sonnenberg, C., & Bannert, M. (2015). Discovering the Effects of Metacognitive Prompts on the Sequential Structure of SRL-Processes Using Process Mining Techniques. Journal of Learning Analytics, 2(1), 72-100. https://doi.org/10.18608/jla.2015.21.5
 
-`q3 · i?` · `causal · r?`
+`q3 · i2 · medium effect, d = 0.44` · `causal · r?`
 
-Experimental study comparing a prompted experimental group with an unsupported control group during a computer-based learning task, with processes captured by concurrent think-aloud protocols. The article reports the EG exhibited "significantly more metacognitive learning events than did the CG"; no effect size is printed.
+Experimental study comparing a prompted experimental group with an unsupported control group during a computer-based learning task, with processes captured by concurrent think-aloud protocols. The article reports the EG exhibited "significantly more metacognitive learning events than did the CG" (t(69) = 1.80, p = .038, d = 0.44).
 
 > "Data regarding learning processes were obtained by concurrent think-aloud protocols. The EG exhibited significantly more metacognitive learning events than did the CG."
 

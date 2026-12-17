@@ -22,7 +22,7 @@ A paper-based 13-item, five-point Likert questionnaire adapted from internationa
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Simulation-based PBLS training increases caregiver confidence and satisfaction with training](../claims/simulation-pbls-increases-caregiver-confidence.md) [+M]
+- [After simulation-based PBLS training, caregivers report high confidence and satisfaction with the training (measured only after training)](../claims/simulation-pbls-increases-caregiver-confidence.md) [+M]
 
 ## Related Products and Programmes
 

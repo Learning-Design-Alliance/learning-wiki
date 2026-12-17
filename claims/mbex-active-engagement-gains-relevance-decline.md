@@ -85,4 +85,4 @@ The review reports, citing Chatzikyriakidou and McCartney (2020), that pre-post 
 ## Related Claims
 - [Traditional lecture science courses tend to deteriorate student epistemic expectations, while epistemology-focused pedagogies produce positive gains](lecture-courses-deteriorate-expectations-epistemology-pedagogies-gain.md) — related
 - [Students' epistemologies about math-physics-biology connections can shift through biologically authentic instruction, though many introductory biology students initially see no connection](student-epistemology-shifts-interdisciplinary-biology.md) — related
-- [A life-science student with initially high physics anxiety can come to report using physics to reason through everyday phenomena, contrasting the common deterioration of relevance beliefs](contrasting-case-student-finds-physics-relevant-in-daily-life.md) — related
+- [In one case study, a life-science student who began with high physics anxiety later reported using physics to reason through everyday phenomena, in contrast to the common deterioration of relevance beliefs](contrasting-case-student-finds-physics-relevant-in-daily-life.md) — related

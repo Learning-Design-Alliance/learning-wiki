@@ -9,6 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: menchón-2025
     resource: "https://doi.org/10.48550/arXiv.2502.13774"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Parcial exercise resolutions were observed to develop in general in an ordered way with the corresponding graphs, showing gradual acquisition of the targeted habits. [→ Menchón 2025](#menchon-2025)
@@ -38,7 +39,7 @@ Menchón, R. E., Luna, S. H., Fourty, A. & Navone, H. D. (2025). Algoritmos de R
 
 `q2 · i?` · `design · r2`
 
-Instructor observational note on parcial resolutions in the first-year course, reported as faculty perception rather than a coded analysis. The authors report students, quoting their own words, "mostrando que los estudiantes van adquiriendo paulatinamente los hábitos que deseamos fomentar." No effect size is printed.
+Instructor observational note on parcial resolutions in the first-year course, reported as faculty perception rather than a coded analysis. The authors interpret this as "mostrando que los estudiantes van adquiriendo paulatinamente los hábitos que deseamos fomentar." No effect size is printed.
 
 > "hemos notado que las resoluciones de los ejercicios en el examen parcial se corresponden con lo trabajado en clases, observándose que éstos se desarrollan, en general, de manera ordenada, con los gráficos correspondientes"
 

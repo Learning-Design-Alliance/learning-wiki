@@ -49,3 +49,4 @@ Post-hoc pairwise comparisons following ANOVA on anonymised results of the 2020 
 - [High users of the PPES online course scored an average of 7.0 percentage points higher on the paediatrics OSCE station than low users after propensity score matching](ppes-high-users-osce-7-point-ate.md) — related
 - [In the unmatched analysis, the OSCE failure rate was significantly lower for high users than low users of the PPES course](ppes-high-users-lower-failure-rate.md) — related
 - [An adapted PAL ultrasound course format during the COVID-19 pandemic achieved its learning goals, with OSCE results comparable to previous semesters](pal-ultrasound-osce-comparable-pandemic-format.md) — related
+- [Rigorous studies emerging after the review's search cutoff show hybrid OSCE reliability comparable to pre-pandemic OSCEs and beneficial digital-learning effects on assessment outcomes](covid19-emerging-rigorous-validation-studies.md) — related

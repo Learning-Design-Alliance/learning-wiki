@@ -50,5 +50,5 @@ Qualitative multi-case study of 28 occupational therapy learners (16) and precep
 
 ## Related Claims
 - [The culture, equity, and justice competency domain was addressed only in the virtual care case and was not explicitly identified in administration or intrapreneurship cases](culture-equity-justice-domain-silent-across-cases.md) — a narrower finding that bears on this claim
-- [Virtual care placements uniquely developed niche communication skills, including virtual group facilitation and virtual client communication](virtual-care-niche-communication-competencies.md) — a narrower finding that bears on this claim
+- [Learners and preceptors reported niche communication skills developed through virtual care placements, including virtual group facilitation and virtual client communication](virtual-care-niche-communication-competencies.md) — a narrower finding that bears on this claim
 - [Across all three innovation cases, learners developed competencies in OT expertise, excellence in practice, and communication and collaboration, but which specific competencies developed depended on the case context](competency-domains-common-across-innovation-cases.md) — possibly the same claim (merge candidate)

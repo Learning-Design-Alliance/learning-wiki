@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-17
 sources:
   - id: muhmenthaler-mc-2023
     title: Muhmenthaler MC 2023
@@ -22,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Dividing attention at encoding results in lower subsequent memory than full attention, and harder secondary tasks impair memory more than easier ones. [→ Muhmenthaler MC 2023](#muhmenthaler-mc-2023)
@@ -31,7 +32,7 @@ sources:
 
 ### Muhmenthaler MC 2023
 
-Muhmenthaler MC, Dubravac M and Meier B (2023) How attention and knowledge modulate memory: The differential impact of cognitive conflicts on subsequent memory—A review of a decade of research. Front. Cognit. 2:111257000. https://doi.org/10.3389/fcogn.2023.1125700
+Muhmenthaler MC, Dubravac M and Meier B (2023) How attention and knowledge modulate memory: The differential impact of cognitive conflicts on subsequent memory—A review of a decade of research. Front. Cognit. 2:1125700. https://doi.org/10.3389/fcogn.2023.1125700
 
 `q3 · i?` · `review · r2`
 

@@ -48,5 +48,5 @@ The article's abstract states this prediction of the SAM spacing model; the Ross
 ## Related Claims
 - [The SAM spacing model fits Rumelhart's 1967 continuous paired-associate data well and captures a spacing-interval by retention-interval interaction](sam-spacing-model-fits-rumelhart-1967-interaction.md) — related
 - [Assuming zero retrieval probability for traces not retrieved at a prior trial simplifies the model while changing predicted recall probabilities by no more than 0.5%](nonretrieved-trace-assumption-small-effect.md) — related
-- [Distributed presentations are recalled better than massed presentations in free recall (the spacing effect), and requiring likelihood ratings does not alter this effect](spacing-effect-free-recall-dp-beats-mp.md) — related
+- [Distributed presentations are recalled better than massed presentations in free recall (the spacing effect), and requiring likelihood ratings did not significantly alter this effect](spacing-effect-free-recall-dp-beats-mp.md) — related
 - [Deficient-processing and all-or-none theories of spacing are challenged by the long-interval data, and simulations of ACT-R and SAM models could not fit the ridgeline of optimal retention](spacing-theories-constrained-by-long-interval-data.md) — related

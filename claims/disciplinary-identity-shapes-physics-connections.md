@@ -9,6 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2018
+source_checked: 2026-12-17
 sources:
   - id: abhilash-nair-2018
     resource: "https://doi.org/10.1119/perc.2017.pr.062"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Maria's connections are cross-disciplinary links between physics and biology shaped by her identity as a microbiologist, and they emerged once she had tools connecting the disciplines in a concurrent course. [→ Abhilash Nair 2018](#abhilash-nair-2018)
@@ -51,7 +52,7 @@ In Maria's second semi-structured interview (case-study interview data), she exp
 - [Concurrent enrollment in a disciplinary course alongside physics amplified a life-science major's sense of physics relevance through mesosystem connections](mesosystem-cross-course-connections-amplify-relevance-maria.md) — possibly the same claim (merge candidate)
 - [Life-science students rarely think of or talk about physics in everyday life yet make a variety of connections to the real world](life-science-students-rarely-think-physics-but-connect.md) — related
 - [Two-category distinctions between describing the real world and caring about everyday physics are insufficient for life-science students' connections](two-category-distinction-insufficient.md) — a broader claim this one bears on
-- [A life-science student with initially high physics anxiety can come to report using physics to reason through everyday phenomena, contrasting the common deterioration of relevance beliefs](contrasting-case-student-finds-physics-relevant-in-daily-life.md) — related
+- [In one case study, a life-science student who began with high physics anxiety later reported using physics to reason through everyday phenomena, in contrast to the common deterioration of relevance beliefs](contrasting-case-student-finds-physics-relevant-in-daily-life.md) — related
 - [A student uses macroscopic physics phenomena (magnets, springs) as productive analogies for microscopic biological energy storage in ATP](macroscopic-analogies-for-microscopic-biological-energy.md) — a narrower finding that bears on this claim
 - [Students perceive how each scientific discipline bounds the system of interest, and this perception shapes how they justify cross-disciplinary reasoning about ATP and bond energy](disciplinary-system-bounding-shapes-student-justifications.md) — related
 - [Case studies linking physics concepts to real-world pharmaceutical problems improve student engagement and comprehension](physics-case-studies-improve-engagement-comprehension.md) — related

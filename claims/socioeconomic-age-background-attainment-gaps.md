@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Lower socioeconomic background, older age, graduate-entry and non-professional parental background are associated with lower MRCS pass rates and more non-satisfactory ARCP outcomes
-description: Lower socioeconomic background, older age, graduate-entry and non-professional parental background are associated with lower MRCS pass rates and more non-satisfactory ARCP outcomes
+title: Lower socioeconomic background, older age, graduate-entry and non-professional parental background are associated with lower MRCS pass rates, and lower socioeconomic background and older age with more non-satisfactory ARCP outcomes
+description: Lower socioeconomic background, older age, graduate-entry and non-professional parental background are associated with lower MRCS pass rates, and lower socioeconomic background and older age with more non-satisfactory ARCP outcomes
 id: socioeconomic-age-background-attainment-gaps
 status: review
 generated:
@@ -28,11 +28,11 @@ sources:
     rigour: 2
 ---
 
-# Lower socioeconomic background, older age, graduate-entry and non-professional parental background are associated with lower MRCS pass rates and more non-satisfactory ARCP outcomes
+# Lower socioeconomic background, older age, graduate-entry and non-professional parental background are associated with lower MRCS pass rates, and lower socioeconomic background and older age with more non-satisfactory ARCP outcomes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Trainees from the two most deprived deprivation quintiles received significantly more non-satisfactory ARCP outcomes (24.4%) than those from DQ4 and DQ5 (14.2%). [→ Jones Rebecca L. 2024](#jones-rebecca-l-2024)
@@ -56,7 +56,7 @@ Jones Rebecca L., Prusmetikul Suwimol, Whitehorn Sarah. (2024). Differential att
 
 `q2 · i?` · `review · r2`
 
-The review reports the single included disability study found significantly lower MRCS Part A pass rates for disabled trainees but no significant Part B difference; older trainees received more non-satisfactory ARCP outcomes in three cited studies. No effect sizes are printed.
+The review reports the single included disability study found significantly lower MRCS Part A pass rates for disabled trainees but no significant Part B difference; two cited studies found older trainees received more non-satisfactory ARCP outcomes, and an RCOG report found a higher percentage among obstetrics and gynaecology trainees aged over 45 than among those aged 25–29. No effect sizes are printed.
 
 > "Trainees with disability had significantly lower pass rates in MRCS part A compared to candidates without disability. However, the difference was not significant for part B [59]."
 

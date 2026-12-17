@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: k-anniesmitha-2026
     resource: "https://doi.org/10.1186/s12909-026-09764-w"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Among 67 neuropsychology students, an AR 3D visualisation task and a 2D textbook-colouring task raised knowledge to a similar degree, while the 3D method received greater satisfaction ratings and was preferred by students. [→ K Anniesmitha 2026](#k-anniesmitha-2026)
@@ -37,7 +38,7 @@ K Anniesmitha, Rao K G Mohandas, Aithal P Ashwini, Bandekar Nikita N., Mandal Ta
 
 `q3 · i?` · `review · r3`
 
-Study of 67 neuropsychology students comparing a mobile AR application for brain visualisation with a 2D textbook approach on knowledge, satisfaction and preference. The review's Table 5 additionally reports a strong AR preference effect (odds = 12.3, χ2 = 12.3, P < 0.001).
+A systematic review of nine studies; this entry gives its account of one included study, Lopez et al. (2022), of 67 neuropsychology students comparing a mobile AR application for brain visualisation with a 2D textbook approach on knowledge, satisfaction and preference. The review's Table 5 additionally reports a strong AR preference effect (odds = 12.3, χ2 = 12.3, P < 0.001).
 
 > "The two methods boosted knowledge similarly, but the 3D method had greater satisfaction ratings and was more popular among students."
 
@@ -47,7 +48,7 @@ Study of 67 neuropsychology students comparing a mobile AR application for brain
 ## Related Claims
 - [3D visualisation training outperformed traditional teaching on exam outcomes and clinical practice assessment (Shao et al.)](shao-3d-imaging-outperformed-traditional.md) — related
 - [Interactive 3D stereoscopic video produced higher post-test scores on anatomical relationships and clinical reasoning than 2D video (Bernard et al.)](bernard-3d-stereoscopy-relationships-reasoning.md) — related
-- [3D virtual-reality lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
+- [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
 - [VR module matched a textbook on anatomy knowledge at pre-, post- and retention testing while being rated more engaging and motivating (Stepan et al.)](stepan-vr-equal-knowledge-higher-motivation.md) — related
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — related
 - [Behavioral accuracy improved strongly over blocks but did not significantly differ among the 2D, 3D, and 2D/3D learning groups despite neural differences](behavioral-accuracy-no-group-differences-stereopsis.md) — related

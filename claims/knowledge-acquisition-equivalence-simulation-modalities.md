@@ -47,3 +47,4 @@ Secondary knowledge-acquisition analysis of the crossover study comparing pre-to
 ## Related Claims
 - [Post-test medical knowledge performance was statistically equivalent between low-fidelity table-top and high-fidelity simulation groups in undergraduate emergency medicine education](post-test-equivalence-low-vs-high-fidelity-simulation.md) — related
 - [Post-test performance fell within the equivalence margin for each of the four course subjects (shortness of breath, chest pain, abdominal pain, cardiovascular shock)](subject-subgroup-post-test-cis-within-equivalence-margin.md) — related
+- [Knowledge and integrated scenario score differences fell within prespecified equivalence margins](blended-emt-knowledge-scenario-equivalence-met.md) — related

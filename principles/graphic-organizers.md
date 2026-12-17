@@ -178,7 +178,7 @@ A filled-in organizer, immediate comprehension, delayed retention, transfer and 
 - [No evidence for a mapping between representational format and enhancement of a specific kind of understanding](../claims/no-format-knowledge-type-mapping.md) [-W]
 - [Semiempty concept mapping dyads use substantive historical and metahistorical concepts more often than summary-writing dyads](../claims/concept-mapping-more-historical-metahistorical-concepts.md) [+W]
 - [Merely adding an expert example concept map does not add to the value of students creating their own concept maps for this population](../claims/expert-example-alone-no-learning-gain-concept-mapping.md) [~W]
-- [Weak initial organization enables experimentation with alternative graphical organizing principles](../claims/weak-organization-enables-principle-experimentation.md) [~W]
+- [In one group of an exploratory case study, weak initial organization of a shared workspace let a student experiment with alternative graphical organizing principles](../claims/weak-organization-enables-principle-experimentation.md) [~W]
 - [Triads with access to each other's concept maps were more efficient in collaborative problem solving](../claims/shared-concept-maps-improve-triad-efficiency.md) [~W]
 - [Cooperative concept mapping produces better meaningful learning than individualistic concept mapping](../claims/cooperative-concept-mapping-better-than-individual.md) [~W]
 - [Concept mapping has a moderate overall positive effect on science achievement for elementary and secondary students (g = 0.776)](../claims/concept-maps-moderate-overall-science-achievement-effect.md) [~W]

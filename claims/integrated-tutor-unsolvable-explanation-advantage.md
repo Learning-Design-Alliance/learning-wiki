@@ -48,6 +48,6 @@ In the same Study 2 classroom experiment (91 students, Circles unit), explanatio
 - [No Condition Effects Practiced Tutor Skills](no-condition-effects-practiced-tutor-skills.md)
 - [Diagram interaction tends to improve solvability-decision transfer at posttest and delayed posttest, but not significantly](diagram-interaction-solvability-decisions-marginal.md) — related
 - [In Experiment 1, geometry students required to explain their steps with a Cognitive Tutor improved significantly more from pretest to post-test than students in a Problem-Solving condition](self-explanation-cognitive-tutor-experiment1-gains.md) — related
-- [Self-explanation support did not change Answer-item performance even though the explanation condition completed only half as many problems](answer-items-no-difference-self-explanation-tutor.md) — related
+- [Self-explanation support produced no significant difference in Answer-item post-test performance even though the explanation condition completed only half as many problems](answer-items-no-difference-self-explanation-tutor.md) — related
 - [Students using the integrated diagram-based tutor performed best at identifying and explaining false applications of geometry rules at posttest](integrated-tutor-false-item-transfer-advantage.md) — related
 - [Diagram interaction improves posttest transfer on diagram application items, especially when diagram application explanations were not practiced](diagram-interaction-posttest-diagram-application-transfer.md) — related

@@ -59,4 +59,4 @@ The article proposes an alternative textbook format in which each lesson is foll
 -
 
 ## Key Sources
-- Rohrer, D., & Taylor, K. (2006). The effects of overlearning and distributed practice on the retention of mathematics knowledge. Applied Cognitive Psychology, 20, 1209-1224. https://doi.org/10.1002/acp.1266
+- Rohrer, D., & Taylor, K. (2006). The effects of overlearning and distributed practise on the retention of mathematics knowledge. Applied Cognitive Psychology, 20, 1209-1224. https://doi.org/10.1002/acp.1266

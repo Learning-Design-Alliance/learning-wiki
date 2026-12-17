@@ -33,12 +33,12 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`–`q3`
-> **Currency** · newest study 1913 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 1913 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 > **Design limits** · Winch 1913 (2): the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims
 
-`q3 i?` When boys were grouped by preliminary spelling ability, the combined directed method outperformed the visual silent method in every ability group from highest to lowest, showing the advantage was not confined to strong or weak spellers. [→ Winch 1913](#winch-1913)
+`q3 i?` When boys were grouped by preliminary spelling ability, the combined directed method outperformed the predominantly visual method (intended to be silent, though the boys muttered the letters) in every ability group from highest to lowest, showing the advantage was not confined to strong or weak spellers. [→ Winch 1913](#winch-1913)
 
 `q2 i?` In every pre-learning ability section of the grouped correlation table, the combined-method Set A post-test average exceeded the visual-method Set B average. [→ Winch 1913](#winch-1913-2)
 
@@ -50,7 +50,7 @@ Winch, W. H. (1913). Experimental researches on learning to spell. Part I. *Jour
 
 `q3 · i?` · `causal · r2`
 
-Table II groups the 53 boys into seven ability sections based on preliminary test scores. In every section, the average number of words correct after learning was higher for Set A (combined method) than Set B (visual silent method), from the top group (29.7 vs 29.3) to the bottom (5.5 vs 5.3).
+Table II groups the 53 boys into seven ability sections based on preliminary test scores. In every section, the average number of words correct after learning was higher for Set A (combined method) than Set B (a predominantly visual method: the boys were told to learn the words silently by looking, but in practice every boy muttered the letters and words to himself), from the top group (29.7 vs 29.3) to the bottom (5.5 vs 5.3).
 
 > "The regularities of this table are quite beyond the realm of 'chance,' and show a clear victory for the method employed for Set A all along the line."
 

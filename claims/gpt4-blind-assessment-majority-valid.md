@@ -54,3 +54,4 @@ The review reports Klang et al.'s blind assessment of Chat-GPT 4 MCQs across int
 - [The review reports that ChatGPT-3.5 provided accurate colorectal cancer screening recommendations at lower rates than expert physicians, with or without a mobile application](chatgpt-crc-screening-recommendation-accuracy-reported.md) — related
 - [AI-generated exam questions and AI-based surgical training tools show promise for urology education but require expert oversight and validation](ai-tools-urology-education-exam-questions-feedback.md) — related
 - [89% of LLM-generated isomorphic MCQs were rated fully specified and solvable as written, usable without expert revision](llm-isomorphic-mcq-89-percent-directly-usable.md) — a narrower finding that bears on this claim
+- [Lay readers overtrust fluent AI-generated medical text, rating it as accurate as physicians' own responses](lay-readers-overtrust-fluent-ai-medical-text.md) — related

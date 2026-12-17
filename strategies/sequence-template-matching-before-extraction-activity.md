@@ -17,7 +17,7 @@ sources:
 # Sequence the template-matching noise-removal activity before this extraction activity so students experience the idealized workflow of real gravitational wave analysis
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The discussion recommends pairing this clean-waveform extraction activity with a separate template-matching activity, in which "the template provides a way to subtract the noise away and leave a clean waveform behind". Sequencing the two means "a student is exposed, at least in an idealized way, to the methods used by gravitational wave astronomers to extract astrophysical information about the emitting systems".
@@ -38,7 +38,7 @@ The discussion recommends pairing this clean-waveform extraction activity with a
 
 ## Claims
 
-- [Introductory students can extract a chirp mass of about 30 solar masses from the GW150914 waveform using simple data-analysis tools.](../claims/gw150914-chirp-mass-student-extraction.md) [+W]
+- [A proposed introductory-lab activity asks students to extract the chirp mass from the GW150914 waveform with simple data-analysis tools; the author's own calculation reads it as about 30 solar masses.](../claims/gw150914-chirp-mass-student-extraction.md) [+W]
 
 ## Related Strategies
 

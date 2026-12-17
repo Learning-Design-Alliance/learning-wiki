@@ -43,7 +43,7 @@ The essay describes two interventions to foster full participation and disrupt s
 ## Claims
 
 - [Cisgender men speak more during small-group or whole-class discussions, reinforcing perceptions of greater competence in STEM.](../claims/men-speak-more-discussions-competence-perceptions.md) [+W]
-- [Peer assessment is vulnerable to implicit bias influenced by status perceptions, with women and minoritized students receiving lower evaluations despite substantive contributions.](../claims/peer-assessment-implicit-bias-status-perceptions.md) [+W]
+- [Peer assessment is vulnerable to implicit bias influenced by status perceptions: women in mixed-gender groups received lower evaluations despite substantive contributions, and peers rated white students higher than students of other racial identities.](../claims/peer-assessment-implicit-bias-status-perceptions.md) [+W]
 
 ## Related Strategies
 

@@ -54,6 +54,7 @@ The protocol's discussion recommends that knowledge and skills retention data fr
 - [Use staged, short-interval, high-frequency emergency training with immediate practice while knowledge is fresh to consolidate first aid knowledge and skills](staged-short-interval-emergency-training-strategy.md)
 - [Encourage continuous school-based CPR training with refresher courses, supported by policymakers, schools, parents and teachers](continuous-school-cpr-training-with-refreshers.md)
 - [Sustain simulation skills through ongoing practice opportunities, logbook signoffs, designated skills leads, collaborative partnerships and equipment maintenance](us-pivc-skill-maintenance-strategies.md)
+- [Spaced, low-dose high-frequency refresher sessions to strengthen long-term retention of BLS skills in paramedical staff](strategy-spaced-low-dose-high-frequency-bls-refresher.md)
 
 ## Examples
 -

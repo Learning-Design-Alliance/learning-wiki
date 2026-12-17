@@ -70,3 +70,4 @@ Overall acceptance item from the same post-training survey (Fig. 4 Likert plot):
 - [Students valued desktop VE-based simulation for its accessibility, allowing them to log in anytime and anywhere and to stop and resume sessions](dvsim-accessible-repeatable-practice.md) — related
 - [Students showed a high level of motivation and high acceptance when using the ALICE simulator](alice-high-student-acceptance-motivation.md) — related
 - [Interviews indicated the e-Writing program improved writing skills, allowed study anytime and anywhere, and reinforced autonomous learning](ewriting-interview-autonomy-satisfaction-themes.md) — related
+- [Residents reported high satisfaction with the virtual laboratory platform, with most agreeing the content was systematic, interest-stimulating, and supportive of autonomous learning](virtual-lab-high-satisfaction-survey.md) — related

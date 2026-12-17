@@ -55,3 +55,4 @@ Multiple linear regression with total NM competence score as dependent variable 
 - [Age, marital status, educational level, and professional title did not significantly affect PCC competence in the multiple regression](demographics-nonsignificant-in-regression.md) — related
 - [Existing remediation approach models explain little of the outcome variance in clinical skills, knowledge or professionalism](remediation-models-explain-little-variance.md) — reports the opposite
 - [No significant statistical correlation was found between nursing students’ mean empathy scores and demographic and academic variables](no-demographic-correlation-empathy-scores.md) — related
+- [Hospital grade, educational background, employment type, only-child status, marital status, family background, and childbearing status showed no significant association with narrative competence](no-association-background-factors-narrative-competence.md) — related

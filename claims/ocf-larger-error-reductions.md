@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Online corrective feedback produced larger reductions in sentence structure, grammar and vocabulary errors than conventional corrective feedback, which showed no grammar improvement
-description: Online corrective feedback produced larger reductions in sentence structure, grammar and vocabulary errors than conventional corrective feedback, which showed no grammar improvement
+title: In two intact writing classes, the class given online corrective feedback showed larger drops in sentence structure, grammar and vocabulary errors than the class given conventional corrective feedback, which showed no grammar change
+description: In two intact writing classes, the class given online corrective feedback showed larger drops in sentence structure, grammar and vocabulary errors than the class given conventional corrective feedback, which showed no grammar change
 id: ocf-larger-error-reductions
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2013
+source_checked: 2026-12-17
 sources:
   - id: yoke-et-al-2013
     resource: "https://doi.org/10.5539/elt.v6n12p175"
@@ -20,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# Online corrective feedback produced larger reductions in sentence structure, grammar and vocabulary errors than conventional corrective feedback, which showed no grammar improvement
+# In two intact writing classes, the class given online corrective feedback showed larger drops in sentence structure, grammar and vocabulary errors than the class given conventional corrective feedback, which showed no grammar change
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` From first to final draft, the online corrective feedback group reduced sentence structure errors by 47.4%, grammar errors by 70.6% and vocabulary errors by 45.4%, while the conventional group reduced sentence structure by 23.2% and vocabulary by 17.6% with no grammatical improvement. [→ Yoke et al. 2013](#yoke-et-al-2013)
+`q2 i?` Table 1 splits each group's errors between the first and final draft: for the online corrective feedback group the split was 73.7%/26.3% for sentence structure, 85.3%/14.7% for grammar and 72.7%/27.3% for vocabulary (the authors report these as decreases of 47.4%, 70.6% and 45.4%, which are percentage-point differences), against 61.6%/38.4% (23.2 points), 50%/50% (no change) and 58.8%/41.2% (17.6 points) for the conventional group. The two classes were a convenience sample, not randomly assigned. [→ Yoke et al. 2013](#yoke-et-al-2013)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Soo Kum Yoke, Cecilia Bai Rajendran, Noridah Sain, Puteri Nur Hidayah Kamaludin,
 
 `q2 · i?` · `causal · r1`
 
-Error-type analysis of drafts from the two-group experiment (control and experimental, 22 students each), tabulated by sentence structure, grammar and vocabulary. The quote gives the online group's percentage decreases; the conventional group's decreases were 23.2% and 17.6% with no grammar improvement.
+Error-type analysis of drafts from the two-group experiment (control and experimental, 22 students each, from two writing classes selected by convenience sampling, not randomly assigned), tabulated by sentence structure, grammar and vocabulary. Table 1 gives each group's errors as the percentage falling in draft 1 versus draft 2, so the quoted decreases (47.4%, 70.6%, 45.4%) are percentage-point differences between drafts, not relative reductions; the conventional group's were 23.2 and 17.6 points, with grammar errors split 50/50. The paired t-test compares the groups' draft scores (draft 1 p = .830, draft 2 p = .000), not their error reductions by type.
 
 > "From the first draft to the final draft it was found that students who received online corrective feedback had a decreased number of errors committed for sentence struct ure (47.4%), grammar (70.6%) and vocabulary (45.4%)."
 

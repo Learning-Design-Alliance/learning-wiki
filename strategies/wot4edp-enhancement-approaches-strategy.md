@@ -37,7 +37,7 @@ Table 2 of the article pairs each framework element with suggested enhancement a
 - Integrative thinking, problem-solving, metacognitive strategy use, and computational thinking development
 
 ### Affordances
-- [Wot4Edp Framework](../designs/wot4edp-framework.md)
+- [Wot4Edp Framework](../research-methods/wot4edp-framework.md)
 
 ## Claims
 

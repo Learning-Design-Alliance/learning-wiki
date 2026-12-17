@@ -8,11 +8,12 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-19
 evidence_strength: moderate
-newest_evidence: 2018
+newest_evidence: 2020
+source_checked: 2026-12-17
 sources:
   - id: byungsoo-kim-2018
-    resource: "https://doi.org/10.1145/1122445.1122456"
-    title: "Byungsoo Kim, Hongseok Suh, Jaewe Heo, and Youngduck Choi. (2018). AI-Driven Interface Design for Intelligent Tutoring System Improves Student Engagement. In Woodstock '18: ACM Symposium on Neural Gaze Detection, June 03–05, 2018, Woodstock, NY. https://doi.org/10.1145/1122445.1122456"
+    resource: "https://doi.org/10.48550/arXiv.2009.08976"
+    title: "Byungsoo Kim, Hongseok Suh, Jaewe Heo, and Youngduck Choi. (2020). AI-Driven Interface Design for Intelligent Tutoring System Improves Student Engagement. arXiv:2009.08976. [doi:10.48550/arXiv.2009.08976](https://doi.org/10.48550/arXiv.2009.08976) (the preprint's ACM template header, \"Woodstock '18\" with DOI 10.1145/1122445.1122456, is a placeholder, not a publication)"
     author: Byungsoo Kim, Hongseok Suh, Jaewe Heo, and Youngduck Choi
     q: 2
     i: "?"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In an A/B test allocating 9,442 users to page design A and 9,722 to page design B, design B increased conversion rate by 11.07%, ARPU by 10.29%, total profit by 12.57% and free questions consumed by 7.19% over design A. [→ Byungsoo Kim 2018](#byungsoo-kim-2018)
@@ -33,7 +34,7 @@ sources:
 
 ### Byungsoo Kim 2018
 
-Byungsoo Kim, Hongseok Suh, Jaewe Heo, and Youngduck Choi. (2018). AI-Driven Interface Design for Intelligent Tutoring System Improves Student Engagement. In Woodstock '18: ACM Symposium on Neural Gaze Detection, June 03–05, 2018, Woodstock, NY. https://doi.org/10.1145/1122445.1122456
+Byungsoo Kim, Hongseok Suh, Jaewe Heo, and Youngduck Choi. (2020). AI-Driven Interface Design for Intelligent Tutoring System Improves Student Engagement. arXiv:2009.08976. [doi:10.48550/arXiv.2009.08976](https://doi.org/10.48550/arXiv.2009.08976) (the preprint's ACM template header, "Woodstock '18" with DOI 10.1145/1122445.1122456, is a placeholder, not a publication)
 
 `q2 · i?` · `causal · r2`
 

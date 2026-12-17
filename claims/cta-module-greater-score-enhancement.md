@@ -68,7 +68,7 @@ Table 8 comparison of average scores shows the control group began higher (43.91
 - [Both intervention groups (interactive and reproductive) outperform a no-intervention control group on the anatomy post-test](intervention-groups-outperform-control-anatomy.md) — related
 - [Class 1 students outperformed Class 2 on post-intervention knowledge tests, a contrast the authors interpret in terms of teacher involvement and motivation](class-1-outperformed-class-2-knowledge-tests.md) — related
 - [Control group students began the study with significantly higher pre-test scores than intervention group students (28.4 vs 23.6, p = 0.004)](control-group-higher-pretest-scores.md) — related
-- [Training significantly enhanced meaning of compounds in both grades, with the largest gains of the study](compound-meaning-training-gains-both-grades.md) — related
+- [Experimental groups in both grades improved significantly on the meaning of compounds from pre- to post-test (no control comparison reported for meaning)](compound-meaning-training-gains-both-grades.md) — related
 - [Experimental class writing quality exceeded control class writing quality across both assignments](writing-quality-experimental-exceeds-control.md) — related
 - [Planning and doing investigations was the weakest pretest inquiry aspect and showed the largest illustrated contrast at posttest](planning-investigations-weakest-aspect-mssitp-contrast.md) — related
 - [Post-test critical-thinking means differed (82.61 vs 74.66) after near-identical pretest means (50.18 vs 49.57)](stim-hots-posttest-means-8261-vs-7466.md) — related
@@ -82,3 +82,4 @@ Table 8 comparison of average scores shows the control group began higher (43.91
 - [In a one-class trial, posttest CTA, CT, and SA scores were higher than pretest scores after use of the PjBFL media](pjbf-one-class-trial-pretest-posttest-gains.md) — related
 - [No significant intergroup difference in post-test scores between the experimental and control groups](no-intergroup-difference-post-test.md) — related
 - [Control groups using traditional prototyping showed greater improvement in AAPS scores than experimental groups using 3D printing](control-group-greater-aaps-improvement-3dp-study.md) — reports the opposite
+- [Medical students' communication skills OSCE scores increased modestly but nonsignificantly over one academic year](osce-communication-gain-nonsignificant-one-year.md) — related

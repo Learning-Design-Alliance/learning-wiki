@@ -9,6 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-17
 sources:
   - id: wagener-s-2015
     resource: "https://doi.org/10.3205/zma000988"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students generated 207 reviewed questions covering 118 of the 144 blueprint MCQs; instructors supplied 26 additional questions, mainly for Scientific Skills. [→ Wagener S 2015](#wagener-s-2015)
@@ -64,7 +65,7 @@ Blueprint-fulfilment analysis shown in Figure 3 and discussed in the Discussion.
 
 
 ## Related Claims
-- [Student-generated MCQs written for a competency-based progress test show high quality in post-review, with only 5 corrected and 4 excluded of 144 questions](student-generated-mcq-high-quality-post-review.md) — related
+- [Student-generated MCQs written for a competency-based progress test show high quality in post-review: of 118 student-written items in a 144-item test, 3 were corrected and 4 excluded](student-generated-mcq-high-quality-post-review.md) — related
 - [The 140-item competency-based formative progress test shows very high internal consistency (Cronbach's α = 0.954)](competency-progress-test-high-reliability.md) — related
 - [Communication skills are a common weak competency across all level-of-care practicum sites](communication-shortfall-all-practicum-sites.md) — related
 - [Clinical application of scientific methods is extensively required by international frameworks but only partly covered in the NKLM Scholar role](clinical-application-less-covered-nklm.md) — related

@@ -47,5 +47,5 @@ Pre- and post-survey study (N = 812) at Lowlands Science 2024; paired two-sided 
 ## Related Claims
 - [Visiting the quantum exhibit significantly but slightly increases visitors' concern about quantum technologies (d = 0.18).](festival-exhibit-increases-concern-quantum.md) — related
 - [Visitors' science capital correlates weakly and negatively with pre-to-post changes in attitude, interest and subjective knowledge, but not with change in concern.](science-capital-weak-negative-correlation-outcome-changes.md) — related
-- [The interactive gravitational-wave detector model exhibit increased self-reported visitor interest in physics and awareness of gravitational waves at the Royal Society Summer Science Exhibition.](interactive-gw-detector-model-increased-visitor-interest.md) — related
+- [Visitors surveyed at the Royal Society Summer Science Exhibition stand featuring an interactive gravitational-wave detector model reported increased interest in physics and awareness of gravitational waves](interactive-gw-detector-model-increased-visitor-interest.md) — related
 - [Visitors' self-reported attitude towards quantum technologies rose by a significant but very small amount from pre-test to post-test in one uncontrolled pre-post study of the quantum exhibit (d = 0.08).](festival-exhibit-negligible-attitude-shift-quantum.md) — related

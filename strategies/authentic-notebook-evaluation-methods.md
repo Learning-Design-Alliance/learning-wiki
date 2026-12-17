@@ -39,7 +39,7 @@ The article reports that researchers' responses on evaluation were quite univers
 
 ## Claims
 
-- [Physics graduate students in experimental research groups broadly agree on the purpose of the lab notebook as a record of experimental progress that supports sense-making, future planning, publication, and communication](../claims/notebook-purpose-researcher-consensus.md) [+W]
+- [Thirteen interviewed physics graduate students in table-top experimental research groups at one university broadly agreed on the purpose of the lab notebook as a record of experimental progress that supports sense-making, future planning, publication, and communication](../claims/notebook-purpose-researcher-consensus.md) [+W]
 
 ## Related Strategies
 

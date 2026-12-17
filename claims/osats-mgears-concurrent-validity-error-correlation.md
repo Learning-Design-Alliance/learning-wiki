@@ -70,3 +70,4 @@ Correlational analysis linking skill scores to OCHRA error counts in the RARP da
 - [TSM and OSATS scores strongly positively correlated (Spearman's ρ = 0.88)](tsm-osats-strong-correlation.md) — related
 - [Subjective gentleness ratings correlate negatively with objectively measured force on tissue during robotic suturing](gentleness-negatively-correlated-with-force.md) — related
 - [The assessment tools show strong concurrent validity, correlating moderately to strongly in dry and VR tasks](concurrent-validity-m-gears-apms-ochra.md) — related
+- [Gesture-based scores correlate positively with VATSAT expert ratings and inversely with simulator metrics](sga-scores-correlate-vatsat-simulator.md) — related

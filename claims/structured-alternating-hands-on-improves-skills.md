@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: mixed
 newest_evidence: 2023
+source_checked: 2026-12-17
 sources:
   - id: grundgeiger-2023
     resource: "https://doi.org/10.1007/s10459-022-10148-0"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2`–`i3`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` In Experiment 2, the e-Learning + hands-on group solved significantly more skills test tasks than the e-Learning only group (p = 0.008, ηp2 = 0.124). [→ Grundgeiger 2023](#grundgeiger-2023)

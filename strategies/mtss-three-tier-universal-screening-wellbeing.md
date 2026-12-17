@@ -59,6 +59,7 @@ The report recommends that school leaders use multitiered systems of support (MT
 - [Pair universal SEL programs with targeted individual instruction for students with more intense needs](tiered-sel-universal-plus-targeted.md)
 - [University programs that strengthen students' social well-being to support academic motivation](social-well-being-support-programs-medical-students.md)
 - [Pair the individual e-learning program with school-wide organizational responses such as screening meetings to identify children in need of support](school-wide-screening-meetings-strategy.md)
+- [Multi-level, context-sensitive student support combining mental-health services, academic mentoring, and disruption contingency policies in conflict-affected medical schools](multi-level-context-sensitive-medical-student-support.md)
 
 ## Examples
 -

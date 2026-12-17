@@ -61,3 +61,4 @@ Pearson product-moment correlation analysis of STEBI and TSMTDF scores from 101 
 - [Pre-service teachers' science teaching efficacy beliefs improved on most STEBI items after instruction in LA-supported classes](stebi-gains-students-la-classes.md) — related
 - [The co-designed health education unit is anticipated to increase preservice teachers’ HL and eHL levels (anticipated, not yet tested)](anticipated-hl-ehl-increase-pilot-unit.md) — related
 - [Metacognitive strategies embedded in a science methods course increased prospective teachers’ teacher self efficacy belief](metacognitive-strategies-increased-teacher-self-efficacy-belief.md) — related
+- [All domains of Bloom's cognitive taxonomy were positively associated with academic motivation among the public health students](bloom-domains-positively-associated-academic-motivation.md) — related

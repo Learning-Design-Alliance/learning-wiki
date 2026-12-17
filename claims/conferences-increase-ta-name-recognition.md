@@ -46,3 +46,4 @@ TA self-report within the nine-week action research study; percentages are descr
 
 ## Related Claims
 - [Student/TA conferences increased students' perceptions that the TA knew them as students and as individuals](conferences-increase-ta-student-rapport-perceptions.md) — related
+- [Perceived being-known matters more than actual recall: name tents led 78 per cent of a 185-student class to believe the instructor knew their name when only 53 per cent could be recalled](name-tents-perceived-being-known.md) — related

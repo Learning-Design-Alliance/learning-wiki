@@ -46,7 +46,7 @@ Synthesis of the five dental implant education studies in this review (n = 351),
 
 ## Related Claims
 - [Virtual reality improved manual clinical skills in restorative dentistry training more consistently than theoretical knowledge](vr-restorative-dentistry-manual-skills.md) — related
-- [Experimental-group trainees' theoretical implantology knowledge scores rose significantly from pre-course to post-course in a single-group pre-post study with no comparison group](digital-cbl-significant-pre-post-theoretical-gain.md) — related
+- [Experimental-group trainees' theoretical implantology knowledge scores rose significantly from pre-course to post-course in a within-group pre-post comparison; the only comparison group was six already-trained doctors tested after the course](digital-cbl-significant-pre-post-theoretical-gain.md) — related
 - [Combined virtual-then-jaw (V-J) training yields higher second theoretical examination scores than single-method training in preclinical implant education](vj-combined-training-higher-second-theory-scores.md) — related
 - [Haptic VR training produces no significant difference in implant depth error compared to traditional mentor teaching in novice medical students](haptic-vr-hip-arthroplasty-iderror-null.md) — reports the opposite
 - [Physicians trained with a VR dental implant system rate their grasp of the simulator significantly higher than conventionally trained peers across five assessment dimensions](vr-dental-implant-training-higher-subjective-scores.md) — related

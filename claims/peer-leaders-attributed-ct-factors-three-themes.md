@@ -54,3 +54,4 @@ Qualitative coding of the open-ended critical thinking questionnaire given to pe
 - [The review reports that constructivist approaches such as problem-based, inquiry-based, and collaborative learning enhance critical thinking and engagement](constructivist-strategies-enhance-critical-thinking-engagement.md) — related
 - [Students and teachers identified reflective critical thinking as one of the most significant contributions of the peer feedback model](peer-feedback-critical-reflective-thinking-contribution-nursing.md) — related
 - [Six of nine interviewed students reported that collaborative activities enhanced their disposition toward critical thinking](constructivist-disposition-critical-thinking-interviews.md) — related
+- [Instructor and peer feedback combined with inter-team comparison fostered reflective thinking and revision of program plans](feedback-comparison-fostered-reflective-thinking.md) — related

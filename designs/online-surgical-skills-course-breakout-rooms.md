@@ -50,7 +50,8 @@ A fully online Foundation Skills in Surgery Course delivered on a platform "able
 3. **Assessment with feedback** (assesses): [Assess performance](../elements/assess-performance.md). Delegates are assessed on the skills they practised and receive detailed feedback.
 
 ## Related Designs
-- 
+
+- [Two-day structured surgical skills workshop integrating didactic teaching, live demonstration, and supervised low-fidelity simulation](fthk-two-day-surgical-skills-workshop.md)
 
 ## Examples
 -

@@ -52,3 +52,4 @@ Exploratory prospective study in which ten voluntarily enrolled medical students
 - [Mean completion time for the five-scenario puzzle decreased significantly across all three paired comparisons](5cardsgame-completion-time-decrease.md) — related
 - [Adding a hardware podcast and tutorial reduced the time students needed for the VR simulation](preparatory-podcast-tutorial-reduced-simulation-time.md) — related
 - [SCS training produced a statistically significant greater reduction in procedure time in the intervention group than in the control group (–15.98 versus –1.14 min; P = 0.024)](scs-reduces-procedure-time-simulated-cholecystectomy.md) — related
+- [Simulation training in interventional radiology produces consistent within-learner pre–post improvements, with fluoroscopy time falling 50–72% and procedure time 27–53% across paired-data studies](ir-simulation-prepost-improvements.md) — a broader claim this one bears on

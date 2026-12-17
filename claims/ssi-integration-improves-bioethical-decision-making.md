@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-17
 sources:
   - id: sally-b-gutierez-2015
     resource: "https://doi.org/10.5539/ies.v8n1p142"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After the intervention, the SSI Group's mean posttest DMSS score (M = 22.39) was significantly higher than the Conventional Group's (M = 18.29). [→ Sally B. Gutierez 2015](#sally-b-gutierez-2015)

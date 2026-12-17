@@ -54,6 +54,7 @@ Because follow-up knowledge showed a small decrease that the authors attributed 
 - [Support clinician behaviour-change skill learning with a comprehensive training package beyond a one-off workshop](comprehensive-multi-component-clinician-training-package.md)
 - [Use delayed posttest assessments after lesson implementation to capture sustained professional development effects on teacher self-efficacy](delayed-posttest-after-lesson-implementation-strategy.md)
 - [Sustain program gains by providing teachers additional training or coaching to embed program language after formal lessons end](ongoing-teacher-coaching-embed-program-language.md)
+- [Provide teachers an operational DIF-PBL implementation guide with lesson plans, differentiated worksheets, and inclusive assessment rubrics](dif-pbl-operational-teacher-guide.md)
 
 ## Examples
 -

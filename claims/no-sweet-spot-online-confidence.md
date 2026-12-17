@@ -54,3 +54,4 @@ Authors' interpretation of their regression analyses of application success and 
 - [Delayed JOL bias: multiple text readers are underconfident, rereaders overconfident at one day, and single readers overconfident at one week](mtr-underconfident-rr-overconfident-bias.md) — related
 - [Grade 4 children can metacognitively monitor their working memory performance, tending to be over-confident as task difficulty increases](grade4-children-monitor-working-memory-overconfident.md) — related
 - A MIP gap tolerance of 2% achieves near-optimal solution quality at roughly half the computational cost — related
+- [Calibration may be most useful near critical decision thresholds where examiners have difficulty discriminating performance](calibration-most-useful-near-decision-thresholds.md) — related

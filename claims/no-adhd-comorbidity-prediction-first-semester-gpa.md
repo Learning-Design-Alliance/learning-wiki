@@ -58,3 +58,4 @@ Hierarchical regression (Table 8) on the Time 1 sample predicted weighted first-
 - [Poorer study skills correlate with higher depressive symptoms among medical students](poor-study-skills-correlate-depressive-symptoms.md) — related
 - [K-means++ clustering of first-year students' spring-semester CES-D scores identifies four depressive symptom trajectory groups: low-stable, increasing, decreasing, and high-stable](four-depression-trajectory-groups-first-year-spring.md) — related
 - [Externalizing behaviors and conduct problems before the transition are associated with poorer academic outcomes after it](externalizing-behaviors-transition-gpa.md) — reports the opposite
+- [In multivariable logistic regression, neither group, GPA, nor their interaction significantly predicted Pre-CC OSCE performance](osce-logistic-regression-null.md) — related

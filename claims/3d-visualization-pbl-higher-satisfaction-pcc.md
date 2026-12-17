@@ -60,3 +60,4 @@ Questionnaire survey with 100% response rate (25 per group), 10 items scored 10 
 - [Symptom-focused CBL residents reported significantly higher satisfaction than controls across five competencies including clinical reasoning and documentation quality](limited-mouth-opening-cbl-higher-satisfaction-competencies.md) — related
 - [Students taught DDH with 3D-printed models plus CBL scored higher on post-course practical skills than students taught with conventional CBL alone](3d-cbl-higher-post-course-practical-skills-ddh.md) — related
 - [Interns in the 3D printing + PBL group rated teaching outcomes significantly higher than the traditional group across nine survey dimensions](3d-printing-pbl-higher-survey-scores-nine-dimensions.md) — related
+- [Integrated-arm residents report the highest satisfaction on all five items, with a consistent Exp.2 > Exp.1 > control ranking](satisfaction-ranking-integrated-arm-highest.md) — related

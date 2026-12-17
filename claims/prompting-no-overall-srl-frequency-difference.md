@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Metacognitive prompting did not significantly change the overall frequency of metacognitive SRL activities in main categories and subcategories
-description: Metacognitive prompting did not significantly change the overall frequency of metacognitive SRL activities in main categories and subcategories
+title: Metacognitive prompting did not significantly change the overall frequency of metacognitive SRL activities, though prompted learners showed more domain-general metacognitive SRL activities
+description: Metacognitive prompting did not significantly change the overall frequency of metacognitive SRL activities, though prompted learners showed more domain-general metacognitive SRL activities
 id: prompting-no-overall-srl-frequency-difference
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Metacognitive prompting did not significantly change the overall frequency of metacognitive SRL activities in main categories and subcategories
+# Metacognitive prompting did not significantly change the overall frequency of metacognitive SRL activities, though prompted learners showed more domain-general metacognitive SRL activities
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Prompted and unprompted learners did not differ significantly in overall frequency of metacognitive SRL activities or in the main categories orientation, planning, evaluation, and reflection. [→ Rebecca Pape 2026](#rebecca-pape-2026)
+`q2 i?` Prompted and unprompted learners did not differ significantly in overall frequency of metacognitive SRL activities or in the main categories orientation, planning, evaluation, and reflection; the abstract nonetheless reports that prompting "led to higher domain-general metacognitive SRL activities" and more reflection at the end of learning sequences. [→ Rebecca Pape 2026](#rebecca-pape-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Rebecca Pape, Joachim Thomas. (2026). Exploring young learners’ prompted and u
 
 `q2 · i?` · `causal · r2`
 
-Frequency analysis of coded think-aloud data (8349 coded activities) from the 33-participant experiment; the t-test showed "no statistically significant dif- ference" in overall metacognitive SRL activity frequency (t(31) = -.71, p = .484). Signs restored: the PDF's extracted text had lost its minus signs.
+Frequency analysis of coded think-aloud data (8349 coded activities) from the 33-participant experiment; the t-test showed "no statistically significant dif- ference" in overall metacognitive SRL activity frequency (t(31) = -.71, p = .484). Signs restored: the PDF's extracted text had lost its minus signs. The null is for the overall count; the abstract reports that "learning with metacognitive prompts led to higher domain-general metacognitive SRL activities", so prompting did change the kind of metacognitive activity, if not its total frequency.
 
 > "a t- test for independent variables showed no statistically significant dif- ference between the control group (MCG = 263.25; SDCG = 94.96) and the experimental group (MEG = 243.35; SDEG = 64.24) with regard to metacognitive SRL activities (t(31) = -.71, p = .484)"
 

@@ -52,6 +52,7 @@ The article recommends combining mental-health and academic supports: "a joint p
 - [Offer theory-driven web-based interventions, optionally combined with face-to-face support, to reach students facing access barriers](web-based-mental-health-interventions-for-students.md)
 - [Integrate psychosocial support strategies—mentoring, mindfulness-based stress reduction, peer-support groups, and academic skills training—into medical education programs](psychosocial-support-strategies-medical-education.md)
 - [Make students aware of the negative impact of social network addiction and identify and follow up students prone to addiction](identify-and-follow-up-students-prone-to-addiction.md)
+- [Multi-level, context-sensitive student support combining mental-health services, academic mentoring, and disruption contingency policies in conflict-affected medical schools](multi-level-context-sensitive-medical-student-support.md)
 
 ## Examples
 -

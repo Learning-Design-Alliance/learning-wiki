@@ -47,3 +47,4 @@ Narrative synthesis of the 'Medical Physics', 'Medicine', 'Breast Radiotherapy',
 ## Related Claims
 - [ChatGPT was the most widely adopted AI platform in undergraduate higher education studies, with applications clustering around assessment automation and personalized learning support](chatgpt-dominant-platform-assessment-personalization.md) — related
 - [AI-assisted CBL+FC residents achieve higher OSCE total scores than lecture controls, driven by history collection and physical examination stations](ai-assisted-cbl-fc-osce-total-scores.md) — related
+- [AI-assisted PET/CT training produces higher total image interpretation scores on an AI-free postintervention examination than conventional workstation-based training among undergraduate medical imaging students](ai-assisted-petct-training-higher-ai-free-exam-scores.md) — related

@@ -49,3 +49,4 @@ Comparison randomised by hospital unit (cluster allocation) of 31 fifth-year stu
 - [Blinded evaluators judged workshop participants far more often to have received additional training in breaking bad news](blinded-evaluator-detects-additional-training.md) — related
 - [Workshop students scored significantly higher on listening and on providing the patient with information during the OSCE](listening-and-information-skills-higher-after-workshop.md) — a narrower finding that bears on this claim
 - [Summative OSCE scores were numerically higher in the peer-led mock OSCE group but did not reach statistical significance](mock-osce-osce-performance-non-significant-trend.md) — related
+- [OSCE scores did not differ significantly between the two workshop dates held one month apart](no-workshop-date-osce-difference.md) — related

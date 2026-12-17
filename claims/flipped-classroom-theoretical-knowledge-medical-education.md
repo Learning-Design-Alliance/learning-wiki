@@ -110,3 +110,4 @@ Leave-one-out sensitivity analysis for theoretical knowledge: pooled effects sta
 - [The flipped classroom intervention remained a significant predictor of final test scores in multiple linear regression controlling for prior performance and GPA](fc-regression-predicts-final-scores.md) — a narrower finding that bears on this claim
 - [Flipped classroom significantly improves Chinese nursing students' skill scores compared to lecture-based learning](fc-improves-skill-scores-china.md) — related
 - [Flipped classroom learning is associated with significantly higher examination scores than lecture-based learning in higher education (pooled SMD 0.468)](fc-better-examination-scores-than-lb.md) — related
+- [Flipped classroom improves student learning outcomes compared with conventional teaching in health professions education](flipped-classroom-improves-outcomes-health-professions.md) — a broader claim this one bears on

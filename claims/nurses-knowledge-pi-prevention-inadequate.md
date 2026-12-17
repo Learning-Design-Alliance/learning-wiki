@@ -52,3 +52,6 @@ Narrative synthesis of 29 cross-sectional studies found knowledge frequently sub
 - [Higher education, specialised experience, recent training, and seniority are associated with better knowledge, attitudes, and practices.](education-training-seniority-better-kap.md) — a broader claim this one bears on
 - [Previous reading or training on pressure injuries was not significantly associated with nurses' knowledge scores](pi-reading-training-not-associated-with-knowledge.md) — related
 - [Nurses in Türkiye demonstrate a moderate level of knowledge about pressure injury prevention, with a mean score of 43.00 out of 72 on the PZ-PIKT](turse-nurses-moderate-pi-knowledge-43-of-72.md) — a narrower finding that bears on this claim
+- [Knowledge scores from alternative pressure injury instruments also remain suboptimal, with most studies reporting scores below 60%](cl-alternative-knowledge-tools-suboptimal.md) — related
+- [Despite generally positive attitudes, nursing students' pressure injury knowledge, skills and competencies are inadequate and self-efficacy for managing PI is low](cl-attitude-knowledge-gap-pi-prevention.md) — related
+- [Nursing students' PUKAT/PUKAT 2.0 knowledge scores are suboptimal, with a pooled mean of 39.2% across studies](cl-pukat-pooled-knowledge-39-percent.md) — related

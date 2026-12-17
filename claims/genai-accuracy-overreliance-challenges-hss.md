@@ -83,3 +83,4 @@ Ethics and privacy results (Figure 7): 87.97% rated ethical issues important or 
 - [Students reported specific learning challenges, most commonly differences between Chinese and western accounting (75.53%)](esp-vocabulary-learning-challenges-reported.md) — related
 - [Twitter users' concerns about ChatGPT in education converge on five frequently discussed categories: academic integrity, impact on learning outcomes and skill development, limitation of capabilities, policy and social concerns, and workforce challenges](chatgpt-education-five-concern-categories.md) — related
 - [PL students expressed ethical concerns about GenAI and awareness of its limitations in complex tasks, accuracy, and context](pl-students-ethical-concerns-genai-limitations.md) — related
+- [Assessment across five prespecified AI-concern domains identifies no major concerns except student-reported preparation time burden](custom-gpt-concern-domains-time-burden.md) — related

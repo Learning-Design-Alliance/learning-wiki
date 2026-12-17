@@ -53,3 +53,4 @@ The review reports, citing Tricio et al., "increased competence among students w
 - [The 2022 cohort rated 3D imaged models significantly more positively than the 2021 cohort for visualisation, understanding and self-assessment of tooth preparations](cohort-2022-rated-3d-ims-more-positively.md) — related
 - [Rubric group scored significantly higher on every individual crown preparation parameter post-training](rubric-group-higher-all-individual-crown-parameters.md) — related
 - [Digital feedback improves accuracy across multiple tooth preparation dimensions, particularly taper angle and finish line standardization](digital-feedback-multi-dimension-accuracy-taper-finish-line.md) — related
+- [Adjacent-tooth damage was recorded more frequently in the digitally assisted cohort (50.0% vs 22.6%), and pass rates were lower (25.0% vs 51.6%)](adjacent-damage-and-pass-rate-differences.md) — related

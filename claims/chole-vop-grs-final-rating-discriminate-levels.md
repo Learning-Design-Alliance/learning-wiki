@@ -54,3 +54,5 @@ Kruskal–Wallis analysis of the 5-item GRS and 3-point final competency rating 
 - [LMIC users outperformed HIC users on summed checklist and GRS scores, with the largest differences on intracorporeal suturing, knot tying, and tissue-handling items](lmic-users-outperform-hic-on-chole-vop.md) — related
 - [The Otoskills simulator discriminates among novice, intermediate and expert surgeons at baseline in both performance scores and GRS scores](otoskills-simulator-discriminates-experience-levels.md) — related
 - [GRS scores discriminate all three experience groups, while checklist scores fail to distinguish novices from intermediates and intermediates from experts](grs-outperforms-checklist-discriminating-expertise.md) — related
+- [Simulator GRS scores discriminate PTED experience levels, with novice scores significantly lower than intermediate and experienced groups](simulator-grs-discriminates-experience.md) — related
+- [Simulator checklist scores discriminate PTED experience levels, with novice scores significantly lower than intermediate and experienced groups](simulator-checklist-discriminates-experience.md) — related

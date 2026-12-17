@@ -71,3 +71,5 @@ Bland-Altman agreement analysis of paired total scores from the same evaluation.
 - [Bland–Altman analysis shows systematic bias and wide limits of agreement, with AI tending to assign slightly higher scores than the expert across most criteria](bland-altman-ai-higher-scores-poor-interchangeability.md) — related
 - [Bland–Altman analysis shows peer and instructor scores agree closely, with limits of agreement from -1.17 to +1.16](bland-altman-agreement-peer-instructor.md) — related
 - [Agreement and correlation between candidate performance on AI-generated and human-generated MCQs were only moderate, suggesting limited interchangeability](moderate-agreement-ai-human-mcq-performance.md) — possibly the same claim (merge candidate)
+- [A single AI-generated Angoff estimate is not interchangeable with an individual human SME judgement (single-measure ICC = 0.391)](single-ai-estimate-not-interchangeable-individual-sme.md) — related
+- [The OSCE total score correlates moderately with the post-course knowledge test (r = 0.38), supporting combined use of OSCE and MCQ](osce-total-score-correlates-with-knowledge-test.md) — related

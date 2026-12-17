@@ -9,6 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: mixed
 newest_evidence: 2013
+source_checked: 2026-12-17
 sources:
   - id: kerdijk-wouter-2013
     resource: "https://doi.org/10.1186/1472-6920-13-172"
@@ -40,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · design `r2` · `q3`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-17 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In module 3, initially low-scoring students' scores increased significantly more than those of high-scoring students between the combined subtests 1–2 and subtest 3. [→ Kerdijk Wouter 2013](#kerdijk-wouter-2013)
@@ -83,6 +84,6 @@ t-tests comparing score change between combined subtests 1–2 and subtest 3 in 
 
 
 ## Related Claims
-- [In a cumulative assessment program, initially low-scoring students' scores improved significantly more than initially high-scoring students' scores decreased between the first and second subtests in all four modules](cumulative-assessment-low-scorers-improve-subtest-1-2.md) — related
+- [In a cumulative assessment program, initially low-scoring students' scores improved significantly more than initially high-scoring students' scores decreased between the first and second subtests in three of four modules](cumulative-assessment-low-scorers-improve-subtest-1-2.md) — related
 - [The authors suggest that perceived imminence, impact and workload of the third subtest may explain the inconsistent subtest 2–3 results](imminence-impact-workload-moderate-cumulative-assessment.md) — related
 - [Guideline-based training did not consistently influence intra-group similarity of students' ontologies, with significant f-measure changes in opposite directions in the two groups](intra-group-homogeneity-opposite-directions-ontology-training.md) — related

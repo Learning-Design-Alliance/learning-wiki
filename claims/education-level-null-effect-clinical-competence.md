@@ -68,3 +68,4 @@ Cross-sectional gender comparison among the 270 nurses (63% female); total CC sh
 - [Diploma-qualified nurses self-rated highest across all competence domains, which the discussion attributes inconsistently to bachelor's-degree nurses](education-level-competence-diploma-highest-table-inconsistency.md) — reports the opposite
 - [Self-assessment exceeds manager assessment only on the helping role, teaching–coaching, and ensuring quality subscales](ncs-subscale-differences-helping-teaching-quality.md) — related
 - [Working shift shows no significant difference in hospital nurses' clinical competence or any of its dimensions](shift-null-clinical-competence.md) — related
+- [Teaching competence in digital solutions seems to be strongly underrepresented in healthcare education at both bachelor's‐ and master's level](digital-competence-teaching-underrepresented-healthcare-education.md) — related

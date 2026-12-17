@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-02
 evidence_strength: moderate
-newest_evidence: 2016
+newest_evidence: 2015
 sources:
   - id: naeini-and-shahrokhi-2016
     resource: "http://dx.doi.org/10.7575/aiac.alls.v.7n.1p.60"
-    title: "Nazgol Nekoui Naeini, Mohsen Shahrokhi. (2016). Relationship between Gender and Vocabulary Teaching Methodology among Iranian EFL Children: A Comparison of TPR and Direct Method. Advances in Language and Literary Studies 7(1). http://dx.doi.org/10.7575/aiac.alls.v.7n.1p.60"
+    title: "Nazgol Nekoui Naeini, Mohsen Shahrokhi. (2015). Relationship between Gender and Vocabulary Teaching Methodology among Iranian EFL Children: A Comparison of TPR and Direct Method. Advances in Language and Literary Studies 7(1). http://dx.doi.org/10.7575/aiac.alls.v.7n.1p.60"
     author: Nazgol Nekoui Naeini, Mohsen Shahrokhi
     q: 2
     i: "?"
@@ -24,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` EFL learners' vocabulary scores in the TPR group increased significantly from pretest to posttest. [→ Naeini and Shahrokhi 2016](#naeini-and-shahrokhi-2016)
@@ -33,7 +33,7 @@ sources:
 
 ### Naeini and Shahrokhi 2016
 
-Nazgol Nekoui Naeini, Mohsen Shahrokhi. (2016). Relationship between Gender and Vocabulary Teaching Methodology among Iranian EFL Children: A Comparison of TPR and Direct Method. Advances in Language and Literary Studies 7(1). http://dx.doi.org/10.7575/aiac.alls.v.7n.1p.60
+Nazgol Nekoui Naeini, Mohsen Shahrokhi. (2015). Relationship between Gender and Vocabulary Teaching Methodology among Iranian EFL Children: A Comparison of TPR and Direct Method. Advances in Language and Literary Studies 7(1). http://dx.doi.org/10.7575/aiac.alls.v.7n.1p.60
 
 `q2 · i?` · `causal · r1`
 

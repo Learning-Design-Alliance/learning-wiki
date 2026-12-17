@@ -40,7 +40,7 @@ The author assigns computational projects, including the GW150914 analysis, that
 
 ## Claims
 
-- [Introductory students can extract a chirp mass of about 30 solar masses from the GW150914 waveform using simple data-analysis tools.](../claims/gw150914-chirp-mass-student-extraction.md) [+W]
+- [A proposed introductory-lab activity asks students to extract the chirp mass from the GW150914 waveform with simple data-analysis tools; the author's own calculation reads it as about 30 solar masses.](../claims/gw150914-chirp-mass-student-extraction.md) [+W]
 - [Students can determine the final black hole mass of about 67 solar masses and spin parameter 0.67 from the ring-down using published quasi-normal-mode fit equations.](../claims/gw150914-final-black-hole-mass-spin-extraction.md) [+W]
 - [Spreadsheets are harder to debug than comparable programs and lead less skilled users toward chartjunk](../claims/spreadsheet-drawbacks-debugging-chartjunk.md) [-W]
 - [In a large introductory mechanics course, the majority of students (60.4%) successfully completed a proctored computational modeling evaluation on a novel central force problem after a semester of computational homework.](../claims/computational-evaluation-majority-success-intro-mechanics.md) [+M]

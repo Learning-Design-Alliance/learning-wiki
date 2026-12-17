@@ -178,20 +178,32 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
 
 **The site and the generated files** (2026-10-09):
 
-- **The docs site has two tiers.** mkdocs renders principles, patterns, designs, processes,
+- **The docs site has two tiers.** mkdocs renders principles, patterns, processes,
   methods, learner variables and the elements and theories marked `canonical: true`;
-  `scripts/build_longtail.py` renders claims, strategies, products, research methods and the
-  other elements and theories as light pages at the same URLs, with letter-paged listings.
+  `scripts/build_longtail.py` renders claims, strategies, products, research methods, designs (since
+  2026-12-16, when they were 215 MB of a 1,070 MB site) and the other elements and theories as light
+  pages at the same URLs, with letter-paged listings.
   **The repo is for agent retrieval and the site for human navigation** (maintainer, 2026-10-31):
   shrink the site by changing how pages render, never by taking a page or field out of the repo. Pagefind indexes both.
   `scripts/build_site.sh` is the one build, used by all three workflows; `docs_hooks/two_tier.py`
   says which page is in which tier. PR previews run only for PRs that change the site build
   (or carry the `preview` label).
+- **The search index is built in parts** (`scripts/build_search_index.py`, 2026-12-16). One Pagefind
+  run over the whole site passed 13.6 GB at 140,000 pages and was killed on GitHub's 16 GB runner, so
+  every deploy from 2026-12-02 to 2026-12-16 failed and the site stayed on its 2026-12-01 build. Pages
+  are split into parts of at most 20,000 (about 3.5 GB each, run one after another), the search page
+  merges them in the browser (`mergeIndex`, listed in `pagefind/parts.json`), and the build fails if
+  any page is in no part. **A failed deploy opens a "Deploy Docs is failing" issue**
+  (`.github/workflows/deploy-watch.yml`, on its own runner, since a killed runner reports nothing), and
+  the deploy stops with a reason at 1,000 MB.
 - **Pagefind is pinned at 1.5.2 with its binary** (`pagefind-bin-extended`): 1.3.0 silently
   dropped results for any word at an index-chunk boundary. The search page lists **Main pages**
   (canonical, then other curated pages, `tier` filter, re-ranked by title and alias coverage)
   above the full results, turns off Pagefind's long-page penalty, and every page has a header
   search box.
+- **Long-tail claims are indexed lean** (2026-12-17, `build_longtail.lean_index`): Pagefind indexes a claim's
+  title, header lines and subclaims, not its evidence entries, discussion or related claims, which stay on the
+  page. It cut the index from 347 MB to 193 MB. Size budget and the pruning order: `scripts/sweep/README.md`.
 - **The long tail is published compressed** (maintainer, 2026-11-03). With `COMPRESS_LONGTAIL=1` (set in
   docs.yml and pr-preview.yml) each long-tail page is a ~1.9 KB stub (title, description, a GitHub link) and its
   article is stored in gzipped JSON shards the browser renders (`build_longtail.py --compress`,
@@ -361,6 +373,12 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
 - **`CURRENT` is prompt v136.** No provider pin; leave `OPENROUTER_MAX_COMPLETION_PRICE` and
   `OPENROUTER_QUANTIZATIONS` unset. `:batch` models are refused by the account's
   zero-data-retention setting. Costs recorded before 2026-09-28 are list-price estimates.
+- **New publications come in through a monthly refresh** (maintainer, 2026-12-17; `scripts/sweep/refresh.sh`,
+  runbook in `scripts/sweep/README.md`). A universe stays frozen; `screen_sources.py --refresh` writes a dated
+  addition (`eval/screening/<universe>--<date>.ndjson`) holding only sources no earlier file of it has, with the
+  query it ran in its header. PubMed Central by date added to PubMed, ERIC by re-running to this year, OpenAlex
+  this year and last with no citation minimum, arXiv from DataCite (export.arxiv.org's robots.txt refuses
+  automated clients) with the subject-only rescreen. Never widen a frozen universe's query in place.
 - **Topic search** (`--pmc`, `--eric`, `--topics-file`) adds volume, not decisions; prefer
   named syntheses and the curated lists.
 
@@ -687,6 +705,18 @@ analytical step run explicitly downstream. **A prediction interval is not a conf
 interval** and must never be derived from one: the CI is about the mean effect, the PI
 about the next study, so `result.prediction_interval.source` is required and a computed
 one can never be read as a reported one.
+
+**A calculated value is allowed, labelled, in the record's `derived:` list** (maintainer,
+2026-12-16: "add the calculations we made to fill in missing data to the wiki and explain that
+it was calculated from the reports data"). Converting at ingestion stays forbidden: nothing
+calculated is ever written into a `result`. A figure the source does not print but its printed
+figures give (a *d* from arm means and SDs, a ratio of two means) goes in `derived:` beside
+`observations:`, with `source: computed` (the only value), the method (named as the
+simulator's derivation kinds), its inputs as references to reported fields in the same record,
+`computed_by`, and the note "Calculated from the data reported in <source>; not reported by the
+source." `check_observations.py` recomputes every one from its inputs and refuses a mismatch,
+and the compiler emits them as their own `derived_value` lines (`observations/SCHEMA.md`,
+"Derived values").
 
 ```bash
 python3 scripts/check_observations.py                 # validate; exit 1 on any problem

@@ -51,3 +51,4 @@ Survey of the experimental group using a 19-item questionnaire adapted from the 
 - [Students valued VSP convenience but rated realism and feedback value below human standardized patients](vsp-student-feedback-convenience-high-realism-low.md) — related
 - [Participants were highly satisfied with the Web-based simulation and rated its quality positively](web-simulation-high-satisfaction-ratings.md) — possibly the same claim (merge candidate)
 - [Operating room nurses reported high satisfaction with the web-application e-learning courses](nurse-satisfaction-webapp-elearning-courses.md) — related
+- [Students reported high satisfaction with the simulated-patient bad-news training, rating feedback from simulated patients 4.88 ± 0.50](students-high-satisfaction-spikes-bad-news-training.md) — related

@@ -56,6 +56,7 @@ The article recommends that remediation of nurses' BP measurement deficiencies g
 - [Sustain and reinforce restrictive catheter-use norms beyond the project period, using education as a platform for norm dissemination](sustain-reinforce-safety-norms-strategy.md)
 - [Use quality improvement cycles with two-way feedback to reinforce guideline implementation and monitor progress](strategy-quality-improvement-cycles-feedback.md)
 - [Implement competency-based teaching, simulation-based learning and regular assessments for invasive pressure monitoring](inpress-competency-simulation-training-strategy.md)
+- [In future device-skills training curricula, explicitly pair device monitoring with patient-centered observation and add comfort and safety techniques such as positioning and swallowing-coordinated insertion](patient-centered-observation-in-device-training.md)
 
 ## Examples
 -

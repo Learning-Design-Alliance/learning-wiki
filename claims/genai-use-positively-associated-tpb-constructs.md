@@ -64,3 +64,4 @@ Direct-path results from the structural equation model of the 1243-student surve
 - [Attitude and subjective norm, but not self-efficacy or TPACK, significantly predicted pre-service teachers' behavioral intention to use digital incremental scaffolds](attitude-and-subjective-norm-predict-scaffold-intention.md) — related
 - [Perceived behavioral control became a significant direct determinant of use over and above intention with increasing experience (at T3)](pbc-direct-determinant-use-increasing-experience.md) — related
 - [Prediction of intentions from attitudes and subjective norms was better under conditions requiring careful responding](tpb-careful-responding-improves-prediction.md) — related
+- [Perceived benefits and positive attitudes toward digital learning were positively associated with intention to use e-learning again among blended-cohort survey respondents](blended-emt-survey-intention-elearning.md) — related

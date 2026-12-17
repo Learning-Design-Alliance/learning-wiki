@@ -9,6 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: weak
 newest_evidence: 2022
+source_checked: 2026-12-17
 sources:
   - id: schwarz-g-2022
     resource: "https://doi.org/10.1007/s00216-022-03983-y"
@@ -40,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · design `r2` · `q2`
-> **Currency** · newest study 2022 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-17 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Overall voting participation was on par with previous face-to-face sessions for both asynchronous and synchronous lectures, and questions remained sparse. [→ Schwarz G 2022](#schwarz-g-2022)
@@ -65,7 +66,7 @@ Schwarz G, Bleiner D, Günther D. (2022). On video lectures during remote teachi
 
 `q2 · i?` · `associational · r1`
 
-Observational account of submission-channel changes: email submission in spring 2020 caused a sharp drop; moving submissions to the learning management platform in autumn 2020 raised the percentage above previous years. The article reports significance without a statistic.
+Observational account of submission-channel changes: submissions dropped sharply in spring 2020, when they were collected by email (the account does not show that the email channel caused the drop); moving submissions to the learning management platform in autumn 2020 raised the percentage above previous years. The article reports significance without a statistic.
 
 > "The number of students submitting problem sets dropped sharply after the launch of distance learning in spring 2020, when we asked for submissions via email rather than on paper. Subsequently, the percentage of students submitting problem sets via the learning management platform in autumn 2020 increased significantly compared to that of previous years."
 

@@ -50,3 +50,4 @@ Analysis of ultrasound images from 42 of 47 participants (5 excluded: 1 unclear,
 - [Needle tip visualization during the in-plane approach rose from pre-test to posttest after training with the modular system, in one uncontrolled pre-post study](needle-tip-visualization-improved-after-training.md) — related
 - [Procedure timing improved for probe positioning but not consistently for time to successful puncture](timing-improves-start-to-touch-not-puncture-time.md) — related
 - [After MR simulator training, correct angle and direction of the puncture needle improved from 22/40 to 35/40 (p = 0.0001).](mr-training-improved-needle-angle-direction.md) — related
+- [Checklist discrimination was highest for needle tip confirmation (D = 0.405) and in-plane needle guidance (D = 0.328), the least well-performed real-time ultrasound-guided items](discrimination-highest-realtime-needle-items.md) — related

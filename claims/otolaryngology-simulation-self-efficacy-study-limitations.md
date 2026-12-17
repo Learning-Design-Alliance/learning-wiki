@@ -55,3 +55,5 @@ Authors' own stated limitations in the Discussion. They note structured observat
 - [Generalizability of the SPSP effect is limited to diploma nursing students in the two sampled regions, with the lecture contribution unseparated](spsp-generalizability-limits-tanzania.md) — related
 - [Faculty perceptions of reduced student preparation after COVID may reflect confirmation bias rather than measured learning loss](faculty-perceptions-covid-confirmation-bias.md) — a narrower finding that bears on this claim
 - [Generalizability of the blended teaching effects is limited to a single-university nursing context](blended-teaching-single-university-generalizability-limit.md) — related
+- [The index system's generalizability and rating quality are limited by tertiary-hospital-only experts, convenience sampling, and a possible ceiling effect](delphi-index-system-limitations-maxillofacial.md) — a narrower finding that bears on this claim
+- [The evidence for PBL plus skeletal simulation is preliminary: single-center, short-term, with unvalidated self-designed scales](pbl-skeletal-simulation-evidence-preliminary-limits.md) — a narrower finding that bears on this claim

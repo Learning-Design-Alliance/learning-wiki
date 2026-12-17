@@ -46,7 +46,7 @@ Between-group contrast in the think-aloud user study (20 game participants vs 20
 
 ## Related Claims
 - [Participants who read the APWG public education website showed no statistically significant pre-test to post-test improvement in identifying phishing websites](apwg-website-no-significant-improvement.md) — related
-- [Scores for participants who played the mobile anti-phishing game rose from pre-test to post-test when identifying phishing and legitimate websites, in one uncontrolled pre-post study](mobile-game-significant-pre-post-phishing-improvement.md) — a narrower finding that bears on this claim
+- [Scores for participants who played the mobile anti-phishing game rose from pre-test to post-test when identifying phishing and legitimate websites, while a randomly assigned website-reading group barely changed, in one small two-group study](mobile-game-significant-pre-post-phishing-improvement.md) — a narrower finding that bears on this claim
 - [After game training, all participants based legitimacy judgements on the URL, whereas pre-test participants used incorrect strategies such as judging professional design](url-inspection-strategy-shift-after-game.md) — related
 - [In the evaluation study the game condition showed the greatest improvement in total correctness, by 29%, with N=20 in all conditions](game-condition-greatest-improvement-29-percent.md) — possibly the same claim (merge candidate)
 - [The mobile game is somewhat effective in enhancing the user's phishing awareness](mobile-game-somewhat-effective-phishing-awareness.md) — related

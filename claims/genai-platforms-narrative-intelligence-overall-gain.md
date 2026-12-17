@@ -51,7 +51,7 @@ Two-group pretest–posttest comparison; an independent-samples t-test on postte
 
 ## Related Claims
 - [Generative AI platforms raised undergraduates’ overall writing self-efficacy (SAWSES) compared with conventional platforms](genai-platforms-writing-self-efficacy-gain.md) — related
-- [University students who created digital stories with generative-AI help rated their own collaborative problem-solving skills higher than traditionally taught students](gai-assisted-dst-improves-cps-skills.md) — related
+- [University students who created digital stories with generative-AI help rated their own collaborative problem-solving skills higher than students who created digital stories with traditional digital tools](gai-assisted-dst-improves-cps-skills.md) — related
 - [GAI-assisted DST creation produced significantly better team creativity performance than traditional methods, particularly in novelty and user experience](gai-assisted-dst-improves-team-creativity.md) — related
 - [Thematization showed the largest narrative intelligence gain (Cohen’s d = 0.93) under generative AI platforms](genai-thematization-largest-narrative-gain.md) — a narrower finding that bears on this claim
 - [No significant difference between generative AI and conventional platforms in the creative identity factor of writing self-efficacy](genai-creative-identity-no-difference.md) — related

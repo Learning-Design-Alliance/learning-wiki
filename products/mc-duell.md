@@ -24,7 +24,7 @@ MC-Duell is an AngularJS and ExpressJS web application developed by Kirsch for r
 ### Claims
 
 - [Students invested minimal weekly time in the competitive quiz game](../claims/mc-duell-minimal-time-investment.md) [+W]
-- [Most medical students rejected competition in the gamified e-learning programme](../claims/students-rejected-competition-mc-duell.md) [-W]
+- [Most surveyed students in one elective evidence-based-medicine course rejected competition in the gamified e-learning programme (31 of 42)](../claims/students-rejected-competition-mc-duell.md) [-W]
 - [Expectations that MC-Duell would activate students to study EbM more frequently and enjoyment declined after training](../claims/mc-duell-motivation-expectations-declined.md) [-W]
 - [MC-Duell training produced no evidence of improved e-test performance; score gains were attributable to chance](../claims/mc-duell-no-e-test-learning-effect.md) [-W]
 - [Peer competition and focus on the activity were the most highly rated engagement aspects of gamified TP ARS games, with most flow-related prompts endorsed by at least 85% of respondents.](../claims/peer-competition-focus-top-engagement-aspects.md) [+W]

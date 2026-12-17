@@ -68,3 +68,4 @@ Simple slopes probing of Model 6's interaction: the effect "increased from β = 
 - [Behavioural engagement significantly strengthens the achievement composition effect in L2 classrooms](behavioural-engagement-moderates-ace.md) — related
 - [Emotional engagement significantly strengthens the achievement composition effect in L2 classrooms](emotional-engagement-moderates-ace.md) — related
 - [Intrinsic motivation to know and to accomplish did not significantly moderate the achievement composition effect](im-know-accomplish-no-moderation.md) — related
+- [Increases in intrinsic motivation and behavioral learning significantly predicted communication skills change in latent change score modeling](motivation-behavioral-learning-predict-communication-change.md) — related

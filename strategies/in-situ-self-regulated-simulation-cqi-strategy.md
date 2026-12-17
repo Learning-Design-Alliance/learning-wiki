@@ -64,6 +64,8 @@ The article recommends sustaining clinical skills through frequent self-regulate
 - [Use in situ high-fidelity simulation with an integrated lung simulator as an affordable training and assessment tool for mechanical ventilation, targeting frequently missed skills](in-situ-hfs-lung-simulator-mv-training-strategy.md)
 - [Use transportable low-technology simulation kits and in-situ simulation with locally available supplies to keep training costs low and setup simple](in-situ-low-tech-simulation-low-resource-strategy.md)
 - [Use low-tech hybrid simulators made from locally available materials for in-situ obstetric emergency simulation](low-tech-hybrid-simulator-strategy.md)
+- [Incorporate structured reinforcement combining refresher education with clinical application into ultrasound training programs](structured-reinforcement-refresher-plus-clinical-use.md)
+- [Transition regional simulation programmes from episodic visiting-faculty courses to low-dose, high-frequency, locally led training](low-dose-high-frequency-locally-led-simulation.md)
 
 ## Examples
 -

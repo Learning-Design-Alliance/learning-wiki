@@ -51,6 +51,8 @@ The authors recommend that institutions considering reduced reliance on the MCAT
 - [Medical schools should review admission requirements for students holding certain high school degrees and consider additional cognitive assessment before admission](review-admission-requirements-for-certain-high-school-degrees.md)
 - [Pool anonymized institutional data nationally to build more robust and validatable predictive models](pool-anonymized-national-biomedical-data-strategy.md)
 - [Equity-minded holistic selection rubric with minimal eligibility requirements](equity-minded-holistic-selection-rubric.md)
+- [Use Cohen standard setting as a lower-burden alternative or monitoring benchmark for MCQ assessments when panel-based standard setting is not feasible, with local validation before full replacement](cohen-as-lower-burden-alternative-with-local-validation.md)
+- [Run the AI agent in parallel with traditional standard-setting panels for local validation before incorporating it into summative decision-making](parallel-ai-agent-validation-before-summative-use.md)
 
 ## Examples
 -

@@ -45,6 +45,7 @@ This strategy proposes that enriching home learning activities for African Ameri
 
 - [Year-round integration of Black history, culture, and contributions across curriculum, environment, and programming](year-round-black-history-culture-integration.md)
 - [Enrichment Through Art and Music](enrichment_through_art_and_music.md)
+- [Combine income-support policies with enrichment-focused initiatives targeting cognitive stimulation to reduce socioeconomic disparities in academic outcomes](income-support-plus-enrichment-combined-strategy.md)
 
 ## Examples
 -

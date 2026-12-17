@@ -71,3 +71,4 @@ Same learning-curve analysis (Fig. 4): the ulcer closure, cholecystectomy, and g
 - [Residents achieved DaVinci Skills Simulator targets after a median of 3 repetitions and about 8 hours of VR training](rostrac-vr-training-targets.md) — related
 - [Massed learners' performance declined after about four repetitions while spaced learners' performance rose toward a proficiency plateau](massed-declines-spaced-asymptotes-mastoidectomy.md) — related
 - [With five repetitions per task, a learning-curve plateau was reached in only two of the nine basic skills tasks, indicating the fixed-repetition program was insufficient](plateau-reached-in-only-two-of-nine-tasks-fixed-repetitions-insufficient.md) — related
+- [Linear extrapolation suggests expert-benchmark procedure duration may be reached after approximately 188 procedures, an illustrative estimate only](mt-expert-duration-extrapolated-188-procedures.md) — related

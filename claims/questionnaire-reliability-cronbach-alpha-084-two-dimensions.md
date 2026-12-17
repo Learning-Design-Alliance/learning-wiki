@@ -58,3 +58,4 @@ Psychometric validation of the 11-item satisfaction questionnaire using principa
 - [Exam revision improved didactic alignment and the exam showed high internal consistency (Cronbach's alpha 0.84)](icu-exam-alignment-alpha-084.md) — related
 - [The 57-item questionnaire yields a two-factor structure of social functioning and academic functioning with good internal consistency](two-factor-social-academic-questionnaire-structure.md) — related
 - [Principal component analysis finds the E-CLASS does not exhibit strong factors, consistent with its design targeting many distinct learning goals](eclass-pca-no-strong-factors.md) — related
+- [A study-specific 15-item instructor satisfaction questionnaire showed high internal consistency (Cronbach's α = 0.982) and a one-component structure explaining 84.2% of variance](instructor-satisfaction-questionnaire-psychometrics.md) — related

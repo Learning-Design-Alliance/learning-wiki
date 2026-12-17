@@ -50,3 +50,5 @@ Independent t‐tests and one‐way ANOVA in the 217‐nurse survey; Table 1 pri
 - [Intensive care nurses have significantly higher MDRPI knowledge scores than nurses working in surgical and internal clinics](icu-nurses-higher-mdrpi-knowledge-than-ward-nurses.md) — related
 - [Nurses' working experience is associated with AI competence; other demographics show no significant association](working-experience-associated-with-aic-nurses.md) — reports the opposite
 - [Nurses' pressure injury knowledge scores were not significantly associated with gender, education level, role, experience, certification or age](pi-knowledge-demographics-null-associations.md) — related
+- [Nurses' NNS knowledge scores differ significantly by age, education level, and receipt of breastfeeding education](nns-knowledge-age-education-breastfeeding-training.md) — related
+- [Professional experience, NICU experience, parental status, personal breastfeeding experience, and prior pacifier use show no significant association with NNS knowledge](nns-knowledge-null-personal-experience-factors.md) — related

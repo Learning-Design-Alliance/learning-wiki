@@ -49,3 +49,4 @@ Prospective single-group cohort study of 85 pediatric medicine and nursing resid
 - [After a 107–161 day interval, resident teams retained leadership and teamwork from simulation training, but not task management or global non-technical performance](nontechnical-skill-retention-partial-after-months.md) — related
 - [Team communication, stress management, and task management were not significantly associated with high technical performance](team-communication-stress-task-management-not-associated-technical-performance.md) — related
 - [Leadership and teamwork section scores were better on the second day of the simulation activity](leadership-teamwork-better-day-two.md) — related
+- [High-fidelity simulation improves team collaboration, communication and leadership in pediatric emergency scenarios](hfs-teamwork-communication-narrative-synthesis.md) — a broader claim this one bears on

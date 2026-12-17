@@ -38,7 +38,7 @@ Drawing on student feedback, the author distilled implementation cautions for in
 
 ## Claims
 
-- [Student grades and course satisfaction were higher in the 2013 demonstration-rich course than in the conventionally taught 2011 course](../claims/demonstration-rich-course-grade-improvement-2013.md) [+W]
+- [Student grades were higher in the 2013 demonstration-rich course than in the conventionally taught 2011 course, and 2013 students rated the course highly](../claims/demonstration-rich-course-grade-improvement-2013.md) [+W]
 
 ## Related Patterns
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See

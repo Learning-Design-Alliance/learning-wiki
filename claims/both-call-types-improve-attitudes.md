@@ -46,4 +46,4 @@ Authors' interpretation in the discussion of the two-arm pilot (reminiscence vs.
 
 ## Related Claims
 - [Elaborative reminiscing delivered by non-parents benefits children, with strongest effects for low-SES and lower-ability children](non-parent-elaborative-reminiscing-low-ses-benefits.md) — related
-- [Weekly intergenerational phone contact with older adults improved college students' attitudes toward aging on the majority of Fraboni Scale of Ageism items](weekly-intergenerational-calls-improve-attitudes-aging.md) — related
+- [College students making weekly phone calls with older adults showed better mean scores on most Fraboni Scale of Ageism items, with only three items significant or marginally significant and no advantage shown for the reminiscence intervention over a sham-call control](weekly-intergenerational-calls-improve-attitudes-aging.md) — related

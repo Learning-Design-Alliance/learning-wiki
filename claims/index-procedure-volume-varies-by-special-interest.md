@@ -49,3 +49,4 @@ Cohort analysis of eLogbook index procedure counts across special interest group
 - [Total operative experience averages 2060 procedures and does not differ by sex but varies by special interest](total-operative-experience-cohort-averages.md) — related
 - [The proportion of index procedures recorded as unsupervised increases through UK general surgery training and varies by procedure](unsupervised-index-procedures-increase-through-training.md) — related
 - [Supervision patterns through training differ by procedural complexity, with complex procedures remaining largely supervised in the final year](supervision-patterns-vary-by-procedure-complexity.md) — related
+- [Procedural volumes at the end of Canadian respirology training vary widely, especially for complex procedures](respirology-procedural-volumes-variable.md) — related

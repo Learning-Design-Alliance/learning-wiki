@@ -8,12 +8,12 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-10-08
 evidence_strength: moderate
-newest_evidence: 2020
-recheck_by: 2023
+newest_evidence: 2022
+recheck_by: 2025
 sources:
-  - id: megan-kuhfeld-2020
+  - id: megan-kuhfeld-and-james-soland-2022
     resource: "https://doi.org/10.1037/met0000367"
-    title: "Megan Kuhfeld, James Soland. (2020). Avoiding bias from sum scores in growth estimates: An examination of IRT-based approaches to scoring longitudinal survey responses. Psychological Methods. https://doi.org/10.1037/met0000367"
+    title: "Megan Kuhfeld, James Soland. (2022). Avoiding bias from sum scores in growth estimates: An examination of IRT-based approaches to scoring longitudinal survey responses. Psychological Methods, 27(2), 234–260. https://doi.org/10.1037/met0000367"
     author: Megan Kuhfeld, James Soland
     q: 2
     i: "?"
@@ -25,16 +25,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2023**: tool and model accuracy changes quickly
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2025**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Using multidimensional IRT scores accounting for latent variable covariances over time leads to better recovery of growth parameters than sum scores and other IRT approaches in longitudinal growth models. [→ Megan Kuhfeld 2020](#megan-kuhfeld-2020)
+`q2 i?` Using multidimensional IRT scores accounting for latent variable covariances over time leads to better recovery of growth parameters than sum scores and other IRT approaches in longitudinal growth models. [→ Megan Kuhfeld and James Soland 2022](#megan-kuhfeld-and-james-soland-2022)
 
 ## Evidence
 
-### Megan Kuhfeld 2020
+### Megan Kuhfeld and James Soland 2022
 
-Megan Kuhfeld, James Soland. (2020). Avoiding bias from sum scores in growth estimates: An examination of IRT-based approaches to scoring longitudinal survey responses. Psychological Methods. https://doi.org/10.1037/met0000367
+Megan Kuhfeld, James Soland. (2022). Avoiding bias from sum scores in growth estimates: An examination of IRT-based approaches to scoring longitudinal survey responses. Psychological Methods, 27(2), 234–260. https://doi.org/10.1037/met0000367
 
 `q2 · i?` · `causal · r?`
 

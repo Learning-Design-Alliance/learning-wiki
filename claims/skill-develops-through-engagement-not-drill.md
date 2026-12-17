@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Skill develops through engaging in the target activity itself, not through mechanistic drill of isolated components
-description: Skill develops through engaging in the target activity itself, not through mechanistic drill of isolated components
+title: Skill develops through engaging in the target activity itself; drill of isolated components serves only to perfect what is already in place
+description: Skill develops through engaging in the target activity itself; drill of isolated components serves only to perfect what is already in place
 id: skill-develops-through-engagement-not-drill
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2010
+source_checked: 2026-12-17
 sources:
   - id: bill-vanpatten-2010
     resource: "https://doi.org/10.6018/ijes/2010/1/113951"
@@ -20,14 +21,14 @@ sources:
     rigour: 3
 ---
 
-# Skill develops through engaging in the target activity itself, not through mechanistic drill of isolated components
+# Skill develops through engaging in the target activity itself; drill of isolated components serves only to perfect what is already in place
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q1`
-> **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2010 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q1 i?` People become skilled at an activity by engaging in that very activity or behaviors with transfer appropriateness, not by mechanistic practice of isolated pieces. [→ Bill VanPatten 2010](#bill-vanpatten-2010)
+`q1 i?` People become skilled at an activity by engaging in that very activity or behaviors with transfer appropriateness, not by mechanistic practice of isolated pieces; drilling an isolated piece (a tennis player's backhand) comes later, to perfect a skill the learner already has. [→ Bill VanPatten 2010](#bill-vanpatten-2010)
 
 ## Evidence
 

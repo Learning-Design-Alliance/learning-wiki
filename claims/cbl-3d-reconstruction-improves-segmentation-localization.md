@@ -54,3 +54,4 @@ In the post-course assessment of this RCT, the experimental group (n = 30) outpe
 - [Phantom-based lesion-recognition performance ranged from 78.6% to 86.5% across assessed domains, highest for scanning and lowest for preliminary diagnosis](lesion-recognition-task-performance-phantom.md) — related
 - [Students taught with 3D-PBL-annotation teaching score significantly higher on subjective case-analysis questions than students taught by traditional lectures](3d-pbl-annotation-higher-case-analysis-scores.md) — related
 - [Objective multiple-choice test scores do not differ significantly between 3D-PBL-annotation teaching and traditional lecture-based learning](3d-pbl-annotation-no-objective-score-difference.md) — related
+- [AI-assisted training improves SUV measurement, lesion localization, and diagnostic impression, but not lesion size measurement, morphological description, or number of lesions detected](ai-petct-dimension-level-gains-selective.md) — related

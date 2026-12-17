@@ -46,7 +46,7 @@ One-group pre-test post-test experimental study of 20 third-grade science teache
 
 
 ## Related Claims
-- [The study reports a significant pre-post difference in favor of post-test for the teacher candidates' measured outcome scores](quantum-learning-significant-posttest-difference.md) — related
+- [Science teacher candidates taught with the quantum learning model improved significantly from pre-test to post-test on a self-awareness (communication skills) inventory, but not on science teaching self-efficacy](quantum-learning-significant-posttest-difference.md) — related
 - [A semester-long seminar co-taught by educational specialists with intellectual disabilities showed no statistically significant scale-level pre–post changes in pre-service teachers' inclusion attitudes or self-efficacy](seminar-cotaught-id-no-scale-level-attitude-change.md) — related
 - [Inquiry-based instruction significantly improved pre-service science teachers' laboratory usage self-efficacy perceptions from pretest to post-test](inquiry-instruction-improved-lusps-pre-post.md) — related
 - [Metacognitive strategies embedded in a science methods course increased prospective teachers’ teacher self efficacy belief](metacognitive-strategies-increased-teacher-self-efficacy-belief.md) — related

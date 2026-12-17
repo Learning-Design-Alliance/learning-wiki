@@ -67,6 +67,7 @@ The paper presents Vygotsky's zone of proximal development as the construct at t
 - [Derive simulation scenarios from real clinical events and pitch them to the learners' background at the edge of their comfort zone](../strategies/real-event-scenarios-at-comfort-zone-edge.md)
 - [Vygotskian zone of proximal development scaffolding combined with preparation for future learning guides QuILT design](../designs/vygotsky-zpd-scaffolding-quilt-design.md)
 - [Sequence GeoGebra lessons through the four ZPD levels, from teacher-led introduction to independent problem solving](../strategies/four-level-zpd-geogebra-lesson-sequencing.md)
+- [Deliberate practice, cognitive load, and scaffolding frameworks informing the simulation design](../designs/deliberate-practice-cognitive-load-scaffolding-ai-simulation.md)
 
 ## Key Sources
 - Seng, Seok-Hoon. (1997). Zone of Proximal Development and the World of the Child. https://eric.ed.gov/?id=ED416957

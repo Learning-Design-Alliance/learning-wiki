@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2014
+source_checked: 2026-12-17
 sources:
   - id: frank-v-kowalski-and-susan-e-kowalski-2014
     resource: "https://doi.org/10.1109/tale.2014.7062618"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The article argues that without instructor response addressing revealed misconceptions, formative assessment will not reach its full potential in improving learning, even though engagement and metacognition benefits persist. [→ Frank V. Kowalski and Susan E. Kowalski 2014](#frank-v-kowalski-and-susan-e-kowalski-2014)

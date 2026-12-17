@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A-5E-STEM teaching produced greater learning interest than 5E-STEM and conventional didactic methods across cognitive attention, learning emotion, and thinking activity
-description: A-5E-STEM teaching produced greater learning interest than 5E-STEM and conventional didactic methods across cognitive attention, learning emotion, and thinking activity
+title: A class taught with A-5E-STEM reported greater learning interest than classes taught with 5E-STEM and conventional didactic methods across cognitive attention, learning emotion, and thinking activity
+description: A class taught with A-5E-STEM reported greater learning interest than classes taught with 5E-STEM and conventional didactic methods across cognitive attention, learning emotion, and thinking activity
 id: a5e-stem-greater-learning-interest
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-17
 sources:
   - id: vu-thi-ha-2023
     resource: "https://doi.org/10.3390/educsci13030247"
@@ -28,11 +29,11 @@ sources:
     rigour: 1
 ---
 
-# A-5E-STEM teaching produced greater learning interest than 5E-STEM and conventional didactic methods across cognitive attention, learning emotion, and thinking activity
+# A class taught with A-5E-STEM reported greater learning interest than classes taught with 5E-STEM and conventional didactic methods across cognitive attention, learning emotion, and thinking activity
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` All three learning-interest sub-scale means differed across the three groups, ordered A-5E-STEM > 5E-STEM > conventional didactic. [→ Vu Thi Ha 2023](#vu-thi-ha-2023)
@@ -46,7 +47,7 @@ Vu Thi Ha, Le Hong Chung, Nguyen Van Hanh and Bui Minh Hai. (2023). Teaching Sci
 
 `q2 · i?` · `causal · r1`
 
-Post-hoc ordering across the three classes on all learning-interest sub-scales (cognitive attention, learning emotion, thinking activity). The article reports that "all observed means of the students' learning interest in group 6A3 (with A-5E-STEM) were greater than group 6A4 (with 5E-STEM)".
+Semi-experimental study with a post-test only non-equivalent groups design (three intact classes); the authors note the differences "could also have been caused by any confounding variables". Post-hoc ordering across the three classes on all learning-interest sub-scales (cognitive attention, learning emotion, thinking activity). The article reports that "all observed means of the students' learning interest in group 6A3 (with A-5E-STEM) were greater than group 6A4 (with 5E-STEM)".
 
 > "all observed means of the students' learning interest in group 6A3 (with A-5E-STEM) were greater than group 6A4 (with 5E-STEM), and in group 6A4 were greater than group 6A11 (with conventional didactic methods)."
 

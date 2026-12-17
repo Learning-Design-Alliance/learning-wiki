@@ -37,7 +37,7 @@ The article states that the contents of the curriculum matter and that "a more b
 ## Claims
 
 - [Specialist PE teaching shows no significant effect on children's physical development (BMI, body weight, height, triceps skinfold)](../claims/specialist-pe-no-physical-development-effect.md) [~W]
-- [Obesity is associated with lower maths attainment in adolescent girls but not younger girls or boys](../claims/obesity-associated-lower-maths-adolescent-girls.md) [+W]
+- [Obesity is associated with lower maths attainment in adolescent girls, while the evidence for preschool-aged girls and for boys is null or mixed](../claims/obesity-associated-lower-maths-adolescent-girls.md) [+W]
 - [Overweight, obesity, and increased cardiometabolic risk are associated with poorer cognition and academic achievement in children, but longitudinal evidence is inconsistent and causality is unestablished](../claims/adiposity-cardiometabolic-risk-cognition-children.md) [+W]
 - [Strengthened PE lowers math scores, with the decrease concentrated among girls](../claims/strengthened-pe-lowers-math-scores-girls.md) [~W]
 

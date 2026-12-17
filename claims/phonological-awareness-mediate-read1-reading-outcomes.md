@@ -37,7 +37,7 @@ Li, M., DeMille, M. M. C., Lovett, M. W., Bosson-Heenan, J., Frijters, J. C., Gr
 
 `q3 · i?` · `associational · r2`
 
-Cross-sectional observational regression mediation analysis in the GRaD sample of 1419 children using the PROCESS software with bootstrapped confidence intervals (the number of bootstrap samples is not reported); the indirect effects are statistical associations, not experimentally established causal effects. PA and RU2-Short accounted for 69% of variance in word reading accuracy, and the article reports "a signiﬁcant mediation effect" for all three outcomes (fluency b = −1.87; comprehension b = −0.40).
+Cross-sectional observational regression mediation analysis in the GRaD sample of 1419 children using the PROCESS software with bootstrapped confidence intervals (5000 bootstrap samples); the indirect effects are statistical associations, not experimentally established causal effects. PA and RU2-Short accounted for 69% of variance in word reading accuracy, and the article reports "a signiﬁcant mediation effect" for all three outcomes (fluency b = −1.87; comprehension b = −0.40).
 
 > "RU2-Short had a signiﬁcant indirect effect (b = −1.74) on word reading accuracy through phonological awareness, with a bootstrapped 95% CI that did not cross zero around the indirect effect (−2.78, −0.68), indicating that phonological awareness had a signiﬁcant mediation effect."
 
@@ -54,5 +54,5 @@ Cross-sectional observational regression mediation analysis in the GRaD sample o
 - [RU2-Short correlates negatively with phonological awareness and reading comprehension, and positively with SES, in the overall sample](ru2-short-small-correlations-pa-comprehension-ses.md) — related
 - [Phonological awareness and rapid bimodal temporal processing partially mediate the Reading-PGS-to-reading association](pa-rbtp-mediate-reading-pgs-reading-skills.md) — related
 - [READ1 RU2Short presence significantly predicts poor comprehension despite adequate word reading after covariate control](ru2short-predicts-poor-comprehension-regression.md) — related
-- [Semantic abilities indirectly predict word decoding efficiency in children with dyslexia via phonological awareness and rapid naming](semantics-indirect-word-decoding-dyslexia.md) — related
+- [Semantic abilities are indirectly associated with word decoding efficiency in children with dyslexia: the total indirect effect is significant, and the path through phonological awareness is, while the printed interval for the path through rapid naming includes zero](semantics-indirect-word-decoding-dyslexia.md) — related
 - [The association between family SES and children's reading is partially mediated, statistically, in parallel by phonological awareness and vocabulary knowledge](ses-reading-partial-parallel-mediation-linguistic-skills.md) — related

@@ -53,7 +53,7 @@ The article's framing statement, attributed to recent studies without citation d
 
 ## Related Claims
 - [Creativity, crystallized intelligence, fluid intelligence and executive functions are all correlated in children aged 8 to 13](cognitive-variables-creativity-correlations-children.md) — related
-- [The effect of crystallized intelligence on children's creativity is mediated by shifting](shifting-mediates-gc-creativity-children.md) — a narrower finding that bears on this claim
+- [In a cross-sectional model, the relationship between crystallized intelligence and children's creativity is mediated by shifting](shifting-mediates-gc-creativity-children.md) — a narrower finding that bears on this claim
 - [In children, shifting is a more powerful predictor of creativity than fluid and crystallized intelligence](shifting-stronger-creativity-predictor-than-intelligence.md) — a narrower finding that bears on this claim
 - [After controlling for children's level of intelligence, only shifting and inhibition make a significant contribution to creativity](shifting-inhibition-unique-creativity-contribution-children.md) — a narrower finding that bears on this claim
 - [Men scored higher than women on rated divergent thinking creativity in this sample, with no sex differences in fluid intelligence or the executive functions.](sex-difference-creative-potential-sample.md) — related

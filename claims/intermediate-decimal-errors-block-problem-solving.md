@@ -68,3 +68,4 @@ Error analysis of completed Test 3 tasks in the Discussion. The article reports 
 - [Most students were unable to justify, without a written algorithm, whether the statement 3.28 · 0.12 > 3.28 was true, revealing difficulty with decimal multiplication producing smaller values](decimal-multiplication-between-zero-one-misconception.md) — related
 - [Number of operations is the numerical task characteristic associated with elementary schoolers' word problem-solving, with multi-step problems harder than single-step](number-of-operations-associated-word-problem-solving.md) — related
 - [Most at-risk fourth graders apply whole-number logic when comparing decimals with different digit counts](whole-number-bias-hidden-decimal-task.md) — related
+- [A minority of combined-group students reported difficulty completing all classroom tasks and applying learned knowledge to solve problems](minority-task-completion-and-application-difficulties.md) — related

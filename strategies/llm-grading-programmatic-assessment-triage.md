@@ -52,6 +52,7 @@ The article recommends deploying the LLM pipeline as a class-wide programmatic t
 - [Allocate human and AI effort by dimension type: automate explicit-criteria dimensions, retain human review for pedagogical judgment](human-ai-division-of-labor-mcq-generation.md)
 - [Staged grading workflow: CRE triage, stricter PRE or human checks for borderline cases, EME(QS) for diverse algorithmic solutions](staged-cre-pre-eme-grading-workflow.md)
 - [Deploy AI writing assistants as supplementary formative feedback between instructor evaluations](aigc-supplementary-formative-feedback-strategy.md)
+- [Use persistently low AI-trainer practice scores as a low-stakes triage signal for faculty review](amtes-low-score-triage-signal-strategy.md)
 
 ## Examples
 -

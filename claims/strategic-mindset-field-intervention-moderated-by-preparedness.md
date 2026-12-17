@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Field experiment: strategic mindset intervention benefits academically prepared students' strategy use but not lower-performing students"
-description: "Field experiment: strategic mindset intervention benefits academically prepared students' strategy use but not lower-performing students"
+title: "Field experiment: strategic mindset intervention benefited academically prepared students' strategy use, with no significant benefit detected for average or lower-performing students"
+description: "Field experiment: strategic mindset intervention benefited academically prepared students' strategy use, with no significant benefit detected for average or lower-performing students"
 id: strategic-mindset-field-intervention-moderated-by-preparedness
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-10-26
 evidence_strength: mixed
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: chen-2025
     resource: "https://doi.org/10.1038/s41539-025-00367-6"
@@ -28,14 +29,14 @@ sources:
     rigour: 2
 ---
 
-# Field experiment: strategic mindset intervention benefits academically prepared students' strategy use but not lower-performing students
+# Field experiment: strategic mindset intervention benefited academically prepared students' strategy use, with no significant benefit detected for average or lower-performing students
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In a field RCT with 1070 secondary students, the intervention did not increase strategy use overall (p = 0.429), but a significant Condition × Prior Performance interaction (b = 0.19, p = 0.011) showed benefits only for students 1 SD above prior mean. [→ Chen 2025](#chen-2025)
+`q3 i?` In a field RCT with 1070 secondary students, the intervention did not increase strategy use overall (p = 0.429), but a significant Condition × Prior Performance interaction (b = 0.19, p = 0.011) showed a significant benefit for students 1 SD above the prior-performance mean and no statistically significant benefit at the mean or 1 SD below it (ps > 0.180), which does not show the intervention had no effect for them. [→ Chen 2025](#chen-2025)
 `q3 i?` The main effect of condition on reported use of effective learning strategies was not significant after controlling for prior year academic performance. [→ Chen 2025 (2)](#chen-2025-2)
 
 ## Evidence
@@ -46,7 +47,7 @@ Chen, P., Teo, Q.K., Foo, D.X.Y., Jiang, Y., Sun, L., Ong, X.L., Neo, D., Pereir
 
 `q3 · i?` · `causal · r2`
 
-Randomized controlled field experiment with 1070 Secondary 2–4 students across 6 Singapore schools, using mixed-effects models controlling for a significant baseline imbalance in prior year performance. Figure 3 illustrates that "the intervention signiﬁcantly beneﬁtted students who performed at +1 SD above the mean" but not at or below the mean.
+Randomized controlled field experiment with 1070 Secondary 2–4 students across 6 Singapore schools, using mixed-effects models controlling for a significant baseline imbalance in prior year performance. Figure 3 illustrates that "the intervention signiﬁcantly beneﬁtted students who performed at +1 SD above the mean" while the differences at the mean and 1 SD below it were not statistically significant (which does not establish that those students did not benefit).
 
 > "The intervention signiﬁcantly beneﬁtted students who performed at +1 SD above the mean on prior year performance, but the difference was not statistically signiﬁcant for those who scored at the mean or at−1 SD below the mean on prior performance."
 

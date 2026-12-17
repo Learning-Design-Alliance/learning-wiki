@@ -49,3 +49,4 @@ Linear regression of assessment marks onto ethnicity dummy variables, pre- and p
 - [Gender differences in examination and coursework marks narrowed only slightly after anonymous marking, favoring female students](anonymous-marking-small-gender-difference-reduction.md) — related
 - [Reduction in group performance differences after anonymous marking appeared equally in oral examinations, which could not have benefited from it](oral-exam-parallel-reduction-anonymous-marking.md) — related
 - [Ethnic, gender and socio-environmental group differences in higher education assessment are pervasive but small in practical terms](he-assessment-group-differences-pervasive-but-small.md) — a broader claim this one bears on
+- [App rules limiting full marks and capping repeated marks, with anonymity and averaging, were perceived by a majority of students to reduce friendship marking](peera-friendship-marking-mitigation.md) — related

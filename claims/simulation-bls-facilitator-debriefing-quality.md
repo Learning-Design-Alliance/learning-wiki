@@ -89,3 +89,4 @@ Qualitative thematic finding from focus group discussions with 40 nursing studen
 - [Providing constructive feedback and role-playing opportunities is reported to have a significant and positive impact on students' confidence and self-esteem](feedback-role-playing-confidence-self-esteem.md) — related
 - [Trainee satisfaction is very high for both VR and role-playing BLS training, with minimal difference between them](high-satisfaction-vr-and-role-playing-bls-training.md) — related
 - [Peer-led and instructor-led groups showed no significant differences in knowledge, debriefing experience, satisfaction, or self-confidence after simulation](no-group-differences-debriefing-outcomes.md) — related
+- [Student-centred learning yields higher overall satisfaction, perceived facilitator expertise, and interaction quality than self-directed learning](scl-higher-satisfaction-facilitator-expertise.md) — related

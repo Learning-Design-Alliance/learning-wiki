@@ -57,3 +57,5 @@ In the randomized exam comparison, flaws were assessed with the 19-item Tarrant 
 - [Most SBA questions in undergraduate medical summative exams contain fewer than four functional distractors](fewer-than-four-functional-distractors-sba-medical-exams.md) — related
 - [CodeTailor's personalized Parsons puzzles contain significantly fewer movable blocks than fully movable puzzles built from the same solution](codetailor-puzzles-more-concise.md) — related
 - [Non-functioning distractors were significantly fewer in post-training MCQ examinations](fdp-reduces-nonfunctioning-distractors.md) — related
+- [Plain-prompt LLM-generated medical MCQs show no format flaws but 23.4% carry a structural cueing flaw, versus 17.3% of retired NBME 5-option items, with the longest-option key accounting for most of the gap](llm-mcq-plain-prompt-flaw-prevalence-vs-nbme.md) — related
+- [Among retired NBME items, the prespecified 14-rule flaw count was not associated with response time, and its association with easier items did not persist after adjustment; a post-hoc 4-rule cueing count was associated with shorter response time](flaw-counts-nbme-response-time-difficulty.md) — related

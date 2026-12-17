@@ -251,3 +251,18 @@ not_yet_extracted:
   this sentence (2.2) and the between-condition one (3.0).'
 - The authors judge the Experiment 4 effects comparable in size to Experiment 3's, and suggest unsuccessful
   tests may not slow forgetting (p. 250).
+
+# Values CALCULATED from this record's reported results (maintainer, 2026-12-16). None is printed by
+# the source; each is recomputed from its inputs by check_observations.py. See observations/SCHEMA.md,
+# "Derived values".
+derived:
+  - id: ratio-mean-test-and-study-tested-items-vs-mean-extended-study
+    metric: ratio
+    value: 1.222222
+    source: computed
+    method: ratio
+    inputs:
+      - {observation: mean-test-and-study-tested-items, field: estimate}
+      - {observation: mean-extended-study, field: estimate}
+    computed_by: claude/unspecified
+    note: "Calculated from the data reported in Richland et al. (2009) (Experiment 4, Results (p. 249)); not reported by the source."

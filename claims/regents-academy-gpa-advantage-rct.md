@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2011
+source_checked: 2026-12-17
 sources:
   - id: wilson-ds-2011
     resource: "https://doi.org/10.1371/journal.pone.0027826"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2011 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In a randomized control design, RA students reached a mean final grade of 78.61 versus 45.46 for the BHS comparison group, t(95) = 11.345, p,.001. [→ Wilson DS 2011](#wilson-ds-2011)
@@ -58,7 +59,7 @@ Wilson DS, Kauffman RA Jr, Purdy MS (2011). A Program for At-Risk High School St
 
 Omnibus tests in the same randomized evaluation found "no interaction between school (RA or BHS comparison group) and grade level", sex, or ethnicity on cumulative averages, indicating the benefit held across 9th and 10th graders, males and females, and black and white students.
 
-> "An analysis of variance showed there to be no interaction between school (RA or BHS comparison group) and grade level ( F(1,81) = 1.15, p = .287), sex ( F(1,81),.01, p = .949), or ethnicity ( F(1, 81) = 2.70, p = .104) on cumulative averages"
+> "An analysis of variance showed there to be no interaction between school (RA or BHS comparison group) and grade level ( F(1,81) = 1.15, p = .287), sex ( F(1,81) < .01, p = .949), or ethnicity ( F(1, 81) = 2.70, p = .104) on cumulative averages"
 
 ## Discussion
 

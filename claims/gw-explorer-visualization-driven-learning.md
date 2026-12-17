@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students in both pilots singled out interactive real-time waveform plotting and parameter exploration as the components most responsible for building understanding and computational comfort
-description: Students in both pilots singled out interactive real-time waveform plotting and parameter exploration as the components most responsible for building understanding and computational comfort
+title: Students in both pilots singled out interactive real-time plotting as the component most responsible for building understanding and computational comfort, with undergraduates also naming parameter exploration
+description: Students in both pilots singled out interactive real-time plotting as the component most responsible for building understanding and computational comfort, with undergraduates also naming parameter exploration
 id: gw-explorer-visualization-driven-learning
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: rachel-langgin-2026
     resource: "https://doi.org/10.48550/arXiv.2609.10717"
@@ -20,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Students in both pilots singled out interactive real-time waveform plotting and parameter exploration as the components most responsible for building understanding and computational comfort
+# Students in both pilots singled out interactive real-time plotting as the component most responsible for building understanding and computational comfort, with undergraduates also naming parameter exploration
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Qualitative feedback across both cohorts identified interactive plotting and parameter manipulation as the most influential curriculum components. [→ Rachel Langgin 2026](#rachel-langgin-2026)
+`q2 i?` Qualitative feedback in both cohorts identified interactive plotting as the most influential component; the high-school cohort (Notebook 1 only) also named loops and function manipulation, and the undergraduate cohort named parameter exploration. [→ Rachel Langgin 2026](#rachel-langgin-2026)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Rachel Langgin, Bradlee Tejeda and Carl-Johan Haster. (2026). GW Explorer: A Beg
 
 `q2 · i?` · `design · r2`
 
-Qualitative post-survey responses from the UNLV undergraduate cohort echo the high school workshop findings; "qualitative responses singled out interactive waveform plotting and parameter exploration as the most influential components", with students noting real-time plotting improved intuition beyond passive instruction.
+Qualitative post-survey responses from the UNLV undergraduate cohort echo the high school workshop findings on interactive plotting (the high-school students, who covered only Notebook 1, named real-time plotting, loops and function manipulation); "qualitative responses singled out interactive waveform plotting and parameter exploration as the most influential components", with students noting real-time plotting improved intuition beyond passive instruction.
 
 > "Reaffirming the high school results, qualitative responses singled out interactive waveform plotting and parameter exploration as the most influential components."
 

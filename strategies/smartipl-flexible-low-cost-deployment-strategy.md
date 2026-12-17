@@ -44,7 +44,7 @@ The review recommends using SmartIPLs as a complementary modality rather than a 
 
 - [The review reports, citing Lahme et al., that smartphone-based labs significantly improved student understanding and engagement, with over 85% of students reporting positive experiences](../claims/smartipl-lahme-understanding-engagement-85-percent.md) [+M]
 - [A low-cost hybrid Modern Optics lab at the University of Georgia used under-$5 kits and student smartphones to run five remote core labs, with results consistently reliable especially for polarization and diffraction](../claims/uga-hybrid-optics-lab-five-dollar-kits.md) [+M]
-- [During the COVID-19 emergency Lab2Go created Lab2Go@home, promoting experiments with poor materials or low-cost tools such as smartphone apps and Arduino, and continued these activities after the emergency because of school interest](../claims/lab2go-home-covid-low-cost-experiments.md) [+W]
+- [During the COVID-19 emergency Lab2Go created Lab2Go@home, promoting experiments with poor materials or low-cost tools such as smartphone apps and Arduino, and, because of school interest, its coordinators decided to continue these activities after the emergency](../claims/lab2go-home-covid-low-cost-experiments.md) [+W]
 
 ## Related Strategies
 
@@ -53,6 +53,7 @@ The review recommends using SmartIPLs as a complementary modality rather than a 
 - [Lend students a sensor-equipped nano board to expand at-home physics experiments while protecting their smartphones](lend-nano-board-at-home-experiments-strategy.md)
 - [Deploy low-cost hands-on lab kits simultaneously across face-to-face, hybrid, and remote modalities](mailable-turn-key-lab-kit-multimodal-deployment-strategy.md)
 - [Lecture demonstration plus student-side smartphone exploration with no prerequisites beyond smartphone access](cosmoslider-lecture-demonstration-smartphone-exploration.md)
+- [Use a low-code smart spreadsheet platform as a lightweight, complementary teaching-management tool alongside mature LMS platforms](low-code-smart-spreadsheet-complementary-teaching-management.md)
 
 ## Examples
 -

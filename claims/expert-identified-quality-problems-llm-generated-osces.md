@@ -52,3 +52,4 @@ Qualitative feedback from the two blind digital health expert evaluators alongsi
 - [Lesson designers identify generic feedback and unclear title-page and instruction sections as key weaknesses of LLM-generated lessons](llm-lesson-weaknesses-generic-feedback-clarity.md) — related
 - [The simulated-agents GPT configuration produced significantly more accurate OSCE content than the other two configurations (P=.01)](simulated-agents-gpt-significantly-more-accurate-osce-content.md) — related
 - [Educational benefits of ChatGPT in health care disciplines were mentioned in seven records (11.7%), including clinical vignette generation and personalized learning](chatgpt-education-benefits-seven-records.md) — related
+- [Cross-debriefing analysis of AI-generated evaluations identified recurring patterns: consistent learner engagement alongside recurring weaknesses in debriefing structure and strategies for future performance](cross-debriefing-recurring-patterns.md) — related

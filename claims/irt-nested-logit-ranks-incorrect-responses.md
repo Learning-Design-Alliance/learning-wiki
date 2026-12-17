@@ -9,6 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-17
 recheck_by: 2023
 sources:
   - id: trevor-i-smith-2020
@@ -25,10 +26,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2023**: tool and model accuracy changes quickly
+> **Currency** · newest study 2020 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2023**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Applying the 2PL-NRM nested logit model to N = 12,388 FMCE response sets gives every incorrect response choice a unique ak value, allowing incorrect responses to be ranked within each question. [→ Trevor I. Smith 2020](#trevor-i-smith-2020)
+`q2 i?` Applying the 2PL-NRM nested logit model to N = 12,388 FMCE response sets gives every response choice a unique ak value, allowing incorrect responses to be ranked within each question; the authors omit response J ("None of these answers is correct") from the ranking because it is not a well-defined single choice. [→ Trevor I. Smith 2020](#trevor-i-smith-2020)
 
 ## Evidence
 

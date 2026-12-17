@@ -46,6 +46,6 @@ Post hoc internal-control analysis using computer server logs of ICB students' o
 
 ## Related Claims
 - [On the Biology Card Sorting Task, ICB students matched peers overall but showed stronger structure/function sorting and weaker evolution triplet sorting](icb-card-sorting-structure-function-gain-evolution-loss.md) — related
-- [Students using the ICB inquiry textbook achieved significantly higher Biology Concept Inventory gains than peers using a traditional textbook, in all six topic categories](icb-textbook-bci-gains-all-categories.md) — related
+- [Students using the ICB inquiry textbook achieved significantly higher overall Biology Concept Inventory gains than peers using a traditional textbook, with a greater percentage increase in all six topic categories](icb-textbook-bci-gains-all-categories.md) — related
 - [Partial credit accounts for only a small proportion of IF-AT exam scores, though weaker students depend on it more](if-at-partial-credit-small-proportion-of-score.md) — related
 - [Exam score predictions decreased from the start to the end of the course for all performance quartiles, leaving poor performers overconfident and high performers underconfident](predictions-decrease-over-course-quartiles.md) — related

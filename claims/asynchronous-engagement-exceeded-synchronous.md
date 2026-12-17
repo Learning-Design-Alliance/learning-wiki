@@ -52,3 +52,4 @@ Attendance and platform-usage records from the tutoring programme; the article r
 - [Most remote courses used both synchronous and asynchronous delivery mechanisms](remote-courses-mixed-synchronous-asynchronous-delivery.md) — related
 - [84% of students preferred scheduling their collaborative exam asynchronously at their own convenience over fixed instructor-scheduled evening times](students-prefer-async-scheduling.md) — related
 - [About one third of enrolled students regularly engaged with the course's supportive Moodle activities](moodle-engagement-one-third.md) — related
+- [Synchronous tools are more effective than asynchronous tools for developing collaborative learning skills in online group activities](synchronous-tools-collaborative-skills-online-groups.md) — related

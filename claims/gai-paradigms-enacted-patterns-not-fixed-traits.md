@@ -53,3 +53,4 @@ Conceptual, theory-building argument in which the author contends the seven para
 - [Creating a community context with mediational tools toward a genuine purpose for writing is more effective than fixing individual writing attitudes](community-context-writing-attitudes.md) — related
 - [Learning emerges under interacting individual, environmental and task constraints](constraints-interaction-shape-clinical-learning.md) — related
 - [Interaction quality emerged from dynamic patterns rather than individual traits: pre-session personality measures showed no significant correlations with outcomes, and identical AI behavior produced divergent outcomes](interaction-quality-emergent-not-individual.md) — a narrower finding that bears on this claim
+- [EMT members understand disaster response readiness as an enacted, context-dependent capacity rather than a fixed inventory of competencies](readiness-enacted-context-dependent-capacity.md) — related

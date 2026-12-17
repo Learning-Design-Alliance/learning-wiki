@@ -29,4 +29,4 @@ Siegler proposes that cognitive change be analyzed along five dimensions: "the p
 -
 
 ## Key Sources
-- Siegler, R. S. (1995). How Does Change Occur: A Microgenetic Study of Number Conservation. Cognitive Psychology, 28, 225-273. https://doi.org/10.1006/cogp.1995.1024
+- Siegler, R. S. (1995). How Does Change Occur: A Microgenetic Study of Number Conservation. Cognitive Psychology, 28, 225-273. https://doi.org/10.1006/cogp.1995.1006

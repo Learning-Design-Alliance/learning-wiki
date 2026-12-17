@@ -71,3 +71,4 @@ Task-based indicator analysis in Preliminary investigation 1: BCIS showed no sub
 - [FSM-based evaluation discriminates interactive quality across models, with GPT-5 Mini scoring highest and most tiers significantly separated](fsm-eval-discriminates-model-quality.md) — related
 - [Independent LLM evaluators agreed on agent rankings but differed markedly in leniency, with ceiling effects compressing between-agent discrimination](llm-evaluator-leniency-ceiling-effects.md) — related
 - [LLM conditions in a transfer state outperform corresponding non-transfer conditions on Socratic tutoring-context indicators, with a large descriptive effect size (d = 1.27)](transfer-state-llm-socratic-tutoring-advantage.md) — related
+- [Dynamic scanning criteria were hardest and among the most discriminating, while basic criteria showed ceiling effects (exploratory grouping)](dynamic-criteria-hardest-most-discriminating.md) — related

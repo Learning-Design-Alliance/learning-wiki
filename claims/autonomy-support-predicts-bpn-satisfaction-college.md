@@ -61,3 +61,4 @@ Structural equation model (SEM) with the MLR estimator in a survey of 443 Sports
 - [Basic psychological need effects appeared in 46.6% of reviewed interventions, spanning satisfaction, thwarting, and support of competence, autonomy, and relatedness](bpn-effects-school-pa-interventions.md) — related
 - [The review concludes school-context interventions have an important medium effect on the most autonomous forms of motivation, with changes mostly predicted by BPN support and satisfaction](medium-effect-autonomous-motivation.md) — related
 - [Personality traits are associated with medical students' self-determined motivation](personality-traits-associated-with-self-determined-motivation.md) — related
+- [Basic psychological need satisfaction showed no significant direct effect on academic outcomes (β = 0.074, p = 0.054)](bpn-no-direct-effect-on-outcomes.md) — related

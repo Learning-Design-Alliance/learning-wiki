@@ -56,6 +56,7 @@ The article recommends that nursing curricula address specific educational needs
 - [Integrate artificial intelligence into digital teaching with careful planning, quality-assured data, and explicit teaching of critical handling](ai-integration-digital-teaching-pharmacy.md)
 - [Embed AI tools into disciplinary teaching to develop critical literacies and produce 'maximally intelligent users' rather than uncritical acceptors of AI output.](embed-ai-critical-literacy-disciplinary-context.md)
 - [Integrate digital health and informatics longitudinally into a compulsory course throughout nursing education, tailored by year and competency framework](longitudinal-digital-health-integration-nursing-curriculum.md)
+- [Embed digital intelligence competencies throughout authentic clinical learning activities rather than as a separate technical module](embed-digital-intelligence-in-authentic-clinical-activities.md)
 
 ## Examples
 -

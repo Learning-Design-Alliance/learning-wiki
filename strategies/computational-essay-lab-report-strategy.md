@@ -41,7 +41,7 @@ The article recommends that for full laboratory implementations "a computational
 
 - [Students consistently report interest in the smartphone-accelerometer DFT task and find it a good demonstration of the DFT method](../claims/dft-smartphone-task-student-interest.md) [+W]
 - [Students are generally able to connect amplitude-spectrum peaks to the physical system investigated and draw meaningful conclusions from their data](../claims/students-connect-spectrum-peaks-to-physical-system.md) [+W]
-- [Choosing one's own investigation target creates engagement, and common pitfalls are defining signal length N and sample spacing Ts and failing to crop the data window](../claims/open-target-engagement-and-data-window-pitfalls.md) [+W]
+- [The authors observed that choosing one's own investigation target engaged students, and common pitfalls are defining signal length N and sample spacing Ts and failing to crop the data window](../claims/open-target-engagement-and-data-window-pitfalls.md) [+W]
 
 ## Related Strategies
 

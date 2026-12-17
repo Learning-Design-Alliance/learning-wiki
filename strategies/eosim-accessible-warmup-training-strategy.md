@@ -55,6 +55,7 @@ The article recommends the eoSim as a training tool because its mobile case setu
 - [Deploy portable low-cost VR simulation for ubiquitous learning and preoperative warm-up before surgery](portable-vr-preoperative-warm-up-strategy.md)
 - [Use low-cost physical box simulators to provide safe, cost-effective laparoscopic skills training, especially in low and middle-income settings](low-cost-box-simulator-training-strategy.md)
 - [Distribute personal, low-cost rheometry instruments to each student to accelerate engagement in advanced fluid mechanics](personal-low-cost-instrument-distribution-strategy.md)
+- [Scheduled simulation- or cadaver-based rehearsal at defined intervals plus brief preoperative warm-up before infrequently performed procedures](scheduled-rehearsal-preoperative-warm-up-strategy.md)
 
 ## Examples
 -

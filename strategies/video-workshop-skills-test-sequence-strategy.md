@@ -53,6 +53,7 @@ A concrete training sequence the article used: participants first watched an ori
 - [Combine online pre-learning with supervised one-hour small-group simulator practice for invasive procedural skills](prelearning-plus-supervised-simulator-practice-bmat.md)
 - [Structure a simulation-based mastery learning program as sequential steps: video tutorial, MCQ with feedback, supervised practice, then repeated self-directed practice with video-based assessment](sbml-sequential-training-protocol-probing.md)
 - [Mini Lessons](mini-lessons.md)
+- [Prioritize targeted, stepwise training on real-time ultrasound-guided needling skills (guidance, tip confirmation, monitored injection)](stepwise-training-realtime-ultrasound-needling.md)
 
 ## Examples
 -

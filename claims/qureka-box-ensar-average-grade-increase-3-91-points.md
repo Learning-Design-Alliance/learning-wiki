@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Deployment of the ENSAR methodology via the Qureka! Box produced an average grade increase of 3.91 points on a 10-point assessment across seven groups"
-description: "Deployment of the ENSAR methodology via the Qureka!"
+title: "After ENSAR-based sessions with the Qureka! Box, seven groups' grades on a 10-point assessment rose by an average of 3.91 points, in an uncontrolled pre/post comparison"
+description: "After ENSAR-based sessions with the Qureka! Box, seven groups' grades on a 10-point assessment rose by an average of 3.91 points, in an uncontrolled pre/post comparison"
 id: qureka-box-ensar-average-grade-increase-3-91-points
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-20
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-17
 sources:
   - id: abhishek-purohit-2024
     resource: "https://doi.org/10.48550/arXiv.2410.21219"
@@ -20,11 +21,11 @@ sources:
     rigour: 1
 ---
 
-# Deployment of the ENSAR methodology via the Qureka! Box produced an average grade increase of 3.91 points on a 10-point assessment across seven groups
+# After ENSAR-based sessions with the Qureka! Box, seven groups' grades on a 10-point assessment rose by an average of 3.91 points, in an uncontrolled pre/post comparison
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Across seven groups of learners with varied backgrounds, participants' grades improved by an average of 3.91 points out of 10 after ENSAR-based sessions with the Qureka! Box. [→ Abhishek Purohit 2024](#abhishek-purohit-2024)
@@ -37,7 +38,7 @@ Abhishek Purohit, José Jorge Christen, Richard Kienhoefer, Simon Armstrong, Man
 
 `q2 · i?` · `causal · r1`
 
-Pre/post assessment study: seven groups answered a standard set of fundamental questions before and after ENSAR-based sessions facilitated by the Qureka! Box. The article reports "an average increase of 3.91 points in a total score of 10 points", described as a 77.64% average increase; no standardised effect size or significance test is printed.
+Pre/post assessment study: seven groups answered a standard set of fundamental questions before and after ENSAR-based sessions facilitated by the Qureka! Box. The article reports "an average increase of 3.91 points in a total score of 10 points", described as a 77.64% average increase; no standardised effect size or significance test is printed. There was no control or comparison group, so the gain cannot be attributed to the method or the box.
 
 > "The average initial grade shows an impressive 77.64% average increase in grades with an average increase of 3.91 points in a total score of 10 points."
 

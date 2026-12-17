@@ -70,3 +70,5 @@ Pearson correlation analysis among GPA, PSQI global score, ordinal IPAQ score, a
 - [Unadjusted mean composite health index scores differed significantly between every GPA level, rising with each higher GPA category](composite-health-index-unadjusted-gpa-gradient.md) — related
 - [Sleep (insomnia severity) is significantly associated with academic performance amongst university students when all predominant health behaviours are considered simultaneously](sleep-insomnia-severity-associated-academic-performance-university-students.md) — related
 - [University students with poor sleep quality obtain lower academic scores than students with good sleep quality](poor-sleep-quality-lower-academic-scores.md) — related
+- [Students with good sleep quality had a significantly higher mean GPA than students with poor sleep quality (d = 0.628)](good-sleep-higher-gpa-lebanese-university-students.md) — related
+- [Composite Sleep Hygiene Index score showed no statistically significant association with GPA](shi-gpa-null-association.md) — related

@@ -53,3 +53,4 @@ Theoretical argument in Debate 4 applying Bandura's theory of self-efficacy to t
 - [Large, diverse, long-lasting TBL teams are posited as drivers of verbal-persuasion self-efficacy gains in she-identifying students](tbl-team-structure-verbal-persuasion-source.md) — related
 - [Enactive mastery experiences are the most influential of the four sources of self-efficacy information](mastery-experiences-most-influential-efficacy-source.md) — related
 - [Expert teachers display flexibility and improvise during lessons despite careful planning and clear routines and procedures](expert-teachers-flexibility-with-routines.md) — related
+- [Focus groups identify five themes mapped onto Bandura's four self-efficacy sources, converging on three sources with partial divergence on verbal persuasion](focus-group-themes-self-efficacy-sources.md) — related

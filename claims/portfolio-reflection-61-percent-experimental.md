@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: weak
 newest_evidence: 2015
+source_checked: 2026-12-17
 sources:
   - id: oliva-parera-2015
     resource: "https://doi.org/10.26817/16925777.269"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` For the criterion 'student reflects on his/her learning', most experimental-group students (61%) showed evidence of reflection in their writing. [→ Oliva Parera 2015](#oliva-parera-2015)

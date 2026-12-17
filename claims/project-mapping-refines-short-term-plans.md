@@ -9,6 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-17
 sources:
   - id: shams-el-adawy-2023
     resource: "https://doi.org/10.48550/arXiv.2307.06149"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Project mapping was the most significant PEER activity refining participants' short-term plans, helping them conceptualize next steps for their projects. [→ Shams El-Adawy 2023](#shams-el-adawy-2023)
@@ -45,6 +46,6 @@ Thematic analysis of pre and post interviews within the intentionality component
 
 
 ## Related Claims
-- [Get-started information from PEER gave participants a roadmap from research interest to viable DBER research question and project](get-started-information-roadmap-dber.md) — a broader claim this one bears on
+- [Get-started information from PEER gave participants in a three-person case study a roadmap: for one, from research interest to a viable DBER research question and project; for another, for moving an existing project forward](get-started-information-roadmap-dber.md) — a broader claim this one bears on
 - [All three case study participants gained agency in discipline-based education research during the PEER professional development program](peer-participants-gain-dber-agency.md) — related
 - [Before PEER, all three participants shared a common need for research project design support, especially research question refinement](pre-peer-common-need-research-design-support.md) — related

@@ -161,6 +161,7 @@ Learners' ratings of feedback, their uptake in the next draft, later writing qua
 - [Frame automated writing analytics as formative guidance rather than summative grading](../strategies/frame-analytics-formative-not-summative.md)
 - [Teachers read student journals and give regular individual feedback on them](../strategies/teacher-feedback-on-science-journals.md)
 - [Use formative facilitating feedback strategies to nurture in-depth online discussion](../strategies/formative-facilitating-feedback-strategies-online-discussion.md)
+- [Keep the grading rubric easy to use and maintain a reusable comment list because students make recurring errors](../strategies/reusable-ebvm-rubric-comment-list.md)
 
 ## Key Sources
 - Shvidko, Elena. (2020). Taking into Account Interpersonal Aspects of Teacher Feedback: Principles of Responding to Student Writing. Journal on Empowering Teaching Excellence, Vol. 4, Iss. 2, Article 7. https://doi.org/10.26077/936a-72f7

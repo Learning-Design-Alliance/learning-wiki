@@ -13,7 +13,7 @@ generated:
 # Emotional Intelligence Training Program (EITP)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 5 claims rest on one study
 
 ## Description
 A seven-week emotional-intelligence training programme developed by Gilar-Corbí and colleagues for university students and delivered through classroom-mediated, online, or coaching-mediated modalities.

@@ -49,5 +49,5 @@ First-stage regressions with a banded binary dependent variable (zero, 1–4, 5�
 
 ## Related Claims
 - [Students who did not attend PLTL sessions were significantly more likely to withdraw from the course](pltl-associated-with-lower-withdrawal.md) — related
-- [In the LEIP trial, treatment pupils who attended fewer than 10 of both group and one-to-one sessions self-reported more exclusions than controls, while high attenders and non-attenders did not differ from controls](leip-low-attendance-higher-self-reported-exclusion.md) — related
+- [In the LEIP trial, treatment pupils who attended fewer than 10 of both group and one-to-one sessions self-reported more exclusions than controls, while high attenders and non-attenders did not differ significantly from controls](leip-low-attendance-higher-self-reported-exclusion.md) — related
 - [The Kauffman School raised student attendance by approximately 1 percentage point relative to comparison students](kauffman-school-attendance-impact-one-percentage-point.md) — related

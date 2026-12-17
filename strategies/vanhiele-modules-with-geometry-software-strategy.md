@@ -17,7 +17,7 @@ sources:
 # Use van Hiele-based modules, with dynamic geometry software where available, to help elementary students progress through van Hiele levels
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 3 studies (3 causal), `q2`–`q3` · 2 of 3 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 3 studies (3 causal), `q3` · 2 of 3 report an effect size · 6 claims rest on one study
 
 ## Description
 Based on their findings, the authors recommend that teachers diversify geometry teaching using van Hiele-based modules: "The modules developed in this study can be used as a guide to teachers in developing activities according to van Hiele’s levels of geometric thinking" and "teachers are encouraged to explore the use of technology in the teaching of geometry". The VH-GSU module (van Hiele levels integrated with Google SketchUp) produced the best progression and retention, while the VH-PL module is offered as an alternative "to those schools that do not have internet or computer facilities".

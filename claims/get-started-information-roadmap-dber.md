@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Get-started information from PEER gave participants a roadmap from research interest to viable DBER research question and project
-description: Get-started information from PEER gave participants a roadmap from research interest to viable DBER research question and project
+title: "Get-started information from PEER gave participants in a three-person case study a roadmap: for one, from research interest to a viable DBER research question and project; for another, for moving an existing project forward"
+description: "Get-started information from PEER gave participants in a three-person case study a roadmap: for one, from research interest to a viable DBER research question and project; for another, for moving an existing project forward"
 id: get-started-information-roadmap-dber
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Get-started information from PEER gave participants a roadmap from research interest to viable DBER research question and project
+# Get-started information from PEER gave participants in a three-person case study a roadmap: for one, from research interest to a viable DBER research question and project; for another, for moving an existing project forward
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Obtaining get-started information provided participants with a roadmap for moving from a general research interest to a viable research question and project in DBER. [→ Shams El-Adawy 2023](#shams-el-adawy-2023)
+`q2 i?` For one of the three participants (Madison), obtaining get-started information provided a roadmap for moving from research interest to a viable research question and project in DBER; for another (Akemi), who had already started a project, it provided a roadmap for moving that project forward. [→ Shams El-Adawy 2023](#shams-el-adawy-2023)
 
 ## Evidence
 

@@ -51,3 +51,4 @@ Prospective randomized crossover simulation trial: 10 EM residents performed 60 
 - [Both EM residents and PGY trainees reported significantly lower procedural stress with ultrasound guidance](lower-stress-with-us-guidance-both-groups.md) — related
 - [A 25-minute skill-focused ultrasound training curriculum enabled all 30 participants to successfully complete US-guided cannulation on a simulation model](brief-skill-focused-us-training-100-cannulation-success.md) — related
 - [Needle passes and procedure time favoured the ultrasound-guided phase but did not reach statistical significance](needle-passes-and-time-favour-us-non-significant.md) — related
+- [Use of a percutaneous electrolysis handpiece produced no statistically significant difference in needling performance across groups](handpiece-no-performance-difference.md) — related

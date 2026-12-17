@@ -82,3 +82,4 @@ Reliability analysis of a single Gemini-Flash judge scored n=3 times across thir
 - [Core problem-statement metrics show only moderate judge agreement, and multi-class metrics (Bloom level, difficulty) perform poorly](problem-statement-metrics-moderate-categorical-poor.md) — related
 - [iRULER's LLM-as-a-judge scoring showed high intra-model reliability and moderate-to-substantial agreement with expert ratings on the ICNALE dataset](iruler-scoring-reliability-expert-agreement.md) — related
 - [Structural knowledge deficits in LLMs remain invisible to accuracy-based and LLM-as-judge reasoning evaluations](psr-invisible-to-accuracy-and-llm-judge-evaluation.md) — related
+- [DeepSeek-R1 shows high output stability and reproducibility across repeated NMLE test runs on different computer systems](deepseek-nmle-reproducibility-repeated-tests.md) — related

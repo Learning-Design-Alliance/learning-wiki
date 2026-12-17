@@ -46,4 +46,4 @@ The Discussion reports, citing a study by Parkes and colleagues, that the feedba
 
 ## Related Claims
 - [Students identified undetailed interpretation and ineffective feedback as the main disadvantages of the WeChat mobile learning mode](wechat-mobile-learning-disadvantages.md) — related
-- [Discussion board interactions generated no negative feedback at all, suggesting synchrony is required to foster corrective feedback](discussion-board-no-negative-feedback-synchrony-required.md) — related
+- [In one study, discussion board interactions produced no negative feedback, which the author attributes to their asynchrony](discussion-board-no-negative-feedback-synchrony-required.md) — related

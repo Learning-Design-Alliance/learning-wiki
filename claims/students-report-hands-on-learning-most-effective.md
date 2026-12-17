@@ -12,8 +12,8 @@ newest_evidence: 2026
 sources:
   - id: viki-m-young-2026
     resource: "https://doi.org/10.51388/20.500.12265/286"
-    title: "Viki M. Young, Ph.D., Mai Chou Vang, Zareen Kasad, Isabelle Acosta, and Alicia Frausto with Cassie Graves. (2026). Reimagining High School: Student Experiences Today, Hopes for Tomorrow. Digital Promise, Center for Learner Pathway Innovations. https://digitalpromise.dspacedirect.org/items/22bd5fad-ec7b-4ec7-a86f-0bed0800ba30 [doi:10.51388/20.500.12265/286](https://doi.org/10.51388/20.500.12265/286)"
-    author: Viki M. Young, Ph.D., Mai Chou Vang, Zareen Kasad, Isabelle Acosta, and Alicia Frausto with Cassie Graves
+    title: "Viki M. Young, Ph.D., Mai Chou Vang, Zareen Kasad, Isabelle Acosta, and Alicia Serna Frausto with Cassie Graves. (2026). Reimagining High School: Student Experiences Today, Hopes for Tomorrow. Digital Promise, Center for Learner Pathway Innovations. https://digitalpromise.dspacedirect.org/items/22bd5fad-ec7b-4ec7-a86f-0bed0800ba30 [doi:10.51388/20.500.12265/286](https://doi.org/10.51388/20.500.12265/286)"
+    author: Viki M. Young, Ph.D., Mai Chou Vang, Zareen Kasad, Isabelle Acosta, and Alicia Serna Frausto with Cassie Graves
     q: 2
     i: "?"
     kind: qualitative
@@ -33,7 +33,7 @@ sources:
 
 ### Viki M. Young 2026
 
-Viki M. Young, Ph.D., Mai Chou Vang, Zareen Kasad, Isabelle Acosta, and Alicia Frausto with Cassie Graves. (2026). Reimagining High School: Student Experiences Today, Hopes for Tomorrow. Digital Promise, Center for Learner Pathway Innovations. https://digitalpromise.dspacedirect.org/items/22bd5fad-ec7b-4ec7-a86f-0bed0800ba30 [doi:10.51388/20.500.12265/286](https://doi.org/10.51388/20.500.12265/286)
+Viki M. Young, Ph.D., Mai Chou Vang, Zareen Kasad, Isabelle Acosta, and Alicia Serna Frausto with Cassie Graves. (2026). Reimagining High School: Student Experiences Today, Hopes for Tomorrow. Digital Promise, Center for Learner Pathway Innovations. https://digitalpromise.dspacedirect.org/items/22bd5fad-ec7b-4ec7-a86f-0bed0800ba30 [doi:10.51388/20.500.12265/286](https://doi.org/10.51388/20.500.12265/286)
 
 `q2 · i?` · `qualitative · r2`
 
@@ -76,7 +76,7 @@ Qualitative synthesis of collaborative small focus groups with approximately 70 
 - [In a small school focus group, 100% agreed the Planeterrella presentation was interesting and science affects everyday life, and 75% wanted to learn more about science careers](planeterrella-focus-group-interest-careers.md) — a narrower finding that bears on this claim
 - [Working with real data helps students understand the evidence behind scientific world views and discard mistaken preconceptions](real-data-helps-discarding-preconceptions.md) — related
 - [Students reported that pairing hands-on real tools with virtual tools helped them verify and understand both instruments](students-report-real-and-virtual-tools-mutually-supporting.md) — a narrower finding that bears on this claim
-- [Interactive elements (worksheets and computer exercises) helped students better understand the lecture's content, with the worksheet-supported exam question answered about two-thirds correctly versus usually well under half on similar questions](interactive-elements-improve-content-understanding-atomistic-modeling.md) — related
+- [Interactive elements (worksheets and computer exercises) helped students better understand the lecture's content, with students scoring about two-thirds of the points on the worksheet-supported exam question versus usually well under half on similar questions](interactive-elements-improve-content-understanding-atomistic-modeling.md) — related
 - [Hands-on activities are the school science activities meeting the highest degree of learner interest](hands-on-activities-highest-science-interest.md) — related
 - [A single Sage worksheet resource can combine theoretical information with interactive examples of its practical application](sage-worksheet-theory-plus-interactive-examples.md) — related
 - [Inquiry-based Real-Time Physics labs promoted peer discussion of physics concepts, but students struggled with troubleshooting and independent investigation](rtp-labs-promoted-peer-concept-discussion.md) — related
@@ -97,3 +97,5 @@ Qualitative synthesis of collaborative small focus groups with approximately 70 
 - [Focus-group students valued the ball activities as their favorite part of class and related them to the theory](cps-ball-focus-group-favorite-activities.md) — related
 - [Majorities of PBL students reported learning to apply functions as models, to plan research projects, and to see mathematics' applicability in their careers](student-perceptions-pbl-biotech-math.md) — related
 - [Review findings on intervention characteristics: school-based, hands-on, risk-targeted and single-focus interventions](healthy-eating-intervention-characteristics-findings.md) — related
+- [Instructors rate current instructional methods weakest for student engagement and workforce preparation](instructors-rate-engagement-workforce-prep-weakest.md) — related
+- [Engagement with authentic community health issues supported students' perceived growth in community health nursing competencies](authentic-community-issues-competency-growth.md) — a narrower finding that bears on this claim

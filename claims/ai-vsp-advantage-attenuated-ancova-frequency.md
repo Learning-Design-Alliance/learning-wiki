@@ -48,3 +48,4 @@ Secondary ANCOVA analysis in the RCT. The authors interpret that the AI-VSP adva
 - [AI-VSP training yields higher post-intervention SEGUE total and Content scores than traditional SP training](ai-vsp-higher-total-content-segue-scores.md) — reports the opposite
 - [Regression confirms robust intervention effect after covariate adjustment (B=3.924)](llm-vsp-regression-robust-effect.md) — reports the opposite
 - [AI-VSP and traditional SP training show no significant difference in SEGUE Process scores or individual dimension scores](no-group-difference-process-segue-scores.md) — related
+- [Training frequency was positively associated with SEGUE score improvement (r = 0.41, P = 0.012)](vsp-training-frequency-correlates-with-score-gain.md) — related

@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Children whose preschool teachers implemented LLLI did not significantly outperform business-as-usual children on any of the three kindergarten outcomes (Table 4: p = .15 expressive vocabulary, .23 letter-word identification, .61 passage comprehension; the text summarises these as "ps > .20"), though all raw differences favored the treatment group (descriptive d = 0.02, 0.19 and 0.02). [→ Johanson 2016](#johanson-2016)
+`q3 i?` Children whose preschool teachers implemented LLLI showed no significant main effect over business-as-usual children on any of the three kindergarten outcomes (Table 4: p = .15 expressive vocabulary, .23 letter-word identification, .61 passage comprehension; the text summarises these as "ps > .20"), though all raw differences favored the treatment group (descriptive d = 0.02, 0.19 and 0.02); the abstract reports significant LLLI effects on decoding and reading comprehension for children with high preschool language skills. [→ Johanson 2016](#johanson-2016)
 
 ## Evidence
 

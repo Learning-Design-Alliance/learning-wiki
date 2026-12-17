@@ -50,3 +50,4 @@ Historical prospective analysis of records of 185 candidates (169 males, 16 fema
 - [The timing of HRV measurement may explain contradictory findings on whether low or high HRV predicts performance in extreme military conditions](hrv-measurement-timing-explains-contradictory-military-findings.md) — a broader claim this one bears on
 - [Physiotherapy students show significant differences in time-domain HRV across OSCE scenarios, indicating a large anticipatory stress response maintained during the entire evaluation](osce-anticipatory-stress-response-physiotherapy-hrv.md) — related
 - [HRV time-domain metrics (SDNN, RMSSD, AVNN) decrease significantly during surgical procedures under stress](hrv-time-metrics-decrease-under-surgical-stress.md) — related
+- [In the baseline cohort, higher HRV measured several days before airway simulation is associated with higher supervisor-rated performance](baseline-hrv-positive-performance-association.md) — related

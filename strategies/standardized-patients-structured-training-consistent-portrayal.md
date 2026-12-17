@@ -51,6 +51,7 @@ The article describes using standardized patients including trained actors, comm
 - [Acting/Role Play](acting-role-play.md)
 - [Role Play](role-play.md)
 - [Role play-based assessment of therapist competence with simulated patients](role-play-based-competence-assessment.md)
+- [Structured SP training following ASPE Standards of Best Practice before geriatric scenario simulations](aspe-sobp-sp-training-strategy.md)
 
 ## Examples
 -

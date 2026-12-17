@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Mastery goals had no effect on reading comprehension test scores
-description: Mastery goals had no effect on reading comprehension test scores
+title: Concept-mapping training had no significant effect on reading comprehension test scores (the article's statement that mastery goals had no effect rests on the condition coefficient)
+description: Concept-mapping training had no significant effect on reading comprehension test scores (the article's statement that mastery goals had no effect rests on the condition coefficient)
 id: mastery-goals-no-effect-test-scores
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-17
 sources:
   - id: andrew-wilson-wonsun-kim-2016
     resource: "https://doi.org/10.5539/ies.v9n3p12"
@@ -20,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Mastery goals had no effect on reading comprehension test scores
+# Concept-mapping training had no significant effect on reading comprehension test scores (the article's statement that mastery goals had no effect rests on the condition coefficient)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In the multiple regression predicting post-test scores, mastery goals had no effect on test scores (β=-.07, p>.05). [→ Andrew Wilson & Wonsun Kim 2016](#andrew-wilson-wonsun-kim-2016)
+`q3 i?` In the multiple regression predicting post-test scores, the concept-mapping condition had no significant effect (β = −.077, p = .582); the article's text labels this coefficient as mastery goals, but mastery goals were not a predictor in the model, so their effect on scores was not tested. [→ Andrew Wilson & Wonsun Kim 2016](#andrew-wilson-wonsun-kim-2016)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Andrew Wilson & Wonsun Kim. (2016). The Effects of Concept Mapping and Academic 
 
 `q3 · i?` · `causal · r2`
 
-Second multiple regression with post-test as dependent variable and pre-test, condition, pre-academic self-efficacy and interaction as predictors; the model "explained 34% variance of dependent variable F(1,41)=4.94, p<.05". The mastery-goals coefficient was not significant.
+Second multiple regression with post-test as dependent variable and pre-test, condition, pre-academic self-efficacy and interaction as predictors; the model "explained 34% variance of dependent variable F(1,41)=4.94, p<.05". Table 5 lists the condition coefficient (β = −.077, t = −.556, p = .582) as not significant; mastery goals are not among the predictors, although the article's prose (quoted below) describes that coefficient as mastery goals.
 
 > "the “condition” tab indicated that mastery goals had no effect on test scores β= -.07 t(41)= -.55, p>.05"
 

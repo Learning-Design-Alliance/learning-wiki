@@ -49,3 +49,4 @@ Item analysis of 126 pre-COVID and 131 COVID-year summative items covering perce
 - [Faculty-generated SBMCQs met all three ideal item-analysis criteria more often than ChatGPT-generated SBMCQs (19 vs. 9 of 40)](faculty-sbmcqs-outperform-chatgpt-ideal-criteria.md) — related
 - [Online non-lecture physiology teaching during COVID-19 yielded summative scores 4.80±0.92% lower than on-site teaching (Cohen's d = 0.42)](online-non-lecture-physiology-lower-summative-scores.md) — related
 - [Unadjusted summative question performance and pass rates were significantly higher for the lecture-plus-simulation cohort than the lecture-only cohort](simulation-cohort-higher-unadjusted-exam-performance.md) — related
+- [The 2020 COVID-19 cohort with reduced simulation exposure scored among the lowest on the summative exam, but reduced practice alone cannot be blamed](covid-2020-reduced-simulation-lowest-exam.md) — related

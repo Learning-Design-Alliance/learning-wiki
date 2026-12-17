@@ -66,7 +66,7 @@ Engagement item of the same satisfaction questionnaire; the lab's "capacity of t
 ## Related Claims
 - [Most high-school students found the online wave-particle duality laboratory topics interesting and about half said it fostered their curiosity](students-found-lab-topics-interesting-survey.md) — related
 - [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
-- [In one qualitative interview study, science teachers report that AI tools let students experience risky or inaccessible phenomena and practise virtually before real lab work](ai-enables-authentic-contextualized-science-experiences.md) — related
+- [In one qualitative study of interviews and open-ended questionnaires, science teachers report that AI tools let students experience risky or inaccessible phenomena and practise virtually before real lab work](ai-enables-authentic-contextualized-science-experiences.md) — related
 - [Students rated interactions with researchers as useful and helpful for understanding the remote experiments](researcher-interaction-useful-remote-lab.md) — related
 - [Students expected ChatGPT could serve as a substitute for the teacher in answering conceptual questions during labs](students-see-chatgpt-as-teacher-substitute-conceptual-questions.md) — related
 - [Students reported that pandemic suspension of laboratory activities negatively impacted their learning, even with remote experiments, and preferred in-person lab work](students-prefer-in-person-labs-over-remote.md) — related

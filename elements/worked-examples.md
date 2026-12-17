@@ -59,7 +59,7 @@ Worked examples are the element in which learners study complete or partial solu
 - [The benefit of worked examples over problem-solving increases with decreasing shifting ability, reproducing Schwaighofer et al. (2016)](../claims/shifting-ability-moderates-worked-example-benefit.md) [+W]
 - [Worked examples did not significantly increase self-explanation quality compared to problem-solving; both groups generated self-explanations of similar quality](../claims/worked-examples-no-self-explanation-quality-advantage.md) [-W]
 - [Heuristic worked examples do not improve fifth graders' mathematical modeling competency](../claims/worked-examples-no-grade5-modeling-competency-effect.md) [-W]
-- [Self-explanation support did not change Answer-item performance even though the explanation condition completed only half as many problems](../claims/answer-items-no-difference-self-explanation-tutor.md) [~W]
+- [Self-explanation support produced no significant difference in Answer-item post-test performance even though the explanation condition completed only half as many problems](../claims/answer-items-no-difference-self-explanation-tutor.md) [~W]
 - [Providing worked examples of journal entries early (rather than delayed) yields better early journal quality and more conceptual knowledge](../claims/early-worked-examples-better-journal-quality.md) [+W]
 - [Erroneous examples do not raise general confidence calibration but yield more high-confidence correct answers on the delayed posttest](../claims/erroneous-examples-metacognitive-confidence-delayed.md) [~W]
 - [Learning with erroneous examples often imposed higher cognitive load than correct examples or problem-solving](../claims/errex-higher-cognitive-load.md) [~W]

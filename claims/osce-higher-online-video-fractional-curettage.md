@@ -52,3 +52,4 @@ Quasi-experimental comparison of fourth-year medical students assigned by clerks
 - [Training on standardized patients yields a small but statistically significant improvement in OSCE scores compared with traditional seminars](standardized-patients-small-osce-improvement.md) — related
 - [TBL + peer teaching cohort outperformed the traditional cohort on complex OSCE procedures (pulpotomy, tooth preparation, incision and suturing, curettage, patient intake) but not on routine skills (rubber dam, periodontal probing)](tbl-pt-osce-complex-not-routine-skills.md) — related
 - [AI-assisted CBL+FC residents achieve higher OSCE total scores than lecture controls, driven by history collection and physical examination stations](ai-assisted-cbl-fc-osce-total-scores.md) — related
+- [CBT knowledge scores were significantly higher in the on-demand video lectures cohort, with a small effect size (d = 0.411)](cbt-scores-higher-video-lectures-cohort.md) — related

@@ -56,3 +56,4 @@ Authors' interpretation in the discussion of their prospective cohort study. The
 - [Simulation has been shown to prevent skills decay and teach new technical skills to novice learners who delayed training initiation](simulation-prevents-skills-decay-novices.md) — related
 - [In one uncontrolled pre-post study, only 40% of hospitalists achieved passing scores at a mean of 7 months after SBML (40% for LP and 40% for AP)](sbml-skill-decay-hospitalists-7-months.md) — related
 - [Hospitalists report very low annual procedural volumes, limiting opportunity to maintain procedural skill](hospitalists-low-annual-procedural-volume.md) — related
+- [Microsurgical skill retention is influenced by procedural complexity, practice frequency, and initial proficiency, with complex procedures prone to rapid deterioration without rehearsal](microsurgical-skill-retention-influenced-by-complexity-frequency-proficiency.md) — related

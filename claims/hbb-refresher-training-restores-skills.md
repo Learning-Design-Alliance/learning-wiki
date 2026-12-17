@@ -52,3 +52,4 @@ Paired pre-post assessment around the prospectively planned half-day refresher c
 - [Providers' hands-on resuscitation skills (OSCE B) scores declined significantly from immediately post-training to 4 and 9 months after training in one uncontrolled pre-post study](osce-b-skills-decline-after-training.md) — related
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — related
 - [HBB knowledge and OSCE A pass rates rose significantly from pre-test to post-test after trainings one and two only, with no significant change after the third session, in one uncontrolled pre-post study](hbb-knowledge-osce-a-improved-first-two-trainings.md) — related
+- [Refresher activities do not guarantee retention: two of 34 studies reported skill deterioration despite refresher availability](refresher-no-guarantee-deterioration.md) — related

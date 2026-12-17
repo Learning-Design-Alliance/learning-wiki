@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Diverse, noncompetitive coaching groups provided a constant community of support for URM students who lacked supportive peer networks in early graduate school
-description: Diverse, noncompetitive coaching groups provided a constant community of support for URM students who lacked supportive peer networks in early graduate school
+title: Some URM PhD students who lacked stable support early in graduate school described their diverse, noncompetitive coaching groups as a constant community of support, though not all students found the groups supportive
+description: Some URM PhD students who lacked stable support early in graduate school described their diverse, noncompetitive coaching groups as a constant community of support, though not all students found the groups supportive
 id: coaching-group-community-of-support
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-17
 sources:
   - id: williams-2017
     resource: "https://doi.org/10.1187/cbe.17-01-0021"
@@ -28,14 +29,14 @@ sources:
     rigour: 3
 ---
 
-# Diverse, noncompetitive coaching groups provided a constant community of support for URM students who lacked supportive peer networks in early graduate school
+# Some URM PhD students who lacked stable support early in graduate school described their diverse, noncompetitive coaching groups as a constant community of support, though not all students found the groups supportive
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`
-> **Currency** · newest study 2017 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` URM students in their first years of graduate school lacked stable communities of support at their home institutions, and the coaching group supplied a constant alternative. [→ Williams 2017](#williams-2017)
+`q2 i?` Some URM students in this qualitative study described a lack of stable communities of support at their home institutions in the first years of graduate school, and saw the coaching group as a constant alternative; others reported little benefit, especially in groups that met infrequently. [→ Williams 2017](#williams-2017)
 `q2 i?` The intentional diversity of the Academy let URM students discuss race-related isolation with others who shared those experiences. [→ Williams 2017 (2)](#williams-2017-2)
 
 ## Evidence
@@ -46,7 +47,7 @@ Williams, S. N., Thakore, B. K., & McGee, R. (2017). Providing Social Support fo
 
 `q2 · i?` · `qualitative · r3`
 
-From the 3-year interview study of 33 URM students: a participant explains that because early graduate school lacks stable "communities of support," the coaching group provided a constant alternative.
+From the 3-year interview study of 33 URM students: "some students" spoke of a lack of support from peers or colleagues at their own institution, and one participant explains that because early graduate school lacks stable "communities of support," the coaching group provided a constant alternative. The study also reports students who did not feel they received much from their coaching groups, mostly in groups that met fewer than three times a year, so this is not a uniform experience.
 
 > "Communities of support are not really built in your first years of graduate school and you're not really in a stable lab environment yet so everything is always changing, but [with the Academy] you have that constant of your coaching group."
 

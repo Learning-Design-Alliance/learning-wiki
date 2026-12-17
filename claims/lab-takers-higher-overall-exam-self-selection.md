@@ -46,7 +46,7 @@ Observational comparison of overall physics 2 final exam scores between lab take
 
 ## Related Claims
 - [Lab-course takers entered and left the course with higher content ability, but taking the lab did not interact with this ability gap](lab-students-higher-ability-no-interaction.md) — possibly the same claim (merge candidate)
-- [Taking a stand-alone introductory mechanics lab course produced no measurable difference in normalized final exam performance on lab-related questions in physics 1](physics1-lab-no-exam-effect.md) — related
+- [Students who took a stand-alone introductory mechanics lab course showed no measurable difference from non-takers in normalized final exam performance on lab-related questions in physics 1](physics1-lab-no-exam-effect.md) — related
 - [Taking a stand-alone introductory electricity and magnetism lab course produced no measurable difference in normalized final exam performance on lab-related questions in physics 2](physics2-lab-no-exam-effect.md) — related
 - [A redesigned lab course emphasizing modeling and data analysis showed no added benefit on lecture-course exam performance: ratio scores did not differ significantly between lab and non-lab students](redesigned-modeling-lab-no-exam-benefit.md) — related
 - [Taking an optional introductory physics lab that aims to reinforce lecture content provides no measurable added value to final-exam performance on lab-related questions](instructional-labs-no-added-value-final-exams.md) — related

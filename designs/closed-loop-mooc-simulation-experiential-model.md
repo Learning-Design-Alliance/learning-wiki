@@ -58,7 +58,9 @@ The article proposes a teaching model combining "'online MOOC pre–study and vi
 - [Experiential Learning](../principles/experiential-learning.md)
 
 ## Related Designs
-- 
+
+- [AI-human collaborative closed-loop teaching model combining virtual-case practice, formative feedback, process data and mentor debriefing](ai-human-collaborative-closed-loop-teaching-model.md)
+- [Progressive simulated diagnostic workflow with interpretation before manipulation](progressive-simulated-diagnostic-workflow-pattern.md)
 
 ## Examples
 -

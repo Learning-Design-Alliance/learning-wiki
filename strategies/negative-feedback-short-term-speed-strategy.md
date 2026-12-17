@@ -17,7 +17,7 @@ sources:
 # Use negative social-comparative feedback cautiously to raise short-term throwing speed in expert athletes, accepting reduced positive affect
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (4 for, 1 mixed, 1 unmarked) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (4 for, 1 mixed, 1 against) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 6 claims rest on one study
 
 ## Description
 The article suggests coaches' training programs may use negative feedback to raise short-term performance: "an increase in the throwing speed was observed in those who received negative feedback." This strategy is implementable as pre-set social-comparative and evaluative statements like "With those pitches you are going to be among the best/worst," delivered with consistent tone and facial expression.
@@ -47,8 +47,7 @@ The article suggests coaches' training programs may use negative feedback to rai
 - [Competence valuation decreases from before to after the task regardless of feedback type](../claims/competence-valuation-decreases-over-task.md) [~W]
 
 ## Related Strategies
-- [Positive Feedback Higher Throwing Accuracy](../claims/positive-feedback-higher-throwing-accuracy.md)
-
+- [Positive feedback produces higher throwing accuracy than negative and no feedback, independent of pitch set](../claims/positive-feedback-higher-throwing-accuracy.md) [-M]
 ## Examples
 -
 

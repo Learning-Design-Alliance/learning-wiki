@@ -48,3 +48,4 @@ Same Mayring-based free-text analysis of three SETs in the case study; statement
 - [After teaching consultation, positive free-text student comments increased in both lectures and tutorials](consultation-increased-praise-in-free-text-set.md) — related
 - [Free-text feedback was dominated by praise (71.3% of 384 comments), with improvement suggestions including more interactive cases, more algorithms, and less text-heavy content](espe-cme-free-text-feedback-themes.md) — related
 - [After the improvement measures, fewer students complained about group size and lack of examination support, and more praised lecturers' motivation and case discussion](free-text-feedback-shift-after-measures.md) — related
+- [Trainee free-text comments most often identified memorable instructional elements (82 of 141), with 58 requesting more explanation of analytical principles or diagnostic reasoning](trainee-free-text-feedback-coding.md) — related

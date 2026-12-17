@@ -40,7 +40,7 @@ The review recommends that institutions implementing spaced digital education co
 ## Claims
 
 - [Email-delivered spaced education is the only intervention type shown to improve both clinician behaviour and patient outcomes for guideline adoption](../claims/spaced-education-improves-behaviour-and-patient-outcomes.md) [+W]
-- [Digital education on clinical practice guidelines produces little or no change in healthcare professionals' behaviour, except email-delivered spaced education](../claims/digital-education-guidelines-behaviour-null-except-spaced.md) [+W]
+- [A systematic review concludes that digital education on clinical practice guidelines produces little or no change in healthcare professionals' behaviour, the only intervention it credits with improving behaviour being email-delivered spaced education](../claims/digital-education-guidelines-behaviour-null-except-spaced.md) [+W]
 - [More interactive digital education interventions mostly show no advantage over less interactive forms, with attrition and low usage challenging low-interactivity interventions](../claims/interactivity-digital-education-guidelines-mixed.md) [~W]
 
 ## Related Strategies

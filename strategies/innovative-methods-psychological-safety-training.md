@@ -53,6 +53,7 @@ Mentors recommended moving beyond lectures toward experiential and technology-su
 - [Use the two-challenge rule to support nurses in respectfully asserting patient-safety concerns with physicians](two-challenge-rule-nurse-physician-communication.md)
 - [Use interactive training formats — role plays, skill rehearsal, video examples and practical worksheets — when teaching brief psychological strategies to health professionals](interactive-roleplay-rehearsal-training-strategy.md)
 - [Teach AI ethics through case studies, simulations, and role-playing of stakeholder perspectives](case-studies-roleplay-teaching-ai-ethics.md)
+- [Build deterioration-response non-technical skills through simulation-based curricula and psychologically safe clinical cultures with mentoring and non-punitive debriefing](simulation-psychological-safety-deterioration-training.md)
 
 ## Examples
 -

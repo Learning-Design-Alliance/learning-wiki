@@ -47,3 +47,4 @@ Pearson correlation analysis in the same cross-sectional survey (n = 437). The a
 ## Related Claims
 - [Empathy, low job burnout, humanistic nursing training, and personnel-agency employment status predict surgical nurses' perioperative PCC competence, together explaining 59.2% of variance](four-factors-predict-surgical-nurse-pcc-competence.md) — related
 - [Job burnout is negatively correlated with emergency response competence among new nurses in emergency and critical care departments](burnout-negatively-correlated-emergency-response-competence-new-nurses.md) — a broader claim this one bears on
+- [Emotional burnout and atychiphobia are each negatively correlated with clinical skill performance among nursing students](burnout-atychiphobia-negatively-correlated-clinical-skill.md) — related

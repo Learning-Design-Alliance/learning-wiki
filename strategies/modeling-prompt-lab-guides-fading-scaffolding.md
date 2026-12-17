@@ -41,7 +41,7 @@ In transformed CU lab courses, lab guides explicitly prompted students to engage
 
 ## Claims
 
-- [Explicit prompting in lab guides increases the likelihood that students identify discrepancies between measurement and model in a voltage-divider experiment](../claims/explicit-prompting-increases-discrepancy-identification.md) [+M]
+- [Students in a transformed electronics course whose lab guides explicitly prompted modeling identified the measurement-model discrepancy in a voltage-divider experiment more often than the previous year's traditional cohort](../claims/explicit-prompting-increases-discrepancy-identification.md) [+M]
 - [Introductory students who completed Direct Measurement Video model-making activities outperformed those who did not](../claims/dmv-model-making-activities-outperformance.md) [+W]
 - [Modeling is taken up differently in optics than in electronics lab courses, particularly for the comparisons subtask](../claims/domain-differences-optics-electronics-modeling.md) [+W]
 - [Students' unarticulated assumptions and unfamiliar concepts act as barriers to modeling during experiments](../claims/student-barriers-assumptions-model-limitations.md) [+W]

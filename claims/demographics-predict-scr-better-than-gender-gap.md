@@ -66,7 +66,7 @@ RQ2 models: median family income had negative significant estimates for both gra
 ## Related Claims
 - [The proportion of Black residents in a school's community is the only demographic factor that significantly predicts lower physics continuation rates for both grade 11 and grade 12](black-community-share-lower-physics-continuation-ontario.md) — related
 - [A higher proportion of Indigenous residents in a school's community predicts higher physics continuation rates and a smaller male-female gender gap in continuation](indigenous-community-share-higher-physics-continuation.md) — related
-- [Racial demographics other than Indigenous identity show no significant effect on the gender gap in physics continuation, including the proportion of Black residents](racial-demographics-null-gender-gap-effect.md) — related
+- [Community racial demographics other than the Indigenous proportion, including the proportion of Black residents, did not significantly predict the gender gap in physics continuation](racial-demographics-null-gender-gap-effect.md) — related
 - [A higher proportion of children in low-income households predicts higher physics continuation rates, even adjusting for median family income](low-income-household-share-higher-physics-continuation.md) — related
 - [Physics has the greatest attrition of any STEM stream: 66% of male and 81% of female grade 10 science students do not continue to grade 12 physics](physics-greatest-attrition-grade-10-to-12.md) — related
 - [Community share of post-secondary STEM degrees is the largest positive predictor of physics continuation, while non-STEM post-secondary degrees predict a decline in grade 12 continuation](stem-degree-share-largest-positive-scr-predictor.md) — related

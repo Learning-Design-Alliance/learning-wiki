@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Immersive presentation keeps comprehension performance stable across a training session while auditory-only performance decreases toward the end
-description: Immersive presentation keeps comprehension performance stable across a training session while auditory-only performance decreases toward the end
+title: Comprehension during training was better with immersive than auditory-only presentation, and by the last block auditory-only performance was significantly lower than immersive, though neither session showed a significant decline from first to last block
+description: Comprehension during training was better with immersive than auditory-only presentation, and by the last block auditory-only performance was significantly lower than immersive, though neither session showed a significant decline from first to last block
 id: immersive-training-comprehension-stability
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-10-26
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: vanessa-frei-nathalie-giroud-2025
     resource: "https://doi.org/10.1038/s41539-025-00306-5"
@@ -28,11 +29,11 @@ sources:
     rigour: 2
 ---
 
-# Immersive presentation keeps comprehension performance stable across a training session while auditory-only performance decreases toward the end
+# Comprehension during training was better with immersive than auditory-only presentation, and by the last block auditory-only performance was significantly lower than immersive, though neither session showed a significant decline from first to last block
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2025 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Comprehension performance was significantly better in the immersive than the auditory training session (main effect of modality). [→ Vanessa Frei & Nathalie Giroud 2025](#vanessa-frei-nathalie-giroud-2025)

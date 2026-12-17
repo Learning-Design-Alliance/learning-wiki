@@ -49,6 +49,7 @@ The authors recommend using Google Sites as a central learning resource alongsid
 ## Related Strategies
 
 - [Teachers and intervention designers should use mobile devices thoughtfully alongside other teaching approaches, ground designs in existing evidence, and evaluate rigorously](thoughtful-mobile-device-integration-recommendations.md)
+- [Use a low-code smart spreadsheet platform as a lightweight, complementary teaching-management tool alongside mature LMS platforms](low-code-smart-spreadsheet-complementary-teaching-management.md)
 
 ## Examples
 -

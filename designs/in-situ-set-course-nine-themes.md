@@ -56,7 +56,8 @@ The in situ SET course consists of nine courses, each covering one emergency the
 - [Debriefing](../principles/debriefing.md)
 
 ## Related Designs
-- 
+
+- [Standardized acute myocardial infarction scenario script with practical-assessment rubric (File S1)](ami-scenario-script-rubric-file-s1.md)
 
 ## Examples
 -

@@ -52,6 +52,7 @@ The curriculum schedules individual 1-hour simulation sessions in which a learne
 - [Structure a simulation-based mastery learning program as sequential steps: video tutorial, MCQ with feedback, supervised practice, then repeated self-directed practice with video-based assessment](sbml-sequential-training-protocol-probing.md)
 - [Deliberate practice with immediate feedback and repeated simulation lab practice before competency evaluation](deliberate-practice-simulation-lab-before-osce-strategy.md)
 - [Schedule additional self-directed maintenance practice sessions so learners can frequently practice procedural skills under self-direction](lsppdm-self-directed-maintenance-strategy.md)
+- [Scheduled simulation- or cadaver-based rehearsal at defined intervals plus brief preoperative warm-up before infrequently performed procedures](scheduled-rehearsal-preoperative-warm-up-strategy.md)
 
 ## Examples
 -

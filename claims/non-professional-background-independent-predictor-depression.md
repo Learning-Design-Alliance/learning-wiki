@@ -46,4 +46,4 @@ Two separate backwards stepwise multivariable models for the coded depression ou
 
 
 ## Related Claims
-- [Lower socioeconomic background, older age, graduate-entry and non-professional parental background are associated with lower MRCS pass rates and more non-satisfactory ARCP outcomes](socioeconomic-age-background-attainment-gaps.md) — related
+- [Lower socioeconomic background, older age, graduate-entry and non-professional parental background are associated with lower MRCS pass rates, and lower socioeconomic background and older age with more non-satisfactory ARCP outcomes](socioeconomic-age-background-attainment-gaps.md) — related

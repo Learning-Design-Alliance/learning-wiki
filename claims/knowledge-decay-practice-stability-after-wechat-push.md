@@ -68,3 +68,4 @@ Same change-score analysis for the practice checklist. The authors attribute the
 - [The WeChat push-message program significantly increased nurses' observed PIVC placement practice scores relative to control, immediately and at 4 weeks](wechat-push-messages-increase-nurse-pivc-practice-scores.md) — related
 - [Knowledge and self-efficacy scores remained stable, while attitude scores slightly decreased from post-test to two-month follow-up among medical interns in one uncontrolled pre-post study](knowledge-self-efficacy-attitude-retention.md) — related
 - [Long-term knowledge gain did not differ between groups, and neither group showed significant knowledge loss after the study period](no-kt2-difference-no-knowledge-loss-copd-zambia.md) — related
+- [Image acquisition skills are more vulnerable to decay than theoretical knowledge after ultrasound training](acquisition-decays-faster-than-knowledge.md) — reports the opposite

@@ -53,7 +53,8 @@ The article proposes structured, feedback-based interpretation training in which
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback): Simulation
 
 ## Related Strategies
-- 
+
+- [Sequence cases from classic to ambiguous and require two full case-review cycles within one month](graduated-case-sequence-two-cycle-completion.md)
 
 ## Examples
 -

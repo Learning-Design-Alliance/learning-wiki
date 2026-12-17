@@ -45,7 +45,7 @@ Based on their findings, the authors recommend that when designing an adaptive G
 - [Tailored supportive information decreased self-monitoring and tailored procedural information decreased help-seeking, while the mere presence of the extended checklist increased self-monitoring](../claims/tailored-scaffolding-self-regulation-effects.md) [~W]
 - [Exploratory analyses suggest tailored scaffolding shortened scenario completion time and time to vital interventions, with mixed effects by scaffolding type](../claims/tailored-scaffolding-speed-exploratory.md) [~W]
 - [Tailored supportive information significantly lowered cognitive load in exploratory analyses within the nonadaptive group](../claims/tailored-supportive-information-lowered-cognitive-load.md) [~W]
-- [LLM-generated student plans in a game-based learning environment are valid, with T5 plans closely matching student-created plans and GPT-3.5 producing more diverse plans, supporting real-time adaptive scaffolding](../claims/llm-plan-generation-adaptive-scaffolding-gbl.md) [+W]
+- [In one game-based learning study, T5-generated student plans closely matched student-created plans and GPT-3.5 produced valid but more diverse plans, which the authors read as potential for real-time adaptive scaffolding](../claims/llm-plan-generation-adaptive-scaffolding-gbl.md) [+W]
 - [System-controlled adaptive instruction does not necessarily yield higher transfer than nonadaptive static approaches](../claims/system-control-not-superior-transfer.md) [~W]
 
 ## Related Strategies

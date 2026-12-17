@@ -17,7 +17,7 @@ sources:
 # Provide video-guided educational technology interventions in physical education courses for students with hearing impairment
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q3` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q3` · 1 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 The authors recommend that schools deliver video-guided educational technology interventions to students with hearing impairment enrolled in physical education courses, stating that doing so "will improve their ability to grasp course contents." The recommendation rests on the trial's finding that the intervention improved academic self-concept and on the argument that physical education "can foster school inclusion among students with hearing impairment" and affords educators opportunities to improve motor skills, cognitive and decision-making abilities, and health behaviors.

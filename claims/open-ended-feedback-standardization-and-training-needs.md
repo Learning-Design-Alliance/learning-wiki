@@ -53,3 +53,4 @@ Inductive qualitative analysis of open-ended questionnaire responses from the 14
 - [Keyword frequency analysis of reflective journals shows recurring education, busy work, patient, and practical training were the most frequent preceptorship concerns](keyword-frequency-recurring-education-busy-work.md) — related
 - [Structured preceptor training may contribute to improved transition to practice and first-year retention of new graduate nurses](structured-preceptor-training-transition-retention.md) — related
 - [Shadowing and induction are considered efficacious for easing transition, but assistantship evidence is sparse](shadowing-induction-ease-transition-assistantship-sparse.md) — related
+- [Most trained tutors reported no re-assessment of their clinical knowledge, and no description of such an evaluation mentioned a formal examination](no-formal-reassessment-of-tutor-clinical-knowledge.md) — related

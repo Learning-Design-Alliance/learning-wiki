@@ -48,3 +48,4 @@ Theme from thematic analysis of the experimental-group interviews in the mixed-m
 - Fcm Science Course Implementation Pattern
 - [Pre-service teachers in the FCM group described a supportive in-class environment built on teacher support, peer support, and complementarity between pre-class and in-class phases](fcm-supportive-environment-theme-psts.md) — related
 - [The flipped classroom model produced significantly higher post-test personal science teaching efficacy (PSTE) and STEBI-B total scores than the control group](fcm-pste-self-efficacy-increase-psts.md) — related
+- [Students experienced PBL as an active, experience-based process that supported transfer of theory to practice and more systematic, multifaceted problem-solving](pbl-student-experiences-pharmacy-qualitative.md) — related

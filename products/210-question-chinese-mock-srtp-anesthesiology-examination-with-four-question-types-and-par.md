@@ -30,7 +30,8 @@ A Chinese-language 210-item mock anesthesiology completion examination developed
 - [LLM accuracy declines steadily as question complexity increases, from roughly 80% on recall questions to 28.6–33.3% on case-analysis questions, mirroring the human trend](../claims/llm-accuracy-declines-with-question-complexity.md) [+W]
 
 ## Related Products and Programmes
--
+
+- [30-point hierarchical partial-credit PET/CT case analysis examination](30-point-hierarchical-partial-credit-petct-case-analysis-examination.md)
 
 ## Key Sources
 - Wang Shuo, Chi Xiaohui, Hao Quanshui, Wang Haiting, Tao Hong, Xiao Jing, Wu Cuicui, Deng Jing, Xu Hui, Sun Rao. (2026). Large language models in Chinese anesthesiology residency examinations: a comparative analysis of performance, reliability and clinical reasoning. BMC Medical Education. https://doi.org/10.1186/s12909-026-08704-y

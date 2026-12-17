@@ -45,7 +45,8 @@ The article supports adding brief serious-game sessions to an existing standard 
 - [Time required to recognize and solve equipment problems did not differ significantly between game-enhanced and regular curriculum groups](../claims/serious-game-problem-timing-null.md) [~W]
 
 ## Related Strategies
-- 
+
+- [Embed a brief illness-script template within existing case-based teaching rather than introducing a separate course](embed-illness-script-template-case-based-teaching.md)
 
 ## Examples
 -

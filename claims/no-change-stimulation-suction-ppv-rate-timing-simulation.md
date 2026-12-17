@@ -65,5 +65,5 @@ Wilcoxon Signed-Rank Test on time-to-task medians across 113 matched pairs; e.g.
 
 ## Related Claims
 - [In live deliveries requiring resuscitation, nurses' identification of non-vigorous neonates, use of suction, and use of PPV improved significantly over the training period](pronto-training-improves-live-delivery-resuscitation-skills.md) — related
-- [In one uncontrolled pre-post study, during eight months of in-situ simulation training, nurses' proper neck extension, PPV with chest rise, and heart rate assessment in simulated neonatal resuscitations rose significantly from week 4 to week 8](pronto-training-improves-simulated-nr-skills.md) — reports the opposite
+- [In one uncontrolled study comparing week 4 with week 8 of in-situ simulation training, nurses' proper neck extension, PPV with chest rise, and heart rate assessment in simulated neonatal resuscitations rose significantly](pronto-training-improves-simulated-nr-skills.md) — reports the opposite
 - [Adequate stimulation in live deliveries was high at baseline and did not change significantly with training](live-delivery-stimulation-high-baseline-no-change.md) — related

@@ -13,7 +13,7 @@ generated:
 # Affect Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 419 claims (285 show a difference, 85 mixed, 49 no difference) · 279 studies (106 associational, 81 causal, 35 review, 20 qualitative, 17 quant-synthesis, 10 design, 10 theoretical), `q1`–`q4` · 68 of 279 report an effect size · 406 claims rest on one study
+> **Evidence** · 420 claims (286 show a difference, 85 mixed, 49 no difference) · 280 studies (107 associational, 81 causal, 35 review, 20 qualitative, 17 quant-synthesis, 10 design, 10 theoretical), `q1`–`q4` · 69 of 280 report an effect size · 407 claims rest on one study
 
 ## Description
 What a learner does with frustration, anxiety and failure while the work is still in front of them. It decides whether a hard check needs a recoverable framing and how failure is surfaced. Anxiety is not only unpleasant — it consumes the same working memory the task needs, so it degrades performance through a mechanism entirely separate from motivation [-M]. Naming an emotion measurably reduces its grip, which is why the strategies here look unexpectedly linguistic.
@@ -158,7 +158,7 @@ What a learner does with frustration, anxiety and failure while the work is stil
 - [Teacher-rated general anxiety is associated with lower verbal working memory performance](../claims/general-anxiety-undermines-wm.md) [+M] — learners who differ on it differ in outcomes
 - [Teacher-rated general anxiety negatively predicts concurrent and future math performance in third and fourth graders](../claims/teacher-rated-general-anxiety-predicts-math-performance.md) [+M] — learners who differ on it differ in outcomes
 - [Total anxiety predicts later fluency for girls only, via a significant gender-by-anxiety interaction](../claims/gender-moderates-anxiety-fluency-relation.md) [~M] — learners who differ on it differ in outcomes
-- [Working memory fully mediates the effects of math anxiety and attention on children's non-verbal Numerical Operations](../claims/wm-fully-mediates-anxiety-attention-numerical-operations.md) [+M] — learners who differ on it differ in outcomes
+- [In a cross-sectional model, working memory fully mediated the associations of math anxiety and attention with children's non-verbal Numerical Operations](../claims/wm-fully-mediates-anxiety-attention-numerical-operations.md) [+M] — learners who differ on it differ in outcomes
 - [Working memory mediates the indirect effects of anxiety on math performance](../claims/wm-mediates-anxiety-effect-on-math.md) [+M] — learners who differ on it differ in outcomes
 - [Both SEMA subscales — numerical and situational anxiety — are equally negatively related to math achievement](../claims/math-anxiety-subscale-effects-on-achievement.md) [+S] — learners who differ on it differ in outcomes
 - [Math anxiety is present and relates to math performance already in early primary school (Grades 2-3)](../claims/math-anxiety-arises-early-primary-school.md) [+M] — learners who differ on it differ in outcomes
@@ -253,7 +253,7 @@ What a learner does with frustration, anxiety and failure while the work is stil
 - [The authors suggest incorporating scholarship on the challenges of active learning into courses may help students reflect on their own discomfort and resistance](../claims/explicit-engagement-with-al-challenges-scholarship-suggestion.md) [~W] — instruction changes it
 - [Loss of a study routine reduced productivity and fed a cycle of procrastination, workload pile-up, stress and escapism for many students](../claims/lost-routine-procrastination-stress-cycle.md) [+M] — instruction changes it
 - [User testing showed free-form note-taking frustrated users, prompting a redesign to drag-and-drop scaffolding that reduced frustration and improved engagement](../claims/drag-and-drop-notebook-scaffolding-redesign.md) [+W] — instruction changes it
-- [Emotional e-regulation and e-self-control of impulsiveness are the strongest SEM predictors of fewer habitual digital behaviors across genders and age groups, in cross-sectional data](../claims/e-regulation-e-self-control-strongest-predictors.md) [+M] — learners who differ on it differ in outcomes
+- [Emotional e-regulation and e-self-control of impulsiveness are the strongest SEM predictors of fewer habitual digital behaviors, emotional e-regulation the stronger across genders and among older students and e-self-control among younger students, in cross-sectional data](../claims/e-regulation-e-self-control-strongest-predictors.md) [+M] — learners who differ on it differ in outcomes
 - [Self-reported stress during VR teaching is not significantly associated with the use of first-person singular pronouns in written reflections.](../claims/no-association-self-reported-stress-i-talk.md) [-W] — instruction changes it
 - [Student teachers’ use of subjective first-person singular pronouns in written reflections predicts an increase in physiological stress in a subsequent VR lesson.](../claims/i-talk-predicts-increase-physiological-stress.md) [+W] — instruction changes it
 - [The use of objective first-person singular pronouns predicts self-reported stress in a subsequent VR lesson, but this association is explained by prior physiological stress.](../claims/objective-pronouns-predict-self-reported-stress.md) [~W] — instruction changes it
@@ -438,7 +438,7 @@ What a learner does with frustration, anxiety and failure while the work is stil
 - [Thought-related test anxiety decreased for all three groups at the 2-day online follow-up, indicating a systematic effect of time regardless of condition](../claims/universal-follow-up-anxiety-drop-all-groups.md) [+W] — measured as an outcome of the instruction studied
 - [Higher personal self-regulation levels are associated with more positive and fewer negative class, study and test achievement emotions](../claims/self-regulation-level-achievement-emotions.md) [+M] — learners who differ on it differ in outcomes
 - [An anxiety coping program before an OSCE substantially reduced pre- to post-exam anxiety scores among first-year nursing students](../claims/anxiety-coping-program-reduced-osce-anxiety.md) [+W] — measured as an outcome of the instruction studied
-- [Cooperative learning in physical education increased students' emotional control and regulation (d = 0.38) and emotional empathy (d = 0.60), but not emotional recognition](../claims/cooperative-learning-increases-emotional-control-empathy.md) [+M] — measured as an outcome of the instruction studied
+- [In a one-group pre-post study, students' emotional control and regulation (d = 0.38) and emotional empathy (d = 0.60) rose after a cooperative-learning unit in physical education, but emotional recognition did not; with no control group the rises cannot be attributed to the intervention](../claims/cooperative-learning-increases-emotional-control-empathy.md) [+M] — measured as an outcome of the instruction studied
 - [EF training improves preschool children's emotional regulation](../claims/ef-training-improves-emotional-regulation.md) [+W] — measured as an outcome of the instruction studied
 - [Regulatory teaching level significantly affects coping strategies, with higher regulatory teaching associated with more problem-focused coping](../claims/rt-level-affects-coping-strategies.md) [+M] — measured as an outcome of the instruction studied
 - [Self-regulation and regulatory teaching show two independent main effects on coping strategies, with no significant SR × RT interaction](../claims/no-sr-rt-interaction-coping.md) [+W] — learners who differ on it differ in outcomes
@@ -477,6 +477,7 @@ What a learner does with frustration, anxiety and failure while the work is stil
 - [Mathematics anxiety increases with age during childhood, and country-level anxiety is not consistently related to national mathematics achievement](../claims/math-anxiety-increases-with-age-country-patterns.md) [~M] — learners who differ on it differ in outcomes
 - [Mathematics anxiety is more closely related to test anxiety than to academic performance, but is not reducible to test or general anxiety](../claims/math-anxiety-related-to-test-anxiety-not-reducible.md) [~M] — learners who differ on it differ in outcomes
 - [Trait math anxiety correlates negatively with achievement and competence beliefs, while state math anxiety shows no significant correlation with achievement](../claims/trait-state-anxiety-achievement-correlations.md) [~M] — learners who differ on it differ in outcomes
+- [Blended practicum students reported significantly lower use of avoidance coping than conventional practicum students](../claims/blended-practicum-lower-avoidance-coping.md) [+W] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

@@ -9,6 +9,7 @@ generated:
   at: 2026-10-12
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: winstone-2026
     resource: "https://doi.org/10.1080/02602938.2026.2643333"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` For some students, interacting with AI-generated feedback reduces the perceived personal risk of exposing weaknesses, asking questions, or making mistakes, lessening emotional obstacles to feedback seeking. [→ Winstone 2026](#winstone-2026)
@@ -37,7 +38,7 @@ Winstone, N. E., Gravett, K., Bearman, M., Noble, C., Jensen, L. X., Jones, A., 
 
 `q2 · i?` · `review · r2`
 
-The review reports, citing multiple studies, a paradox in the AI-feedback literature: "for some students, interacting with AI-generated feedback reduces the perceived personal risk of exposing weaknesses". Corbin, Tai, and Flenady are cited describing GenAI as a 'pedagogical sandbox' for trying out ideas without human judgement.
+A conceptual paper on feedback, care and trust in the age of GenAI, reporting no study of its own; citing other studies, it notes a paradox in the AI-feedback literature: "for some students, interacting with AI-generated feedback reduces the perceived personal risk of exposing weaknesses". Corbin, Tai, and Flenady are cited describing GenAI as a 'pedagogical sandbox' for trying out ideas without human judgement.
 
 > "for some students, interacting with AI-generated feedback reduces the perceived personal risk of exposing weaknesses, asking 'stupid' questions, or making mistakes (Henderson et al. 2025; Otaki et al. 2026; Zhan et al. 2025;"
 
@@ -70,3 +71,5 @@ The review reports, citing multiple studies, a paradox in the AI-feedback litera
 - [Initial stress about the electronic test dissipated over time, with some students finding the computer-lab environment reduced test anxiety](electronic-test-stress-dissipates.md) — related
 - [Chatbots show significant promise in reducing learners’ speech-related anxiety because they act as non-threatening interlocutors](chatbots-reduce-speech-related-speaking-anxiety.md) — related
 - [Students report reduced language anxiety and higher confidence when practicing English with AI tools](ai-practice-reduced-language-anxiety-confidence.md) — related
+- [AI feedback was associated with self-efficacy gains and anxiety reduction, but post hoc between-group contrasts were not significant and confidence can also decline](ai-feedback-confidence-outcomes-mixed-no-competence-evidence.md) — related
+- [Feedback separated from ASSESSMENT, as in coaching clearly distinguished from evaluation, fosters psychological safety and openness about weaknesses](feedback-without-assessment-fosters-psychological-safety.md) — related

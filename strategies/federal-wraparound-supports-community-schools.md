@@ -48,6 +48,7 @@ The brief recommends a comprehensive approach providing children with the health
 - [Multi-pronged policy strategy for COVID-19 learning recovery for BIPOC students](covid-recovery-policy-strategy-bipoc-students.md)
 - [Sustain district mental health initiatives by braiding grant funding into annual plans, ongoing surveys, and reimbursement streams](braided-funding-sustainability-school-mental-health.md)
 - [Sustain the school mental health system through braided funding, LCAP indicators, and ongoing program mapping](sustaining-school-mental-health-braided-funding-lcap.md)
+- [Invest in intensive, student-specific mental health supports as an additional avenue for improving attendance alongside attendance counseling](intensive-mhwb-supports-attendance-strategy.md)
 
 ## Examples
 -

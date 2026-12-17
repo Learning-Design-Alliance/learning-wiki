@@ -9,10 +9,11 @@ generated:
   at: 2026-11-21
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: matteo-tuveri-2026
     resource: "https://doi.org/10.48550/arXiv.2607.11417"
-    title: "Matteo Tuveri, Alessandro Riggio. (2026). Generative AI in Higher Education Laboratory Learning: A Qualitative Case Study of Epistemic Scaffolding and Assessment Boundaries. University of Cagliari / INFN preprint. Originally published 2025. [doi:10.48550/arXiv.2607.11417](https://doi.org/10.48550/arXiv.2607.11417)"
+    title: "Matteo Tuveri, Alessandro Riggio. (2026). Generative AI in Higher Education Laboratory Learning: A Qualitative Case Study of Epistemic Scaffolding and Assessment Boundaries. University of Cagliari / INFN preprint. [doi:10.48550/arXiv.2607.11417](https://doi.org/10.48550/arXiv.2607.11417)"
     author: Matteo Tuveri, Alessandro Riggio
     q: 2
     i: "?"
@@ -20,7 +21,7 @@ sources:
     rigour: 2
   - id: matteo-tuveri-2026-2
     resource: "https://doi.org/10.48550/arXiv.2607.11417"
-    title: "Matteo Tuveri, Alessandro Riggio. (2026). Generative AI in Higher Education Laboratory Learning: A Qualitative Case Study of Epistemic Scaffolding and Assessment Boundaries. University of Cagliari / INFN preprint. Originally published 2025. [doi:10.48550/arXiv.2607.11417](https://doi.org/10.48550/arXiv.2607.11417)"
+    title: "Matteo Tuveri, Alessandro Riggio. (2026). Generative AI in Higher Education Laboratory Learning: A Qualitative Case Study of Epistemic Scaffolding and Assessment Boundaries. University of Cagliari / INFN preprint. [doi:10.48550/arXiv.2607.11417](https://doi.org/10.48550/arXiv.2607.11417)"
     author: Matteo Tuveri, Alessandro Riggio
     q: 2
     i: "?"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In the V0536 Peg case a pasted observing plan is recognisable in the final report architecture, B/V strategy, planner rationale and comparison/check validation — the strongest trace, which is plan-report continuity, not causal evidence of learning. [→ Matteo Tuveri 2026](#matteo-tuveri-2026)
@@ -42,7 +43,7 @@ sources:
 
 ### Matteo Tuveri 2026
 
-Matteo Tuveri, Alessandro Riggio. (2026). Generative AI in Higher Education Laboratory Learning: A Qualitative Case Study of Epistemic Scaffolding and Assessment Boundaries. University of Cagliari / INFN preprint. Originally published 2025. [doi:10.48550/arXiv.2607.11417](https://doi.org/10.48550/arXiv.2607.11417)
+Matteo Tuveri, Alessandro Riggio. (2026). Generative AI in Higher Education Laboratory Learning: A Qualitative Case Study of Epistemic Scaffolding and Assessment Boundaries. University of Cagliari / INFN preprint. [doi:10.48550/arXiv.2607.11417](https://doi.org/10.48550/arXiv.2607.11417)
 
 `q2 · i?` · `qualitative · r2`
 
@@ -52,7 +53,7 @@ Cross-source synthesis (Table 4) coding the V0536 Peg chat-report relation as th
 
 ### Matteo Tuveri 2026 (2)
 
-Matteo Tuveri, Alessandro Riggio. (2026). Generative AI in Higher Education Laboratory Learning: A Qualitative Case Study of Epistemic Scaffolding and Assessment Boundaries. University of Cagliari / INFN preprint. Originally published 2025. [doi:10.48550/arXiv.2607.11417](https://doi.org/10.48550/arXiv.2607.11417)
+Matteo Tuveri, Alessandro Riggio. (2026). Generative AI in Higher Education Laboratory Learning: A Qualitative Case Study of Epistemic Scaffolding and Assessment Boundaries. University of Cagliari / INFN preprint. [doi:10.48550/arXiv.2607.11417](https://doi.org/10.48550/arXiv.2607.11417)
 
 `q2 · i?` · `qualitative · r2`
 

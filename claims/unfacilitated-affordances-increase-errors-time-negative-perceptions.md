@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-17
 evidence_strength: moderate
-newest_evidence: 2011
+newest_evidence: 2012
 sources:
   - id: murano-2011
     resource: "https://doi.org/10.48550/arXiv.1208.3323"
-    title: "Murano, P. & Sethi, T. (2011). Anthropomorphic User Interface Feedback in a Sewing Context and Affordances. International Journal of Advanced Computer Science and Applications, Vol. 2, No. 4. [doi:10.48550/arXiv.1208.3323](https://doi.org/10.48550/arXiv.1208.3323)"
+    title: "Murano, P. & Sethi, T. (2012). Anthropomorphic User Interface Feedback in a Sewing Context and Affordances. International Journal of Advanced Computer Science and Applications, Vol. 2, No. 4. Originally published 2011. [doi:10.48550/arXiv.1208.3323](https://doi.org/10.48550/arXiv.1208.3323)"
     author: "Murano, P. & Sethi, T."
     q: 2
     i: "?"
@@ -24,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Murano 2011: the intervention came bundled with another change (read from the study by two models, 2026-11-17)
 
 ## Subclaims
@@ -34,7 +34,7 @@ sources:
 
 ### Murano 2011
 
-Murano, P. & Sethi, T. (2011). Anthropomorphic User Interface Feedback in a Sewing Context and Affordances. International Journal of Advanced Computer Science and Applications, Vol. 2, No. 4. [doi:10.48550/arXiv.1208.3323](https://doi.org/10.48550/arXiv.1208.3323)
+Murano, P. & Sethi, T. (2012). Anthropomorphic User Interface Feedback in a Sewing Context and Affordances. International Journal of Advanced Computer Science and Applications, Vol. 2, No. 4. Originally published 2011. [doi:10.48550/arXiv.1208.3323](https://doi.org/10.48550/arXiv.1208.3323)
 
 `q2 · i?` · `causal · r2`
 

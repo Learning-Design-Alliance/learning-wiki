@@ -92,3 +92,5 @@ Correlational analysis across the 70 randomized students linking completion of V
 - [Transparent simulator training yields higher OSATS-rated endourological proficiency than opaque simulator training and than verbal instruction alone](transparent-simulator-higher-osats-than-opaque-and-verbal.md) — related
 - [Wii training affected accuracy and economy of movement most strongly, while total task time did not differ significantly between groups for two tasks](wii-training-accuracy-economy-over-speed.md) — related
 - [No statistically significant difference in global overall competence between simulator and control groups](bct-simulator-no-goa-difference.md) — related
+- [Eye-movement modelling examples improved three of six global rating domains for epidural insertion in novices, but the overall global rating score increase was not statistically significant](emme-training-three-domains-significant.md) — related
+- [Participant feedback scores do not differ significantly across experience groups and are uniformly favorable](simulator-feedback-favorable-no-group-difference.md) — related

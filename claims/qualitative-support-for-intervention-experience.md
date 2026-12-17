@@ -51,3 +51,4 @@ Qualitative investigation in which 10 of the learners were interviewed and obser
 - [Students spontaneously applied problem-solving strategies to new scenarios or in new ways after being introduced to them](spontaneous-strategy-transfer-new-scenarios.md) — related
 - [Testimonials collected from teachers and students indicate Lab2Go supported teachers in deepening curriculum topics and introducing others not planned by the school programme](lab2go-testimonials-teacher-support.md) — related
 - [Interviewed teacher candidates with low and high problem-solving success levels expressed similar ideas about problem solving](qualitative-ideas-similar-low-high-success.md) — related
+- [Students experienced PBL as an active, experience-based process that supported transfer of theory to practice and more systematic, multifaceted problem-solving](pbl-student-experiences-pharmacy-qualitative.md) — related

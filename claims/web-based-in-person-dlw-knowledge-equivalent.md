@@ -50,3 +50,4 @@ Quasi-experimental pre-post-follow-up comparison of 43 OTs who self-selected int
 - [In the web-based workshop group, knowledge scores declined from posttest to 3-month follow-up in a within-group pre-post comparison](web-based-dlw-knowledge-decline-follow-up.md) — related
 - [In-person workshop participants reported statistically significantly higher satisfaction than web-based participants at posttest](in-person-dlw-workshop-higher-satisfaction.md) — related
 - [E-learning was largely equivalent to face-to-face teaching in OT education, though one workshop study favored face-to-face for satisfaction](e-learning-ot-equivalent-f2f-outcomes.md) — a broader claim this one bears on
+- [OSCE scores did not differ significantly between the two workshop dates held one month apart](no-workshop-date-osce-difference.md) — related

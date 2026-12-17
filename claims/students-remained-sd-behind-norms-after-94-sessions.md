@@ -56,4 +56,4 @@ Descriptive comparison of spring standard scores to national norms for the treat
 - [Some students showed strong standardized-score response while others remained below 90 on WIAT Reading Comprehension](wiat-standard-score-responder-patterns.md) — related
 - [Despite intervention gains, roughly half of students in both conditions remained below a standard score of 85 in reading at posttest](students-remain-below-grade-level-posttest.md) — related
 - [W-score proficiency gains in the treatment group equaled or slightly exceeded WJ-III normative expected growth in decoding and comprehension](w-score-gains-matched-or-exceeded-normative-growth.md) — related
-- [Dosage predicted growth in WIAT-III Word Reading, intervention regular word reading, and SfV in the SfV condition only](dosage-predicts-growth-word-reading-sfv.md) — related
+- [Dosage predicted growth in intervention regular word reading and, in the SfV condition only, in SfV, and was a near-significant predictor of WIAT-III Word Reading growth](dosage-predicts-growth-word-reading-sfv.md) — related

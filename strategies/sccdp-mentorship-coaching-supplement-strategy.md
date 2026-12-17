@@ -46,6 +46,7 @@ Because the SCCDP improved technical and performance outcomes but not self-effic
 - [Treat post-course mentoring and institutional supports as a core implementation requirement when running innovation courses for novice nurses](post-course-mentoring-core-implementation-requirement.md)
 - [Design structured, competency-based, stage-specific transition programmes for new nurse managers with mentoring by experienced managers](structured-stage-specific-nurse-manager-transition-programmes.md)
 - [Train-the-trainer workshop to build coach competency and self-efficacy before delivery](train-the-trainer-coach-workshop.md)
+- [Context-adapted post-training mentorship model built on Nepali-language support, workflow-integrated coaching and resource-adaptive problem solving](nepali-language-mentorship-model.md)
 
 ## Examples
 -

@@ -50,3 +50,4 @@ Wilcoxon rank-sum comparisons excluding paediatric residents showed no significa
 - [Whether RCDP skill gains transfer to real clinical care and are retained over time remains untested](rcdp-transfer-and-retention-untested.md) — related
 - [Short-term, non-longitudinal training programmes pose challenges for estimating long-term skill retention](short-term-training-challenges-long-term-skill-retention.md) — related
 - [Participation in an interdisciplinary science-and-technology course produces significant short-term and long-term content knowledge gains, while a non-participating baseline group shows no significant change](interdisciplinary-course-significant-ck-gains.md) — related
+- [Current neurosurgical recertification relies on indirect competence indicators and does not directly measure technical performance or long-term skill retention](recertification-indirect-indicators-no-retention-measurement.md) — related

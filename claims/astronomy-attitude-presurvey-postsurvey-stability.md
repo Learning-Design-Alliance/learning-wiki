@@ -48,3 +48,4 @@ Correlational analysis of presurvey versus postsurvey composite scores across fi
 - [During the COVID-19 shift to fully virtual learning, students' affinity for astronomy dropped, perceived competence decreased, and perceived difficulty increased, while mindset beliefs changed negligibly](covid-virtual-shift-changed-attitudes-not-mindset.md) — related
 - [Postsurvey growth-mindset beliefs are only weakly correlated with final course grades (ρ = 0.2)](mindset-beliefs-weakly-correlated-final-grades-astronomy.md) — related
 - [Introductory astronomy students strongly agree with standard growth-mindset statements, stably across semesters and course delivery modes](astronomy-students-strong-growth-mindset-endorsement.md) — related
+- [Mindset, task preference and most physiological responses showed small to moderate stability across the two grade years](mindset-preference-physiology-two-year-stability.md) — related

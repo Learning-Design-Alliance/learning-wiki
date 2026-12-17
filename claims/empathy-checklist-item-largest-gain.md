@@ -81,3 +81,4 @@ Further item-level comparisons in the same exam-phase analysis showed the medica
 - [AI feedback improved the generic medical history OSCE domain (r=0.27) while other domains showed no significant differences](ai-feedback-generic-medical-history-domain-only.md) — related
 - [Tool learning objectives were heterogeneous: 42% targeted anamnesis/history-taking interviews, 42% taught general communication skills, and 8% covered giving bad news](heterogeneous-learning-objectives-virtual-tools.md) — related
 - [Knowledge-based exam selection neither advantages nor precludes candidates with a more humane profile (motivation, sociability, empathy)](knowledge-exam-neutral-to-humane-profile.md) — related
+- [VSP training improved Content (task-completeness) items far more than Process (sustained-empathy) items (dz = 1.84 vs dz = 0.63)](content-process-divergence-vsp-segue.md) — related

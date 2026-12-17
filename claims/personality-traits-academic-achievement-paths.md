@@ -76,3 +76,4 @@ Chinese path model: AASA ~ PEX B = 0.15, AASA ~ PAG B = 0.11, AASD ~ PCO B = 0.2
 - [Agreeableness predicts clinical performance while extraversion and openness relate only to academic achievement and neuroticism to neither](other-big-five-domains-dental-performance-patterns.md) — related
 - [High-neuroticism, high-conscientiousness, low-extraversion 'brooders' show higher perceived stress than low-neuroticism, low-conscientiousness, high-extraversion 'hedonists'.](brooders-hedonists-stress-typologies.md) — related
 - [Cross-country comparisons of self-reported conscientiousness on PISA show paradoxical patterns attributed to reference bias](pisa-conscientiousness-reference-bias-paradox.md) — related
+- [Conscientiousness shows neither a main effect nor moderation of camera-condition effects on stress or performance](conscientiousness-no-effect-no-moderation.md) — related

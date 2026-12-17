@@ -51,4 +51,4 @@ This pattern adapts the BSCS 5E Instructional Model by placing short AI-generate
 -
 
 ## Key Sources
-- Silva, C. M. S. L. (2026). Cognitive overload or motivational anchor? Evaluating AI-integrated 5E science instruction in Grade 7 and 8 classrooms via a quasi-experimental crossover design. Eurasian Journal of Education and Psychology, 2(1), 74-100. https://doi.org/10.68283/ejep.v2.i1.a08
+- Silva, C. M. S. L. (2026). Cognitive overload or motivational anchor? Evaluating AI-integrated 5E science instruction in Grade 7 and 8 classrooms via a quasi-experimental crossover design. Eurasian Journal of Education and Psychology, 1(2), 74-100. https://doi.org/10.68283/ejep.v1.i2.a08

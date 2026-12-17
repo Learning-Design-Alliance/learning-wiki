@@ -55,4 +55,4 @@ The article reports that implicit theories, though often dispositional, can be c
 -
 
 ## Key Sources
-- Burnette, J. L., O'Boyle, E., VanEpps, E. M., Pollack, J. M., & Finkel, E. J. (2012). Mindsets Matter: A Meta-Analytic Review of Implicit Theories and Self-Regulation. Psychological Bulletin. https://doi.org/10.1037/a0029531
+- Burnette, J. L., O'Boyle, E., VanEpps, E. M., Pollack, J. M., & Finkel, E. J. (2013). Mind-sets matter: A meta-analytic review of implicit theories and self-regulation. Psychological Bulletin. https://doi.org/10.1037/a0029531

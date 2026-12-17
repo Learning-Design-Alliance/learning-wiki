@@ -39,7 +39,7 @@ The article outlines a concrete procedure for deriving a course's learning goals
 
 ## Claims
 
-- [Instructors identify every Modeling Framework subtask as an important learning outcome for upper-division optics and electronics labs](../claims/instructors-identify-all-modeling-subtasks-important.md) [+W]
+- [Instructors of optics and electronics labs, mostly upper-division, identify every Modeling Framework subtask as an important learning outcome](../claims/instructors-identify-all-modeling-subtasks-important.md) [+W]
 
 ## Related Strategies
 

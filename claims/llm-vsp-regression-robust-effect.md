@@ -65,3 +65,6 @@ Multivariate linear regression on the matched sample (n=80) adjusting for baseli
 - [Students with no prior LLM-tool experience gained significantly more in final scores than prior users within the experimental group](no-prior-llm-experience-greater-gain.md) — related
 - [A sensitivity analysis restricting the sample to overlapping baseline Empower scores confirmed the intervention effect remained significant (d = 0.65)](sophie-empower-baseline-sensitivity-robust.md) — related
 - [Pre-intervention examination scores did not differ significantly between the randomised groups](pre-intervention-scores-no-significant-group-difference.md) — related
+- [Adjusted multivariable analysis shows AI-human collaborative teaching remains associated with higher composite score after adjustment for demographics and training year](ai-collaborative-teaching-adjusted-composite-association.md) — related
+- [Training frequency was positively associated with SEGUE score improvement (r = 0.41, P = 0.012)](vsp-training-frequency-correlates-with-score-gain.md) — related
+- [The flipped classroom score advantage remained significant after adjusting for baseline covariates, and gender was independently associated with examination scores](mooc-flipped-adjusted-score-advantage.md) — related

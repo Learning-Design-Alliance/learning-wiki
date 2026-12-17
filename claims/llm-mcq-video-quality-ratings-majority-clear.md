@@ -50,7 +50,7 @@ Expert-judgment evaluation in which seven instructors from Politecnico di Milano
 - [15 of 257 MCQs (5.84%) were judged incorrect, with issues traced to inaccuracies in the initial concept-extraction step](incorrect-mcqs-concept-extraction-inaccuracies.md) — related
 - [AI-generated assessment items frequently need faculty correction, supporting AI as a draft generator within quality assurance](genai-assessment-items-draft-generator-quality-assurance.md) — related
 - [75% of student-authored physics questions met combined high-quality criteria (clear, correct, plausible distractors, above recall, adequate explanation)](peerwise-student-questions-75-percent-high-quality.md) — related
-- [47.08% of the 242 correct MCQs met all evaluated criteria and only four items exhibited three or more flaws](mcq-flaw-cooccurrence-121-pass-all.md) — related
+- [121 of the 242 correct MCQs (47.08% of all 257 generated) met all evaluated criteria and only four items exhibited three or more flaws](mcq-flaw-cooccurrence-121-pass-all.md) — related
 - [Faculty-generated SBMCQs met all three ideal item-analysis criteria more often than ChatGPT-generated SBMCQs (19 vs. 9 of 40)](faculty-sbmcqs-outperform-chatgpt-ideal-criteria.md) — related
 - [Llama 2 generates MCQs of worse quality than humans on question clarity and distractor quality](llama-2-mcq-quality-worse-than-humans.md) — related
 - [Reviewers identified recurring weaknesses in AI-generated ethics MCQs: incorrect or missing best answers, overly obvious answers, and non-ethics content](ai-ethics-mcq-recurring-weaknesses.md) — reports the opposite

@@ -47,4 +47,4 @@ Descriptive result from the first closed-ended questionnaire item answered by 52
 ## Related Claims
 - [The hands-on experience was rated very interesting by 96.9% of surveyed visitors, with no negative ratings](public-square-hands-on-very-interesting.md) — related
 - [Visitors overwhelmingly reported that the pre-service teachers' explanations helped them understand the phenomena, with 96.9% answering yes and 81.3% rating clarity as excellent](public-square-explanations-high-approval.md) — related
-- [The interactive gravitational-wave detector model exhibit increased self-reported visitor interest in physics and awareness of gravitational waves at the Royal Society Summer Science Exhibition.](interactive-gw-detector-model-increased-visitor-interest.md) — related
+- [Visitors surveyed at the Royal Society Summer Science Exhibition stand featuring an interactive gravitational-wave detector model reported increased interest in physics and awareness of gravitational waves](interactive-gw-detector-model-increased-visitor-interest.md) — related

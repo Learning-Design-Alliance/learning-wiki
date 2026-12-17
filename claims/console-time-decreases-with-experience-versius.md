@@ -73,3 +73,4 @@ Predictive linear mixed-effects model built on Senior 1's data, plotting estimat
 - [On-scene time decreases with increasing physician experience, from a median of 33 to 28 minutes](on-scene-time-decreases-with-cumulative-experience.md) — related
 - [Operative time for radical prostatectomy is shorter in advanced learning curves than in initial learning curves](shorter-operative-time-advanced-learning-curve.md) — related
 - [OCHRA can quantify proficiency–gain curves marking a trainee's attainment of the proficiency zone, and P-GCs are surgeon- and operation-specific](ochra-proficiency-gain-curves.md) — related
+- [Operator experience is associated with shorter mechanical thrombectomy procedure duration during early independent practice](mt-procedure-duration-decreases-with-operator-experience.md) — a narrower finding that bears on this claim

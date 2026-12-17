@@ -41,7 +41,7 @@ The article recommends the test as a low-cost, teacher-administered group screen
 
 - [Both symbolic and nonsymbolic magnitude comparison accuracy on the paper-and-pencil test significantly correlate with arithmetic achievement in grades 1-3](../claims/magnitude-comparison-correlates-arithmetic-achievement.md) [+W]
 - [Only symbolic, not nonsymbolic, magnitude comparison accounts for unique variance in arithmetic achievement after controlling for age, working memory, reading and IQ](../claims/symbolic-unique-variance-arithmetic.md) [+W]
-- [SYMP Test performance correlates moderately and significantly with mathematics achievement in every grade of primary school, for both one-digit and two-digit comparison](../claims/symp-correlates-math-achievement-all-grades.md) [+W]
+- [SYMP Test performance correlates moderately and significantly with mathematics achievement across primary school, for one-digit comparison in Grades 1–6 and two-digit comparison in Grades 2–6](../claims/symp-correlates-math-achievement-all-grades.md) [+W]
 - [The SYMP Test shows convergent validity with a computerized version of the task and discriminant validity against spelling achievement](../claims/symp-convergent-discriminant-validity.md) [+W]
 - [Magnitude comparison accuracy on the paper-and-pencil test improves with grade level, characterizing developmental change](../claims/grade-effect-magnitude-comparison-accuracy.md) [+W]
 - [Grade 1 correlations between magnitude comparison and Math Fluency were nonsignificant, but Fisher z tests showed no significant grade differences in correlation strength](../claims/grade1-nonsignificant-correlations-no-grade-difference.md) [~W]

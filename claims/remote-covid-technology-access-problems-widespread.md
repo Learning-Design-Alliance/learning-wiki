@@ -13,8 +13,8 @@ newest_evidence: 2021
 sources:
   - id: means-2021
     resource: "https://doi.org/10.51388/20.500.12265/116"
-    title: "Means, B., Peters, V., Neisler, J., Wiley, K., & Grifths, R. (2021). Lessons from remote learning during COVID-19. Digital Promise. https://doi.org/10.51388/20.500.12265/116"
-    author: "Means, B., Peters, V., Neisler, J., Wiley, K., & Grifths, R."
+    title: "Means, B., Peters, V., Neisler, J., Wiley, K., & Griffiths, R. (2021). Lessons from remote learning during COVID-19. Digital Promise. https://doi.org/10.51388/20.500.12265/116"
+    author: "Means, B., Peters, V., Neisler, J., Wiley, K., & Griffiths, R."
     q: 2
     i: "?"
     kind: associational
@@ -55,7 +55,7 @@ sources:
 
 ### Means 2021
 
-Means, B., Peters, V., Neisler, J., Wiley, K., & Grifths, R. (2021). Lessons from remote learning during COVID-19. Digital Promise. https://doi.org/10.51388/20.500.12265/116
+Means, B., Peters, V., Neisler, J., Wiley, K., & Griffiths, R. (2021). Lessons from remote learning during COVID-19. Digital Promise. https://doi.org/10.51388/20.500.12265/116
 
 `q2 · i?` · `associational · r2`
 

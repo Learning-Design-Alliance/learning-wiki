@@ -59,6 +59,7 @@ The authors recommend concrete design choices to mitigate study-load resistance 
 - [Support flipped pre-learning with advance plans, infrastructure checks, monitoring, and in-class feedback linking to offline activities](flipped-prelearning-support-strategies.md)
 - [Prepare flipped classroom implementation through teacher training, orientation, monitoring, and short video lessons](fc-implementation-preparation-strategy.md)
 - [Use a very short (under 5 minutes) instructional video teaching a concrete graphical trend-identification procedure to improve novice teachers' prediction of learning progress](short-video-tukey-tri-split-instruction-strategy.md)
+- [Incorporate flipped classroom pedagogy into clinical skills teaching for medical students using short interactive instructional videos](flipped-classroom-clinical-skills-teaching-strategy.md)
 
 ## Examples
 -

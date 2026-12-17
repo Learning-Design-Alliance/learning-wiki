@@ -47,7 +47,7 @@ Meta-analysis of controlled comparative studies retrieved from five databases, a
 ## Related Claims
 - [Learners hold significantly more positive attitudes toward blended learning than traditional learning with a medium pooled effect size (d = 0.63)](attitudes-more-positive-toward-blended-meta.md) — related
 - [Blended learning shows an upper-medium positive effect on student performance compared to online learning (SMD = 0.611)](bl-outperforms-ol-meta-analytic-advantage.md) — related
-- [Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD=0.73)](vp-blended-knowledge-advantage.md) — related
+- [Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD 0.73 in Kononowicz et al. 2019, 0.62 in Vallée et al. 2020)](vp-blended-knowledge-advantage.md) — related
 - [Publication bias inflates the blended learning effect estimate: trim-and-fill adjusted SMD is 0.41](publication-bias-trim-fill-adjustment.md) — related
 - [Offline blended learning shows no significant pooled knowledge benefit over traditional learning](offline-blended-learning-null-effect.md) — related
 - [Blended learning shows no significant knowledge advantage over traditional learning (pooled SMD=0.20, low-quality evidence)](blended-learning-no-knowledge-advantage.md) — reports the opposite

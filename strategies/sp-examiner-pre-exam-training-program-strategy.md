@@ -41,7 +41,7 @@ Before each OSCE, the authors ran a structured training sequence: scripts and re
 
 ## Claims
 
-- [Standard patients and examiners show moderate scoring consistency (ICC 0.718) on total scores in a dental OSCE communication station](../claims/sp-examiner-moderate-consistency-icc-0718-dental-osce.md) [+M]
+- [Standard patients and examiners show moderate scoring consistency (ICC 0.718) on total scores in a dental OSCE doctor-patient communication and clinical examination station](../claims/sp-examiner-moderate-consistency-icc-0718-dental-osce.md) [+M]
 - [SP assessors detect communication details that examiners neglect, such as interruptions and lack of empathy](../claims/sps-detect-communication-details-examiners-neglect.md) [+W]
 - [SP and examiner scores differ significantly on the total score and three of ten rubric items in the dental OSCE station](../claims/wilcoxon-sp-examiner-score-differences-osce-items.md) [~W]
 - [Item-level scoring consistency is poor for several subjective rubric items, with ICCs near or below 0.4](../claims/poor-item-level-icc-subjective-osce-items.md) [-W]

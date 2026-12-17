@@ -57,7 +57,7 @@ Technology integration is the element in which digital tools are used in direct 
 - [Access to a generative-AI assistant raises task performance for both lower- and higher-education adults, with significantly larger gains for lower-education participants](../claims/ai-assistance-raises-task-performance-larger-gains-lower-education.md) [+W]
 - [Integrating AI in CS assessment raises concerns about academic integrity, algorithmic bias, transparency, and ethical evaluation](../claims/ai-assessment-integrity-bias-transparency-concerns.md) [~W]
 - [Ethics, privacy, bias, over-reliance, accuracy, usability and cost are key challenges AI use poses for learner satisfaction and engagement](../claims/ai-challenges-engagement-satisfaction.md) [~W]
-- [AI-assisted feedback does not reduce student-perceived usefulness of rated feedback](../claims/ai-assisted-feedback-preserves-student-usefulness.md) [+W]
+- [AI-assisted feedback did not detectably reduce student-perceived usefulness of rated feedback](../claims/ai-assisted-feedback-preserves-student-usefulness.md) [+W]
 - [AI-powered multimodal approaches tracking emotional and physiological responses increase student engagement and motivation in collaborative learning](../claims/ai-multimodal-monitoring-increases-engagement.md) [+W]
 - [Graduate students rated AI-generated weekly readings as effective preparation, with 75% agreeing they learned more than in a comparable course without AI assistance](../claims/ai-generated-readings-positive-perceived-value-graduate-course.md) [~W]
 - [AI-assisted journal entries show higher lexical diversity and more emotion-word usage than unassisted entries](../claims/ai-questions-deepen-reflective-writing-quality.md) [+W]

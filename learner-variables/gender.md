@@ -13,7 +13,7 @@ generated:
 # Gender
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 773 claims (407 show a difference, 206 mixed, 160 no difference) · 552 studies (304 associational, 156 causal, 32 review, 23 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 78 of 552 report an effect size · 762 claims rest on one study
+> **Evidence** · 779 claims (409 show a difference, 208 mixed, 162 no difference) · 557 studies (307 associational, 158 causal, 32 review, 23 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 79 of 557 report an effect size · 768 claims rest on one study
 
 ## How to read this page
 
@@ -406,7 +406,7 @@ Gender is recorded in most education studies, usually as a binary category taken
 - [Low iron stores were associated with worse school performance in girls but not boys, with sex-specific patterns in reading outcomes](../claims/iron-stores-school-performance-sex-differences.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [Adolescent girls with obesity report weight-related teasing and exclusion particularly in Physical Education](../claims/weight-teasing-pe-adolescent-girls-obesity.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [Female medical students were reported to have higher empathy scores than male students in 18 of the included studies, with no gender differences found in seven cross-sectional studies](../claims/female-medical-students-higher-empathy-scores.md) [~M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
-- [Obesity is associated with lower maths attainment in adolescent girls but not younger girls or boys](../claims/obesity-associated-lower-maths-adolescent-girls.md) [~M] — an instructional effect differs by group
+- [Obesity is associated with lower maths attainment in adolescent girls, while the evidence for preschool-aged girls and for boys is null or mixed](../claims/obesity-associated-lower-maths-adolescent-girls.md) [~M] — an instructional effect differs by group
 - [High between-study heterogeneity exists in pooled FCI gender gap estimates (Q = 215.36, I² = 91.3%, τ² = 0.0620)](../claims/fci-gender-gap-high-heterogeneity.md) [~W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [Mean FCI scores differ significantly between male and female students at a moderate magnitude favoring male students (g = 0.61) across international PER studies](../claims/fci-gender-gap-moderate-favoring-males.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [Most individual studies report positive gender gaps in mean FCI scores, with effect sizes ranging from -0.15 to 1.5](../claims/fci-individual-study-gaps-range.md) [~W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
@@ -905,6 +905,12 @@ Gender is recorded in most education studies, usually as a binary category taken
 - [At the manifest level, low-risk 3-year-olds outperform at-risk peers on five of seven task indicators, with no sex differences and no sex-by-risk interaction](../claims/manifest-ef-task-differences-risk-and-sex.md) [-M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [Males outperform females on cognitive ability tests whereas females outperform males on the SJT](../claims/sjt-gender-reversal-females-outperform.md) [~W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [No sex differences in latent executive function at age 3, with full measurement invariance across boys and girls](../claims/no-sex-differences-latent-ef-age-3.md) [-M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Academic performance associations are gender-differentiated: autonomy-supportive climate and self-efficacy relate to performance among women but not men](../claims/gender-differentiated-performance-associations.md) [~W] — an instructional effect differs by group
+- [Acceptance of simulated patient death does not differ by sex or age among final-year medical students](../claims/no-sex-or-age-differences-in-acceptance.md) [-W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [In exploratory adjusted analyses, male and non-Kuwaiti PCPs had higher odds of reporting adequate self-perceived knowledge and diagnostic confidence, and males higher treatment confidence](../claims/sex-nationality-odds-ipi-knowledge-confidence.md) [+W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Male sex was associated with higher adjusted post-intervention DTI total scores, with no evidence the intervention effect differed by sex](../claims/sex-associated-with-dti-total-no-effect-modification.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Academic satisfaction associations differ by gender: self-efficacy relates to satisfaction among women, autonomy-supportive climate among men](../claims/gender-differentiated-satisfaction-associations.md) [~M] — an instructional effect differs by group
+- [The primary-outcome difference remained similar when sex was added to the model, but the analysis could not fully separate assessment condition from sex](../claims/educaplay-sex-sensitivity-analysis.md) [-W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## The evidence by question
 - *Do girls and boys differ in mathematics and reading achievement, by how much, and where in the distribution?* [Across nations, boys outperform girls in mathematics by a small average margin while girls outperform boys in reading by a margin three times larger](../claims/pisa-sex-differences-math-small-reading-three-times-larger.md) [+M]

@@ -156,7 +156,7 @@ Choosing a method, writing a correct equation, solving correctly, explaining why
 ## Claims
 
 - [Contrasting cases without explicit guidance on their use showed no significant effect on conceptual understanding or solution-attempt quality](../claims/unguided-contrasting-cases-no-learning-effect.md) [+W]
-- [VSDR helped students reflect on and adopt alternative problem-solving approaches to tasks](../claims/vsdr-alternative-problem-solving-reflection.md) [+W]
+- [VSDR helped students reflect on alternative problem-solving approaches to tasks and suggest improvements to their own](../claims/vsdr-alternative-problem-solving-reflection.md) [+W]
 - [SBI did not moderate student growth over time in proportional problem solving for students with MD-PS](../claims/sbi-did-not-moderate-growth-over-time.md) [-W]
 - [SBI does not significantly improve general mathematical problem solving (GMADE) for students with mathematics difficulties, despite a non-negligible effect size](../claims/sbi-md-no-gmade-effect.md) [-W]
 - [SBI significantly improves seventh-grade students' general mathematical problem solving (GMADE) relative to business-as-usual instruction, contrary to prior SBI studies](../claims/sbi-improves-gmade-general-problem-solving.md) [~W]

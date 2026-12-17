@@ -47,3 +47,6 @@ Definitional/descriptive statement about the dataset's quantitative items workbo
 
 ## Related Claims
 - [Half of MCQs sampled from 18 MOOCs contain at least one item-writing flaw](half-mooc-mcqs-have-item-writing-flaws.md) — related
+- [Plain-prompt LLM-generated medical MCQs show no format flaws but 23.4% carry a structural cueing flaw, versus 17.3% of retired NBME 5-option items, with the longest-option key accounting for most of the gap](llm-mcq-plain-prompt-flaw-prevalence-vs-nbme.md) — a narrower finding that bears on this claim
+- [Among retired NBME items, the prespecified 14-rule flaw count was not associated with response time, and its association with easier items did not persist after adjustment; a post-hoc 4-rule cueing count was associated with shorter response time](flaw-counts-nbme-response-time-difficulty.md) — a narrower finding that bears on this claim
+- [Answer-key position-A bias in LLM-generated MCQs arises mostly from the example letter in the output template: replacing it with a neutral placeholder cut keys at A from 54% to 23%](template-example-letter-causes-position-a-bias.md) — related

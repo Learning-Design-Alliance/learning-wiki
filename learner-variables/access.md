@@ -13,7 +13,7 @@ generated:
 # Access
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 151 claims (113 show a difference, 26 mixed, 12 no difference) · 116 studies (40 associational, 19 causal, 18 review, 18 design, 11 qualitative, 7 theoretical, 3 quant-synthesis), `q1`–`q4` · 7 of 116 report an effect size · 146 claims rest on one study
+> **Evidence** · 152 claims (114 show a difference, 26 mixed, 12 no difference) · 117 studies (41 associational, 19 causal, 18 review, 18 design, 11 qualitative, 7 theoretical, 3 quant-synthesis), `q1`–`q4` · 7 of 117 report an effect size · 147 claims rest on one study
 
 ## Description
 Whether a learner can perceive and operate the material at all: device, bandwidth, screen reader, captions, motor demands. Distinct from [digital literacy](digital-literacy.md), which is whether they can *drive* it. Access is binary in a way the other dimensions are not — a design that cannot be perceived does not teach less, it teaches nothing — which is why it is checked rather than optimised.
@@ -179,7 +179,7 @@ Whether a learner can perceive and operate the material at all: device, bandwidt
 - [Free or low-cost robotic telescope access equalises instrumentation access across socioeconomic and physical barriers](../claims/robotic-telescope-equity-access.md) [+M] — measured as an outcome of the instruction studied
 - [A blind student using an audio-converting measurement device obtained a linear thermal expansion coeﬃcient for aluminum within the expected range](../claims/blind-student-audio-device-thermal-expansion-within-range.md) [+M] — learners who differ on it differ in outcomes
 - [Students reported negative experiences when the flipped classroom lacked adequate infrastructure such as internet connection](../claims/flipped-classroom-internet-infrastructure-difficulty.md) [+M] — an instructional effect differs with it
-- [Using the adapted device, a blind student participated fully in laboratory measurement for the first time and reported satisfaction](../claims/blind-student-first-full-measurement-participation.md) [+W] — learners who differ on it differ in outcomes
+- [Using the adapted device, a blind student participated fully in laboratory measurement for the first time, and the authors report that he felt much satisfaction](../claims/blind-student-first-full-measurement-participation.md) [+W] — learners who differ on it differ in outcomes
 - [Unequal access to stylus-enabled writing devices within a group slowed online collaborative discussions](../claims/device-inequality-slows-online-group-discussions.md) [+W] — learners who differ on it differ in outcomes
 - [Under-connectivity limits educational internet use: children with mobile-only access use the internet for interest-driven learning less than those with desktop or laptop access](../claims/under-connectivity-limits-interest-driven-learning.md) [+M] — learners who differ on it differ in outcomes
 - [The inclusive game mode, using written words on small boards instead of spoken guessing, let the game proceed with its normal dynamics and the deaf student was very comfortable and even made the best drawings](../claims/inclusive-written-word-mode-deaf-student.md) [+M] — an instructional effect differs with it
@@ -194,7 +194,7 @@ Whether a learner can perceive and operate the material at all: device, bandwidt
 - All focus group participants expressed the need for information and confirmation about their actions, and screen-reader desynchronisation forced visually impaired participants into extra non-task actions [+M] — learners who differ on it differ in outcomes
 - [Focus group participants with and without visual impairment correctly identified a decreasing function and three spectral emission peaks via audio sonification](../claims/sonouno-audio-identification-peaks-decreasing-function.md) [-M] — learners who differ on it differ in outcomes
 - [The technology domain received the lowest Hybrid satisfaction rating, and Hybrid participants reported technological problems accessing videos due to limited internet](../claims/technology-barriers-dilute-hybrid-learning.md) [+M] — measured as an outcome of the instruction studied
-- [A 10-week hemsball shooting training program significantly improved fine motor precision, fine motor integration, and manual dexterity in hearing-impaired children aged 7-11](../claims/hemsball-training-improves-fine-motor-hearing-impaired.md) [+M] — measured as an outcome of the instruction studied
+- [Hearing-impaired children aged 7-11 improved in fine motor precision, fine motor integration and manual dexterity over a 10-week hemsball shooting program, but the group-by-time interaction against a control group was not significant](../claims/hemsball-training-improves-fine-motor-hearing-impaired.md) [+M] — measured as an outcome of the instruction studied
 - [Control-group pre-test and post-test mean scores were very close on all three Bot-2 sub-tests over the 10 weeks](../claims/hemsball-control-group-no-fine-motor-change.md) [-M] — measured as an outcome of the instruction studied
 - [The authors interpret the hemsball training program as improving manual dexterity more than fine motor precision and fine motor integration](../claims/hemsball-manual-dexterity-greatest-gain.md) [+W] — measured as an outcome of the instruction studied
 - [The effect of hemsball shooting techniques on motor proficiency did not differ significantly according to gender, with positive effects on both girls and boys](../claims/hemsball-motor-gains-no-gender-difference.md) [+M] — measured as an outcome of the instruction studied
@@ -203,6 +203,7 @@ Whether a learner can perceive and operate the material at all: device, bandwidt
 - [Staff who accessed the training during the ADAPT CRCT perceived it acceptable, appropriate and informative, with access continuing across the 12-month implementation period](../claims/real-world-acceptability-among-accessing-staff.md) [+M] — measured as an outcome of the instruction studied
 - [Access to support devices improved post-test performance in the Obesity study, indicating the devices were functional](../claims/obesity-study-support-devices-functional.md) [+M] — learners who differ on it differ in outcomes
 - [Older hearing-impaired listeners showed much smaller generalisation gains than younger normally hearing listeners on untrained word recognition](../claims/cbat-generalisation-smaller-older-hearing-impaired.md) [+W] — learners who differ on it differ in outcomes
+- [Personal device access is the strongest differentiator of digital reading behaviors](../claims/device-access-differentiates-digital-reading-behaviors.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 

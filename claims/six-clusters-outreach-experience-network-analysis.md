@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2025
 sources:
   - id: jonathan-d-perry-2025
-    resource: "https://doi.org/10.1103/mj85-87vk"
-    title: "Jonathan D. Perry, Carlee Garrett, Isabella Oaks, James Hirons, Toni Sauncy, Jonan P. Donaldson, Susan White, Rachel L Ivie, and Tatiana Erukhimova. (2025). Impact of Outreach on Physics Student Development: Qualitative Results from a National Survey. arXiv. [doi:10.1103/mj85-87vk](https://doi.org/10.1103/mj85-87vk)"
+    resource: "https://doi.org/10.48550/arXiv.2506.22700"
+    title: "Jonathan D. Perry, Carlee Garrett, Isabella Oaks, James Hirons, Toni Sauncy, Jonan P. Donaldson, Susan White, Rachel L Ivie, and Tatiana Erukhimova. (2025). Impact of Outreach on Physics Student Development: Qualitative Results from a National Survey. arXiv. [doi:10.48550/arXiv.2506.22700](https://doi.org/10.48550/arXiv.2506.22700)"
     author: Jonathan D. Perry, Carlee Garrett, Isabella Oaks, James Hirons, Toni Sauncy, Jonan P. Donaldson, Susan White, Rachel L Ivie, and Tatiana Erukhimova
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Jonathan D. Perry 2025
 
-Jonathan D. Perry, Carlee Garrett, Isabella Oaks, James Hirons, Toni Sauncy, Jonan P. Donaldson, Susan White, Rachel L Ivie, and Tatiana Erukhimova. (2025). Impact of Outreach on Physics Student Development: Qualitative Results from a National Survey. arXiv. [doi:10.1103/mj85-87vk](https://doi.org/10.1103/mj85-87vk)
+Jonathan D. Perry, Carlee Garrett, Isabella Oaks, James Hirons, Toni Sauncy, Jonan P. Donaldson, Susan White, Rachel L Ivie, and Tatiana Erukhimova. (2025). Impact of Outreach on Physics Student Development: Qualitative Results from a National Survey. arXiv. [doi:10.48550/arXiv.2506.22700](https://doi.org/10.48550/arXiv.2506.22700)
 
 `q2 · i?` · `qualitative · r3`
 

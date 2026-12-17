@@ -54,3 +54,4 @@ Inferential analysis across all items of the field study, using Chi square tests
 - [Gender, ethnicity, international student status, and first-generation status are not associated with depressive symptom trajectory group membership among first-year students](sociodemographics-not-associated-trajectory-groups.md) — a narrower finding that bears on this claim
 - [No significant bivariate associations between TIA knowledge and age, professional cadre, or years of practice; specialty was independently associated with fair knowledge](tia-knowledge-null-bivariate-specialty-or.md) — related
 - [Chi-square tests show demographic variables relate selectively to specific competence areas rather than uniformly](demographic-competence-chi-square-associations-utm.md) — related
+- [Bivariate analyses link regional economic level, parental status, willingness to train, and experience to good SECD practice rates](bivariate-secd-practice-characteristics.md) — related

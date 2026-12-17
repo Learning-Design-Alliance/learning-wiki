@@ -57,3 +57,6 @@ Qualitative thematic analysis of 188 students' reflective portfolio summaries; s
 - [A learning-outcome-oriented programmatic assessment project shows increased student activity, measurable advancement and enhanced team communication](lo-project-increased-activity-and-communication.md) — related
 - [Most physics majors believed professors' pedagogical choices hindered their learning](pedagogical-choices-hinder-physics-learning.md) — related
 - [The intervention improved positive intra-team communication dimensions and reduced negative conflict, with distinctiveness as an exception](tactical-team-building-improves-intra-team-communication.md) — related
+- [Participants valued collaboration across training levels and did not perceive English-language cases as a major barrier](ccd-oncology-cross-level-collaboration-language.md) — related
+- [Work–study conflicts hinder centralized training; nurses across all levels advocate workflow-embedded mobile microlearning with self-paced scheduling](microlearning-workflow-embedded-nurse-training.md) — related
+- [Students identify effective communication, conflict resolution, stress management, resilience, empathy, and mutual understanding as necessary for collaborative interprofessional work](ses-needed-for-collaborative-work.md) — related

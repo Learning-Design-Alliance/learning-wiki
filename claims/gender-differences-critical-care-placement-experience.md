@@ -49,3 +49,4 @@ Comparative thematic analysis of journals by student gender found "female studen
 - [Clinical placements in emergency and ICU involve an intense emotional experience, with negative emotions before the placement and emotional ambivalence during it](intense-emotional-experience-critical-care-placement.md) — related
 - [Students in emergency and ICU placements report acquiring attitudes linked to humanization of care alongside technical skills](humanization-attitudes-over-techniques.md) — related
 - [The highest individual clinical stressors are witnessing critically ill patients, instructor admonition before staff, and communication with the instructor](instructor-related-stressors-highest-in-clinical-learning.md) — related
+- [First-year nursing students' placement reflections showed patient-centred care, preparation, and integration of technical, relational and contextual elements](nursing-students-reflected-integration-and-person-centred-care.md) — related

@@ -47,4 +47,4 @@ The review attributes to Baashar et al. a meta-analysis on AR training in the me
 ## Related Claims
 - [Meta-analysis by Yeung et al. found AR improved performance time, confidence, and satisfaction but had no significant effect on knowledge or skill versus controls](ar-meta-analysis-improves-time-confidence-satisfaction-not-knowledge-skill.md) — possibly the same claim (merge candidate)
 - [AR and 2D methods boosted knowledge similarly, but the 3D AR method drew greater satisfaction and student preference (Lopez et al.)](lopez-ar-similar-knowledge-higher-satisfaction.md) — related
-- [3D virtual-reality lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
+- [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related

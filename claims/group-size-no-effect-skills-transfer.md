@@ -60,3 +60,4 @@ Primary outcome of a randomised controlled trial with pre-post-transfer-test des
 - [The training effect on clinical performance did not vary by hospital](no-hospital-effect-on-performance.md) — related
 - [A far greater proportion of simulation-trained residents passed a pre-established OSAUS pass/fail level than clinically trained controls](simulation-tvs-training-pass-fail-proportion.md) — related
 - [Dyad practice prompts higher confidence in managing future patient encounters than single practice](dyad-training-higher-confidence-patient-management.md) — related
+- [No significant associations were identified between the individual instructor a participant learned from and any measured performance variable in the global rating scale rubric.](no-instructor-effect-grs-performance.md) — related

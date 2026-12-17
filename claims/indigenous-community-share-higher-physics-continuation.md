@@ -69,7 +69,7 @@ RQ2 mixed-effects regression with the male-female SCR gap as outcome. Indigenous
 
 ## Related Claims
 - [Community demographics predict the overall physics continuation rate far better than they predict the male-female gender gap in continuation](demographics-predict-scr-better-than-gender-gap.md) — related
-- [Racial demographics other than Indigenous identity show no significant effect on the gender gap in physics continuation, including the proportion of Black residents](racial-demographics-null-gender-gap-effect.md) — related
+- [Community racial demographics other than the Indigenous proportion, including the proportion of Black residents, did not significantly predict the gender gap in physics continuation](racial-demographics-null-gender-gap-effect.md) — related
 - [Community share of post-secondary STEM degrees is the largest positive predictor of physics continuation, while non-STEM post-secondary degrees predict a decline in grade 12 continuation](stem-degree-share-largest-positive-scr-predictor.md) — related
 - [A higher proportion of children in low-income households predicts higher physics continuation rates, even adjusting for median family income](low-income-household-share-higher-physics-continuation.md) — related
 - [The proportion of Black residents in a school's community is the only demographic factor that significantly predicts lower physics continuation rates for both grade 11 and grade 12](black-community-share-lower-physics-continuation-ontario.md) — related

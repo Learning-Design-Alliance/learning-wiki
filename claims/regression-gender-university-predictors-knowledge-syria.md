@@ -65,3 +65,5 @@ Multivariable linear regression with HC3 robust standard errors on 500 participa
 - [Female sex is associated with higher academic scores in linear regression but not with poor performance in multivariable analysis](female-sex-mixed-academic-performance-association.md) — reports the opposite
 - [Endline examination scores were predicted by female gender, younger age, and higher baseline scores, and by daily-question accuracy but not group allocation or years of experience](mcme-endline-score-predictors-regression.md) — related
 - [Deterioration of neonatal resuscitation knowledge and skills was not associated with health workers' background characteristics after adjustment](resuscitation-decay-not-linked-to-worker-characteristics.md) — related
+- [Female participants received higher expert-rated performance scores than male participants in the adjusted model](gender-associated-expert-rated-performance.md) — related
+- [The gender association with distress reverses direction after adjustment: females show higher unadjusted severe distress but lower adjusted odds](gender-distress-direction-reversal-after-adjustment.md) — related

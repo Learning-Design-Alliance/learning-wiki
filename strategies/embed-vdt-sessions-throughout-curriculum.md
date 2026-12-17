@@ -45,6 +45,7 @@ The review reports that VDT integration applied across entire academic curricula
 ## Related Strategies
 
 - [Embed longitudinal planning scaffolds and time support at semester transitions in preclinical curricula](longitudinal-planning-scaffolds-transitions.md)
+- [Embed digital intelligence competencies throughout authentic clinical learning activities rather than as a separate technical module](embed-digital-intelligence-in-authentic-clinical-activities.md)
 
 ## Examples
 -

@@ -28,4 +28,4 @@ During the video lecture, the computer periodically interrupted playback with a 
 -
 
 ## Key Sources
-- Kane, M. J., Smeekens, B. A., von Bastian, C. C., Lurquin, J. H., Carruth, N. P., & Miyake, A. (2017). A combined experimental and individual-differences investigation into mind wandering during a video lecture. Journal of Experimental Psychology: General. https://doi.org/10.1037/xge0000307
+- Kane, M. J., Smeekens, B. A., von Bastian, C. C., Lurquin, J. H., Carruth, N. P., & Miyake, A. (2017). A combined experimental and individual-differences investigation into mind wandering during a video lecture. Journal of Experimental Psychology: General. https://doi.org/10.1037/xge0000362

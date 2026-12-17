@@ -47,4 +47,4 @@ Qualitative analysis of free-text survey responses from 24 of the 27 respondents
 ## Related Claims
 - [Participants in a VRChat virtual ALMA Observatory tour very positively accepted the lecture and guided tour, and 40 respondents reported increased interest in astronomy](vrchat-alma-tour-positive-acceptance.md) — related
 - [Open-ended reflections most often highlighted realism of the simulation (51.5%), the simulation patient's role (32.0%), and interprofessional collaboration (20.6%)](mcleims-open-ended-themes.md) — related
-- [3D virtual-reality lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
+- [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related

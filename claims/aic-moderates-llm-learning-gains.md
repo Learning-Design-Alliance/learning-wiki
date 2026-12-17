@@ -93,3 +93,4 @@ Three-way interaction analysis including Treatment, pre-intervention exam score,
 - [Personalized sequencing gains are larger for beginners and for students in lower-tier schools](sequencing-gains-larger-for-beginners-and-lower-tier-schools.md) — related
 - [More experienced employees derive greater benefits from adaptive training, contrary to a compensatory pattern](experience-moderates-adaptive-training-benefit.md) — related
 - [Post-task motivation and self-efficacy differences between DeepSeek-assisted and traditional-support conditions were larger among low-achieving than high-achieving students](ai-writing-support-benefits-larger-for-low-achievers.md) — related
+- [Exploratory post hoc analysis suggests larger GPT-associated retention benefits for lower-performing students](custom-gpt-lower-tier-retention-benefit.md) — related
