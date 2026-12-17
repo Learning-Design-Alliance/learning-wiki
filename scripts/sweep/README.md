@@ -15,6 +15,30 @@ after a container reset wiped the scratch copies along with the ignored queues a
 State lives in `$SWEEP_DIR` (default `eval/runs/sweep/`, ignored): `drive.log`, one log per batch,
 `ATTENTION`, the per-tranche batch counters and `PAUSE`.
 
+| `refresh.sh` | The monthly refresh: a dated addition of new sources per universe, screened and recorded, then the queues rebuilt. |
+
+## The monthly refresh
+
+A universe is a frozen list, so new publications come in as dated additions
+(`eval/screening/<universe>--<YYYY-MM-DD>.ndjson`, from `screen_sources.py --refresh`). Each holds only
+sources no earlier file of that universe has. PubMed Central asks for records PubMed added since the
+universe's last file; ERIC re-runs its query to this year; OpenAlex reads this year and last with no
+citation minimum, since a new paper has had no time to be cited. arXiv is not refreshed (its universe
+comes from a snapshot file). An addition's passes go to `sweep-refresh.ndjson` and its split votes to
+`sweep-refresh-split.ndjson`, read before the old queues, in batches labelled `j-ref<YYYYMM>-<n>` and
+`j-refsplit<YYYYMM>-<n>`.
+
+```bash
+git checkout main && git pull && git checkout -b claude/source-refresh-$(date +%Y%m)
+python3 -m pip install -r requirements-eval.txt
+bash scripts/sweep/refresh.sh                      # or: refresh.sh pmc
+git add eval/screening sources/manifest.ndjson && git commit   # the additions, votes and rejections
+SWEEP_ONLY="ref refsplit" bash scripts/sweep/start.sh
+```
+
+Then triage each batch at its hold, as below. A run that does not finish carries over: the queues are
+rebuilt from committed data, so the next month's run reads what is left before its own additions.
+
 ## On a fresh container
 
 ```bash

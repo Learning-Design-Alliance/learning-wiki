@@ -368,6 +368,11 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
 - **`CURRENT` is prompt v136.** No provider pin; leave `OPENROUTER_MAX_COMPLETION_PRICE` and
   `OPENROUTER_QUANTIZATIONS` unset. `:batch` models are refused by the account's
   zero-data-retention setting. Costs recorded before 2026-09-28 are list-price estimates.
+- **New publications come in through a monthly refresh** (maintainer, 2026-12-17; `scripts/sweep/refresh.sh`,
+  runbook in `scripts/sweep/README.md`). A universe stays frozen; `screen_sources.py --refresh` writes a dated
+  addition (`eval/screening/<universe>--<date>.ndjson`) holding only sources no earlier file of it has, with the
+  query it ran in its header. PubMed Central by date added to PubMed, ERIC by re-running to this year, OpenAlex
+  this year and last with no citation minimum. Never widen a frozen universe's query in place.
 - **Topic search** (`--pmc`, `--eric`, `--topics-file`) adds volume, not decisions; prefer
   named syntheses and the curated lists.
 
