@@ -61,3 +61,6 @@ Leave-one-out interrater agreement analysis comparing SP scores with a reference
 - [Medical students perform more poorly in standardized patient domestic violence stations than in other patient-encounter stations in the same examination](dv-station-scores-lower-than-other-sp-stations.md) — related
 - [Simulated patient and examiner empathy ratings show substantial inter-rater reliability and internal consistency](empathy-ratings-sp-examiner-reliability.md) — related
 - [Curriculum success rates vary by outcome rater perspective, with third-party raters (88%) detecting improvement more often than trainee self-assessment (45%)](empathy-training-success-varies-by-rater-perspective.md) — related
+- [Agreement between trained near-peer examiners in the brief OSCE is moderate to good, but falls from good to moderate after organ means are subtracted](near-peer-examiner-agreement-moderate-to-good.md) — related
+- [Agreement between software-generated and expert-assigned performance scores was moderate to poor, limiting the system's concurrent validity](software-expert-score-agreement-poor.md) — related
+- [AI ratings of empathy and microcounseling skills showed task-dependent agreement with human ratings in validation studies](ai-human-rating-agreement-task-dependent-psychotherapy.md) — related

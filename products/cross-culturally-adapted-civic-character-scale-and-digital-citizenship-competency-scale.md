@@ -24,7 +24,8 @@ A pair of five-point Likert self-report instruments developed and cross-cultural
 ### Claims
 
 ## Related Products and Programmes
--
+
+- [Cross-culturally adapted Chilean ApS Service-Learning assessment instrument](cross-culturally-adapted-chilean-aps-service-learning-assessment-instrument.md)
 
 ## Key Sources
 - Warlim W, Effendi R, Fitria R, Ibrahim MM and Hadiati DN (2026) Cross-faculty analysis of AI-enhanced civic character education on digital citizenship development. Front. Educ. 10:1690799. https://doi.org/10.3389/feduc.2025.1690799

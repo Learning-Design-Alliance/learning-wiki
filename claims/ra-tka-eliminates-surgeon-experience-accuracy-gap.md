@@ -65,3 +65,4 @@ Surgical-efficiency analysis of the same 100-patient cohort shows the convention
 ## Related Claims
 - [Robot assistance significantly improves junior surgeons' alignment accuracy across HKA, FFC, FTC and LTC compared with their own conventional TKA](ra-tka-improves-junior-surgeon-alignment-accuracy.md) — related
 - [For junior surgeons, RA-TKA yields better early and 1-year functional outcomes (KSS, ROM, VAS) than their conventional TKA, approaching senior surgeons' RA-TKA results](ra-tka-junior-surgeon-functional-outcomes.md) — related
+- [AI-assisted junior performance approached the senior expert level with no statistically significant difference in any scored dimension](junior-ai-approached-senior-expert-level-ns.md) — related

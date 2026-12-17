@@ -57,3 +57,4 @@ Statistical validation of GERQN v3.0 administrations across the introductory seq
 - [The palliative care communication scale shows high internal consistency (overall Cronbach's α = 0.928) and 2-week test-retest reliability of 0.89](palliative-communication-scale-reliability-alpha-0928-retest-089.md) — related
 - [The VR camera navigation test shows high internal consistency (Cronbach's α = 0.88) and test–retest reliability (r = 0.84)](camera-navigation-test-high-reliability.md) — related
 - [Students spending fewer than 10 minutes on the GERQN produce unrepresentative data and are excluded](gerqn-time-on-task-cutoff.md) — related
+- [The COA-CBIC demonstrated internal consistency (α = 0.852) and test–retest reliability (r = 0.814)](coa-cbic-reliability-alpha-and-retest.md) — related

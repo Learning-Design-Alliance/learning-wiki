@@ -46,6 +46,7 @@ The review's authors set out a research agenda to address the gaps their synthes
 - [Prioritise longitudinal research and cost analysis when evaluating digital clinical skills modalities](longitudinal-cost-research-digital-clinical-skills.md)
 - [Future mLearning research agenda: validated measures, powered trials, theoretical grounding, LMIC and allied-health coverage, cost and retention data](mlearning-future-research-agenda.md)
 - [Policy strategy: encourage development of offline eLearning curricula to scale up health worker education where internet access is limited](offline-elearning-curricula-investment-policy-strategy.md)
+- [Direct future empathy-intervention research toward longitudinal designs, multidimensional measurement, cost-effectiveness, and mechanism exploration](future-empathy-research-priorities-strategy.md)
 
 ## Examples
 -

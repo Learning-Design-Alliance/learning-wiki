@@ -70,3 +70,4 @@ After controlling for control-group type in the same meta-analysis, the adjusted
 - [In exploratory between-subject analyses, embodied learning showed larger effects against passive non-embodied controls (g = 0.43) than against active non-embodied controls (g = 0.86)](control-group-characteristics-moderate-embodied-effects.md) — related
 - [Moderator analyses show no effects of age, training dose, training type (single vs. dual), or transfer task content on n-back training transfer](no-moderator-effects-nback-training.md) — related
 - [Control-group type is the only significant categorical moderator of far-transfer effects; age, outcome measure, and training-task type are not](wm-training-far-transfer-moderators-control-type-only.md) — related
+- [The effect of AI-assisted surgical training differs significantly by comparator type in an exploratory subgroup test (χ² = 4.51, df = 1, P = 0.03)](comparator-type-subgroup-interaction.md) — related

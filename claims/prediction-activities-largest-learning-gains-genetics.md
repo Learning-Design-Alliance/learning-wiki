@@ -9,6 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: walck-shannon-2025
     resource: "https://doi.org/10.1187/cbe.24-10-0251"
@@ -40,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q3` · `i1`–`i3`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 3 of 3 entries) · not reviewed by a person
 > **Design limits** · Walck-Shannon 2025 (3): the intervention came bundled with another change (read from the study by two models, 2026-11-06)
 
 ## Subclaims

@@ -54,6 +54,7 @@ The article recommends embedding the validated virtual reality otoscopy simulato
 - [Use VR simulation as a supplement to, not a replacement for, traditional audiology training](vr-as-supplement-to-traditional-audiology-training.md)
 - [Deploy the diagnostic module as a supplement to any instruction strategy, from traditional to highly interactive](diagnostic-module-as-instruction-supplement.md)
 - [New education technologies should mimic the key features of face-to-face teaching](mimic-face-to-face-features-in-emerging-technologies.md)
+- [Use gamified mobile-based learning as a complementary adjunct to, not a replacement for, routine laboratory internship training](gamified-mobile-learning-as-complementary-adjunct-strategy.md)
 
 ## Examples
 -

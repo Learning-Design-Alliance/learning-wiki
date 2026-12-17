@@ -55,3 +55,4 @@ Randomized controlled trial of 40 fourth-year medical students in a gynecology c
 - [The largest OSCE-domain improvement from multi-agent scaffolding was in communication performance](communication-largest-osce-gain.md) — related
 - [Nursing students' patient and injury assessment skills, including emotional, nutritional and history-taking items, rose from pre-test to post-test after clinical simulation in one uncontrolled pre-post study](simulation-improves-wound-patient-assessment-skills.md) — related
 - [Fourth-year medical students who practiced medical interviews with AI-simulated patients scored significantly higher on the pre-CC OSCE total score evaluation than a control group practicing only with traditional methods](ai-simulated-patients-higher-precc-osce-total-score.md) — related
+- [Novice students show recurrent incomplete history-taking breadth despite middle-to-upper overall scores](novice-history-taking-breadth-gaps.md) — related

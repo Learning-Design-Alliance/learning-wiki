@@ -59,3 +59,4 @@ Synthesis across the review's 45 included observational studies of undergraduate
 - [Perceived emotional intelligence influences perceived academic performance only indirectly, via resilience and life satisfaction](pei-indirect-influence-pap.md) — related
 - [Psychosocial factors of motivation, attitude, confidence, and resilience influence attainment of communicative competence via AAC](psychosocial-factors-aac-communicative-competence.md) — related
 - [The educational model positively influenced learning motivation, self-efficacy, student engagement, and academic performance, with durable effects at follow-up](model-improved-motivation-efficacy-engagement-performance.md) — related
+- [PBL is associated with increased engagement, motivation, and learning management skills such as organization and accountability](pbl-raises-engagement-motivation-learning-management.md) — related

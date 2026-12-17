@@ -40,7 +40,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · qualitative `r2` · `q1`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` All but one interviewed student said they learned the most in the project lab, attributing this to understanding every detail and being involved in every step. [→ Saumya Shivam and Kasey Wagoner 2020](#saumya-shivam-and-kasey-wagoner-2020)

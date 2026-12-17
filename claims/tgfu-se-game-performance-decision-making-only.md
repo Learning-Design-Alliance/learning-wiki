@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: mixed
 newest_evidence: 2023
+source_checked: 2026-12-17
 sources:
   - id: pan-y-h-2023
     title: Pan Y-H 2023
@@ -28,7 +29,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2` · `i2` medium
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i2` TGfU-SE students showed better game performance than TGfU students in decision-making (η² = 0.06). [→ Pan Y-H 2023](#pan-y-h-2023)

@@ -72,6 +72,9 @@ The article's implications recommend that institutions "avoid positioning AI as 
 - [Use AI in healthcare training through educational applications, personalized learning activities, automated assessment, and decision-support tools](ai-recommendations-healthcare-training.md)
 - [Deploy AI writing assistants as supplementary formative feedback between instructor evaluations](aigc-supplementary-formative-feedback-strategy.md)
 - [Draft-first hybrid feedback protocol: unassisted initial draft, guided Copilot interaction, then teacher evaluation](draft-first-copilot-feedback-protocol.md)
+- [Deploy AI-assisted systems in surgical education as a complement to, not a replacement for, expert human instruction](ai-as-complement-not-replacement-surgical-training.md)
+- [Use an AI-human collaborative workflow in which LLMs draft MCQs and human experts review, revise, and approve items before examination use](ai-human-collaborative-mcq-workflow.md)
+- [Implement automated XR performance scoring as hybrid formative feedback with limited expert review](hybrid-xr-automated-formative-feedback-pocus.md)
 
 ## Examples
 -

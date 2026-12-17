@@ -70,3 +70,4 @@ Safety outcome from the feasibility study (n = 32), with SSQ administered before
 - [MetaRoundWorm users reported moderate simulator sickness, with disorientation most prominent](vr-condition-moderate-simulator-sickness.md) — reports the opposite
 - [Virtual reality sickness remained low and unchanged across the MR session, indicating the MR application was well tolerated](mr-vrsq-low-well-tolerated.md) — related
 - [Simulation sickness scores did not differ between AR and manikin simulations](simulation-sickness-no-difference.md) — related
+- [Five of 20 midwives reported mild cybersickness after VR training, resolving within 5 minutes without any participant stopping the session](virgid-mild-cybersickness-five-midwives-transient.md) — related

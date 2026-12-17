@@ -9,6 +9,7 @@ generated:
   at: 2026-10-29
 evidence_strength: weak
 newest_evidence: 2022
+source_checked: 2026-12-17
 sources:
   - id: cirkony-2022
     resource: "https://doi.org/10.1007/s11423-022-10094-z"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r3` · `q1`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` After a video-based scientific explanation, all three case-study students expressed spatial proximity and motion of particles across states through text and diagrams, shifting from viewing solids as stationary. [→ Cirkony 2022](#cirkony-2022)

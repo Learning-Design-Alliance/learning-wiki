@@ -55,3 +55,4 @@ Narrative comparison with surveys from the USA, Brazil, Malaysia, Israel, Kuwait
 - [Residents know avulsed-tooth storage media well but only 29.3% identify the correct 2-week splinting duration](tdi-knowledge-storage-media-strong-splinting-gap.md) — related
 - [Students who self-assessed their dental injury knowledge as adequate answered the contaminated-tooth question correctly at a significantly higher rate (p = 0.006)](perceived-knowledge-adequacy-contamination-accuracy.md) — related
 - [Italian dentists answered on average only 52.4% of avulsion-management questions correctly, indicating incomplete guideline knowledge](italian-dentists-avulsion-knowledge-mean-0-524.md) — related
+- [Conceptual dental-trauma items showed high accuracy while operative, action-based items showed markedly low accuracy](conceptual-versus-operative-knowledge-gap-dental-trauma.md) — related

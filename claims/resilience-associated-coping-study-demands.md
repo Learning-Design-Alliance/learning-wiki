@@ -50,3 +50,4 @@ Cross-sectional survey of 793 teacher-training students; whole-sample multiple r
 - [Resilience is significantly associated with social adaptation among pre-service teachers, explaining about 30% of variance, with Positive Acceptance of Change and Secure Relationships the strongest contributor](resilience-associated-social-adaptation.md) — related
 - [Resilience is positively related to non-performance components of academic achievement, but only for Czech students](resilience-positive-nonperformance-czech-only.md) — a narrower finding that bears on this claim
 - [Adolescents with hope for the future show higher caregiver-rated resilience after propensity-score matching](hope-for-future-higher-resilience.md) — related
+- [Resilience, emotional burnout, and atychiphobia jointly explain 26.1% of variance in clinical skill scores, with resilience showing the largest standardized association](regression-model-explains-26-percent-clinical-skill-variance.md) — related

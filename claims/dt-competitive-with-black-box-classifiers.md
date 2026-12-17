@@ -92,3 +92,4 @@ Comparison reported in the Results section across the same four-course module-le
 - [The random forest classifier exhibited poor performance for abstract classification (recall 0.60, precision 0.13, F score 0.21)](random-forest-poor-abstract-classification.md) — related
 - [The support vector machine classifier achieved the highest recall (84%) on the test set, improving on regularized logistic regression](svm-highest-recall-test-set.md) — related
 - [Logistic regression predicted a 77.78% chance that PRT participants would reach their best competition records, indicating a positive effect of PRT on sports performance](prt-positive-effect-sports-performance-logistic-regression.md) — related
+- [Machine learning classifier accuracy varied by task, with SVM (Linear) highest and LDA lowest on the clipping and grasping task](ml-algorithm-accuracy-varies-by-task.md) — related

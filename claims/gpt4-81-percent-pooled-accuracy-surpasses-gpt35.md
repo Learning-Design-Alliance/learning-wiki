@@ -68,3 +68,4 @@ Meta-analysis of 25 studies reporting GPT-3.5 accuracy and 29 reporting GPT-4 ac
 - [GPT-4o and GPT-4 significantly outperform the medical student average accuracy of 59.3% on the same question set](gpt-4o-and-gpt-4-outperform-medical-student-average.md) — a narrower finding that bears on this claim
 - [ChatGPT achieves an overall integrated accuracy of 56% in answering medical questions across 17 pooled studies](chatgpt-pooled-medical-accuracy-56-percent.md) — related
 - [Large language models achieve a pooled accuracy of 0.51 on United States Medical Licensing Examination questions](llm-usmle-pooled-accuracy-0-51.md) — related
+- [GPT-4 significantly outperformed GPT-3.5 and medical students on medical licensing exam questions](gpt-4-outperforms-gpt-3-5-licensing-exam.md) — possibly the same claim (merge candidate)

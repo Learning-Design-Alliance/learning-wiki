@@ -108,3 +108,5 @@ Students reflected on growing ability to cope, with one noting experience from t
 - [Initial stress about the electronic test dissipated over time, with some students finding the computer-lab environment reduced test anxiety](electronic-test-stress-dissipates.md) — related
 - [Self-reported simulation stress was lower on the second simulation day, suggesting desensitization with repeated exposure](stress-decreases-second-simulation.md) — related
 - [Training and mentoring were valued as continuous professional development that boosted educators’ confidence, despite initial fears that mentorship was supervisory](educator-mentoring-cpd-confidence-emonc.md) — related
+- [Literature identifies antecedents of delirium-care competence including foundational knowledge, clinical exposure, experiential learning and supportive environments](cdcc-antecedents-from-literature.md) — a broader claim this one bears on
+- [Literature suggests effective delirium-care competence contributes to earlier recognition, better preventive management and improved patient safety](cdcc-consequences-from-literature.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-17
 sources:
   - id: evans-kerry-2022
     resource: "https://doi.org/10.1186/s12909-022-03401-y"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Eighteen studies used ISS as an assessment method to identify medication errors, latent safety threats, guideline non-adherence and equipment issues, and authors reported positive benefits for detecting errors and informing improvement initiatives. [→ Evans Kerry 2022](#evans-kerry-2022)
@@ -55,3 +56,4 @@ Review category 1: eighteen studies (samples where reported ranging from 12 to 2
 - [The PDSA ramp simulations identified knowledge gaps, performance deficiencies, and latent safety threats that were addressed in real time and through later cycles.](pdsa-simulations-identified-gaps-and-lsts.md) — a narrower finding that bears on this claim
 - [Individual staff knowledge and skill gaps are the most common latent safety threat in operating theater simulations, reported in 82% of reports and 90% of sites](staff-knowledge-skills-most-common-lst.md) — a narrower finding that bears on this claim
 - [The review attributes to Adler the finding that simulation before a new hospital's opening identified approximately 641 unique latent safety issues](simulation-identifies-latent-safety-threats-641.md) — a narrower finding that bears on this claim
+- [In anaesthesia, translational simulation is used predominantly to identify latent safety threats, spanning environmental, equipment, protocol, and team-coordination hazards](ts-anaesthesia-lst-identification.md) — related

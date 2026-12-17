@@ -45,6 +45,7 @@ In the transformed course, TAs grade submitted notebook PDFs online, making "com
 
 - [Establish and use rubrics for lab notebooks, oral talks, written papers, and final projects](rubrics-for-lab-reports-talks-and-projects.md)
 - [Evaluate notebooks holistically on interpretability rather than format, using peer feedback, oral quizzes, or a reproduction practicum](authentic-notebook-evaluation-methods.md)
+- [Keep the grading rubric easy to use and maintain a reusable comment list because students make recurring errors](reusable-ebvm-rubric-comment-list.md)
 
 ## Examples
 -

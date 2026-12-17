@@ -78,3 +78,6 @@ Survey of 114 dietitians; Table 3 lists barriers including "Lack of knowledge/tr
 - [Most Canadian dietitians surveyed identified as non-users of the GI concept, citing complexity, lack of education resources, and not knowing how to use it](canadian-rds-gi-users-barriers-survey.md) — related
 - [Faculty most commonly cite time cost and the belief that students need content first as reasons for not teaching process skills](content-coverage-barrier-to-skills-teaching.md) — related
 - [Teacher training (85% relevance) and technology integration (80%) are the leading supports for IBL, while time constraints (75%) and limited resources (70%) are significant barriers](ibl-supporting-factors-barriers-relevance.md) — related
+- [Barriers to GbL integration are primarily institutional while enablers are primarily individual](institutional-barriers-individual-enablers-gbl.md) — related
+- [Organizational constraints (resource availability, workload, time) are key barriers to implementing NIV training programs](organizational-barriers-niv-training-implementation.md) — related
+- [Instructors most frequently request evidence of effectiveness and demonstration-based training to increase GbL adoption](instructors-request-evidence-and-demonstration-training.md) — related

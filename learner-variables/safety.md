@@ -13,7 +13,7 @@ generated:
 # Safety
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 194 claims (136 show a difference, 43 mixed, 15 no difference) · 117 studies (33 associational, 24 review, 22 qualitative, 16 causal, 9 quant-synthesis, 9 design, 4 theoretical), `q1`–`q4` · 12 of 117 report an effect size · 194 claims rest on one study
+> **Evidence** · 197 claims (138 show a difference, 44 mixed, 15 no difference) · 120 studies (33 associational, 25 review, 23 qualitative, 16 causal, 10 quant-synthesis, 9 design, 4 theoretical), `q1`–`q4` · 12 of 120 report an effect size · 197 claims rest on one study
 
 ## Description
 Safety here means both being and feeling physically and psychologically secure in the places a learner spends time: home, school or work, the neighbourhood and the wider community. It covers violence and crime, bullying and cyberbullying, and, from adolescence on, a learner's own risk-taking behaviour such as substance use. It matters for learning because a learner who feels safe can focus on the task, while one who feels unsafe tends to miss school and take part less in class, losing learning opportunities. For adults, the LVN adds that learners who had bad experiences of school need to feel safe enough to learn again. It is measured with self-report bullying and victimisation scales, neighbourhood questionnaires and screening tools for risky behaviour. It overlaps with [adverse experiences](adverse-experiences.md), since feeling unsafe can be traumatic, and with [belonging](belonging.md).
@@ -233,6 +233,9 @@ Safety here means both being and feeling physically and psychologically secure i
 - [Bullying victimization is associated with somatic symptoms, overweight and obesity, but these associations were significant for cross-sectional studies only](../claims/bullying-victimization-somatic-weight-cross-sectional-only.md) [~W] — learners who differ on it differ in outcomes
 - [Bullying victimization is associated with suicidal ideation, suicide attempts and non-suicidal self-injury, with dose-response for ideation](../claims/bullying-victimization-suicidality-nssi.md) [+M] — learners who differ on it differ in outcomes
 - [Bullying victimization shows probable causal association with tobacco and illicit drug use, but mixed evidence for alcohol use](../claims/bullying-victimization-substance-use-probable.md) [~W] — learners who differ on it differ in outcomes
+- [In limited-resource clinical settings, psychological safety in simulation functions as a necessary compensatory mechanism for hierarchies and risk that inhibit learner action](../claims/psychological-safety-compensatory-mechanism-simulation.md) [~M] — learners who differ on it differ in outcomes
+- [Students experience the AI-simulated patient as a psychologically safe environment that lets them practise challenging communication skills more freely than with real patients](../claims/ai-simulation-safe-practice-environment.md) [+M] — measured as an outcome of the instruction studied
+- [Feedback separated from ASSESSMENT, as in coaching clearly distinguished from evaluation, fosters psychological safety and openness about weaknesses](../claims/feedback-without-assessment-fosters-psychological-safety.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Electronic Bullying Questionnaire** (Kowalski & Limber, 2007): self-report of how often a person has been cyberbullied or has cyberbullied others.

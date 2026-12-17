@@ -57,6 +57,7 @@ The experimental group received an integrated CBL-MDT intervention structured as
 - [Implement CBL successfully by ensuring pre-class preparation, authentic progressive cases, dual-competence facilitators, adequate time, and process-plus-outcome assessment](cbl-implementation-success-conditions.md)
 - [Structure MDT-CBL as three modules: preparatory self-study, traditional CBL application, and consolidation by a specialist team](three-module-mdt-cbl-structure.md)
 - [Before/during/after CBL session recipe: pre-class case distribution and student-led preparation, student-facilitated in-class discussion, and post-class self-assessment and homework](three-phase-student-led-cbl-session-strategy.md)
+- [Use an AI-generated Group Clinical Deficiency Report to drive deficiency-focused MDT discussions](ai-deficiency-report-driven-mdt-strategy.md)
 
 ## Examples
 -

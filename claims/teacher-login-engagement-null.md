@@ -53,3 +53,4 @@ Preregistered secondary-outcome analysis rerunning the three primary weighted OL
 - [Students' engagement in the MindTap learning platform increased significantly across logins, time spent, and engagement score after the persuasive intervention was introduced.](mindtap-engagement-increased-during-intervention.md) — related
 - [A flipped-classroom email program achieved high patient engagement, with 77.1% of emails opened and education material accessed 4.6 times on average](flipped-classroom-patient-education-high-engagement.md) — related
 - [The null nudge effect held under a best-case attrition scenario and a conditional logistic regression specification](text-nudge-null-robust-attrition-logit-checks.md) — related
+- [Personalised nudge emails after missed tutorials produced a large and significant attendance increase, per the quasi-natural experiment the article cites](nudge-emails-increase-attendance.md) — related

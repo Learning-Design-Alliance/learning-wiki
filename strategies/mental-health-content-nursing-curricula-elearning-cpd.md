@@ -48,6 +48,7 @@ Based on the study results, the authors recommend that mental health content and
 - [Integrate validated virtual simulation scenarios into nursing curricula and continuing education for Standard Precautions training](integrate-validated-virtual-scenarios-nursing-curricula-strategy.md)
 - [Implement comprehensive nutrition education from the undergraduate level, coupled with continuing professional development and interprofessional collaboration](undergraduate-nutrition-education-oncology-nurses.md)
 - [Include core diabetes competencies in nursing curricula and expand continuing professional development across SSA](core-diabetes-competencies-nursing-curricula-ssa.md)
+- [Integrate standardized non-nutritive sucking content into undergraduate nursing curricula, continuing professional development, and standardized clinical guidelines](integrate-nns-content-nursing-education-strategy.md)
 
 ## Examples
 -

@@ -56,6 +56,8 @@ The article recommends that universities support medical students during high-st
 - [Universities should implement goal-oriented programs promoting the six dimensions of healthy lifestyle behavior](goal-oriented-programs-promote-healthy-lifestyle-dimensions.md)
 - [Develop preventive and educational initiatives aimed at optimizing university students' sleep habits, including sleep-hygiene education sessions](sleep-hygiene-education-initiatives-university-students.md)
 - [Universities can encourage student physical activity through awareness campaigns, sports facilities, and PA offerings during examination periods](strategy-campus-pa-promotion-exam-periods.md)
+- [Advise university students to avoid caffeine close to bedtime and adopt regular sleep and study routines](sleep-hygiene-education-recommendations.md)
+- [Universities should run sleep-awareness campaigns, stress-management programs, and workload-reduction measures to support student sleep and academic performance](university-sleep-awareness-stress-management-strategy.md)
 
 ## Examples
 -

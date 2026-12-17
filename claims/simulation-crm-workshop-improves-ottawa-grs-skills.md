@@ -57,3 +57,4 @@ Evaluator ratings on the seven-point Ottawa GRS (1 = novice, 7 = clearly excel) 
 - [Observational learning during simulation scenarios was associated with gradual improvement in CRM skills across successive teams in the course](observational-learning-crm-gradual-improvement.md) — related
 - [Ottawa GRS component skills improve differentially over the internship year, with no significant trend in situational awareness](grs-component-skills-improve-situational-awareness-does-not.md) — related
 - [Teams self-rate their collaboration quality highly (8.6 ± 0.9 on a 10-point scale) after simulated laparoscopic tasks](post-test-self-rated-team-collaboration-quality.md) — related
+- [High-fidelity simulation improves team collaboration, communication and leadership in pediatric emergency scenarios](hfs-teamwork-communication-narrative-synthesis.md) — a broader claim this one bears on

@@ -53,3 +53,4 @@ Exploratory SUS measure in the quantitative study; the "control group having a h
 - [VR learning produced higher hedonic-quality and overall user-experience ratings than slideshow learning](vr-higher-hedonic-user-experience.md) — related
 - [Informal programming learners rated the storytelling-centric system's overall user experience slightly positively on the UEQ-S](storytelling-system-ueq-s-slightly-positive.md) — related
 - [System Usability Scale scores were similar for group practice in VR and with physical equipment](sus-similar-vr-tp-group-practice.md) — related
+- [Senior midwives rated the ViRGiD VR delivery-training system favourably usable, with a PSSUQ overall mean of 2.08 below the published benchmark of 2.82](virgid-favorable-pssuq-usability-senior-midwives.md) — related

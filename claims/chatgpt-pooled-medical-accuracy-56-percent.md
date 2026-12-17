@@ -56,3 +56,4 @@ Meta-analysis of 17 studies (of 60 reviewed) that reported both total questions 
 - [GPT-4 significantly outperforms ChatGPT-3.5 in accuracy on national health licensing examinations](gpt4-outperforms-chatgpt35-licensing-exams.md) — related
 - [GPT-4o and GPT-4 significantly outperform GPT-3.5 and Google Bard on overall accuracy across four medical licensing examinations](gpt4o-gpt4-outperform-gpt35-bard-medical-licensing-exams.md) — related
 - [ChatGPT-4.0 answers orthopedics-related MCQs with 70.60% accuracy across 1051 questions](chatgpt-4-orthopedics-mcq-70-6-percent-accuracy.md) — a narrower finding that bears on this claim
+- [GPT-4 significantly outperformed GPT-3.5 and medical students on medical licensing exam questions](gpt-4-outperforms-gpt-3-5-licensing-exam.md) — a narrower finding that bears on this claim

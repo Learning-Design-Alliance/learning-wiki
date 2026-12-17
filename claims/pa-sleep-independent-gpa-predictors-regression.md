@@ -84,3 +84,4 @@ Multiple linear regression with GPA as dependent variable and IPAQ ordinal score
 - [Academic performance was insignificantly correlated with physical activity pattern (r = 0.010, p = 0.876) in this sample.](physical-activity-correlation-gpa-insignificant.md) — reports the opposite
 - [Physical activity and sitting time show no significant association with GPA among university students](physical-activity-sitting-time-no-gpa-association.md) — reports the opposite
 - [Meeting sleep guidelines is positively associated, and higher BMI negatively associated, with better academic performance in adolescents](sleep-guidelines-positive-bmi-negative-grades.md) — reports the opposite
+- [Composite Sleep Hygiene Index score showed no statistically significant association with GPA](shi-gpa-null-association.md) — related

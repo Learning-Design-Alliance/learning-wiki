@@ -49,7 +49,8 @@ The study used two scripted emergency scenarios on a high-fidelity computer-base
 4. **Time-capped close** (conclude): no wiki element named. Finish the case at the fixed thirty-minute mark regardless of clinical management.
 
 ## Related Designs
-- 
+
+- [Standardized acute myocardial infarction scenario script with practical-assessment rubric (File S1)](ami-scenario-script-rubric-file-s1.md)
 
 ## Examples
 -

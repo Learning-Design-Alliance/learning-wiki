@@ -50,3 +50,4 @@ Posttest correlation analysis of CCT and CTDS total scores in the quasi-experime
 ## Related Claims
 - [No significant overall difference in critical and creative thinking skills between the Jigsaw and Group Investigation methods](no-cct-difference-jigsaw-group-investigation.md) — related
 - [Cooperative learning via Jigsaw and Group Investigation raised critical and creative thinking skills more than lecture in Portuguese undergraduates](cooperative-methods-raise-cct-skills-over-lecture.md) — related
+- [Within-group correlations between critical-thinking disposition and emergency competence total scores were weak and non-significant in both groups](ctd-emergency-competence-weak-total-correlations.md) — related

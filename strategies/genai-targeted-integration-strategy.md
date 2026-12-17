@@ -48,6 +48,7 @@ Based on its findings, the study proposes that Gen-AI "should be systematically 
 
 - [Introduce prompt-engineering training before students use Gen AI for structured self-study techniques](prompt-engineering-training-before-gen-ai-self-study.md)
 - [Use simulation-based learning with scaffolding to train intervention reasoning skills](simulation-scaffolding-intervention-reasoning-training.md)
+- [Mandate a critical proofreading phase and targeted verification training when juniors use AI advice](critical-proofreading-phase-ai-consultation.md)
 
 ## Examples
 -

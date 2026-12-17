@@ -80,3 +80,4 @@ Trim-and-fill analysis for theoretical scores (with 5 virtual studies added). Th
 - [IWCL+CBL students score higher on practical subject examinations but not on the theoretical examination](iwcl-cbl-higher-practical-subject-scores.md) — related
 - [Sensitivity analyses suggest limited impact of short-term non-adherence: high-adherence students scored 84.4 versus 81.6 for low-adherence students, who comprised 5.6% of the experimental group](ai-kg-adherence-sensitivity-analysis.md) — related
 - [Across 82 studies and 201 outcomes, meta-analytic findings favor problem-based learning with a small pooled effect (d = 0.13)](pbl-meta-analysis-small-positive-effect-82-studies.md) — related
+- [Combined CBL interventions yield larger effects than standalone CBL on theoretical knowledge (SMD 1.29 vs 0.44)](combined-cbl-larger-effect-than-standalone.md) — related

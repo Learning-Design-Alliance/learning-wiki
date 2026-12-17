@@ -68,3 +68,4 @@ Multivariate linear regression in the 90-student study, controlling for gender, 
 - [Before the internship, the experiment and control groups did not differ significantly on SRSSDL self-directed learning dimensions or in gender and educational background composition](srsdl-baseline-equivalence-ed-intern-groups.md) — related
 - [CTDI-CV total score was significantly positively correlated with term final grade (r = 0.261)](ctdi-cv-total-score-correlates-final-grade.md) — related
 - [No significant univariate relationship existed between nurses' demographic characteristics and total QR-code acceptance score](no-univariate-demographic-acceptance-relationship.md) — related
+- [Final-tertile mean score and practice frequency independently predict exam score after adjusting for demographics](regression-tertile3-frequency-predict-exam.md) — related

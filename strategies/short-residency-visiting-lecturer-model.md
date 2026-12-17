@@ -48,6 +48,7 @@ The strategy recruits Croatian astronomers working abroad and foreign scientists
 - Block Structured Visiting Lecturer Courses
 - Gpas Msc Astrophysics Split
 - [Scientists should get involved in school visits through astronomy-based programs](scientists-join-astronomy-school-visit-programs.md)
+- [Transition regional simulation programmes from episodic visiting-faculty courses to low-dose, high-frequency, locally led training](low-dose-high-frequency-locally-led-simulation.md)
 
 ## Examples
 -

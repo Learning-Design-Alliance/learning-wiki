@@ -50,3 +50,4 @@ The review reports a study of the Fundamental Surgery haptic device in which "46
 - [Haptic VR training produces no significant difference in implant depth error compared to traditional mentor teaching in novice medical students](haptic-vr-hip-arthroplasty-iderror-null.md) — related
 - [Trainees' performance plateaus by the fifth training attempt on the dVSS simulator](dvss-learning-curve-plateau-fifth-attempt.md) — related
 - [VR-based surgical simulation addresses the non-reusable and expensive nature of physical oral implant training materials](vr-simulation-avoids-physical-material-waste.md) — related
+- [Technical skills showed a slight, non-significant decline at 12 months, tracing a classic learning curve](cl-slight-nonsignificant-skill-decline-12-months.md) — related

@@ -51,3 +51,4 @@ Paired before-after comparison within the TBL arm of the randomized controlled t
 - [Students' IRAT scores were consistently poorer than their TRAT scores, suggesting team collaboration benefits team test performance](trat-scores-exceed-irat-scores.md) — related
 - [Students perform significantly higher on the team portion of the Readiness Assessment Test than on the individual portion in a TBL laboratory module](team-rat-scores-higher-than-individual-rat.md) — related
 - [Team-based readiness assurance test scores significantly exceeded individual readiness assurance test scores in an interdisciplinary TBL session](t-rat-exceeds-i-rat-interdisciplinary-tbl.md) — related
+- [Team readiness assurance test scores significantly exceed individual readiness assurance test scores within TBL sessions](trat-significantly-higher-than-irat.md) — related

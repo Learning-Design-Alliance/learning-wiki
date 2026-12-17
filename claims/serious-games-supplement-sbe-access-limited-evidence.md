@@ -68,3 +68,4 @@ The review states regarding the Compromised Neonate Program that no study has ex
 - [Simulation games are effective as a supplement to other instruction but not as standalone instruction, where comparison groups learned slightly more (a difference not statistically significant)](simulation-games-as-supplement-not-standalone.md) — related
 - [Trainees learn more from simulation games when they have unlimited access to the game](unlimited-access-enhances-simulation-game-learning.md) — related
 - [A serious game simulation complementing CPR instruction improved theoretical knowledge but not CPR skills](serious-game-improves-cpr-knowledge-not-skills.md) — related
+- [Students trained through high-fidelity simulation show improved prioritization, algorithm adherence and emergency decision-making compared with traditional teaching](hfs-clinical-decision-making-narrative-synthesis.md) — related

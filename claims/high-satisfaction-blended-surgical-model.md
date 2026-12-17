@@ -57,3 +57,4 @@ Post-course Likert questionnaire of the 60 experimental-group students only (Cro
 - [Closed-ended student ratings of the course and of the instructor did not differ between the traditional and blended semesters](no-rating-difference-course-instructor.md) — related
 - [Instructors reported significantly higher satisfaction teaching the blended approach than the traditional 4-step approach](blended-approach-higher-instructor-satisfaction.md) — related
 - [Students and instructors in the experimental groups reported higher satisfaction with the digital learning environment across all four subscales than control-group participants](experimental-hybrid-group-higher-digital-environment-satisfaction.md) — related
+- [Learner satisfaction was uniformly high across all IPO domains (item means 4.92–4.99 of 5.00), with phantom fidelity the only meaningfully lower endorsement](pharmacopuncture-osce-satisfaction-ceiling.md) — related

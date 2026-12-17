@@ -48,3 +48,4 @@ Repeated-measures ANOVA on 45 nursing students in the same quasi-experiment. Exp
 - [PjBL video-clip production did not change self-leadership differently from individual reflection tasks](pjbl-no-self-leadership-difference.md) — related
 - [PjBL video-clip production increased nursing competency for high-risk newborns more than individual reflection tasks in a NICU practicum](pjbl-video-clip-increases-nursing-competency-high-risk-newborns.md) — related
 - [Among trauma-exposed participants, DWRT produces significant condition-by-time interactions for stress management, spiritual growth, and interpersonal relations relative to waitlist](dwrt-trauma-exposed-lifestyle-subscales.md) — related
+- [No statistically significant difference in overall perceived stress between conventional and blended nursing practicum groups](blended-practicum-no-overall-stress-difference.md) — related

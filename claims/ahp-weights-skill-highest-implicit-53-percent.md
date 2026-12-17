@@ -9,6 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: yu-caixia-2026
     resource: "https://doi.org/10.1186/s12909-026-09876-3"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Skill had the highest first-level weight (0.405), followed by trait (0.268), self-concept (0.163), motivation (0.100), and knowledge (0.065); implicit dimensions accounted for 53% of total weight versus 47% for explicit ones. [→ Yu Caixia 2026](#yu-caixia-2026)
@@ -55,3 +56,5 @@ Analytic hierarchy process weighting of first-level indicators from the second D
 - [The Delphi consensus process converged on a competency model of 8 primary indicators and 60 secondary indicators with assigned weights for each indicator.](cv-competency-model-8-primary-60-secondary-indicators.md) — related
 - [AHP weighting assigns the highest weight to professional theoretical knowledge (0.2168) and the lowest to professional development ability (0.1649), with consistency ratio 0.0013](ahp-weights-primary-indicators-clinical-nutritionists.md) — related
 - [An analytical hierarchy process combined trainee-perceived usefulness and clinical significance with equal 50% weighting to rank the 18 competency areas](ahp-equal-weighting-competency-ranking.md) — related
+- [AHP weighting ranked comprehensive abilities highest (0.387) among the four first-level competence dimensions](ahp-first-level-weights-maxillofacial-competence.md) — related
+- [Digital-intelligence competencies were integrated across all four dimensions, with digital-intelligence nursing technology weighted 0.200 within practical skills](digital-intelligence-competencies-across-dimensions.md) — related

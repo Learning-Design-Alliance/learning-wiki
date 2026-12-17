@@ -50,3 +50,4 @@ Study 1 exploratory moderation analyses on critical reading comprehension (N=119
 ## Related Claims
 - [No significant GenAI-literacy-by-agent-condition interaction emerged, so the formal models did not support different literacy slopes across designs](no-literacy-by-agent-interaction.md) — related
 - [The teacher–teacher format received a significantly lower overall evaluation than the teacher–student format despite raising motivation, with no significant learner-characteristic interactions](tt-lower-overall-evaluation-divergence.md) — related
+- [Self-directed learning and critical thinking disposition show no independent association with comprehensive end-of-rotation instructor evaluations](sdl-ct-not-associated-instructor-evaluation.md) — related

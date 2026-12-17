@@ -14,6 +14,10 @@ default is to include, and split votes run last). Both excluding should already 
 as rejected; any that is not is counted and left for screen_sources.py --record. A member with no
 decision, or a missing vote, is counted and left out.
 
+A dated addition to a universe (screen_sources.py --refresh, eval/screening/<universe>--<date>.ndjson)
+is read the same way, but its passes go to sweep-refresh.ndjson and its split votes to
+sweep-refresh-split.ndjson, so a monthly refresh runs as its own batches with its own labels.
+
     python3 scripts/sweep/rebuild_queues.py           # write the queues and print the counts
     python3 scripts/sweep/rebuild_queues.py --check   # print the counts only
 """
@@ -74,9 +78,12 @@ def main():
             d = json.loads(line)
             decisions[(d["universe"], d["id"])] = d
 
-    split = []
-    for universe in UNIVERSES:
-        lines = (SCREEN_DIR / f"{universe}.ndjson").read_text(encoding="utf-8").splitlines()[1:]
+    split, refresh, refresh_split = [], [], []
+    files = [(u, SCREEN_DIR / f"{u}.ndjson") for u in UNIVERSES]
+    files += [(p.stem, p) for u in UNIVERSES for p in sorted(SCREEN_DIR.glob(f"{u}--*.ndjson"))]
+    for universe, path in files:
+        added = "--" in universe
+        lines = path.read_text(encoding="utf-8").splitlines()[1:]
         queue, counts = [], collections.Counter()
         for line in lines:
             m = json.loads(line)
@@ -91,22 +98,23 @@ def main():
             if None in votes:
                 counts["missing vote"] += 1
             elif all(v == "include" for v in votes):
-                queue.append(entry(m, universe))
+                (refresh if added else queue).append(entry(m, universe))
                 counts["queued"] += 1
             elif all(v == "exclude" for v in votes):
                 counts["excluded, not in manifest"] += 1
             else:
-                split.append(entry(m, universe))
+                (refresh_split if added else split).append(entry(m, universe))
                 counts["split vote"] += 1
         print(f"{universe}: " + ", ".join(f"{k} {n}" for k, n in sorted(counts.items())))
-        if not args.check:
+        if not args.check and not added:
             QUEUE_DIR.mkdir(parents=True, exist_ok=True)
             (QUEUE_DIR / f"sweep-{universe}.ndjson").write_text(
                 "".join(json.dumps(q, ensure_ascii=False) + "\n" for q in queue), encoding="utf-8")
-    print(f"split votes: {len(split)}")
+    print(f"split votes: {len(split)}; refresh: {len(refresh)} queued, {len(refresh_split)} split votes")
     if not args.check:
-        (QUEUE_DIR / "sweep-split.ndjson").write_text(
-            "".join(json.dumps(q, ensure_ascii=False) + "\n" for q in split), encoding="utf-8")
+        for fname, rows in (("sweep-split", split), ("sweep-refresh", refresh), ("sweep-refresh-split", refresh_split)):
+            (QUEUE_DIR / f"{fname}.ndjson").write_text(
+                "".join(json.dumps(q, ensure_ascii=False) + "\n" for q in rows), encoding="utf-8")
 
 
 if __name__ == "__main__":

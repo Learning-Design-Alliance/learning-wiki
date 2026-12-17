@@ -47,3 +47,4 @@ Simulation (N = 500) of a DAG with arrows from treatments back to confounders, c
 ## Related Claims
 - [Stabilized IPTW achieved covariate balance on all variables, outperforming unstabilized IPTW, and was used for effect estimation](siptw-superior-balance-for-time-varying-treatment.md) — related
 - [The Rothstein falsification test can reject value-added models even when estimated teacher effects are unbiased](rothstein-test-rejects-vams-without-bias.md) — related
+- [Sensitivity analyses were consistent for clinical skills and critical-thinking disposition total score but not fully consistent for clinical theory or emergency competence total score](cbl-ss-sensitivity-analyses-mixed.md) — related

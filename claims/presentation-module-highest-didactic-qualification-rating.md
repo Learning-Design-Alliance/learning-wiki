@@ -47,3 +47,4 @@ Retrospective online survey of 23 experienced student tutors (11 females, 12 mal
 ## Related Claims
 - [Nearly half of surveyed tutors (9 of 20) name the presentation module as the single module that most improved their didactic qualification](global-rating-presentation-module-nine-of-twenty.md) — related
 - [The presentation module is rated the most easily transferable into the skills lab environment (1.68±0.75)](presentation-module-most-transferable.md) — related
+- [Most student ultrasound tutors report pre-teaching training that was provided predominantly by experienced student tutors](ultrasound-tutor-training-mainly-by-peers.md) — related

@@ -53,3 +53,4 @@ Reliability analysis of the ECAQ in the main sample of 1088 children, plus a tes
 - [The Salus-Ed questionnaire demonstrates excellent overall internal consistency (α = 0.95)](salus-ed-internal-consistency.md) — related
 - [The BBKS and its three subscales show satisfactory internal consistency and two-week test-retest stability](bbks-reliability-alpha-icc.md) — related
 - [The C-Scale-I shows acceptable internal consistency (α = 0.92, ω = 0.92) and two-week test-retest reliability (ICC = 0.74)](c-scale-i-reliability-icc-alpha.md) — related
+- [The COA-CBIC demonstrated internal consistency (α = 0.852) and test–retest reliability (r = 0.814)](coa-cbic-reliability-alpha-and-retest.md) — related

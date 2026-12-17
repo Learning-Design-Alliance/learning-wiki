@@ -25,7 +25,8 @@ An openly released spreadsheet dataset containing evaluator ratings, consensus f
 - [Half of MCQs sampled from 18 MOOCs contain at least one item-writing flaw](../claims/half-mooc-mcqs-have-item-writing-flaws.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [Medical Item-Writing Flaws benchmark](medical-item-writing-flaws-benchmark.md)
 
 ## Key Sources
 - Costello E, Holland JC, Kirwan C. (2018). Evaluation of MCQs from MOOCs for common item writing flaws. BMC Research Notes. https://doi.org/10.1186/s13104-018-3959-4

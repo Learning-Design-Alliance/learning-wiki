@@ -69,3 +69,4 @@ Authors' summary in the Discussion that "students in experimental group 2 were m
 - [Experimental-group residents report significantly higher satisfaction than control-group residents across the seven measured teaching dimensions](boppps-flipped-higher-teaching-satisfaction.md) — related
 - [Residents in the combined Mini-CEX, CBL and mind-mapping group reported higher satisfaction with teaching than traditionally trained residents across all seven questionnaire items](higher-teaching-satisfaction-cbl-mindmap-minicex-group.md) — related
 - [Students in the BOPPPS-simulation group reported higher teaching satisfaction across all five surveyed domains](boppps-simulation-higher-teaching-satisfaction.md) — related
+- [Integrated-arm residents report the highest satisfaction on all five items, with a consistent Exp.2 > Exp.1 > control ranking](satisfaction-ranking-integrated-arm-highest.md) — possibly the same claim (merge candidate)

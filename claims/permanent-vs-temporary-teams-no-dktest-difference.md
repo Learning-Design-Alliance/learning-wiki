@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-17
 sources:
   - id: heber-stefan-2024
     resource: "https://doi.org/10.1080/10872981.2024.2397864"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r3` · `q3`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In the randomized controlled trial, students working in permanent teams had nearly identical domain knowledge test scores to students working in temporary teams reassigned for every problem. [→ Heber Stefan 2024](#heber-stefan-2024)

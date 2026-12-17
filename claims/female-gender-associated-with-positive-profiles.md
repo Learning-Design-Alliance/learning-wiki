@@ -57,3 +57,4 @@ Multinomial logistic regression results for background variables; sex was signif
 - [Male gender and older age predict greater odds of membership in the minimal motivation and metacognitive self-regulation profile](gender-age-predict-minimal-mmsr-membership.md) — related
 - [Gender and age group negatively predict academic achievement, with females and older adolescents at disadvantage in this sample](gender-age-negatively-predict-adolescent-achievement.md) — related
 - [Male students reported lower engagement at the first wave, with no other gender differences](gender-difference-early-engagement-mathematics.md) — related
+- [Years of digital tool use is associated with perceived environmental support profile membership; gender, age, and educational level are not](digital-tool-use-years-associated-support-profile-membership.md) — related

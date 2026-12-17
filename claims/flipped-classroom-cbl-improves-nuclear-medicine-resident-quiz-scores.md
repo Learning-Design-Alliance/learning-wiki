@@ -66,3 +66,4 @@ Retrospective single-group pre/post analysis of 40 nuclear medicine residents us
 - [A 100-minute mobile e-learning course produces significant gains in knowledge (median 50%) and competence (median 13%) in novice undergraduate medical students](mtel-knowledge-competence-gains-orl.md) — related
 - [Residents taught with a SPOC + flipped classroom model scored significantly higher than lecture-based learning controls on pre-class, after-class, and final exams](spoc-flipped-higher-exam-scores-nuclear-medicine-residents.md) — related
 - [Findings on team-based learning versus alternatives are mixed in a minority of studies: no score difference for flipped modules in emergency medicine residents and better individual than group quiz performance](tbl-mixed-contradictory-findings.md) — related
+- [Within the OFC+CBL group, knowledge scores increased significantly from pre-test to post-test](ofc-cbl-within-group-knowledge-gain.md) — related

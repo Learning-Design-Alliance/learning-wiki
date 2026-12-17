@@ -67,3 +67,4 @@ Passage-level comparison from lecture 9 (Table IV): Kaltura produced semanticall
 ## Related Claims
 - [Domain vocabulary prompting substantially improved recognition of specialized thermodynamics terms in lecture transcription](domain-vocabulary-prompting-whisper-technical-terms.md) — related
 - [A three-layer mitigation strategy reduced Whisper hallucination loops from 6.4% of segments to 0.02% across a lecture corpus](whisper-hallucination-loop-mitigation-transcripts.md) — related
+- [Processing speed and the processing efficiency index increased with transcript segment length across the three largest word-count categories](pei-increases-with-segment-length.md) — related

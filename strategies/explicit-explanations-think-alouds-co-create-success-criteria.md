@@ -47,6 +47,7 @@ To communicate learning expectations, the brief recommends that "Teachers can pr
 - [Make disciplinary norms of thinking explicit for effective reflection](make-disciplinary-norms-of-thinking-explicit.md)
 - [Make expectations regarding text length explicit in classroom writing assessment](make-text-length-expectations-explicit.md)
 - [Co-construct clear quality criteria with students via brainstorming and have them select goals from a goal-setting chart](co-construct-quality-criteria-brainstorming-goal-chart.md)
+- [Design camera-on teaching assessments intentionally with clear criteria, anchor examples, and staged rehearsal](intentional-camera-on-assessment-design.md)
 
 ## Examples
 -

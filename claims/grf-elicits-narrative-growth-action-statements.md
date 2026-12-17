@@ -40,7 +40,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · design `r3` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` 94% of the 97 weekly reflections contained at least one narrative, growth, or action statement. [→ Dimitri R. Dounas-Frazer and Daniel L. Reinholz 2015](#dimitri-r-dounas-frazer-and-daniel-l-reinholz-2015)

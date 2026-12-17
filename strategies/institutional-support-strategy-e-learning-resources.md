@@ -44,7 +44,9 @@ The article recommends multi-level institutional action to remove barriers to fa
 - [Faculty reluctance to share e-learning resources stems mainly from lack of institutional support and concerns about ownership and intellectual property](../claims/faculty-sharing-barriers-support-ownership-ip.md) [+W]
 
 ## Related Strategies
+
 - E Mededu Portal
+- [Grow neurocritical care SBME through multicenter collaboration, shared case repositories, and expansion into assessment and quality improvement](multicenter-sbme-collaboration-strategy.md)
 
 ## Examples
 -

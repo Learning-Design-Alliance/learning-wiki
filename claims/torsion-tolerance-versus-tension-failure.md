@@ -47,3 +47,4 @@ The review's narrative synthesis of experimental animal-model studies (citing re
 
 ## Related Claims
 - [Back-wall stitches, uneven lumens, and excessive suture tension are consistently associated with reduced anastomotic patency](backwall-uneven-lumens-tension-reduce-patency.md) — related
+- [Traditional retention endpoints such as time to completion and patency may be insensitive to early decay; error-based, motion, and force metrics may detect subtle deterioration earlier](sensitive-metrics-early-skill-decay-detection.md) — related

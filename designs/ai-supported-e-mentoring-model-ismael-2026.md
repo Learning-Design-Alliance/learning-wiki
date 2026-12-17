@@ -55,6 +55,7 @@ The article proposes a dynamic, iterative e-mentoring system in which pre-servic
 
 - [Three-phase practicum e-mentoring cycle: pre-practicum preparation, during-practicum supported practice, post-practicum reflection](three-phase-practicum-e-mentoring-cycle.md)
 - [Teacher-mentor-AI collaboration as a distributed expertise system in AI technology creation](distributed-expertise-teacher-mentor-ai-collaboration.md)
+- [AI-human collaborative closed-loop teaching model combining virtual-case practice, formative feedback, process data and mentor debriefing](ai-human-collaborative-closed-loop-teaching-model.md)
 
 ## Examples
 -

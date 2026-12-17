@@ -53,3 +53,4 @@ Descriptive analysis of an 11-item 4-point Likert learning experience survey (Cr
 - [Professors rated the flipped clinical reasoning course positively, with a mean of 3.43 out of 4](professors-positive-response-flipped-clinical-reasoning.md) — related
 - [Students rated the flipped classroom positively, emphasizing clinical-case activities and teacher involvement, with video-viewing time the main weakness](fc-neurosurgery-student-satisfaction.md) — related
 - [Students rated team dynamics as the strongest and worksheets as the weakest perceived influence on their PBL learning](team-dynamics-highest-worksheet-lowest-learning-impact.md) — related
+- [A 12-week structured illness script-based program was associated with higher adjusted post-intervention DTI total scores than lecture-based teaching among medical clerks and interns](illness-script-program-higher-dti-total.md) — related

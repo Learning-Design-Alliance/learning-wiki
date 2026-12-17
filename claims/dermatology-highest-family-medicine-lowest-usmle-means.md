@@ -51,3 +51,4 @@ Descriptive comparison of specialty means shown in Figures 1 and 2 from the retr
 - [Non-USIMGs had higher Step 2 CK scores and slightly higher patient volume than USIMGs](non-usimgs-higher-step2-scores.md) — related
 - [Predictive value of Step 1 and Step 2 CK is mixed and depends on the outcome measure](step-score-predictive-value-depends-on-outcome-measure.md) — related
 - [Neither Step 1 nor Step 2 CK correlates with ACGME competency-domain resident assessments](step-scores-no-association-acgme-competency-domains.md) — related
+- [ACC-MD graduates had a lower mean USMLE Step 2 CK score than TRAD-MD graduates (2 points)](acc-md-lower-mean-step2-ck-score.md) — related

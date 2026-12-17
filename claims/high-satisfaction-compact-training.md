@@ -54,3 +54,5 @@ Supplementary post-training satisfaction questions completed by the 32 attending
 - [Most simulator-access students reported the program improved their code management ability and said they would use it again](simulator-users-positive-subjective-satisfaction.md) — related
 - [Parents in both groups found the intervention acceptable, valuing the activity booklets, QR-code videos, adapted equipment, and text messages](fit-families-parent-acceptability-qualitative.md) — related
 - [Physicians reported satisfaction and self-anticipated practice change after the gamified case series](physicians-self-report-practice-change-and-satisfaction.md) — related
+- [Faculty rated the CCD format highly, with all faculty willing to participate again and most reporting knowledge gains above expectations](ccd-oncology-faculty-evaluation-positive.md) — related
+- [Participants rate the AR childbirth simulator favorably on usability and educational value](positive-perception-ar-birth-simulator.md) — a narrower finding that bears on this claim

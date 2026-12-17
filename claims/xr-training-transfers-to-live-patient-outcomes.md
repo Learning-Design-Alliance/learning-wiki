@@ -53,3 +53,4 @@ The review reports that only three of the included studies projected XR training
 - [Simulation-based training contributes to patient safety in laparoscopic surgery](simulation-training-contributes-to-patient-safety.md) — related
 - [Novice residents show marked OSATS performance improvement across consecutive SIMULATE curriculum scenarios with transfer to the operating room for both semi-rigid and flexible URS](simulate-curriculum-osats-improvement-or-transfer.md) — a narrower finding that bears on this claim
 - [The review reports domain-specific benefits of VR over traditional teaching approaches in road safety, basketball, Hajj training and abstract subjects](vr-domain-specific-benefits-over-traditional-teaching.md) — related
+- [No included neurosurgical study directly tested whether individual simulator scores predict subsequent independently assessed operative performance](no-direct-simulator-score-predictive-evidence.md) — related

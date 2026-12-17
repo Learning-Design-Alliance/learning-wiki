@@ -47,6 +47,7 @@ The authors recommend that "pre-recording video lesson should be limited as shor
 - [Divide pre-recorded lecture videos into concise recordings of at most 15 minutes to increase viewing and retention](short-pre-recorded-lecture-videos-max-15-min.md)
 - [Use short (5 to 10 minute) educational videos with conversational narration and visual demonstrations to support learning](short-educational-videos-ipls.md)
 - [Future flipped-classroom research should address pre-class workload, video style, and longitudinal effects](fc-future-research-workload-video-style-longitudinal.md)
+- [Incorporate flipped classroom pedagogy into clinical skills teaching for medical students using short interactive instructional videos](flipped-classroom-clinical-skills-teaching-strategy.md)
 
 ## Examples
 -

@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 126 claims (95 for, 26 mixed, 5 against) · 81 studies (56 causal, 8 quant-synthesis, 8 review, 6 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 23 of 81 report an effect size · 125 claims rest on one study
+> **Evidence** · 129 claims (97 for, 26 mixed, 6 against) · 82 studies (57 causal, 8 quant-synthesis, 8 review, 6 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 24 of 82 report an effect size · 128 claims rest on one study
 
 ## Description
 Gamification is the element in which points, progress indicators, challenges, or other game-like structures are used to shape participation and persistence.
@@ -155,6 +155,9 @@ Gamification is the element in which points, progress indicators, challenges, or
 - [Points, competition, leaderboards/rankings and badges are the most commonly used game elements in educational gamified learning strategies](../claims/gamification-most-used-elements-points-competition-leaderboards-badges.md) [+W] — attached 2026-12-13 from Ratinho et al. (2023), which proposed "Gamified learning platforms and applications used in educational settings (Kahoot!, Gradecraft, EchoLu, Codeacademy)".
 - [Gamified flipped classroom significantly improved nursing students' fundamental skills knowledge across all timepoints](../claims/gamified-fc-improves-skills-knowledge.md) [+M] — attached 2026-12-13 from Elzeky MEH et al. (2022), which proposed "Gamified Moodle environment with tiered quizzes, badges, leaderboards, ranks, levels and points for flipped nursing laboratory courses".
 - [Gamified flipped classroom produced significantly higher post-test learning motivation than conventional flipped classroom in nursing students](../claims/gamified-fc-higher-motivation-nursing.md) [+M] — attached 2026-12-13 from Elzeky MEH et al. (2022), which proposed "Gamified Moodle environment with tiered quizzes, badges, leaderboards, ranks, levels and points for flipped nursing laboratory courses"; tests this page's relationship.
+- [Gamified mobile-based learning improves puzzle-based integrative diagnostic reasoning scores compared with routine internship training](../claims/gamified-mobile-learning-puzzle-based-integrative-reasoning-gain.md) [+M] — attached 2026-12-17 from Sadeh Maryam (2026), which proposed "Gamified mobile-based microbiology learning application with simulated specimen-processing workflows".
+- [Gamified mobile-based learning raises learning satisfaction among medical laboratory students compared with routine internship training](../claims/gamified-mobile-learning-higher-satisfaction-medical-laboratory-students.md) [+W] — attached 2026-12-17 from Sadeh Maryam (2026), which proposed "Gamified mobile-based microbiology learning application with simulated specimen-processing workflows".
+- [No between-group benefit of gamified mobile-based learning on key-feature examination performance](../claims/gamified-mobile-learning-no-key-feature-examination-benefit.md) [-W] — attached 2026-12-17 from Sadeh Maryam (2026), which proposed "Gamified mobile-based microbiology learning application with simulated specimen-processing workflows".
 
 ## Examples
 

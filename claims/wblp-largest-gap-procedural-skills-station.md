@@ -63,3 +63,4 @@ Subgroup analysis of OSCE stations in the retrospective cohort: the test group s
 - [Verbal performance high scores relate to better results on both history and physical examination OSCE stations](verbal-performance-better-history-and-examination-stations.md) — related
 - [A second-year doctor-patient communication course is associated with significant self-assessed learning gains on all seven key learning objectives, largest for history taking (mean difference +1.7 'to know how', +1.8 'to show how')](communication-course-self-assessed-gains-all-objectives.md) — related
 - [Flipped classroom students scored higher than traditional classroom students on average OSCE puncture skill scores](fc-group-higher-average-puncture-osce-score.md) — related
+- [Five-Step Model instruction is associated with higher OSCE clinical competency across all three stations (Hedges' g = 0.75–1.46)](five-step-model-higher-osce-clinical-competency.md) — related

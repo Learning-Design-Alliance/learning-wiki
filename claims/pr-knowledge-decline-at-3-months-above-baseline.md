@@ -99,3 +99,6 @@ Of 17 completers, 13 (76%) completed the 3-month follow-up. Wilcoxon signed-rank
 - [The lecture-only control group's cognitive achievement declined significantly one month after online lecturing ended](control-group-lecture-only-decline-one-month.md) — a narrower finding that bears on this claim
 - [Gains were maintained at the three-week follow-up, with the experimental group higher than the control group on all criteria, though some effect sizes decreased slightly](ds-followup-maintenance-partial-decline.md) — related
 - [Self-efficacy at the 8-week follow-up remained higher than pre-test but declined significantly from post-test](cop-ls-se-followup-sustained-decline.md) — related
+- [Image acquisition skills are more vulnerable to decay than theoretical knowledge after ultrasound training](acquisition-decays-faster-than-knowledge.md) — related
+- [No consistent pattern links the timing of case-orientation calibration to subsequent scoring outcomes, though one-month follow-ups showed sustained improvements](calibration-timing-no-consistent-pattern.md) — related
+- [Postprogram changes were maintained at 3-month follow-up, with participants reporting ongoing benefits](three-month-followup-maintained-benefits-cand.md) — related

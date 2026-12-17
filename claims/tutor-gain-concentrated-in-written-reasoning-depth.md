@@ -62,3 +62,4 @@ Authors' summary of the preregistered SOLO depth co-primary outcomes (mean SOLO 
 - [Short-answer pre-post test scores showed substantial improvement in core concepts after working with the marble game modules](prepost-conceptual-gains-marble-game.md) — related
 - [Correct tutoring improves AlgoBo's MCQ scores while random irrelevant conversation does not](correct-tutoring-improves-algobo-mcq-scores.md) — related
 - [The module improved high-prior-knowledge learners' efficiency (SCORE/TIME) in answering questions correctly from pre-test to post-test](score-time-efficiency-improved-pre-to-post.md) — related
+- [Procedural IPC items respond more to short simulation training than conceptual items, with the sterile field item weakest post-workshop](differential-item-responsiveness-ipc-training.md) — related

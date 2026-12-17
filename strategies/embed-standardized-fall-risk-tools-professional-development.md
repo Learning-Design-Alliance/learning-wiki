@@ -49,6 +49,7 @@ The article recommends structured professional development, hands-on training in
 ## Related Strategies
 
 - [Design CPD programs with hands-on skill development, ongoing reinforcement, and integration into workplace protocols](cpd-hands-on-skills-reinforcement-protocol-integration.md)
+- [Combine hands-on workshops, structured ED decision-making pathways, and integration of validated documentation tools into workflows to close the dental trauma guideline-to-practice gap](hands-on-workshops-ed-pathways-documentation-integration.md)
 
 ## Examples
 -

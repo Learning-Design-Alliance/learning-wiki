@@ -51,3 +51,4 @@ Descriptive mapping analysis of surgical courses at eight German faculties using
 - [Teamwork and interprofessional communication is the most frequently represented communication competency theme in the formal curriculum, comprising 46.9% of identified quotes](teamwork-most-frequent-communication-theme.md) — related
 - [Small interdisciplinary teamwork was the most widely reported teaching strategy, explicitly reported in 62 articles](small-interdisciplinary-teams-62-articles.md) — related
 - [If a Collaborator or Manager objective is taught in surgery at all, its competency level reaches or exceeds the NKLM reference standard](surgery-taught-objectives-meet-nklm-levels.md) — related
+- [Faculty report integrating communication and teamwork skills most frequently and leadership skills least frequently](non-technical-competency-integration-frequencies.md) — related

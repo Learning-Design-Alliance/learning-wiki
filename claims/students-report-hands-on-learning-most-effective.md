@@ -97,3 +97,5 @@ Qualitative synthesis of collaborative small focus groups with approximately 70 
 - [Focus-group students valued the ball activities as their favorite part of class and related them to the theory](cps-ball-focus-group-favorite-activities.md) — related
 - [Majorities of PBL students reported learning to apply functions as models, to plan research projects, and to see mathematics' applicability in their careers](student-perceptions-pbl-biotech-math.md) — related
 - [Review findings on intervention characteristics: school-based, hands-on, risk-targeted and single-focus interventions](healthy-eating-intervention-characteristics-findings.md) — related
+- [Instructors rate current instructional methods weakest for student engagement and workforce preparation](instructors-rate-engagement-workforce-prep-weakest.md) — related
+- [Engagement with authentic community health issues supported students' perceived growth in community health nursing competencies](authentic-community-issues-competency-growth.md) — a narrower finding that bears on this claim

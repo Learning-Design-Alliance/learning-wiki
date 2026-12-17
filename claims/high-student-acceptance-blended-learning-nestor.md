@@ -57,3 +57,4 @@ Anonymous evaluation questionnaires completed by all 35 users (17 Likert-scale a
 - [Blended learning showed no benefit for practical clinical examination skills: OSCE scores did not differ between NESTOR users and non-users](osce-no-difference-nestor-users-nonusers.md) — related
 - [Both groups were satisfied with the usability and usefulness of the learning materials, and 76.8% of the intervention group found combining DNAT recommendations with reading materials useful](dnat-acceptable-and-useful-to-learners.md) — related
 - [Participants reported high satisfaction with the e-learning course](high-satisfaction-elearning-course.md) — related
+- [Most students were willing to participate in AI-assisted course activities and to continue the blended PBL teaching reform](student-support-ai-assisted-course-activities.md) — related

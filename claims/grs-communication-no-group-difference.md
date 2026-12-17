@@ -50,3 +50,4 @@ OSCE checklist Part B was analysed as a secondary outcome with a multiple linear
 - [First-year medical students' global self-rating of patient-physician communication shows no significant difference from trainers' global rating on a 10-point scale](self-assessment-global-rating-agrees-trainers.md) — related
 - [Students rate patient educators significantly higher than physician tutors on ten of fourteen instructor evaluation questions](patient-educators-rated-higher-on-instructor-evaluations.md) — related
 - [Studies cited in the review found differences between on-site and remote examiner scores only when using the more subjective global rating scale](remote-versus-onsite-examiner-differences-global-rating-scale.md) — related
+- [No significant associations were identified between the individual instructor a participant learned from and any measured performance variable in the global rating scale rubric.](no-instructor-effect-grs-performance.md) — related

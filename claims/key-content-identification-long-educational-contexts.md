@@ -47,3 +47,4 @@ Narrative synthesis of reviewed literature on context processing: longer inputs 
 
 ## Related Claims
 - [Training NQG models on multiple datasets with different answer types improved performance over single-dataset training](multi-dataset-training-improves-nqg-answer-types.md) — related
+- [Processing speed and the processing efficiency index increased with transcript segment length across the three largest word-count categories](pei-increases-with-segment-length.md) — related

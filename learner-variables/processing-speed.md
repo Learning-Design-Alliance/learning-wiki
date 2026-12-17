@@ -13,7 +13,7 @@ generated:
 # Processing Speed
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 141 claims (81 show a difference, 38 mixed, 22 no difference) · 104 studies (48 causal, 34 associational, 14 quant-synthesis, 5 review, 2 qualitative, 1 theoretical), `q1`–`q4` · 35 of 104 report an effect size · 138 claims rest on one study
+> **Evidence** · 142 claims (81 show a difference, 39 mixed, 22 no difference) · 105 studies (49 causal, 34 associational, 14 quant-synthesis, 5 review, 2 qualitative, 1 theoretical), `q1`–`q4` · 35 of 105 report an effect size · 139 claims rest on one study
 
 ## Description
 Processing speed (the LVN calls it speed of processing) is how quickly a learner perceives and processes information and formulates a response. Reading and mathematics both require it constantly: a reader takes in letters, words, punctuation and layout, a mathematics learner numbers, shapes and symbols, and each has to choose and apply the right skills fast enough to keep the whole task in view. It grows quickly in the early years and keeps improving through adolescence, may dip during puberty, and declines with age in older adults. It is measured with timed tasks, such as pattern-matching and cancellation subtests of cognitive batteries and rapid automatised naming, though naming tasks also draw on vocabulary. It is related to [working memory](working-memory.md), since faster processing lets more be rehearsed and held, and to fluid reasoning in [general cognitive ability](general-cognitive-ability.md). Slow processing is also reported in learners with hearing loss and with dyslexia, which overlaps [learning disabilities](learning-disabilities.md).
@@ -181,6 +181,7 @@ Processing speed (the LVN calls it speed of processing) is how quickly a learner
 - [Children with MLD show deficits across all math cognition tasks, many partially or fully mediated by working memory or speed of processing](../claims/mld-broad-math-cognition-deficits-wm-mediated.md) [+M] — learners who differ on it differ in outcomes
 - [MLD children showed large word reading deficits relative to TA and LA children, attributed to slow automatized naming, while TA and LA reading did not differ](../claims/mld-word-reading-deficit-ran-mediation.md) [+W] — learners who differ on it differ in outcomes
 - [RAN and concept formation are uniquely associated with comorbid LD in cognitive profiles based on lower-order skill definitions](../claims/ran-concept-formation-unique-comorbid-profile.md) [+W] — learners who differ on it differ in outcomes
+- [Relative reaction time, the cognitive load measure, declined steadily across training for the identical-model group but remained largely unchanged for the varied-model group.](../claims/identical-models-reduced-relative-reaction-time-training.md) [~W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Woodcock-Johnson Tests of Cognitive Abilities** (Schrank, Mather, & McGrew, 2014): includes number-pattern matching, pair cancellation and letter-pattern matching subtests of processing speed.

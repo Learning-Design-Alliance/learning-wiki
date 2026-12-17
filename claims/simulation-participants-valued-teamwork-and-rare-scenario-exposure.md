@@ -69,3 +69,4 @@ Inductive coding of free-text postsimulation responses from the 62-participant c
 - [Authenticity of the training scenario, framed by a patient case, is important for the learning process](authenticity-patient-case-simulator-learning.md) — related
 - [Students reported benefits across practical, cognitive, and psychological levels, with 37% citing all three](perceived-multilevel-benefits-erietta.md) — related
 - [An effective simulated team training session ends with a second scenario for active experimentation after debriefing](second-scenario-active-experimentation-sim-team-training.md) — related
+- [Students most often cited teamwork and motivation as facilitators of the model-making task, while coordination, resources, and knowledge gaps were the leading challenges](cpssm-teamwork-dominant-facilitator.md) — related

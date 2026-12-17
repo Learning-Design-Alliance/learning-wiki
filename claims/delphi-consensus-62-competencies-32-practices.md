@@ -54,3 +54,4 @@ Consensus study reporting Delphi ratings by a 23-member expert panel (22 in late
 - [A Delphi panel of 24 simulation center heads in China reached consensus on 24 evaluation items across six categories, forming the STRIVE model](delphi-consensus-24-items-strive-hsc.md) — related
 - [Items limiting polysyllabic words failed to reach consensus, while nearly all other proposed competencies and practices were accepted](polysyllable-word-items-no-consensus.md) — related
 - [Teach-back items received the highest consensus agreement, with 100% affirmative ratings on both appropriateness and importance scales](teach-back-items-unanimous-consensus.md) — a narrower finding that bears on this claim
+- [The competency item on management of large numbers of deceased failed to reach the 80% consensus threshold after two Delphi rounds due to persistent expert divergence](deceased-management-item-failed-consensus.md) — related

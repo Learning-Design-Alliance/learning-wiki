@@ -48,3 +48,4 @@ Follow-up comparison in the randomized trial recording scans completed and super
 - [Structured tutoring raises the median number of supervised POCUS examinations performed over 6 months (27 vs 0)](tutoring-increases-supervised-examination-volume.md) — related
 - [Structured POCUS tutoring with scheduled supervision increases the proportion of residents completing at least 25 supervised examinations at 6 months (70% vs 0%)](structured-pocus-tutoring-25-examinations-primary-outcome.md) — related
 - [Blinded experts rate tutored residents as more autonomous and more competent in image acquisition and optimisation](expert-rated-autonomy-and-image-competency.md) — related
+- [Additional supervised scanning raised six-month practical performance versus control, but the difference was no longer significant at 12 months](supervised-scanning-benefit-fades-12-months.md) — related

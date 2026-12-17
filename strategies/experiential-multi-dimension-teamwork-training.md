@@ -49,6 +49,7 @@ Based on the moderator findings, the authors recommend that teamwork training in
 
 - [Use simulation-based training, case-based learning and repeated visual calibration exercises to strengthen pressure injury staging competence](simulation-case-based-visual-calibration-pi-staging.md)
 - [Design LGBT competency training around intergroup contact and experiential learning rather than didactic knowledge transmission alone](intergroup-contact-experiential-lgbt-training.md)
+- [Redesign pressure injury prevention curricula around active learning, simulation and experiential training integrated with theory](strat-simulation-experiential-pi-curriculum.md)
 
 ## Examples
 -

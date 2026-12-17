@@ -53,3 +53,4 @@ dVSS post-test learning-curve results for the Sea Spikes 1 task. The article rep
 - [Task errors (drops, collisions, collision duration) decrease significantly over teleoperation training and are retained](teleoperation-error-metrics-decrease-over-training.md) — related
 - [Learning curves showed similar shapes between the PoLaRS and dVSS systems and between the test and control groups](similar-learning-curve-shapes-polars-dvss.md) — related
 - [Task completion time decreased across sessions for both systems, with no statistically significant effect of task complexity and no significant difference between systems](no-significant-timing-difference-systems.md) — related
+- [Execution time decreased from the first to the second simulator run in all three exercises, with larger relative reductions in more complex tasks, attributed to task repetition rather than music](execution-time-repetition-gain-robotic-simulator.md) — related

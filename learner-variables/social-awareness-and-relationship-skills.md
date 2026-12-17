@@ -13,7 +13,7 @@ generated:
 # Social Awareness and Relationship Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 365 claims (234 show a difference, 76 mixed, 55 no difference) · 259 studies (108 causal, 52 review, 49 associational, 20 quant-synthesis, 18 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 69 of 259 report an effect size · 353 claims rest on one study
+> **Evidence** · 368 claims (235 show a difference, 77 mixed, 56 no difference) · 261 studies (108 causal, 52 review, 50 associational, 21 quant-synthesis, 18 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 70 of 261 report an effect size · 356 claims rest on one study
 
 ## Description
 Social awareness is the ability to take another person's perspective, read their feelings and understand the social norms of a setting; relationship skills are the ability to make and keep positive relationships, cooperate, communicate clearly and handle conflict. They are usually measured by parent, teacher and self-report rating scales of social-emotional competence, and by self-report scales of empathy and of how well a learner feels they fit in.
@@ -420,6 +420,9 @@ The page overlaps with [emotional intelligence](emotional-intelligence.md), whic
 - [Between-group effects of Plan-It Commander on total social skills and teacher-reported planning/organizing skills were nonsignificant](../claims/plan-it-commander-null-total-social-skills-planning-between-groups.md) [-M] — measured as an outcome of the instruction studied
 - [Fiction reading with transportation showed no immediate effect on empathy; change emerged only after one week in both studies](../claims/no-immediate-fiction-transportation-empathy-effect.md) [~M] — measured as an outcome of the instruction studied
 - [Fiction-transportation interaction on one-week empathy replicated in Study 2 with a different story, controlling for reading emotions](../claims/saramago-fiction-transportation-empathy-replication.md) [~M] — measured as an outcome of the instruction studied
+- [Qualitative syntheses identify embodied perspective-taking, emotional engagement, disruption of clinical detachment, narrative power, and transfer difficulty as key themes](../claims/qualitative-themes-immersive-empathy-training.md) [~M] — measured as an outcome of the instruction studied
+- [21st-century skill sub-dimensions explained 52.4% of the variance in clinical decision-making, with career awareness the strongest independent positive predictor and social responsibility/leadership non-significant](../claims/m21css-subdimensions-explain-52-percent-decision-making-variance.md) [-M] — learners who differ on it differ in outcomes
+- [Overall 21st-century skills correlated negatively with clinical decision-making while career awareness, entrepreneurship/innovation, and social responsibility/leadership correlated positively](../claims/m21css-total-negative-career-awareness-positive-correlations-ndmi.md) [+M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Devereux Student Strengths Assessment (DESSA)** (LeBuffe, Naglieri & Shapiro, 2012): parent or teacher rating of social-emotional competencies, including social awareness and relationship skills, from kindergarten to grade 8, with a short screening form (DESSA-mini).

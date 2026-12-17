@@ -69,3 +69,4 @@ Post-usage survey grade-improvement item (Figure 7, N = 46); studying was also m
 - [Participants viewed AI assistance as helpful for struggling students but doubted the understandability and correctness of AI-generated code and were neutral about recommending it with proper acknowledgment](student-perspectives-ai-assistance-likert.md) — related
 - [Distrust in AI was negatively correlated with system usage, while comfort and perceived homework helpfulness were positively correlated with engagement](distrust-comfort-correlate-ai-usage.md) — related
 - [In an end-of-course survey, more than half of AI4CHEM students identified in-class Colab tutorials as the component that most helped them learn AI concepts](colab-tutorials-most-endorsed-ai4chem.md) — related
+- [Nursing students most often use generative AI for homework assistance, knowledge expansion, and course preparation](ai-learning-tasks-nursing-survey.md) — related

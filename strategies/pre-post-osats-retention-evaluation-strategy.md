@@ -50,6 +50,7 @@ For future investigations, the article recommends moving beyond single-moment se
 - [Recommendations for ascites puncture simulation programs: standardized purpose-built models, longer evaluation horizons, and added patient-communication assessment](ascites-simulation-program-recommendations.md)
 - [Design future AR simulation studies with objective performance measures, controlled comparative designs and validated usability instruments](ar-simulation-future-study-design-recommendations.md)
 - [Use objective blood loss measurement in future obstetric training research in low-resource settings](objective-blood-loss-measurement-future-research.md)
+- [Use longitudinal and pluralistic methodological approaches rather than single-timepoint single-method quantitative measures for developmental constructs](longitudinal-pluralistic-assessment-complex-constructs.md)
 
 ## Examples
 -

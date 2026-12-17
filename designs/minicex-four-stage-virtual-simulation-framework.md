@@ -65,6 +65,7 @@ The article proposes an organizing framework in which the Mini-CEX competency-ba
 ## Related Designs
 
 - [End-to-end case study simulation pattern spanning the radiotherapy patient pathway within a single module](end-to-end-case-study-phantom-module-pattern.md)
+- [AI-human collaborative closed-loop teaching model combining virtual-case practice, formative feedback, process data and mentor debriefing](ai-human-collaborative-closed-loop-teaching-model.md)
 
 ## Examples
 -

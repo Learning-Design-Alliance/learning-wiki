@@ -69,3 +69,4 @@ Summary of the tool test in the discussion section: "The detection tools present
 - [Detection-centered academic integrity regimes are unreliable and potentially biased, making sole reliance on AI detectors unsuitable for high-stakes decisions](ai-detection-unreliable-biased-high-stakes.md) — related
 - [AI-text detectors are unreliable: none of 14 tested tools reached 80% accuracy, and OpenAI shut down its own classifier over a 26% true positive rate](ai-detectors-unreliable-bias-nonnative-writers.md) — related
 - [Machine translation of human-written text lowers detection accuracy relative to original human-written text](machine-translation-reduces-ai-detector-accuracy.md) — related
+- [The review argues written theory tests are particularly exposed to inflation from familiarity with machine-generated text, which would bias the knowledge estimate upward](written-knowledge-tests-vulnerable-to-ai-text-familiarity.md) — related

@@ -52,3 +52,4 @@ Post-course survey of the PBL group only (N = 28) using a 9-question survey with
 - [Students in the PBL-ChatGPT group gave highly positive satisfaction feedback, with no dissatisfied responses reported](high-student-satisfaction-pbl-chatgpt-teaching.md) — related
 - [Students received the PBL course and facilitators favorably, with median Likert scores of 4–5 across survey questions](pbl-course-positive-student-reception.md) — related
 - [Participants reported high satisfaction with the PBL courses on relevance to practice, educational quality and perceived effectiveness](pbl-breastfeeding-course-satisfaction.md) — related
+- [Teachers perceive conventional PBL as insufficiently responsive to heterogeneous inclusive classrooms, with fast learners frequently dominating collaborative group activities](conventional-pbl-insufficient-inclusive-classrooms.md) — reports the opposite

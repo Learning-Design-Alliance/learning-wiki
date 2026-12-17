@@ -51,6 +51,7 @@ The article recommends embedding SNAPPS in routine academic activities: "SNAPPS 
 ## Related Strategies
 
 - [Implement a brief SNAPPS lecture within a resident-as-teacher program to improve teaching of clinical reasoning](snapps-rat-45min-lecture-strategy.md)
+- [Embed a brief illness-script template within existing case-based teaching rather than introducing a separate course](embed-illness-script-template-case-based-teaching.md)
 
 ## Examples
 -

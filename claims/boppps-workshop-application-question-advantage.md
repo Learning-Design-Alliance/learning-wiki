@@ -73,3 +73,4 @@ In the same question-type comparison, multiple-answers questions and prescriptio
 - [No significant difference between CBL-FC and LBL groups in theoretical knowledge after intervention](cbl-fc-no-gain-theoretical-knowledge.md) — related
 - [BOPPPS teaching advantage concentrates in single-choice questions with no significant differences in true/false or case-based essay sections](boppps-advantage-single-choice-only.md) — reports the opposite
 - [Community pharmacist trainees reported a better learning experience in the BOPPPS-based workshop than in lecture-based training](boppps-workshop-better-trainee-experience.md) — related
+- [Unadjusted CBT question-type comparisons favored the video lectures group for Types A and M but not Type Q](cbt-question-type-unadjusted-comparisons.md) — related

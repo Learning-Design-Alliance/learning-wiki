@@ -9,6 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: pak-shen-choong-2026
     resource: "https://doi.org/10.26599/phys.2026.9320453"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Because the game is designed to match the diagrammatic framework, it can be taught without jargon, and players learn quantum teleportation implicitly through the gaming rules. [→ Pak Shen Choong 2026](#pak-shen-choong-2026)

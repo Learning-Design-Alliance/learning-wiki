@@ -47,3 +47,4 @@ Quantitative arm of a convergent mixed-methods study: paired sample t-tests on m
 ## Related Claims
 - [Attitude gains were significant in male students but not in female students](csas-gains-males-not-females.md) — related
 - ANCOVA controlling for pre-test scores showed a significant post-test attitude difference favoring the project-based group — related
+- [Communication skills attitudes shifted favorably after the integrated 7E model: higher positive-attitude (PAS) and lower negative-attitude (NAS) scores than traditional teaching](7e-ipe-ent-communication-attitude-pas-nas.md) — related

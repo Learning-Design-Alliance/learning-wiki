@@ -64,3 +64,4 @@ Preliminary intra-class correlation analysis of the one-week lesson-to-lesson da
 - [Real-time motivation and engagement of Year 7 students varies mostly between students (average 67%) and between lessons (average 29%), with little variance between days and weeks (average 2%)](between-student-between-lesson-variance-real-time-me.md) — reports the opposite
 - [Academic measures show more within-day variance than non-academic measures, which instead show more between-student variance](academic-more-intraday-variance-than-nonacademic.md) — related
 - [Variability in motivation and engagement between school days, and between weeks, is small](minimal-between-day-between-week-variance.md) — related
+- [Emotional engagement differed significantly across academic majors, while behavioral and cognitive engagement did not](emotional-engagement-major-differences.md) — related

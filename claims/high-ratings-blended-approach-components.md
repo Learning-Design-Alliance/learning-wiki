@@ -53,3 +53,4 @@ Descriptive analysis of the post-training questionnaire (5-point Likert scale) c
 - [Students report high satisfaction with all three course formats, particularly the blended learning approach](high-satisfaction-blended-local-anaesthesia-course.md) — related
 - [Both physicians and nurses expressed high interest in participating in an interprofessional course on pediatric emergencies](high-interest-interprofessional-emergency-course.md) — related
 - [Participants reported high levels of satisfaction and motivation towards the Kin-Ball program](kin-ball-high-satisfaction-motivation.md) — related
+- [Simulated virtual consultation training received high learner satisfaction ratings, with items such as practical utility rated 100%](high-learner-satisfaction-simulated-virtual-consultation-training.md) — related

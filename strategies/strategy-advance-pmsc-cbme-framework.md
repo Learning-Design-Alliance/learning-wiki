@@ -54,6 +54,7 @@ The article recommends strengthening PMSC training by explicit competency framew
 - [Integrate TMJ, myofunctional, and periodontal-orthodontic multidisciplinary content into residency training and target continuing education at undertrained practitioners](integrate-mdt-content-orthodontic-training.md)
 - [Implement targeted structural reforms for tourniquet safety training: standardized national training modules, mandatory simulation-based certification, competency reassessment, institutional protocols, and interdisciplinary safety checklists](tourniquet-safety-training-reform-strategy.md)
 - [Develop the CSA through a structured competency blueprint with systematic validity methodologies and nationwide professor cooperation](csa-blueprint-systematic-validity-development-strategy.md)
+- [Strengthen dementia-specific certification through scenario-based modules, workplace assessment, and continuing education](dementia-specific-certification-reform-strategy.md)
 
 ## Examples
 -

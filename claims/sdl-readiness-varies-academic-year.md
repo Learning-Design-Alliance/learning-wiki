@@ -58,3 +58,4 @@ One-way ANOVA across the five academic years in the cross-sectional survey; firs
 - [Group cohesion scores increase significantly as medical students progress through school years](gcs-increases-across-school-years.md) — related
 - [Conventional medical school evaluation metrics only vaguely capture students' self-directed learning readiness, with no combination of grades or test scores strongly predicting it](assessment-metrics-vaguely-capture-sdlr-medical-students.md) — related
 - [No significant differences in performance or ratings between lower-year (first and second) and higher-year (third and fourth) medical students](no-year-level-differences-performance-ratings.md) — related
+- [Total motivation scores are lower among more advanced academic-year groups in cross-sectional comparison](motivation-lower-advanced-academic-years.md) — related

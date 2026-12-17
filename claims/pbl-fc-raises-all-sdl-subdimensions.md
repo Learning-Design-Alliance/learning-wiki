@@ -52,3 +52,4 @@ Between-group comparison on the 60-item, five-dimension Self-Directed Learning A
 - [SDL improvement held in learning motivation, planning and implementation, and self-management, but not in interpersonal communication](sdl-dimensions-mixed-oamas.md) — related
 - [Formative evaluation improved self-directed learning ability overall and in four SRSSDL dimensions, with no significant difference in interpersonal skills](formative-evaluation-ed-intern-self-directed-learning.md) — related
 - [Only cognitive reconstruction, alternative activities, and self-comfort showed significant between-group differences among the strategy sub-dimensions](picture-book-positive-strategy-subdimension-differences.md) — related
+- [Self-directed learning ability scores were significantly higher across all five SRSSDL dimensions in the integrated 7E group than in the control group](7e-ipe-ent-self-directed-learning-higher.md) — related

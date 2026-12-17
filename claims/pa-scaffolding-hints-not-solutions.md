@@ -64,3 +64,4 @@ Finding from the PAs' activities theme in the interview study: teachers describe
 - [A role-engineered Gemini Gem engages students in Socratic dialogue where a standard, non-customized Gemini model provides the complete solution directly](role-engineered-gem-socratic-vs-standard-gemini.md) — related
 - [Scaffolds such as prompts, thinking aloud, checklists, and expert models helped students learn difficult tasks](rosenshine-scaffolds-difficult-tasks.md) — related
 - [At the interpersonal level, pedagogical agents scaffold learning by giving feedback, prompts, hints, and task-related messages](pa-interpersonal-scaffolding-feedback-prompts.md) — related
+- [Nurses across all levels envision a \"Socratic AI\" that questions and prompts rather than provides answers, with personalized pre-assessment and dynamic feedback loops](socratic-ai-nurse-preferences.md) — related

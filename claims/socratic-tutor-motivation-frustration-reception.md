@@ -9,6 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: mixed
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: eugenio-tufino-2025
     resource: "https://doi.org/10.1142/s2661339525500143"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a first demonstration with AI-literate pre-service teachers aged 23-42, some participants became frustrated when the tutor repeatedly withheld a direct solution. [→ Eugenio Tufino 2025](#eugenio-tufino-2025)

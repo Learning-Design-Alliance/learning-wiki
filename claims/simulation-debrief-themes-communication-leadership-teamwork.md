@@ -93,3 +93,4 @@ Teamwork theme from the same analysis; participants described communication as s
 - [Students attending ASSC reported collaboration and teamwork, including leading collaborative activities, as a dominant acquired skill](assc-collaboration-teamwork-skill.md) — related
 - [Students reported that ASSC developed leadership and communication skills, which they saw as built on earlier collaboration skills](assc-leadership-communication-skill.md) — related
 - [Students' open-ended reports most frequently cited collaboration and teamwork, perseverance and intrinsic motivation, and community and global citizenship as program learnings](qualitative-learning-themes-collaboration-perseverance.md) — related
+- [Simulation temporarily reconfigures social and professional roles, enabling junior learners to practice explicit communication, leadership, and collaboration](simulation-social-reconfiguration-collaborative-learning.md) — related

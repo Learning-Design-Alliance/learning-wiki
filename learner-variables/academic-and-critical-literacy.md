@@ -13,7 +13,7 @@ generated:
 # Academic and Critical Literacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 109 claims (76 show a difference, 23 mixed, 10 no difference) · 83 studies (31 causal, 17 associational, 10 quant-synthesis, 9 review, 7 qualitative, 5 design, 4 theoretical), `q1`–`q4` · 15 of 83 report an effect size · 106 claims rest on one study
+> **Evidence** · 111 claims (77 show a difference, 24 mixed, 10 no difference) · 85 studies (31 causal, 18 associational, 10 quant-synthesis, 9 review, 8 qualitative, 5 design, 4 theoretical), `q1`–`q4` · 15 of 85 report an effect size · 108 claims rest on one study
 
 ## Description
 This page brings together two related factors from the Learner Variability Navigator; its third, Core Academic Literacies (general fluency across the core subjects), is on [prior knowledge](prior-knowledge.md). Disciplinary literacy is the ability to read, write, speak and present in the ways each discipline uses (proofs, lab reports, historical arguments) and, for adults, in real-world domains such as health and finance. Critical literacy is the ability to identify a text's purpose, motives and possible biases, which supports comprehension and critical thinking and prepares learners for civic participation.
@@ -159,6 +159,8 @@ They are assessed through performance tasks rather than a single test: argumenta
 - [All three information and information literacy mini-competency scores rose from pre-test to post-test after the MOOC, in one group with no comparison group](../claims/all-three-information-literacy-mini-competencies-improved.md) [+M] — measured as an outcome of the instruction studied
 - [Music training shows no significant effect on academic skills (literacy and mathematics)](../claims/music-training-no-academic-skill-effect.md) [-M] — measured as an outcome of the instruction studied
 - [Fast ForWord shows no reliable effect on single word reading, passage comprehension, receptive language or expressive language compared with untreated control groups](../claims/fast-forword-no-effect-untreated-controls.md) [-M] — measured as an outcome of the instruction studied
+- [Critical thinking and clinical judgment are identified as central indicators of readiness for autonomous dental hygiene practice](../claims/critical-thinking-clinical-judgment-readiness-indicator.md) [+W] — learners who differ on it differ in outcomes
+- [The cognitive-stimulation mediation pathway is domain-specific: the stimulation–achievement association held for literacy but not numeracy](../claims/stimulation-achievement-link-literacy-not-numeracy.md) [~W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Test of Functional Health Literacy in Adults (TOFHLA)** (Parker et al., 1995): This test measures the reading comprehension and numeracy skill components of health literacy in adults using real-life health situations.

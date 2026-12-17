@@ -50,3 +50,4 @@ Second theme in the Results section. Key skills include organizing structured me
 - Improving schools secured external resources aligned with a development agenda and employed them strategically, and cultivated strong distributive leadership with a make-or-break principal role — related
 - [Clear role definition by leaders enhanced team coordination and prevented task duplication and oversight in Balkan healthcare teams](role-clarity-enhances-team-coordination.md) — a narrower finding that bears on this claim
 - [The clinical EVT team leader facilitates collaboration inconsistently, in contrast with leadership behaviour observed in simulation](evt-leader-inconsistent-clinical-presence.md) — a narrower finding that bears on this claim
+- [Readiness is enacted collectively through team functioning, leadership and coordination, and organisational support and logistics](readiness-enacted-collectively-teams-leadership-organisational-support.md) — related

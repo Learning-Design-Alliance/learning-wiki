@@ -82,3 +82,5 @@ Review synthesis using Kirkpatrick's framework across 104 studies; the review re
 - [E-learning for POCUS research lacks Kirkpatrick level 3 and level 4 outcomes](pocus-e-learning-kirkpatrick-level-3-4-gap.md) — related
 - [Evidence for VS effectiveness in undergraduate medical education concentrates at Kirkpatrick Level 2b (knowledge/skills), with no studies reaching practice-change or patient-outcome levels](vs-review-kirkpatrick-level-2b-dominance.md) — related
 - [No included study reached translational outcomes beyond the clinical-context level: no evidence of effects on patient or systemic outcomes](no-patient-outcome-evidence-video-surgical-education.md) — related
+- [No included neurosurgical study directly tested whether individual simulator scores predict subsequent independently assessed operative performance](no-direct-simulator-score-predictive-evidence.md) — related
+- [Simulation-based training in neurosurgery supports improvements in selected operative measures during subsequent clinical performance, though findings are not uniformly favourable](sbt-neurosurgery-selected-operative-improvements.md) — related

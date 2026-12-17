@@ -55,3 +55,4 @@ Results section of the RCT, using a self-designed anonymous questionnaire (Cronb
 - [Students trained with the virtual simulation platform report higher learning satisfaction than traditionally taught students](virtual-simulation-higher-learning-satisfaction.md) — related
 - [Students taught with flipped learning reported significantly higher satisfaction with the education method than traditionally taught students](flipped-learning-higher-satisfaction-patient-safety.md) — related
 - [Students taught with step-by-step teaching rate their instructors' teaching ability and teaching methods significantly higher than traditionally taught students do](sbs-students-rate-teaching-ability-methods-higher.md) — related
+- [PBL combined with skeletal simulation training yields higher teaching evaluation (satisfaction) scores than conventional PBL among orthopedic interns](pbl-skeletal-simulation-higher-teaching-evaluation.md) — related

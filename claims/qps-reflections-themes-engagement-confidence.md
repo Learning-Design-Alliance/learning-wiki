@@ -61,3 +61,4 @@ Thematic analysis of 300-word written reflections from 151 participants, coded i
 - [Intern feedback indicated a strong in-person component is needed to build community in a virtual internship](in-person-component-needed-for-community.md) — related
 - [Participant feedback indicated the online Vigyan Vidushi summer school was highly successful, with career-discussion interactions especially appreciated](vigyan-vidushi-participant-feedback-career-mentoring.md) — related
 - [Active strategies with role-play practice and structured feedback, and small-group interactive discussion over lectures, are effective for teaching physicians communication skills](active-strategies-role-play-teach-communication-skills.md) — related
+- [Students identify effective communication, conflict resolution, stress management, resilience, empathy, and mutual understanding as necessary for collaborative interprofessional work](ses-needed-for-collaborative-work.md) — related

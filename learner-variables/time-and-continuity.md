@@ -13,7 +13,7 @@ generated:
 # Time and Continuity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 304 claims (191 show a difference, 75 mixed, 38 no difference) · 256 studies (112 causal, 63 associational, 27 review, 22 quant-synthesis, 15 design, 11 qualitative, 6 theoretical), `q1`–`q4` · 46 of 256 report an effect size · 299 claims rest on one study
+> **Evidence** · 307 claims (194 show a difference, 75 mixed, 38 no difference) · 259 studies (112 causal, 64 associational, 27 review, 22 quant-synthesis, 15 design, 12 qualitative, 7 theoretical), `q1`–`q4` · 46 of 259 report an effect size · 302 claims rest on one study
 
 ## Description
 How much uninterrupted time a learner actually gets, and whether progress survives the gap to the next session. It sets page length, whether a task finishes in one sitting, and whether a multi-week deliverable survives a bad month. The awkward part is that the schedule which produces the best retention is the one learners reliably judge worst: spacing feels harder and less effective while producing more durable learning [~S], so this dimension cannot be designed by learner preference.
@@ -394,6 +394,9 @@ How much uninterrupted time a learner actually gets, and whether progress surviv
 - [Incentivized students were less likely to attend zero PASS sessions and more likely to attend 8+ sessions, with attendance of 1–4 or 5–7 sessions unaffected](../claims/pass-incentive-attendance-bunching-thresholds.md) [~M] — measured as an outcome of the instruction studied
 - [The gain in fluid intelligence is dosage-dependent: longer working-memory training yields larger Gf gains](../claims/gf-gain-dosage-dependent.md) [+M] — an instructional effect differs with it
 - [GenAI use introduces three new metacognitive difficulties: Interruption, Mislead, and Progression](../claims/genai-new-metacognitive-difficulties.md) [+M] — measured as an outcome of the instruction studied
+- [Digital simulation was described as a way to address limited continuity in clinical placements by enabling time manipulation and virtual follow-ups for longitudinal clinical reasoning](../claims/ds-time-manipulation-virtual-follow-ups-longitudinal-reasoning.md) [+M] — measured as an outcome of the instruction studied
+- [Letting students choose whether attendance counts toward their grade yielded about 90 per cent uptake, while straightforward mandates saw attendance decline over term](../claims/optional-mandatory-attendance-policy-uptake.md) [+W] — measured as an outcome of the instruction studied
+- [Students attending 4–6 clinical impulses achieved higher biology MCQ scores than students attending 0–3 impulses](../claims/biology-mcq-higher-with-greater-impulse-exposure.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 

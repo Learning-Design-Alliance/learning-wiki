@@ -14,7 +14,7 @@ grain_size: unit
 # Case-to-Authentic-Practice Progression
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (19 for, 9 mixed, 2 against) · 25 studies (11 causal, 8 qualitative, 3 design, 2 associational, 1 review), `q1`–`q4` · 1 of 25 report an effect size · 30 claims rest on one study
+> **Evidence** · 31 claims (20 for, 9 mixed, 2 against) · 26 studies (12 causal, 8 qualitative, 3 design, 2 associational, 1 review), `q1`–`q4` · 2 of 26 report an effect size · 31 claims rest on one study
 
 ## Description and scope
 
@@ -98,11 +98,13 @@ This pattern is scoped to units where an authentic setting with supervision exis
 4. **Supervised authentic application** (transfers learning): [Whole-task performance](../elements/whole-task-performance.md). Students perform the full task with real patients, clients or projects under instructor supervision.
 
 ## Further evidence, not yet read against this model
+
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Interviews with intervention-group interns yield 9 core themes in four clusters about how situational simulation with CBL supported learning](../claims/qualitative-nine-themes-four-clusters-simulation-cbl.md) [+M]
 - [Post-intervention, PBP e-learning produced the highest simulation proficiency (81.1%) among the three training groups, significantly above both comparison groups](../claims/pbp-elearning-highest-post-simulation-proficiency.md) [+M]
 - [No significant between-group differences in learning-process measures across the simulator's clinical cases](../claims/pocus-process-measures-no-between-group-difference.md) [~M]
 - [Student perception of the simulated patient cases was overwhelmingly positive, with 96.70% agreeing the cases developed clinical skills](../claims/simulated-cases-positive-perceptions.md) [+M]
+- [Nursing interns receiving CBL combined with scenario simulation had higher post-internship clinical skills scores than those receiving conventional teaching](../claims/cbl-ss-higher-clinical-skills-nursing-interns.md) [+M] — attached 2026-12-17 from Liao Xiaoyu et al. (2026), which proposed "CBL combined with scenario simulation as a structured CCU internship teaching pattern: case scripts, role assignment, weekly rehearsal and guided debriefing".
 
 ## Related Patterns
 - [Case-Based Learning](case-based-learning.md): covers the case-analysis phase alone; this pattern adds preparation before it and rehearsal and supervised practice after it.
@@ -120,6 +122,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Interactive clinical learning pattern combining e-learning, flipped classroom, group activities, simulation and preceptorship](../designs/interactive-clinical-learning-activities-pattern.md)
 - [A 29-hour inter-professional PBL course pattern for short in-service training, delivered over four consecutive weeks](../designs/pbl-short-in-service-course-pattern.md)
 - [Use role-play, case study, and small groups to develop critical thinking in teacher education](../designs/role-play-case-study-small-groups-critical-thinking.md)
+- [Multi-component BOPPPS-CBL educational programme for occupational therapy clinical placements](../designs/boppps-cbl-ot-clinical-programme-element.md)
 
 ## Key Sources
 - Antonia Blanie, Cécile Shoaleh, Fabien Marquion and Dan Benhamou. (2022). Comparison of multimodal active learning and single-modality procedural simulation for central venous catheter insertion for incoming residents in anesthesiology: a prospective and randomized study. BMC Medical Education 22:357. https://doi.org/10.1186/s12909-022-03437-0

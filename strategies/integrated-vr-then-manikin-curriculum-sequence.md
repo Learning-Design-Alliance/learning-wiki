@@ -55,6 +55,7 @@ The article recommends an integrated, staged approach leveraging both modalities
 - [Three-stage instructional sequence: theoretical instruction, virtual simulation training, then phantom-head practice](three-stage-vs-irrigation-instructional-framework.md)
 - [Sequence CS+X courses carefully in the curriculum: not too early, not too late](sequence-cs-x-courses-timing-strategy.md)
 - [Blend AI-powered VRS, human-controlled VRS with medical students, and face-to-face simulation in a sequenced interprofessional sepsis training approach](blended-ai-human-vrs-face-to-face-sepsis-sequence.md)
+- [Sequence active learning from guided SCL in early years toward more autonomous SDL in clinical years](scl-to-sdl-progression-across-curriculum.md)
 
 ## Examples
 -

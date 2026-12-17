@@ -54,3 +54,4 @@ Qualitative coding of narrative data from 23 pairs identified themes reported in
 - [Barriers in mentor-mentee relationships and differing expectations introduced challenges in remote REU programs](remote-reu-mentor-mentee-barriers.md) — related
 - [E-mentoring supplements but cannot replace face-to-face mentoring, while enhancing access to support and feedback](e-mentoring-supplements-not-replaces-face-to-face.md) — related
 - [Mentoring programmes for students with disabilities face challenges including mentor rapport and boundary difficulties, limited disability-role-model availability, and weak evaluation designs](mentoring-challenges-disability-programmes.md) — related
+- [Perceived lack of model-making expertise and logistical challenges were the main hindering factors reported by students](expertise-logistics-hindering-factors.md) — related

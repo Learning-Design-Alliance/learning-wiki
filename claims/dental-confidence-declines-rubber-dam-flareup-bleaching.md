@@ -50,3 +50,4 @@ Same longitudinal cohort (n = 98), Friedman test results. The article reports "S
 - [Dental students' self-confidence in preparatory endodontic procedures (patient history taking, diagnosis, anesthesia) increases significantly across educational stages](dental-confidence-preparatory-procedures-increase-longitudinal.md) — related
 - [Students reported increased confidence across technical and non-technical skills, highest for dental dam placement and lowest for endodontic therapy](simulated-cases-confidence-item-ratings.md) — reports the opposite
 - [Reviewed studies report medical students' intellectual development mainly at the dualism or multiplicity stage and declining reflective ability in the final year](medical-students-reflectivity-low-stages.md) — related
+- [Students rarely used magnification systems or rubber dam in clinical practice, with 96.3% non-use for both](cl-rubber-dam-magnification-non-use.md) — related

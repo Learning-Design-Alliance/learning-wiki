@@ -70,3 +70,4 @@ Moderator analysis of perception shifts (Table S6) in the same study. No signifi
 - [Among GPs and internists, test-based clinical decision-making scores and pass rates rose from pre-test to post-test after informed AI use following a tailored AI training course, in one uncontrolled pre-post study](informed-ai-use-raises-clinical-competence-scores.md) — related
 - [Students rated AI most valuable for time-efficient information gathering and complex mechanism explanation, while remaining cautious about AI information accuracy.](student-ai-perceptions-efficiency-versus-accuracy-caution.md) — related
 - [Qualitative themes: efficiency and peer influence drive AI use, while confidence and rule ambiguity shape students' perceptions of dependence](qualitative-themes-ai-writing-motivation-dependence.md) — related
+- [Junior physicians adopted 65% of DeepSeek-R1 suggestions and modified 35%](65-percent-adoption-of-deepseek-suggestions.md) — related

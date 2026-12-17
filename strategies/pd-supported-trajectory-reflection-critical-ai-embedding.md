@@ -59,6 +59,7 @@ The article recommends that professional development move beyond tool demonstrat
 - [Provide ongoing, in-depth faculty professional development that targets peer discussion as an essential component of clicker use.](ongoing-pd-for-peer-discussion-clickers.md)
 - [Distribute technology-oriented differentiated teaching plans and guides to schools](distribute-technology-oriented-di-plans-guides-schools.md)
 - [Plan in-service professional development with distributed multiple learning opportunities and ongoing supports rather than one or a few sessions](pd-distributed-learning-opportunities-strategy.md)
+- [Confine reasoning-LLM clinical use to cold scenarios with asynchronous EMR triggers, and train AI literacy](cold-scenario-llm-deployment-asynchronous-trigger.md)
 
 ## Examples
 -

@@ -78,3 +78,4 @@ Focus group theme Solving problems: participants “developed nascent clinical r
 - [Flipped classroom models offer advantages for critical thinking, problem solving, and team-based learning, but face implementation challenges](flipped-classroom-advantages-and-challenges.md) — related
 - [A reflective essay argues that working through initially overwhelming physics problems lets learners begin to develop confidence, within and beyond the physics classroom](physics-problems-build-confidence.md) — related
 - [Students were neutral about whether the flipped classroom increased their autonomy and did not feel they explored suitable self-learning strategies](flipped-classroom-autonomy-ratings-neutral-saudi-efl.md) — related
+- [Nursing students' initial uncertainty about action learning was reduced by structured, sequential completion of learning tasks](structured-sequential-steps-reduce-initial-uncertainty.md) — related

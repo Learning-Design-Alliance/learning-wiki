@@ -71,3 +71,4 @@ The same MRMC AUROC analysis reports that even with AI assistance the "junior re
 - [Standalone AI achieved an AUROC higher than resident radiologists and comparable to consultants in mammographic cancer detection](standalone-ai-auroc-exceeds-residents-mammography.md) — related
 - [No significant difference in training effect between more and less experienced radiologists or between residents and radiologists](mul-training-effect-independent-of-experience.md) — related
 - [A newly certified radiologist showed insufficient intraobserver agreement when re-grading endolymphatic hydrops and the round window sign on MRI](newly-certified-radiologist-low-intraobserver-agreement-hydrops.md) — related
+- [AI-assisted junior performance approached the senior expert level with no statistically significant difference in any scored dimension](junior-ai-approached-senior-expert-level-ns.md) — related

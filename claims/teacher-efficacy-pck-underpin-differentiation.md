@@ -9,7 +9,7 @@ generated:
   at: 2026-10-07
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-12-05
+source_checked: 2026-12-17
 sources:
   - id: marks-2021
     resource: "https://doi.org/10.29333/iejme/11198"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Teacher efficacy underpins effective differentiation and is dependent on PCK; teachers lacking confidence in PCK are less able to adjust lessons to learner needs. [→ Marks 2021](#marks-2021)
@@ -54,3 +54,4 @@ Narrative review attribution: the article reports Dixon et al.'s (2014) argument
 - [Pre-service primary teachers' science teaching self-efficacy beliefs correlate weakly but positively with their ability to determine suitable taxonomy, strategy, and method-techniques](self-efficacy-weakly-correlates-objective-aligned-instructional-planning.md) — a narrower finding that bears on this claim
 - [Student teachers showed weak mathematics PCK at entry but substantial development across all MPCK areas after a pedagogy course](pedagogy-course-improved-mpck-student-teachers.md) — related
 - [Pairing peer teaching practice with known PCKs for inclusive design, 16/17 (94%) of faculty reached the pedagogic-content-knowledge learning outcome](pck-element-preparation-outcome.md) — related
+- [Teachers report practical difficulties implementing differentiated instruction and strong agreement on the need for concrete-to-symbolic learning media](differentiated-instruction-implementation-difficulties.md) — a narrower finding that bears on this claim

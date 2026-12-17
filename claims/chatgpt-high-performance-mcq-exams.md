@@ -73,3 +73,4 @@ The review reports a numerical exam result: ChatGPT "scored 94% on the UK Medica
 - [LLMs answer diagnosis questions significantly better than treatment questions in medical multiple-choice items](treatment-questions-solved-worse-than-diagnosis.md) — related
 - [Newer Anthropic and DeepSeek models approach GPT‐4o–o1 accuracy on biomedical MCQs, while Google Gemini and Microsoft Copilot trail the leading companies](llm-company-comparison-biomedical-mcq-accuracy.md) — related
 - [No significant difference in item discrimination index or point biserial correlation between ChatGPT 3.5 and human-generated MCQs](chatgpt-35-human-item-discrimination-no-difference.md) — related
+- [A cohort-recency diagnostic found no statistically significant training-data contamination signal on this public examination item bank](cohort-recency-no-contamination-signal.md) — related

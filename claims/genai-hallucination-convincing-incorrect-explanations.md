@@ -118,3 +118,4 @@ Observation from the WBA transcripts (e.g. a developmental psychology question i
 - [Unguided use of AI chatbots lets students complete assignments without engaging critical thinking because chatbots are designed to be helpful, not to promote learning.](unguided-ai-chatbots-bypass-critical-thinking.md) — related
 - [LLMs such as GPT-4 generate citations that do not exist or are irrelevant to the topic, per studies the article cites](llms-generate-nonexistent-or-irrelevant-citations.md) — possibly the same claim (merge candidate)
 - [The article identifies inconsistent, potentially inaccurate ChatGPT answers and overreliance as challenges that may hinder critical thinking and communication skills](chatgpt-inconsistent-answers-overreliance-challenges.md) — related
+- [Lay readers overtrust fluent AI-generated medical text, rating it as accurate as physicians' own responses](lay-readers-overtrust-fluent-ai-medical-text.md) — related

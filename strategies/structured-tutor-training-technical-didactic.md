@@ -50,6 +50,7 @@ The article recommends that PAL tutors receive substantive training by experienc
 - [Use trained student teaching assistants, with a pre-course didactical workshop, to expand hands-on ultrasound training despite instructor shortages](student-tas-for-ultrasound-instructor-shortage.md)
 - [Offer residents-as-teachers training as early as PGY-1, using interactive formats and supervised teaching opportunities](rat-training-early-pgy1-strategy.md)
 - [Include a video-feedback presentation module in every didactic course for skills lab tutors, and continue offering Peyton's Method despite time concerns](include-presentation-module-in-every-didactic-course.md)
+- [Anchored peer system combining peer tutor structures with defined entry requirements, teaching-skills training, defined assessments and physician responsibility](anchored-peer-system-strategy.md)
 
 ## Examples
 -

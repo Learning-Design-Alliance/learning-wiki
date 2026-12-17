@@ -56,6 +56,7 @@ The article describes a workshop combining "didactic lectures, small group skill
 - [Use short one-day lecture-plus-practice workshops as a continuing education strategy to build physicians' PA assessment, counseling and prescription skills](one-day-pa-prescription-workshop-strategy.md)
 - [Run a half-year online design workshop combining 3D construction input, detector lectures, virtual visits and masterclasses, culminating in an in-person collaborative build](half-year-online-design-workshop-strategy.md)
 - [Structure game-based simulation training as interactive lectures followed by timed competitive rounds with debriefing](competitive-game-based-simulation-strategy.md)
+- [Integrate multiple low-frequency procedural domains within one multidisciplinary hands-on workshop rather than separate single-skill courses](integrated-multidomain-hands-on-skills-workshop.md)
 
 ## Examples
 -

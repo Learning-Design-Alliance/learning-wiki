@@ -42,7 +42,7 @@ sources:
 # Autonomy
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 88 claims (48 for, 37 mixed, 3 against) · 77 studies (21 causal, 16 associational, 14 review, 10 theoretical, 6 qualitative, 6 design, 4 quant-synthesis), `q1`–`q4` · 11 of 77 report an effect size · 80 claims rest on one study
+> **Evidence** · 89 claims (49 for, 37 mixed, 3 against) · 78 studies (21 causal, 17 associational, 14 review, 10 theoretical, 6 qualitative, 6 design, 4 quant-synthesis), `q1`–`q4` · 11 of 78 report an effect size · 81 claims rest on one study
 
 ## Conditional relationship
 
@@ -181,6 +181,7 @@ Read against the model on 2026-10-19. Of the eighteen claims that had gathered h
 - [Contextualization, personalization, and choice each improved children's learning of order-of-operations material on a delayed written posttest](../claims/cordova-lepper-1996-motivational-context-learning.md) [+W] — attached 2026-12-12 from Cordova et al. (1996), which proposed "Offer learners choice over instructionally incidental features of learning activities".
 - [In a pilot experiment, the purpose manipulation increased the personal meaningfulness of tedious academic tasks relative to a neutral control](../claims/purpose-manipulation-increases-task-meaningfulness.md) [+W] — attached 2026-12-13 from Yeager et al. (2014), which proposed "Design purpose interventions to catalyze students' own reflections rather than telling them what their purpose should be".
 - [Autonomy-supportive practices, including homework choice, increase engagement, intrinsic motivation, and test performance](../claims/autonomy-support-choice-engagement-motivation.md) [+W] — attached 2026-12-13 from Lisa Linnenbrink-Garcia et al. (2016), which proposed "Support students' autonomy through opportunities for student decision making and direction"; tests this page's relationship.
+- [Autonomy-supportive climate is positively associated with academic self-efficacy among STEM students in both the overall model and both gender groups](../claims/autonomy-climate-associated-self-efficacy-stem.md) [+W] — attached 2026-12-17 from Navarro Ricardo et al. (2026), which proposed "Supporting STEM students' autonomy and metacognitive strategy use may strengthen academic self-efficacy in both men and women".
 
 ## Objective and learner-valued goal
 

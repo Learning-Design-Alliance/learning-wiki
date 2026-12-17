@@ -56,3 +56,4 @@ Supervisor interview data (Supervisor 9, Kasaï-Oriental) in the Challenges in h
 - [Heavy workload, frequent staff rotation out of the labor ward, and lack of clean working equipment are barriers to successful neonatal resuscitation in this low-resource setting](workload-rotation-equipment-barriers-resuscitation.md) — related
 - [The proposed tailoring approach is contingent on supervisors accurately perceiving individual barriers, an ability expected to vary across supervisors and situations](tailoring-contingent-on-supervisor-barrier-perception.md) — related
 - [Midwifery faculty shortage and heavy workload hindered skills teaching, student supervision and mentoring](midwifery-faculty-shortage-workload-barrier.md) — related
+- [Participants reported heavy clinical workloads, supply chain deficiencies and difficulty following English-only materials when applying and sustaining new skills](lrp-sustainability-barriers-nepal.md) — related

@@ -71,3 +71,4 @@ Quasi-experimental comparison of 42 observation-group and 38 control-group third
 - [The experimental group earned significantly higher grades in all four clinical skills tested in the OSCE than the control group](formative-assessment-osce-score-advantage.md) — related
 - [Midwifery students taught with the \"typical case discussion and scenario simulation\" mode report higher course satisfaction than traditionally taught students](course-satisfaction-higher-case-scenario-mode.md) — related
 - [OMP/FC and traditional teaching show no significant difference in basic skill operation at exit examination](omp-fc-basic-skill-operation-no-difference.md) — related
+- [First-year nursing students taught with the combined virtual simulation–PAD model scored higher on the final composite course score than traditionally taught peers, but the difference was not statistically significant](pad-virtual-simulation-no-significant-score-difference.md) — related

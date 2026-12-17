@@ -50,3 +50,5 @@ Coefficients of determination and Stone-Geisser Q2 reported for the final struct
 - [Academic engagement relates to auto-perceived academic performance but not to auto-perceived score](engagement-related-to-pap-not-oap.md) — related
 - [General self-efficacy and satisfaction with e-learning jointly predict perceived academic performance among nursing students in synchronous virtual learning](self-efficacy-elearning-satisfaction-predict-perceived-academic-performance-nursing.md) — related
 - [Internet abusive use predicts variance in both academic performance and academic burnout in multivariate regression](internet-abusive-use-regression-predicts-burnout-gpa.md) — related
+- [Resilience, emotional burnout, and atychiphobia jointly explain 26.1% of variance in clinical skill scores, with resilience showing the largest standardized association](regression-model-explains-26-percent-clinical-skill-variance.md) — related
+- [Emotional burnout and atychiphobia are each negatively correlated with clinical skill performance among nursing students](burnout-atychiphobia-negatively-correlated-clinical-skill.md) — related

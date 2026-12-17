@@ -50,7 +50,8 @@ The article proposes structured, feedback-based interpretation training in which
 - [After 200 feedback-based cases, urology and radiology trainees reach similar final PI-RADSv2.1 agreement matching inter-expert agreement](../claims/similar-final-performance-across-specialties.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Sequence cases from classic to ambiguous and require two full case-review cycles within one month](graduated-case-sequence-two-cycle-completion.md)
 
 ## Examples
 -

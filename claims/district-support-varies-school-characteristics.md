@@ -54,3 +54,4 @@ Survey findings on district support (Figure 8) by school characteristics; the ar
 - [Access to mentors and coaches is inequitably distributed, with high-poverty schools far less likely to have supported principals](mentor-coach-access-inequity-poverty.md) — related
 - [School leaders in higher-wealth schools are more likely to attend high-quality principal preparation programs, creating inequitable access](prep-quality-varies-by-school-wealth.md) — related
 - [Educators report that district and school support for TPE is more helpful than state support](school-district-support-valued-over-state-support-for-tpe.md) — related
+- [The association between support increases and outcomes is moderated by school poverty and racial composition](support-outcome-moderators-poverty-race.md) — related

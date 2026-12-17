@@ -55,3 +55,5 @@ Cross-sectional survey of 291 medical students using scenario-based vignettes sc
 - [Residents know avulsed-tooth storage media well but only 29.3% identify the correct 2-week splinting duration](tdi-knowledge-storage-media-strong-splinting-gap.md) — related
 - [Nursing students' knowledge of avulsion management is inadequate: only four students would reinsert an avulsed tooth](nursing-students-avulsion-management-inadequate.md) — related
 - [Across international surveys, avulsion-management knowledge scores are consistently lower than scores for other dental trauma](avulsion-scores-lower-than-other-trauma-internationally.md) — a broader claim this one bears on
+- [Conceptual dental-trauma items showed high accuracy while operative, action-based items showed markedly low accuracy](conceptual-versus-operative-knowledge-gap-dental-trauma.md) — related
+- [Only 28.3% of surveyed emergency physicians identified cold milk as the most suitable readily available storage medium for an avulsed permanent tooth, and 34.5% reported no prior knowledge](ed-physicians-avulsion-storage-medium-gap.md) — related

@@ -71,3 +71,4 @@ Figure 1 plots release date against accuracy for each service; the text states a
 - [GPT-4 passed medical licensing examinations in 26 of 29 cases and outperformed average medical students in 13 of 17 cases, while GPT-3.5 passed in only 10 of 26 and surpassed students in 4 of 14](gpt4-pass-and-student-comparison-rates.md) — related
 - [GPT-4 achieves the highest pooled accuracy among LLMs (81%), significantly outperforming GPT-3.5 (60%)](gpt4-highest-accuracy-81-outperforms-gpt35.md) — related
 - [GPT-4 achieves passing accuracy on USMLE Steps 1–3 (mean 86%), significantly exceeding GPT-3.5 (mean 56%)](gpt4-usme-passing-accuracy-exceeds-gpt35.md) — related
+- [GPT-5.5 achieved the highest mean overall accuracy on the 107th JNLEP, followed by Gemini 3.5 Flash and Claude Opus 4.8, all near saturation](gpt55-highest-mean-accuracy-107th-jnlep.md) — related

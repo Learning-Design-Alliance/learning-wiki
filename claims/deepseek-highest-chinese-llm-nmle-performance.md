@@ -69,3 +69,6 @@ Chi-square tests of DeepSeek's overall accuracy against each other Chinese model
 - [Across all question types and languages, Doubao-1.5-pro achieved the highest accuracy (92.0% ± 1.3%) and ChatGPT-4o the lowest (82.8% ± 3.7%) among six LLMs benchmarked](doubao-highest-chatgpt4o-lowest-accuracy.md) — related
 - [GPT-4 and DeepSeek performed comparably on the NMLE, and both far exceeded GPT-3.5](gpt4-and-deepseek-comparable-both-beat-gpt35.md) — related
 - [Chinese-language optimization gives DeepSeek no measurable advantage over ChatGPT on the Chinese-language audiologist examination](deepseek-no-chinese-advantage-taqe.md) — related
+- [DeepSeek performance does not differ significantly across the four NMLE units for either model](deepseek-nmle-no-unit-differences.md) — related
+- [Both DeepSeek models passed the Chinese NMLE with excellent scores across all 19 examination years (2004–2022)](deepseek-passes-nmle-all-years.md) — related
+- [DeepSeek-R1-0528 and DeepSeek-V3-0324 show no significant difference in annual average accuracy on the Chinese NMLE (91.2% vs 91.1%)](deepseek-r1-v3-nmle-no-accuracy-difference.md) — related

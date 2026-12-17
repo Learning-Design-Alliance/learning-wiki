@@ -66,3 +66,4 @@ Authors' power analysis in the Discussion: at n = 61,705 the study could have de
 ## Related Claims
 - [Prior comparative studies of live versus video lectures report contradictory results, mostly on restricted curriculum content](prior-live-video-studies-contradictory-restricted.md) — reports the opposite
 - [Video lectures are rated significantly better than live lectures on learning atmosphere, concentration, presence of other students and acoustic intelligibility](video-rated-better-on-atmosphere-concentration-acoustics.md) — related
+- [Unadjusted CBT question-type comparisons favored the video lectures group for Types A and M but not Type Q](cbt-question-type-unadjusted-comparisons.md) — related

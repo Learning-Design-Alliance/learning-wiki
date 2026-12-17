@@ -49,3 +49,4 @@ Longitudinal path model on the KCYPS 2018 Grade 4 cohort (N = 2,387) estimating 
 - [Both private educational expenditure and parent–child communication positively predicted later perceived academic performance](investments-predict-academic-performance-korea.md) — related
 - [Household income indirectly influenced perceived academic performance through private educational expenditure but not through parent–child communication](material-pathway-mediation-significant-korea.md) — related
 - [Household income was not significantly associated with parent–child communication in Korean adolescents](income-not-associated-parent-child-communication-korea.md) — related
+- [Within-family increases in household income predict concurrent gains in academic achievement from Grade 1 to Grade 5, beyond baseline performance](income-gains-predict-academic-growth-french-cohort.md) — related

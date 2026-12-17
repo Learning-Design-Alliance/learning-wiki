@@ -55,6 +55,7 @@ The IMR-SS provided "concurrent real-time multimodal feedback (visual warnings, 
 - [Progressively wean trainees off virtual guidance aids during simulator training](wean-trainees-off-virtual-guides.md)
 - [Provide real-time visual warnings when grip force exceeds a threshold during instrument practice](real-time-grip-force-warning-strategy.md)
 - [Deliver real-time, parameter-specific feedback at the learner's line of sight during live physical-skill practice, then test unassisted](in-situ-ar-guidance-live-skill-training-strategy.md)
+- [Guided-then-unassisted three-attempt simulation protocol with expert reference postures for hands-on procedural skills](guided-unassisted-three-attempt-protocol.md)
 
 ## Examples
 -

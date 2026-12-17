@@ -50,3 +50,4 @@ Transition probability matrix analysis of 135 dVSS trials by 18 surgeons, with H
 - [Gesture-level analysis of surgical task performance is more discriminative of skill than maneuver-level analysis](gesture-level-more-discriminative-than-maneuver-level.md) — related
 - [Expert surgeons perform a surgeon's knot with fewer total gestures than novice surgeons](experts-fewer-gestures-surgeons-knot.md) — related
 - [Maneuver counts do not significantly distinguish expert from novice surgeons, but incomplete maneuvers do](maneuver-counts-not-significant-incomplete-significant.md) — related
+- [Markov Chain Transition Entropy of gesture sequences shows no significant differences across experience levels in simulated VATS lobectomy](sga-markov-transition-entropy-null.md) — related

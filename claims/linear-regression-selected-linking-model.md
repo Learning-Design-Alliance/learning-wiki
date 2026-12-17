@@ -63,3 +63,4 @@ Model comparison on the common student sample using Root-Mean-Square Error (Tabl
 - [Checklist scores significantly predict GRS scores in a high-stakes exit OSCE](checklist-predicts-grs-regression-osce.md) — related
 - [The variable-based linear regression classifier produced the best-performing student performance model, yielding the least MAE, RMSE, RAE and RRSE among the four trained models](variable-based-lrc-best-error-metrics-programming-spm.md) — related
 - [Linear regression trained on simulated student data recovers the injected weight parameters linking five activity inputs to exam performance](regression-recovers-injected-weights-simulated-student-data.md) — related
+- [The PLS model shows out-of-sample predictive power, with lower RMSE than a naive linear-regression benchmark for all endogenous indicators](pls-model-predictive-power-plspredict.md) — related

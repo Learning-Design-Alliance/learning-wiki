@@ -51,3 +51,4 @@ Table 3 t-test row for the clinical communication domain: 2014 RP cohort mean 72
 - [Students trained with role-play activity score higher than control students on a practical history-taking test with a teacher standardized patient](role-play-higher-sp-history-taking-test-score.md) — related
 - [Role-play scores did not correlate with next-day patient-encounter scores when the complaint was the same](same-complaint-no-correlation-roleplay-encounter.md) — related
 - [The 2021 online cohort's affective-domain history-taking scores were significantly better than the 2019 face-to-face cohort's (median 80% vs 70%, p < 0.05), and the blended group outperformed the e-learning group (p < 0.05)](online-cohort-affective-osce-beat-face-to-face.md) — related
+- [SP-first students scored higher overall than AI-first students in an exploratory self-selected sequencing comparison](sp-first-higher-scores-exploratory-sequencing.md) — related

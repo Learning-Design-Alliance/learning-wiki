@@ -71,3 +71,4 @@ Same review synthesis reports the null side: "five studies (15.6%) did not obser
 - [Three of four procedural-skill studies showed I-VR superior to less immersive methods for task performance](ivr-procedural-skill-advantage.md) — related
 - [Most studies comparing HMD-based I-VR with less immersive methods found a significant advantage for I-VR in quantitative learning outcomes](ivr-most-studies-significant-advantage.md) — related
 - [Technology-enhanced simulation may result in superior retention of clinical knowledge and skills compared to traditional teaching methods alone, with durable retention for months to years](simulation-improves-knowledge-retention.md) — related
+- [Evidence on the added value of higher immersion and on VR superiority over conventional training is inconsistent](inconsistent-evidence-immersion-and-vr-superiority.md) — a broader claim this one bears on

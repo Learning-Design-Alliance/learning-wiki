@@ -50,3 +50,4 @@ While engaging with an Olympiad screening dataset, the authors observed that que
 - [Questions with difficulty index close to 0.27 that reach their maximum DI have the highest discrimination power, per the article's theoretical-limit analysis](diff-i-near-0-27-highest-discrimination-potential.md) — related
 - [Student-generated MCQs showed higher item discrimination than AI-generated MCQs, with a small effect size and a majority of AI items in the poor-discrimination band](student-gen-items-higher-discrimination.md) — related
 - [AI-supported SQL questions averaged 11.50/18 versus 6.55/18 for database design, with the most conceptually demanding items most discriminating](ai-coursework-marks-spread-not-ceiling.md) — related
+- [Procedural IPC items respond more to short simulation training than conceptual items, with the sterile field item weakest post-workshop](differential-item-responsiveness-ipc-training.md) — related

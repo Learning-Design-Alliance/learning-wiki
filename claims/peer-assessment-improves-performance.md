@@ -156,3 +156,4 @@ A meta-analysis of 54 control-group studies (141 effect sizes; the abstract's fi
 - [Self-assessment alone may not significantly impact academic performance; effects depend on integration into a broader formative framework](sa-alone-insufficient-for-performance.md) — related
 - [Students' trust in the other as an assessor was positively correlated with their performance gain on the 'relevance of the situation' criterion](trust-other-correlated-relevance-grade-gain.md) — a narrower finding that bears on this claim
 - [Most studies used peer feedback formatively, and multiple evaluations across contexts are recommended](peer-feedback-formative-use-multiple-evaluations.md) — related
+- [ASSESSMENT conditions how feedback is experienced and acted upon, and can both enhance and hinder feedback](assessment-conditions-how-feedback-is-experienced.md) — related

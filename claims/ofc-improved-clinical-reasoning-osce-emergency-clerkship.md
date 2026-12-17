@@ -9,6 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: delirrooyfard-ali-2026
     resource: "https://doi.org/10.1186/s12909-026-09094-x"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` Total mean clinical reasoning scores increased from 25.97 (SD 2.40) to 30.41 (SD 3.37), a mean difference of 4.44 with a large effect size (Cohen's d = 1.51, P < 0.001). [→ Delirrooyfard Ali 2026](#delirrooyfard-ali-2026)
@@ -58,3 +59,8 @@ Quasi-experimental single-group pre-test–post-test study of 45 medical student
 - [Adherence to the flipped classroom pre-reading was 83% (40/48), and non-readers were not excluded](flipped-classroom-adherence-83-percent.md) — related
 - [After a flipped classroom and simulation-based internship, post-intervention self-perceived clinical skill scores were consistently higher across all domains (p < 0.001)](fc-simulation-internship-improved-self-perceived-clinical-skills.md) — related
 - [Self-perceived thoracic examination competence improved across all components after the flipped classroom and simulation internship](thoracic-examination-self-perceived-gains-fc-simulation.md) — related
+- [OFC+CBL learners outperformed SBL learners on three reasoning-focused items: breathing assessment, circulation management, and disability assessment](ofc-cbl-outperformed-sbl-reasoning-items.md) — related
+- [Nursing students taught via OFC+CBL achieved slightly higher post-test knowledge scores than a historical on-site SBL control group](ofc-cbl-slightly-higher-posttest-knowledge-than-sbl.md) — related
+- [OFC+CBL students' self-reported confidence in conducting a neurotrauma primary survey increased significantly after the intervention](ofc-cbl-confidence-increase-self-reported.md) — related
+- [Within the OFC+CBL group, knowledge scores increased significantly from pre-test to post-test](ofc-cbl-within-group-knowledge-gain.md) — related
+- [AI-assisted platform training was followed by a substantial pre-to-post diagnostic score gain in the experimental resident group (P = 0.002, Cohen’s d=-1.44)](ai-platform-breast-ultrasound-experimental-gain.md) — related

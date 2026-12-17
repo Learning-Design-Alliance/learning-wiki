@@ -28,7 +28,7 @@ sources:
 # Flipped Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 264 claims (168 for, 90 mixed, 6 against) · 171 studies (111 causal, 24 quant-synthesis, 13 review, 12 design, 6 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 49 of 171 report an effect size · 252 claims rest on one study
+> **Evidence** · 266 claims (170 for, 90 mixed, 6 against) · 172 studies (112 causal, 24 quant-synthesis, 13 review, 12 design, 6 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 50 of 172 report an effect size · 254 claims rest on one study
 
 ## Conditional relationship
 
@@ -305,6 +305,8 @@ Claims from the calculus study behind a core claim, read on 2026-10-15 and left 
 - [The flipped classroom benefit in respiratory pathophysiology was significant only for students scoring below the median in general pathology](../claims/fc-benefit-below-median-students.md) [+W] — attached 2026-12-13 from J. Ignacio Herrero (2019), which proposed "Target flipped classroom implementation at students in the mid-low performance range, who appear to benefit more"; tests this page's relationship.
 - [After the flipped classroom, 20-year-old students but not older students improved significantly in respiratory pathophysiology, with the maximum gain in male below-median 20-year-olds](../claims/fc-age-academic-delay-moderation.md) [~W] — attached 2026-12-13 from J. Ignacio Herrero (2019), which proposed "Target flipped classroom implementation at students in the mid-low performance range, who appear to benefit more"; tests this page's relationship.
 - [More flipped-classroom students agreed the course improved learning motivation, understanding of material, and examination preparation](../claims/flipped-classroom-motivation-understanding-exam-prep.md) [+M] — attached 2026-12-13 from Tang Fen et al. (2017), which proposed "Ophthalmology flipped classroom pattern: pre-class video and materials with team presentations and facilitated in-class discussion"; tests this page's relationship.
+- [Preventive medicine undergraduates in a MOOC-based flipped classroom cohort achieved higher mean final examination scores than the lecture-based cohort](../claims/mooc-flipped-higher-mean-exam-score.md) [+M] — attached 2026-12-17 from Ding Haofeng et al. (2026), which proposed "Three-phase MOOC-based flipped classroom model: knowledge transfer before class, internalization during class, expansion after class"; tests this page's relationship.
+- [The pass rate (score ≥ 60) was significantly higher in the MOOC-based flipped classroom group than in the lecture-based group](../claims/mooc-flipped-higher-pass-rate.md) [+W] — attached 2026-12-17 from Ding Haofeng et al. (2026), which proposed "Three-phase MOOC-based flipped classroom model: knowledge transfer before class, internalization during class, expansion after class"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

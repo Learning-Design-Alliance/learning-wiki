@@ -47,3 +47,4 @@ Meta-regression of the pooled sub-studies found the attenuation-correction facto
 ## Related Claims
 - [SJT validity coefficients show no significant association with test medium (video vs text), cross-sectional design, or one-off vs longer-term assessment](sjt-validity-null-moderators-medium-design-period.md) — related
 - [Postgraduate selection studies report larger SJT validity coefficients than undergraduate studies](sjt-validity-larger-postgraduate-settings.md) — related
+- [Publication type, outcome type and outcome assessment stage did not significantly moderate CR‐SJT validity](cr-sjt-non-significant-moderators.md) — related

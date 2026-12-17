@@ -53,3 +53,4 @@ The article's risk analysis argues this concern is especially relevant for LLM-b
 - [Unstructured LLM use risks cognitive offloading that displaces effortful thought and weakens argument construction](unstructured-llm-use-cognitive-offloading.md) — related
 - [Miscalibrated self-assessment in learners risks cognitive bias, clinical reasoning errors, and adverse patient outcomes (theoretical argument)](dunning-kruger-overconfidence-clinical-risk.md) — related
 - [De-biasing strategies are judged insufficient for improving trainees' monitoring of clinical reasoning](de-biasing-insufficient-clinical-reasoning-monitoring.md) — related
+- [Lay readers overtrust fluent AI-generated medical text, rating it as accurate as physicians' own responses](lay-readers-overtrust-fluent-ai-medical-text.md) — a narrower finding that bears on this claim

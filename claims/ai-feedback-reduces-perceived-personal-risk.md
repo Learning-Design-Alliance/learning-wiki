@@ -70,3 +70,5 @@ The review reports, citing multiple studies, a paradox in the AI-feedback litera
 - [Initial stress about the electronic test dissipated over time, with some students finding the computer-lab environment reduced test anxiety](electronic-test-stress-dissipates.md) — related
 - [Chatbots show significant promise in reducing learners’ speech-related anxiety because they act as non-threatening interlocutors](chatbots-reduce-speech-related-speaking-anxiety.md) — related
 - [Students report reduced language anxiety and higher confidence when practicing English with AI tools](ai-practice-reduced-language-anxiety-confidence.md) — related
+- [AI feedback was associated with self-efficacy gains and anxiety reduction, but post hoc between-group contrasts were not significant and confidence can also decline](ai-feedback-confidence-outcomes-mixed-no-competence-evidence.md) — related
+- [Feedback separated from ASSESSMENT, as in coaching clearly distinguished from evaluation, fosters psychological safety and openness about weaknesses](feedback-without-assessment-fosters-psychological-safety.md) — related

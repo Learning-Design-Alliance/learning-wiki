@@ -48,3 +48,6 @@ Blinded video ratings by two evaluators in the 30-participant simulation study (
 ## Related Claims
 - [CHOLE-VOP checklist scores significantly discriminate psychomotor performance across novice, intermediate, and expert experience levels in a simulated laparoscopic cholecystectomy module](chole-vop-checklist-discriminates-experience-levels.md) — reports the opposite
 - [GRS summed scores and final competency ratings effectively discriminate between experience levels in the simulated cholecystectomy module](chole-vop-grs-final-rating-discriminate-levels.md) — related
+- [Simulator checklist scores discriminate PTED experience levels, with novice scores significantly lower than intermediate and experienced groups](simulator-checklist-discriminates-experience.md) — reports the opposite
+- [Simulator GRS scores discriminate PTED experience levels, with novice scores significantly lower than intermediate and experienced groups](simulator-grs-discriminates-experience.md) — related
+- [Ordinal clinical PTED experience correlates positively with checklist and GRS scores and negatively with duration and fluoroscopy count](experience-correlates-with-simulator-performance.md) — reports the opposite

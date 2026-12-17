@@ -100,3 +100,5 @@ Mann-Whitney U tests comparing process assessment and final examination scores b
 - [Objective structured clinical examination scores were higher under outcome-based education than traditional teaching in the Mongolian pediatric nursing quasi-experiment](obe-higher-osce-score.md) — related
 - [No significant difference between groups on the second (final) exam, with the control group's median higher](srl-lms-no-final-exam-difference.md) — reports the opposite
 - [Blended task-oriented flipped classroom students achieved significantly higher final-exam academic performance than traditional-lecture students in the Fundamentals of Nursing course](tfc-higher-academic-performance-nursing.md) — related
+- [CBL-based blended teaching associated with higher final exam and overall scores than traditional instruction, while the control group scored higher on regular grades](cbl-blended-higher-final-overall-scores.md) — reports the opposite
+- [The pass rate (score ≥ 60) was significantly higher in the MOOC-based flipped classroom group than in the lecture-based group](mooc-flipped-higher-pass-rate.md) — related

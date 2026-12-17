@@ -69,3 +69,5 @@ Qualitative focus-group study: six in-person focus groups with 47 BSN students a
 - [Participants reported significant gains in communication skills, comfort providing verbal feedback, and reflection on their own learning](sat-communication-feedback-reflection-gains.md) — related
 - [PBL curricula instill more confidence in social and communication skills among undergraduate medical students](pbl-confidence-social-communication-skills.md) — related
 - [SP educators' often-unseen methodological expertise underpins the effectiveness and safety of simulation-based learning yet remains underrepresented in scholarship](sp-educator-hidden-expertise-underpins-simulation.md) — related
+- [Age-simulation standardized patients are perceived as authentic and evoke familial associations that heighten empathetic engagement](sp-age-simulation-authenticity-familial-associations.md) — related
+- [SP scenarios with video reflection improve empathy and caring behaviors, but gaps persist between students' intended and observed behaviors](sp-empathy-caring-intent-observation-gap.md) — related

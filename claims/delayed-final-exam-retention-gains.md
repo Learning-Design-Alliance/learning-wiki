@@ -50,3 +50,4 @@ Analysis of six SLP-related multiple-choice questions versus 74 other questions 
 - [Scores on final exam questions covering topics learned in both lab and lecture showed no significant difference from lecture-only questions, suggesting the SLP gains were not due to repeated exposure alone](repeated-exposure-control-null-result.md) — related
 - After approximately 12 weeks of embedded support, underprepared students significantly outperformed college-ready peers on late-semester common questions — related
 - [Across five units and 15 objectives, students scored higher on the examination question for the objective they had prepared and taught than students who taught other objectives, in non-randomised groups analysed per student](peer-teachers-outperform-peer-learners-assigned-objective.md) — related
+- [Delayed knowledge retention did not differ significantly between custom GPT and traditional preparation](custom-gpt-delayed-retention-null.md) — related

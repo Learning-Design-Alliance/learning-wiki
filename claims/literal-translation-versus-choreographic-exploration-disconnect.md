@@ -9,6 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2021
+source_checked: 2026-12-17
 sources:
   - id: baljon-2021
     resource: "https://doi.org/10.48550/arXiv.2106.03992"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Although dance students tried to use scientific principles to inspire choreographic thought, most science students focused on straightforward translation of concepts into choreography, and this disconnect was hard to overcome in the limited shared time. [→ Baljon 2021](#baljon-2021)

@@ -65,3 +65,4 @@ Independent-samples t test comparing GPA between good (PSQI ≤ 5) and poor (PSQ
 - [Good sleepers obtain significantly higher average academic grades than poor sleepers among nursing students](good-sleepers-higher-grades-nursing-students.md) — a narrower finding that bears on this claim
 - [Not meeting age-based sleep recommendations is associated with lower GPA among university students](inadequate-sleep-lower-gpa-university-students.md) — related
 - [University students with poor sleep quality obtain lower academic scores than students with good sleep quality](poor-sleep-quality-lower-academic-scores.md) — related
+- [Students with good sleep quality had a significantly higher mean GPA than students with poor sleep quality (d = 0.628)](good-sleep-higher-gpa-lebanese-university-students.md) — possibly the same claim (merge candidate)

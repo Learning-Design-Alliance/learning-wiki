@@ -39,7 +39,8 @@ VLab-HV organizes the virtual space into functional zones that serve different p
 - 
 
 ## Related Designs
-- 
+
+- [Six-space sequential assessment structure (ENTER–EXPLORE–ENGAGE–EVALUATE–EVOLVE–EXIT)](educaplay-six-space-assessment-structure.md)
 
 ## Examples
 -

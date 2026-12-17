@@ -139,6 +139,8 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Integrate EBM, clinical decision-making, nutrition, exercise, and personalized patient care in one active collaborative session rather than separately](../designs/integrate-ebm-nutrition-decision-making-active-session.md)
 - [Online-only eight-week competency-based medical course with virtual patient encounters (Microsoft Teams, BYOD)](../designs/online-only-competency-course-teams-virtual-patients.md)
 - [WeChat-based school-family-hospital collaborative communication mechanism (SFHC)](../designs/wechat-sfhc-collaborative-mechanism.md)
+- [EBVM written assignment and rounds on the DERM and FAMS clinical rotations](../designs/ebvm-clinical-rotation-assignment-derm-fams.md)
+- [Five-step operationalization of evidence-based veterinary medicine as sequential clinical competencies](../designs/ebvm-five-step-operationalization-framework.md)
 
 ## Key Sources
 - Albarqouni Loai, Hoffmann Tammy, Glasziou Paul. (2018). Evidence-based practice educational intervention studies: a systematic review of what is taught and how it is measured. BMC Medical Education. https://doi.org/10.1186/s12909-018-1284-1

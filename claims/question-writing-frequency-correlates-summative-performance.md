@@ -49,3 +49,4 @@ Observational correlation analysis of two undergraduate medical cohorts (n=603) 
 - [PeerWise activity spikes before examinations and students report using it to reinforce knowledge close to exams](peerwise-activity-spikes-before-exams.md) — related
 - [PeerWise users performed significantly better on summative examinations than non-users](peerwise-users-outperform-non-users-summative.md) — related
 - [In a cohort study, frequency of writing, answering, and commenting on peer MCQs correlated with summative exam performance, and PeerWise users outperformed non-users](peerwise-engagement-correlates-exam-performance.md) — a broader claim this one bears on
+- [Frequency of practice scenarios is positively associated with summative practical exam performance in paramedicine students](simulation-frequency-exam-score-correlation-paramedicine.md) — related

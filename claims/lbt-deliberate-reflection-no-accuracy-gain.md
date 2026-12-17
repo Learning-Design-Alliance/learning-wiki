@@ -54,3 +54,4 @@ Test-phase one-way ANOVAs in the randomized experiment (56 residents, learning-b
 - [Adding reflection phases to simulation-based learning with virtual patients yields no added benefit for learning to diagnose accurately in undergraduate medical students](reflection-phases-no-added-benefit-virtual-patients.md) — related
 - [The hypothetico-deductive approach yields slightly better delayed diagnostic accuracy than small-group self-explanation when learning clinical cases](hypothetico-deduction-outperforms-small-group-self-explanation-diagnostic-accuracy.md) — related
 - [Deliberate reflection on clinical cases increases medical students' engagement in a subsequent learning activity, measured as study time](deliberate-reflection-increases-study-time.md) — related
+- [Structured education with hands-on practice outperformed no training and theory-only instruction](hands-on-pocus-practice-beats-theory-only.md) — related

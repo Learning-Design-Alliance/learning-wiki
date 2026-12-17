@@ -66,6 +66,7 @@ The article recommends integrating AI simulated patients into undergraduate curr
 - [Use VS as a supplement to, not a replacement for, hands-on clinical practice, and keep VS learning voluntary](vs-supplement-not-replacement-voluntary.md)
 - [Use metaverse-based simulation as a partial supplement replacing limited clinical psychiatric practice](metaverse-simulation-partial-clinical-practice-replacement.md)
 - [Use LLM-simulated patient practice as a supplementary tool alongside traditional simulation education](llm-simulated-patients-as-supplementary-tool-strategy.md)
+- [Use DeepSeek as a supplementary intelligent tutoring tool for text-based medical education dialogues](deepseek-intelligent-tutoring-medical-education-strategy.md)
 
 ## Examples
 -

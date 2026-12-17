@@ -72,3 +72,4 @@ Same differential analysis; the article states "the NM competence score of nurse
 - [Divorced nurses show lower patient safety competency in the primary model, an exploratory finding](divorced-nurses-lower-psc-exploratory.md) — related
 - [Higher GPA, unmarried status and more positively perceived orientation programs are associated with higher readiness for practice](gpa-marital-status-orientation-predict-readiness.md) — related
 - [Unmarried residents and residents without children scored higher on total MHLS and belief subscale than married residents and parents](unmarried-childless-residents-higher-mhls.md) — related
+- [Nurses aged over 35, with at least 10 working years, senior titles, head-nurse-or-above posts, male gender, monthly income of at least 10,000 CNY, high NM familiarity, and narrative nursing training experience scored higher on narrative competence](senior-experienced-male-higher-narrative-competence-china.md) — related

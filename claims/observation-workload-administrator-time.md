@@ -49,3 +49,4 @@ Spring 2013 administrator surveys. Based on reported time and observation counts
 - [Teacher and administrator perceptions of REACH changed little between Year 2 and Year 3 of implementation](reach-perceptions-stable-year-two-to-year-three.md) — related
 - [Administrators' dual role as evaluator and coach can undermine the observation process's professional learning benefits](dual-evaluator-coach-role-undermines-learning.md) — related
 - [Fragmented data systems made intervention planning slow and burdensome, with educators spending 2-3 hours building a single student intervention plan](fragmented-data-systems-slow-intervention-planning.md) — related
+- [Monthly teaching-workload statistics compilation time descriptively decreased from about 2 hours to 0.17 hours after implementation](workload-compilation-time-descriptive-decrease.md) — related

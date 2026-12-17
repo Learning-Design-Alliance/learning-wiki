@@ -52,3 +52,4 @@ Subgroup analysis of the 15 trials by comparator type, reported in Table 2. The 
 - [VR shows no difference from traditional learning on postintervention attitude scores, and satisfaction findings are inconclusive](vr-attitude-satisfaction-inconclusive.md) — related
 - [VR produces a large improvement in postintervention cognitive skills compared with traditional learning (SMD=1.12)](vr-large-skill-gains-versus-traditional-learning.md) — related
 - [VR improves postintervention skills compared with other digital education, favoring the VR group (SMD=0.5)](vr-skills-versus-other-digital-education.md) — related
+- [Effects are consistent across intervention types: clinical simulation (SMD 0.46), VR (SMD 0.47), and AR/MR (SMD 0.44) with no statistically significant subgroup differences](empathy-effect-consistent-across-modalities.md) — related

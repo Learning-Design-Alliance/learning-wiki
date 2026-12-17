@@ -60,3 +60,4 @@ Meta-analysis of educational status as a factor associated with nurses' palliati
 - [Genomic knowledge scores increase with level of academic preparation and differ by nursing role](genomic-knowledge-scores-education-gradient.md) — related
 - [ICU nurses' educational level is significantly associated with eye care knowledge scores, with postgraduate nurses scoring highest](icu-nurse-education-level-eye-care-knowledge.md) — related
 - [Socio-demographic characteristics show no significant association with post-intervention learning except that BSc-degree nurses improved more than Diploma holders in leadership and communication](bsc-nurses-greater-leadership-learning-gains.md) — related
+- [ICU nurses in Timor‐Leste showed low palliative care knowledge, with almost none having received formal palliative care training](low-palliative-knowledge-no-training-timor-icu-nurses.md) — related

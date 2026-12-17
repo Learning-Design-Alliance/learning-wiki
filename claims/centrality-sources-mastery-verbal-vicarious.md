@@ -88,3 +88,4 @@ Across the disaggregated models testing each centrality measure separately again
 - [Structural models including the PageRank centrality variable explain significantly more variance than otherwise similar models without it](centrality-improves-model-fit.md) — related
 - [Disciplinary experience in cloud physics is the participant characteristic that most strongly differentiates conceptual-network structure](experience-most-differentiates-cloud-physics-networks.md) — related
 - [The most often targeted sources of self-efficacy were mastery, vicarious, and social persuasion experiences in combination](most-often-targeted-sources-self-efficacy-combination.md) — related
+- [Ash the Advocate made gains in TK, TPK, and TCK self-efficacy through mastery and vicarious experiences, social persuasion, and psychological states, including successful use of a field data collection app](ash-advocate-tk-tpk-tck-gains.md) — related

@@ -53,3 +53,4 @@ Operative-time comparison by surgeon level in the retrospective multicenter coho
 - [Trainee-performed laparoscopic pyloromyotomy takes modestly longer than specialist-performed cases (median +5 minutes)](trainee-lp-longer-operative-time.md) — related
 - [Trainee first-operator AVR and MVR cases had longer cardiopulmonary bypass and cross-clamp times than consultant cases, without increased early mortality or morbidity](trainee-cases-longer-operative-times-no-harm.md) — related
 - [Postoperative complication rates were low and did not differ significantly between resident- and attending-performed procedures, though resident-performed CL showed a numerically higher rate](complication-rates-resident-attending-comparable.md) — related
+- [In the single-center cohort, resident-performed reversals had shorter operative times and hospital stays, and residents more often performed direct stoma closure](resident-reversals-shorter-operative-time-and-stay.md) — related

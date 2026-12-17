@@ -48,6 +48,7 @@ The article reports that prompt engineering enables ChatGPT to support instructi
 - [Use GPT-4o to analyze and reason through students' incorrect answers in case-based teaching with medical images, with human validation of its output](gpt4o-case-based-error-analysis-strategy.md)
 - [Validate ChatGPT-generated learning content through instructor review before giving it to residents](instructor-validation-of-chatgpt-content.md)
 - [Radical constructivist MARSGs require mindful development and instructor oversight to ensure learning](radical-constructivist-marsg-oversight.md)
+- [Expert-supervised AI-assisted virtual patient authoring via constrained prompting and iterative follow-up prompting](expert-supervised-iterative-prompting-vp-authoring.md)
 
 ## Examples
 -

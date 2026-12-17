@@ -79,3 +79,4 @@ Survey of all 72 students with a 100% response rate, rated on five-point Likert 
 - [SEEQ teaching quality evaluation scores showed no statistically significant differences between the segmented and traditional teaching groups](segmented-teaching-no-seeq-difference.md) — related
 - [Learning satisfaction is significantly higher under ChatGPT-supported personalized adaptive learning than under traditional teaching](chatgpt-pal-learning-satisfaction-gain.md) — related
 - [GPT-group students reported greater self-directed learning, enthusiasm, communication-feedback gains, and interview logical reasoning, and lower interview anxiety, than control students](gpt-group-higher-engagement-lower-anxiety.md) — related
+- [Participant feedback scores do not differ significantly across experience groups and are uniformly favorable](simulator-feedback-favorable-no-group-difference.md) — related

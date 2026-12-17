@@ -54,3 +54,4 @@ Review's mapping of technological formats (RQ4). The review reports that "virtua
 - [HCD workshops with providers co-created context-specific solutions including laminated dosage charts and peer-led simulations](hcd-co-created-mgso4-solutions.md) — related
 - [Virtual patient platform plus mind mapping improves reported learning efficiency versus conventional teaching](dxr-mindmap-learning-efficiency.md) — related
 - [Post-intervention, a majority of students preferred the virtual learning module over traditional teaching and VR headset over desktop delivery](post-intervention-preference-vl-and-vr.md) — related
+- [VR systems in orthopedic education are technologically heterogeneous, with semi-immersive platforms predominating across 77 distinct platforms](semi-immersive-vr-platforms-predominate-orthopedic.md) — related

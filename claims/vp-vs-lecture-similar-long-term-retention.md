@@ -60,3 +60,4 @@ In the same randomized trial, 81% of participants (n=138) completed both tests, 
 - [Knowledge retention over 10 weeks did not differ significantly between didactic and asynchronous instruction](similar-retention-didactic-asynchronous.md) — related
 - [PB-ARS shows no statistically significant effect on long-term (10-week) retention of orthodontic knowledge](pb-ars-no-significant-long-term-retention.md) — related
 - [No statistically significant differences between the four teaching methods at the five-to-seven-week long-term memory test](no-long-term-memory-differences-four-methods.md) — related
+- [Knowledge/retention outcomes favored AI-enhanced virtual patients in all studies measuring them (3/3), though based on few studies](ai-vp-knowledge-retention-favor-ai.md) — reports the opposite

@@ -13,7 +13,7 @@ generated:
 # Social Presence
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 55 claims (39 for, 15 mixed, 1 against) · 45 studies (10 causal, 9 review, 8 qualitative, 7 associational, 6 design, 3 theoretical, 2 quant-synthesis), `q1`–`q3` · 6 of 45 report an effect size · 52 claims rest on one study
+> **Evidence** · 56 claims (40 for, 15 mixed, 1 against) · 46 studies (10 causal, 9 review, 8 qualitative, 7 associational, 7 design, 3 theoretical, 2 quant-synthesis), `q1`–`q3` · 6 of 46 report an effect size · 53 claims rest on one study
 
 ## Conditional relationship
 
@@ -129,6 +129,7 @@ Claims and sources this page touches that have not been read against the model a
 - [Social isolation was a recurring experience for hybrid students attending live-streamed lectures, including unawareness of remote students by some lecturers](../claims/hybrid-student-social-isolation.md) [+W] — attached 2026-11-07 from Joyce P et al. (2025), which proposed "Sustain ongoing, responsive programme engagement with hybrid students and build lecturer capacity for inclusive synchronous delivery, because hybrid learning alone does not guarantee an inclusive environment".
 - [Learners report more positive emotions, satisfaction, and enjoyment toward instructor-present videos than instructor-absent videos](../claims/instructor-presence-positive-affective-outcomes.md) [+W] — attached 2026-12-01 from Hamza Polat (2023), which proposed "Include instructor presence in videos primarily for affective benefits, not cognitive gains".
 - [Undergraduate students receiving video-feedback with audible or visible instructor presence outperformed those receiving written feedback on course achievement, with no significant difference between the two video formats](../claims/video-feedback-outperforms-written-academic-achievement.md) [+W] — attached 2026-12-12 from Máñez et al. (2025), which proposed "Deliver generic feedback to large cohorts in digital courses as video-feedback featuring the instructor’s audible or visual presence"; tests this page's relationship.
+- [Perceived being-known matters more than actual recall: name tents led 78 per cent of a 185-student class to believe the instructor knew their name when only 53 per cent could be recalled](../claims/name-tents-perceived-being-known.md) [+W] — attached 2026-12-17 from Nordmann E (2026), which proposed "Reduce anonymity and foster peer connection and belonging through small, repeated, low-cost occasions for interaction".
 
 ## Objective and learner-valued goal
 

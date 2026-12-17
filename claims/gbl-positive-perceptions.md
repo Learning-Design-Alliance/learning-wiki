@@ -68,3 +68,5 @@ Self-report perception survey of intervention-group participants in the pilot RC
 - [Parents in both groups found the intervention acceptable, valuing the activity booklets, QR-code videos, adapted equipment, and text messages](fit-families-parent-acceptability-qualitative.md) — related
 - [Participants rated the game-based simulation workshop positively, with 73% reporting it helped them acquire new knowledge](sonogames-participant-feedback-ratings.md) — related
 - [Medical students reported high satisfaction with the Chatprogress chatbot game and asked for more games and pedagogical comments](chatprogress-high-satisfaction-survey.md) — related
+- [Self-rated knowledge of GbL is low among instructors and students, yet willingness to adopt it is high](low-gbl-knowledge-high-willingness.md) — related
+- [76.2% of intervention students reported positive perceptions of the puzzle-based GBL experience](positive-perceptions-puzzle-gbl-cardiology.md) — related

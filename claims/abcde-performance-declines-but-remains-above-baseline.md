@@ -55,3 +55,4 @@ Wilcoxon signed-rank comparison of total primary assessment scores of the same 3
 - [PHTLS training significantly improved simulated trauma team performance scores, with a slight decline one year later that remained above baseline](phtls-training-improved-team-performance-scores.md) — related
 - [Among participants who showed improvement, performance remained better 4 weeks post-training than before training in a within-group pre-test-to-post-test comparison](training-benefits-retained-four-weeks.md) — related
 - [Despite decline from post-simulation levels, delayed procedural skill scores remain significantly above pre-simulation baseline](delayed-scores-above-baseline.md) — related
+- [Confidence gains from the simulation course remained significantly above baseline at 6 months for all five procedures](ohns-simulation-confidence-sustained-6-months.md) — related

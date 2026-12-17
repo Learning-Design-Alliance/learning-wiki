@@ -26,7 +26,8 @@ The article frames visual expertise development through network representations 
 - [Number of nodes, number of edges, and average PageRank are significant positive predictors of X-ray reading performance](../claims/node-edge-pagerank-positive-predictors-xray-performance.md) [+M]
 
 ## Related Research Methods
--
+
+- [Eye-tracking metric taxonomy for quantifying visual attention in procedural training](eye-tracking-metric-taxonomy-for-quantifying-visual-attention-in-procedural-training.md)
 
 ## Key Sources
 - Pingjing Yang, Jennifer Cromley, and Jana Diesner. (2025). More Expert-like Eye Gaze Movement Patterns are Related to Better X-ray Reading. https://arxiv.org/abs/2507.18637

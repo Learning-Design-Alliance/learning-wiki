@@ -50,3 +50,4 @@ Cross-sectional self-administered online questionnaire of 514 students in years 
 - [80.9% of health-related faculty students had poor sleep quality (PSQI > 5) when surveyed during the exam period](poor-sleep-quality-prevalence-health-students-giresun.md) — related
 - [Mean PSQI total scores did not differ significantly across disciplines](psqi-total-no-discipline-difference.md) — related
 - 85.2% of the undergraduate sample rated their sleep quality as poor — related
+- [62.1% of university students in Lebanon surveyed reported poor sleep quality](poor-sleep-quality-62-percent-lebanese-university-students.md) — related

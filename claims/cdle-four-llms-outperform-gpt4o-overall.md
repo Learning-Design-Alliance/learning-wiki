@@ -60,3 +60,4 @@ Benchmark of 600 stratified-sampled CDLE multiple-choice questions submitted ind
 - [LLM error profiles differ by model: GPT-4o shows frequent hallucination, Gemini 2.5 Flash systematic visual-interpretation errors, Gemini 2.5 Pro balanced but reasoning-limited performance](model-specific-llm-error-profiles-csat.md) — related
 - [GPT-4o-RAG significantly outperformed GPT-4o in Applied Nutrition and Clinical Nutrition categories but was non-significantly lower in the other five categories it trailed in](gpt4o-rag-category-advantage-clinical-nutrition.md) — related
 - Scaling test-time compute improves LLM reasoning but shows diminishing returns and steeply escalating costs — related
+- [Overall accuracy on DUS Clinical Sciences questions differs significantly across eight deployed LLM-based systems, with ChatGPT-5 Thinking highest (94.26%) and DeepSeek-v3.1 lowest (80.92%)](dus-llm-accuracy-varies-by-model.md) — related

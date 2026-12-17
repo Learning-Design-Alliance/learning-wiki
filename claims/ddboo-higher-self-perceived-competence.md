@@ -57,3 +57,4 @@ Post-teaching questionnaire survey in the randomized comparison, rated on a 5-le
 - [Difference in learning targeted ratings between the DDBOO and LBL groups was not statistically significant](ddboo-learning-targeted-not-significant.md) — reports the opposite
 - [Most DDBOO students reported improved study habits and more dynamic classroom interaction](ddboo-student-feedback-study-habits.md) — related
 - [Students rated learning motivation, understanding, interaction, and clinical skills significantly higher in the PBL–CBL group than in the traditional group](pbl-cbl-higher-survey-ratings-than-lecture.md) — related
+- [Combined holography-CBL teaching outperformed CBL-only teaching on teaching satisfaction, self-directed learning ability, and seven further post-training competency ratings](holography-cbl-higher-satisfaction-self-directed-learning.md) — related

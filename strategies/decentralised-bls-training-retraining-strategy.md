@@ -55,6 +55,7 @@ The authors recommend moving BLS training from a centralised model to decentrali
 - [Sustain certification through dynamic renewal, multi-channel feedback, and a training–certification–motivation–development cycle](dynamic-certification-renewal-cycle-strategy.md)
 - [Use flexible, context-specific BLS training strategies — mobile learning, small-group simulation, train-the-trainer, routine refreshers and remote supervision — in conflict settings](wartime-bls-training-strategies-gaza.md)
 - [Reconsider BLS recertification frequency in light of six-month knowledge decay](reconsider-bls-recertification-frequency.md)
+- [Institutional periodic simulation programs integrated into hospital certification and competency-maintenance policies](strategy-institutional-periodic-simulation-program.md)
 
 ## Examples
 -

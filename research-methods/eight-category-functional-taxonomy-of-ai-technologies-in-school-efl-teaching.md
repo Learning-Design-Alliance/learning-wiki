@@ -30,6 +30,7 @@ The review categorizes the AI tools used across the 22 studies into eight functi
 - [Four-category functional taxonomy of AI tools shaping collaborative learning in higher education](four-category-functional-taxonomy-of-ai-tools-shaping-collaborative-learning-in-higher-edu.md)
 - [Eight-category taxonomy of AI technologies in elementary STEM education](eight-category-taxonomy-of-ai-technologies-in-elementary-stem-education.md)
 - [Seven-dimension framework for analyzing educational chatbot interaction design](seven-dimension-framework-for-analyzing-educational-chatbot-interaction-design.md)
+- [Gaba's 11-dimension taxonomy of healthcare simulation](gabas-11-dimension-taxonomy-of-healthcare-simulation.md)
 
 ## Key Sources
 - Arnab Kundu, Tripti Bej. (2024). Transforming school EFL teaching with AI: A Systematic Review of Empirical Studies. Research Square preprint. https://doi.org/10.21203/rs.3.rs-4805086/v1

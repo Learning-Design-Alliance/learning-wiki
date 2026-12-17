@@ -77,3 +77,4 @@ Same section: students greatly appreciate when teachers slow the pace for questi
 - [The supplemental model risks students skipping online work and course overload](supplemental-model-challenges.md) — related
 - [Students reported problems in the contemplative teaching setting, including teacher-centeredness and difficulty thinking deeply](problems-in-contemplative-classroom.md) — related
 - [Students in the virtual fishbowl format reported feeling time pressure and being overloaded with information because too much content was shared within the limited time frame.](fishbowl-time-pressure-overload.md) — related
+- [Novice and advanced beginner nurses report cognitive overload in nutritional care and demand systematic procedural scaffolding](novice-cognitive-overload-procedural-scaffolding-nutritional-care.md) — related

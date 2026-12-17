@@ -51,3 +51,4 @@ Kruskal–Wallis comparison across three training-participation groups in the su
 - [Self-perceived readiness and confidence at first appointment is associated with managerial competence, with the largest effect for leadership confidence](readiness-confidence-associated-competence.md) — related
 - [The leadership and commitment of administrators and heads of units were fundamental for attendance at the educational programme.](leadership-and-commitment-fundamental-for-programme-attendance.md) — related
 - [New nurse managers in Türkiye report high overall managerial competence (mean 4.44 on a 5-point scale), with most having received no formal managerial training before appointment](new-nurse-managers-high-competence-little-formal-training.md) — related
+- [Prior leadership and management training was associated with higher overall leadership competency and higher The Art dimension scores](prior-leadership-training-higher-competency.md) — related

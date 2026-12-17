@@ -51,3 +51,4 @@ Discussion-level synthesis citing Vannah et al. (2014), a mixed-methods question
 - [Dental hygiene students show significant cultural competence gaps with deaf and refugee populations, attributed to insufficient communication and cultural training](dh-students-cultural-competence-gaps-deaf-refugee.md) — related
 - [A US Delphi study identified 42 competencies for geriatric dental fellowship training across seven domains, with no clear continuity to undergraduate curricula](forty-two-fellowship-competencies-seven-domains.md) — related
 - [Dental hygiene graduates are strong in foundational clinical skills but need more exposure to complex clinical cases during education](dh-complex-case-exposure-gap.md) — related
+- [Professionalism, ethics, and role identity are identified as core attributes of a prepared dental hygienist](professionalism-ethics-role-identity-preparedness.md) — related

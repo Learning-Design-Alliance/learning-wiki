@@ -47,3 +47,4 @@ Chi-square comparison across three training-status groups (theoretical and pract
 ## Related Claims
 - [Knowledge gaps in pneumatic tourniquet safety were largest for IVRA-related systemic toxicity (24% correct) and prolonged-use complications (46.7% correct), while basic technical items showed high accuracy](tourniquet-knowledge-gaps-ivra-prolonged-use.md) — related
 - [Only 35.7% of surveyed Turkish orthopedic physicians reported receiving both theoretical and practical training in pneumatic tourniquet use, while 54.6% reported no formal training](tourniquet-training-majority-untrained-turkey-survey.md) — related
+- [Greater training extent and receiving training were associated with better self-rated preparation, but not with self-efficacy or teaching-skills preparation](training-extent-preparation-associations.md) — related

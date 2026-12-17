@@ -50,3 +50,4 @@ Descriptive organizational-support items in the same cross-sectional survey of 1
 - [Easy access to HREM is rare among Turkish physicians, with most reporting difficult or uncertain access](limited-hrem-access-turkiye-survey.md) — related
 - [Routine inquiry about achalasia symptoms and patient referral are suboptimal among Turkish physicians](suboptimal-symptom-inquiry-referral-achalasia.md) — related
 - [Only 30.2% of surveyed physicians had recent formal TIA training and fewer than one-third reported local referral pathways](tia-training-referral-pathway-exposure.md) — related
+- [Staff most rarely reported an established ECMO referral pathway, routine ARDS care auditing, and lung-ultrasound resources as available, with high uncertainty about their existence](low-reported-availability-ecmo-pathway-auditing.md) — related

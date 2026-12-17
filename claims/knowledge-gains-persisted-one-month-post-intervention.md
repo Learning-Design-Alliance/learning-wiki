@@ -66,3 +66,5 @@ One-month follow-up in the 45-nurse trial showed between-group differences remai
 - [TEE view-interpretation performance declined significantly from 1 week to 1 month after training in both groups](tee-retention-declines-week-to-month.md) — related
 - [Executive function gains from the intervention were partially retained one month later despite significant reduction](ef-gains-partially-retained-one-month.md) — related
 - [Follow-up knowledge scores remained higher in the intervention groups than in the control groups 2 months after the intervention](fcnpe-followup-scores-still-higher.md) — related
+- [Confidence declined between post-course and 6 months for flexible bronchoscopy and cortical mastoidectomy but not for rigid bronchoscopy or tracheostomy](confidence-decay-bronchoscopy-mastoidectomy-6-months.md) — a narrower finding that bears on this claim
+- [Objective anatomy knowledge scores declined slightly from pre- to post-intervention in both metacognitive awareness groups](cpssm-knowledge-slight-decline.md) — related

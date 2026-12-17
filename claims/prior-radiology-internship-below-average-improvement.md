@@ -49,3 +49,4 @@ Exploratory subgroup observation from the correlation section comparing the sing
 - [Individual learning curves vary, with some participants showing temporary fluoroscopy-time increases across sessions](individual-variability-in-simulator-learning-curves.md) — related
 - [Prior angiography experience, not instructional format, showed the most consistent association with objective performance](experience-most-consistent-performance-predictor.md) — related
 - [Fluoroscopy-time reduction is steepest between the third and fourth simulator session](steepest-fluoroscopy-decline-session-three-to-four.md) — related
+- [Simulation training in interventional radiology produces consistent within-learner pre–post improvements, with fluoroscopy time falling 50–72% and procedure time 27–53% across paired-data studies](ir-simulation-prepost-improvements.md) — related

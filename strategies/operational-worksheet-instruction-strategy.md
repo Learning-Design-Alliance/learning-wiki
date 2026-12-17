@@ -46,7 +46,8 @@ The article's closing recommendation is that teachers or lecturers "provide more
 - [After controlling for pretest scores, students taught with the CirGI model achieved higher posttest metacognitive skills scores than students taught with conventional learning](../claims/cirgi-raises-metacognitive-skills-versus-conventional.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Provide teachers an operational DIF-PBL implementation guide with lesson plans, differentiated worksheets, and inclusive assessment rubrics](dif-pbl-operational-teacher-guide.md)
 
 ## Examples
 -

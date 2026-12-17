@@ -49,3 +49,4 @@ Cross-sectional survey analysis comparing total DMD knowledge scores across prof
 - [AMD knowledge differs by professional title on five items, with family medicine specialists demonstrating higher knowledge than general practitioners and residents](amd-knowledge-differs-by-professional-title.md) — related
 - [Working position and department policy, not age, nationality, experience or confidence, predicted consistent SCMR knowledge in multivariate logistic regression](position-and-policy-predict-consistent-scmr-knowledge.md) — related
 - [DMD management and treatment knowledge is the weakest domain, with about a third of participants unsure about glucocorticoid use](dmd-management-knowledge-weakest-domain.md) — related
+- [MIH knowledge scores differed by professional status, with specialist dentists or PhD holders scoring highest and general dentists lowest](mih-knowledge-differs-professional-status.md) — related

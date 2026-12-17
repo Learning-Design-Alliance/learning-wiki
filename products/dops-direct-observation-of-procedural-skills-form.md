@@ -13,7 +13,7 @@ generated:
 # DOPS (Direct Observation of Procedural Skills) form
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 7 claims (6 for, 1 mixed) · 4 studies (3 causal, 1 associational), `q2`–`q3` · 0 of 4 report an effect size · 7 claims rest on one study
+> **Evidence** · 8 claims (7 for, 1 mixed) · 5 studies (4 causal, 1 associational), `q2`–`q3` · 0 of 5 report an effect size · 8 claims rest on one study
 
 ## Description
 A direct-observation clinical procedural-skills assessment form used by teachers to rate learners performing procedures with real patients and provide immediate feedback.
@@ -25,6 +25,7 @@ A direct-observation clinical procedural-skills assessment form used by teachers
 - **DOPS workplace-based assessment tool for OT PGY training**: Direct observation of procedural skills (DOPS) is "a workplace-based assessment tool specifically designed to assess practical skills". It "requires the assessor to directly observe a trainee conducting a procedure, document the evaluation in a checklist, and give feedback to the trainee based on objective findings". In this study it was used to evaluate professional knowledge, skills, and attitude in Taiwanese OT postgraduate year training, rated against Miller's highest level of assessing practical performance in clinical conditions. (Liu Yi-chia et al. (2023))
 - **UK Direct Observation of Procedural Skills assessments covering nontechnical qualities**: The United Kingdom direct observation of procedural skills assessments are workplace-based assessment tools that, according to the article, "assess qualities of leadership, situational awareness, judgement and decision making, and communication in both formative and summative contexts." The article recommends using such formative assessment tools to gauge performance and set future objectives, and suggests incorporating "objective feedback from nursing staff and patients" into the evaluation to reflect and improve practice. (Bollipo Steven et al. (2020))
 - **DOPS three-stage evaluation protocol with structured checklists and feedback**: Direct Observation of Procedural Skills is a clinical evaluation method in which a student performs a procedure on a real patient while an evaluator observes and then gives feedback on strengths and weaknesses. In this trial the intervention group was evaluated through DOPS in three stages: "First stage test: (observation of the skills for 15 minutes and giving feedback for 5 minutes)", a second stage after two weeks emphasizing feedback on strengths and weaknesses, and a third stage after four weeks with final scores. Scoring used researcher-prepared checklists rated 0 (no appropriate behavior) to 4 (excellent). (Habibi Hengameh et al. (2015))
+- **DOPS assessment with 11 domains scored 1–5 by three blinded non-instructor raters, applied separately to RCT and RDI**: The Directly Observed Procedural Skills (DOPS) instrument used in this study consisted of "11 domains: knowledge of indications and related anatomy, obtaining informed consent, pre-operative preparation, anesthesia/analgesia management, operational capability, aseptic technique, appropriate help-seeking, postoperative management, communication skills, humanistic care, and overall performance", each rated on a five-point Likert scale. Three independent non-instructor raters, blinded to allocation and trained in a 4-hour workshop, scored each resident at baseline and course completion; ICC values ranged from 0.82 to 0.93, with the overall-performance ICC at 0.89. Scores for RCT and RDI were analyzed and reported independently to distinguish procedures of different complexity. (Jiang Wen et al. (2026))
 
 ### Claims
 - [DOPS scores of community general-practice residents rose significantly from admission to 2 and 4 weeks of training in one uncontrolled pre-post study](../claims/dops-scores-improve-community-resident-training.md) [+M]
@@ -34,6 +35,7 @@ A direct-observation clinical procedural-skills assessment form used by teachers
 - [Subjectivity is the main disadvantage of DOPS, cited by more than 75% of respondents](../claims/dops-subjectivity-main-disadvantage.md) [~M]
 - [DOPS evaluation produced significantly higher final clinical procedure scores than routine evaluation in nursing students](../claims/dops-higher-final-scores-than-routine-evaluation.md) [+M]
 - [DOPS scores showed an increasing trend across the three evaluation stages in both procedures](../claims/dops-increasing-trend-across-three-stages.md) [+M]
+- [Both PBL groups show significant within-group DOPS improvement across all assessed dimensions for both procedures](../claims/within-group-dops-gains-both-groups.md) [+M]
 
 ## Related Products and Programmes
 -
@@ -44,3 +46,4 @@ A direct-observation clinical procedural-skills assessment form used by teachers
 - Liu Yi-chia, Lee Yi-chen, Huang Pai-chuan, Lee I-Hui, Lin Keh-chung. (2023). Perception of the Use of the Direct Observation of Procedural Skills in Occupational Therapy Postgraduate Year Training in Taiwan: Survey of the Perspectives of Trainees and Supervisors. Occupational Therapy International. https://doi.org/10.1155/2023/8013086
 - Bollipo Steven, Bilal Mohammad, Siau Keith, Charabaty Aline. (2020). How to Introduce Scopemanship Into Your Training Program. Gastroenterology. https://doi.org/10.1053/j.gastro.2020.08.013
 - Habibi Hengameh, Raiesifar Afsaneh, Khaghanizade Morteza, Mahmudi Hosein, Seyed Mazhari Marjan, Ebadi Abbas. (2015). The Effect of Applying Direct Observation of Procedural Skills (DOPS) on Nursing Students’ Clinical Skills: A Randomized Clinical Trial. Global Journal of Health Science. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4803945/
+- Jiang Wen, Yang Jun, Yu Qi, Chen Yadong, Tu Yan. (2026). Application of an improved problem-based learning method in clinical endodontic training of standardized residents. BMC Medical Education, 26:1934. https://doi.org/10.1186/s12909-026-10199-6

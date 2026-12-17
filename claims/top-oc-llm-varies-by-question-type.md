@@ -52,3 +52,4 @@ Results-section comparison across the 18 evaluated models on the 107th JNLEP, na
 - [Model strengths differ by question type: Gemini 1.5 Pro leads on A1 recall and image-based questions, Claude 3.5 Sonnet on A2 application, and Gemini and GPT-4o on case analysis](llm-strengths-vary-by-srtp-question-type.md) — a broader claim this one bears on
 - [GPT-4o and Claude 3.5 Sonnet are significantly more accurate on text-only than image-based KMLE questions, while Gemini 1.5 Pro performs comparably across formats](text-only-beats-image-based-kmle-accuracy.md) — related
 - [Chemistry and chemical-structure questions remain the weakest areas for 2024 flagship OC-LLMs on the Japanese pharmacist examination](oc-llm-chemistry-chemical-structure-low-accuracy.md) — related
+- [GPT-5.5 achieved the highest mean overall accuracy on the 107th JNLEP, followed by Gemini 3.5 Flash and Claude Opus 4.8, all near saturation](gpt55-highest-mean-accuracy-107th-jnlep.md) — related

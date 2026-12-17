@@ -48,3 +48,4 @@ Concurrent validity analysis correlating ICSAD dexterity measures with blinded o
 ## Related Claims
 - [ICSAD hand-motion analysis discriminates between experts and novices performing simulated spinal anesthesia, supporting its construct validity](icsad-construct-validity-spinal-anesthesia.md) — related
 - [Optical flow and suture counts from video correlate with OSATS GRS and can supplement it as assessment measures](optical-flow-correlates-with-grs.md) — related
+- [Ordinal clinical PTED experience correlates positively with checklist and GRS scores and negatively with duration and fluoroscopy count](experience-correlates-with-simulator-performance.md) — related

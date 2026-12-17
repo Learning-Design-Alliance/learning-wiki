@@ -50,3 +50,5 @@ Instructor performance was evaluated via learner-completed DASH-SV forms collect
 - [Learners self-reported high satisfaction (4.4/5) and perceived educational value (4.9/5) for the curriculum](pem-sbl-high-satisfaction-educational-value.md)
 - [Learners and instructors reported high satisfaction with the Team FIRST curriculum, with composite reaction scores lowest in Module 1](team-first-high-reaction-satisfaction.md) — related
 - [Debriefing quality was equivalent across study groups as rated by residents on the DASH instrument](dash-ratings-similar-across-debriefing-groups.md) — related
+- [AI-generated DASH ratings differentiated debriefing elements: four engagement-related elements had median ratings of 6, while structuring the debriefing had the lowest median rating of 4](ai-dash-rating-profile-structure-lowest.md) — related
+- [An LLM prompted with the DASH framework produced a complete structured evaluation across all 6 DASH elements for 100% of 30 real postsimulation debriefings](llm-dash-debriefing-analysis-feasibility.md) — related

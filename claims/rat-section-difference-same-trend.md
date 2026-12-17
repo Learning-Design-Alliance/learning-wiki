@@ -60,3 +60,4 @@ Repeated Measures ANOVA (SPSS v. 22.0) comparing RAT scores between the two cour
 - [Students in both sections reported that reviewing with a partner would be more helpful for their learning than studying alone](students-prefer-partner-review.md) — related
 - [Flipped classroom produced higher individual readiness assurance test (IRAT) scores than the lecture format in dental education](flipped-classroom-higher-irat-scores-dental-rct.md) — related
 - [Instructional style was positively correlated with team readiness assurance test (TRAT) scores after adjustment](instructional-style-positively-correlated-trat.md) — related
+- [Team readiness assurance test scores significantly exceed individual readiness assurance test scores within TBL sessions](trat-significantly-higher-than-irat.md) — related

@@ -127,3 +127,4 @@ Participant quotation (FG 10, P 4) illustrating the emotional risk common to bot
 - [Initial stress about the electronic test dissipated over time, with some students finding the computer-lab environment reduced test anxiety](electronic-test-stress-dissipates.md) — related
 - [Students reported feeling less stressed and more involved in the assisted active learning sequence, and suggested complementing it with regular instruction](student-interviews-less-stress-more-involved.md) — related
 - [Some students found the greater freedom and reduced teacher direction unhelpful, preferring structure, planning time or their own judgement](some-students-found-greater-writing-freedom-unhelpful.md) — related
+- [In limited-resource clinical settings, psychological safety in simulation functions as a necessary compensatory mechanism for hierarchies and risk that inhibit learner action](psychological-safety-compensatory-mechanism-simulation.md) — reports the opposite

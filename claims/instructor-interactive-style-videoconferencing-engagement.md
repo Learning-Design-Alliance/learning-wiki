@@ -52,3 +52,4 @@ Narrative review section on the teacher's role in online teaching, reporting res
 - [Educators delivered online teaching via multi-device video conferencing tools, educational portals and social media apps, modifying learning objectives for online sessions](online-tools-and-modified-objectives-optometry.md) — related
 - [Technological approaches integrating video and computer resources with teaching and cooperative learning show positive outcomes (ES=+0.42 in 6 studies)](technology-approaches-positive-outcomes.md) — related
 - [Students perceived instructor facilitation, direction, and feedback as the most important factors keeping them active and motivated](instructor-facilitation-perceived-most-important.md) — related
+- [Student-centred learning yields higher overall satisfaction, perceived facilitator expertise, and interaction quality than self-directed learning](scl-higher-satisfaction-facilitator-expertise.md) — related

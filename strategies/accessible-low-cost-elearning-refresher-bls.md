@@ -60,6 +60,7 @@ Because the study found marked skill decay within three months, the article reco
 - [Counter skill decay with repeated training and periodic formative assessments](repeated-training-formative-assessments-skill-retention.md)
 - [Use retention data to design frequent, shorter refresher courses for high-stakes, low-frequency clinical skills](retention-informed-refresher-courses-strategy.md)
 - [Reconsider BLS recertification frequency in light of six-month knowledge decay](reconsider-bls-recertification-frequency.md)
+- [Spaced, low-dose high-frequency refresher sessions to strengthen long-term retention of BLS skills in paramedical staff](strategy-spaced-low-dose-high-frequency-bls-refresher.md)
 
 ## Examples
 -

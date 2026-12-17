@@ -48,6 +48,7 @@ Based on their findings, the authors recommend that training for distributed tea
 ## Related Strategies
 
 - [Develop standardized DHN training curricula that integrate interpersonal soft skills with digital competencies](dhn-training-integrating-soft-and-digital-skills.md)
+- [Target interprofessional education at professional attitudes, team management and professional roles in tracheostomy care](targeted-interprofessional-education-tracheostomy-care.md)
 
 ## Examples
 -

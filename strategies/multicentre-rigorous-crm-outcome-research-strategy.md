@@ -45,6 +45,8 @@ The review's forward-looking research recommendations: moving forward, "larger s
 - [Prioritise adequately powered multicentre comparative studies linked to objective metrics and clinical correlation, and develop standardised competency assessment frameworks](multicentre-objective-metrics-studies-robotic-training.md)
 - [Integrate immersive non-technical skills and crisis resource management training into neurosurgical simulation programmes](nts-crm-integration-neurosurgical-simulation.md)
 - [Strengthen CRM training evaluation through multi-level, multicentre, multispecialty and longitudinal studies with standardised measures](crm-evaluation-robust-multicentre-longitudinal-strategy.md)
+- [Embed simulation within competency-based curricula with validated assessments and patient-level outcomes in adequately powered multicentre trials](ir-simulation-curriculum-integration-recommendation.md)
+- [Future translational simulation initiatives should adopt standardised nomenclature, address routine perioperative care, and embed within quality and safety structures](ts-future-standardisation-routine-care.md)
 
 ## Examples
 -

@@ -58,3 +58,4 @@ A clinical instructor in the qualitative interview data described simulation as 
 - [Participants believe leadership training for trauma resuscitation should be multidisciplinary and interprofessional, involving emergency physicians, trauma surgeons, and nurses](interprofessional-trauma-leadership-training.md) — related
 - [Managers describe a gap between practical skills learned in nursing education and the situations encountered in working life](education-work-gap-practical-clinical-skills.md) — related
 - [Communication and interprofessional skills showed the smallest self-efficacy improvements after SBE, possibly due to a ceiling effect](sbe-smallest-gains-communication-interprofessional-skills.md) — related
+- [Nursing students confuse interprofessional with multidisciplinary work and describe physician-centered practice during internships](students-confuse-interprofessional-multidisciplinary.md) — related

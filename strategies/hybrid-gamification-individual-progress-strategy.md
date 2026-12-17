@@ -49,6 +49,7 @@ The article recommends a hybrid model that balances gamified engagement with ind
 - [Design competitive learning strategies to distribute knowledge sessions uniformly over time](competitive-strategies-uniform-knowledge-sessions.md)
 - [Balance gamified interactive activities with metacognitive reflection and blend traditional explanations with interactive tasks](balanced-blended-interactive-instructional-design.md)
 - [Design gamified learning experiences tied to learning objectives with adaptive difficulty, narrative, and refreshed mechanics](gamification-design-for-sustainable-engagement.md)
+- [Provide stronger scaffolding for less-experienced learners before rapid-response competition activities](scaffolding-before-rapid-response-competition.md)
 
 ## Examples
 -

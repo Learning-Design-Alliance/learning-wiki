@@ -78,3 +78,4 @@ Initial validation of the Student Uptake metric in Section 3.3: two human raters
 - [LLM quality metrics do not predict human learning outcomes from explanations](llm-quality-metrics-do-not-predict-human-learning.md) — related
 - [Personalized sequencing leads students to use the tutor chatbot more productively](sequencing-increases-productive-chat-quality.md) — related
 - [SHERPA training transfers to the external MathTutorBench benchmark, raising the pedagogy average from 52.5% to 79.2% and beating PedagogicalRL on all four response-generation metrics](sherpa-transfers-mathtutorbench-pedagogy.md) — related
+- [No LLM judge tested reached the prespecified agreement with human labels on course items, and the best judge's agreement with physicians (κ=0.53–0.56 on differently defined composites) is preliminary, so physician review of content remains necessary](llm-judges-insufficient-agreement-physician-review-needed.md) — reports the opposite

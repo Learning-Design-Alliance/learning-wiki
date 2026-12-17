@@ -111,6 +111,7 @@ The SFA® staff development model "emphasizes a relatively brief initial trainin
 - [Support CBLMM-style blended learning with structured schedules, progress tracking, mentorship, faculty training, and offline materials](cblmm-implementation-support-strategy.md)
 - [Pair teacher training workshops with weekly on-site mental health consultant coaching to improve preschool classroom management](teacher-training-plus-mhc-coaching-strategy.md)
 - [Support Head Start teachers with manualized enrichment curricula plus weekly mentoring to raise implementation fidelity of research-based practices](manualized-curriculum-with-weekly-mentoring-fidelity-strategy.md)
+- [Train classroom teachers through group-matched virtual courses plus weekly in-school monitoring before PAL and PAB delivery](erguer-teacher-training-virtual-courses.md)
 
 ## Examples
 -

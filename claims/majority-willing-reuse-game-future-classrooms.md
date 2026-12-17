@@ -51,3 +51,4 @@ Self-report finding from the open-ended reflection questions on preferences and 
 - [Students reported the game as enjoyable and replayable, with boys rating it more favorably than girls](game-affective-response-gender-gap.md) — related
 - [Majority of students prefer PB-ARS and report greater willingness to prepare for future lectures using it](pb-ars-preferred-adjunct-tool.md) — related
 - [CSP-CBL students rated the future value of the knowledge learned and the meeting of their learning needs significantly higher than TSP-CBL students, with no between-group difference in overall satisfaction or willingness to reuse the model](csp-cbl-higher-future-value-learning-needs-satisfaction.md) — related
+- [Self-rated knowledge of GbL is low among instructors and students, yet willingness to adopt it is high](low-gbl-knowledge-high-willingness.md) — related

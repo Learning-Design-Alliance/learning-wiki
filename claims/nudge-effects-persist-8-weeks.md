@@ -72,3 +72,4 @@ Models 2 and 5 of the post-intervention durability analysis (SI Appendix, Table 
 - [Email nudges did not significantly increase teacher engagement (dashboard logins), though student engagement rose similarly to achievement](teacher-login-engagement-null.md) — related
 - [The most effective intervention, Nudging Weekly Logins, increased students' math progress by 5.06% (3.30% after winner's-curse adjustment) and was the only intervention significant after multiple-comparison correction](weekly-login-nudge-best-intervention.md) — related
 - [The rescaling artifact cannot by itself explain the majority of fadeout of early interventions or of teacher effects](rescaling-artifact-cannot-explain-majority-of-fadeout.md) — related
+- [Personalised nudge emails after missed tutorials produced a large and significant attendance increase, per the quasi-natural experiment the article cites](nudge-emails-increase-attendance.md) — related

@@ -51,3 +51,4 @@ Paired crossover study of 20 medical students reported in the review's Table 3, 
 - [Students valued VSP convenience but rated realism and feedback value below human standardized patients](vsp-student-feedback-convenience-high-realism-low.md) — reports the opposite
 - [Students score higher on patient-centered information and emotional connection than on assessing patient needs and learning](competency-profile-information-empathy-stronger.md) — related
 - [The authors conclude the LLM-based simulator may be an accessible, cost-effective tool for clinical reasoning training, pending validation with objective outcomes](llm-simulator-accessible-cost-effective-pending-validation.md) — related
+- [Residents most valued repeatable practice convenience (82.9%) and targeted feedback (71.4%), while insufficient emotional realism was the most cited limitation (60.0%)](qualitative-themes-vsp-acceptability.md) — reports the opposite

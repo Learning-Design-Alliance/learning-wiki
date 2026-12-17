@@ -50,3 +50,4 @@ Retrospective comparison of joint written exam grades across four winter semeste
 - [University students perform worse on their second end-of-semester exam than their first](second-exam-lower-grades-period-effect.md) — related
 - [Remote online exam grade distributions did not deviate significantly from preceding traditional on-site exams, showing neither excessive best grades indicative of cheating nor excess failures](online-exam-distribution-comparable-to-traditional.md) — reports the opposite
 - [In 16 of 17 comparable courses, the pandemic online cohort was equally or more likely to earn an A grade than the pre-pandemic face-to-face cohort](online-cohort-equivalent-or-better-a-grades-16-of-17.md) — reports the opposite
+- [Final examination scores were approximately normally distributed in both cohorts, with greater score variability under lecture-based teaching](score-distribution-normal-variability.md) — related

@@ -104,3 +104,4 @@ Human inter-rater reliability measured with Fleiss' κ among three researchers c
 - [The RED achieved an average interrater kappa of 0.9, and response coding reached saturation at 40 responses per assessment](red-reliability-kappa-0-9.md) — related
 - [Groups of four graders showed low inter-rater reliability when grading the same CS1 programming submissions](low-inter-rater-reliability-grading-cs1.md) — related
 - [Finer rater discriminations make reliability harder to obtain than sharply differentiated binary states](discrimination-fineness-affects-reliability.md) — related
+- [Inter-rater agreement for REFLECT-based reflection assessment was very low despite preliminary harmonization training](very-low-interrater-agreement-reflect-assessment.md) — related

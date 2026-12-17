@@ -53,3 +53,4 @@ Realist interview analysis of the 16 examiners' responses to discrepant benchmar
 - [Trust in the educational system within a substandard learning environment creates cognitive dissonance that students resolve through rationalization, possibly normalizing inferior teaching](dissonance-rationalization-normalizes-poor-teaching.md) — related
 - [Cognitive, affective and connative dispositional mental functions worked together when mathematical disposition was developed](three-dispositional-functions-work-together.md) — related
 - [Physicians accept and use MSF only when raters are perceived as credible and familiar with their work](rater-credibility-familiarity-influences-msf-use.md) — related
+- [The value of a SENSOR depends on its perceived objectivity, acceptability and connections within the feedback process](sensor-value-depends-on-connections-and-perceived-objectivity.md) — related

@@ -50,3 +50,4 @@ Exploratory outcome: participants completed the NASA-TLX after the second TABLT 
 - Under NASA TLX, AR-group students felt more frustrated but believed they performed relatively better, with nearly equal overall workload scores — related
 - [Laser visual guidance shows no significant improvement over 2D vision in laparoscopic motor skill parameters among surgical novices](lvg-no-significant-motor-skill-improvement.md) — related
 - [Using the system reduces learners' mental workload on Temporal Demand and Effort dimensions but not on Performance](system-reduces-workload-temporal-effort.md) — related
+- [Specialized physiotherapists reported lower mental demand and higher perceived skill than the other groups under ultrasound guidance](specialists-lower-mental-demand-ultrasound-needling.md) — related

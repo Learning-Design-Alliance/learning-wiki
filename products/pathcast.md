@@ -31,3 +31,4 @@ A YouTube-based continuing-education programme run by the pathCast team that pro
 
 ## Key Sources
 - Caputo Alessandro, Cima Luca, L'Imperio Vincenzo, Alecci Giuseppe, Ascione Andrea, Facchetti Mattia, Eren Özgür Can, Baskovich Brett, Mirza Kamran M., Bonert Michael, Fadda Guido, Fraggetta Filippo. (2026). Digitalization and Gamification to Improve Pathology Education: The SIAPeC Quiz Experience. Pathologica. https://doi.org/10.32074/1591-951X-N980
+- Kchaou Khouloud, Khaldi Soumaya, Ben Khamsa Jameleddine Saloua. (2026). Redefining learning in the digital era: Innovative tools shaping modern medical education. La Tunisie Médicale. https://doi.org/10.62438/tunismed.v104i01.5670

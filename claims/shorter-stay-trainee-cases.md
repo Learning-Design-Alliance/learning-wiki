@@ -50,3 +50,5 @@ Secondary outcome in the same series: Table 4 reports postoperative stay of 4.44
 - [Thirty percent of emergency laparoscopic cholecystectomies and bile duct explorations in a single-surgeon emergency biliary service involved trainees in part or whole](thirty-percent-trainee-involvement-emergency-biliary.md) — related
 - [Trainee cases showed complication rates comparable to consultant cases in the emergency biliary series](trainee-complication-rates-comparable.md) — related
 - Postoperative complications and hospital stay do not differ between ESSQS-qualified and non-qualified surgeon groups — related
+- [Meta-analysis secondary outcomes: residents had shorter hospital stay and fewer surgical reinterventions, with no significant differences in operative duration, SSI, anastomotic leak, or postoperative ileus](meta-analysis-secondary-outcomes-los-reintervention.md) — related
+- [In the single-center cohort, resident-performed reversals had shorter operative times and hospital stays, and residents more often performed direct stoma closure](resident-reversals-shorter-operative-time-and-stay.md) — related

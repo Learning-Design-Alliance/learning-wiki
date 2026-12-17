@@ -65,3 +65,4 @@ Second robustness check (Table 8) re-estimating the pooled model with conditiona
 
 ## Related Claims
 - [Email nudges did not significantly increase teacher engagement (dashboard logins), though student engagement rose similarly to achievement](teacher-login-engagement-null.md) — related
+- [Personalised nudge emails after missed tutorials produced a large and significant attendance increase, per the quasi-natural experiment the article cites](nudge-emails-increase-attendance.md) — related

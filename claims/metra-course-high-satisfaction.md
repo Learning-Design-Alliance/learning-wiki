@@ -53,3 +53,5 @@ Post-course overall assessment on 5-point scales covering simulator effectivenes
 - [Students rated the 2-day mCLEIMS course very highly, with global satisfaction of 4.93 on a 5-point scale and item scores from 4.79 to 4.96](mcleims-high-satisfaction-ratings.md) — related
 - [Participants report high satisfaction with simulation design, with feedback/reflection scoring highest](high-satisfaction-simulation-design-ed.md) — related
 - [Overall satisfaction with the shock simulation training was high in both leaders and followers](high-satisfaction-both-roles-shock-simulation.md) — related
+- [Medical students report high satisfaction, perceived helpfulness and relevance for an AI-based simulated patient exercise, with mean ratings above 5 on a 1–6 scale](ai-simulated-patient-high-feasibility-ratings.md) — related
+- [Students reported high satisfaction with the simulated-patient bad-news training, rating feedback from simulated patients 4.88 ± 0.50](students-high-satisfaction-spikes-bad-news-training.md) — related

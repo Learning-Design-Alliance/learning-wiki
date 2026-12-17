@@ -55,3 +55,4 @@ Pre- and post-performance assessment of chest compressions in a single-group des
 - [Adult cardiorespiratory resuscitation knowledge scores rose significantly from pre-test to post-test after health simulation training in a multi-professional hospital team, in one single-group pre-post study](simulation-training-increases-crr-knowledge.md) — related
 - [Virtual problem-based learning improved fourth-year nursing students' CPR performance in chest compressions and airway management compared with control training](virtual-pbl-improves-cpr-performance-nursing-students.md) — related
 - [Fourth-year nursing students' CPR performance was moderate to weak before the intervention](nursing-students-cpr-performance-moderate-weak-baseline.md) — related
+- [Chest compression technique scores improved significantly after simulation training and remained above baseline at 12 months](cl-chest-compression-skill-gain-retained-12-months.md) — related

@@ -58,7 +58,8 @@ A recurring unit-level instructional design in which each probation lesson runs 
 - [Problem-based Learning](../principles/problem-based-learning.md)
 
 ## Related Designs
-- 
+
+- [Progressive simulated diagnostic workflow with interpretation before manipulation](progressive-simulated-diagnostic-workflow-pattern.md)
 
 ## Examples
 -

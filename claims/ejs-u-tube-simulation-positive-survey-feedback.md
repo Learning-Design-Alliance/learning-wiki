@@ -55,3 +55,4 @@ Survey of students and teachers in a Vibrations and Waves course for third-year 
 - [Thematic analysis of open-ended feedback finds roughly twice as many positive as negative comments on the VR station, dominated by realism and fairness](vrs-thematic-realism-fairness.md) — related
 - [No statistically significant differences in coded statement frequencies between first-year Metacognition students and sophomore Vibrations & Waves students](grf-frequency-no-difference-course-level.md) — related
 - [Students trained with formative assessment reported positive course experiences, with 81.4% of open-ended responses expressing positive sentiment](positive-student-satisfaction-formative-assessment-course.md) — related
+- [Most AI-student conversation comments were lexically positive, suggesting generally positive engagement with the simulator](sentiment-majority-positive-ai-conversations.md) — related

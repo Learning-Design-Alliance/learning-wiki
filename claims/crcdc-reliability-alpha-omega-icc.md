@@ -82,3 +82,4 @@ Temporal stability assessed using a test–retest design with 30 participants wh
 - [The Spanish ARS shows satisfactory internal consistency, discriminant validity and temporal stability for its three factors](spanish-ars-reliability-temporal-stability.md) — related
 - [The C-Scale-I shows acceptable internal consistency (α = 0.92, ω = 0.92) and two-week test-retest reliability (ICC = 0.74)](c-scale-i-reliability-icc-alpha.md) — related
 - [The ECAQ general factor shows excellent internal consistency and good one-month test-retest reliability](ecaq-reliability-omega-icc.md) — related
+- [The COA-CBIC demonstrated internal consistency (α = 0.852) and test–retest reliability (r = 0.814)](coa-cbic-reliability-alpha-and-retest.md) — related

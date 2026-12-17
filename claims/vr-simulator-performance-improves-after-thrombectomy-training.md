@@ -54,3 +54,4 @@ Before-after study of 19 interventional radiologists and residents at three Norw
 - [Trainees rate simulator-based virtual thrombectomy training as highly beneficial for learning mechanical thrombectomy and for building confidence before treating patients](simulator-vt-training-learning-benefit-confidence-gain.md) — related
 - [Simulation training reduces fluoroscopy time and cumulative air kerma but not dose area product in resident angiography procedures](st-reduces-fluoroscopy-time-and-radiation-dose.md) — related
 - [Group differences in contrast agent use and fluoroscopy time in the simulated MT procedure were not statistically significant](mt-contrast-fluoroscopy-null.md) — related
+- [In controlled trials, simulation improves technical accuracy and reduces contrast volume, but total procedure time is the least responsive outcome](ir-simulation-controlled-trials-mixed-outcomes.md) — a broader claim this one bears on

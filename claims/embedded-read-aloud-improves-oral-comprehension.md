@@ -9,6 +9,7 @@ generated:
   at: 2026-12-04
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-17
 sources:
   - id: chien-hy-2020
     resource: "https://doi.org/10.3389/fpsyg.2019.02932"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Both the Q&A group (post-test 21.83) and the EF group (22.17) scored significantly higher on oral comprehension than the control group (15.06), with no significant difference between the two experimental groups. [→ Chien HY 2020](#chien-hy-2020)

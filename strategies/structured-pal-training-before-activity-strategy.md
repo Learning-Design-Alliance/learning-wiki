@@ -52,6 +52,7 @@ The article recommends preparing students for PAL with training covering the ben
 - [Provide substantive technical and didactic basic training for PAL tutors, including group leadership, role playing, feedback and learning-transfer didactics](structured-tutor-training-technical-didactic.md)
 - [Train department Chairs and Directors on providing peer-evaluation feedback in a constructive and motivating manner](train-chairs-constructive-peer-feedback.md)
 - [Train peer tutors in short structured sessions covering technical content, didactics, culturally sensitive behaviour and motivating feedback](two-hour-peer-tutor-training-strategy.md)
+- [Train classroom teachers through group-matched virtual courses plus weekly in-school monitoring before PAL and PAB delivery](erguer-teacher-training-virtual-courses.md)
 
 ## Examples
 -

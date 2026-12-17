@@ -51,3 +51,4 @@ Prospective validation study using a standardized five-point Likert questionnair
 - [Most participants agreed the simulator can teach basic instrument handling and clip application skills and should be integrated into training and workflows](medusa-basic-skills-and-integration-endorsement.md) — related
 - [Domain correlations suggest coherent construct validity, with realism–skill-replication r = 0.85 and effectiveness–engagement r = 0.79](vr-simulator-domain-correlations-construct-validity.md) — related
 - [Most participants found the learning path useful and were satisfied, with no significant differences between groups](high-usefulness-satisfaction-no-group-difference.md) — related
+- [Recognition of the color Doppler markers uterovesical hypervascularity and placental lacunae feeder vessels rose from pre-test to post-test after training, in one single-group pre-post study](pas-color-doppler-marker-recognition-improved.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: weak
 newest_evidence: 2023
+source_checked: 2026-12-17
 sources:
   - id: pan-y-h-2023
     title: Pan Y-H 2023
@@ -22,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Teaching behaviors of both teachers fit the fidelity rates of both models, with all fit means above 0.80. [→ Pan Y-H 2023](#pan-y-h-2023)

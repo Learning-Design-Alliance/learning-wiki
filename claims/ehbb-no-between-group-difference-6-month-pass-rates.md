@@ -50,3 +50,4 @@ Intention-to-treat analysis of a randomised controlled trial of 274 nurses and m
 - [OSCE B pass rates in the VR group were numerically higher than the immediate postcourse baseline at 3 and 6 months, while video and control declined](ehbb-osce-b-vr-numerically-higher-over-time.md) — related
 - [On post hoc item-level analysis at 6 months, the VR group outperformed the control group on three OSCE B ventilation steps, while video versus control differences were not significant](ehbb-post-hoc-osce-b-item-differences-vr-control.md) — related
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — related
+- [No significant difference in Pre-CC OSCE pass rates between the video lectures and no-video lectures groups](osce-pass-no-group-difference.md) — related

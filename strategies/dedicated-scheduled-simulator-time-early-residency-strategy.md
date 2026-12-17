@@ -49,6 +49,7 @@ The article recommends embedding simulator practice into residency training rath
 - [Incorporate a 2-week mentored simulation course into vascular resident training](two-week-mentored-vascular-simulation-course.md)
 - [Schedule practical skills training as mandatory, structured sessions rather than voluntary participation](mandatory-structured-scheduling-skills-training.md)
 - [Incorporate a simulation-based ultrasound module into mandatory physician orientation](ultrasound-module-in-mandatory-orientation-strategy.md)
+- [Integrate the holographic-CBL model as a high-fidelity simulation module and surgical rehearsal tool within urology residency curricula](holographic-cbl-simulation-module-strategy.md)
 
 ## Examples
 -

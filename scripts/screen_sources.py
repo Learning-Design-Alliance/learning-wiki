@@ -39,6 +39,22 @@ split keeps it, as INCLUSION.md's default is to include. Its abstracts cache is 
     python3 scripts/screen_sources.py --abstracts arxiv-education-research
     python3 scripts/screen_sources.py --screen arxiv-education-research --rescope
     python3 scripts/screen_sources.py --record arxiv-education-research --apply
+
+A universe is frozen, so newly published sources come in as dated ADDITIONS (maintainer, 2026-12-17:
+"build the monthly refresh"). --refresh <universe> runs a refresh query (REFRESH below, recorded in the
+addition's header) and keeps only sources no earlier file of that universe holds, by id or DOI, writing
+eval/screening/<universe>--<YYYY-MM-DD>.ndjson. An addition is screened and recorded like a universe, by
+its own name, and rebuild_queues.py puts its passes in the sweep's refresh queue:
+
+    python3 scripts/screen_sources.py --refresh pmc-teaching-trials
+    python3 scripts/screen_sources.py --screen pmc-teaching-trials--2026-12-17
+    python3 scripts/screen_sources.py --record pmc-teaching-trials--2026-12-17 --apply
+
+The refresh queries differ from the frozen ones only where time does: PubMed Central asks for records
+PubMed added since the universe's last file (Entrez date), with no upper publication year; ERIC re-runs
+its query with the upper year set to this year; OpenAlex reads this year and last year with no citation
+minimum, because a new paper has not had time to be cited. arXiv has no refresh: its universe comes from
+a snapshot file. scripts/sweep/refresh.sh runs all three; README.md there has the monthly routine.
 """
 import argparse
 import collections
@@ -183,6 +199,30 @@ Reply with JSON only: {{"decision": "include" or "exclude", "code": null or "out
 "reason": "<one sentence>"}}"""
 
 
+ADDITION = "--"   # <universe>--<YYYY-MM-DD> names a dated addition to a universe
+
+
+def base_of(name):
+    return name.split(ADDITION, 1)[0]
+
+
+def spec_of(name):
+    return UNIVERSES[base_of(name)]
+
+
+def universe_name(name):
+    """argparse type: a universe, or an addition to one that has been built."""
+    if name in UNIVERSES or (base_of(name) in UNIVERSES and (SCREEN_DIR / f"{name}.ndjson").exists()):
+        return name
+    raise argparse.ArgumentTypeError(f"{name}: not a universe or a built addition to one")
+
+
+def universe_files(base):
+    """The universe's own file, then its additions, oldest first."""
+    return [p for p in [SCREEN_DIR / f"{base}.ndjson"] + sorted(SCREEN_DIR.glob(f"{base}{ADDITION}*.ndjson"))
+            if p.exists()]
+
+
 def _get(url, params, tries=5):
     for attempt in range(tries):
         try:
@@ -274,9 +314,9 @@ def build_openalex(spec):
     import openalex
     venues = "|".join(v["id"] for v in json.loads(OPENALEX_VENUES.read_text(encoding="utf-8")))
     base = (f"primary_location.source.id:{venues},primary_topic.subfield.id:3304|3204,type:article,has_doi:true,"
-            "is_oa:true,language:en,cited_by_count:>9")
+            "is_oa:true,language:en" + spec.get("openalex_extra", ",cited_by_count:>9"))
     members, seen = [], 0
-    for year in range(2005, date.today().year + 1):
+    for year in spec.get("years") or range(2005, date.today().year + 1):
         flt = f"{base},publication_year:{year}"
         page, count = 1, None
         while True:
@@ -344,22 +384,76 @@ def build_arxiv(snapshot):
     return members
 
 
-def build(name, snapshot=None):
-    spec = UNIVERSES[name]
-    members = {"eric": build_eric, "pmc": build_pmc, "openalex": build_openalex}[spec["source"]](spec) if spec["source"] != "arxiv" \
-        else build_arxiv(snapshot)
+def refresh_spec(base):
+    """The refresh query for a universe: its frozen query, changed only where time does."""
+    spec, today = UNIVERSES[base], date.today()
+    built = [json.loads(p.read_text(encoding="utf-8").split("\n", 1)[0])["built"] for p in universe_files(base)]
+    if not built:
+        sys.exit(f"{base} has not been built; --build it first")
+    since = max(built)
+    if spec["source"] == "pmc":
+        q = spec["query"].replace("2010:2026[pdat]", "2010:3000[pdat]")
+        assert q != spec["query"], "the PMC query's publication-date range has changed; update refresh_spec"
+        q += f" AND {since.replace('-', '/')}:3000[edat]"
+        return {"source": "pmc", "query": q, "since": since,
+                "note": f"PubMed Central records added to PubMed since {since}, by the universe's query"}
+    if spec["source"] == "eric":
+        q = spec["query"].replace("publicationdateyear:[2010 TO 2026]", f"publicationdateyear:[2010 TO {today.year}]")
+        assert q != spec["query"] or today.year == 2026, "the ERIC query's year range has changed; update refresh_spec"
+        return {"source": "eric", "query": q, "since": since,
+                "note": "the universe's ERIC query re-run, upper year this year; earlier members dropped"}
+    if spec["source"] == "openalex":
+        years = [today.year - 1, today.year]
+        return {"source": "openalex", "years": years, "openalex_extra": "", "since": since,
+                "query": spec["query"].replace(", cited_by_count > 9", "").replace(
+                    "publication_year 2005 on (one query a year)", f"publication_year {years[0]}-{years[1]}"),
+                "note": "the universe's OpenAlex query for this year and last, with no citation minimum"}
+    sys.exit(f"{base} has no refresh: an arXiv universe is built from a snapshot file (--build --snapshot)")
+
+
+def refresh(base):
+    """Write the sources a universe's refresh query finds that no earlier file of it holds, as a dated
+    addition. Nothing is written when there are none."""
+    name = f"{base}{ADDITION}{date.today().isoformat()}"
+    if (SCREEN_DIR / f"{name}.ndjson").exists():
+        sys.exit(f"{name} already exists; screen it, or wait for tomorrow")
+    spec = refresh_spec(base)
+    known_ids, known_dois = set(), set()
+    for p in universe_files(base):
+        for line in p.read_text(encoding="utf-8").splitlines()[1:]:
+            if line.strip():
+                m = json.loads(line)
+                known_ids.add(m["id"])
+                if m.get("doi"):
+                    known_dois.add(m["doi"].lower())
+    found = {"eric": build_eric, "pmc": build_pmc, "openalex": build_openalex}[spec["source"]](spec)
+    members = [m for m in found if m["id"] not in known_ids and not (m.get("doi") and m["doi"].lower() in known_dois)]
+    print(f"{base}: the refresh query found {len(found)}, {len(members)} new to the universe")
+    if not members:
+        return
+    write_members(name, spec | {"refresh_of": base}, members)
+
+
+def write_members(name, spec, members):
     SCREEN_DIR.mkdir(parents=True, exist_ok=True)
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
+    head = {"universe": name, "source": spec["source"], "query": spec["query"], "note": spec["note"]}
+    head |= {k: spec[k] for k in ("refresh_of", "since") if spec.get(k)}
     with (SCREEN_DIR / f"{name}.ndjson").open("w", encoding="utf-8") as fh:
-        fh.write(json.dumps({"universe": name, "source": spec["source"], "query": spec["query"],
-                             "note": spec["note"], "built": date.today().isoformat(),
-                             "members": len(members)}) + "\n")
+        fh.write(json.dumps(head | {"built": date.today().isoformat(), "members": len(members)}) + "\n")
         for m in members:
             fh.write(json.dumps({k: m.get(k) for k in ("id", "title", "year", "doi")}, ensure_ascii=False) + "\n")
     with (CACHE_DIR / f"{name}-abstracts.ndjson").open("w", encoding="utf-8") as fh:
         for m in members:
             fh.write(json.dumps(m, ensure_ascii=False) + "\n")
     print(f"{name}: {len(members)} members, {sum(1 for m in members if m['abstract'])} with an abstract")
+
+
+def build(name, snapshot=None):
+    spec = UNIVERSES[name]
+    members = {"eric": build_eric, "pmc": build_pmc, "openalex": build_openalex}[spec["source"]](spec) if spec["source"] != "arxiv" \
+        else build_arxiv(snapshot)
+    write_members(name, spec, members)
 
 
 def load_members(name):
@@ -475,7 +569,7 @@ def verdict(rec):
 def arxiv_abstracts(name, workers):
     """Rebuild the abstracts cache of an arXiv universe from DataCite, when the Kaggle snapshot is not at
     hand: every arXiv paper has a DataCite DOI (10.48550/arXiv.<id>) whose record carries its abstract."""
-    if UNIVERSES[name]["source"] != "arxiv":
+    if spec_of(name)["source"] != "arxiv":
         sys.exit(f"{name} is not an arXiv universe")
     lines = (SCREEN_DIR / f"{name}.ndjson").read_text(encoding="utf-8").splitlines()
     members = [json.loads(l) for l in lines[1:] if l.strip()]
@@ -528,7 +622,7 @@ def record(name, apply):
             queue.append({k: m.get(k) for k in ("id", "title", "authors", "year", "url", "fetch_url", "pmcid", "doi")
                           if m.get(k) is not None}
                          | {"source": m.get("fetch_source") or {"eric": "eric", "pmc": "pubmed", "arxiv": "arxiv"}[
-                             UNIVERSES[name]["source"]],
+                             spec_of(name)["source"]],
                             "topic_hint": f"screen:{name}"})
     for k, n in sorted(counts.items()):
         print(f"  {k:32} {n}")
@@ -543,7 +637,7 @@ def record(name, apply):
 
 def summary():
     recs = decided()
-    for name in UNIVERSES:
+    for name in [p.stem for base in UNIVERSES for p in universe_files(base)] or list(UNIVERSES):
         path = SCREEN_DIR / f"{name}.ndjson"
         if not path.exists():
             print(f"{name}: not built")
@@ -559,8 +653,10 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     g = ap.add_mutually_exclusive_group(required=True)
     g.add_argument("--build", choices=UNIVERSES)
-    g.add_argument("--screen", choices=UNIVERSES)
-    g.add_argument("--record", choices=UNIVERSES)
+    g.add_argument("--refresh", choices=[u for u, s in UNIVERSES.items() if s["source"] != "arxiv"],
+                   help="write a dated addition: sources the refresh query finds that the universe lacks")
+    g.add_argument("--screen", type=universe_name, metavar="UNIVERSE[--DATE]")
+    g.add_argument("--record", type=universe_name, metavar="UNIVERSE[--DATE]")
     g.add_argument("--summary", action="store_true")
     g.add_argument("--abstracts", choices=UNIVERSES, help="rebuild an arXiv universe's abstracts from DataCite")
     ap.add_argument("--limit", type=int, default=0, help="with --screen: screen only this many (a pilot)")
@@ -572,6 +668,8 @@ def main():
     a = ap.parse_args()
     if a.build:
         build(a.build, a.snapshot)
+    elif a.refresh:
+        refresh(a.refresh)
     elif a.screen:
         screen(a.screen, a.limit, a.workers, a.rescope)
     elif a.abstracts:

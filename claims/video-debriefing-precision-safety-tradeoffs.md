@@ -53,3 +53,4 @@ The editorial reports, citing Schreder et al.'s qualitative study comparing vide
 - [Reflections immediately following the events of interest facilitate greater and more situated recall and precision](immediate-reflection-situated-recall.md) — related
 - [Upholding professional credibility under peers' scrutiny is an enabler of agentic learning](professional-credibility-enables-agentic-learning.md) — related
 - [Critical reflection during debriefing requires facilitators and peers because individual reflection is biased by prior conceptualisation](facilitated-group-debriefing-critical-reflection.md) — related
+- [CIVA-guided video-assisted reflection supports clinical reasoning, situational awareness, and recognition of potential complications](civa-video-reflection-clinical-reasoning-situational-awareness.md) — related

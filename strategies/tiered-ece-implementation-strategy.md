@@ -147,6 +147,8 @@ The authors recommend a sequenced implementation model: "It is recommended to ac
 - [Allocate student volunteers to low-risk prevention activities and limit clinical-setting volunteering to well-prepared clinical-year students](low-risk-volunteer-allocation-clinical-years-only.md)
 - [Blend AI-powered VRS, human-controlled VRS with medical students, and face-to-face simulation in a sequenced interprofessional sepsis training approach](blended-ai-human-vrs-face-to-face-sepsis-sequence.md)
 - [Use virtual patients as the first rung in escalating simulations from computer-based to live SP to actual clinical encounters](escalating-simulations-vp-to-sp-to-clinical.md)
+- [Three-phase pathway for stage-aligned AI-supported nutritional-care education: microlearning, virtual case libraries, and multimorbidity simulation](three-phase-stage-aligned-ai-education-pathway.md)
+- [Stratify curriculum design by empirically derived skill acquisition half-lives: short half-life skills as early milestones, intermediate as recurring objectives, prolonged as capstone competencies](half-life-informed-staged-curriculum-design.md)
 
 ## Examples
 -

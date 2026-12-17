@@ -45,6 +45,7 @@ The article recommends that developmental research move beyond lab tasks forbidd
 
 - [Study effort regulation in real-world, personally relevant contexts over longer timeframes, including via ecological momentary assessment](study-effort-regulation-real-world-contexts.md)
 - [Prioritize longer-term longitudinal studies and analysis of learners' virtual-world behaviors for SLA research](longitudinal-virtual-world-sla-research-agenda.md)
+- [Use longitudinal and pluralistic methodological approaches rather than single-timepoint single-method quantitative measures for developmental constructs](longitudinal-pluralistic-assessment-complex-constructs.md)
 
 ## Examples
 -

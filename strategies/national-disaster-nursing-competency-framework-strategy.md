@@ -57,6 +57,7 @@ The article recommends a package of policy and educational actions to strengthen
 - [Use realistic simulations, virtual technologies, and interprofessional exercises as core delivery methods for disaster preparedness training](simulation-virtual-interprofessional-core-delivery-strategy.md)
 - [Incorporate standardized, simulation-based emergency response training and annual competency assessments for CT radiographers](simulation-based-scmr-emergency-training-strategy.md)
 - [Adopt competency-based education and rebuilt training resources to strengthen technical emergency competences](competency-based-emergency-training-strategy.md)
+- [Design disaster drills and simulations to test adaptation and collective functioning under disruption, not only correct clinical procedure performance](drills-incorporate-disruption-and-scarcity.md)
 
 ## Examples
 -

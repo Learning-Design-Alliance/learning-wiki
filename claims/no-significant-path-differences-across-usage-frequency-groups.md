@@ -95,3 +95,4 @@ Descriptive group-specific coefficients from Table 9; the authors present these 
 - [The motivation–self-efficacy–innovation model holds invariantly across gender, career stage, and academic discipline](sem-model-invariant-across-demographics.md) — related
 - [Specific VISAR interaction behaviors show differentiated associations with argumentative writing quality in classroom regression analyses](visar-interaction-behaviors-differentiated-argument-quality.md) — related
 - [SEM regression pathways did not differ based on race in multigroup moderation analysis](sem-regression-paths-no-race-moderation.md) — related
+- [Greater communication skills improvement was associated with decreased confidence in AI use within the AI group (exploratory)](confidence-decline-associated-skill-gain.md) — related

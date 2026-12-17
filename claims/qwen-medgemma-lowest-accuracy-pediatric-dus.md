@@ -48,3 +48,4 @@ Same benchmark of 119 DUS pediatric dentistry MCQs. Qwen-3 and MedGemma recorded
 ## Related Claims
 - [Gemini 2.5 Pro achieved the highest accuracy (92.44%) on pediatric dentistry DUS questions, significantly outperforming most other LLMs](gemini-2-5-pro-highest-accuracy-pediatric-dus.md) — related
 - [Pairwise comparisons with Bonferroni-corrected McNemar's tests identified statistically significant differences favouring the highest-performing proprietary systems, most notably GPT-5 Pro over five lower-ranked models.](mcnemar-pairwise-llm-ebhs-significant-differences.md) — related
+- [Accuracy rates on pediatric dentistry DSE questions differ significantly among the seven evaluated LLMs, with Gemini Advanced 2.5 Experimental highest (93.7%) and Claude Pro lowest (82.8%)](llm-accuracy-varies-dse-pediatric-dentistry-models.md) — related

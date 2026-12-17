@@ -54,3 +54,4 @@ Qualitative finding from the second DBR cycle, based on trainee interviews, ment
 - [Real-time augmented reality speed overlays nearly doubled novice instrument velocity in bimanual carrying, with gains retained at two weeks](ar-speed-overlay-instrument-velocity-retention.md) — related
 - [Skills requiring haptic awareness and manual dexterity struggle to build student confidence without in-person practice](haptic-skills-require-in-person-practice.md) — related
 - [Review-reported OST-HMD telementoring studies describe improved information exchange, fewer focus shifts, reduced placement error and improved trainee surgical confidence](telementoring-ost-hmd-reported-benefits.md) — related
+- [Tele-mentoring POCUS instruction matched in-person teaching and outperformed hands-on-free web-based training](tele-mentoring-pocus-instruction-comparable-in-person.md) — reports the opposite

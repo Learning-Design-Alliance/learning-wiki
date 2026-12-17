@@ -52,3 +52,5 @@ Propensity-matched comparison of 13,432 AVR pairs from the national audit; the a
 - [In an emergency-surgery subgroup, autonomous resident-led cases achieved outcomes comparable to matched consultant-led emergency cases](resident-led-emergency-surgery-comparable-outcomes.md) — related
 - [In-hospital mortality, complications and postoperative hospitalization were similar between resident-led and consultant-led matched cases](resident-led-in-hospital-outcomes-similar.md) — related
 - [Postoperative hospital stay was shorter in trainee cases than consultant cases, reflecting case mix rather than trainee performance](shorter-stay-trainee-cases.md) — related
+- [Meta-analysis found significantly lower major postoperative morbidity after resident-performed loop ileostomy reversal (OR = 0.66)](meta-analysis-resident-ileostomy-lower-major-morbidity.md) — related
+- [After propensity matching, trainee primary operator CABG cases had longer bypass and cross-clamp times but were not associated with higher in-hospital mortality, dialysis, or return to theatre](trainee-cabg-matched-outcomes-longer-times-no-worse-mortality.md) — related

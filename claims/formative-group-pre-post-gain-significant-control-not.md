@@ -70,3 +70,4 @@ Paired samples t-test on the control group's pre and post scores (Table 6, Pair 
 - [Only the experimental group showed a significant pretest-to-posttest change in difference scores](gda-difference-scores-only-experimental-changed.md) — related
 - Within-group gains on the multiple-choice achievement test were significant only for the Roundhouse Diagram group, not the control group — related
 - [The ADI group showed significant within-group gains on demonstrated scientific literacy from pre- to post-test, while the structured-inquiry group did not](adi-within-group-sla-d-gain-comparison-null.md) — related
+- [Within the CBLT group, literal and inferential comprehension improved significantly from pretest to posttest while critical comprehension did not](cblt-within-group-gains-mixed-across-levels.md) — related

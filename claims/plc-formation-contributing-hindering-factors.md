@@ -70,3 +70,4 @@ Content analysis of project reports identified three hindering categories, illus
 - [Teams consolidated as PLCs regardless of the type of prior connections that formed them, with no significant differences across connection types](plc-consolidation-independent-of-prior-connections.md) — related
 - [Time constraints and intra-group conflicts were the major hindering factors reported in the collaborative writing activity](time-conflicts-hindered-collaborative-protocol-writing.md) — related
 - [In the highly open online format, students viewed other teams' work, learned adaptively, chose high-interest customized content, and collaborated in teams](open-online-format-adaptive-collaborative-learning.md) — related
+- [Collaboration among team members and faculty support were the primary enabling factors reported by students](collaboration-faculty-support-enabling-factors.md) — related

@@ -53,3 +53,4 @@ PROCESS Model 1 moderation analysis in the same cross-sectional sample of 233 nu
 - [Poor mental health significantly moderated (weakened) the association between distance learning and self-assessed competency](mental-health-moderates-distance-learning-competency-association.md) — related
 - [Mental health symptoms moderate the association between perceived teaching quality and academic grades, weakening it as symptoms increase](mental-health-symptoms-moderate-teaching-quality-grades.md) — related
 - [Teamwork climate negatively moderates the effect of teachers' creative teaching ability on characteristics-and-motivations creative teaching behavior](teamwork-negatively-moderates-ability-behavior.md) — related
+- [Profile differences in AI-enhanced teaching practice innovation persist after adjusting for years of digital tool use](profile-differences-persist-after-digital-tool-use-adjustment.md) — related

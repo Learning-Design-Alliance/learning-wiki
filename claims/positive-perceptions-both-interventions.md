@@ -49,3 +49,4 @@ Likert questionnaire (18 items) rated by both groups and compared with Mann–Wh
 - [Students perceive some aspects of game-based learning (overall opinion, learning effectiveness, fun, future use, preference) more favorably in face-to-face than online format](face-to-face-more-favorable-perceptions-gbl.md) — related
 - [Multivariate analysis confirmed a significant overall group effect, and all outcome variables correlated positively in both groups](ai-ibi-multivariate-group-effect-positive-correlations.md) — related
 - [Students' Scrum knowledge scores rose significantly from pre-test to post-test, with a large effect size, after playing the ScrumVR virtual reality serious game](vr-serious-game-large-gain-scrum.md) — related
+- [76.2% of intervention students reported positive perceptions of the puzzle-based GBL experience](positive-perceptions-puzzle-gbl-cardiology.md) — related

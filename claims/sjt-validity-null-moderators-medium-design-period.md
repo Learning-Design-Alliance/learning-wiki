@@ -50,3 +50,4 @@ Multivariable meta-regression across the pooled sub-studies tested five study ch
 - [Postgraduate selection studies report larger SJT validity coefficients than undergraduate studies](sjt-validity-larger-postgraduate-settings.md) — related
 - [UCAT SJT predictive validity appears larger for the 2013 introductory sitting than for later sittings, consistent with practice effects](ucat-sjt-practice-effect-attenuation.md) — related
 - [The UKCAT total score and its cognitive subtests have small but significant predictive validity for medical school exit performance on the EPM and SJT](ukcat-predicts-exit-performance-epm-sjt.md) — related
+- [Publication type, outcome type and outcome assessment stage did not significantly moderate CR‐SJT validity](cr-sjt-non-significant-moderators.md) — related

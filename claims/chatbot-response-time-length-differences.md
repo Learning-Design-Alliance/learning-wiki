@@ -54,3 +54,4 @@ Comparative analysis of the same eight-chatbot DUS benchmark (Table 2): word cou
 - [ChatGPT4.0 and Gemini-1.5-flash showed the most consistent response lengths, while ChatGPT3.5 was the most variable across repeated prompts](llm-response-consistency-cv.md) — related
 - [Six LLMs differed substantially in response length and structure when explaining conservation of momentum, with Gemini-1.5-pro longest and ChatGPT3.5 shortest](llm-response-length-variability-momentum.md) — related
 - [SAM's chatbot achieved a 97.6% response accuracy rate](sam-chatbot-97-6-accuracy.md) — related
+- [Response times differ substantially across LLM-based systems on DUS questions, with Claude Sonnet 4 fastest (2.53 s) and Gemini-2.5 Pro slowest (23.08 s)](dus-llm-response-time-differences.md) — related

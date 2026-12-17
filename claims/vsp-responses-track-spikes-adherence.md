@@ -47,3 +47,4 @@ Preliminary testing by the study team and an additional PCP, saving and reviewin
 ## Related Claims
 - [The AI feedback agent reliably detected empathy, reassurance, clarity, and tone balance but inconsistently assessed SPIKES adherence, improving when SPIKES was spelled out as a 6-step bulleted list](ai-feedback-agent-spikes-accuracy-mixed.md) — related
 - [In-depth interviews with 5 medical students, 5 PCPs, and 5 breast cancer survivors identified gaps in communication skills training and shaped the scenario's timing, mode, and SPIKES-based protocol](formative-interviews-informed-vsp-design.md) — related
+- [Students scored above average on the SPIKES Setting, Perception and Knowledge steps but below average on Invitation, Emotion and Strategy/Summary steps](spikes-component-performance-strengths-gaps.md) — related

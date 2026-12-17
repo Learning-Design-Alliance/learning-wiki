@@ -9,6 +9,7 @@ generated:
   at: 2026-10-16
 evidence_strength: weak
 newest_evidence: 2022
+source_checked: 2026-12-17
 sources:
   - id: contreras-espinosa-2022
     resource: "https://doi.org/10.3390/su14042246"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Participants in three game jams reported increased creativity, collaboration, communication and critical thinking, but outcomes of skill evaluation may vary and are difficult to verify. [→ Contreras-Espinosa 2022](#contreras-espinosa-2022)
@@ -58,3 +59,4 @@ Thematic analysis (Atlas.ti, hermeneutic approach) of pre/post surveys, 40 inter
 - [STEM education is the most frequently documented educational proposal for developing future-work skills, promoting critical thinking, teamwork, and creativity](stem-education-proposal-future-skills.md) — related
 - [Four of the five targeted competencies (critical thinking, communication, collaboration, curiosity) increased significantly, while ethics did not](targeted-competencies-four-significant-ethics-null.md) — related
 - [The authors conclude that students' critical thinking skills do not affect student learning outcomes](academic-ability-no-effect-learning-outcomes.md) — reports the opposite
+- [Participation in social and academic activities was associated with higher 21st-century skill scores, though non-participants paradoxically scored higher on critical thinking](activity-participation-higher-21cs-skills-ctpps-paradox.md) — related

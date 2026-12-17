@@ -50,3 +50,4 @@ Baseline inter-rater reliability analysis (Table 2): four subject-matter special
 - [Equivalence failures under human evaluators were confined to five assignment-by-question-type cells, four of them on code questions](five-cells-exceeded-equivalence-margin.md) — related
 - [Early inter-rater reliability studies found significant variation between teachers grading the same assignment, about 5 points on a 100 point scale](inter-rater-grading-variation-five-points.md) — related
 - [Rater reliability varies widely with scoring rubric specificity, scale points, and administrative conditions](claim-rater-reliability-varies-with-rubrics-and-conditions.md) — related
+- [Knowledge and integrated scenario score differences fell within prespecified equivalence margins](blended-emt-knowledge-scenario-equivalence-met.md) — related

@@ -102,3 +102,4 @@ Descriptive three-way cross-tabulation of guidance, feedback timing, and learner
 - [The overall pattern of associations between interaction patterns and AI knowledge outcomes was unlikely to have occurred by chance](correlation-pattern-nonrandom-monte-carlo.md) — related
 - [Exploratory subgroup analyses suggest modality-matched Visual and Kinesthetic learners showed marginal, uncorrected performance improvements](modality-matched-subgroup-marginal-improvements.md) — related
 - [Excluding pre-test information inflates the estimated effect of AWE feedback (g = 0.77 vs. g = 0.55)](pretest-adjustment-reduces-awe-effect-estimate.md) — related
+- [Subjective learning gains were descriptively higher in the intervention group for 13 of 14 comparative self-assessment items, with four nominally significant item-level differences that did not survive Holm correction](subjective-learning-gains-higher-ig-13-of-14-items-null-after-holm.md) — related

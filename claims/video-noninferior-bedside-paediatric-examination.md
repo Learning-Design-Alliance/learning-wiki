@@ -50,3 +50,4 @@ Randomised non-inferiority trial of 60 fifth-year medical students randomised by
 - [Serious video game training is statistically non-inferior to mannequin-based simulator training for basic cardiac POCUS hand-eye coordination skills in medical novices](serious-game-noninferior-simulator-cardiac-pocus.md) — related
 - [Students judged that videos cannot replace bedside tutorials but could supplement them, citing flexible access, better audio-visual features, better organisation, and provision of theory](students-videos-supplement-not-replace-bedside.md) — related
 - [Post-test performance fell within the equivalence margin for each of the four course subjects (shortness of breath, chest pain, abdominal pain, cardiovascular shock)](subject-subgroup-post-test-cis-within-equivalence-margin.md) — related
+- [Knowledge and integrated scenario score differences fell within prespecified equivalence margins](blended-emt-knowledge-scenario-equivalence-met.md) — related

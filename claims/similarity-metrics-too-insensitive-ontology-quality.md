@@ -48,3 +48,4 @@ Authors' interpretation in the Discussion about their measurement hypothesis of 
 ## Related Claims
 - [Guideline-based ontology training did not significantly increase the similarity of students' ontology artefacts to expert gold-standard ontologies](no-significant-gold-standard-similarity-effect-ontology-training.md) — related
 - [The authors interpret that the content topic of training and the corresponding assessment task may dominate training effects on ontology quality](topic-may-dominate-ontology-training-effects.md) — related
+- [Traditional retention endpoints such as time to completion and patency may be insensitive to early decay; error-based, motion, and force metrics may detect subtle deterioration earlier](sensitive-metrics-early-skill-decay-detection.md) — related

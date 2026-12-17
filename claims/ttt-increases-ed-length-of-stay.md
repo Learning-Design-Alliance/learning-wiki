@@ -48,3 +48,4 @@ Large retrospective pre/post-test study of a four-year TTT program reported by t
 - [Ttt No Patient Mortality Improvement](ttt-no-patient-mortality-improvement.md)
 - [Trauma team training reduces time-related outcomes, especially time to CT, though findings are not uniform across settings](ttt-reduces-time-to-ct-mixed.md) — reports the opposite
 - [Trauma team training improves team-specific performance outcomes such as teamwork and task completion scores](ttt-improves-team-specific-outcomes.md) — related
+- [Patient mortality after translational simulation initiatives improved in 9 of 17 studies reporting it, with no effect in 7](ts-anaesthesia-mortality-outcomes.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2018
+source_checked: 2026-12-17
 sources:
   - id: abhilash-nair-2018
     resource: "https://doi.org/10.1119/perc.2017.pr.062"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Maria's connections are cross-disciplinary links between physics and biology shaped by her identity as a microbiologist, and they emerged once she had tools connecting the disciplines in a concurrent course. [→ Abhilash Nair 2018](#abhilash-nair-2018)

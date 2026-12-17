@@ -67,3 +67,4 @@ Hierarchical multiple regression analyses on the TMS and HAM-Nat samples control
 - [Grade inflation erodes both the external screening function of grades for employers and admissions and the internal feedback function for students](grade-inflation-erodes-signaling-and-feedback.md) — related
 - [The MAT generalizably predicts graduate academic performance, with corrected validities of .39 for graduate GPA, .41 for first-year GPA, and .37 for faculty ratings](mat-predicts-graduate-academic-criteria.md) — related
 - [Adding Conscientiousness to high school GPA yields only marginal incremental validity for predicting university grades, so its admission benefit is fairly small](conscientiousness-small-incremental-validity-over-school-gpa.md) — related
+- [Adding practice volume and case breadth does not improve cross-validated prediction of OSCE scores beyond the platform score](amtes-practice-dose-no-predictive-gain.md) — related

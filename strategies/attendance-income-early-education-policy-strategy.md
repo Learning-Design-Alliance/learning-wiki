@@ -48,6 +48,7 @@ The article recommends intervening on the factors its adjusted model identified 
 - [Reduce families' dependence on private education or expand access to high-quality learning resources for lower-income youth](reduce-private-education-dependence-policy-korea.md)
 - [Design tailored policies improving well-being, health, income and family education for low-income students, plus empowerment policies for Black, Pardo and Indigenous students](tailored-socioeconomic-achievement-gap-policies.md)
 - [Invest in ECE programming as one avenue for reducing educational and economic burdens and inequities](invest-in-ece-to-reduce-educational-burdens.md)
+- [Combine income-support policies with enrichment-focused initiatives targeting cognitive stimulation to reduce socioeconomic disparities in academic outcomes](income-support-plus-enrichment-combined-strategy.md)
 
 ## Examples
 -

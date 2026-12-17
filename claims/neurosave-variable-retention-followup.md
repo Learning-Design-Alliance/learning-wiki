@@ -56,3 +56,4 @@ Baseline-to-follow-up paired Wilcoxon comparisons in the n = 7 follow-up subset.
 - [Self-reported procedural confidence rises immediately after SBML then declines without returning fully to baseline](procedural-confidence-rise-then-decline.md) — related
 - [Confidence scores continued to increase from immediately after the course to long-term follow-up](hds-e-curriculum-confidence-gains-long-term.md) — reports the opposite
 - [Supervision training produced significant, sustained self-rated gains in confidence and knowledge from baseline to 3-month follow-up in all four delivery modes](significant-sustained-knowledge-confidence-gains-supervision-training.md) — related
+- [Current neurosurgical recertification relies on indirect competence indicators and does not directly measure technical performance or long-term skill retention](recertification-indirect-indicators-no-retention-measurement.md) — related

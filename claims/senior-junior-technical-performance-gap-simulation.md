@@ -57,3 +57,4 @@ Descriptive synthesis of technical performance outcomes across included studies 
 - [More experienced surgeons rate knowledge of imaging anatomy and spatial perception as more important pre-operative general skills than trainees do](experience-level-differences-general-skill-importance-ratings.md) — related
 - [Senior residents activate the pediatric RRT or code team faster than junior residents regardless of time constraint (p < 0.001)](senior-residents-activate-rrt-faster-than-junior.md) — a narrower finding that bears on this claim
 - Junior professionals score higher on professional knowledge while seniors score higher on professional experience and family-involvement skills — reports the opposite
+- [Simulation-based training appears to reduce the junior-senior performance gap, which persisted after theory-only training but was no longer significant after simulation](simulation-reduces-junior-senior-performance-gap.md) — related

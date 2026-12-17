@@ -9,6 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-17
 sources:
   - id: ilechukwu-lc-2021
     resource: "https://doi.org/10.1097/MD.0000000000026177"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Paired t tests showed a significant within-group change from Time 1 to Time 2 in the treatment group, which was sustained (no further significant change) from Time 2 to Time 3. [→ Ilechukwu LC 2021](#ilechukwu-lc-2021)

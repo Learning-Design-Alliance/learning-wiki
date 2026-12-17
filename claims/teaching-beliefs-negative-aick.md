@@ -49,3 +49,4 @@ AI-TPACK-SEM analysis on the post-test sample (N=412). The discussion adds that 
 - [Chinese MTES show medium-level AI-TPACK overall, with AI-TK the lowest-scoring component and teaching beliefs the highest, indicating a basic, preliminary stage](mtes-aick-tk-lowest-medium-level-basic-stage.md) — related
 - [AI-TPACK component scores show no significant differences across MTES grades, while self-efficacy and teaching beliefs do differ](no-grade-differences-in-aick.md) — related
 - [AI-TK contributes to AI-TPACK only indirectly through AI-TPK and AI-TCK, which positively predict AI-TPACK](ai-tk-indirect-path-aick.md) — related
+- [Ash the Advocate made gains in TK, TPK, and TCK self-efficacy through mastery and vicarious experiences, social persuasion, and psychological states, including successful use of a field data collection app](ash-advocate-tk-tpk-tck-gains.md) — related

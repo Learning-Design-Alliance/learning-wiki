@@ -56,3 +56,4 @@ Content analysis of two focus group interviews with 10 students, coded by three 
 - [Instructors identified clarity of verbal instruction, loss of non-verbal cues and student motivation as key moderators of virtual skills teaching](instructor-themes-clarity-motivation-virtual-teaching.md) — related
 - [Working with ready-made computer models aids clarity and motivation but is largely reproductive](ready-made-models-reproductive-limitation.md) — related
 - [Grade 12 students who experienced SLI reported that the approach increased their motivation for learning chemistry.](sli-increases-student-motivation-chemistry.md) — related
+- [Focus group participants reported deep rather than rote learning and conceptual clarity after building the models](fgd-deep-learning-clarity-concepts.md) — related

@@ -60,6 +60,8 @@ The article integrates the multidisciplinary team (MDT) model with the Conceiveâ
 
 - [Multidisciplinary team teaching as a mechanism for communication, clinical reasoning, and collaborative decision-making](mdt-teaching-collaborative-competencies.md)
 - [PDCA cycle management as a four-phase continuous quality improvement framework for procedural training](pdca-cycle-training-quality-framework.md)
+- [AI-human collaborative closed-loop teaching model combining virtual-case practice, formative feedback, process data and mentor debriefing](ai-human-collaborative-closed-loop-teaching-model.md)
+- [Composite AI-enhanced teaching framework: DeepSeek-generated dynamic scenarios plus scenario-based simulation plus MDT integration](deepseek-scenario-mdt-teaching-framework.md)
 
 ## Examples
 -

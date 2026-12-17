@@ -70,3 +70,4 @@ Narrative synthesis contrast: objective cognitive gains "primarily observed in s
 - [Affective outcomes (satisfaction, confidence, engagement) are consistently positive across ADS modalities but rest predominantly on subjective, short-term measures](ads-affective-outcomes-consistent-subjective.md) — related
 - [Evidence on AI-driven simulation in dental education shows moderate-to-high heterogeneity and limited certainty](ads-evidence-heterogeneity-limited-certainty.md) — a narrower finding that bears on this claim
 - [AI-driven simulation is associated with a statistically significant improvement in overall learning outcomes compared to traditional training in dental education](ads-improves-overall-learning-outcomes-dental.md) — related
+- [Studies including AI-generated feedback favored AI more often (8/10, 80%) than studies without feedback (2/6, 33%)](ai-vp-feedback-presence-moderator.md) — related

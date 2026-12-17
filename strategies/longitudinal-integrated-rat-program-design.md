@@ -59,6 +59,7 @@ This strategy captures the review's core design recommendation: residents-as-tea
 - [Integrate EBM training into clinical care and spread it across residency rather than relying on a single workshop](integrate-ebm-training-into-clinical-care.md)
 - [Apply emotional skills training consistently across the curriculum with teacher involvement](consistent-curriculum-wide-emotional-skills-training.md)
 - [Integrate IPV communication training transversally and as an ongoing initiative rather than a single session](ongoing-transversal-ipv-curriculum-integration.md)
+- [Balance structured bad-news protocols with emotional intelligence, reflective practice and longitudinal reinforcement](balance-structure-with-empathetic-responsiveness.md)
 
 ## Examples
 -

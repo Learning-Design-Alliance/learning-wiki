@@ -61,3 +61,4 @@ Systematic review with Mantel-Haenszel random-effects meta-analysis in Review Ma
 - [Lecturers rated trainee interaction as worse or significantly worse in the digital format, and a majority assessed trainee learning success as worse than classical teaching.](lecturers-worse-interaction-learning-online.md) — reports the opposite
 - [Comparisons between different digital education modalities show no significant differences in knowledge, attitudes, or patient outcomes, though feedback increases engagement](digital-versus-digital-no-difference-feedback-engagement.md) — reports the opposite
 - [Video-based interventions improved trainee satisfaction, with 3 of 22 studies scoring LOE 1 and 6 of 7 survey studies favourable](video-surgical-education-trainee-satisfaction.md) — related
+- [AI-simulator group showed a greater descriptive gain than controls, but the between-group difference was not statistically significant](ai-group-did-gain-not-significant.md) — related

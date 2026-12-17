@@ -56,3 +56,4 @@ Pre-post quasi-experimental study of 80 fourth-year nursing students randomly as
 - [Student confidence increased over time for overall CPR skills and chest recoil, but not for compression depth, rate, or hand position](cpr-confidence-increased-overall-recoil-only.md) — related
 - [Self-perceived confidence improved significantly across all ten surveyed pediatric CPR and interprofessional collaboration items (p < 0.001 each)](ipstar-confidence-gains.md) — related
 - [Virtual problem-based learning increased fourth-year nursing students' teaching satisfaction compared with control, with gains maintained at one month](virtual-pbl-raises-teaching-satisfaction.md) — related
+- [Chest compression technique scores improved significantly after simulation training and remained above baseline at 12 months](cl-chest-compression-skill-gain-retained-12-months.md) — related

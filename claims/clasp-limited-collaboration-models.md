@@ -56,3 +56,4 @@ The evaluation's executive summary states that while Goal 1 was largely achieved
 - [Perceptions of the sustainability of collaboration efforts beyond the grant period were mixed across grantee sites, and some respondents doubted cooperation alone is a viable mechanism for improving school effectiveness](mixed-sustainability-perceptions-doubts-about-cooperation.md) — related
 - Community partnerships steadily withdrew from the school after the intervention project lost support — related
 - [After the courses, host sites sustained the project by running their own outreach, forming a data-sharing collaboration, and replicating the detector design](post-course-sites-sustain-escaramujo-network.md) — related
+- [Most neurocritical care fellowship programs create their own simulation cases and few collaborate across institutions, yet most want a shared case library](ncc-sbme-case-development-and-repository-interest.md) — related

@@ -43,7 +43,9 @@ The article distils its simulation findings into three practice points for stand
 - [A second Angoff round without test data adds practically negligible precision (Cohen's d = −0.083)](../claims/angoff-second-round-negligible-precision.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Use Cohen standard setting as a lower-burden alternative or monitoring benchmark for MCQ assessments when panel-based standard setting is not feasible, with local validation before full replacement](cohen-as-lower-burden-alternative-with-local-validation.md)
+- [Run the AI agent in parallel with traditional standard-setting panels for local validation before incorporating it into summative decision-making](parallel-ai-agent-validation-before-summative-use.md)
 
 ## Examples
 -

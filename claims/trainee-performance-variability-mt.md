@@ -51,3 +51,4 @@ Descriptive IQR-based variability analysis within the same VIST construct validi
 - [Consultant INRs completed 20% more procedure steps than trainees in the simulated MT procedure](vr-metrics-experts-more-steps.md) — related
 - [Consultant INRs completed 40% more procedure phases than trainees in the simulated MT procedure](vr-metrics-experts-more-phases.md) — related
 - [Trainee INRs made 42% more handling errors than consultant INRs in the simulated MT procedure](vr-metrics-trainees-more-errors.md) — related
+- [Beginner interventional neuroradiologists performed anterior-circulation mechanical thrombectomy independently with outcomes comparable to intermediate and expert operators](mt-beginners-safe-independent-practice-anterior-circulation.md) — related

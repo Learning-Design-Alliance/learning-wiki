@@ -34,7 +34,8 @@ SOPHIE 2.0 is a browser-based platform developed by Masum Hasan and colleagues t
 - [Qualitative interviews identified a judgment-free practice environment and specific actionable feedback as key mechanisms of SOPHIE's training value](../claims/sophie-qualitative-judgment-free-actionable-feedback.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [AMTES: AI-Powered Medical History-Taking Training and Evaluation System](amtes-ai-powered-medical-history-taking-training-and-evaluation-system.md)
 
 ## Key Sources
 - Masum Hasan, Ron Epstein, Thomas Carroll, Ehsan Hoque. (2026). Scalable AI-based clinical communication training and automated assessment. https://arxiv.org/abs/2609.22517

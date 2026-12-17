@@ -71,3 +71,4 @@ Same-sample comparison on the subjective 0–10 assessment of academic achieveme
 - [Good sleepers have significantly higher GPA than poor sleepers among male university students (d = 0.93)](good-vs-poor-sleepers-gpa-difference.md) — related
 - [Longer sleep on the exam day correlates weakly with higher most recent exam grade and higher GPA, but GPA is not correlated with PSQI score](exam-day-sleep-duration-correlates-grades-gpa.md) — related
 - [Higher physical activity is strongly positively correlated with GPA while worse sleep quality is moderately negatively correlated](pa-sleep-gpa-bivariate-correlations.md) — related
+- [Students with good sleep quality had a significantly higher mean GPA than students with poor sleep quality (d = 0.628)](good-sleep-higher-gpa-lebanese-university-students.md) — related

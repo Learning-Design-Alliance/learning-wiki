@@ -49,3 +49,4 @@ SEM with n = 1253 (Figure 6) tested the structural path between the two superfac
 - [The ACE-HE measurement model of institutional support for ABC engagement also fits the data well](ace-he-institutional-support-model-good-fit.md) — related
 - [Only support for affective engagement predicts its matching engagement dimension; behavioral and cognitive support do not, contradicting the ACE framework's alignment](affective-support-predicts-all-engagement-dimensions.md) — a narrower finding that bears on this claim
 - [Perceived school support strongly predicts cognitive engagement strategies](pss-strongly-predicts-ces.md) — related
+- [Perceived teaching effectiveness is a strong positive predictor of student academic engagement](pte-strong-predictor-engagement.md) — related

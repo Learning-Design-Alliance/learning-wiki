@@ -72,3 +72,4 @@ Same post-survey open-ended responses: "six students expressed reluctance or occ
 - [Medical students report willingness to adopt ALERT STUDENT as a reference study tool](alert-student-adoption-willingness.md) — related
 - [All participants intended to continue integrating AI into teaching and to recommend the institute, and 70% had already begun implementing AI-enhanced tools or assignments](ubridge-implementation-intentions.md) — related
 - [Pre-service teachers' perceptions of GAI in instructional training are dual-edged: two-thirds intend to continue use while one-third is reluctant](gai-interviews-dual-edged-perceptions.md) — related
+- [Most students were willing to participate in AI-assisted course activities and to continue the blended PBL teaching reform](student-support-ai-assisted-course-activities.md) — related

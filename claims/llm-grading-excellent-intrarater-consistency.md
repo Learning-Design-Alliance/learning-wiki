@@ -51,3 +51,4 @@ Test-retest reliability analysis: Prompt 3 was rerun in ChatGPT 3.5 and intrarat
 - [A teacher without IELTS-specific training showed poorer grading consistency than the best LLM prompt condition](teacher-grading-poorer-consistency-than-llm.md) — related
 - [Most variables of the START-Play fidelity measure show good to excellent interrater reliability, with ICCs ranging from 0.77 to 0.95](start-play-fidelity-icc-077-095.md) — related
 - [Large closed-weights LLMs show high test-retest reliability when scoring clinical summary statements across repeated runs](llm-high-test-retest-reliability-summary-statement-scoring.md) — related
+- [Repeat AI scoring of the same transcripts is stable for history taking and total score but less stable for communication](ai-scoring-repeat-stability-communication-weaker.md) — related

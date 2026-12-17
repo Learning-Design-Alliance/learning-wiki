@@ -44,6 +44,7 @@ Based on pilot feedback that students had a harder time concentrating by the fin
 - [Structure surgical skills courses as short weekly spaced sessions instead of a single massed day](spaced-weekly-sessions-surgical-skills-courses.md)
 - [Run eight one-hour professional learning community sessions spread across the school year](eight-one-hour-plc-sessions-writing-instruction.md)
 - [Break concentrated literacy teaching blocks into several short sessions distributed throughout the day](break-literacy-blocks-into-short-distributed-sessions.md)
+- [Extend the single TBL session beyond two hours to reduce time pressure and perceived competitiveness](extend-tbl-session-time-strategy.md)
 
 ## Examples
 -

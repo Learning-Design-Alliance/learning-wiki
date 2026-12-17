@@ -57,3 +57,4 @@ The review reports, citing Margolin et al.'s multi-institutional virtual urology
 - [Self-reported confidence in telemedicine skills improved significantly after the interventions across nearly all domains](tm-training-significant-confidence-gains.md) — related
 - [SAT participants showed significant increases in teaching confidence and self-perceived teaching skills over the 7-month program](sat-significant-confidence-teaching-skill-gains.md) — related
 - [Online self-study NCD courses largely improved learners' knowledge, including a 36% gain in an acute kidney injury course](online-self-study-ncd-knowledge-gains.md) — related
+- [Simulation exposure improves learner-reported outcomes, including self-reported confidence, procedural knowledge, and career interest in interventional radiology](ir-simulation-learner-reported-outcomes.md) — related

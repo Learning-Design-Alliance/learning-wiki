@@ -61,3 +61,4 @@ Meta-analysis of 6 studies involving 878 students, of whom 460 received PBL, rep
 - [TBL enhances students' communication skills more than LBL according to student questionnaires](tbl-enhances-communication-skills-questionnaires.md) — related
 - [Students in the CBL group report higher satisfaction across all evaluated domains than the LBL group](cbl-higher-student-satisfaction.md) — related
 - [Domain-level satisfaction differs between PBL and LBL students, with the largest gaps in skill development and supervision and feedback](domain-level-satisfaction-pbl-lbl-gaps.md) — related
+- [Students in CBL conditions report higher perceived improvement in clinical skills and knowledge acquisition than LBL students](cbl-self-evaluations-favor-cbl.md) — related

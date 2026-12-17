@@ -31,7 +31,7 @@ sources:
 # Mentoring and Coaching
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 104 claims (62 for, 35 mixed, 7 against) · 79 studies (25 causal, 16 review, 12 associational, 12 qualitative, 7 design, 5 quant-synthesis, 2 theoretical), `q1`–`q4` · 7 of 79 report an effect size · 98 claims rest on one study
+> **Evidence** · 105 claims (63 for, 35 mixed, 7 against) · 80 studies (25 causal, 17 review, 12 associational, 12 qualitative, 7 design, 5 quant-synthesis, 2 theoretical), `q1`–`q4` · 7 of 80 report an effect size · 99 claims rest on one study
 
 ## Conditional relationship
 
@@ -181,6 +181,7 @@ Claims the earlier page cited that this model does not use, each with a note on 
 - [Near-peer mentoring participation is associated with a significant increase in resilience scores among medical students compared to controls](../claims/near-peer-mentoring-increases-resilience-medical-students.md) [+W] — attached 2026-12-12 from Pölczman L et al. (2025), which proposed "Integrate structured near-peer mentoring programs with mentor training into medical school curricula".
 - [Depression scores increased significantly in the control group while remaining stable in the mentoring group over the semester](../claims/mentoring-protective-against-depression-worsening.md) [+M] — attached 2026-12-12 from Pölczman L et al. (2025), which proposed "Integrate structured near-peer mentoring programs with mentor training into medical school curricula".
 - [Resilience changed differently over time by group: the mentoring group increased while the control group significantly decreased](../claims/mentoring-resilience-interaction-case-up-control-down.md) [+W] — attached 2026-12-12 from Pölczman L et al. (2025), which proposed "Mentor training plus Mentor Diary plus group supervision as a reusable near-peer mentoring support structure"; tests this page's relationship.
+- [Feedback separated from ASSESSMENT, as in coaching clearly distinguished from evaluation, fosters psychological safety and openness about weaknesses](../claims/feedback-without-assessment-fosters-psychological-safety.md) [+W] — attached 2026-12-17 from Patocka C et al. (2026), which proposed "Design feedback with credible facilitation tied to individualised goals and structured formats that lower provider burden".
 
 ## Objective and learner-valued goal
 

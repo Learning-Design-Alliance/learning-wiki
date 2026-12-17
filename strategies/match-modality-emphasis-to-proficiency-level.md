@@ -57,6 +57,7 @@ The authors recommend that training for beginners be dominated by theoretical le
 - [Use an integrated laparoscopic surgical training program combining different training modalities](integrated-laparoscopic-training-program-strategy.md)
 - [Use dynamic perfused-cadaver simulation to overcome insufficient annual caseload in subspecialized surgical training](dynamic-cadaver-simulation-for-low-caseload-subspecialties.md)
 - [Use a progressive curriculum from low-fidelity to high-fidelity simulation, reserving high-fidelity simulation for refining performance](progressive-low-to-high-fidelity-simulation-curriculum.md)
+- [Stratify curriculum design by empirically derived skill acquisition half-lives: short half-life skills as early milestones, intermediate as recurring objectives, prolonged as capstone competencies](half-life-informed-staged-curriculum-design.md)
 
 ## Examples
 -

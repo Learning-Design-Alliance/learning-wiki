@@ -51,3 +51,4 @@ Bivariate Spearman correlation analyses (Table 4) among the 337-PT survey's cont
 - [Israeli PTs show moderate MSS knowledge (69.6 ± 13.3/100) but low screening and treatment skills (30.7 ± 19.9/100)](pt-moderate-knowledge-low-mss-skills.md) — related
 - [PTs rate diagnosing and treating sarcopenia and malnutrition as important (4.5 and 4.2/5) but report low self-belief in their ability to do so (2.4 and 2.1/5)](pt-attitude-confidence-gap-mss.md) — related
 - [Perceived knowledge, skills and attitudes toward mental health care are strongly positively correlated (r = 0.606–0.790)](knowledge-skills-attitudes-strongly-correlated-icu-mental-health.md) — related
+- [Awareness, attitudes, and confidence showed statistically significant positive Spearman correlations, moderate for awareness–confidence (ρ = 0.44) and attitude–confidence (ρ = 0.42)](spearman-correlations-preparedness-domains.md) — related

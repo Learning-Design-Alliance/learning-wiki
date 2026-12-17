@@ -50,3 +50,4 @@ Normality testing (Shapiro-Wilk) of N-gain scores in the quasi-experiment: exper
 - The experimental and control classes were statistically equivalent before the intervention on prior economics achievement — related
 - [Assumption tests gave significance values of 0.69 and 0.284 (normality) and 0.447 (homogeneity) for the experimental class's short story writing scores](short-story-normality-homogeneity-significance-values.md) — related
 - [Normalized gain scores on the meta-subject skills assessment revealed a highly significant difference between the classes (p < 0.001)](ngain-highly-significant-difference.md) — related
+- [Final examination scores were approximately normally distributed in both cohorts, with greater score variability under lecture-based teaching](score-distribution-normal-variability.md) — related

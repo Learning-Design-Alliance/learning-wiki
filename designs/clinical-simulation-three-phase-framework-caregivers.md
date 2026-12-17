@@ -53,6 +53,7 @@ The review describes clinical simulation in health as an educational strategy th
 ## Related Designs
 
 - [Simulation setting design framework: construction, application and assessment stages with briefing, intrassimulation and debriefing](simulation-setting-design-stages-framework.md)
+- [OFC+CBL three-stage flipped structure with scenario videos, small-group discussion, reflection, and structured debriefing](ofc-cbl-four-element-reasoning-pattern.md)
 
 ## Examples
 -

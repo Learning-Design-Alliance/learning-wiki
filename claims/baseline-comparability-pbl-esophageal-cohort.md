@@ -57,3 +57,4 @@ Baseline comparison in the 132-intern cohort: pre-rotation theoretical scores sh
 - [No significant difference in DBS knowledge scores by resident sex or age](no-sex-age-difference-dbs-knowledge.md) — related
 - [The virtual and traditional groups did not differ significantly in GPA, age or sex at baseline](groups-matched-gpa-age-sex-baseline.md) — related
 - [No significant cohort or sex differences in self-confidence, anxiety, or satisfaction with the learning experience](tem-training-self-confidence-anxiety-no-significant-difference.md) — related
+- [GPA was significantly higher in the video lectures cohort, a baseline difference limiting causal interpretation](gpa-higher-video-lectures-cohort.md) — related

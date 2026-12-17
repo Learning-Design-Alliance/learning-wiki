@@ -79,3 +79,4 @@ Descriptive survey results from the same eight-participant pilot: understanding,
 - [Pilot survey of 12 anatomy students rated the app highly useful, immersive, and conducive to learning](pilot-survey-brain-app-high-usability-ratings.md) — related
 - [Lapp received mostly positive usability ratings from the remote-feedback group, with some reported navigation problems](lapp-positive-usability-survey-navigation-problems.md) — related
 - [Students report highly positive perceptions of AI-generated instructional videos on clarity, coherence, alignment and usability](aiiv-positive-student-survey-perceptions.md) — related
+- [Students rated AI-generated formative questions positively, with helpfulness and knowledge-gap identification both rated 4.1/5](positive-student-perceptions-ai-formative-questions.md) — related

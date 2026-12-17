@@ -48,6 +48,7 @@ The article recommends that assessment data on teachers' digital teaching compet
 - [Use AICO_edu in teacher training to identify professional learning needs](use-aico-edu-in-teacher-training.md)
 - [Post-GOT professional development should differentiate learning paths, complement traditional formats with communities of practice and peer support, and manage work overload](post-got-pd-differentiated-paths-and-communities.md)
 - [Use the indicator system for competency assessment, training needs diagnosis, pre-post training evaluation, and talent development pathways](applications-tb-educator-competency-indicator-system.md)
+- [Use the CEI-HAIPCPs to identify training needs, support differentiated continuing education, and evaluate competency-based training](cei-haipcps-training-needs-strategy.md)
 
 ## Examples
 -

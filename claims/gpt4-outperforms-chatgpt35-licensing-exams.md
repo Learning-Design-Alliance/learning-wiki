@@ -63,3 +63,4 @@ Random-effects subgroup analysis comparing the two ChatGPT model versions across
 - [Large language models achieve a pooled overall accuracy of 0.61 on health care examination questions](llm-medical-exam-pooled-accuracy-0-61.md) — related
 - [ChatGPT achieves an overall integrated accuracy of 56% in answering medical questions across 17 pooled studies](chatgpt-pooled-medical-accuracy-56-percent.md) — related
 - [Large language models achieve a pooled accuracy of 0.51 on United States Medical Licensing Examination questions](llm-usmle-pooled-accuracy-0-51.md) — related
+- [GPT-4 significantly outperformed GPT-3.5 and medical students on medical licensing exam questions](gpt-4-outperforms-gpt-3-5-licensing-exam.md) — a narrower finding that bears on this claim

@@ -14,7 +14,7 @@ grain_size: lesson
 # Human-Gated AI Collaboration
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (16 for, 14 mixed) · 21 studies (9 causal, 3 qualitative, 3 design, 2 review, 2 associational, 2 theoretical), `q1`–`q4` · 5 of 21 report an effect size · 29 claims rest on one study
+> **Evidence** · 31 claims (17 for, 14 mixed) · 22 studies (10 causal, 3 qualitative, 3 design, 2 review, 2 associational, 2 theoretical), `q1`–`q4` · 5 of 22 report an effect size · 30 claims rest on one study
 
 ## Description and scope
 
@@ -103,6 +103,7 @@ This pattern is scoped to a single AI-supported task inside a lesson. It does no
 5. **Human finalizes** (decide): [Model Revision](../elements/model-revision.md). The human makes the final revision or decision and owns the product of record.
 
 ## Further evidence, not yet read against this model
+
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Random assignment to AI access produces a strong first stage: about 70 percent of treated students use AI, most often to explain concepts](../claims/genai-first-stage-usage-patterns.md) [~M]
 - [Within this LMS-integrated design, personalised GPT use fell into four recurring cognitive partnership roles: conceptual tutor, co-designer, reflective mirror, and cognitive challenger](../claims/gpt-cognitive-partner-typology-four-roles.md) [~M]
@@ -111,6 +112,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [College students envisioned over 100 AI usages in project-based learning serving six purposes, from automating tedious tasks to guiding learning](../claims/envisioned-ai-usage-six-purposes-pbl.md) [~M]
 - [Transitions among higher-order collaborative behaviors were observed from pre-test to post-test after role design in human-GAI collaboration, among 58 students in 16 teams with no comparison group](../claims/role-design-facilitates-higher-order-behavior-transitions.md) [~M]
 - [University students who created digital stories with generative-AI help rated their own collaborative problem-solving skills higher than traditionally taught students](../claims/gai-assisted-dst-improves-cps-skills.md) [~M]
+- [All AI-generated case drafts required expert correction, with a mean of 1.65 medical errors and 2.43 logical inconsistencies per case](../claims/genai-cbl-hallucination-audit.md) [+W] — attached 2026-12-17 from Waseem J et al. (2026), which proposed "Human-in-the-loop expert verification is required when GenAI generates clinical teaching cases".
 
 ## Related Patterns
 - [AI Tutoring](../patterns/ai-tutoring.md): the AI is the main source of instruction in a dialogue; here the AI is a bounded contributor and the human holds criteria and the final decision.

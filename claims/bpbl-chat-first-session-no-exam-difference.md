@@ -55,3 +55,4 @@ Randomised controlled trial comparing exam boxplots for bPbL (n = 92) and cPbL (
 - [Blended PBL produces greater knowledge gain between pre-test and post-test than original PBL in Japanese medical students](bpbl-greater-knowledge-gain.md) — related
 - [Adding e-learning to PBL does not change students' perceptions of active participation or tutors' authority](bpbl-no-change-participation-tutor-authority.md) — related
 - [Blended learning students scored higher on the statistics knowledge test than on-site students (d = 0.28)](blended-higher-knowledge-test-score.md) — related
+- [Final exam knowledge scores do not differ significantly between students completing PBL only and students completing PBL plus TBL in a first-year postgraduate medical renal block](tbl-pbl-comparable-exam-scores-pilot.md) — related

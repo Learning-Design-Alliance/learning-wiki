@@ -74,3 +74,4 @@ Same questionnaire survey. "88.23% of students liked the relaxed and lively clas
 - [86%–94% of students reported that experiential learning helped them apply theoretical knowledge to practical applications](el-application-theory-practice-gains-86-94-percent.md) — related
 - [Implementing a structured PRD tool is feasible in acute clinical areas, with debriefs averaging 14.2 minutes](prd-feasible-short-debriefs-acute-care.md) — related
 - [Over 90% of the nursing students expressed satisfaction with the narrative writing-reflection method](over-90-percent-student-satisfaction-narrative-reflection.md) — related
+- [Experimental-group students' reflective journals associate case-based discussions and situational simulations with understanding humanistic care and professional ethics](7e-ipe-ent-reflective-feedback-values.md) — related

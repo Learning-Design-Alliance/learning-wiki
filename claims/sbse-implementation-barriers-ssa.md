@@ -78,3 +78,4 @@ Educator interview data reported in the Discussion. The article states "only 8 o
 - [Resistance to digital innovation is particularly evident in institutions with rigid administrative structures where innovation is perceived as an added burden](rigid-administrative-structures-resistance-digital.md) — related
 - [Infrastructure, educator, socioeconomic, and gender barriers severely constrain STEM education in underdeveloped regions](stem-infrastructure-barriers-underdeveloped-regions.md) — a narrower finding that bears on this claim
 - [Teachers' choice of teaching method, inadequate learning materials, and lack of opportunities to learn top the factors influencing students' perception of physics difficulty](factors-physics-difficulty-perception-teaching-method.md) — related
+- [Perceived lack of model-making expertise and logistical challenges were the main hindering factors reported by students](expertise-logistics-hindering-factors.md) — related

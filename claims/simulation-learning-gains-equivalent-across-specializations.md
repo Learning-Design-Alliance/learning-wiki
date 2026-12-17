@@ -49,3 +49,4 @@ Mixed-design ANOVA with time (pretest vs posttest) as the within-subject factor 
 - [Simulation-based radiology training significantly improves procedural sequencing knowledge from pretest to posttest among medical technical assistant trainees](simulation-radiology-training-improves-procedural-sequencing.md) — related
 - [Perceived utility value does not significantly moderate learning gains from the radiology simulation](utility-value-does-not-moderate-learning-gains.md) — related
 - [Radiology-specialized trainees report substantially higher perceived utility value of the simulation than laboratory-specialized trainees](radiology-trainees-report-higher-utility-value.md) — related
+- [Participant feedback scores do not differ significantly across experience groups and are uniformly favorable](simulator-feedback-favorable-no-group-difference.md) — related

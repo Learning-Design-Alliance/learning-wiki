@@ -47,3 +47,4 @@ Pilot pre-post study at Charité Berlin: 30 final-year students in a six-hour si
 ## Related Claims
 - [Students' self-reported preparedness for starting work as an FY1 doctor rose from pre-test to post-test after the pre-foundation simulation course, in one single-group pre-post study with no comparison group](pfa-simulation-increases-preparedness-fy1.md) — related
 - [Final-year medical students' self-reported confidence in diagnosing and managing medical emergencies and in using the ALS algorithm rose from pre-test to post-test after a pre-foundation high-fidelity simulation course, in one uncontrolled pre-post study](pfa-simulation-increases-emergency-confidence.md) — related
+- [In one single-group pre-post study, self-rated confidence in all five taught procedures rose significantly from before to immediately after a one-day regional OHNS simulation course](simulation-course-immediate-confidence-gains-ohns.md) — related

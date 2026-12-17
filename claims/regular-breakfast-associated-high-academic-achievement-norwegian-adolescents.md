@@ -78,3 +78,4 @@ Cross-sectional survey of 2,432 Norwegian adolescents (1258 girls, 1187 boys) ag
 - [Not consuming breakfast daily is associated with lower GPA among university students](breakfast-skipping-lower-gpa-university-students.md) — related
 - [Healthier dietary habits are associated with better academic performance in middle school students, while chips, sweets and soft drink consumption are associated with worse performance](dietary-habits-associated-academic-performance-adolescents.md) — related
 - [Breakfast consumption is significantly and positively associated with educational performance in 9–11-year-old children, adjusted for gender and individual- and school-level FSM entitlement](breakfast-consumption-associated-better-sats.md) — related
+- [A very regular sleep schedule is associated with higher GPA than an irregular schedule, unadjusted and adjusted](sleep-regularity-gpa-adjusted.md) — related

@@ -54,3 +54,4 @@ The review's ethical-analysis section argues, citing prior work, that adopting p
 - [Machine perception and learning depend on large, unbiased training data](ai-big-ideas-data-and-knowledge-dependence.md) — a broader claim this one bears on
 - [AI writing platforms frequently misflag locally appropriate Pakistani English expressions as errors](ai-flags-pakistani-english-as-errors.md) — a narrower finding that bears on this claim
 - [Generative AI models trained predominantly on Western corpora risk reproducing and amplifying cultural biases in LMIC educational settings](western-corpora-cultural-bias-risk-lmic-ai.md) — possibly the same claim (merge candidate)
+- [AI tools risk widening care-quality gaps because performance in one population does not transfer to populations under-represented in training data](ai-benefits-unevenly-distributed-population-transfer.md) — a narrower finding that bears on this claim

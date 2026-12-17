@@ -56,6 +56,7 @@ The review recommends that OSS be combined with didactic prebriefing, experienti
 - [Combine an in-person didactic lecture, a virtual simulation experience, and a debrief to teach students to respond to racism](didactic-plus-virtual-simulation-debrief-anti-racism.md)
 - [Use an OSS worn by a standardised patient in communication teaching to raise awareness of patients with obesity](oss-sp-communication-teaching-strategy.md)
 - [Integrate VR learning applications into broader teaching strategies with teacher introduction and gamification rather than using them standalone](integrate-vr-into-broader-teaching-strategies.md)
+- [Redesign pressure injury prevention curricula around active learning, simulation and experiential training integrated with theory](strat-simulation-experiential-pi-curriculum.md)
 
 ## Examples
 -

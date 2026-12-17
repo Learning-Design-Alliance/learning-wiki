@@ -8,13 +8,17 @@ cd "$W" || exit 1
 J=${SWEEP_DIR:-$W/eval/runs/sweep}
 mkdir -p "$J"
 log() { echo "$(date +%H:%M:%S) $*" >> "$J/drive.log"; }
-order=(oa:sweep-openalex-education-syntheses-trials pmc:sweep-pmc-teaching-trials arxiv:sweep-arxiv-education-research eric:sweep-eric-intervention-studies split:sweep-split)
+# A monthly refresh's queues come first; the frozen universes' queues are drained.
+order=(ref:sweep-refresh oa:sweep-openalex-education-syntheses-trials pmc:sweep-pmc-teaching-trials arxiv:sweep-arxiv-education-research eric:sweep-eric-intervention-studies split:sweep-split refsplit:sweep-refresh-split)
 while true; do
   while [ -e "$J/ATTENTION" ]; do sleep 30; done
   [ -e "$J/PAUSE" ] && { log "PAUSED"; exit 0; }
   q=""; tag=""
   for o in "${order[@]}"; do
     t=${o%%:*}; f=eval/runs/queues/${o#*:}.ndjson
+    # SWEEP_ONLY="ref refsplit" (refresh.sh sets it) reads only those queues
+    [ -n "$SWEEP_ONLY" ] && [[ " $SWEEP_ONLY " != *" $t "* ]] && continue
+    [ -e "$f" ] || continue
     left=$(python3 - "$f" <<'PY'
 import json,sys
 s={json.loads(l)['id'] for l in open('sources/manifest.ndjson')}
@@ -28,6 +32,8 @@ PY
   [ -z "$q" ] && { log "SWEEP DONE"; exit 0; }
   n=$(( $(cat "$J/counter-$tag" 2>/dev/null || echo 0) + 1 ))
   label="j-scr$tag-$n"
+  case $tag in ref*) # a refresh batch's label carries its month, as the counters do not survive a container
+    m=$(date +%Y%m); n=$(( $(cat "$J/counter-$tag$m" 2>/dev/null || echo 0) + 1 )); label="j-$tag$m-$n"; tag=$tag$m ;; esac
   log "start $label ($left left in $q)"
   python3 -u scripts/run_scrape_batch.py --label "$label" --out "eval/corpus/manifest_$label.json" \
     --model z-ai/glm-5.3-flash --pmc 0 --eric 0 --arxiv 0 --queue "$q" --take "${SWEEP_TAKE:-120}" --concurrency 8 \

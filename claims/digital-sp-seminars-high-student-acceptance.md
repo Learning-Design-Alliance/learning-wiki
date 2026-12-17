@@ -53,3 +53,4 @@ Anonymous online questionnaire evaluation of digital SP seminars in the 6th and 
 - [Students reported very high satisfaction with the standardised patient interactions, valuing realism, SP feedback and debrief sessions](sp-workshop-high-satisfaction.md) — related
 - [Students rated the dermatology e-learning course highly, with 90.9% rating it very good to excellent](elearning-dermatology-high-satisfaction-90-9.md) — related
 - [Participation in the Gravitas online seminars was substantial, with around 270 visualizations per YouTube video and 80 students on average during live sessions](gravitas-online-seminar-participation.md) — related
+- [Faculty rated the CCD format highly, with all faculty willing to participate again and most reporting knowledge gains above expectations](ccd-oncology-faculty-evaluation-positive.md) — related

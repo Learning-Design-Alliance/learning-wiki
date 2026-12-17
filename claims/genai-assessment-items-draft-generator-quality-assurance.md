@@ -111,3 +111,4 @@ The review reports these positive signals alongside settings where incorrect key
 - [Form-recognition marking supported question-level analysis that revealed overly difficult or ambiguously worded workshop-test questions for lecturer feedback](question-level-item-analysis-reveals-difficult-or-ambiguous-questions.md) — related
 - [About two-thirds of LLM-generated MCQs did not meet the authors' quality objectives, so at least 15 had to be generated to select 5 usable questions](two-thirds-llm-mcqs-fail-quality-checks.md) — related
 - [89% of LLM-generated isomorphic MCQs were rated fully specified and solvable as written, usable without expert revision](llm-isomorphic-mcq-89-percent-directly-usable.md) — related
+- [Both models showed suboptimal item discrimination, generating too-easy questions concentrated in the Introduction and Clinical Examination chapter](llm-mcq-suboptimal-discrimination-too-easy-items.md) — related

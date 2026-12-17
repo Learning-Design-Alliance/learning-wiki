@@ -51,3 +51,4 @@ Correlational analysis within the same 31-participant questionnaire validation s
 - [VR simulation is rated highly effective for distinguishing tooth textures and more engaging than manikin training](vr-engagement-tactile-tooth-texture.md) — related
 - [85% of training-model users rated the model as highly effective for skill development](eighty-five-percent-rated-model-highly-effective.md) — related
 - [Outcome measures validated via learning curves and correlations with expert ratings and end-user satisfaction](intent-quality-measures-validated.md) — related
+- [Realism and validity ratings correlated positively with self-reported learning and engagement within both scenarios](realism-correlations-learning-engagement-vp-scenarios.md) — related

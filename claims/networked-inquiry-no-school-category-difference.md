@@ -48,3 +48,4 @@ School main effect from the same two-way ANOVA of 21st-century skills (120 stude
 - [Networked-based Inquiry produces significantly higher 21st-century skills than inquiry-based learning in senior high school physics](networked-based-inquiry-higher-21st-century-skills-than-inquiry.md) — a broader claim this one bears on
 - [Experimental groups reached an average 21st-century skills level of 85 (high category) with a moderate N-Gain of 0.64](networked-inquiry-85-average-ngain-064.md) — related
 - [No interaction between learning model and school category in determining 21st-century skills](no-model-school-interaction-21st-century-skills.md) — related
+- [Perceived income and academic year showed selective, small associations with 21st-century skill sub-dimensions but not with total skill scores](income-and-academic-year-selective-skill-associations.md) — related

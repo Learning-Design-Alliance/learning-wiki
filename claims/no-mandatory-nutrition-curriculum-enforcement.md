@@ -51,3 +51,4 @@ Narrative synthesis of reviewed studies: the review reports that "a lack of mand
 - [The review reports that low confidence in counselling patients and perceived insignificance of nutrition contribute to the knowledge deficit among medical students and doctors](msad-low-confidence-perceived-insignificance.md) — related
 - [The review names stigma, personal health habits and clinical practice constraints (time, funding, guidance, low dietitian referrals) among the reasons for the nutrition knowledge gap](msad-stigma-habits-clinical-challenges.md)
 - [PPS is absent or minimal in medical curricula, with just 11% of newly qualified doctors receiving formal PPS teaching](pps-absent-medical-curricula-11-percent.md) — related
+- [Absence of structured patient education and standardized wound care pathways leads to inconsistent use of evidence-based wound care practices](wcns-evidence-practice-gap-patient-education.md) — related

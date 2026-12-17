@@ -50,3 +50,4 @@ Randomized controlled trial sub-analysis of specific view scores in the proficie
 - [Tutored residents obtain higher-quality echocardiographic images and more interpretable cardiac findings, with no significant difference for lung ultrasound](tutoring-improves-echocardiography-image-quality-not-lung.md) — related
 - [No statistically significant differences between AI-enhanced and non-AI groups on the other individual echocardiography views](ai-guidance-no-gain-other-echocardiography-views.md) — related
 - [Fellow image quality matched technicians for PLAX and A5C views but was significantly worse for the A3C view](fellow-image-quality-a3c-worse.md) — related
+- [AI guidance improved handheld ultrasound acquisition, while unsupervised device provision did not improve proficiency](handheld-ultrasound-ai-guidance-unsupervised-practice.md) — a broader claim this one bears on

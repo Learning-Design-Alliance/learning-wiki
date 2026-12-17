@@ -9,6 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: riasat-islam-and-thomas-roelleke-2026
     resource: "https://doi.org/10.48550/arXiv.2608.12351"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r3` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Across the coursework final-grade exports (n=260), the normalized MCQ subtotal had a mean of 0.767 (SD 0.129) whereas the AI-integrated essay subtotal had a mean of 0.486 (SD 0.215). [→ Riasat Islam and Thomas Roelleke 2026](#riasat-islam-and-thomas-roelleke-2026)

@@ -55,3 +55,4 @@ Finding from the qualitative thematic analysis (Theme 2). Participants initially
 - [Situation monitoring tools (cross-monitoring, whiteboard meetings, MEWS) became established routines but showed scope limits on busy weekend shifts](situation-monitoring-tools-established-with-weekend-limits.md) — related
 - [Reported outcomes of clinical leadership interventions span personal development, leadership knowledge and skills, clinical skills, teamwork, patient care and service delivery](clinical-leadership-intervention-outcomes-range.md) — related
 - [Preoperative checklists and team briefings reduce communication failures by about 34% in operating teams](preoperative-checklists-briefings-reduce-communication-failures.md) — related
+- [Readiness is enacted collectively through team functioning, leadership and coordination, and organisational support and logistics](readiness-enacted-collectively-teams-leadership-organisational-support.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-17
 sources:
   - id: jacob-t-stanley-2015
     resource: "https://doi.org/10.1119/perc.2016.pr.079"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q3`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` POS responses on items 1-10 indicate high levels of ownership in the Lasers Course, with agreement generally exceeding both traditional and research-based biology comparison courses. [→ Jacob T. Stanley 2015](#jacob-t-stanley-2015)

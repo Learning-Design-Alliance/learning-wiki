@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: weak
 newest_evidence: 2014
+source_checked: 2026-12-17
 sources:
   - id: arendale-2014
     resource: "https://doi.org/10.5430/ijhe.v3n4p1"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` IL-plus-biology students earned a mean final course grade of 83% compared with 70% for biology-only students, and a larger share earned grades of A. [→ Arendale 2014](#arendale-2014)

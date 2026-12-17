@@ -77,3 +77,5 @@ Post-simulation reaction survey (Kirkpatrick level 1) completed anonymously by 2
 - [In the highly open online format, students viewed other teams' work, learned adaptively, chose high-interest customized content, and collaborated in teams](open-online-format-adaptive-collaborative-learning.md) — related
 - [Trainees reported 100% overall satisfaction with the redesigned competency-based CPD programme](military-nurse-cpd-100-percent-satisfaction.md) — related
 - [Process and outcome qualities of the PD modules, coaching, and school consultancy were rated positively by participants](intervention-process-outcome-qualities-rated-positive.md) — related
+- [Simulated virtual consultation training received high learner satisfaction ratings, with items such as practical utility rated 100%](high-learner-satisfaction-simulated-virtual-consultation-training.md) — related
+- [MTB-based oncology seminars received high student satisfaction, with average survey scores of 75 to 92 out of 100 and no validated learning-outcome measure](high-student-satisfaction-mtb-oncology-seminars.md) — related

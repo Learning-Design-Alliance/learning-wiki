@@ -42,6 +42,7 @@ Before the course, the authors predefined five mandatory core elements per scena
 
 - [Use weekly scenario simulation with structured debriefing and operational skills training to develop new graduate nurses' competence](weekly-scenario-simulation-debriefing-skills-training-strategy.md)
 - [Structured stroke nurse training program with mandatory certification, annual training hours, and mixed educational formats](stroke-nurse-training-program-luh.md)
+- [Integrate the mapped competencies into scenario-based simulation training with resource-casualty mismatch, time-pressured dispatch tasks, and structured debriefing](scenario-based-simulation-traffic-collision-competencies.md)
 
 ## Examples
 -

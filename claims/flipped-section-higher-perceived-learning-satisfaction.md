@@ -72,3 +72,4 @@ IOTA360 institutional course evaluation in the randomized trial. Flipped-section
 - [Students in flipped college algebra rated the course overall significantly lower than lecture-based students (p = .04)](flipped-course-lower-overall-rating.md) — reports the opposite
 - [Students in the P-I-T-D-S flipped classroom reported significantly higher satisfaction than traditional-lecture students across nearly all questionnaire items](pitds-flipped-higher-satisfaction.md) — related
 - [A 2012 video-based flipped classroom in which students watched recorded lectures left students feeling unsupported and produced lower satisfaction despite better marks than 2010](video-flipped-classroom-unsupported-students.md) — related
+- [Excellence rates (score ≥ 85) did not differ significantly between the flipped classroom and lecture-based groups](mooc-flipped-excellence-rate-null.md) — related

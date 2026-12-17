@@ -56,3 +56,4 @@ Subjective post-Mega Code questions asked only of intervention-group students in
 - [Students reported high satisfaction with the practice tool (M = 4.1/5 ease of use), and 76.3% said they would use it again, validated by a 76% voluntary adoption rate](high-satisfaction-voluntary-adoption-practice-tool.md) — related
 - [Participants rated GBL positively: most would recommend it, found it enjoyable, and believed it improves test interpretation](gbl-positive-perceptions.md) — related
 - [Both interventions were very well accepted, with significantly more game participants finding the activity fun](insuonline-both-activities-well-accepted.md) — related
+- [Faculty rated the CCD format highly, with all faculty willing to participate again and most reporting knowledge gains above expectations](ccd-oncology-faculty-evaluation-positive.md) — related

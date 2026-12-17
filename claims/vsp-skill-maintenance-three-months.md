@@ -50,3 +50,4 @@ Three-month follow-up assessment in the randomized trial, coded by blinded exper
 - [Trainees rarely reach proficiency in adherence or skill after EBP training, even with gold-standard training](proficiency-adherence-skill-rarely-reached.md) — related
 - [VSP training produces greater posttraining improvement in MI relational global scores than equal-time academic study](vsp-training-relational-global-gains.md) — related
 - [VSP training produces greater posttraining improvement in MI technical global scores than academic study](vsp-training-technical-global-gains.md) — related
+- [Both groups maintain proficiency at a retention session 7–14 days after training without refresher instruction](retention-maintained-seven-to-fourteen-days-endoscopy.md) — related

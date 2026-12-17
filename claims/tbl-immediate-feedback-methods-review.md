@@ -49,3 +49,4 @@ In the review's appraisal of the immediate feedback element, "Eleven articles re
 - [The TBL readiness assessment process provides immediate feedback that may drive mastery-experience and verbal-persuasion self-efficacy gains](tbl-readiness-assessment-immediate-feedback-mastery-source.md) — related
 - [In both TBL formats, tRAT and iSAT scores significantly improve over preceding iRAT scores](tbl-trat-isat-improve-over-irat.md) — related
 - [TBL programs in undergraduate medical education show significant variability in the application and depth of description of the seven core design elements](tbl-seven-elements-variability-review.md) — a broader claim this one bears on
+- [Instructors report that TBL's instant feedback from RAT scores lets them target whole-class discussion on concepts needing clarification](instructor-instant-feedback-tbl.md) — related

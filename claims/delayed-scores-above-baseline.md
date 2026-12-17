@@ -55,3 +55,5 @@ Meta-analysis comparing baseline checklist scores to delayed scores in five part
 - [Procedural skill performance declines significantly from immediately after simulation to 12 or more months after training](skill-decay-12-months-after-simulation.md) — related
 - [Procedural skill performance declines significantly from immediately after simulation to 3 months after training](skill-decay-3-months-after-simulation.md) — related
 - [Procedural skill performance declines significantly from immediately after simulation to 6 months after training](skill-decay-6-months-after-simulation.md) — related
+- [In one single-group pre-post study, self-rated confidence in all five taught procedures rose significantly from before to immediately after a one-day regional OHNS simulation course](simulation-course-immediate-confidence-gains-ohns.md) — related
+- [After three months without practice, the varied-model group showed significant skill decay on both retention procedures while the identical-model group showed no decay.](varied-models-skill-decay-three-month-retention.md) — related

@@ -56,6 +56,7 @@ The article recommends combining continuing professional education with organiza
 - [Provide continued professional development, mentorship, and repeated navigation training for oncology nurse navigators](onn-continued-professional-development-strategy.md)
 - [Provide researchers with education and training on study design classification and reporting guideline selection, and implement guideline policies matched to guideline availability](researcher-training-study-design-reporting-guidelines.md)
 - [Promote standardized training pathways and ongoing professional development for APNs to support skill standardization](standardize-apn-training-pathways-strategy.md)
+- [Organizations should ensure sufficient staffing and resources, utilize specialists' skills, provide compensation, and establish national recognition of wound care certification](wcns-organizational-support-strategies.md)
 
 ## Examples
 -

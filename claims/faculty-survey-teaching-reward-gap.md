@@ -50,3 +50,6 @@ Baseline survey administered to instructional staff at AAU pilot project sites (
 - [Over 40% of instructional staff could not or did not rate the quality of teaching evidence used in review processes; among responders, one-third called it low quality and half medium quality](low-perceived-quality-teaching-evidence.md) — related
 - [Teachers and administrators diverged on using evaluation ratings for personnel decisions, with 85 percent of administrators supportive](diverging-views-personnel-decisions-reach.md) — related
 - [Most research universities' promotion and tenure policies value teaching in writing, but most provide only partial guidance and few require multiple forms of teaching evidence](policy-practice-gap-teaching-evaluation.md) — related
+- [Perceived research dominance shows no detected association with non-technical competency integration](research-dominance-no-integration-association.md) — related
+- [Faculty who perceive teaching performance as relevant to promotion report higher integration of non-technical competencies](teaching-promotion-perception-competency-integration.md) — related
+- [Perceived evaluation fairness correlates with teaching-promotion relevance and with competency integration](evaluation-fairness-correlates.md) — related

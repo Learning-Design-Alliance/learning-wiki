@@ -53,3 +53,4 @@ The article's literature review reports that while games show positive affective
 - [Gamification reliably improves behavioral engagement, while effects on deeper cognitive involvement are more variable](gamification-reliably-improves-behavioral-engagement.md) — related
 - [DGBL research in mathematics education shows mixed findings, with some studies reporting positive effects and others no advantage over standard teaching](dgbl-mixed-findings-math.md) — a narrower finding that bears on this claim
 - [Effects of gamification on task performance are mixed: minimal motivational features produced the greatest training effect in WMTrainer, and sound effects impaired visual search performance](mixed-effects-gamification-task-performance.md) — a narrower finding that bears on this claim
+- [Some studies found the impact of VR on performance was not statistically significant, amid broader positive reports](vr-performance-impact-not-statistically-significant.md) — related

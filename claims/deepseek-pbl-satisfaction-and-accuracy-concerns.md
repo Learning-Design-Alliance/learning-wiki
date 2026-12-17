@@ -63,3 +63,5 @@ Anonymous 10-item questionnaire administered only to the PBL-DeepSeek group, wit
 - [Nearly all nurses in both groups preferred to take future continuing education in the same method they experienced](same-method-preference-future-continuing-education.md) — related
 - [Students rated digital storytelling positively but a minority of the experimental group did not prefer it over standard teaching](eds-student-perceptions-economics-mixed.md) — related
 - [85% of experimental-group students expressed overall satisfaction with the AI-integrated platform's learning experience](85-percent-satisfaction-ai-platform.md) — related
+- [Positive PBL experience, but not frequent AI use, was exploratorily associated with willingness to participate in and support AI-assisted course activities](pbl-experience-associated-ai-support-responses.md) — related
+- [Most students were willing to participate in AI-assisted course activities and to continue the blended PBL teaching reform](student-support-ai-assisted-course-activities.md) — related

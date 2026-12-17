@@ -50,3 +50,4 @@ Comparison of pre- and post-simulation cohort scores on a summative faculty-crea
 - [Third-year medical students' OSCE scores improved significantly in all assessed domains after a six-month self-directed e-learning course](e-learning-course-improved-osce-scores-all-domains.md) — related
 - [Nursing students' patient and injury assessment skills, including emotional, nutritional and history-taking items, rose from pre-test to post-test after clinical simulation in one uncontrolled pre-post study](simulation-improves-wound-patient-assessment-skills.md) — related
 - [Simulation is underused in preclinical basic science immunology education, with fewer than 10% of surveyed US medical schools using it for that content](simulation-underused-preclinical-immunology.md) — related
+- [Medical students' communication skills OSCE scores increased modestly but nonsignificantly over one academic year](osce-communication-gain-nonsignificant-one-year.md) — related

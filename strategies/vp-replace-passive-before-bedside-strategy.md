@@ -74,6 +74,7 @@ The review recommends deploying virtual patients where they show the greatest be
 - [Use virtual patient simulations in large lecture-hall classes to train clinical reasoning with minimal lecturer supervision](lecture-hall-vps-clinical-reasoning-strategy.md)
 - [Use Virtual Patient cases as a complement to traditional teaching formats in medical education](vp-as-complement-to-traditional-teaching.md)
 - [Use virtual patient tools to complement face-to-face teaching, especially when face-to-face opportunities are limited](vp-complement-face-to-face-teaching-strategy.md)
+- [Design AI-enhanced virtual patients starting from the intended reasoning outcome, matching AI role to instructional function](ai-vp-design-outcome-first-strategy.md)
 
 ## Examples
 -

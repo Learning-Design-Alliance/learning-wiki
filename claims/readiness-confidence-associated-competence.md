@@ -71,3 +71,4 @@ Same Kruskal–Wallis analyses; Table 3 reports η² = 0.111 for job-related kno
 - [New nurse managers in Türkiye report high overall managerial competence (mean 4.44 on a 5-point scale), with most having received no formal managerial training before appointment](new-nurse-managers-high-competence-little-formal-training.md) — related
 - [New nurse managers most request training in risk management and leadership (94.1%) and prefer face-to-face, short-term, in-house training delivered by academic staff with management experience](nurse-manager-training-preferences-risk-leadership.md) — related
 - [Teachers' belief that their students were ready for argumentative writing significantly predicted student growth within the first prompt](teacher-readiness-belief-predicts-first-prompt-growth.md) — related
+- [Role confidence as a nurse manager was significantly associated with overall leadership competency](role-confidence-associated-overall-leadership-competency.md) — related

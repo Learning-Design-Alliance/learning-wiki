@@ -58,6 +58,7 @@ The authors recommend that medical curricula strengthen oral health education by
 - [Add oral health education and simulated-clinic role play to regular school health education before a dental visit](add-el-role-play-to-school-health-education-before-dental-visit.md)
 - [Targeted education and system-level change: structured craniofacial and oral-appliance modules in medical curricula, competency-based CDE, national referral guidelines, and integrated medical-dental referral pathways](structured-medical-dental-osa-education-strategy.md)
 - [Targeted educational initiatives, simulation-based learning and interdisciplinary case discussions to close rare-disease knowledge gaps in paediatric training](targeted-rare-disease-education-strategy.md)
+- [Use discipline-specific case examples to raise the perceived relevance of general practice education for specialty-oriented students](discipline-specific-cases-relevance-strategy.md)
 
 ## Examples
 -

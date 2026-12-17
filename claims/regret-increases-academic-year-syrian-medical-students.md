@@ -51,3 +51,4 @@ Adjusted HC3-robust regression (n=1702) dummy-coding year of study with Year 2 a
 - [Among Syrian medical students, higher career regret is independently associated with poorer physical and mental health-related quality of life](syrian-medical-students-regret-hrqol-association.md) — related
 - [Male Syrian medical students report higher adjusted career regret than female students](male-students-higher-career-regret-syria.md) — related
 - [Psychological pressure is the most frequently reported reason for career regret among higher-regret Syrian medical students](psychological-pressure-leading-reason-for-regret.md) — related
+- [Total motivation scores are lower among more advanced academic-year groups in cross-sectional comparison](motivation-lower-advanced-academic-years.md) — related

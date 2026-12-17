@@ -95,3 +95,4 @@ The author-designed PAESIS, treated as a temporary unvalidated questionnaire, sh
 - [Affective flow dimensions of challenge and immersion did not reach significance in the trivia-format game-based learning study](affective-flow-dimensions-not-significant-trivia-gbl.md) — related
 - [System Usability Scale scores were similar for group practice in VR and with physical equipment](sus-similar-vr-tp-group-practice.md) — related
 - [Class immersion (Flow Short Scale) did not differ significantly between the VR CPR and BLS groups, with the control group scoring higher](vr-cpr-flow-immersion-no-difference.md) — related
+- [Midwives reported high perceived immersion in the ViRGiD system across all four LISCS dimensions, with means at 81.3%–95.7% of maximum possible scores](virgid-high-liscs-immersion-four-dimensions.md) — related

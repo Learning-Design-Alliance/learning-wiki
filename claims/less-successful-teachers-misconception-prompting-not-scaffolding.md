@@ -9,6 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: weak
 newest_evidence: 2014
+source_checked: 2026-12-17
 sources:
   - id: j-van-de-pol-2014
     resource: "https://doi.org/10.1080/10508406.2013.805300"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Less successful teachers showed a tendency to provide less support because they mistakenly thought that prompting was not part of scaffolding. [→ J. van de Pol 2014](#j-van-de-pol-2014)

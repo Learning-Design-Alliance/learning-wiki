@@ -50,3 +50,4 @@ Meta-analysis of four studies (3 RCTs and 1 pilot prospective study, 268 total p
 - [AI-enabled personalized STEM education yields a statistically significant overall effect of g = 0.455, which its authors class as small, compared with traditional non-AI instruction in K-12 schools](ai-personalized-stem-overall-effect-g0455.md) — related
 - [AR-assisted training improves OSATS Global scores in novice laparoscopic learners](ar-training-improves-osats-global-laparoscopic.md) — related
 - [Real-time AI feedback yields similar blinded OSATS overall ratings to in-person expert instruction and significantly higher ratings than post hoc feedback](icems-osats-similar-to-expert-higher-than-posthoc.md) — related
+- [AI-assisted surgical training shows no significant advantage over active human expert instruction (SMD = 0.13, 95% CI −0.24 to 0.51)](ai-vs-active-expert-instruction-null.md) — reports the opposite

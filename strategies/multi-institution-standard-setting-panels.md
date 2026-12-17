@@ -46,6 +46,7 @@ The authors recommend recruiting Angoff panellists from several universities rat
 
 - [Use EPAs to standardize student performance expectations and assessment across dental schools](epas-standardize-dental-assessment-strategy.md)
 - [Use the Angoff method to set passing standards for multiple levels of proficiency, not only minimal competence](angoff-method-multi-level-standards-strategy.md)
+- [Run the AI agent in parallel with traditional standard-setting panels for local validation before incorporating it into summative decision-making](parallel-ai-agent-validation-before-summative-use.md)
 
 ## Examples
 -

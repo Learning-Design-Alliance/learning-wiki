@@ -52,3 +52,4 @@ Cross-sectional face-to-face survey of 297 nursing students (38.4% response rate
 - [Students who self-assessed their dental injury knowledge as adequate answered the contaminated-tooth question correctly at a significantly higher rate (p = 0.006)](perceived-knowledge-adequacy-contamination-accuracy.md) — related
 - [Most Turkish health vocational students believed dental trauma education is necessary (89.8%) and expressed interest in attending such training (80.2%)](strong-demand-dental-trauma-education-vocational-students.md) — related
 - [70% of nursing students would attend an educational program on dental trauma](nursing-students-willing-attend-dental-trauma-education.md) — related
+- [Specific training in dental first aid was largely absent, and most professionals felt insufficiently trained to manage dental trauma](dental-first-aid-training-absent-primary-care.md) — related

@@ -80,3 +80,5 @@ Null result from the same ATL pre-post comparison in the results section: satisf
 - [TBL promoted classroom engagement but did not seem associated with better learning outcomes](tbl-engagement-not-better-outcomes.md) — related
 - [P4C pupils were behind comparators on self-reported teamwork (effect size −0.12) and showed no advantage on communication, with all 11 attitude items the same or worse](p4c-attitude-items-no-advantage.md) — related
 - [Experimental-group students reported positive experiences with the design experiment on clinical specimens, including motivation and teamwork benefits](design-experiment-clinical-specimens-positive-questionnaire.md) — related
+- [TBL is associated with higher student satisfaction among Iranian medical sciences students, and attitudes toward TBL correlate with teamwork and academic performance](tbl-iran-higher-student-satisfaction.md) — related
+- [TBL's effect on student motivation is context-dependent: high motivation in one study, no significant change in motivation toward science learning in another](tbl-iran-motivation-effects-context-dependent.md) — related

@@ -50,3 +50,4 @@ Baseline comparison of the retrospective cohort (48 CT, 47 ST): sex, age, academ
 - [Simulation-trained residents show higher first-attempt arterial puncture success, shorter puncture time and higher patient comfort, with no difference in complications](st-arterial-puncture-performance.md) — related
 - [Simulation-trained residents report higher willingness to repeat the training, while training satisfaction rates do not differ](st-willingness-retrain-higher.md) — related
 - [No significant cohort or sex differences in self-confidence, anxiety, or satisfaction with the learning experience](tem-training-self-confidence-anxiety-no-significant-difference.md) — related
+- [The two cohorts differed significantly in age, years in practice, and performance scores, but not in HRV or self-reported stress](cohort-differences-age-experience-performance.md) — reports the opposite

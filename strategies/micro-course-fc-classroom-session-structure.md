@@ -47,6 +47,7 @@ A repeatable classroom session recipe used in the studied emergency medicine cou
 - [Pre-class case distribution plus in-class group reporting within a flipped classroom](pre-class-case-distribution-group-reporting-strategy.md)
 - [Combine flipped classroom pre-class self-study with Peyton's four-step in-class skill teaching and CBL](flipped-peyton-cbl-combination-strategy.md)
 - [Design virtual case-based learning as a three-phase, three-day flipped sequence combining team case discussion, peer presentation, and expert-supported conclusion](three-day-virtual-cbl-session-structure-strategy.md)
+- [Flipped case-preparation protocol: distribute case and protocol a week ahead, then discuss in timed phases](flipped-case-preparation-seminar-protocol.md)
 
 ## Examples
 -

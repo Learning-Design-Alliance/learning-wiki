@@ -82,3 +82,4 @@ Null result within the same randomized trial's Mini-CEX assessment: physical exa
 - [First-year medical students portray the good physician as communicative, humble, and morally strong, combining biomedical knowledge with humanistic qualities](students-ideal-physician-humanistic-qualities.md) — related
 - [Blended teaching improved every CINS dimension, with the largest between-group difference in critical thinking and reasoning](blended-teaching-improves-all-cins-dimensions.md) — related
 - [The segmented teaching group scored higher than the traditional group on six Mini-CEX aspects: history taking, physical examination, professionalism, doctor-patient communication, organizational efficiency, and comprehensive abilities](segmented-teaching-higher-mini-cex-six-aspects.md) — related
+- [Two further trials' skill outcomes, which could not be pooled, both favoured AI assistance](unpooled-skill-outcomes-favour-ai.md) — related

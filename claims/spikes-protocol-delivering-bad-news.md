@@ -47,3 +47,4 @@ The commentary describes S-P-I-K-E-S as formal training content in current surgi
 ## Related Claims
 - [Blinded evaluators judged workshop participants far more often to have received additional training in breaking bad news](blinded-evaluator-detects-additional-training.md) — related
 - [Workshop students scored significantly higher on listening and on providing the patient with information during the OSCE](listening-and-information-skills-higher-after-workshop.md) — related
+- [Students scored above average on the SPIKES Setting, Perception and Knowledge steps but below average on Invitation, Emotion and Strategy/Summary steps](spikes-component-performance-strengths-gaps.md) — a narrower finding that bears on this claim

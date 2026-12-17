@@ -59,6 +59,7 @@ The article recommends that because text-based LLM support has limited influence
 - [Integrate simulation-based training into gynaecology training programs to compensate for declining hands-on experience in vaginal hysterectomy](simulation-integration-gynaecology-training.md)
 - [Integrate gamified AI assistance into the development environment to reduce the learning curve](gamified-ai-assistance-in-dev-environment.md)
 - [Future implementation should add hands-on experiences in remote locations and interactive simulations or virtual laboratories](chatgpt-physics-future-implementation-recommendations.md)
+- [Use DeepSeek as a supplementary intelligent tutoring tool for text-based medical education dialogues](deepseek-intelligent-tutoring-medical-education-strategy.md)
 
 ## Examples
 -

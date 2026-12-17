@@ -74,3 +74,4 @@ Gender comparison of pre-exam VAS in the same study. The article reports "a medi
 - [State anxiety showed no significant correlation with summative OSCE performance](no-correlation-state-anxiety-osce-performance.md) — possibly the same claim (merge candidate)
 - [Test anxiety does not correlate with previous or impending academic performance in medical school](test-anxiety-uncorrelated-with-academic-performance.md) — possibly the same claim (merge candidate)
 - [Men estimated higher performance than women on both examinations, yet women outperformed men, particularly on the OSCE](gender-gap-in-estimates-favours-men-women-outperform.md) — related
+- [Women scored higher than men on both the OSCE and the platform predictor, with no detectable difference in prediction slope](amtes-sex-differences-osce-prediction.md) — related

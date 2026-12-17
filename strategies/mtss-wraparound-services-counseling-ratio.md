@@ -52,6 +52,7 @@ The brief describes multi-tiered or integrated systems of support (MTSS), also k
 - [Organize integrated support systems as universal, supplemental, and intensive tiers](tiered-integrated-support-systems.md)
 - [Response To Intervention](response-to-intervention.md)
 - [Use the integrative framework and non-cognitive predictor set as a road map for counseling, assessment and interventions with students at academic risk](noncognitive-roadmap-counseling-at-risk-students.md)
+- [Invest in intensive, student-specific mental health supports as an additional avenue for improving attendance alongside attendance counseling](intensive-mhwb-supports-attendance-strategy.md)
 
 ## Examples
 -

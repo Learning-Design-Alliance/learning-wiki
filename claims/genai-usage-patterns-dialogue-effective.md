@@ -77,3 +77,4 @@ The authors' interpretive statement drawn from the usage-log analysis in the Gen
 - [Professors framed GenAI as a discussion partner, but observed that students mostly used it for low-level technical tasks rather than Socratic dialogue](genai-discussion-partner-framing-student-gap.md) — reports the opposite
 - [Students most frequently used GAI for knowledge acquisition (60.440% of logs), followed by visualization requests (24.725%) and analytical support (8.242%)](gai-log-themes-knowledge-acquisition-dominant.md) — related
 - [Collaborative and iterative GenAI use correlates with better learning outcomes than supplementary or passive use](collaborative-genai-use-better-outcomes.md) — a broader claim this one bears on
+- [Nurses across all levels envision a \"Socratic AI\" that questions and prompts rather than provides answers, with personalized pre-assessment and dynamic feedback loops](socratic-ai-nurse-preferences.md) — related

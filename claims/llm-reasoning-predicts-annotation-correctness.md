@@ -52,3 +52,4 @@ Evaluation of five supervised classifiers on the held-out test set (N = 6,110) o
 - [SGD classifiers on document-term matrices outperformed explicit linguistic-feature filters for removing low-scoring responses](sgd-classifier-filtering-outperformed-linguistic-features.md) — related
 - [Random forest algorithms yielded the best classification performance in K–8 MMLA studies comparing multiple machine learning models](mmla-k8-random-forest-best-performance.md) — a broader claim this one bears on
 - [A random forest classified flagged versus non-flagged word problems with the best accuracy of five tested models (AUC = 0.75)](random-forest-best-auc-flagged-problems.md) — related
+- [NLP models predicted next-session client distress symptom ratings from prior session language (test-set Spearman's ρ = 0.32)](nlp-predicts-next-session-symptom-ratings.md) — related

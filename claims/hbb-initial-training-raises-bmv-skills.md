@@ -50,3 +50,4 @@ Pre-post skills testing of birth attendants on a neonatal simulator using the BM
 - [Community midwives' OSCE B (bag-mask ventilation and decision-making) pass rates rose from pre-test to post-test after each of three simulation-based high-frequency HBB training sessions, in one uncontrolled pre-post study](hbb-osce-b-improved-each-training.md) — related
 - [Use of stimulation, suction, and bag-mask ventilation increased from baseline to the intervention period and decreased afterward](resuscitation-interventions-increased-during-campaign.md) — related
 - [Students rated bag and mask ventilation, routine care and initial steps as the most important and most helpful lecture topics](student-rated-most-helpful-resuscitation-lectures.md) — related
+- [Bag-mask ventilation technique scores improved significantly after simulation training and remained above baseline at 12 months](cl-bag-mask-ventilation-gain-retained-12-months.md) — related

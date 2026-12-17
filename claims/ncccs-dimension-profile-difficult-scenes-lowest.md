@@ -49,3 +49,4 @@ Descriptive score profile from the survey (Table 2): team competency mean item s
 - [Nurses' clinic communication competency differs significantly by age, gender, nursing years, professional title, and department](ncccs-demographic-differences-tertiary-nurses.md) — related
 - [The courage dimension of caring ability correlates only with team communication competency, not with other NCCCS subdimensions](courage-dimension-only-team-communication-correlation.md) — related
 - [Department, nursing years, and caring ability are independent predictors of nurses' clinic communication competency, explaining 30.2% of variance](regression-predictors-ncccs-department-years-cai.md) — related
+- [New nurses' clinical communication competence is strongest in team communication and weakest in difficult-situation communication](new-nurse-communication-competence-dimension-profile.md) — related

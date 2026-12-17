@@ -49,3 +49,4 @@ Adjusted HC3-robust regression (n=1702) entering sleeping hours, study hours and
 - [Study patterns combining regular semester-long study with intensive pre-exam study are independently associated with excellent performance, while study hours and time-management techniques are not](study-patterns-independently-associated-excellent-performance.md) — related
 - [Among Syrian medical students, higher career regret is independently associated with poorer physical and mental health-related quality of life](syrian-medical-students-regret-hrqol-association.md) — related
 - [Male Syrian medical students report higher adjusted career regret than female students](male-students-higher-career-regret-syria.md) — related
+- [Lower daily study hours are associated with lower adjusted GPA](study-hours-gpa-adjusted.md) — related

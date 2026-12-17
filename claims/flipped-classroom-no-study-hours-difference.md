@@ -55,3 +55,4 @@ Self-reported approximate study hours collected after the seven weeks of teachin
 - [Flipped classroom shifted learning time to before class without increasing post-class time](flipped-preclass-time-more-postclass-similar.md) — reports the opposite
 - [Flipped classroom students invested more study time before class while LBL students invested more after class](fc-shifts-study-time-before-class.md) — related
 - [Flipped-classroom students reported more burden and pressure and spent more preparation time than lecture-based students](flipped-classroom-burden-pressure-preparation-time.md) — related
+- [Undergraduate presenters invested considerably more case-preparation time than resident moderators](ccd-oncology-preparation-time-difference.md) — related

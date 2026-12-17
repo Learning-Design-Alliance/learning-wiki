@@ -49,6 +49,7 @@ The article recommends moving beyond traditional didactic education for pressure
 - [Evaluate training effectiveness regularly with pre- and post-training assessments to measure impact on knowledge and skills](pre-post-training-assessment-pi-competency.md)
 - [Use experiential, multi-dimension teamwork training activities rather than lecturing alone](experiential-multi-dimension-teamwork-training.md)
 - [Design LGBT competency training around intergroup contact and experiential learning rather than didactic knowledge transmission alone](intergroup-contact-experiential-lgbt-training.md)
+- [Redesign pressure injury prevention curricula around active learning, simulation and experiential training integrated with theory](strat-simulation-experiential-pi-curriculum.md)
 
 ## Examples
 -

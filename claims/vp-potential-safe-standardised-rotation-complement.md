@@ -54,3 +54,4 @@ Sub-theme 'VP potential' from the thematic analysis. One student noted "you can 
 - [Computer simulations are usually not very effective in classroom practice because students may perceive them as artificial](simulations-not-effective-classroom.md) — reports the opposite
 - [The article reports that AR-supported experiments offer a safe way to run experiments teacher-guided or independently, addressing risks of hazardous materials and time/material constraints in classroom research](ar-safe-remote-experiments-physics.md) — related
 - [Representative simulators are the safest way to gain repetitions in dynamic decision-making and fault response](simulators-safest-repetitions-dynamic-decisions.md) — related
+- [Digital simulation was described as a way to address limited continuity in clinical placements by enabling time manipulation and virtual follow-ups for longitudinal clinical reasoning](ds-time-manipulation-virtual-follow-ups-longitudinal-reasoning.md) — related

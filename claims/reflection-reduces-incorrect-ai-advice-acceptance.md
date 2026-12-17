@@ -65,3 +65,4 @@ Trial-level logistic mixed-effects model with participant and task random interc
 - [Non-clinical adults, like children, are generally open to communicated knowledge and use cues to decide whom to trust](adults-open-communicated-knowledge-cues.md) — related
 - [A trade-off exists between acceptability of the human-AI interface and its effectiveness at reducing overreliance: participants preferred and trusted the designs that reduced overreliance the most the least](acceptability-effectiveness-tradeoff-cognitive-forcing.md) — related
 - [Cognitive forcing functions significantly reduced overreliance on AI compared to simple explainable AI approaches when AI predictions were incorrect](cognitive-forcing-reduces-overreliance-on-ai.md) — related
+- [AI-literacy training does not fully protect physicians from automation bias when given erroneous AI suggestions](automation-bias-persists-despite-ai-literacy-training.md) — related

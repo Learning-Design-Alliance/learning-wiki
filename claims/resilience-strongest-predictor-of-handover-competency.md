@@ -49,3 +49,5 @@ Pearson correlation analysis of 501 nurses' scores; RH correlated most strongly 
 - [Simulation-based CARE handover training produces a large increase in nurses' perceived handover competency from pretest to posttest](simulation-care-training-increases-perceived-handover-competency.md) — related
 - [Resilience is significantly associated with social adaptation among pre-service teachers, explaining about 30% of variance, with Positive Acceptance of Change and Secure Relationships the strongest contributor](resilience-associated-social-adaptation.md) — related
 - [Resilience and work stress are significantly associated with competency, with interpersonal and communication skills showing the strongest associations](stress-resilience-competency-correlations-ics-strongest.md) — related
+- [Resilience is positively correlated with clinical skill performance among undergraduate nursing students (r = 0.429)](resilience-positively-correlated-clinical-skill-nursing.md) — related
+- [Professional development access is the institutional factor most strongly correlated with competency integration](professional-development-strongest-integration-correlate.md) — related

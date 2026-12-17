@@ -56,3 +56,4 @@ Questionnaire comparison in a non-randomized controlled trial using a five-point
 - [Perceived learning pressure, course comprehension and time spent showed no significant difference between the experimental and control groups](boppps-no-difference-pressure-comprehension-time.md) — related
 - [Students taught with AIGC digital scenarios reported higher learning interest and satisfaction than traditionally taught peers](aigc-scenario-teaching-raises-interest-and-satisfaction.md) — related
 - [Students strongly agreed the flipped classroom was enjoyable and enhanced problem-solving, analytical ability, teamwork, and work planning](flipped-students-strongly-agree-enjoyable-skills.md) — related
+- [Students held positive perceptions of the exhibit-making learning experience, reporting gains in analytical and teamwork skills](positive-student-perceptions-exhibit-making.md) — related

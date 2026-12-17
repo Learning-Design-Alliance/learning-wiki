@@ -58,6 +58,7 @@ The article recommends incorporating validated virtual simulation scenarios into
 - [Scenario-based simulation training before completing a standardized self-assessment instrument](scenario-based-simulation-before-self-assessment.md)
 - [Teach Universal Work Precautions courses across years of study with senior nurses enforcing precautions during clinicals](universal-work-precautions-courses-nursing-schools-strategy.md)
 - [Embed interprofessional simulation scenarios on infection control in health professionals' continuous professional development](ipsshaic-cpd-training-recommendation.md)
+- [Integrate standardized non-nutritive sucking content into undergraduate nursing curricula, continuing professional development, and standardized clinical guidelines](integrate-nns-content-nursing-education-strategy.md)
 
 ## Examples
 -

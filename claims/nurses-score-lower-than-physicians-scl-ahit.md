@@ -49,3 +49,4 @@ Adjusted mixed-model results across the 211-provider cohort (91% nurses). The ar
 - [Physicians and nurses had significantly higher odds of high knowledge-based BLS competency than technicians and other clinical staff.](physicians-nurses-higher-bls-competency-than-technicians.md) — related
 - [SCL-aHIT significantly increases provider knowledge of recognition and treatment of serious childhood illness immediately after training](scl-ahit-increases-provider-knowledge-acquisition.md) — related
 - [Knowledge change differs by content domain: dehydration knowledge declines over time while pneumonia knowledge shows no significant change](subscore-differential-acquisition-retention.md) — related
+- [The physician–nurse ARDS knowledge gap was concentrated in physician-prescribed interventions, narrowing from 18.2 to 10.8 points when restricted to shared competencies](physician-nurse-knowledge-gap-concentrated-profession-weighted.md) — related

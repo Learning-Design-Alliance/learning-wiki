@@ -78,3 +78,4 @@ Meta-analysis of 127 studies (21,171 participants; 90 observational studies and 
 - [Flipped classroom significantly improves Chinese nursing students' skill scores compared to lecture-based learning](fc-improves-skill-scores-china.md) — related
 - [The flipped classroom advantage is not observed in randomised controlled trials, non-USA countries, nursing and other health disciplines, or 2013–2014 publication years](fc-advantage-absent-rct-nonusa-nursing.md) — reports the opposite
 - [Flipped classroom learning is associated with significantly higher examination scores than lecture-based learning in higher education (pooled SMD 0.468)](fc-better-examination-scores-than-lb.md) — a narrower finding that bears on this claim
+- [Flipped classroom improves student learning outcomes compared with conventional teaching in health professions education](flipped-classroom-improves-outcomes-health-professions.md) — a broader claim this one bears on

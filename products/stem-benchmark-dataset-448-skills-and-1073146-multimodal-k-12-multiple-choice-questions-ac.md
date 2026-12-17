@@ -25,7 +25,8 @@ A benchmark dataset released by Jianhao Shen et al. containing over one million 
 ### Claims
 
 ## Related Products and Programmes
--
+
+- [Opportunity-standardized bilingual medical MCQ benchmark dataset (1644 items, 10 cohorts, 16,440 planned responses)](opportunity-standardized-bilingual-medical-mcq-benchmark-dataset-1644-items-10-cohorts-164.md)
 
 ## Key Sources
 - Jianhao Shen, Ye Yuan, Srbuhi Mirzoyan, Ming Zhang, Chenguang Wang. (2024). MEASURING VISION-LANGUAGE STEM SKILLS OF NEURAL MODELS. Published as a conference paper at ICLR 2024. https://arxiv.org/abs/2402.17205

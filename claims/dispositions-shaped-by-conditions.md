@@ -81,3 +81,5 @@ Qualitative finding from the dispositions analysis: dispositions "should not be 
 - [Empathy is co-constructed through communication, a reciprocal dynamic the individual-faculty model does not capture](empathy-co-constructed-dynamic.md) — related
 - [Interaction quality emerged from dynamic patterns rather than individual traits: pre-session personality measures showed no significant correlations with outcomes, and identical AI behavior produced divergent outcomes](interaction-quality-emergent-not-individual.md) — a narrower finding that bears on this claim
 - Higher degrees of trust at individual and group levels are associated with attitudinal and performance outcomes including quality of group decisions — related
+- [Readiness is enacted collectively through team functioning, leadership and coordination, and organisational support and logistics](readiness-enacted-collectively-teams-leadership-organisational-support.md) — related
+- [EMT members understand disaster response readiness as an enacted, context-dependent capacity rather than a fixed inventory of competencies](readiness-enacted-context-dependent-capacity.md) — related

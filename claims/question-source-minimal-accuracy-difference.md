@@ -52,3 +52,4 @@ Subgroup analysis by question source reported in the Discussion as a check on po
 - [In in-training residency exams, ChatGPT-4.0 achieved 72.2% accuracy compared to 57.7% for ChatGPT-3.5](chatgpt-4-residency-exam-accuracy-722-percent.md) — related
 - [ChatGPT accuracy varies substantially across countries and specialties, from 73% on Italian to 22% on French examinations](chatgpt-accuracy-varies-across-countries-and-specialties.md) — related
 - [ChatGPT's reported accuracy on medical licensing examinations varies widely across countries, from 22% (France) to 73% (Italy)](chatgpt-medical-exam-accuracy-varies-by-country.md) — related
+- [A cohort-recency diagnostic found no statistically significant training-data contamination signal on this public examination item bank](cohort-recency-no-contamination-signal.md) — related

@@ -77,3 +77,4 @@ D-study for the two-facet nested r:(p×i) design, which matches the course's rat
 - [Student examiners' assessments match medical expert supervisors' second assessments closely, with no systematic difference in strictness](student-examiner-assessments-match-expert-supervisors.md) — related
 - [The SHORT scale shows high reliability for assessing short simulation debriefings, with absolute G coefficients φ = 0.80 and φ-λ3 = 0.82](short-scale-high-reliability-g-study.md) — related
 - [Two cases per test are needed to reach adequate reliability on both simulator models for certification purposes](two-cases-needed-colonoscopy-simulator-reliability.md) — related
+- [Validity evidence for pandemic-adapted assessments was strikingly limited, confined to inter-rater reliability in a minority of studies](covid19-validity-evidence-limited.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: weak
 newest_evidence: 2018
+source_checked: 2026-12-17
 sources:
   - id: koc-akran-2018
     resource: "https://doi.org/10.12973/ijem.4.3.141"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Diary and interview data, organized under five headings (Activity Selection, Application, Research, Motivation, Understanding), indicated students chose activities to reinforce topics and reported motivation and responsibility gains. [→ Koc Akran 2018](#koc-akran-2018)

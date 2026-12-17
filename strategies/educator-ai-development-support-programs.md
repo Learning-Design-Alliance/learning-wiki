@@ -66,6 +66,7 @@ The brief recommends educator support programs addressing immediate and long-ter
 - [Online and hybrid communities of physics educators supporting EBAE adoption](online-community-physics-educators-ebae-support.md)
 - [Build a comprehensive Q&A database, involve frontline teachers in design, and add incentives, self-determination supports, and emojis to chatbot tasks](chatbot-flipped-learning-development-agenda.md)
 - [Implement core teacher-education and continuing education courses on student interest development processes](teacher-education-course-interest-development.md)
+- [Incorporate evidence-based, context-sensitive humour training into faculty development programs](faculty-development-context-sensitive-humour-training.md)
 
 ## Examples
 -

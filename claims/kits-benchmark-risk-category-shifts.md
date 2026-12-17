@@ -52,3 +52,4 @@ Descriptive benchmark analysis comparing percentages at low risk at T1 and T2 us
 - [The KITS intervention has a significant indirect effect on kindergarten teacher-rated literacy through its effect on pre-kindergarten literacy skills (β = .09).](kits-indirect-effect-kindergarten-literacy.md) — related
 - [Intervention students are more likely to move up one or more performance-level categories from pre-test to post-test than control students](ct-intervention-increases-category-mobility.md) — related
 - [Coded features of new curriculum materials show no significant association with student outcomes](curriculum-material-features-no-significant-association.md) — reports the opposite
+- [Increases in individual and school-wide supports are associated with DIBELS benchmark improvements in elementary schools, but not significantly in mutually controlled models](supports-dibels-benchmark-association.md) — related

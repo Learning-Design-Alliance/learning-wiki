@@ -61,3 +61,4 @@ Interview-based study by the UMD BERG and PERG of students in biology and physic
 - [A student who had not made the physics/math blend valued mathematical functional dependence once it was connected to a concrete authentic example](student-valued-math-when-explained-scaling.md) — a narrower finding that bears on this claim
 - [Life-science students resist toy models whose simplification and validity are not made explicit (case-study evidence)](life-science-students-resist-unexplained-toy-models.md) — related
 - [3D-printed physics-toy devices make it possible to introduce dynamical-systems ideas without starting from advanced mathematical treatment](printed-physics-toys-introduce-dynamical-systems-concepts.md) — a narrower finding that bears on this claim
+- [The value of a SENSOR depends on its perceived objectivity, acceptability and connections within the feedback process](sensor-value-depends-on-connections-and-perceived-objectivity.md) — related

@@ -49,3 +49,4 @@ Subgroup meta-analysis by publication year (Table 4 reports 2019: 69.28; 2023: 9
 - [Nurses' pooled spiritual care competency score is 70.51 (95% CI: 70.23–70.79), indicating a medium level of ability](pooled-nurse-spiritual-care-competency-70-51.md) — related
 - [Nurses who received spiritual education courses scored higher in spiritual care ability, reported as the biggest influencing factor](spiritual-education-courses-biggest-factor.md) — related
 - [Twelve factors are significantly associated with nurses' spiritual care competency (p < 0.01)](twelve-factors-influence-nurse-spiritual-care-competency.md) — related
+- [Pooled narrative competence scores were numerically higher in subgroups of studies with later survey start years (135.56 for 2019 vs 151.69 for 2023–2025)](later-survey-start-years-higher-pooled-ncs-scores.md) — related

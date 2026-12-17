@@ -52,3 +52,4 @@ Kinematic analysis of AI-derived X and Y tip coordinates across the 18 videos (1
 - [Experts dissect pulmonary vessels faster and complete robotic vascular tasks in shorter time than novices, with no difference in path length](expert-novice-speed-time-motion-metrics-rats.md) — related
 - [The fluctuation index β was significantly higher in experts (1.45 vs 1.29), indicating more regular instrument movement, with a ROC cutoff of 1.4 giving 77.8% sensitivity and specificity](fluctuation-beta-higher-experts-cutoff-1-4.md) — related
 - [Novices tended toward longer hovering tip motion (time below 120 pixels/sec), though the difference was not significant](novice-hovering-tendency-not-significant.md) — related
+- [Objective kinematic measures differentiated expert from novice performance across robotic surgical tasks](kinematic-parameters-differentiate-novice-expert.md) — a broader claim this one bears on

@@ -48,3 +48,4 @@ Descriptive survey results from the pilot's mid-evaluation on 11 items about the
 - [Students most strongly agreed preceptors modelled professionalism (85.2%) and helped them with problems (82.9%), and least agreed preceptors expressed concern about their lives outside work (31.8%)](ctbi-item-extremes-role-modelling-versus-personal-concern.md) — related
 - [Only about one in five student midwives strongly agreed that clinical objectives were clearly displayed in the unit](unclear-clinical-objectives-units.md) — related
 - [Residents and preceptors did not differ significantly in iPad perceptions except on confidence in understanding the FM curriculum, where residents were more positive (p = 0.04)](residents-more-positive-than-preceptors-curriculum-confidence.md) — a narrower finding that bears on this claim
+- [76.2% of intervention students reported positive perceptions of the puzzle-based GBL experience](positive-perceptions-puzzle-gbl-cardiology.md) — related

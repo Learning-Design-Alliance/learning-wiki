@@ -56,3 +56,4 @@ Descriptive within-group training data for the five 3D-model trainees (Table 2 a
 - [Trainee learning curve for TLDG plateaus after five cases, though a gap with trainers remains](trainee-tldg-learning-curve-plateau-five-cases.md) — related
 - [Beginners' simulator procedure times shorten significantly with repeated trials](beginner-procedure-times-shorten-with-repetition.md) — a narrower finding that bears on this claim
 - [Across the 5 simulation cases, case scores increased and operation times decreased with increasing training](case-scores-time-decrease-across-five-tccc-cases.md) — related
+- [Training on identical 3D-printed models produced faster early skill acquisition with a learning-curve plateau around procedure five, while varied models showed slower improvement without a clear plateau.](identical-models-faster-early-acquisition-plateau.md) — related

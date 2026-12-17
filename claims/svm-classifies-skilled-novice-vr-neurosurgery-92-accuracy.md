@@ -51,3 +51,4 @@ Framework validation study: 50 participants (28 skilled: staff neurosurgeons, fe
 - [Functional connectivity among six task-difficulty-sensitive ROIs classifies HMA versus LMA individuals at 70.49% accuracy, with PI–MCC, HPC–precuneus and TPJ–NAc edges most diagnostic](functional-connectivity-classifies-math-anxiety.md) — related
 - [A support vector machine classifier outperformed decision tree and random forest models in predicting cognitive engagement levels of online discussion posts](svm-outperforms-dt-rf-cognitive-engagement-prediction.md) — related
 - An LSTM-based strategy temporal analytics framework outperforms random forest, SVM, and majority-class baselines for stealth assessment predictive accuracy — related
+- [A PCA/SVM gesture-based score classifies simulated VATS lobectomy competence with 96.1% sensitivity and 97.5% specificity, with very large group effect sizes](sga-pass-fail-classification-vats-lobectomy.md) — related

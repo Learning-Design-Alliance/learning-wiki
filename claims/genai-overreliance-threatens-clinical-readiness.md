@@ -93,3 +93,4 @@ Participant quote (P15) in the overreliance theme. Another participant warned of
 - [AI-constructivist integration in TVET is associated with career readiness, critical thinking, and collaboration, reported mainly through perceptions rather than measured outcomes](career-readiness-most-prevalent-transferable-competency.md) — related
 - [Teacher attitudes toward gamification are context-dependent, ranging from professional-competency gains to concerns about classroom control and exam scores](teacher-attitudes-gamification-context-dependent.md) — related
 - [The review reports concerns that inappropriate use of emerging technologies can decrease social interaction and critical thinking](inappropriate-tech-use-social-interaction-critical-thinking.md) — related
+- [Critical thinking and clinical judgment are identified as central indicators of readiness for autonomous dental hygiene practice](critical-thinking-clinical-judgment-readiness-indicator.md) — related

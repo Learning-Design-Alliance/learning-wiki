@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-17
 sources:
   - id: delage-clément-2024
     resource: "https://doi.org/10.1186/s12909-024-05157-z"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Over 2021 and 2022 combined, tournament participants scored on average 20.1% higher on pharmacology questions in the PNEDI exam than non-participants (p = 0.02). [→ Delage Clément 2024](#delage-clement-2024)

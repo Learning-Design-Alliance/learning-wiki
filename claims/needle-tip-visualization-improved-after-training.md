@@ -9,6 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-17
 sources:
   - id: kikuchi-m-2021
     resource: "https://doi.org/10.1097/MD.0000000000027201"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The proportion with identified needle tip visualization, the secondary outcome, rose from 60% at pre-test to 83% at posttest after training, in one uncontrolled pre-post study (P = .03). [→ Kikuchi M 2021](#kikuchi-m-2021)
@@ -52,3 +53,4 @@ Two ultrasonography experts who did not attend the seminars rated recorded ultra
 - [Pre-test success rates differed by professional role, while puncture accuracy rose from pre-test to post-test for participants after the system, in a single-group pre-post study](background-skill-level-may-not-affect-acquired-skill.md) — related
 - [AR-US trainees required less instructor assistance during CVC placement steps than S-US trainees](ar-us-less-instructor-assistance.md) — related
 - [Simulation training improved dynamic needle-tip positioning ability in real patients](simulation-training-improves-dynamic-needle-tip-positioning.md) — related
+- [Checklist discrimination was highest for needle tip confirmation (D = 0.405) and in-plane needle guidance (D = 0.328), the least well-performed real-time ultrasound-guided items](discrimination-highest-realtime-needle-items.md) — related

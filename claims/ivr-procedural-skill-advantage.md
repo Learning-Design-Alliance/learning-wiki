@@ -54,3 +54,4 @@ The review reports Sankaranarayanan et al. (2018), an I-VR training study for em
 - [Knowledge outcomes of ExR-HMD training are mixed: seven studies reported improved knowledge acquisition while five found no significant superiority and one found traditional teaching more effective](exr-hmd-knowledge-outcomes-mixed.md) — related
 - [In surgical education studies, ExR-HMD training was superior or at least advantageous in one skill aspect compared to traditional methods in 21 of 24 skills-assessment studies](exr-hmd-skills-superior-21-of-24.md) — related
 - [IVR shows a clear advantage over teacher-based instruction and analog media, particularly for acquiring declarative knowledge](ivr-outperforms-analog-media-declarative-knowledge.md) — related
+- [Evidence on the added value of higher immersion and on VR superiority over conventional training is inconsistent](inconsistent-evidence-immersion-and-vr-superiority.md) — reports the opposite

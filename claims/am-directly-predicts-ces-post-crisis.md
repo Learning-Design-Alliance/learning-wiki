@@ -48,3 +48,4 @@ Design-corrected regression on PISA 2022 data (N = 574,514) with complex samplin
 - [OECD membership attenuates motivation-to-support and motivation-to-engagement paths](oecd-membership-attenuates-am-paths.md) — related
 - [Academic motivation indirectly predicts cognitive engagement through enhanced perceived school support](am-indirect-effect-ces-via-pss.md) — related
 - [Perceived school support strongly predicts cognitive engagement strategies](pss-strongly-predicts-ces.md) — related
+- [Academic motivation did not directly predict academic outcomes in this sample](motivation-no-direct-effect-on-outcomes.md) — related

@@ -62,6 +62,8 @@ The review recommends that future research prioritize longitudinal designs conne
 - [Establish competency benchmarks and objective assessment tools to translate simulation skills into operating-room practice](competency-benchmark-simulation-transfer-strategy.md)
 - [Use validated procedure metrics to set proficiency benchmarks trainees must demonstrate before progression to real patients](proficiency-benchmarks-before-progression-rarp-strategy.md)
 - [Future neuromonitoring studies of surgical expertise should use holistic high-difficulty tasks, verify true expertise, and adopt longitudinal within-subjects designs](longitudinal-neuromonitoring-expertise-study-recommendations.md)
+- [Prioritise prospective simulator-score validation studies and controlled training studies to establish predictive and translational validity](prospective-validation-and-controlled-training-studies-strategy.md)
+- [Future virtual CME efforts should add longitudinal follow-up, objective practice-change measures, and multilingual, adaptive access features](cme-longitudinal-followup-and-multilingual-access-strategy.md)
 
 ## Examples
 -

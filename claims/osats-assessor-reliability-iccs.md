@@ -87,3 +87,4 @@ Reliability analysis on a selected subset of video-recorded assessments in the p
 - [Analytical scoring of compositions showed very high inter-rater and intra-rater reliability](writing-scoring-inter-intra-rater-reliability-high.md) — related
 - [A UC assessment form shows high inter-rater reliability (ICC 0.86) and discriminates novices from advanced beginners (p=0.001)](uc-assessment-form-reliable-and-discriminative.md) — related
 - [Rater agreement on the performance test was moderate (ICC 0.69) and the two raters differed significantly on Reporter and Manager elements](rater-agreement-and-rater-differences-rime-elements.md) — related
+- [Blinded dual-rater scoring of assessments showed excellent inter-rater consistency (ICC = 0.938)](dual-rater-scoring-icc-0938.md) — related

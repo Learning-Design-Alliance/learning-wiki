@@ -51,3 +51,4 @@ Content analysis of reflective student journals kept by experimental-group parti
 - [Teachers perceive significantly higher student motivation in gamified examinations than in traditional examinations](gamified-exams-higher-perceived-motivation.md) — related
 - [Experimental-group participants regarded the gamified activity as fun, peer-interactive, hands-on, and supportive of content learning](gamified-activity-fun-peer-interactive-feedback.md) — related
 - [Qualitative analysis found students attributed increased motivation, interest and teaching self-confidence to the gamified course](qualitative-gamification-motivation-confidence.md) — related
+- [Focus group participants reported deep rather than rote learning and conceptual clarity after building the models](fgd-deep-learning-clarity-concepts.md) — related

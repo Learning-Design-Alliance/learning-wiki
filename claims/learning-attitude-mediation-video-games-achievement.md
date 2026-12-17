@@ -52,3 +52,4 @@ Bootstrap parallel mediation analysis on the 824-student CEPS sample: video game
 - [Video game playing is negatively related to Chinese adolescents' academic achievement](video-game-playing-negative-academic-achievement-chinese-adolescents.md) — related
 - [The association between hope for the future and game-playing time is marginal and not significant after Bonferroni correction](hope-for-future-marginal-gaming-association.md) — related
 - [Disliking computers is negatively correlated with post-test score, with effects independent of harmful gaming](computer-attitude-negative-correlation-learning.md) — related
+- [Attitudes partially mediated the awareness–confidence association, accounting for approximately 27.1% of the effect](attitudes-partially-mediate-awareness-confidence.md) — related

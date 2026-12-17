@@ -53,3 +53,4 @@ Randomized pre-post comparison within a compulsory physiology course for first-y
 - [In Harvard's introductory physics course, average FCI posttest scores and normalized gain rose sharply in the year it switched from traditional lectures to Peer Instruction](fci-gain-increased-peer-instruction-harvard.md) — related
 - [Dyad composition shifts toward both-correct after peer instruction, including among initially both-incorrect dyads](dyad-composition-shifts-toward-correct.md) — related
 - [First-year medical students taught respiratory physiology with simulation-based education showed significantly greater knowledge gain than students receiving traditional small group teaching](sbe-greater-knowledge-gain-than-tsgt-first-year-physiology.md) — related
+- [Higher-order MCQ scores rose from pre-test to post-test after physical exhibit creation in physiology, in one single-group pre-post study](physical-exhibit-posttest-hocs-improvement.md) — related

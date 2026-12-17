@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-17
 sources:
   - id: maría-arrimada-2019
     resource: "https://doi.org/10.1111/bjep.12251"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Intervention students showed significantly greater pre-to-post gains than controls in structure, coherence, and overall quality, with effect sizes of 1.4, 1.0, and 1.5 respectively. [→ María Arrimada 2019](#maria-arrimada-2019)

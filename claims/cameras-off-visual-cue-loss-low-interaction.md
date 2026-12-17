@@ -49,3 +49,4 @@ Results-section interview findings: teachers reported that "most students attend
 - [The institutionalized “ELL” label positioned labelled students as the Other, depriving them of access to agentive participation in the unit](ell-label-positioned-students-as-other.md) — related
 - [Online-only format fostered more intensive student–teacher communication, with cameras on and small groups as key enablers](online-teacher-communication-more-intensive-cameras-small-groups.md) — related
 - [Online undergraduate introductory physics courses show higher withdrawal rates than in-person courses](online-intro-physics-higher-withdrawal.md) — related
+- [Camera-on teaching elicits higher perceived stress than camera-off teaching in online microteaching (d = 1.67)](camera-on-higher-perceived-stress-microteaching.md) — related

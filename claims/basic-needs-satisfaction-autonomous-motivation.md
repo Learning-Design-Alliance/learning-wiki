@@ -88,3 +88,4 @@ Meta-analysis reported in the self-determination theory section "confirmed that 
 - [More autonomous forms of motivation show a consistent positive relation with exercise and physical activity behavior in adults](autonomous-motivation-predicts-exercise.md) — related
 - [Competence satisfaction positively predicts exercise participation across a range of adult samples and settings](competence-satisfaction-predicts-exercise.md) — a narrower finding that bears on this claim
 - [SDT-based interventions that support needs and autonomous motivation increase exercise behavior, though not all trials show between-group differences](sdt-based-interventions-increase-exercise.md) — a narrower finding that bears on this claim
+- [Basic psychological need satisfaction is negatively associated with academic motivation in this sample, contrary to the SDT-based hypothesis](bpn-satisfaction-negatively-predicts-academic-motivation.md) — reports the opposite

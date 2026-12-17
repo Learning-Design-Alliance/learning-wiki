@@ -56,3 +56,5 @@ Self-reported confidence measured via Likert-scale items in Section E of the que
 - [Only 36.3% of residents feel confident treating traumatized immature teeth while 96.9% want more training](low-confidence-high-training-demand-tdi.md) — related
 - [Only 29.9% of surveyed dental students had ever treated a clinical TDI case independently](few-dental-students-treated-tdi-independently.md) — related
 - [Dental students show strongly positive attitudes toward TDI management and want more training](positive-attitudes-toward-tdi-management.md) — related
+- [Most primary healthcare professionals surveyed demonstrate low knowledge of dental trauma management](low-dental-trauma-knowledge-primary-care-valencian.md) — related
+- [Only 6.4% of primary healthcare professionals reported awareness of a clinical protocol for managing dental trauma in their workplace](low-awareness-dental-trauma-protocols.md) — related

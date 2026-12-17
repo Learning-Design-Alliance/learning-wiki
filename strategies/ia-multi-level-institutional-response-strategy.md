@@ -59,6 +59,7 @@ The review recommends that interventions "extend beyond general awareness and in
 - [Joint psychological, behavioral and academic support interventions targeting social anxiety and social media addiction to improve academic engagement](joint-intervention-social-anxiety-sma-engagement.md)
 - [Make students aware of the negative impact of social network addiction and identify and follow up students prone to addiction](identify-and-follow-up-students-prone-to-addiction.md)
 - [Co-design participatory mental health interventions with students, such as peer mentoring, student-led platforms, and literacy campaigns](participatory-co-created-mental-health-interventions.md)
+- [Multi-level, context-sensitive student support combining mental-health services, academic mentoring, and disruption contingency policies in conflict-affected medical schools](multi-level-context-sensitive-medical-student-support.md)
 
 ## Examples
 -

@@ -51,3 +51,5 @@ Prospective cohort with historical control comparing 299 pre-COVID students with
 - Face-to-face students outperformed online students on 14 of 15 randomized physiology topics, with significant differences only for nerve, pH regulation and muscle, and a reversed non-significant difference for EEG — related
 - On the non-randomized circulation topic, the 182 students taught on site answered the exam questions significantly better than the 16 students taught online — related
 - [Students' academic performance in online anatomy teaching shows no statistically significant difference from face-to-face teaching](online-anatomy-teaching-no-performance-difference.md) — reports the opposite
+- [The 2020 COVID-19 cohort with reduced simulation exposure scored among the lowest on the summative exam, but reduced practice alone cannot be blamed](covid-2020-reduced-simulation-lowest-exam.md) — related
+- [Poll Everywhere in an online practical histology course yielded significantly higher exam scores than traditional methods](poll-everywhere-histology-higher-exam-scores.md) — related

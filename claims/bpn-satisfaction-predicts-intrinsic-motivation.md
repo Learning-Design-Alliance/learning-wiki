@@ -71,3 +71,5 @@ SEM structural results in the same sample; Table 2 reports Intrinsic Motivation 
 - [Perceived autonomy support relates indirectly to academic performance through needs satisfaction, intrinsic motivation, and perseverance, but not through passion](perseverance-mediation-autonomy-support-grades.md) — related
 - [Satisfaction of basic psychological needs is positively associated with autonomous motivation, with competence the strongest predictor](basic-needs-satisfaction-autonomous-motivation.md) — a broader claim this one bears on
 - [Grit-perseverance, but not grit-passion, is significantly and positively related to college academic performance](perseverance-not-passion-predicts-grades.md) — related
+- [Basic psychological need satisfaction showed no significant direct effect on academic outcomes (β = 0.074, p = 0.054)](bpn-no-direct-effect-on-outcomes.md) — related
+- [Gender moderates the effect of basic psychological need satisfaction on academic motivation (β = −0.123, p < .001)](gender-moderates-bpn-motivation-link.md) — related

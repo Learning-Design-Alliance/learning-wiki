@@ -52,3 +52,4 @@ Repeated-measures ANOVA of the M-DASC knowledge subscale in a complete-case samp
 - [Pilot DVA/CS training increased general practice clinicians' confidence and self-efficacy, sustained at 3-month follow up](responds-training-increased-confidence-self-efficacy.md) — related
 - [Total M-DASC outcome score improved after pilot DVA/CS training and remained elevated at 3-month follow up](responds-training-total-mdasc-increase.md) — a broader claim this one bears on
 - [Self-rated knowledge, skills, and confidence improved across all domains and were sustained at 3 months](pr-training-self-rated-gains-sustained-3-months.md) — related
+- [No consistent pattern links the timing of case-orientation calibration to subsequent scoring outcomes, though one-month follow-ups showed sustained improvements](calibration-timing-no-consistent-pattern.md) — related

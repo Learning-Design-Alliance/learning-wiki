@@ -52,3 +52,5 @@ Questionnaire of neurosurgical residents and experts using 5-point Likert items:
 - [XR-based training is associated with improved user performance in cranial neurosurgical simulation compared to non-XR conditions](xr-training-improves-neurosurgical-user-performance.md) — related
 - [A focus group of radiotherapy education experts favoured the end-to-end case study approach using an anthropomorphic phantom in simulation-based learning](focus-group-favors-end-to-end-phantom-sbl.md) — related
 - [Functional fidelity matters more than visual realism in simulator design, though enough visual cues are needed for senior trainee buy-in](functional-fidelity-over-visual-realism.md) — related
+- [Current neurosurgical recertification relies on indirect competence indicators and does not directly measure technical performance or long-term skill retention](recertification-indirect-indicators-no-retention-measurement.md) — related
+- [Simulation-based training in neurosurgery supports improvements in selected operative measures during subsequent clinical performance, though findings are not uniformly favourable](sbt-neurosurgery-selected-operative-improvements.md) — related

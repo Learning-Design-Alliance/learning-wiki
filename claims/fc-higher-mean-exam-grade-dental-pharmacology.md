@@ -65,3 +65,4 @@ Retrospective cohort comparison of exam results: 97 FC students (2021–2022) ve
 - [Flipped classroom based on micro-video class produced significantly higher pharmacology theory test scores than traditional teaching](micro-video-flipped-classroom-higher-pharmacology-test-scores.md) — related
 - [Flipped classroom shows increased short-term summative test scores compared to traditional classroom, but long-term effects are insignificant](flipped-classroom-short-term-score-gains-long-term-insignificant.md) — a broader claim this one bears on
 - [In a flipped anatomy course, students outperformed conventionally taught peers on assessment items assessing higher levels of cognition but not on knowledge items](fc-anatomy-higher-cognition-items.md) — related
+- [The pass rate (score ≥ 60) was significantly higher in the MOOC-based flipped classroom group than in the lecture-based group](mooc-flipped-higher-pass-rate.md) — related

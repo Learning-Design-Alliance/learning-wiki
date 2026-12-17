@@ -58,6 +58,7 @@ The article's PBL model was implemented in 1-day periods each week over 15 weeks
 ## Related Designs
 
 - [PBL course structure with weekly problem situations, small-group problem-solving plans, and end-of-week solution presentations](pbl-weekly-problem-cycle-small-groups.md)
+- [Integrated short-rotation teaching package combining ward-round teaching, mini-lectures, case-based and problem-based discussion, and a penalty-free rapid-fire competition](integrated-rotation-package-penalty-free-competition.md)
 
 ## Examples
 -

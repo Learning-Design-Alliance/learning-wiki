@@ -54,3 +54,4 @@ Same before-after trial; Table 4 prints per-dimension paired t-tests: learning m
 - [Interactive-type students in the blended-teaching group improved significantly in four SDL factors: setting learning goals and plans, self-monitoring and regulation, information processing, and communication and cooperation](interactive-type-eg-improved-four-sdl-factors.md) — related
 - [Passive-type students in the blended-teaching group improved significantly in only one SDL factor, information processing](passive-type-eg-improved-information-processing-only.md) — related
 - [Students self-reported progress in awareness, learning activities, and evaluation despite non-significant SRSSDL changes](bcbl-self-reported-progress-three-srssdl-dimensions.md) — related
+- [Self-directed learning ability scores were significantly higher across all five SRSSDL dimensions in the integrated 7E group than in the control group](7e-ipe-ent-self-directed-learning-higher.md) — related

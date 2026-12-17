@@ -66,3 +66,4 @@ Pre-learning Planning was the least coded dimension, with competing coursework a
 - [Metacognitive awareness shapes whether learners use ChatGPT reflectively or copy shallowly, and metacognitive support sustains self-regulated learning](metacognition-gates-genai-use-quality.md) — related
 - [As cited second-hand in an AI-literacy framework paper: ChatGPT use improved short-term essay scores but triggered metacognitive laziness with no significant knowledge-transfer gains](chatgpt-metacognitive-laziness-fan-2025.md) — related
 - [Interviewed experimental-group students reported using self-regulated learning strategies across forethought, performance and self-reflection phases in their independent studies](jigsaw-iv-students-report-srl-phases.md) — related
+- [Learners reported uneven strategy use and transfer, with limited-improvement students failing to deploy strategies under high evaluative pressure](ert-efl-uneven-strategy-transfer-qualitative.md) — related

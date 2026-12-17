@@ -71,3 +71,4 @@ Iterative prompt-refinement testing after the agent initially "did not consisten
 - [Students perceive AI scoring as accurate for grammar, mechanics, and organization but skeptical of its ability to evaluate diverse styles, complex writing, tone, and emotion](ai-scoring-perceptions-lower-vs-higher-order.md) — related
 - [Making trustworthiness metrics and visualizations explicit increased inter-rater reliability among learning engineers evaluating LLM responses](trustworthiness-metrics-visualizations-increase-expert-agreement.md) — related
 - [The VSP was consistently more cooperative with unempathetic-but-clear learners than with empathetic-and-clear learners, revealing a prompt-weighting bias](vsp-cooperation-bias-clarity-over-empathy.md) — related
+- [Students scored above average on the SPIKES Setting, Perception and Knowledge steps but below average on Invitation, Emotion and Strategy/Summary steps](spikes-component-performance-strengths-gaps.md) — related

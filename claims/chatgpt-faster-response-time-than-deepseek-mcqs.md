@@ -52,3 +52,4 @@ Response-time comparison across the same 209 orthopedic MCQs entered into both m
 - [In the one human-vs-LLM comparison, human-written MCQs outperformed ChatGPT-generated MCQs in quality and validity, while AI was far faster](humans-outperform-chatgpt-mcq-quality.md) — related
 - [7.7% of orthopedic MCQs produced completely false responses from both LLMs, suggesting item construction flaws](mcqs-failed-by-both-llms-suggest-item-flaws.md) — related
 - [DeepSeek's detailed explanations yielded higher social science post-test gains than ChatGPT (25.9% vs 17.7%)](deepseek-social-science-posttest-advantage.md) — related
+- [ChatGPT-5 outperformed DeepSeek-V3 on grammatical clarity and distractor reasonableness, with small effect sizes](chatgpt5-superior-grammar-distractors-small-effects.md) — related

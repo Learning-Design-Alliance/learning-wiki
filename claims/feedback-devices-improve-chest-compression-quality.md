@@ -70,3 +70,4 @@ Manual chest compression tests at Resusci Anne QCPR stations with Session Viewer
 - [CPR feedback devices during training lower mean compression rate immediately after training (SMD −0.29)](feedback-devices-lower-mean-compression-rate-acquisition.md) — related
 - [Manikin-based training produced greater and more guideline-aligned chest compression depth than mixed reality at 1 month](manikin-greater-compression-depth-than-mr.md) — related
 - [Post-test chest compression rates and depths were mostly within ERC recommended ranges, with no significant differences between group sizes](post-test-compression-quality-within-recommended-ranges.md) — related
+- [Secondary compression parameters (depth, recoil, recommended rate) were higher immediately after training than at baseline in one uncontrolled pre-post study](secondary-compression-parameters-improved-immediately.md) — possibly the same claim (merge candidate)

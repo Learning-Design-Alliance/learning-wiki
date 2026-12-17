@@ -55,3 +55,4 @@ One-way ANOVA across regional groups on GM-ITE field scores; Table 2 reports Sur
 - [No pooled performance differences between curricula in internal medicine, pediatrics, surgery, or obstetrics and gynecology](no-pooled-differences-clinical-areas.md) — reports the opposite
 - [Students holding misconceptions score lower on the topic’s formal examination, and the underperformance is topic-specific](misconceptions-negatively-associated-exam-score-topic-specific.md) — related
 - [ChatGPT-assisted students score higher on end-of-semester surgery and obstetrics-gynecology final examinations](chatgpt-long-term-surgery-obgyn-final-gains.md) — related
+- [Odds of not meeting overall performance expectations were higher for graduates in obstetrics and gynecology and general surgery and lower in all other nonsurgical specialties compared with internal medicine](ob-gyn-general-surgery-higher-odds-not-meeting.md) — related

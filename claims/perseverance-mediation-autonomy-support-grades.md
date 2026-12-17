@@ -51,3 +51,4 @@ SEM specific indirect-path analysis (Table 3) in the same sample; indirect effec
 - [Grit-perseverance, but not grit-passion, is significantly and positively related to college academic performance](perseverance-not-passion-predicts-grades.md) — a narrower finding that bears on this claim
 - [In PE classes, perceived autonomy-supportive teaching style positively predicts students' satisfaction of basic psychological needs, while a controlling style negatively predicts it](as-positive-cs-negative-predict-bpn-satisfaction-pe.md) — related
 - [In bilingual Tai Chi instruction, teacher support has significant positive direct effects on basic psychological needs, learning motivation, and psychological well-being](teacher-support-direct-effects-embodied-bilingual.md) — related
+- [Basic psychological need satisfaction showed no significant direct effect on academic outcomes (β = 0.074, p = 0.054)](bpn-no-direct-effect-on-outcomes.md) — related

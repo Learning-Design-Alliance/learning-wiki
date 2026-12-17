@@ -93,3 +93,4 @@ Narrative review attributing this to Lafay et al. (2021): third and fifth grader
 - [Instruction type significantly affects children's success on mathematical equivalence problems, with procedure and analogy groups outperforming feedback-only](instruction-type-affects-equivalence-success.md) — related
 - [Visually-aided mathematics problems produced higher problem-solving success than the same problems without visuals among primary school 4th graders](visuals-aided-problems-improve-problem-solving-success.md) — related
 - [Using concrete objects increased third graders' engagement in fraction lessons](concrete-objects-increase-engagement-fractions.md) — related
+- [Initial observations of three learner profiles show the student with special educational needs relied heavily on concrete materials, visual representations, and individualized scaffolding](learner-profile-numeracy-observation-differences.md) — related

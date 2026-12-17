@@ -61,3 +61,4 @@ Thematic grouping of free-text responses from the post-course questionnaire; par
 - [Qualitative analysis of open-ended responses identified four themes in nursing students' perceptions of the IPSE experience: communication, role awareness, a better way of learning, and future IPSE](ipse-open-ended-four-themes.md) — related
 - [Students identified project management, resource utilization, and better research methods as future improvements to the project experience](student-suggested-project-improvements.md) — related
 - [A simulation-based blended learning program yields significantly higher PIVC insertion knowledge, confidence, and skills than wait-list control in a simulated environment](blended-simulation-pivc-training-improves-knowledge-confidence-skills.md) — related
+- [Almost all intervention-group students reported they would reuse the EME video resource, and free-text feedback clustered into four themes](eme-video-acceptability-feedback.md) — related

@@ -51,3 +51,4 @@ Descriptive design report of a module for a first-year Heat Transfer course with
 - [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) — related
 - [The e-learning platform mapped onto the four stages of the Kolb experiential learning cycle within a blended learning design](kolb-cycle-blended-elearning-mapping.md) — related
 - [Thematic analysis of occupational therapy students' interviews yielded four overarching themes mapped onto the four stages of Kolb's experiential learning cycle](dvsim-four-kolb-themes-qualitative.md) — related
+- [Across all Experiential Learning Cycle stages, digital simulation should include supportive features — constructive feedback, flexible design and gamification — to support formative and adaptive learning and sustain motivation](ds-supportive-features-feedback-adaptive-gamification.md) — related

@@ -54,6 +54,7 @@ The article proposes that "MOOC and HFS are not isolated educational tools, but 
 ## Related Designs
 
 - [Simulation-based mastery learning (SBML) framework integrating constructivist and behavioral learning theories](sbml-constructivist-behavioral-framework-probing.md)
+- [Deliberate practice, cognitive load, and scaffolding frameworks informing the simulation design](deliberate-practice-cognitive-load-scaffolding-ai-simulation.md)
 
 ## Examples
 -

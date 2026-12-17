@@ -66,3 +66,4 @@ Meta-analysis of influencing factors across the 16 included cross-sectional stud
 - [Most critical care nurses reported knowledge of spiritual care and viewed it as important, yet only 18.9% had received training and about half reported providing it](spiritual-care-training-gap-ccns.md) — related
 - [Gender, age and working years were not associated with nurses' spiritual care competency scores](gender-age-working-years-not-associated-c-sccs.md) — reports the opposite
 - Lower-income nurses scored higher than nurses earning RMB 5000 or more per month across all C-SCCS aspects — related
+- [Hospital grade, educational background, employment type, only-child status, marital status, family background, and childbearing status showed no significant association with narrative competence](no-association-background-factors-narrative-competence.md) — related

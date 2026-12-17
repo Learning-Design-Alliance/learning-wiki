@@ -46,6 +46,7 @@ The article frames an explanatory approach in which "motion measurement using mo
 - [Body-to-Body Coupling (BtBC) via Motion Energy Analysis](body-to-body-coupling-btbc-via-motion-energy-analysis.md)
 - [Eye-tracking research paradigm for studying professional vision and teacher expertise](eye-tracking-research-paradigm-for-studying-professional-vision-and-teacher-expertise.md)
 - [Mobile eye-tracking methodology for capturing joint visual attention in co-located groups](mobile-eye-tracking-methodology-for-capturing-joint-visual-attention-in-co-located-groups.md)
+- [Eye-tracking metric taxonomy for quantifying visual attention in procedural training](eye-tracking-metric-taxonomy-for-quantifying-visual-attention-in-procedural-training.md)
 
 ## Key Sources
 - Yasuda Yukinori, Takehara Shoichiro, Inoue Soichiro. (2026). Quantitative analysis of gaze and body movement differences by proficiency in direct and video laryngoscope intubation. Scientific Reports. https://doi.org/10.1038/s41598-026-44432-5

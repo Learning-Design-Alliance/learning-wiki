@@ -63,7 +63,7 @@ sources:
 # Active Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 116 claims (73 for, 39 mixed, 4 against) · 91 studies (50 causal, 11 quant-synthesis, 9 review, 8 associational, 6 theoretical, 4 design, 3 qualitative), `q1`–`q4` · 18 of 91 report an effect size · 108 claims rest on one study
+> **Evidence** · 117 claims (74 for, 39 mixed, 4 against) · 92 studies (51 causal, 11 quant-synthesis, 9 review, 8 associational, 6 theoretical, 4 design, 3 qualitative), `q1`–`q4` · 19 of 92 report an effect size · 109 claims rest on one study
 
 ## Conditional relationship
 
@@ -197,6 +197,7 @@ Claims read against the model on 2026-10-19 that do not change it. Each says why
 - [Brainstorming-taught students significantly outperformed conventionally taught controls on geometry posttest scores](../claims/brainstorming-outperforms-conventional-geometry-posttest.md) [+W] — attached 2026-12-12 from Danlami KB et al. (2025), which proposed "Integrate brainstorming into mathematics classrooms"; tests this page's relationship.
 - [Prescribed active-learning course designs significantly lowered the failure rate in introductory biology compared with a modified Socratic version of the same course](../claims/prescribed-active-learning-lower-failure-rate-biology.md) [+W] — attached 2026-12-14 from Freeman S. et al. (2007), which proposed "Prescribe active participation by grading daily and weekly practice exercises rather than leaving active learning voluntary"; tests this page's relationship.
 - [Students in prescribed active-learning designs earned significantly more exam points and scored higher on an identical midterm than students in the prior course version](../claims/prescribed-active-learning-higher-exam-scores.md) [+W] — attached 2026-12-14 from Freeman S. et al. (2007), which proposed "Prescribe active participation by grading daily and weekly practice exercises rather than leaving active learning voluntary"; tests this page's relationship.
+- [Active learning produced greater short-term knowledge gains than Passive instruction (Cohen's d = 0.61)](../claims/active-gains-exceed-passive-short-term.md) [+M] — attached 2026-12-17 from Dalman Mark M (2026), which proposed "Align instructional activities with course objectives and give students opportunities to apply, explain, and receive feedback"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

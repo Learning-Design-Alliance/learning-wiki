@@ -58,3 +58,4 @@ AHP analysis of structured pairwise comparisons from 18 domain experts across Ch
 - [Among the six first-level indicators, clinical nursing knowledge and skills received the highest importance score (5.00 ± 0.00)](clinical-nursing-knowledge-skills-highest-importance.md) — related
 - [AHP weighting assigns the highest weight to professional theoretical knowledge (0.2168) and the lowest to professional development ability (0.1649), with consistency ratio 0.0013](ahp-weights-primary-indicators-clinical-nutritionists.md) — related
 - [Advisors ranked meeting requirements as the top course-recommendation priority but rated case-based analogy least important, and most would rarely or never use the system](advisors-prioritize-requirements-distrust-automated-system.md) — related
+- [AHP weighting ranked comprehensive abilities highest (0.387) among the four first-level competence dimensions](ahp-first-level-weights-maxillofacial-competence.md) — related

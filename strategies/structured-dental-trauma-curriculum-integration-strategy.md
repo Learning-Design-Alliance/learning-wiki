@@ -49,6 +49,8 @@ The article proposes that educational institutions implement a structured, inter
 - [Anchor oral-health content longitudinally across the medical curriculum with a learning spiral and interdisciplinary formats](learning-spiral-oral-health-curriculum-integration.md)
 - [Incorporate structured dental traumatology content into the medical curriculum using active, practical formats such as simulations, interactive case studies, and workshops](structured-dental-trauma-education-active-formats.md)
 - [Targeted education and system-level change: structured craniofacial and oral-appliance modules in medical curricula, competency-based CDE, national referral guidelines, and integrated medical-dental referral pathways](structured-medical-dental-osa-education-strategy.md)
+- [Prioritise structured dental traumatology education, institutional protocols, and simulation-based training in primary healthcare](dental-trauma-education-protocol-strategy.md)
+- [Combine hands-on workshops, structured ED decision-making pathways, and integration of validated documentation tools into workflows to close the dental trauma guideline-to-practice gap](hands-on-workshops-ed-pathways-documentation-integration.md)
 
 ## Examples
 -

@@ -56,3 +56,4 @@ Rubric-based evaluation of the system's output: 13 source MCQs were run through 
 - [Claude 3.5 Sonnet achieved the highest overall performance (86.28%), accuracy (85.57%), and clarity (91.73%) in generating USMLE-style medical ethics MCQs](claude-35-sonnet-highest-ethics-mcq-performance.md) — related
 - [In a preliminary test, the system generated shared-scenario MCQ sets that preserved the shared-scenario structure of the QMCA](llm-shared-scenario-mcq-generation-preliminary.md) — related
 - [The authors recommend a hybrid AI-human framework in which AI drafts MCQs and experts review, refine and validate them](hybrid-ai-human-mcq-workflow-recommendation.md) — related
+- [Claude 3.5 Sonnet–generated formative questions achieved an 86.3% expert acceptance rate in a specialized immunomonitoring course](ai-generated-questions-86-percent-expert-acceptance.md) — related

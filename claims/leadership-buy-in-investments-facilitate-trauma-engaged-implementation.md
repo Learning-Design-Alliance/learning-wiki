@@ -122,3 +122,4 @@ Qualitative analysis of fall 2023 interviews with 36 district leaders, school le
 - [Integrated, well-evaluated strategies sustained and even enhanced university mental health support in crisis contexts, offering scalable models for other institutions](integrated-stepped-care-sustained-support-crisis.md) — related
 - [A bottom-up approach giving community nurses ownership and flexibility to adapt the innovation facilitated implementation](bottom-up-ownership-flexibility-facilitator.md) — related
 - [Allocating dedicated roles such as implementation teams and key implementers supported implementation in seven studies](role-allocation-implementation-strategy.md) — related
+- [Readiness is enacted collectively through team functioning, leadership and coordination, and organisational support and logistics](readiness-enacted-collectively-teams-leadership-organisational-support.md) — related

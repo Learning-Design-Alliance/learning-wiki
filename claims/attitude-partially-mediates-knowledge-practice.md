@@ -57,3 +57,6 @@ Structural equation modelling of KAP survey data under the KAP theoretical frame
 - [The hypothesized path model from interpersonal motivation through engagement to performance fits the data well](path-model-fit-interpersonal-motivation-engagement-performance.md) — related
 - [Support-seeking partially mediates the relationship between resilience resources and university adjustment](support-seeking-partially-mediates-adjustment.md) — related
 - [Metarepresentational competence mediates the relationship between prior knowledge (pretest) and total task score, with no significant direct effect](metarepresentational-competence-mediation-composer.md) — related
+- [Dementia-related knowledge shows a significant indirect association with care competence through caregiving attitudes, with a non-significant direct association](knowledge-indirect-association-competence-through-attitudes.md) — related
+- [Attitudes partially mediated the awareness–confidence association, accounting for approximately 27.1% of the effect](attitudes-partially-mediate-awareness-confidence.md) — related
+- [Self‐efficacy significantly mediates the relationship between palliative care knowledge and practice among ICU nurses in Timor‐Leste, with a significant indirect effect and a non‐significant total effect](selfefficacy-mediated-knowledge-practice-indirect-effect.md) — related

@@ -50,3 +50,4 @@ SEM paths in the partial mediation model (N = 2,156). The article reports the si
 ## Related Claims
 - [The treatment effect on domain-specific reading comprehension was indirect-only: the direct path from treatment to comprehension was not significant](indirect-only-mediation-null-direct-effect.md) — related
 - [Grade 1 and Grade 2 domain-specific vocabulary knowledge explained 69% of the MORE intervention's treatment effect on Grade 2 domain-specific reading comprehension](vocabulary-mediation-69-percent-treatment-effect.md) — related
+- [The cognitive-stimulation mediation pathway is domain-specific: the stimulation–achievement association held for literacy but not numeracy](stimulation-achievement-link-literacy-not-numeracy.md) — related

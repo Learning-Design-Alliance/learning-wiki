@@ -53,3 +53,4 @@ Multivariable linear regression of MHLS total scores with gender, marital status
 - [Multivariate regression identifies male gender, single marital status, minority ethnicity and 600 level as significant predictors of AMS knowledge, and male gender of opinions](regression-predictors-ams-scores-dental-students.md) — related
 - [Resident physicians at a Turkish university hospital scored a mean of 16.86 ± 2.88 on the 22-item MHLS (range 0–22)](residents-mhls-mean-16-86.md) — related
 - [Female residents scored higher than male residents on total MHLS and the knowledge subscale](female-residents-higher-mhls.md) — a narrower finding that bears on this claim
+- [In multivariable analysis, specialist status remained an independent predictor of higher knowledge scores (adjusted β = 1.11; 95% CI, 0.36–1.85), while the institution-type association was attenuated to borderline](specialist-status-independent-knowledge-predictor.md) — related

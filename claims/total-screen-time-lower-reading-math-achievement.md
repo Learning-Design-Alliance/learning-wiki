@@ -112,3 +112,4 @@ Primary adjusted proportional odds analysis (Table 3) of 3322 grade 3 and 2084 g
 - [Students with A, B, and C GPAs were significantly more likely than D/F students to watch television and play video games ≤15 hours per week, but social media time showed no GPA differences](gpa-sedentary-screen-time-undergraduates.md) — related
 - [High weekday screen time (≥5 h) at age 13 is associated with reduced odds of receiving A–D grades at age 16 compared to low screen time (≤2 h)](high-weekday-screen-time-reduced-odds-grades.md) — related
 - [Spending more than 2 hours per day on screen media was significantly associated with poor academic performance among Hargeisa adolescents](screen-time-over-2h-associated-poor-academic-performance.md) — related
+- [Digital study engagement proportion shows no statistically significant association with GPA among medical students](no-gpa-association-digital-study-proportion.md) — related

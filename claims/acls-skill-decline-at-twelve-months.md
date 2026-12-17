@@ -78,3 +78,4 @@ Descriptive trends in CPR and defibrillation initiation times across the follow-
 - [Technical performance in a simulated pediatric emergency differs significantly across groups trained at different times before assessment, declining from a maximum within 6 months of training (p < 0.0001).](simulation-training-performance-declines-over-time-pediatric.md) — related
 - [A period effect suggests simulator-based CPR scenarios induce self-reflection and improve non-technical performance without explicit feedback or debriefing](simulator-scenarios-self-reflection-improve-nontechnical-performance.md) — related
 - [Simulator access produced no difference in students' self-assessed ACLS knowledge after the Mega Code](simulator-access-no-knowledge-self-assessment-difference.md) — related
+- [Technical skills showed a slight, non-significant decline at 12 months, tracing a classic learning curve](cl-slight-nonsignificant-skill-decline-12-months.md) — related

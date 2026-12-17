@@ -25,7 +25,8 @@ A 600-question Chinese National Medical Licensing Examination text-question benc
 - [GPT-4o achieves significantly higher overall accuracy than GPT-4 and GPT-3.5 on the 2020 and 2021 Chinese NMLE](../claims/gpt4o-highest-accuracy-chinese-nmle.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [NMLE question dataset of 11,400 multiple-choice questions (2004–2022)](nmle-question-dataset-of-11400-multiple-choice-questions-20042022.md)
 
 ## Key Sources
 - Luo Dingyuan, Liu Mengke, Yu Runyuan, Liu Yulian, Jiang Wenjun, Fan Qi, Kuang Naifeng, Gao Qiang, Yin Tao, Zheng Zuncheng. (2025). Evaluating the performance of GPT-3.5, GPT-4, and GPT-4o in the Chinese National Medical Licensing Examination. Scientific Reports 15, 14119. https://doi.org/10.1038/s41598-025-98949-2

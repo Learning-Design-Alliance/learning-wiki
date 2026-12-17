@@ -47,3 +47,4 @@ Program director survey (1578 responses) conducted after Step 1 changed to P/F a
 ## Related Claims
 - [Residency program directors disagree with pass/fail core clerkship grading, chiefly because it would make it more difficult to objectively compare residency applicants](pds-disagree-pf-core-clerkships-comparison-difficulty.md) — related
 - [If core clerkships adopted pass/fail scoring, program directors would increase emphasis on Step 2 CK, narrative assessment and sub-internship evaluation](pds-increase-emphasis-narrative-step2ck-if-pf.md) — related
+- [Higher USMLE Step 2 CK scores were independently associated with lower odds of not meeting program director overall performance expectations](higher-step2-ck-lower-odds-not-meeting-expectations.md) — related

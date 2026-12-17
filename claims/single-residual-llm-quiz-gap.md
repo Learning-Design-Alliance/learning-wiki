@@ -48,3 +48,4 @@ Mixed-design ANOVA follow-up on the Week 6 LLM quiz. The group effect was signif
 - [Before the ChatGPT-assisted Python module, learners with no programming experience scored significantly lower than peers on early assessments](early-assessment-gaps-no-programming-experience.md) — related
 - [After the accelerated Python module, group differences across the three experience groups were no longer statistically significant](post-intervention-group-differences-nonsignificant.md) — reports the opposite
 - [Weeks with LLM-generated multiple-choice retrieval practice produced significantly higher quiz scores than weeks without retrieval practice in college data science courses (r = 0.5860)](llm-generated-retrieval-practice-higher-quiz-accuracy.md) — related
+- [Between-group differences in diagnostic pathway completeness emerged only after 12 weeks of structured LLM-integrated training](diagnostic-pathway-completeness-diverges-late-training.md) — related

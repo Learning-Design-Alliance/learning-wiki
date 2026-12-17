@@ -52,6 +52,7 @@ A set of instructor recommendations grounded in the benchmark findings: test lea
 - [Develop AI literacy frameworks that build metacognitive awareness distinguishing system-assisted performance from independent competence](metacognitive-ai-literacy-frameworks.md)
 - [Position AI detection tools as one component within a broader institutional decision-making process, with regularly updated benchmarks](detection-tools-within-broader-decision-process.md)
 - [Use ChatGPT to generate original, SLO-aligned homework problems tailored to class pacing](chatgpt-generated-slo-aligned-homework.md)
+- [Benchmark studies should report exact model identifiers, inference settings, and whether fallback routing is enabled](report-model-identifiers-and-fallback-routing.md)
 
 ## Examples
 -

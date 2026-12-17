@@ -92,3 +92,5 @@ Subgroup analysis of studies published before 2023, prior to the LLM era: the re
 - [Requiring users to type their own response before selecting from a restricted option set is intended to facilitate active practice of MI while mimicking conversation flow](typing-responses-active-mi-practice.md) — related
 - [Participants most frequently cited missing nonverbal cues and occasionally unrealistic patient responses as platform limitations](cbt-trainer-limitations-nonverbal-cues-unrealistic-responses.md) — related
 - [Post-case questionnaires showed stable perceived realism and emotional interaction of the AI-simulated patients, with case difficulty rated \"appropriate\" most commonly](ai-patient-realism-difficulty-ratings.md) — reports the opposite
+- [Students suggest voice-based interaction, more scenarios, greater patient variability, and a less agreeable AI patient as improvements](ai-simulation-suggested-improvements.md) — related
+- [The written format of the AI simulation is perceived as facilitating reflection while simultaneously reducing realism](written-format-reflection-realism-tradeoff.md) — related

@@ -49,3 +49,4 @@ Observational simulation study in which 39 RAMIS surgeons (18 new, 8 intermediat
 - [Experienced surgeons had significantly higher camera movement frequency and shorter camera movement duration and interval than new surgeons in most exercises](experienced-vs-new-camera-behavior.md) — a narrower finding that bears on this claim
 - [Camera movement duration and completion time best differentiated new and experienced surgeons across all exercises in the aggregated metric comparison](cdur-comptime-best-differentiators.md) — related
 - [Camera metrics correlate significantly with completion time and overall score in most simulation exercises](camera-metrics-correlate-efficiency-metrics.md) — related
+- [Gesture frequency and transition patterns differentiate experience levels: intermediates gesture most often while experts spend longest per gesture type](sga-gesture-frequency-transition-patterns.md) — related

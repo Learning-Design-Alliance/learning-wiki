@@ -47,7 +47,7 @@ sources:
 # Game-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 153 claims (94 for, 56 mixed, 3 against) · 118 studies (63 causal, 19 quant-synthesis, 19 review, 9 design, 4 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 36 of 118 report an effect size · 145 claims rest on one study
+> **Evidence** · 155 claims (96 for, 56 mixed, 3 against) · 119 studies (64 causal, 19 quant-synthesis, 19 review, 9 design, 4 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 37 of 119 report an effect size · 147 claims rest on one study
 
 ## Conditional relationship
 
@@ -216,6 +216,8 @@ Claims read against this model that do not change it. Each says what it is and w
 - [Chess instruction significantly improved young children's mathematics scores compared with no-instruction controls (Cohen's d = 0.90)](../claims/chess-teaching-improves-math-scores.md) [+W] — attached 2026-12-12 from Yuhan Ye (2025), which proposed "Integrate chess into early childhood education as a supplement to traditional methods, with teacher training, parental involvement, and individualized programs"; tests this page's relationship.
 - [Children with ADHD who played Plan-It Commander showed significantly greater improvements in parent-rated time management skills than the crossover control group after 10 weeks](../claims/plan-it-commander-greater-parent-rated-time-management-gains.md) [+W] — attached 2026-12-13 from Bul Kim CM et al. (2016), which proposed "Teach daily-life behavioral strategies through a narrative serious game rather than repeated executive function drills".
 - [Between-group effects of Plan-It Commander on total social skills and teacher-reported planning/organizing skills were nonsignificant](../claims/plan-it-commander-null-total-social-skills-planning-between-groups.md) [~W] — attached 2026-12-13 from Bul Kim CM et al. (2016), which proposed "Teach daily-life behavioral strategies through a narrative serious game rather than repeated executive function drills".
+- [The puzzle-based GBL advantage in learning scores remained significant after ANCOVA adjustment for age and gender (adjusted mean difference = 3.07; partial η² = 0.01)](../claims/puzzle-gbl-adjusted-learning-outcome-ancova.md) [+W] — attached 2026-12-17 from Tafti Faezeh Dehghani et al. (2026), which proposed "Educational games are most effective when game mechanics reflect the cognitive demands of the target practice rather than relying primarily on motivational features"; tests this page's relationship.
+- [76.2% of intervention students reported positive perceptions of the puzzle-based GBL experience](../claims/positive-perceptions-puzzle-gbl-cardiology.md) [+W] — attached 2026-12-17 from Tafti Faezeh Dehghani et al. (2026), which proposed "Educational games are most effective when game mechanics reflect the cognitive demands of the target practice rather than relying primarily on motivational features".
 
 ## Objective and learner-valued goal
 

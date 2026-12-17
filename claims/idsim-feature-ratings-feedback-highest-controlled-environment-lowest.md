@@ -67,3 +67,4 @@ For Kirkpatrick level 1, participants gave an overall rating for the training da
 - [Residents reported very high satisfaction with the team-based simulation course (96.3 ± 3.7 of 100)](high-resident-satisfaction-simulation.md) — related
 - [Trainees reported 100% overall satisfaction with the redesigned competency-based CPD programme](military-nurse-cpd-100-percent-satisfaction.md) — related
 - [Repetitive practice integrated into simulation-based obstetric team training optimises learning effects, with small effects on trainee satisfaction](repetitive-practice-simulation-team-training-small-satisfaction-effects.md) — related
+- [Simulated virtual consultation training received high learner satisfaction ratings, with items such as practical utility rated 100%](high-learner-satisfaction-simulated-virtual-consultation-training.md) — related

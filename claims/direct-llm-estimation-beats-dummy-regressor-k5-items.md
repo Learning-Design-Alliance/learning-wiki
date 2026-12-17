@@ -81,3 +81,4 @@ Reading holdout results for the direct approach (GPT-4o 1-100 ratings, standardi
 - [High LLM performance often impedes accurate item difficulty estimation, as models struggle to simulate student capability limitations even when explicitly prompted to adopt specific proficiency levels](high-performance-impedes-difficulty-estimation.md) — reports the opposite
 - [Zero-shot LLaSA difficulty estimates show a high correlation with the regressed IRT curve derived from student question-solving records](zeroshot-llasa-correlates-irt-difficulty.md) — related
 - [Zero-shot LLaSA estimates question difficulty without student question-solving records, with performance comparable to strong baseline models](zeroshot-llasa-difficulty-estimation-without-records.md) — related
+- [The PLS model shows out-of-sample predictive power, with lower RMSE than a naive linear-regression benchmark for all endogenous indicators](pls-model-predictive-power-plspredict.md) — related

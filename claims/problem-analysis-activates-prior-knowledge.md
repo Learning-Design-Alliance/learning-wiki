@@ -9,7 +9,6 @@ generated:
   at: 2026-10-25
 evidence_strength: moderate
 newest_evidence: 1989
-source_checked: 2026-12-13
 sources:
   - id: schmidt-1989
     resource: "https://doi.org/10.1037/0022-0663.81.4.610"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 1989 · checked against its sources 2026-12-13 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 1989 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` College students who discussed the blood cell problem produced significantly more correct propositions about osmosis in free recall than controls who discussed an unrelated airplane problem, more than twice as many. [→ Schmidt 1989](#schmidt-1989)

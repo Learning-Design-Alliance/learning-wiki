@@ -70,3 +70,4 @@ Content-validity questionnaire from the same five experts; all content items had
 - [Surgeons rated the simulator positively for content validity, with high internal consistency of the questionnaire](positive-content-validity-ratings.md) — related
 - [Surgeons and residents rate the LABOT simulator highly for realism and training usefulness](labot-high-face-and-content-validity-ratings.md) — related
 - [Sim-OSSCAR shows strong face and content validity as rated by international expert surgeons](sim-osscar-face-content-validity.md) — related
+- [Expert assessment of simulator fluoroscopic images shows preliminary face validity (median similarity 4 of 5)](simulator-fluoroscopic-face-validity-preliminary.md) — related

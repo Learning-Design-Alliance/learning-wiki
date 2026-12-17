@@ -56,3 +56,7 @@ Same quasi-experiment (N=71, ANCOVA with mid-semester covariate). Inferential co
 - [Question-generation strategy significantly improves Iranian male EFL learners' reading comprehension](question-generation-improves-male-efl-reading-comprehension.md) — related
 - [Intervention-group students also performed better than control-group students on a learning test after the intervention](ig-better-learning-test-postintervention.md) — related
 - [The VWM intervention significantly improved reading comprehension in students with SLD compared with the control group](vwm-intervention-improves-reading-comprehension-sld.md) — related
+- [CBLT significantly improves inferential reading comprehension relative to conventional instruction after controlling for pretest scores](cblt-improves-inferential-comprehension.md) — related
+- [CBLT significantly improves literal reading comprehension relative to conventional instruction after controlling for pretest scores](cblt-improves-literal-comprehension.md) — related
+- [CBLT produces a significant multivariate effect on EFL students' combined literal, inferential, and critical reading comprehension after controlling for pretest scores](cblt-multivariate-effect-reading-comprehension.md) — related
+- [Within the CBLT group, literal and inferential comprehension improved significantly from pretest to posttest while critical comprehension did not](cblt-within-group-gains-mixed-across-levels.md) — related

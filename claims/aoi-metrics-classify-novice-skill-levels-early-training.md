@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
+> **Currency** · newest study 2025 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` K-means++ clustering of AOI-dependent and motion metrics grouped 18 novices into three clusters that mapped to two skill levels (High, Mid-Low) based on completion-time differences. [→ Khanfar Aseel F. 2025](#khanfar-aseel-f-2025)

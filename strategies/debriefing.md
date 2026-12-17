@@ -100,6 +100,7 @@ Debriefing operationalizes the reflection stage of experiential learning: experi
 - [Use structured reflection with guided question cues for observing, processing and future action](structured-reflection-question-cues.md)
 - [Five-stage online case-study session: setting, playing, discussion, summary, and record writing](five-stage-online-case-study-session-strategy.md)
 - [Four-element post-operative debriefing: reflection, rules, reinforcement, correction](four-element-postoperative-debriefing.md)
+- [Use structured debriefing sessions that connect skill performance to Bjørk's model concepts](structured-debriefing-bjork-model-reflection.md)
 
 ## Examples
 - **Simulation-based healthcare education** — Post-scenario debriefing is considered the pedagogical heart of simulation; programs following Fanning & Gaba's framework treat the scenario as merely the stimulus for the debrief.

@@ -51,3 +51,4 @@ Observational case of groups of four students working with paper tapes from a Pa
 - [Coordinating attention between whole-strip length and dot spacing does not disrupt and may stabilize the idea that shorter strips take less time](part-whole-coordination-preserves-initial-idea.md) — related
 - [A network of three mutually overlapping intuitive ideas (less distance implies less time, bunched up means faster, faster implies less time) stabilizes students' initial thinking](network-of-intuitive-ideas-stabilizes-thinking.md) — related
 - [The colloquial ambiguity of the words short and long in a worksheet question sustains the intuition that less distance implies less time](worksheet-wording-sustains-less-distance-less-time.md) — related
+- [Multiple SENSORs of the same performance draw learners' attention to variation in JUDGEMENT](multiple-sensors-draw-attention-to-judgement-variation.md) — related

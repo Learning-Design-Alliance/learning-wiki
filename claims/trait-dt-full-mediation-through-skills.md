@@ -49,3 +49,4 @@ PROCESS Model 4 mediation analysis with 5,000 bootstrap samples among 95 faculty
 - [Faculty with higher DT-aligned teaching behaviours report higher skill-based and trait-based DT competencies at the descriptive level](high-ctbs-group-higher-dt-competencies.md) — related
 - [Skill-based DT competencies are independently associated with DT-aligned teaching behaviours after controlling for demographics and experience](skill-based-dt-competencies-associated-teaching-behaviours.md) — related
 - [Trait-based DT dispositions add no incremental explanatory value for teaching behaviours once skills are controlled](trait-based-dt-dispositions-no-incremental-value.md) — related
+- [Dementia-related knowledge shows a significant indirect association with care competence through caregiving attitudes, with a non-significant direct association](knowledge-indirect-association-competence-through-attitudes.md) — related

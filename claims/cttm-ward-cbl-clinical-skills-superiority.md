@@ -9,6 +9,7 @@ generated:
   at: 2026-12-12
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: yun-shang-2025
     resource: "https://doi.org/10.1186/s12909-024-06267-4"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Experimental group 2 (LBL + online PBL + ward CBL + CTTM) scored higher in clinical skills than experimental group 1 and the control group (P < 0.05). [→ Yun Shang 2025](#yun-shang-2025)
@@ -66,3 +67,5 @@ Same three-group comparison; the article reports "no statistically significant d
 ## Related Claims
 - [Online PBL combined with lectures (experimental group 1) and the full combined mode (experimental group 2) both scored higher than lecture-only teaching on the theoretical exam, with no significant difference between the two experimental groups](online-pbl-plus-lbl-theoretical-exam-gains.md) — related
 - [Both experimental groups outperformed the lecture-only control group in overall scores combining theoretical and clinical skills assessments](combined-mode-overall-score-superiority.md) — related
+- [Integrated PBL-CBL-CTTM residents score highest on all four Bandura self-efficacy sources, while PBL+LBL does not differ from control](integrated-arm-highest-self-efficacy-sources.md) — related
+- [Integrated PBL-CBL-CTTM teaching yields higher clinical-skills and composite scores than PBL+LBL and LBL alone in endocrine residents](integrated-pbl-cbl-cttm-higher-clinical-skills.md) — possibly the same claim (merge candidate)

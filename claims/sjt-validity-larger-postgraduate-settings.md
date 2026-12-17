@@ -48,3 +48,4 @@ Multivariable meta-regression across the pooled sub-studies tested study charact
 ## Related Claims
 - [Correction for attenuation is independently associated with larger reported SJT validity coefficients, but only in multivariable analysis](sjt-attenuation-correction-larger-coefficients.md) — related
 - [SJT validity coefficients show no significant association with test medium (video vs text), cross-sectional design, or one-off vs longer-term assessment](sjt-validity-null-moderators-medium-design-period.md) — related
+- [Publication type, outcome type and outcome assessment stage did not significantly moderate CR‐SJT validity](cr-sjt-non-significant-moderators.md) — related

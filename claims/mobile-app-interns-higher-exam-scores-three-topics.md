@@ -50,3 +50,5 @@ In the evaluation phase, 50 internship students were divided into two groups of 
 - Simulation training improves cardiac auscultation skills but shows no effect on respiratory auscultation skills — related
 - [No student failed in the three courses taught with the smartphone-app method](smartphone-app-method-no-failures.md) — related
 - [DPC group outperformed the traditional group on the post-quiz (P < 0.01)](dpc-postclass-quiz-outperformed-traditional.md) — related
+- [Gamified mobile-based learning improves puzzle-based integrative diagnostic reasoning scores compared with routine internship training](gamified-mobile-learning-puzzle-based-integrative-reasoning-gain.md) — related
+- [Gamified mobile-based learning raises learning satisfaction among medical laboratory students compared with routine internship training](gamified-mobile-learning-higher-satisfaction-medical-laboratory-students.md) — related

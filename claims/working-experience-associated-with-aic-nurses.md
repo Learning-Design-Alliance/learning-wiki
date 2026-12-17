@@ -62,3 +62,4 @@ Bivariate analysis of demographic characteristics among 550 nurses found working
 - [No statistically significant differences in total SCLS score were found for age, sex, employment status, contract type, work shift, work experience, or healthcare experience](scls-scores-no-other-demographic-differences.md) — related
 - [Nurses' MDRPI knowledge shows no significant difference by gender, years of professional experience, or receipt of prior MDRPI training](mdrpi-knowledge-null-gender-experience-training.md) — reports the opposite
 - PES-NWI Physician/Nurse relationship factor scores differ significantly by years of professional experience (p < 0.027) — related
+- [Guideline-related knowledge and awareness scores differed significantly by professional status (p = 0.009) and institution type (p = 0.042), but not by years of experience, sex, or having a dentist in the family](knowledge-scores-vary-by-status-institution.md) — related

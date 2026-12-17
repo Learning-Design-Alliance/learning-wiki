@@ -9,6 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: alrehaily-ali-2026
     resource: "https://doi.org/10.1186/s12909-026-08922-4"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Coding of reviewed documents revealed four themes (Academic instruction, Experiential learning, Self learning and evaluation, EA framework design recommendation) and 10 subthemes. [→ Alrehaily Ali 2026](#alrehaily-ali-2026)

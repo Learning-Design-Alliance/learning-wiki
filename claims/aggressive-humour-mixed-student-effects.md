@@ -73,3 +73,4 @@ Narrative synthesis of interview studies (theme four); the review reports Pace's
 - [High teacher humour use is associated with higher student test scores in observed classroom studies, though humour style and frequency were poorly specified](high-humour-classes-higher-test-scores.md) — related
 - [7th-grade students exhibited resistance behaviors including not participating, not being interested, not taking care of friends, seeking attention, not respecting the teacher, and providing suggestions to the teacher](seventh-grade-resistance-behavior-types.md) — related
 - [Power asymmetry between feedback giver and receiver reduces trust and increases resistance to feedback among faculty](power-asymmetry-reduces-feedback-trust.md) — related
+- [Negative humour styles (sarcastic, aggressive, demeaning) can undermine teacher credibility and reduce student engagement](negative-humour-undermines-credibility.md) — a broader claim this one bears on

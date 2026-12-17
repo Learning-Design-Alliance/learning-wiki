@@ -49,3 +49,4 @@ Survey comparison across the three residency classes in the Results section; tra
 - [Knowledge gained from the standardized-patient DNR encounter was retained by PGY-3 residents approximately one year after training](dnr-simulation-one-year-retention.md) — a broader claim this one bears on
 - [Trained PGY-3 residents reported greater awareness of institutional DNR policies and of proper documentation pathways than PGY-2 and PGY-4 residents](dnr-simulation-institutional-policy-documentation-awareness.md) — related
 - [Only trained residents reported having received prior training on perioperative DNR management, consistent with the simulation being its source](dnr-simulation-prior-training-report.md) — related
+- [Policy awareness and professional advocacy are identified as part of preparedness for safe, accountable practice](policy-awareness-advocacy-preparedness.md) — related

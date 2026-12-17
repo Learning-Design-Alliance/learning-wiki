@@ -62,3 +62,4 @@ CTDI-CV comparison in the randomized study (n = 79 per group): total score 301.5
 - [DOPS assessment is associated with higher critical thinking disposition three months after training, driven by analytical ability, self-confidence, and curiosity](dops-higher-critical-thinking-three-months.md) — related
 - [Overall critical thinking disposition of clinical nursing students rose from neutral to positive inclination after mind mapping training, in one uncontrolled pre-post study](mind-mapping-improves-critical-thinking-disposition-nursing.md) — related
 - [Third-year medical students at Peking University showed a positive average critical thinking disposition (mean CTDI-CV 297.72)](positive-ct-disposition-medical-students.md) — related
+- [Critical thinking disposition scores were higher in the integrated 7E group than in the traditional teaching group after the 4-week internship](7e-ipe-ent-critical-thinking-higher.md) — related

@@ -65,3 +65,4 @@ Descriptive analysis of an 11-item educational-needs questionnaire among the 558
 - [No teachers judged online-only delivery effective for oral medicine; most preferred offline or mixed online–offline modes](no-teachers-chose-online-only-oral-medicine.md) — related
 - [Blended learning is the second most preferred CPD format, and most countries offer both e-learning and face-to-face lifelong learning formats](blended-and-elearning-formats-pharmacist-cpd.md) — related
 - [Most participants reported, before the experiment, that they focus better attending classes in person than online](participants-prefer-inperson-focus-over-online.md) — related
+- [Monastir dentists express strong demand for further internal medicine training, preferring workshops and online courses, and support curricular integration](monastir-dentists-demand-flexible-internal-medicine-training.md) — a narrower finding that bears on this claim

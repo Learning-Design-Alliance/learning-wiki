@@ -9,6 +9,7 @@ generated:
   at: 2026-10-29
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: mustafa-sat-2026
     resource: "https://doi.org/10.1007/s11423-026-10597-z"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` 88.9% agreed or strongly agreed that limited resources such as time and funding made implementing e-textile-supported STEAM activities difficult, versus 38.9% who cited curriculum standards. [→ Mustafa Sat 2026](#mustafa-sat-2026)
@@ -77,3 +78,5 @@ Same attitude questionnaire (N = 36). Participants showed low reform skepticism 
 - [Barriers to integrating physics into the pharmacy curriculum include lack of interdisciplinary collaboration, limited faculty physics expertise, and insufficient laboratory resources](physics-pharmacy-integration-barriers.md) — related
 - [Teachers cite a lack of professional development, especially infrequent or untailed training, as a major barrier to digital integration](lack-tailored-pd-barrier-digital-integration.md) — related
 - [Control-group students reported that limited instructional hours and lack of reference resources hindered their learning of textile weaving](control-students-report-limited-hours-resources.md) — related
+- [Perceived lack of model-making expertise and logistical challenges were the main hindering factors reported by students](expertise-logistics-hindering-factors.md) — related
+- Pilot-project teacher interviews reported benefits on the learning and social performance of students who helped each other, alongside implementation barriers of low teacher confidence, lack of time, and school demands. — related

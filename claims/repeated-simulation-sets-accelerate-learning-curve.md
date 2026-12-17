@@ -49,3 +49,4 @@ Learning curves fitted with a power model (Y = a·Xb) from checklist scores acro
 - [Individual learning curves vary, with some participants showing temporary fluoroscopy-time increases across sessions](individual-variability-in-simulator-learning-curves.md) — related
 - [Spaced VR simulator training yields better performance and faster skill acquisition than massed training for surgical psychomotor skills](spaced-vr-training-superior-to-massed-surgical-psychomotor.md) — related
 - [Simulation-based training on a vessel phantom improved first attempt success rate for ultrasound-guided radial artery cannulation in real patients](simulation-phantom-training-improves-first-attempt-success.md) — related
+- [Skill acquisition half-lives derived from learning curve modeling varied widely across ultrasound examinations, from 0.33 years for pelvic ultrasound to 2.00 years for renal artery ultrasound](ultrasound-skill-acquisition-half-lives-vary-by-examination.md) — related

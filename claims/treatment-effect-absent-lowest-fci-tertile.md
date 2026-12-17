@@ -51,3 +51,4 @@ Regression of final exam scores on treatment status and incoming controls, repea
 - [Ideas-first section outperformed combined control sections on final-exam problems 5-8 with higher than 99.9% confidence](treatment-beats-combined-controls-problems-5-8.md) — related
 - [Introducing physics ideas largely qualitatively for the first six weeks before four weeks of computationally complicated practice raised final-exam scores over a control section organized topic-by-topic](qualitative-first-organization-higher-final-exam-scores.md) — related
 - [Interleaving disproportionately benefited students with below-average or up-to-0.96-SD-above-average midterm scores, though ceiling effects may contribute](interleaving-disproportionately-benefits-lower-midterm-scores.md) — related
+- [Exploratory post hoc analysis suggests larger GPT-associated retention benefits for lower-performing students](custom-gpt-lower-tier-retention-benefit.md) — related

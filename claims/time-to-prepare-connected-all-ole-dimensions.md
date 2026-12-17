@@ -56,3 +56,4 @@ Discussion synthesis of a convergent mixed-method study of 19 students in one on
 - [Students experience interaction differently across formats: synchronous immediate feedback versus asynchronous delayed, more reflective questioning](sync-immediate-feedback-async-reflection-theme.md) — related
 - [Synchronous students felt constrained by the lecturer's schedule while asynchronous students appreciated flexibility in managing their own time](time-management-flexibility-theme.md) — related
 - [The three-site synchronous format made spontaneous questioning difficult and divided the teacher's attention between face-to-face and online groups](synchronous-format-limited-spontaneous-questions.md) — related
+- [Synchronous tools are more effective than asynchronous tools for developing collaborative learning skills in online group activities](synchronous-tools-collaborative-skills-online-groups.md) — reports the opposite

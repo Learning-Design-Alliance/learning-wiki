@@ -67,3 +67,5 @@ In the randomized controlled trial of 164 analyzed interns, the pre- to posttrai
 - [Students' self-rated confidence in their physics answers rose from pre-test to post-test in both the VR and slideshow conditions, with no between-condition difference (one pre-post study)](confidence-increased-both-conditions.md) — related
 - [Head-of-bed monitor positioning reduces operators' self-reported effective use, ease of visualization, frequency of monitoring, and confidence in desaturation recognition](head-monitor-survey-worse-use-ease-confidence.md) — related
 - [Baseline confidence in practice differed significantly among the three groups before the intervention, though baseline knowledge did not](baseline-confidence-differed-among-groups.md) — related
+- [Among students in the intervention group, confidence in performing visual acuity measurement rose from pre-test to post-test after viewing the EME visual acuity video.](eme-video-confidence-increase.md) — a narrower finding that bears on this claim
+- [The workshop significantly improves theatre safety confidence among house officers (d = 0.78)](ipc-workshop-improves-theatre-safety-confidence.md) — related

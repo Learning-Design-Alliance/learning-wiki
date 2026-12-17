@@ -86,3 +86,4 @@ Xu Shuzi, Chen Yiyang, and Wu Juanjuan. (2025). Practical Exploration of Medical
 - [A flipped cohort with repeated review outperformed a lecture cohort without review in retrospective comparison](flipped-cohort-review-outperformed-lecture-cohort.md) — related
 - [Students taught with the flipped classroom plus Icourse/DingTalk and virtual simulation mode scored significantly higher on the clinical biochemistry practical course theory examination than traditionally taught controls](flipped-virtual-simulation-higher-theory-exam-scores.md) — related
 - [Semi-flipped classroom students achieved significantly higher weighted final-exam scores than traditional-course controls](sfc-improved-final-exam-scores-oral-medicine.md) — related
+- [Preventive medicine undergraduates in a MOOC-based flipped classroom cohort achieved higher mean final examination scores than the lecture-based cohort](mooc-flipped-higher-mean-exam-score.md) — related

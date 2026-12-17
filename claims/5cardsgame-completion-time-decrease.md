@@ -46,3 +46,4 @@ Repeated-measures comparison across the three test sessions in the same 36-stude
 
 ## Related Claims
 - [Median virtual fluoroscopy time decreased from 19.3 min to 9.3 min after five repeated VR endovascular simulator training sessions among medical students in a single-group pre-post study](vr-simulator-training-reduces-virtual-fluoroscopy-time.md) — related
+- [Formative Comprehensive Integrative Puzzle performance correlated moderately with final examination scores, with no significant gender difference in CIP performance](cip-formative-correlation-final-exam.md) — related

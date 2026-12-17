@@ -14,7 +14,7 @@ grain_size: course
 # Cross-Disciplinary Contextualization
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (20 for, 10 mixed) · 24 studies (10 qualitative, 8 design, 3 associational, 3 theoretical), `q1`–`q3` · 1 of 24 report an effect size · 30 claims rest on one study
+> **Evidence** · 31 claims (21 for, 10 mixed) · 25 studies (10 qualitative, 8 design, 4 associational, 3 theoretical), `q1`–`q3` · 1 of 25 report an effect size · 31 claims rest on one study
 
 ## Description and scope
 
@@ -98,6 +98,7 @@ This pattern is scoped to a whole course organized around one partner discipline
 5. **Assess in context** (assess): [Constructed-Response Assessment Items](../elements/constructed-response-assessment-items.md). Exams and assignments pose free-response problems set in partner-discipline situations rather than decontextualized exercises.
 
 ## Further evidence, not yet read against this model
+
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Students reported that interlinking physics, mathematics and computational content across modules helped them see connections and accelerated understanding of complex topics](../claims/cross-module-integration-accelerates-understanding.md) [+M]
 - [A biology major's relationship with physics shifted over a year-long interdisciplinary physics course, from hatred and avoidance toward identification, mixed affect, and more expert-like ways of knowing](../claims/violet-expanding-relationship-with-physics.md) [+M]
@@ -108,6 +109,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Despite curricular intentions for cross-curricular teaching in Greece, everyday school practice implements very little interdisciplinary connection between mathematics and other sciences](../claims/greek-school-interdisciplinarity-gap.md) [~W]
 - [Students show consistent sub-level MSS assignments across Physics and Chemistry disciplinary scenarios, supporting MSS as a discipline-independent construct](../claims/mss-consistent-across-disciplinary-contexts.md) [~M]
 - [The universality of a single computational thinking framework is problematic when applying it to a different context](../claims/ct-framework-universality-problematic-across-contexts.md) [~W]
+- [First-semester students were highly satisfied with the clinical impulses and most supported maintaining and extending the concept](../claims/high-student-support-clinical-impulses.md) [+W] — attached 2026-12-17 from Steiner Robert-Patrick et al. (2026), which proposed "Introduce vertical integration gradually by incorporating clinical elements such as early clinical exposure into the preclinical curriculum".
 
 ## Related Patterns
 - [Anchored Instruction](../patterns/anchored-instruction.md): builds instruction around a shared rich scenario; this pattern draws its scenarios from a partner discipline and extends the context to groups, labs and assessment.

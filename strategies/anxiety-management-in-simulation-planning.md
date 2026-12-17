@@ -53,6 +53,7 @@ The article recommends that anxiety in simulation contexts be treated as a desig
 - [Briefing practices facilitators use to establish a safe simulation learning environment](simulation-briefing-safety-practices.md)
 - [Use a pre-brief that explicitly establishes psychological safety and equal voice before interprofessional peer feedback](pre-brief-psychological-safety-equal-voice.md)
 - [Introduce video-based practices early, with supportive conditions, to overcome student distress about being recorded](early-video-practices-reduce-distress.md)
+- [Provide nonpunitive safety error analysis training and fault-tolerant simulation scenarios for novice nurses high in avoidance of failure](nonpunitive-error-analysis-fault-tolerant-simulation.md)
 
 ## Examples
 -

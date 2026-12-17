@@ -48,3 +48,5 @@ Program evaluation of the pandemic-adapted sonoBYstudents courses: 45 abdominal 
 - [The generic rating scale attributes significantly lower performance scores than the extended scale in abdominal ultrasound OSCEs](generic-scale-lower-scores-ultrasound-osce.md) — related
 - [The 8-station 96-minute 2021 OSCE achieved a total mean mark similar to the pre-pandemic 16-station 128-minute 2019 OSCE, with only Paediatrics lower](covid-2021-96-minute-osce-similar-to-2019.md) — related
 - [The authors report that PAL with online lectures increases student autonomy and empowerment, with student tutors highly motivated to continue teaching](pal-online-lectures-increase-student-autonomy.md) — related
+- [Basic abdominal and emergency/POCUS courses were near-universally taught and often curricular, while advanced formats were mostly extracurricular](course-formats-curricular-anchoring-pattern.md) — related
+- [Rigorous studies emerging after the review's search cutoff show hybrid OSCE reliability comparable to pre-pandemic OSCEs and beneficial digital-learning effects on assessment outcomes](covid19-emerging-rigorous-validation-studies.md) — related

@@ -56,6 +56,7 @@ The article recommends mental imagery as a simple, replicable complement to benc
 - [Two-minute guided mental imagery script with internal perspective and kinesthetic emphasis immediately before a procedural simulation](guided-internal-kinesthetic-imagery-script-strategy.md)
 - [Simulation Based Medical Training](simulation-based-medical-training.md)
 - [Use external observational training before mental practice of an unfamiliar procedure](external-observational-training-before-imagery.md)
+- [Scheduled simulation- or cadaver-based rehearsal at defined intervals plus brief preoperative warm-up before infrequently performed procedures](scheduled-rehearsal-preoperative-warm-up-strategy.md)
 
 ## Examples
 -

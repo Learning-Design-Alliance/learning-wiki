@@ -73,6 +73,7 @@ The article recommends adopting RCDP in nursing education because it provides im
 - [Incorporate automated skills testing as formative assessment in an adaptive learning cycle with repetitive testing](automated-testing-adaptive-learning-cycle.md)
 - [Half-day repetition training sessions with new scenarios and raised performance expectations](half-day-repetition-training-sessions-strategy.md)
 - [Provide three kinds of feedback during simulation-based skill acquisition: automatic simulator feedback, instructor feedback during training, and post-session debriefing](three-source-feedback-simulation-skill-acquisition.md)
+- [Use structured debriefing sessions that connect skill performance to Bjørk's model concepts](structured-debriefing-bjork-model-reflection.md)
 
 ## Examples
 -

@@ -77,3 +77,4 @@ The review attributes to Kumar et al.'s systematic review of 72 primary studies 
 - [Emerging technologies show a small-to-moderate positive overall effect on TEFL outcomes (g = 0.38, corrected to 0.28 for publication bias)](emerging-tech-tefl-pooled-effect-g038.md) — related
 - [Scaffolding-guided augmentation improves pedagogical effectiveness and robustness of the dialogue model](singakids-scaffolding-guided-augmentation.md) — related
 - [High prior knowledge learners show worse learning outcomes under high-assistance than low-assistance instruction (d = −0.428)](high-prior-knowledge-learners-benefit-from-low-assistance.md) — related
+- [AI-assisted training is associated with better clinical and operational skill assessment, with a large pooled effect that is stable under leave-one-out analysis and small-sample adjustment](ai-training-improves-clinical-skill-assessment.md) — related

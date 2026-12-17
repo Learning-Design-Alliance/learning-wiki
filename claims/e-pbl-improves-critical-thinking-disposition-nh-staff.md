@@ -54,3 +54,4 @@ Nonequivalent control group pretest–post-test quasi-experiment with 54 NH staf
 - [Participants rated satisfaction with the e-PBL program content 3.5 out of 5](e-pbl-satisfaction-3-5-of-5.md) — related
 - [PBL-CBL teaching was associated with higher critical thinking disposition scores than LBL across CCTDI-adapted questionnaire traits](pbl-cbl-higher-critical-thinking-dispositions.md) — related
 - [Team-based mixed reality CPR simulation increased critical thinking disposition in nurses compared with written CPR materials](mr-team-cpr-simulation-critical-thinking-increase.md) — related
+- [A 14-week community-pharmacy PBL intervention was associated with a significantly different pattern of change in critical thinking disposition than lecture-based instruction, with a large time-by-group interaction](pbl-critical-thinking-disposition-interaction-pharmacy.md) — a narrower finding that bears on this claim

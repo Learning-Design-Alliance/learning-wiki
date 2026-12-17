@@ -52,3 +52,4 @@ Satisfaction survey (8 statements, 3 domains, 5-point Likert scale) completed by
 - [Students in the experimental group reported high satisfaction with the BOPPPS-based “One Case to the End” reform](one-case-boppps-high-student-satisfaction.md) — related
 - [Team-based learning and simulation receive the highest mean preference ratings among preclinical instructional methods](tbl-simulation-highest-rated-preclinical-methods.md) — related
 - Nursing students express positive perception of preclinical maternity simulation sessions, with objectives and information rated highest and fidelity/realism rated lowest — related
+- [Healthcare students rate high-fidelity simulation highly for achieving learning objectives and instructional effectiveness](hfs-learner-satisfaction-ratings.md) — related

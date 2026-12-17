@@ -49,3 +49,4 @@ Enter and stepwise multiple linear regression (Table 5) on the 1977-nurse survey
 - [The courage dimension of caring ability correlates only with team communication competency, not with other NCCCS subdimensions](courage-dimension-only-team-communication-correlation.md) — related
 - [Nurses' clinic communication competency differs significantly by age, gender, nursing years, professional title, and department](ncccs-demographic-differences-tertiary-nurses.md) — related
 - [Nurses scored highest on team communication competency and lowest on communication competency in difficult clinical scenes](ncccs-dimension-profile-difficult-scenes-lowest.md) — related
+- [Transition shock is an independent negative influencing factor of clinical communication competence in multiple linear regression](transition-shock-independent-regression-factor.md) — related

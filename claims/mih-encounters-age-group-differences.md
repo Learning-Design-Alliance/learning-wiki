@@ -53,3 +53,4 @@ Non-parametric Kruskal-Wallis test on survey data (N = 517) of MIH-diagnosed pat
 - [Most German dentists want further MIH training, and familiarity with MIH treatment is associated with age and specialisation](mih-further-training-demand.md) — related
 - [Composite is the dominant restorative material for MIH, with material choice associated with diagnostic confidence and workplace](mih-restorative-material-choices.md) — related
 - [Treating MIH patients and diagnostic confidence are significantly associated with perceiving a rise in MIH prevalence](mih-prevalence-perception-associations.md) — related
+- [MIH knowledge scores differed by professional status, with specialist dentists or PhD holders scoring highest and general dentists lowest](mih-knowledge-differs-professional-status.md) — related
