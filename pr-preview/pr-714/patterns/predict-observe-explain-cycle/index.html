@@ -1,0 +1,1444 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Structure each task as a cycle in which learners first commit to a prediction, then observe the actual outcome, then explain the result and reconcile it with their prediction, repeating the cycle across tasks.">
+      
+      
+      
+        <link rel="canonical" href="https://wiki.learningdesignalliance.org/patterns/predict-observe-explain-cycle/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../branding/lda-monogram-dawn.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Predict–Observe–Explain (POE) Cycle - Learning Design Wiki</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../branding/lda-theme.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#predictobserveexplain-poe-cycle" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Learning Design Wiki" class="md-header__button md-logo" aria-label="Learning Design Wiki" data-md-component="logo">
+      
+  <img src="../../branding/lda-monogram-lapis.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Learning Design Wiki
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Predict–Observe–Explain (POE) Cycle
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+    
+      <form class="lt-header-search" action="../../search/" role="search"><input name="q" type="search" placeholder="Search" aria-label="Search the wiki" ></form><div class="md-header__source">
+        <a href="https://github.com/Learning-Design-Alliance/learning-wiki" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Learning-Design-Alliance/learning-wiki
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Learning Design Wiki" class="md-nav__button md-logo" aria-label="Learning Design Wiki" data-md-component="logo">
+      
+  <img src="../../branding/lda-monogram-lapis.svg" alt="logo">
+
+    </a>
+    Learning Design Wiki
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Learning-Design-Alliance/learning-wiki" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Learning-Design-Alliance/learning-wiki
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../situations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design for a Situation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Application
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Application
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../principles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Principles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Patterns
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../elements/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Elements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Strategies
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../designs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Designs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../products/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Products & Programmes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Research
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Research
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../claims/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Claims
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../theories/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Theories
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../learner-variables/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Learner Variables
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Methods
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Methods
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../processes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design Processes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../methods/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design Methods
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../research-methods/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Research Methods
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    About
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../evidence/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    State of the Evidence
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../checks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How Claims Are Checked
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../CLAUDE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schema & Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#description-and-scope" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Description and scope
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#inputs-establish-the-design-brief" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Inputs: establish the design brief
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sequence-and-conditional-policy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sequence and conditional policy
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#choosing-configurations-from-evidence" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Choosing configurations from evidence
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fitting-the-design-to-a-situation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fitting the design to a situation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#elements-and-limits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Elements and limits
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#phases-and-elements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Phases and elements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#further-evidence-not-yet-read-against-this-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Further evidence, not yet read against this model
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-patterns" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Patterns
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Examples
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-sources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Sources
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+              
+              <article class="md-content__inner md-typeset" data-pagefind-body data-pagefind-filter="kind:Pattern"><span data-pagefind-filter="tier:canonical"></span>
+                
+                  
+
+
+
+<h1 id="predictobserveexplain-poe-cycle">Predict–Observe–Explain (POE) Cycle<a class="headerlink" href="#predictobserveexplain-poe-cycle" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>Pattern</strong> · <a href="../">All patterns</a><br />
+<strong>Evidence</strong> · 22 claims (16 for, 5 mixed, 1 against) · 20 studies (11 causal, 4 design, 3 qualitative, 1 review, 1 theoretical), <code>q1</code>–<code>q3</code> · 6 of 20 report an effect size · 22 claims rest on one study</p>
+</blockquote>
+<h2 id="description-and-scope">Description and scope<a class="headerlink" href="#description-and-scope" title="Permanent link">&para;</a></h2>
+<p>A reusable lesson-level policy that structures a task as a cycle: <strong>learners commit to a prediction → observe the actual outcome → explain the result and reconcile it with the prediction</strong>. The cycle is repeated across tasks. It draws on the <a href="../../principles/prompted-self-explanation/">Prompted Self-Explanation</a> and <a href="../../principles/cognitive-activation/">Cognitive Activation</a> principles. The reveal is a demonstration, video, simulation or experiment, and the explanation is where a mismatch between expectation and outcome is turned into a revised idea. Wiki designs that use it include the modified predict-observe-explain cycle for scenario-based tutor lessons and the Interactive Simulations Instructional Approach (ISIA), a five-step inquiry sequence for conceptual change. Other designs add phases to it, such as a diagnostic phase or an extension phase.</p>
+<p><strong>No claim in this wiki tests the plain three-phase cycle, as a whole, against a lesson with the same content and no cycle.</strong> Nor does any claim test repeating the cycle across tasks or fading its support across sessions. The nearest evidence concerns parts (prediction, observation, explanation) and variants (a diagnostic phase added, a project-based version). The dose and fading policy below is an <strong>untested design proposal</strong>. Use it to gather better observations of what learners expected and how they revised it, not to certify understanding because the reveal was vivid.</p>
+<h2 id="inputs-establish-the-design-brief">Inputs: establish the design brief<a class="headerlink" href="#inputs-establish-the-design-brief" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Record or elicit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Learner and starting observation</td>
+<td>What learners predict before any reveal is the cheapest observation: a written prediction with a reason. Prior instruction on the topic, familiarity with the scenario or apparatus, and which misconceptions are already suspected. Preserve unknowns rather than labelling learners <code>novice</code> or <code>advanced</code>.</td>
+</tr>
+<tr>
+<td>Context and activities</td>
+<td>Setting (<code>classroom</code>, <code>online-instructor-led</code>, <code>online-self-paced</code>, <code>workplace</code>), the reveal mode (live demonstration, video, simulation, hands-on experiment), class size, how predictions are recorded, minutes per phase, and number of cycles in the lesson.</td>
+</tr>
+<tr>
+<td>Learner-valued goal</td>
+<td>Ask what learners want from the task and why: curiosity about the phenomenon, a grade, a skill for work. Record disagreement with the designer's objective.</td>
+</tr>
+<tr>
+<td>Designer objective</td>
+<td>A <code>concept</code> to be revised, a <code>skill</code> such as designing a test, a diagnostic of misconceptions, or attitudes and behaviour. These need different instruments.</td>
+</tr>
+<tr>
+<td>Outcome</td>
+<td>The observation that will show it: a new question answered alone, an explanation scored with a rubric, a delayed test, and the horizon (<code>immediate</code> or <code>delayed</code>).</td>
+</tr>
+</tbody>
+</table>
+<p>A request to "add a demonstration" or "make it inquiry-based" does not specify these inputs. Ask for them before prescribing the number of cycles. Check that the scenario has an outcome learners can plausibly disagree about, since a prediction no one could get wrong gives the explain phase nothing to reconcile.</p>
+<h2 id="sequence-and-conditional-policy">Sequence and conditional policy<a class="headerlink" href="#sequence-and-conditional-policy" title="Permanent link">&para;</a></h2>
+<ol>
+<li><strong>Predict.</strong> Each learner commits to a <a href="../../elements/prediction/">prediction</a> in writing, with a reason, before the outcome is shown. Say what is being predicted (a value, a direction, a trajectory) and give individual time first. Record what was asked. Have each learner generate their own prediction rather than receive one to evaluate.</li>
+<li><strong>Observe.</strong> Show or run the outcome through a <a href="../../elements/demonstration/">demonstration</a>, video, simulation or <a href="../../elements/experimentation/">experiment</a>, so all learners can see it. Ask learners to write what happened, separately from why, before explaining. Make the feature that distinguishes the competing predictions the visible one.</li>
+<li><strong>Explain.</strong> Learners write a <a href="../../elements/self-explanation/">self-explanation</a> of the observed result and contrast it with their prediction: what they expected, what happened, and what in their reasoning must change. Do this whether or not the prediction was right. Then follow with <a href="../../elements/model-revision/">model revision</a>, instructor explanation where needed, and a new prediction or question answered alone.</li>
+</ol>
+<p><strong>Dose and fading (untested proposal).</strong> In a lesson of about an hour, plan one to three cycles, with the explain phase getting at least as much time as the reveal. In early cycles, supply a prediction form with a reasons box and a contrast frame ("I predicted… I saw… so my idea needs to change in…"), and choose scenarios where the outcome is clearly visible. In later cycles, let learners choose what to vary and what to predict, and cut the frame to an open "what changes in your reasoning?". Where a prediction was confirmed, still ask for the explanation.</p>
+<table>
+<thead>
+<tr>
+<th>Observation</th>
+<th>Discriminating probe</th>
+<th>Proposed action, with its uncertainty</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Predictions are blank, one word, or copied from a neighbour</td>
+<td>Ask a few learners privately what they took the question to ask and why they chose their answer</td>
+<td>Reword the scenario and require a reason; if the needed concept is missing, give a short example first. Whether more prediction time helps is an untested proposal.</td>
+</tr>
+<tr>
+<td>Predictions are mostly confirmed and explanations are thin</td>
+<td>Ask for the reasoning behind the prediction, or pose a new variant answered alone</td>
+<td>Add a variant likely to break the prediction. One claim attributes to prior literature that written predictions reduce <a href="../../claims/prediction-before-observation-improves-engagement/">uncritical acceptance of confirming outcomes</a> [+W]; the source reports no new measurement of this.</td>
+</tr>
+<tr>
+<td>Learners report the outcome differently from what was shown</td>
+<td>Compare their written observation with the recording or data</td>
+<td>Have learners write the observation before they explain. A review of predict-observe-explain demonstrations reports that <a href="../../claims/poe-prediction-associated-better-reporting-retention/">students who predicted reported outcomes more accurately</a> [+M], but causality was not isolated.</td>
+</tr>
+<tr>
+<td>The outcome is seen but the misconception persists</td>
+<td>Ask a new question that turns on the neglected factor</td>
+<td>In one chemistry lesson with active experimentation, <a href="../../claims/active-engagement-insufficient-cycle1-volume-item/">a counter-intuitive aspect was not learned</a> [-M], and the authors attribute this to the pattern of variation enacted. Adding a run that varies the neglected factor is an untested proposal.</td>
+</tr>
+<tr>
+<td>Learners cannot propose a cause for a discrepancy</td>
+<td>Ask what they would measure next</td>
+<td>Allow another run or measurement before you supply the cause. Some students in one think-aloud study <a href="../../claims/iterative-measure-revise-post-hoc-cause-pathway/">reached a cause post hoc by iterating measurements and revisions</a> [~M]; the students were ten upper-division students troubleshooting a circuit, not learners in a short cycle.</td>
+</tr>
+<tr>
+<td>Written explanations are fluent but later performance does not move</td>
+<td>Compare explanation scores with performance on a new item answered alone</td>
+<td>Treat explanation quality as an observation, not a guarantee. In one study, <a href="../../claims/self-explanations-no-predictive-effect-pvcm/">self-explanation scores did not predict change in professional vision</a> [~M], with two isolated exceptions; the task there was faded double-content video examples for student teachers.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="choosing-configurations-from-evidence">Choosing configurations from evidence<a class="headerlink" href="#choosing-configurations-from-evidence" title="Permanent link">&para;</a></h2>
+<ul>
+<li>For the cycle as a design family, <a href="../../claims/learning-concepts-cluster-prediction-observation/">the Learning Concepts cluster</a> [+M] records, in a k-means analysis of activity features, a cluster characterised by prediction and observation, including all six analyzed activities from the RTP, WP, TTU and UI sources. Designers describe a prediction-observation-comparison cycle. This is descriptive of designs, not an outcome measure.</li>
+<li>For prediction before the reveal, <a href="../../claims/prediction-activities-largest-learning-gains-genetics/">prediction activities in a genetics course</a> [+M] showed pretest-to-posttest gains of 24.5% for prediction-aligned questions, against 21.5% for tell-then-practice and 18.3% for worked examples (444 students, with a small interaction, partial η² = 0.017). It is one course, and the gain is on course test items.</li>
+<li>For the prediction being the learner's own, <a href="../../claims/diy-prediction-better-conceptual-learning-than-yoked-observation/">children who generated predictions</a> [+M] did better than children who observed a matched peer's predictions in a preregistered experiment on water displacement (N = 95, ages 5–7; d = 0.45 on the posttest and d = 0.36 on transfer). The sample was ages 5–7; the claim does not carry to other ages.</li>
+<li>For observation without prediction, <a href="../../claims/passive-observation-demonstrations-no-learning-gain/">passive observation of demonstrations</a> [+M] is reported second-hand: students passively observing a demonstration learned no more than those who had not seen it. No effect size is printed and the original design is not described in the source.</li>
+<li>For why to record predictions, <a href="../../claims/prediction-before-observation-engagement/">two articles attribute to prior literature</a> [+W] that recording predictions before observation improves conceptual engagement and reduces uncritical acceptance of confirming outcomes; <a href="../../claims/prediction-before-observation-improves-engagement/">the second statement</a> [+W] makes the same attribution. Neither reports new data.</li>
+<li>For prediction and later recall, <a href="../../claims/poe-prediction-associated-better-reporting-retention/">the review of 22 demonstrations</a> [+M] covers mechanics and electricity-and-magnetism demonstrations at two universities, with reports one day later and at semester end. Prediction was associated with more accurate reporting whether or not the prediction was correct. Causality was not isolated.</li>
+<li>For observation and explanation in a video-based cycle, <a href="../../claims/distractor-analysis-hidden-conceptual-learning/">a distractor analysis of 21 students</a> [+M] reports error reductions from Predict to Observe (d = 0.64) and from Observe to Explain (d = 1.18) after instruction with a textbook introduction, two augmented photographs and six videos. After instruction, 62% reported the trajectories correctly. The topic was rotating frames of reference.</li>
+<li>For explaining both right and wrong answers, <a href="../../claims/learning-phase-accuracy-gains/">learning-phase accuracy</a> [+M] rose from 48% to 73% when children explained both correct and incorrect answers. It rose from 44% to 66% when they explained only correct answers, and from 44% to 48% with feedback only. This is a water-displacement experiment with children, and accuracy was measured during learning.</li>
+<li>For an added diagnostic phase, <a href="../../claims/poed-vr-better-chemistry-achievement-than-poee/">the POED-based VR approach</a> [+M] outperformed the POEE-based VR approach for 55 eighth graders learning chemical reaction rate (F = 7.19, η² = 0.12). The log analysis found that <a href="../../claims/poed-diagnostic-feedback-drives-supplementary-material-use/">after incorrect answers, POED students read supplementary materials and then answered correctly</a> [+M], while POEE students repeated errors.</li>
+<li>For simulation-based inquiry sequences, <a href="../../claims/isia-greater-inquiry-process-skills/">ISIA students</a> [+M] scored higher than conventional-instruction peers on a 13-item inquiry process skills survey (η² = 0.38) in a quasi-experimental trial. The claim concerns inquiry process skills as measured by that survey.</li>
+<li>For a longer project-based variant, <a href="../../claims/poespbee-large-effect-environmental-behavior/">POESPBEE produced higher environmental behaviours</a> [+M] and <a href="../../claims/poespbee-large-effect-environmental-attitudes/">higher environmental attitudes</a> [+M] than teacher-centred environmental education, with large effects at post-test and follow-up (n = 34 and n = 28, ten weeks). The comparison is to a different teaching style, so it does not isolate the cycle.</li>
+<li>For response format, in six advocacy lessons for tutors, <a href="../../claims/no-condition-main-effect-mcq-vs-open-response-posttest/">the learning-by-doing condition</a> [~M] (multiple choice only, open response only, or both) showed no significant main effect on posttest (F(2, 717) = 0.27, p = .765). Whether this transfers to prediction format is an untested proposal.</li>
+<li>For informal practice reports, <a href="../../claims/video-modeling-suits-active-deep-learning/">the video-modeling report</a> [+W] records the authors' initial impression, with no systematic data, that video modeling with Tracker suits active, deep learning through predicting, observing and explaining.</li>
+</ul>
+<p>Do not turn a d or an η² from different studies into a ranking of configurations, and do not predict delayed retention from in-class gains.</p>
+<h2 id="fitting-the-design-to-a-situation">Fitting the design to a situation<a class="headerlink" href="#fitting-the-design-to-a-situation" title="Permanent link">&para;</a></h2>
+<p>Ask for three facts when the brief omits them: <strong>what the scenario's outcome is and whether learners could plausibly disagree about it</strong>, <strong>what the cycle is for</strong> (revising a concept, diagnosing misconceptions, practising test design), and <strong>how predictions and explanations will be collected and read in a group of this size</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>If the brief says…</th>
+<th>Then change…</th>
+<th>Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The goal is a <code>concept</code> with a known misconception and a clear outcome to show</td>
+<td>Use the full cycle with written predictions and a reasoned contrast in the explanation</td>
+<td><a href="../../claims/prediction-activities-largest-learning-gains-genetics/">Prediction activities showed the largest gains in a genetics course</a> [+M]</td>
+</tr>
+<tr>
+<td>Learners are <code>novice</code> and have no prior idea about the scenario</td>
+<td>Give a short example or familiar case before the first prediction so there is something to reason from</td>
+<td>untested proposal</td>
+</tr>
+<tr>
+<td>Learners are young children</td>
+<td>Keep the scenario to one visible variable and have each child make their own prediction rather than watch another's</td>
+<td><a href="../../claims/diy-prediction-better-conceptual-learning-than-yoked-observation/">Generated predictions beat yoked observation in ages 5–7</a> [+M]</td>
+</tr>
+<tr>
+<td>A <code>classroom</code> teacher plans to run a demonstration</td>
+<td>Ask for written predictions before it starts; do not rely on watching alone</td>
+<td><a href="../../claims/passive-observation-demonstrations-no-learning-gain/">Passive observation of demonstrations went with no gain over not seeing them</a> [+M]</td>
+</tr>
+<tr>
+<td>The class is <code>online-self-paced</code> and the reveal is a video or simulation</td>
+<td>Put the prediction entry before the play control, make the written observation a required step, and open the explanation only after both</td>
+<td><a href="../../claims/distractor-analysis-hidden-conceptual-learning/">Video-based predict-observe-explain with error reductions</a> [+M]; for simulations, untested proposal</td>
+</tr>
+<tr>
+<td>Learners are <code>advanced</code> and the aim is a <code>skill</code> such as designing a test</td>
+<td>Have them predict what data a proposed experiment would produce, then interpret the data against the question</td>
+<td><a href="../../claims/experimental-design-goal-alignment-test-question/">One instructor aimed for students to predict data and interpret it</a> [+M]</td>
+</tr>
+<tr>
+<td>The brief wants to diagnose which misconceptions remain, in a digital environment</td>
+<td>Add a diagnostic phase after the explanation, with feedback that sends learners to supplementary material</td>
+<td><a href="../../claims/poed-vr-better-chemistry-achievement-than-poee/">POED outperformed POEE in VR chemistry</a> [+M]</td>
+</tr>
+<tr>
+<td>The aim is attitudes or behaviour over several weeks</td>
+<td>Embed the cycle in a project; do not expect a single-lesson cycle to carry this</td>
+<td><a href="../../claims/poespbee-large-effect-environmental-attitudes/">POESPBEE showed large effects over ten weeks</a> [+M]</td>
+</tr>
+<tr>
+<td>Only one short lesson is available (<code>classroom</code> or <code>online-instructor-led</code>)</td>
+<td>Run one cycle on the most diagnostic prediction and leave time for the individual follow-up question</td>
+<td>untested proposal</td>
+</tr>
+<tr>
+<td>The class is large, or predictions will be graded (stakes)</td>
+<td>Collect predictions by poll or slip, grade completion and reasoning rather than correctness, and discuss in pairs only after individual commitment</td>
+<td>untested proposal</td>
+</tr>
+</tbody>
+</table>
+<h2 id="elements-and-limits">Elements and limits<a class="headerlink" href="#elements-and-limits" title="Permanent link">&para;</a></h2>
+<p><a href="../../elements/prediction/">Prediction</a>, <a href="../../elements/observation/">observation</a>, <a href="../../elements/self-explanation/">self-explanation</a>, <a href="../../elements/demonstration/">demonstration</a>, <a href="../../elements/experimentation/">experimentation</a>, <a href="../../elements/hypothesis-testing/">hypothesis testing</a>, <a href="../../elements/model-revision/">model revision</a>, <a href="../../elements/misconception-probes/">misconception probes</a> and <a href="../../elements/structured-questioning/">structured questioning</a>. Principles the cycle draws on: <a href="../../principles/prompted-self-explanation/">Prompted Self-Explanation</a>, <a href="../../principles/cognitive-activation/">Cognitive Activation</a>, <a href="../../principles/formative-assessment/">Formative Assessment</a> and, where a simulation is the reveal, <a href="../../principles/exploration-tools-fast-hypothesis-testing/">Use computer tools that let students explore hypotheses and solutions faster</a>.</p>
+<p>This pattern is scoped to a lesson built around observable outcomes that can be predicted. It does not fit content with no observable outcome to reveal, or procedural fluency and recall that need other configurations. The policy supports observation and design reasoning. No claim in this wiki tests the plain cycle as a whole, repeating it across tasks, the proposed dose or the fading schedule, and each needs testing with learners.</p>
+<h2 id="phases-and-elements">Phases and elements<a class="headerlink" href="#phases-and-elements" title="Permanent link">&para;</a></h2>
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
+<ol>
+<li><strong>Predict</strong> (elicit): <a href="../../elements/prediction/">Prediction</a>. Learners commit to an explicit prediction about the outcome of a scenario, demonstration or measurement before seeing it.</li>
+<li><strong>Observe</strong> (reveal): <a href="../../elements/observation/">Observation</a>. Learners watch, run or measure the actual outcome via demonstration, video, simulation or experiment.</li>
+<li><strong>Explain</strong> (reconcile): <a href="../../elements/self-explanation/">Self-Explanation</a>. Learners explain the observed result and contrast it with their prediction to surface and revise their reasoning.</li>
+</ol>
+<h2 id="further-evidence-not-yet-read-against-this-model">Further evidence, not yet read against this model<a class="headerlink" href="#further-evidence-not-yet-read-against-this-model" title="Permanent link">&para;</a></h2>
+<p>Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
+- <a href="../../claims/pre-inquiry-subskill-gains-measuring-inferencing/">The pre-inquiry class improved specific science process subskills — measuring, inferencing, controlling variables and generalization — but not observing, classifying or predicting</a> [~M]
+- <a href="../../claims/contrasting-cases-before-lecture-crossover-predictions/">Analyzing contrasting cases before a lecture leads students to predict outcomes using the concepts exemplified in the cases they analyzed, in a crossover interaction</a> [~M]</p>
+<h2 id="related-patterns">Related Patterns<a class="headerlink" href="#related-patterns" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../peer-instruction/">Peer Instruction</a>: the commitment is an individual vote on a conceptual question, followed by peer discussion and a revote. The predict-observe-explain cycle instead reveals an observed outcome and asks learners to reconcile it with what they predicted.</li>
+<li><a href="../experiential-learning-cycle/">Experiential Learning Cycle</a>: a general cycle through experience and reflection. This pattern fixes the order as commit, reveal, reconcile, and requires a prediction before the experience.</li>
+<li><a href="../direct-instruction/">Direct Instruction</a>: the content is explained first and then practised. Here learners commit to a prediction first, and explanation follows the reveal.</li>
+</ul>
+<h2 id="examples">Examples<a class="headerlink" href="#examples" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../../designs/classroom-footprinting-activity-sequence/">Classroom footprinting activity sequence: guided discussion, preliminary thermodynamic calculation, hands-on boiling measurement, and scope reflection</a></li>
+<li><a href="../../designs/dyad-pairing-maximize-peer-conflicts-poe/">Dyad composition pairing low-scoring with higher-scoring students to maximize peer conflicts, combined with POE simulation tasks</a></li>
+<li><a href="../../designs/ed-learning-package/">Experimenting and Discussion (ED) learning package</a></li>
+<li><a href="../../designs/five-step-simulation-learning-model-probability/">Five-step simulation-based learning model for teaching probability (problem, prediction, model, test, evaluation)</a></li>
+<li><a href="../../designs/hamiltonian-to-sampling-activity-sequence/">Five-activity predict-observe-explain sequence from Hamiltonian structure to finite measurement statistics</a></li>
+<li><a href="../../designs/isia-five-step-instructional-sequence/">Interactive Simulations Instructional Approach (ISIA): a five-step inquiry sequence for conceptual change</a></li>
+<li><a href="../../designs/modified-poe-scenario-tutor-lesson/">Modified predict-observe-explain cycle for scenario-based tutor lessons with pretest/posttest transfer scenarios</a></li>
+<li><a href="../../designs/modified-poe-scenario-tutor-lessons/">Modified predict-observe-explain (POE) instructional design for scenario-based tutor lessons</a></li>
+<li><a href="../../designs/poe-video-analysis-lab-lesson-pattern/">Predict-observe-explain worksheet-guided video analysis lesson</a></li>
+<li><a href="../../designs/poed-based-vr-learning-system/">POED-based VR learning system built on UPTALENT SVVR with two-tier diagnostic testing</a></li>
+<li><a href="../../designs/poed-strategy-framework/">POED strategy: extending POEE with a two-tier diagnostic test phase that diagnoses misconceptions and guides knowledge reconstruction</a></li>
+<li><a href="../../designs/poeed-ssi-inquiry-strategy/">POEEd (Predict-Observe-Explain-Extend) strategy embedding socio-scientific issues in inquiry learning</a></li>
+<li><a href="../../designs/poespbee-approach-model/">POESPBEE: POE technique integrated with project-based learning at the beginning, during and after the PBL process</a></li>
+<li><a href="../../designs/poespbee-ten-week-lesson-structure/">Ten-week POESPBEE lesson structure: two-part lessons with POE and project stages in weeks 1-5, then one-part project sharing and discussion in weeks 6-10</a></li>
+<li><a href="../../designs/predict-observe-explain-quantum-superposition-sequence/">Five-activity predict–observe–explain sequence moving from aligned-basis measurement to finite-sample statistics</a></li>
+<li><a href="../../designs/predict-test-measure-revise-explain-cycle/">Predict–test–measure–revise–explain learning cycle for simulation-based investigation</a></li>
+<li><a href="../../designs/prediction-reconciliation-cycle-quilt-design/">Prediction–scaffolding/observation–reconciliation cycles with reflection prompts and self-monitoring checkpoints in tutorial design</a></li>
+<li><a href="../../designs/qualitative-then-quantitative-friction-inquiry-path/">Inquiry-based friction learning path: qualitative exploration with prediction-test cycles followed by quantitative verification experiments</a></li>
+<li><a href="../../designs/quizziz-intro-game-lab-structure/">Laboratory session structure: introductory expectation-probing game, experiments, closing recap</a></li>
+<li><a href="../../designs/tufts-minimal-instruction-pendulum-lab/">Tufts minimal-instruction pendulum lab (Galileo challenge and meaning-making session)</a></li>
+<li><a href="../../designs/detective-scaffolding-three-phase-framework/">Detective scaffolding framework: a three-phase instructional sequence grounded in ICAP, productive failure, anchored instruction, and Evidence-Centred Design</a></li>
+<li><a href="../../designs/jerry-can-emptying-atypical-experiment/">Student-designed jerry-can emptying experiments as atypical experiments verifying theoretical emptying-time results</a></li>
+<li><a href="../../designs/peoe-scaffolded-spectrometry-demonstration-series/">PEOE-scaffolded spectrometry demonstration series with pre-demo, demonstration, and post-demo questionnaires</a></li>
+<li><a href="../../designs/vcl-student-centered-process-evaluation-pattern/">VCL lesson pattern pairing student-centered experiment design with process evaluation</a></li>
+<li><a href="../../designs/wigner-inequality-theory-experiment-data-framework/">Connect theoretical derivation, hands-on experiment, and open data analysis to teach quantum correlations through authentic scientific practice</a></li>
+</ul>
+<h2 id="key-sources">Key Sources<a class="headerlink" href="#key-sources" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Brod, G., Holstein, E., Weindorf, L., Colantonio, J., Bonawitz, E. &amp; Theobald, M. (2025). Do it yourself: discerning the effects of self-directed activity on conceptual learning. npj Science of Learning. https://doi.org/10.1038/s41539-025-00364-9</li>
+<li>Calis, D. &amp; Yildirim, H.I. (2020). The Effect of Prediction, Observation, Explanation Supported Project-Based Environmental Education on the Levels of Attitude and Behavior Toward the Environment. Educational Policy Analysis and Strategic Research, 15(1), 22-43. https://doi.org/10.29329/epasr.2020.236.2</li>
+<li>Danielle R. Thomas 2025</li>
+<li>Jasmin Lilian Bauersfeld, Bernadette Gold. (2025). Complete or faded double-content examples of video-based analyses: How do they impact student teachers' professional vision of classroom management? Instructional Science. https://doi.org/10.1007/s11251-025-09738-3</li>
+<li>Robert S. Siegler and Zhe Chen. (2008). Differentiation and integration: guiding principles for analyzing cognitive change. Developmental Science 11:4, pp 433–453. https://doi.org/10.1111/j.1467-7687.2008.00689.x</li>
+<li>Walck-Shannon, E. M., Barton, H. D., Rowell, S. F., Chalker, D. L., &amp; Fink, A. (2025). Students Don't Learn the Way They Think They Do in a Large, Active-Learning Genetics Course. CBE—Life Sciences Education. https://doi.org/10.1187/cbe.24-10-0251</li>
+<li>Xinxin Fan, David Geelan and Robyn Gillies. (2018). Evaluating a Novel Instructional Sequence for Conceptual Change in Physics Using Interactive Simulations. Education Sciences. https://doi.org/10.3390/educsci8010029</li>
+<li>Amin Bayat Barooni, Joshua Von Korff, Brian D. Thoms, Zeynep Topdemir, Jacquelyn J. Chini. (2018). Three research-based approaches to the design of physics activities. <a href="https://doi.org/10.1119/perc.2017.pr.098">doi:10.1119/perc.2017.pr.098</a></li>
+<li>Cooper A. C., Southard K. M., Osness J. B., Bolger M. S. (2022). The Instructor's Role in a Model-Based Inquiry Laboratory: Characterizing Instructor Supports and Intentions in Teaching Authentic Scientific Practices. CBE—Life Sciences Education. https://doi.org/10.1187/cbe.21-07-0177</li>
+<li>Kuan‑Fu Chen, Gwo‑Jen Hwang, Mei‑Rong Alice Chen. (2025). Precision diagnosis in virtual learning contexts: a predict‑observe‑explain‑diagnose‑based approach to scientific inquiry. Education Tech Research Dev. https://doi.org/10.1007/s11423-025-10527-5</li>
+<li>Laura Ríos, Benjamin Pollard, Dimitri R. Dounas-Frazer, and H. J. Lewandowski. (2019). Pathways to proposing causes for unexpected experimental results. Originally published 2018. <a href="https://doi.org/10.1119/perc.2018.pr.rios">doi:10.1119/perc.2018.pr.rios</a></li>
+<li>Ming Fai Pang, Lo Mun Ling. (2011). Learning study: helping teachers to use theory, develop professionally, and produce new knowledge to be shared. Instructional Science. https://doi.org/10.1007/s11251-011-9191-4</li>
+<li>Nathaniel Lasry and Pierre-Osias Christin. (2006). Physics Magic. <a href="https://doi.org/10.48550/arXiv.physics/0606151">doi:10.48550/arXiv.physics/0606151</a></li>
+<li>S. Küchemann, P. Klein, H. Fouckhardt, S. Gröber, and J. Kuhn. (2020). Improving students' understanding of rotating frames of reference using videos from different perspectives. arXiv preprint. Originally published 2019. <a href="https://doi.org/10.1103/physrevphyseducres.16.010112">doi:10.1103/physrevphyseducres.16.010112</a></li>
+<li>Shayan Majidy. (2024). Addressing misconceptions in university physics: A review and experiences from quantum physics educators. arXiv. <a href="https://doi.org/10.48550/arXiv.2405.20923">doi:10.48550/arXiv.2405.20923</a></li>
+</ul>
+<details class="info">
+<summary>Page metadata</summary>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>type</code></td>
+<td><code>pattern</code></td>
+</tr>
+<tr>
+<td><code>id</code></td>
+<td><code>predict-observe-explain-cycle</code></td>
+</tr>
+<tr>
+<td><code>title</code></td>
+<td><code>Predict–Observe–Explain (POE) Cycle</code></td>
+</tr>
+<tr>
+<td><code>description</code></td>
+<td><code>Structure each task as a cycle in which learners first commit to a prediction, then observe the actual outcome, then explain the result and reconcile it with their prediction, repeating the cycle across tasks.</code></td>
+</tr>
+<tr>
+<td><code>status</code></td>
+<td><code>review</code></td>
+</tr>
+<tr>
+<td><code>grain_size</code></td>
+<td><code>lesson</code></td>
+</tr>
+<tr>
+<td><code>canonical</code></td>
+<td><code>True</code></td>
+</tr>
+<tr>
+<td><code>generated</code></td>
+<td>by <code>claude/unspecified</code> on <code>2026-12-15</code></td>
+</tr>
+<tr>
+<td><code>trust</code></td>
+<td>unverified — no one has confirmed this page's content</td>
+</tr>
+</tbody>
+</table>
+<p>Frontmatter is the page's machine-readable record — see the <a href="../../CLAUDE/">Schema &amp; Guide</a>.</p>
+</details>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      <span class="lda-footer-links"><a href="https://www.learningdesignalliance.org">Learning Design Alliance</a> · <a href="https://reports.learningdesignalliance.org">Research reports</a> · <a href="https://wiki.learningdesignalliance.org">Wiki</a> · <a href="https://lazuli.design">Lazuli</a></span> &copy; Learning Design Alliance — content licensed CC BY-SA 4.0 where copyright applies; pages are written largely by AI (<a href="https://wiki.learningdesignalliance.org/checks/#who-wrote-this-and-the-license">who wrote this, and the license</a>)
+    </div>
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.top", "navigation.tracking", "navigation.path", "navigation.prune", "toc.follow", "content.code.copy", "content.tooltips"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
