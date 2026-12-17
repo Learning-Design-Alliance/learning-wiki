@@ -58,6 +58,9 @@ Belonging is a measurable lever on achievement: brief interventions that normali
 5. Structure interaction with [Peer Discussion](../elements/class-discussion.md) protocols and [Collaborative Learning](../elements/collaborative-learning.md) structures such as jigsaw or think-pair-share
 6. Debrief both the product and the process: what common ground helped, what conflicts arose, how the group resolved them
 
+## Related Patterns
+- [Cooperative Learning](../patterns/cooperative-learning.md): carries out Set interdependence and accountability
+
 ## Related Strategies
 
 - **Jigsaw Method** — common ground emerges from structural interdependence rather than pre-existing similarity

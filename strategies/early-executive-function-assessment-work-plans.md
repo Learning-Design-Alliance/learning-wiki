@@ -47,6 +47,9 @@ The authors recommend evaluating children's executive function levels early in s
 - [Task monitoring correlates most strongly with general achievement (r = −0.531) while working memory correlates most strongly with specific achievement in Mathematics (r = −0.505) and Language Arts (r = −0.475)](../claims/task-monitoring-vs-working-memory-correlation-pattern.md) [+W]
 - [Behavioral regulation (inhibition, self-monitoring) and emotional regulation (flexibility, emotional control) scales were not significant predictors of academic achievement at ages 6–9](../claims/behavioral-emotional-ef-scales-not-significant-6-9.md) [-W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Target executive function skills through early intervention at school transition to support academic and social development in autistic kindergartners](targeted-ef-intervention-school-transition-autistic.md)

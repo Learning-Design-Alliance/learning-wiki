@@ -47,6 +47,9 @@ The authors recommend embedding the MHFA course within medical students' timetab
 - [Confidence to help a friend improved in completers but the ITT group x time interaction was non-significant (mixed)](../claims/mhfa-elearning-confidence-to-help-mixed.md) [~W]
 - [The MHFA eLearning course did not improve recognition of a mental health problem, possibly due to a ceiling effect](../claims/mhfa-elearning-no-recognition-improvement-ceiling.md) [-W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

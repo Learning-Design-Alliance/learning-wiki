@@ -36,6 +36,9 @@ The brief defines peer feedback as "the practice of students analyzing evidence 
 ### Target Learning Goals
 - Improving work (e.g., reading fluency) against learning goals and success criteria
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out Review peers' drafts
+
 ## Related Strategies
 
 - [Peer Feedback](peer_feedback.md)

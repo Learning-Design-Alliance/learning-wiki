@@ -41,6 +41,9 @@ The article recommends a three-part assessment strategy for the lesson-summary s
 
 - [Using CMODS is argued to shift teaching from passive to active methods and activate students' learning activity](../claims/cmods-passive-to-active-shift.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Post-assessment
+
 ## Related Strategies
 
 - [Use a three-part process-understanding-product rubric for formative and summative maker assessment](three-part-rubric-maker-assessment.md)

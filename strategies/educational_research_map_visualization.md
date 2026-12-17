@@ -76,6 +76,9 @@ Bibliometric maps reduce the search cost of navigating a large, unfamiliar liter
 5. Save and curate articles of interest, then convert them into a reading plan ([Assigned Readings](../elements/assigned-readings.md)).
 6. Where possible, discuss findings with peers to interpret applicability ([Collaborative Learning](../elements/collaborative-learning.md)).
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Guided search
+
 ## Related Strategies
 
 - Literature mapping and systematic review — the map is a discovery front-end; systematic review adds quality appraisal and synthesis the map lacks

@@ -43,6 +43,9 @@ To guarantee a positive learning situation around manikin death, the article des
 - [Exposing undergraduate medical students to the unexpected death of a simulation manikin does not negatively affect their perceived self-efficacy for managing sudden-death situations](../claims/simulated-mankin-death-no-pse-harm.md) [+W]
 - [A specific prebriefing warning of possible manikin death makes no significant difference to students' perceived self-efficacy compared with a conventional prebriefing](../claims/death-prebriefing-no-pse-difference.md) [~W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Offer unexpected death simulation training as a regular part of health professional curricula](unexpected-death-simulation-regular-curriculum-strategy.md)

@@ -57,6 +57,9 @@ Explicitly naming and contrasting the dimensions prevents the common failure mod
 5. **Apply to authentic tasks** — learners evaluate and select sources for an actual research or writing assignment, then justify their selections using the framework.
 6. **Revisit and fade support** across subsequent assignments, shifting from guided analysis to independent evaluation.
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 
 - [Lateral Reading](lateral-reading.md) — the professional fact-checker technique that operationalizes the reliability dimension by checking external sources

@@ -129,9 +129,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Interactive pressure-injury E-book app training program](../designs/pi-ebook-app-training-program.md)
 - [BBCALL consolidated with the Flipped Model in LMS-based General English courses](../designs/th-bbcall-flipped-lms-course-design.md)
 - [Use interactive video cases rather than text-based material to prepare students for patient-centred clinical encounters](../designs/video-cases-over-text-for-preclinical-preparation.md)
-- [Cross-device learning platform with Course, Gallery, and GenAI modules for flipped studio preparation](../designs/cross-device-flipped-genai-design-platform.md)
-- [Flipped nutrition didactic unit with EdPuzzle videos and Moodle digital badges](../designs/edpuzzle-moodle-badges-nutrition-unit.md)
-- [Interactive OHNS e-learning video resources with layered information, interactive questions and end-of-video quizzes](../designs/ohns-interactive-e-learning-video-resources.md)
 - [Interactive 1-hour perioperative medicine e-learning module built on Articulate Storyline 360](../designs/perioperative-medicine-articulate-e-module.md)
 
 ## Key Sources

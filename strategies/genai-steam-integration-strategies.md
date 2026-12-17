@@ -45,6 +45,9 @@ The review recommends a set of classroom strategies: AI-assisted lesson planning
 
 - [Expert EAP reviewers rated GenAI-generated differentiated materials favorably for academic fidelity, proficiency appropriateness, and teachability](../claims/genai-eap-materials-favorable-expert-ratings.md) [+W]
 
+## Related Patterns
+- [Declared-Use Process Assessment](../patterns/declared-use-process-assessment.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Fund AI literacy initiatives integrating AI ethics into curricula and adapting assessments](ai-literacy-ethics-curricula-assessment-strategy.md)

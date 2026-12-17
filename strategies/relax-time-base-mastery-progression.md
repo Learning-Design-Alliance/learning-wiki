@@ -42,6 +42,9 @@ The brief proposes letting students progress at their own pace toward establishe
 ### Affordances
 - [Pace Of Learning Pol Construct](../theories/pace-of-learning-pol-construct.md)
 
+## Related Patterns
+- [Competency-Based Learning](../patterns/competency-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

@@ -40,9 +40,6 @@ The study's framework combines Carroll's minimal theory (1995) for the mobile we
 - [Mobile Cad Integration Higher Creative Final Product](../claims/mobile-cad-integration-higher-creative-final-product.md) [+M]
 - [Cpam Aspects All Favour Mobile Cad Integration](../claims/cpam-aspects-all-favour-mobile-cad-integration.md) [+M]
 
-## Patterns Used
-- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): running the architecture students' creative design project as an iterative design cycle — investigating design information via mobile web, ideating and building with CAD at the synthesis and simulation stages, and comparing stage products across the process to refine toward the final creative product
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Mobile information access** (Inform): no wiki element named. Learners use the mobile web to obtain design information for their architectural design work.

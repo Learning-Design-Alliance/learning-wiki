@@ -40,6 +40,9 @@ The article recommends that educational research move beyond collecting personal
 
 - [Storying is socially and politically non-neutral: it privileges some storylines and silences others](../claims/storying-privileges-some-storylines-silences-others.md) [+W]
 
+## Related Patterns
+- [Participatory Action Research](../patterns/participatory-action-research.md): carries out Collect data
+
 ## Related Strategies
 
 - [Use myriad field texts and the analytical tools of broadening, burrowing, and storying and restorying to move from field texts to research texts](broadening-burrowing-storying-restorying-tools.md)

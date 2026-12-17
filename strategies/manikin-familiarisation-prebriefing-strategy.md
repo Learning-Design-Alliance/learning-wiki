@@ -42,6 +42,9 @@ Before the simulation scenarios began, the researchers ran a prebriefing in whic
 - [Participants perceive manikin death as reflecting inadequate resuscitation, but facilitator reassurance and debriefing resolve this](../claims/death-perceived-as-failure-mitigated-by-debrief.md) [~W]
 - [Participation in neonatal simulation raises salivary cortisol, but the rise is not dependent on whether the manikin dies](../claims/cortisol-rise-simulation-not-scenario-dependent.md) [~W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Prebrief
+
 ## Related Strategies
 
 - Phased Peer Observation Discussion Simulation Cycle

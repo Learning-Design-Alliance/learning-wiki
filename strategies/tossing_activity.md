@@ -61,6 +61,9 @@ Movement-based activities can improve engagement and retention when the physical
 5. Provide immediate [Feedback](../elements/feedback.md) on each toss outcome
 6. Debrief: have learners state what they retrieved and why, consolidating the action into verbal knowledge
 
+## Related Patterns
+- [Physically Active Lessons](../patterns/physically-active-lessons.md): carries out Content-linked movement
+
 ## Related Strategies
 
 - [Act It Out](act_it_out.md) — the broader family of dramatizing content through physical action

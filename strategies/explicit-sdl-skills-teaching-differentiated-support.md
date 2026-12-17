@@ -44,6 +44,9 @@ The article recommends treating SDL as "a set of learnable competencies rather t
 - [The article reports age-related SDL challenge patterns as tentative, sample-specific patterns rather than definitive age-based differences](../claims/sdl-age-patterns-tentative-sample-specific.md) [+W]
 - [Younger nursing students more frequently report motivational challenges in self-directed learning than mature students](../claims/younger-students-motivation-challenges-sdl.md) [+W]
 
+## Related Patterns
+- [Self-Directed Learning](../patterns/self-directed-learning.md): carries out Teach the self-direction moves
+
 ## Related Strategies
 
 - [Provide proactive support and curricular structure for students with self-reported learning difficulties and for all students facing SDL overload](scaffolded-structure-for-sdl-bioscience.md)

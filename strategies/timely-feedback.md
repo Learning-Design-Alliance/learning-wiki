@@ -73,6 +73,11 @@ Feedback is among the most powerful influences on achievement, but its effects a
 4. Give the learner an immediate opportunity to use the feedback — retry, revise, or explain the fix ([Practice](../elements/practice.md)).
 5. As competence grows, progressively delay feedback and prompt learners to predict correctness first, building self-monitoring.
 
+## Related Patterns
+- [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): carries out Coach interruption
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Immediate clarification
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Immediate feedback
+
 ## Related Strategies
 
 - [Action-Oriented Feedback](action-oriented-feedback.md) — timeliness determines whether feedback connects; action-orientation determines whether it is usable

@@ -62,6 +62,9 @@ Critique operationalizes [Assessment for Learning](../principles/assessment-for-
 5. Presenter synthesizes feedback into a revision plan and revises ([Application](../elements/application.md))
 6. Optionally, revised work returns to a later crit, closing the iteration loop
 
+## Related Patterns
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out Peer feedback
+
 ## Related Strategies
 
 - [Peer Review / Peer Feedback](../elements/peer-feedback.md) — critique's generalization beyond studio settings; same feedback-quality constraints apply

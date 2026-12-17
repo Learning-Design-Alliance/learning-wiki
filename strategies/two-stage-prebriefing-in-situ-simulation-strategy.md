@@ -38,6 +38,9 @@ Because the simulation mimicked the spontaneity of a real fall and aimed to mini
 - Preparedness for responding to a resident fall
 - Psychological safety in simulation-based training
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Prebrief
+
 ## Related Strategies
 
 - [Reduce extraneous uncertainty and cognitive load through a thorough pre-brief, clear simulation plan and educator support](prebrief-reduce-extraneous-uncertainty-cognitive-load.md)

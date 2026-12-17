@@ -44,9 +44,6 @@ The article organises its Astronomy from Archival Data project as a sequence of 
 ### Claims
 - [Astronomy From Archival Data 1000 Students 25 Countries](../claims/astronomy-from-archival-data-1000-students-25-countries.md) [+M]
 
-## Patterns Used
-- [Mentored Small-Group Research Projects](../patterns/mentored-small-group-research-projects.md): its second and third phases have mentors run sessions with student groups as they select and carry out open-ended archival-data research projects that culminate in presented results
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Live interactive sessions** (instruct): [Guided Practice](../elements/guided-practice.md). Attend live weekend zoom lectures and interactive hands-on sessions on Virtual Observatory tools, data archives and science cases, all recorded and posted online.

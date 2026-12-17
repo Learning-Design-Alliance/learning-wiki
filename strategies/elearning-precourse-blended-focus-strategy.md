@@ -46,6 +46,9 @@ The article recommends including e-learning formats in certified ultrasound trai
 - [Longer e-learning preparation time correlates positively with test results up to 4 hours, but the group advantage disappears at 4.5–6 hours](../claims/preparation-time-up-to-4h-correlates.md) [~W]
 - [Having previously performed an echocardiography significantly influences post-test theory scores](../claims/prior-echocardiography-influences-posttest.md) [~W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Blended Learning](../patterns/blended-learning.md)

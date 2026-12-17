@@ -47,6 +47,9 @@ This strategy recommends designing multimedia history courseware that combines g
 - [Students using the Graphic novel and Narration (GN) mode performed significantly better on critical thinking posttest scores than those in the Graphic novel and Text (GT) mode and the Graphic novel, Text and Narration (GTN) mode.](../claims/gn-mode-significantly-outperforms-gt-and-gtn-modes.md) [+W]
 - [Pupils using the audio-and-image (AI) mode significantly outperformed pupils using the audio-image-text (AIT) mode on the music theory post-test](../claims/ai-mode-outperformed-ait-mode-music-theory.md) [+W]
 
+## Related Patterns
+- [Multimedia Learning](../patterns/multimedia-learning.md): carries out Configure the candidate
+
 ## Related Strategies
 
 - [Multimedia Design](multimedia-design.md)

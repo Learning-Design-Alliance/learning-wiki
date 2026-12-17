@@ -45,6 +45,9 @@ The article recommends remote coaching as a viable option for surgical education
 - [Remote coaching yields no statistically significant difference in suture-time reduction compared with on-site coaching in laparoscopic training](../claims/remote-coaching-rtr-no-significant-difference.md) [+W]
 - [Trainees' suture ligation times fell across three remote training sessions in a single-group pre-post study](../claims/suture-time-improves-across-sessions.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback)
+
 ## Related Strategies
 
 - [Harmonize VRS training practices and use remote mentoring and multimodal simulation to broaden access](harmonize-vrs-practices-remote-mentoring-strategy.md)

@@ -49,6 +49,9 @@ The article's recommendations for practice, offered as tentative given the singl
 - [More benchmark videos at varied performance levels may clarify the expected standard, but increasing video number or explanation complexity risks overload that reduces engagement; examiners judged two to three videos an optimal compromise](../claims/more-benchmark-videos-help-but-risk-overload.md) [+W]
 - [Despite conscientious study of written examiner information, OSCE examiners' baseline expectations of student performance remain uncertain because their understanding stays abstract until they judge real performances](../claims/written-preparation-leaves-examiner-expectations-uncertain.md) [+W]
 
+## Related Patterns
+- [Collaborative Evaluation](../patterns/collaborative-evaluation.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [For single-examiner examinations, consider video-recording with subsequent review and re-scoring of flagged examiners](video-review-single-examiner-bias-check.md)

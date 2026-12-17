@@ -58,6 +58,9 @@ Connecting instruction to students' lived experience raises the perceived value 
 4. **Position students as experts.** Design tasks — interviews, demonstrations, [case studies](../elements/case-studies.md) — in which students teach family-derived knowledge to peers, with the teacher providing [coaching](../elements/coaching.md) on academic framing.
 5. **Share and reflect.** Use [class discussion](../elements/class-discussion.md) and [Collaborative Learning](../principles/collaborative-learning.md) structures to compare practices across families, then return finished work to families as authentic audiences.
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — the general cognitive routine this strategy grounds in students' specific family and community experience

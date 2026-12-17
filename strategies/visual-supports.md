@@ -57,6 +57,9 @@ Well-designed visuals improve learning because presenting words and correspondin
 4. Connect the visual to learners' existing knowledge using [Analogies](../elements/analogies.md) or [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md).
 5. Have learners generate or complete visuals themselves ([Annotating](../principles/annotating.md), concept mapping) to deepen processing.
 
+## Related Patterns
+- [Multimedia Learning](../patterns/multimedia-learning.md): carries out Configure the candidate
+
 ## Related Strategies
 
 - [Advance Organizers](use-advance-organizers.md) — a visual framework presented before instruction to orient learners

@@ -44,6 +44,9 @@ The article describes a TPD design in which faculty "enroll in an online asynchr
 - [A course-in-a-box TPD initiative trained 673 faculty and produced 169 new online courses since 2019](../claims/cib-673-faculty-169-courses.md) [+M]
 - [Maintaining access to TPD materials and community was highly valued by faculty in a pandemic-redesigned program](../claims/maintained-tpd-material-access-valued.md) [+W]
 
+## Related Patterns
+- [Mentor Support in Self-Paced Online Learning](../patterns/mentor-support-in-self-paced-online-learning.md): carries out Scheduled check-ins
+
 ## Related Strategies
 
 - [Enable former TPD cohort members to maintain access to TPD materials and community of practice](maintain-tpd-material-access.md)

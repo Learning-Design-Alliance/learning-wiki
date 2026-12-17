@@ -46,6 +46,9 @@ The authors recommend short online basic life support courses as a resource for 
 - [An online basic life support course significantly increased undergraduate nursing students' theoretical BLS test scores from pre-test to post-test](../claims/online-bls-course-increased-theoretical-test-scores.md) [+W]
 - [The large majority of students (93.5%) expressed confidence in their ability to perform BLS maneuvers after the online course](../claims/online-bls-self-efficacy-confidence-rate.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Learn
+
 ## Related Strategies
 
 - [Provide practical activity both at the beginning and at the end of an online BLS course](practical-activity-beginning-and-end-online-course.md)

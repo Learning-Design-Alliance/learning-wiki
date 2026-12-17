@@ -42,6 +42,9 @@ Because retention at follow-up was variable, the article recommends that a singl
 - [Chronic subdural evacuation confidence showed only a non-significant trend after the workshop, and suboccipital craniectomy and subdural drain implantation showed borderline results](../claims/neurosave-non-significant-steps.md) [+W]
 - [CPR knowledge and technical skills remained at a sufficient level at 6-month and 1-year follow-ups, with refresher courses recommended](../claims/cpr-knowledge-skills-retention-follow-up.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Adopt a measurable competency framework with OSATS-based assessment, supervised cases, re-certification and audit before implementation](neurosave-competency-framework-strategy.md)

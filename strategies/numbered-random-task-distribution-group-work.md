@@ -37,6 +37,9 @@ To secure the participation of every child, the article recommends the teacher "
 - Participation of each individual in group tasks
 - Fulfilment of personal responsibilities in group work
 
+## Related Patterns
+- [Cooperative Learning](../patterns/cooperative-learning.md): carries out Set interdependence and accountability
+
 ## Related Strategies
 
 - [Numbered Heads Together](numbered-heads-together.md)

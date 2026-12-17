@@ -38,6 +38,9 @@ The article observes that students progressed in adopting the right drilling ang
 - independent, guide-free drilling accuracy
 - transfer of simulator skills to real surgery
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Provide real-time multimodal feedback during early training, then withdraw guidance for unassisted assessment to prevent over-reliance](guided-practice-then-unassisted-assessment.md)

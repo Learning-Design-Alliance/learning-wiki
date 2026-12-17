@@ -54,6 +54,9 @@ Storybook discussion works because narrative provides emotionally rich but low-s
 4. Deepen with role-play or drawing the character's expression to consolidate recognition ([Act It Out](../strategies/act_it_out.md)).
 5. Close with whole-class sharing that connects story emotions to learners' real experiences, and revisit the book later to reinforce vocabulary.
 
+## Related Patterns
+- [Narrative-Based Learning](../patterns/narrative-based-learning.md): carries out Guided narrative analysis
+
 ## Related Strategies
 
 - ['What's My Emotion?' Game Check-In](../strategies/whats_my_emotion_game_check-in.md) — a complementary face-to-face emotion recognition warm-up

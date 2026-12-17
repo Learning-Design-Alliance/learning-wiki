@@ -37,6 +37,9 @@ Chapter One pairs one-on-one tutoring with daily independent practice on program
 - phonics practice
 - reading fluency
 
+## Related Patterns
+- [Structured High-Dosage Tutoring Cycle](../patterns/structured-high-dosage-tutoring-cycle.md): carries out Independent application
+
 ## Related Strategies
 - 
 

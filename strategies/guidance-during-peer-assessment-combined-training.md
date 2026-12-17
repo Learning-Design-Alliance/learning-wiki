@@ -44,6 +44,9 @@ A forward-looking design recommendation for interventions on psychological safet
 - [The training did not significantly change trust in the self or trust in the other as an assessor, and the two cohorts differed at pre-test](../claims/training-no-effect-trust-assessor-peer-assessment.md) [-M]
 - [Students' trust in the other as an assessor was positively correlated with their performance gain on the 'relevance of the situation' criterion](../claims/trust-other-correlated-relevance-grade-gain.md) [+W]
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out Review peers' drafts
+
 ## Related Strategies
 - 
 

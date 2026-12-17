@@ -44,6 +44,9 @@ Building on knowledge telling vs. knowledge transforming, the article recommends
 - [Hybridization of authorship blends human and AI-generated content, often without learners' explicit awareness of the boundary, normalizing formulaic rhetorical structures](../claims/hybridization-of-authorship-argumentation.md) [~W]
 - [Generative AI tools do not possess conceptual knowledge or conscious understanding, relying only on word patterns and probabilities](../claims/genai-probabilistic-prediction-not-reasoning.md) [~W]
 
+## Related Patterns
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): carries out Craft prompt
+
 ## Related Strategies
 - 
 

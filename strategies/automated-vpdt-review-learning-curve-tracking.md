@@ -45,6 +45,9 @@ The authors propose using AI-driven operative phase detection to automate measur
 - [Computer vision and machine learning enable objective, automated surgical skill assessment](../claims/computer-vision-objective-skill-assessment.md) [+W]
 - [No included study applied automated video metrics longitudinally to training or assessed non-technical skills](../claims/no-longitudinal-or-nontechnical-skill-application.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 
 - [Use longitudinal OPI learning curves combined with operative segmentation of trainee-autonomous case portions for trainee skill assessment](trainee-opi-learning-curve-strategy.md)

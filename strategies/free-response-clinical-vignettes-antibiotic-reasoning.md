@@ -48,6 +48,9 @@ This strategy assesses and teaches therapeutic reasoning by presenting case-base
 - [Therapeutic reasoning (using at least three of four PEST criteria) rose from pre-test to post-test among interns after a PEST teaching session, but the change was not statistically significant, in one uncontrolled pre-post study](../claims/pest-teaching-therapeutic-reasoning-nonsignificant-improvement.md) [+W]
 - [Interns reported that the PEST approach provided a useful, systematic way to reason about antibiotic choice rather than reflexively selecting an antibiotic](../claims/interns-valued-pest-systematic-approach.md) [+W]
 
+## Related Patterns
+- [Case-Based Learning](../patterns/case-based-learning.md): carries out Elicit
+
 ## Related Strategies
 
 - [Implement structured cognitive tools such as PEST repeatedly across training using a spiral curriculum with spaced repetition and successive deepening](spiral-curriculum-repeated-pest-implementation.md)

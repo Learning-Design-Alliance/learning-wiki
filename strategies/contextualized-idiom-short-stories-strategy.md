@@ -50,6 +50,9 @@ The article recommends that what is useful for students learning idiomatic expre
 - [Post-test scores of the supplementary-reading group were more homogeneous and covered a higher range than control-group scores](../claims/posttest-score-range-homogeneity.md) [+W]
 - [Before the treatment, the experimental and control groups showed no statistically significant difference in conceptual fluency on the idiom pre-test](../claims/pretest-equivalence-idiom-groups.md) [+W]
 
+## Related Patterns
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Prepare
+
 ## Related Strategies
 - 
 

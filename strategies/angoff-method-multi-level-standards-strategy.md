@@ -43,6 +43,9 @@ The review recommends that when constructing CBE curricula, educators attend to 
 - [Contextual factors (learner level, discipline, format) moderate Angoff outcomes](../claims/angoff-contextual-moderators.md) [~W]
 - [The Modified Angoff method was acceptable for setting different pass marks for senior and junior residents on the same OSCE](../claims/modified-angoff-different-pass-marks.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 
 - [Tailor Angoff implementation to programme and assessment needs, using trained multi-disciplinary panels with consensus-building](tailor-angoff-implementation-context.md)

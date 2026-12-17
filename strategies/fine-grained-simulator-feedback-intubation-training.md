@@ -48,6 +48,9 @@ The authors recommend designing and implementing a tool that emphasizes practice
 - [Attending physicians achieved higher first-pass intubation success rates than medical students, postgraduate trainees and residents in simulated difficult airway scenarios](../claims/seniority-predicts-simulated-intubation-success-rate.md) [+W]
 - [Peak incisor force showed a significant seniority × scenario interaction: attending physicians applied more force than PGY in the normal airway and residents more than PGY in the rigid neck scenario](../claims/seniority-scenario-interaction-incisor-force.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use self-directed simulator practice as an adjunct to early colonoscopy training, with future curricula adding targeted instructor feedback](self-directed-simulator-adjunct-colonoscopy-training.md)

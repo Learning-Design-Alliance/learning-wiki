@@ -36,6 +36,9 @@ The review demonstrates a replicable search-structuring strategy: a Mentefacto M
 ### Target Learning Goals
 - Designing systematic, replicable literature search and screening protocols
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Guided search
+
 ## Related Strategies
 
 - [Use SPIDER to structure inclusion criteria and search strings for a qualitative evidence synthesis of AAC in education](spider-structured-aac-search-strategy.md)

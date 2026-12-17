@@ -38,6 +38,9 @@ The authors propose that serious-game self-training should be preceded by explic
 ### Target Learning Goals
 - CPR knowledge and sequence of cardiac-arrest management actions
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Learn
+
 ## Related Strategies
 
 - [Identify which suggested actions are beneficial at what time to inform scaffold design, and deliver scaffolds at natural breakpoints preceded by a notification.](identify-beneficial-actions-and-timing-for-scaffolds.md)

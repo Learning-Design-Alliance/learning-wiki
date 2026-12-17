@@ -46,6 +46,9 @@ The article prescribes a repeatable session structure for SP-based MSE training:
 - [The MSE implementation domain showed the largest post-test advantage for the SPSP group](../claims/spsp-implementation-domain-posttest-advantage.md) [+W]
 - [Nursing students taught MSE via SPSP embedded with lecture achieved significantly higher overall post-test cognition than controls](../claims/spsp-lecture-higher-overall-mse-cognition.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use small-group standardized patient simulation series focused on therapeutic communication within psychiatric-mental health nursing courses](small-group-sp-simulation-therapeutic-communication-series.md)

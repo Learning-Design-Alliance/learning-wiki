@@ -37,6 +37,9 @@ The course's debriefing followed a standard format applied immediately after eac
 ### Target Learning Goals
 - shock resuscitation knowledge, confidence, and crisis resource management teamwork
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Three-phase debriefing (reaction, analysis, summary) with formative critical-actions feedback](three-phase-debriefing-ecpr-simulation-strategy.md)

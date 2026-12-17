@@ -43,6 +43,9 @@ Social-belonging interventions, informed by attributional theory, give students 
 
 - [Belonging Interventions Improve Outcomes](../claims/belonging-interventions-improve-outcomes.md) [+M]
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe
+
 ## Related Strategies
 - 
 

@@ -56,6 +56,9 @@ Aerobic activity acutely improves executive function and attention in children, 
 4. Keep active lessons content-focused: the movement should encode the target concept, not merely occupy energy.
 5. Monitor dose — aim for moderate-to-vigorous intensity, not just "on your feet."
 
+## Related Patterns
+- [Physically Active Lessons](../patterns/physically-active-lessons.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Active Recess](active-recess.md) — the unstructured-play variant of this strategy

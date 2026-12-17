@@ -58,6 +58,9 @@ Learning cycles embody the "experience before formalization" principle: concepts
 4. **Elaborate** — require application of the concept in a new context ([Application of Knowledge](../elements/application-of-knowledge.md), [Practice](../elements/practice.md))
 5. **Evaluate** — assess understanding against the original learning goals ([Assessment for Learning](../principles/assessment-for-learning.md))
 
+## Related Patterns
+- [5E Instructional Model](../patterns/5e-instructional-model.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Productive Failure](productive-failure.md) — a learning-cycle variant in which the exploration phase is deliberately allowed to end in failure before canonical instruction

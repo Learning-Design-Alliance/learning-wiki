@@ -43,6 +43,9 @@ The article recommends that low-resource universities support achievement throug
 - [Distancing coping showed only a non-significant trend toward lower GPA](../claims/distancing-coping-nonsignificant-trend-lower-gpa.md) [~W]
 - [Higher use of self-controlling coping is associated with higher GPA among Ethiopian undergraduates](../claims/self-controlling-coping-higher-gpa-ethiopian-undergraduates.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Strengthen school-based mental health services, special educators and early-detection awareness programmes for depression and learning disorders](strengthen-school-mental-health-and-educator-services.md)

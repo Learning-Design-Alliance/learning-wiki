@@ -49,6 +49,9 @@ The course design placed learners "before problematic situations in order to ena
 - [R-I-Z-A-based assessment reported satisfactory qualitative outcomes in one uncontrolled pre-post study: the resources component rose from beginning to end (86%), 81% of participants had excellent interpretation performance at the end, and 76% could produce a medial message at the end](../claims/riza-competence-profiles-satisfactory-outcomes.md) [+W]
 - [In one one-group study, students were reported to monitor problem-solving and correct irrelevant strategies by the end of a digital-literacy course that included self-evaluation sections; no pre-post result for self-regulation is reported](../claims/self-regulation-gains-from-self-evaluation-sections.md) [+W]
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Authentic trigger
+
 ## Related Strategies
 
 - [Anchored Instruction](anchored-instruction.md)

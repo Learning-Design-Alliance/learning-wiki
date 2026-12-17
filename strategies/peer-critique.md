@@ -97,6 +97,10 @@ Peer critique converts assessment into a learning activity: reviewing others' wo
 4. Have authors summarize the feedback and state their revision plan rather than accepting or rejecting comments wholesale.
 5. Build in protected revision time, then optionally repeat the cycle on the revised draft.
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out the whole pattern
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out Peer feedback
+
 ## Related Strategies
 
 - [Comparing Cases](../elements/case-studies.md) — reviewing multiple peers' solutions works as a contrasting-cases comparison that sharpens criteria

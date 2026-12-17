@@ -59,6 +59,10 @@ Think-alouds are a form of cognitive modeling: they convert tacit comprehension 
 4. Small-group practice: groups of three or four continue, rotating who thinks aloud and who gives feedback ([Coaching](../elements/coaching.md)).
 5. Debrief: name the strategies used and discuss when each applies, supporting transfer ([Articulation](../elements/articulation.md)).
 
+## Related Patterns
+- [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): carries out Model with reasons
+- [Self-Regulated Strategy Development (SRSD)](../patterns/self-regulated-strategy-development.md): carries out Model it
+
 ## Related Strategies
 
 - [Activating Background Knowledge](activate_background_knowledge.md) — the connection-making moves modeled in think-alouds enact this strategy directly

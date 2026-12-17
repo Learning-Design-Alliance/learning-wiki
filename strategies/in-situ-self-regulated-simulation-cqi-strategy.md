@@ -43,6 +43,9 @@ The article recommends sustaining clinical skills through frequent self-regulate
 - [77% of healthcare providers retained simulated neonatal resuscitation skills one year after in situ low-dose high-frequency simulation training](../claims/ldhf-simulation-one-year-skills-retention-77-percent.md) [+W]
 - [Mean simulated resuscitation skills scores dropped 10.2 percentage points from baseline to one year despite frequent in situ simulation training](../claims/mean-skills-score-drop-10-points-one-year.md) [-W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Design CPD programs with hands-on skill development, ongoing reinforcement, and integration into workplace protocols](cpd-hands-on-skills-reinforcement-protocol-integration.md)

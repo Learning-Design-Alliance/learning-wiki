@@ -42,6 +42,9 @@ The paper describes pedagogical scenarios aimed at settings where the emphasis i
 ### Affordances
 - [Trialogical Learning Framework](../theories/trialogical-learning-framework.md)
 
+## Related Patterns
+- [Project-Based Learning](../patterns/project-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Trialogical Learning Design Characteristics](../theories/trialogical-learning-design-characteristics.md)

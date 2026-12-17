@@ -45,6 +45,9 @@ The article recommends that future instructional videos move beyond demonstratin
 - [No significant differences between intervention and control groups for any knee examination survey item](../claims/no-significant-difference-knee-examination-video.md) [-W]
 - [Integrated videos did not improve confidence in guiding differential diagnosis except in the upper limb examination](../claims/video-no-differential-diagnosis-confidence-gain.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 - 
 

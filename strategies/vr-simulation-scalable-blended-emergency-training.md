@@ -47,6 +47,9 @@ The authors recommend 360-degree VR simulation as a scalable, cost-effective way
 - [Students' mean heart rates are significantly higher during VR simulation than during desktop simulation](../claims/vr-simulation-higher-mean-heart-rate-than-desktop.md) [+W]
 - [Facilitator-observed engagement is significantly higher in VR simulation than in desktop simulation](../claims/vr-simulation-higher-observed-engagement-beri.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Offer immersive VR patient safety education as a scalable alternative to live mock simulation for operating room teams](scalable-vr-patient-safety-education-strategy.md)

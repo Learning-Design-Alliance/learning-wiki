@@ -58,6 +58,9 @@ The model's value lies in converting problem solving from an unstructured search
 4. **Act and record** — Learners implement a chosen solution while documenting their reasoning and steps ([Practice](../elements/practice.md) with [Annotating](../principles/annotating.md))
 5. **Evaluate** — Learners check results against the goal, analyze what worked, and decide whether to cycle back ([Individual Reflection](../elements/individual-reflection.md), [Assessment](../elements/assessment.md))
 
+## Related Patterns
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [IDEAL Problem Solving](ideal-problem-solving-model.md) — a closely parallel five-stage model (Identify, Define, Explore, Act, Look back)

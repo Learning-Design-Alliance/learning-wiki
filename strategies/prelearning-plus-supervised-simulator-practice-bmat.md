@@ -47,6 +47,9 @@ The program pairs an online handout with slides and a 10-minute video covering i
 - [A one-hour BMAT simulation program significantly improves medical students' self-evaluation, self-confidence, interest, and knowledge (p≤0.001)](../claims/bmat-simulation-improves-student-self-report-and-knowledge.md) [+W]
 - [Medical students trained on the BMAT simulator scored higher on a 26-item skills checklist than internist controls](../claims/students-outperform-internists-bmat-checklist.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Learn, Practice
+
 ## Related Strategies
 
 - [Use a structured one-day simulation program combining pre-briefing, theoretical training, practical skills practice, scenario-based simulation, and video-based debriefing](structured-one-day-simulation-caregiver-training.md)

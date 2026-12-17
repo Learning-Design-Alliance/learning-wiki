@@ -37,6 +37,9 @@ For error-correction skill, the article recommends that "incorporating scenarios
 - error-correction and debugging skill
 - judging the correctness of generated code
 
+## Related Patterns
+- [Error-Embedded Simulation (Room of Horrors)](../patterns/error-embedded-simulation.md): carries out Hunt and document
+
 ## Related Strategies
 
 - [Apply error mitigation such as self-consistency before deploying LLM-generated help, and frame unmitigated LLM feedback as an imperfect source](mitigate-llm-hint-errors-before-deployment.md)

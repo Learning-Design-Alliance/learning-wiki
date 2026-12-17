@@ -47,6 +47,9 @@ The article's practical implication is that teachers cannot assume a uniform kno
 - [Children's conceptual change follows a limited set of well-ordered developmental pathways between a small number of knowledge profiles](../claims/limited-well-ordered-conceptual-change-pathways.md) [+W]
 - [Instructional condition is strongly associated with which developmental pathway children follow, with high instructional support favoring decreasing fragmentation](../claims/instruction-associated-with-transition-paths.md) [+W]
 
+## Related Patterns
+- [Differentiated Instruction](../patterns/differentiated-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

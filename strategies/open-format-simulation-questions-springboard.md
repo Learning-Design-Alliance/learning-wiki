@@ -39,6 +39,9 @@ Students explore free interactive simulations before or during class, then submi
 ### Affordances
 - [Six Category Curiosity Question Taxonomy](../theories/six-category-curiosity-question-taxonomy.md)
 
+## Related Patterns
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): carries out Elicit questions
+
 ## Related Strategies
 
 - [Simulations + Structured Activity](simulations-structured-activity.md)

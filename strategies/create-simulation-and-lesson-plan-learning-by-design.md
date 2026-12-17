@@ -40,6 +40,9 @@ The article's sixth design principle recommends a create-stage where PSTs develo
 
 - [The create-stage was the only stage where evidence of PSTs' TPACK was found](../claims/create-stage-only-evidence-of-tpack.md) [+W]
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out Create
+
 ## Related Strategies
 
 - [Use coding cards to scaffold the modify-stage toward modeling-based inquiry](coding-cards-scaffold-modeling-based-inquiry.md)

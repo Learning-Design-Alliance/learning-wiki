@@ -36,6 +36,9 @@ JiTT exercises cover material to be covered in the next class and are submitted 
 ### Target Learning Goals
 - class preparation, metacognitive reading practices, surfacing preconceptions
 
+## Related Patterns
+- [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use context-rich problems that place the student in a realistic scenario with missing or excess data to promote transfer](context-rich-problems-promote-transfer.md)

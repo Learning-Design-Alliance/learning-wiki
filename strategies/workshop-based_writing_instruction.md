@@ -59,6 +59,9 @@ Writing workshops improve text quality by shifting instruction from product feat
 4. Close with brief sharing and naming of craft moves observed, reinforcing the mini-lesson.
 5. Repeat across multiple sessions per piece so every piece passes through at least one revision cycle before publication to an [authentic audience](../principles/authentic-audiences-purposes.md).
 
+## Related Patterns
+- [Workshop Model](../patterns/workshop-model.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [5-minute writing conferences](../strategies/5-minute_writing_conferences.md) — the conferring engine of the workshop in time-constrained classrooms

@@ -48,6 +48,9 @@ The article recommends that extrinsic incentives or external supports can help "
 - [The article argues extrinsic rewards such as grades can reduce intrinsic motivation and should be phased out](../claims/extrinsic-rewards-undermine-intrinsic-motivation-argument.md) [+W]
 - [Extrinsic rewards deplete intrinsic motivation for already-motivated activities once the rewards are removed](../claims/extrinsic-rewards-deplete-intrinsic-motivation.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Instill Intrinsic Motivation](instill_intrinsic_motivation.md)

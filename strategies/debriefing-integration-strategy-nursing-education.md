@@ -52,6 +52,9 @@ The authors recommend that "nursing education institutions should commit to deve
 - [Structured PEARLS debriefing is associated with higher theoretical exam scores in surgical nursing simulation education](../claims/debriefing-higher-theoretical-exam-scores-surgical-nursing.md) [+W]
 - [Students evaluate structured debriefing positively across knowledge, emotional attitude, and nursing skills](../claims/debriefing-positive-student-evaluations.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Embed simulation-based scenarios into the curriculum as structured learning modules with guided debriefings and reflective exercises](simulation-modules-debriefing-strategy.md)

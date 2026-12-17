@@ -45,6 +45,9 @@ The authors recommend integrating the simulator into early orthopedic training "
 - [A composite total simulator score on an expert-informed iVR simulator significantly discriminated between novice and experienced orthopedic surgeons after a single procedure (Cohen's d = 4.2)](../claims/ivr-total-score-discriminates-novices-experienced-drf.md) [+W]
 - [No significant group difference in procedure time or number of fluoroscopic images; experienced surgeons used more fluoroscopy, which the authors argue should not compromise care quality](../claims/no-significant-difference-time-fluoroscopy-count.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Integrate FAST early in residency (intern year) with easy-access, pre-set workstations and a proctored introductory session to maximize independent practice](early-proctored-fast-implementation-strategy.md)

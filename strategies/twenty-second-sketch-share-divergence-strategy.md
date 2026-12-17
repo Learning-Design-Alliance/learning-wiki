@@ -41,6 +41,9 @@ The strategy encourages students to think beyond common solutions and explore di
 
 - [The Five Design-Sheet method helped students explore alternative ideas and articulate them clearly](../claims/fds-explores-alternative-ideas-clearly.md) [+W]
 
+## Related Patterns
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): carries out Ideate
+
 ## Related Strategies
 
 - [Encourage Cooperation](encourage_cooperation.md)

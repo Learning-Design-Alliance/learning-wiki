@@ -41,6 +41,9 @@ Because some residents did not realize an interpreter could be called and later 
 - [Most emergency medicine residents requested a medical interpreter during the simulation, but a minority did not](../claims/minority-residents-did-not-request-interpreter.md) [+W]
 - [Emergency medicine residents scored lower on an eclamptic-seizure simulation case with an added language barrier than another group of residents scored on the prior version without it](../claims/language-barrier-simulation-lowered-resident-scores.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [When adding a language barrier to a simulation case, allocate time for recognizing the need for interpretation, interpreter arrival, and third-person history-taking](allocate-time-for-interpreter-case-design.md)

@@ -46,6 +46,9 @@ The experimental intervention consisted of "standardized clinical case scenarios
 - [Performance on non-integrated factual recall questions remained relatively stable or showed a slight decline under case discussions](../claims/cbl-non-integrated-questions-stable-or-slight-decline.md) [~W]
 - [Performance remained stable or improved despite enrollment expanding from 408 to a peak of 795 students](../claims/cbl-stable-performance-despite-enrollment-expansion.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 - 
 

@@ -41,6 +41,9 @@ Each experiment names the specific simulation students use and pairs it with a d
 - [Virtual experiments built on OER simulations are designed to simulate in-person physical lab experiments](../claims/oer-simulations-simulate-in-person-labs.md) [+W]
 - [Students successfully performed quantitative data analysis in spreadsheets, though this unit was the most challenging](../claims/spreadsheet-data-analysis-unit-outcomes.md) [+W]
 
+## Related Patterns
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): carries out Simulate
+
 ## Related Strategies
 
 - [Use OER-based simulations and video analysis to simulate in-person physics labs remotely](oer-simulation-video-analysis-virtual-labs-strategy.md)

@@ -36,6 +36,9 @@ The article's fourth design principle calls for simulations that allow explorati
 ### Target Learning Goals
 - Technological content knowledge (TCK) for simulation-based inquiry in science education
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out Use
+
 ## Related Strategies
 
 - [Use coding cards to scaffold the modify-stage toward modeling-based inquiry](coding-cards-scaffold-modeling-based-inquiry.md)

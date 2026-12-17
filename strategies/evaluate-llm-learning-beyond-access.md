@@ -40,6 +40,9 @@ The article recommends that AIED evaluation move beyond binary LLM access by mea
 
 - [Students' stated pre-interaction intentions only weakly correspond to their enacted help-seeking with an LLM](../claims/stated-intentions-weakly-match-enacted-help-seeking.md) [~W]
 
+## Related Patterns
+- [Declared-Use Process Assessment](../patterns/declared-use-process-assessment.md): carries out Documented drafting, the human-mediated mastery checkpoint
+
 ## Related Strategies
 
 - [Evaluate AI literacy interventions with behavioral measures of LLM interaction in addition to self-reports](behavioral-measures-for-ai-literacy-evaluation.md)

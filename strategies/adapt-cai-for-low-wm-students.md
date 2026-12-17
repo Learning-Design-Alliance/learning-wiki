@@ -40,6 +40,9 @@ Because CAI brought no benefit for students with below-average WM capacity, the 
 
 - [The benefit of computer-assisted instruction over inquiry-based learning was larger for students with higher working memory capacity](../claims/cai-benefit-moderated-by-working-memory.md) [+M]
 
+## Related Patterns
+- [Multimedia Learning](../patterns/multimedia-learning.md): carries out Configure the candidate
+
 ## Related Strategies
 
 - [Use WM capacity measures for early identification and give clear, one-item-at-a-time instructions to children with attention deficits](wm-screening-and-clear-instructions-attention-deficits.md)

@@ -38,6 +38,9 @@ A computational extension in which students use a computer algebra package to co
 - computational thinking
 - numerical integration of nonlinear systems
 
+## Related Patterns
+- [Modeling Cycle](../patterns/modeling-cycle.md): carries out Model construction
+
 ## Related Strategies
 
 - Variable Coupling Pendulum Apparatus

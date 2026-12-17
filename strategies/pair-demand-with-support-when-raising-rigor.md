@@ -36,6 +36,9 @@ The article argues that raising academic demand alone can backfire: students wit
 ### Target Learning Goals
 - Engaging successfully with more challenging, standards-aligned coursework without disengagement or course failure
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Warm Demander Pedagogy](warm-demander-pedagogy.md)

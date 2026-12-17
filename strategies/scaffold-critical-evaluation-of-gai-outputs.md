@@ -43,6 +43,9 @@ Because students in the study rarely questioned or critically evaluated AI-gener
 - [Reviewed literature reports risks of overreliance, AI errors in complex tasks, and students' uncritical acceptance of AI-generated outputs](../claims/ai-math-risks-overreliance-errors-uncritical-trust.md) [+W]
 - [A perspective article warns that students risk overreliance on LMFM outputs and that overuse may impede critical thinking, research skills, and independent problem-solving](../claims/lmfm-overreliance-impedes-critical-thinking.md) [+W]
 
+## Related Patterns
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): carries out Critique
+
 ## Related Strategies
 
 - [Engage students in active learning assignments using generative AI with structured reflection and critique of AI outputs](active-genai-assignments-structured-reflection.md)

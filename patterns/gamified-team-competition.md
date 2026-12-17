@@ -90,7 +90,7 @@ This pattern is scoped to a briefing-plus-tournament event or short unit. It is 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
 1. **Content briefing** (prepare): [Conceptual Overviews](../elements/conceptual-overviews.md). Opens with a focused lecture or overview of the knowledge and skills the challenges will draw on.
-2. **Team formation** (organize): an element the wiki does not have yet (team-formation). Assigns learners to persistent teams whose members share a cumulative score.
+2. **Team formation** (organize): [Team Formation](../elements/team-formation.md). Assigns learners to persistent teams whose members share a cumulative score.
 3. **Challenge rounds** (apply): [Gamification](../elements/gamification.md). Teams compete through sequenced content-aligned challenges such as quiz questions, cases, escape-room tasks or timed simulations, earning points for accuracy and speed.
 4. **Live standings** (motivate): [Gamification](../elements/gamification.md). Updates and publicly displays team scores between rounds to sustain engagement.
 5. **Debrief** (consolidate): [Immediate Feedback](../elements/immediate-feedback.md). Reviews answers and performance gaps with all teams after rounds or at the close of the competition.
@@ -107,7 +107,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 ## Examples
 - [SonoGames: a competitive game-based simulation workshop for radiology residents](../designs/sonogames-workshop-format-element.md)
 - [CRUSH: team-based competition gamification layered over a conventional 2-day POCUS workshop](../designs/crush-team-competition-gamified-pocus-workshop.md)
-- [Two-day outreach structure: day one of mastery-learning microcycles, day two of a decomposed hackathon challenge competition](../designs/two-day-microcycle-hackathon-structure.md)
 
 ## Key Sources
 - Kirsch J, Spreckelsen C. (2023). Caution with competitive gamification in medical education: unexpected results of a randomised cross-over study. BMC Medical Education 23:259. https://doi.org/10.1186/s12909-023-04258-5

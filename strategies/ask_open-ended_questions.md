@@ -58,6 +58,9 @@ Open-ended questions surface information that closed questions systematically mi
 5. **Respond** — connect what you learned to action: adjust instruction, arrange support, or schedule a follow-up [Check-In](../principles/check-ins.md).
 6. **Normalize** — build the practice into routines such as [Class Discussion](../elements/class-discussion.md) openers or written warm-ups so disclosure is ordinary, not exceptional.
 
+## Related Patterns
+- [Socratic Tutoring Dialogue](../patterns/socratic-tutoring-dialogue.md): carries out Elicit reasoning
+
 ## Related Strategies
 
 - [Active Listening](active-listening.md) — the follow-through skill; an open question without skilled listening is wasted

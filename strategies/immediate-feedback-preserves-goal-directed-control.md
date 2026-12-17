@@ -46,6 +46,9 @@ The article recommends attending to the timing of rewards in real-world decision
 - [Delayed feedback weakens self-reported action-outcome contingency knowledge](../claims/delayed-feedback-weakens-contingency-knowledge.md) [+W]
 - [A mixed-effects model accounting for individual differences confirms the Delay × Val interaction in Experiments 1 and 3 and in the pooled data](../claims/mixed-effects-confirms-delay-val-interaction.md) [+W]
 
+## Related Patterns
+- [Game-Based Mastery Learning](../patterns/game-based-mastery-learning.md): carries out Attempt-feedback-retry
+
 ## Related Strategies
 - 
 

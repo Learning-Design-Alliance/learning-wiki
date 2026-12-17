@@ -36,6 +36,9 @@ sources:
 ### Target Learning Goals
 - набуття студентами конкретних умінь через участь у розробці навчальних матеріалів
 
+## Related Patterns
+- [Learning by Producing (multimedia production as learning)](../patterns/learning-by-producing-pattern.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

@@ -49,6 +49,9 @@ The authors propose their uptake measure as "an automated tool to give feedback 
 - [Supervised models outperform the unsupervised uptake measures by less than .08 correlation, indicating their competitiveness](../claims/supervised-models-competitiveness-uptake.md) [+W]
 - [Word-overlap measures outperform sentence-level similarity measures, including neural ones, at measuring uptake](../claims/token-overlap-outperforms-sentence-similarity-uptake.md) [+W]
 
+## Related Patterns
+- [Professional Development](../patterns/professional-development.md): carries out the feedback phase of the coaching cycle
+
 ## Related Strategies
 
 - [Use automated funneling/focusing measures in teacher feedback and professional development tools](automated-feedback-funneling-focusing-tool-strategy.md)

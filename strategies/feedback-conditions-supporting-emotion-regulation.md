@@ -45,6 +45,9 @@ The article recommends that teachers and instructors consciously design feedback
 ## Claims
 
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner (motivate)
+
 ## Related Strategies
 
 - [Positive Classroom Climate](positive-classroom-climate.md)

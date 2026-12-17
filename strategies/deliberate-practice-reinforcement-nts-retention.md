@@ -36,6 +36,9 @@ The review recommends that training programs include reinforcement schedules bec
 ### Target Learning Goals
 - Retention of non-technical skills knowledge and behaviors over time
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Design CPR education as an ongoing, reinforcement-based process combining spaced intervals, feedback, and cognitive components](cpr-education-reinforcement-based-design-strategy.md)

@@ -47,6 +47,9 @@ Given the early maturity of quantum communications systems, the article recommen
 - [Optional IBM Quantum hardware execution supplied extra evidence but did not remove substantial AI assistance, as ChatGPT generated the code and could interpret returned noisy data](../claims/hardware-execution-did-not-eliminate-llm-assistance.md) [-W]
 - [In archived sessions, no operator code changes or quantum-logic corrections were needed; eight of nine notebook executions only required one permitted fix of a missing visualization dependency](../claims/archived-qiskit-sessions-needed-only-environment-fixes.md) [+W]
 
+## Related Patterns
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): carries out Simulate
+
 ## Related Strategies
 
 - Quantum Communications Lab Infieri Workshop

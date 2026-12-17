@@ -57,6 +57,9 @@ Self assessment works when it functions as an act of [Assessment for Learning](.
 4. Require one concrete revision action per identified gap, then a second self-check after revision ([Practice](../elements/practice.md))
 5. Follow with [Action-Oriented Feedback](action-oriented-feedback.md) from the instructor or peers to correct persistent miscalibration
 
+## Related Patterns
+- [Formative Assessment](../patterns/formative-assessment.md): carries out Self-judge
+
 ## Related Strategies
 - [Action-Oriented Feedback](action-oriented-feedback.md) — external feedback that corrects what self assessment misses
 - [Check-Ins](../principles/check-ins.md) — lighter-weight monitoring of learner status during instruction

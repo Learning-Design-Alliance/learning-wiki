@@ -42,6 +42,9 @@ Little Big Planet and Guardian of light support activities for Newton's laws: ob
 - [The authors report that game-based activities develop students' visual thinking and visualization skills in physics](../claims/games-develop-visual-thinking-skills.md) [+W]
 - [The authors report that games enabled self-motivated physics learning to continue outside the classroom](../claims/games-enable-self-motivated-out-of-class-learning.md) [+W]
 
+## Related Patterns
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): carries out Simulate
+
 ## Related Strategies
 
 - [Turn physics-simulation violations in games into teachable moments](game-physics-violations-teachable-moments.md)

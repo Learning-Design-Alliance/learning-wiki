@@ -36,6 +36,9 @@ TAPP preparation uses six online training modules for school specialists coverin
 ### Target Learning Goals
 - Knowledge of the TAPP process and its stages for leading family-school partnership meetings
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Learn
+
 ## Related Strategies
 - [Tapp Conjoint Behavioral Consultation Program](../products/teachers-and-parents-as-partners.md)
 

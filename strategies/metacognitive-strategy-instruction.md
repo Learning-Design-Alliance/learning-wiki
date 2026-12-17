@@ -58,6 +58,9 @@ Strategy instruction produces reliable but moderate gains, strongest when instru
 5. **Prompt independent use** with routines and checklists, then progressively remove prompts
 6. **Debrief** on outcomes so learners connect strategy use to results, building the evaluation component of metacognition
 
+## Related Patterns
+- [Self-Regulated Strategy Development (SRSD)](../patterns/self-regulated-strategy-development.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Reciprocal Teaching](../elements/reciprocal-teaching.md) — the canonical reading-comprehension implementation, alternating modeling and student-led practice

@@ -36,6 +36,9 @@ In the parallel tutorial sessions, which otherwise follow a traditional exercise
 ### Target Learning Goals
 - Checking intuition and problem-solving correctness during exercises
 
+## Related Patterns
+- [Peer Instruction](../patterns/peer-instruction.md): carries out Pose and vote
+
 ## Related Strategies
 
 - [Enrich practical sessions with ray-tracing software and 2D CCD cameras, and tutorials with a problem-solving approach](ccd-ray-tracing-problem-solving-future-improvements.md)

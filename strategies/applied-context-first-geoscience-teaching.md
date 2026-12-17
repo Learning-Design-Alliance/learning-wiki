@@ -42,6 +42,9 @@ The article describes a teaching approach in which "The real-world example was a
 - [Students' self-reported exposure to geoscience concepts rose significantly from pre-test to post-test in one group with no comparison group after a case study–based curriculum](../claims/case-studies-increase-exposure-geoscience-concepts.md) [+W]
 - [Students became significantly more willing to convince others that geoscience is important in mining after the intervention](../claims/case-studies-increase-willingness-advocate-geoscience-mining.md) [+W]
 
+## Related Patterns
+- [Cross-Disciplinary Contextualization](../patterns/cross-disciplinary-contextualization.md): carries out Open in context
+
 ## Related Strategies
 
 - [Assign student teams to research and present real mining case studies with peer evaluation](student-case-study-presentations-peer-evaluation.md)

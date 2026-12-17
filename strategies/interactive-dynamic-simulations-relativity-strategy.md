@@ -47,6 +47,9 @@ The authors propose, as the next step of their research program, an educational 
 - [Students confuse General and Special Relativity regarding the rate of time flow inside a gravitational field](../claims/sr-gr-confusion-time-flow-gravitational-field.md) [+W]
 - [Students attribute bending of light to classical mechanisms such as an invisible mirror](../claims/bending-of-light-attributed-to-invisible-mirror.md) [+W]
 
+## Related Patterns
+- [Linked Multiple Representations](../patterns/linked-multiple-representations.md): carries out World view
+
 ## Related Strategies
 - 
 

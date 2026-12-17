@@ -45,6 +45,9 @@ The article describes three concrete methods teachers used to deliver active bre
 - [The experimental teacher reported positive perceptions of the hybrid methodology, highlighting methodological innovation and curriculum adaptability, with strengths (44 mentions) far outweighing weaknesses (8 mentions) in the interview analysis](../claims/ab-tpsr-teacher-perceptions-interview.md) [+W]
 - [In a hybrid Active Breaks + TPSR programme, the experimental teacher's behaviour evolved toward suggestion, autonomy transfer and positive evaluation, while the control teacher's imposing style produced reproductive and maladjusted student responses](../claims/hybrid-ab-tpsr-teacher-behaviour-evolution.md) [+M]
 
+## Related Patterns
+- [Physically Active Lessons](../patterns/physically-active-lessons.md): carries out Energizer break
+
 ## Related Strategies
 
 - [Classroom Physical Activity Breaks](classroom-physical-activity-breaks.md)

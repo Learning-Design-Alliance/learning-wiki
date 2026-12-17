@@ -45,6 +45,9 @@ The validated use case for the GREET checklist is appraising published studies: 
 - [Prior exposure to EBP training or reporting guidelines did not significantly affect ease-of-use ratings or agreement with criterion ratings](../claims/greet-no-effect-prior-ebp-experience.md) [~W]
 - [Agreement between participant and consensus criterion ratings of reporting completeness varied widely across GREET items, from 19% (Steps of EBP) to 94% (Planned delivery)](../claims/greet-item-agreement-range-19-94-percent.md) [~W]
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 - 
 

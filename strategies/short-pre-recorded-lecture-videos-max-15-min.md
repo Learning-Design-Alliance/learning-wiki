@@ -38,6 +38,9 @@ The strategy is to chunk pre-class lecture content into short recordings, since,
 - acquisition of foundational knowledge before class
 - material retention
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Segmented presentation
+
 ## Related Strategies
 
 - [Use ungraded pre-class quizzes to unlock module content and focus learning, paired with graded post-quizzes with feedback](pre-quiz-unlocks-module-post-quiz-feedback.md)

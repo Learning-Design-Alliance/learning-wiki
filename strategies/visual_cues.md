@@ -56,6 +56,9 @@ Combining verbal and visual representations improves learning when both channels
 4. Chunk dense visuals into stages, revealing parts as the explanation proceeds [Chunking reduces working memory load.](../claims/chunking-reduces-working-memory-load.md) [+M]
 5. Follow with learner activity — have students reproduce, complete, or annotate the visual themselves ([Practice](../elements/practice.md)) rather than only viewing it
 
+## Related Patterns
+- [Multimedia Learning](../patterns/multimedia-learning.md): carries out Configure the candidate
+
 ## Related Strategies
 - [Graphic Organizers](graphic-organizers.md) — a structured sub-type of visual cue for showing relationships among concepts
 - [Multimodal Presentation](multimodal-presentation.md) — the broader principle of distributing content across channels

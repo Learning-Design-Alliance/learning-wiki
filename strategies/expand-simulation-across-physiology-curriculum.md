@@ -43,6 +43,9 @@ The authors recommend leveraging clinical technologies in other parts of the cur
 - [Simulator practicals increased student confidence in practical skills](../claims/simulator-practicals-increase-practical-skills-confidence.md) [+W]
 - [Students expressed interest in broader use of simulation across physiology practicals](../claims/student-demand-for-broader-simulation-use.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Extend session duration and reduce group size in simulator practicals](extend-duration-reduce-group-size-strategy.md)

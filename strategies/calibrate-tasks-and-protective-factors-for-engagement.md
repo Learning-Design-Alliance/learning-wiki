@@ -44,6 +44,9 @@ The article's implications statement recommends that "The design of academic tas
 - [Lower academic self-efficacy is associated with membership of three less engaged momentary-engagement profiles and lower peer support with two, while educational goals and family support do not differ across the four profiles tested](../claims/self-efficacy-peer-support-predict-profile-membership.md) [+W]
 - [Seven profiles of momentary (dis)engagement emerge among adolescents completing the same ten-minute literacy task](../claims/seven-momentary-engagement-profiles-single-task.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Design instructional environments to foster positive academic emotions: improve instruction quality, grant calibrated autonomy, match expectations to capabilities, increase success opportunities, and foster cooperative interaction structures](instructional-guidelines-foster-positive-academic-emotions.md)

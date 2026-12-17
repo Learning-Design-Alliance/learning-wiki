@@ -49,6 +49,9 @@ The article recommends that students "spend substantial time with training throu
 - [Artificial teeth were perceived as easier than extracted teeth for most root canal treatment stages, with the largest advantage in pulp chamber and canal entrance localisation (76.3%)](../claims/artificial-teeth-easier-than-extracted-teeth-perception.md) [~W]
 - [Students perceived natural teeth as better for endodontic preclinical training than artificial teeth](../claims/students-prefer-natural-teeth-training.md) [-W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Structured stepwise endodontic curriculum: preclinical training, clinical observation, then supervised clinical practice](stepwise-endodontic-curriculum-preclinical-observation-practice.md)

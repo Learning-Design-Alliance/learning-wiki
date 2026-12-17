@@ -81,6 +81,9 @@ CBL situates learning in authentic problems, which raises perceived relevance an
 5. **Act** — Design, implement, and document a solution; connect to [Authentic Audiences & Purposes](../principles/authentic-audiences-purposes.md) where possible
 6. **Reflect and Assess** — Document the process, evaluate impact, and debrief learning against both content and competency goals
 
+## Related Patterns
+- [Project-Based Learning](../patterns/project-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - Project-Based Learning — CBL is a variant of PBL distinguished by learner-identified challenges and a mandatory action phase

@@ -42,6 +42,9 @@ Because skill and confidence decayed between posttest and the 3-month retention 
 - [EEG total score gains declined by the 3-month retention test but remained above pretest levels](../claims/poceeg-skill-retention-declines-but-persists-3-months.md) [+M]
 - [Baseline-only training was insufficient for sustained measurement accuracy; healthcare workers recommended refresher training](../claims/refresher-training-needed-for-muac-accuracy.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Use regular refresher training to counter significant decline in BLS knowledge and skills at 3 months](regular-refresher-training-for-bls-decline.md)

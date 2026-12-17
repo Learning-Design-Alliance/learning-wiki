@@ -43,6 +43,9 @@ The paper recommends embedding original media-production projects in undergradua
 
 - [Undergraduate students who produced the relativistic videos report learning research, creative-production and communication skills beyond a normal course](../claims/student-video-production-learning.md) [+W]
 
+## Related Patterns
+- [Learning by Producing (multimedia production as learning)](../patterns/learning-by-producing-pattern.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Budget extra schedule time for scripting and coding in media-production projects](budget-extra-time-for-scripting-and-coding.md)

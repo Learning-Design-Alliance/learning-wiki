@@ -44,6 +44,9 @@ Student feedback on the EYE-ECG video suggested a concrete modification: several
 - [Student feedback on the EYE-ECG2 video was largely positive or neutral, with 74% of intervention students responding](../claims/student-feedback-mostly-positive-neutral.md) [+W]
 - [The synchronised EYE-ECG2 video produced a moderate but nonsignificant tendency toward better ECG interpretation performance than training as usual](../claims/eye-ecg2-video-nonsignificant-tendency.md) [~W]
 
+## Related Patterns
+- [Multimedia Learning](../patterns/multimedia-learning.md): carries out Configure the candidate
+
 ## Related Strategies
 - 
 

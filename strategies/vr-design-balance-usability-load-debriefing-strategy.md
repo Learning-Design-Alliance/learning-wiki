@@ -50,6 +50,9 @@ The authors recommend that future VR simulations "incorporate prebriefing, intui
 - [VR simulation training fostered active engagement and a greater sense of preparedness for clinical practice among medical students](../claims/vr-training-fostered-engagement-preparedness.md) [+W]
 - [Medical students reported system usability barriers to VR training involving headset accessibility, technical issues, and limited scenario variability](../claims/vr-training-usability-barriers-medical-students.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Design and implement VS teaching with simplified interfaces, multimodal feedback, multilingual diverse case libraries, pre-training, and controlled VR session lengths](vs-design-recommendations-strategy.md)

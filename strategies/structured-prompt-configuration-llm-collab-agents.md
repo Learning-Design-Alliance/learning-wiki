@@ -38,6 +38,9 @@ The article recommends customizing LLM agent behavior through structured prompt 
 - goal-driven dialogue aligned with instructional objectives
 - encouraging teamwork among students
 
+## Related Patterns
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): carries out Craft prompt
+
 ## Related Strategies
 
 - [Use a simulated multiagent prompt combining role, instruction-based, chain, and few-shot prompting to generate OSCE stations with an LLM](simulated-multiagent-prompting-for-osce-generation.md)

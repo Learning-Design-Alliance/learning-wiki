@@ -40,6 +40,9 @@ The article recommends designing mobile language learning so that learning activ
 ### Affordances
 - [Tam Pcv Extension Mobile Learning](../theories/tam-pcv-extension-mobile-learning.md)
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate (contextualize)
+
 ## Related Strategies
 
 - [Design mobile learning around the features students already use frequently, while recognising this is not a panacea](design-mobile-learning-around-frequent-features.md)

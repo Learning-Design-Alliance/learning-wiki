@@ -51,6 +51,9 @@ The article concludes that "HVRS should augment rather than replace conventional
 - [Haptic virtual reality simulation reduces procedural time for pulpotomy training compared with conventional simulators](../claims/ir-reduces-procedural-time-dental.md) [~M]
 - [Immersive reality training produced higher knowledge and skill scores than conventional training in dental studies](../claims/ir-improves-dental-knowledge-skill-scores.md) [~M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Position immersive technologies and virtual patients as supplementary components within blended learning rather than stand-alone replacements for established clinical communication training](immersive-tech-adjunctive-blended-not-replacement.md)

@@ -46,6 +46,9 @@ The IMR-SS provided "concurrent real-time multimodal feedback (visual warnings, 
 - [IMR-SS trainees achieve significantly higher pedicle screw placement completion rates than digital-textbook trainees in an unassisted assessment session](../claims/imr-ss-higher-completion-rate-assessment.md) [+W]
 - [IMR-SS trainees show significantly smaller transverse screw placement angles in the unassisted assessment session](../claims/imr-ss-smaller-transverse-angle-assessment.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Embed immediate corrective feedback in virtual simulation practice sessions](real-time-corrective-feedback-virtual-simulation.md)

@@ -44,6 +44,9 @@ In their recommendations the authors propose that "the intervention could be app
 - [Empathy showed no significant post-test group difference but a significant group-by-time interaction, with the experimental group catching up from a lower baseline](../claims/empathy-group-by-time-interaction-catch-up.md) [+W]
 - [Second-year nursing students who received empathy mapping with mini-simulation showed significantly higher post-test communication self-confidence than controls](../claims/empathy-mapping-mini-simulation-higher-communication-confidence.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 
 - [Use brief five-minute mini-simulation videos with small-group empathy mapping to reduce large-group simulation anxiety](mini-simulation-small-group-empathy-mapping-strategy.md)

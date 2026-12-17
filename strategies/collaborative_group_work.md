@@ -59,6 +59,9 @@ Collaboration improves achievement when it is genuinely cooperative — positive
 5. Build in individual accountability: random reporters, individual exit writes, or separately graded components.
 6. Debrief both the content and the collaboration itself, so group process improves over time.
 
+## Related Patterns
+- [Cooperative Learning](../patterns/cooperative-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Jigsaw](../strategies/jigsaw.md) — a high-interdependence variant where each member holds unique information

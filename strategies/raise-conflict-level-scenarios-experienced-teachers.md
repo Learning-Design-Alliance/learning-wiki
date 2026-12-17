@@ -48,6 +48,9 @@ Because in-service teachers reported fewer hindrances, presumably due to cumulat
 - [Experienced simulation hindrances are positively associated with communication skills and collaborative learning insights in teacher-education SBL](../claims/hindrances-positively-associated-sbl-outcomes-teachers.md) [+W]
 - [Education level and years of professional experience show no direct significant relationship with simulation experience or outcomes](../claims/education-experience-no-direct-relationship-sbl.md) [~W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Take participants' gender into account when designing simulations for SBL](consider-gender-when-designing-simulations.md)

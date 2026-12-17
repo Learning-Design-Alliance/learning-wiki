@@ -57,6 +57,9 @@ The routine addresses the central failure mode of example-based learning: learne
 4. **Explain** — Students respond in writing to prompts asking *why* each key step was taken ([Self-Explanation](../elements/self-explanation.md))
 5. **You Try** — Students solve a structurally similar problem independently ([Practice](../elements/practice.md)); check before assigning further problems
 
+## Related Patterns
+- [Develop Understanding](../patterns/develop-understanding.md): carries out Guide with self-explanation
+
 ## Related Strategies
 
 - [Use Worked Examples](worked-examples-first.md) — the broader strategy this routine structures into a repeatable classroom sequence

@@ -44,6 +44,9 @@ The article identifies lack of prescribing practice as a key driver of poor comp
 - [Students who wrote more than 10 prescriptions as undergraduates and those with higher prescribing confidence had significantly lower rates of inappropriate drug prescribing](../claims/prescribing-experience-and-confidence-reduce-errors.md) [+W]
 - [PBL students reported greater prescribing confidence and preparedness and completed more drug prescriptions during training, but confidence did not correlate with assessed skill](../claims/pbl-confidence-preparedness.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Do
+
 ## Related Strategies
 
 - [Improve prescribing skills through simulated-patient role-play, real supervised prescriptions, constructive alignment and a final prescribing assessment](simulated-real-prescribing-practice-strategy.md)

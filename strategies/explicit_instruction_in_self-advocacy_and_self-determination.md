@@ -62,6 +62,9 @@ Self-advocacy skills respond to the same instructional conditions as academic sk
 5. **Apply in authentic settings.** Support the student to use the skill in a real context — an actual meeting, request, or decision — with support faded as competence grows ([Fading](../elements/fading.md)).
 6. **Reflect and generalize.** Debrief the application: what worked, what was hard, where else the skill applies. Plan the next setting or variation for practice.
 
+## Related Patterns
+- [Direct Instruction](../patterns/direct-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Self-Determined Learning Model of Instruction](../products/self-determined-learning-model-of-instruction.md) — a structured teaching model that operationalizes this strategy through student-directed goal setting

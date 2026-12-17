@@ -58,6 +58,9 @@ Test anxiety is a situational form of state anxiety that consumes working-memory
 5. Add coping-skills support for chronically anxious learners: combined relaxation, study-skills, and cognitive restructuring sessions, not relaxation alone.
 6. Follow up: review performance and anxiety after the first assessment and adjust stakes distribution ([Check-In](../elements/check-in.md)).
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe
+
 ## Related Strategies
 
 - Frequent low-stakes quizzing — distributes stakes and doubles as retrieval practice, attacking anxiety and learning simultaneously

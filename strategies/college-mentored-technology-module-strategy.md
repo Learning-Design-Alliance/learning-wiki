@@ -43,6 +43,9 @@ The article describes an outreach program in which college fellows create and im
 
 - [Teachers described an ideal technology coach as prepared, patient, observant, and using current research-based methods](../claims/pr-ideal-coach-characteristics-teacher-voice.md) [+W]
 
+## Related Patterns
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): carries out Simulate
+
 ## Related Strategies
 - 
 

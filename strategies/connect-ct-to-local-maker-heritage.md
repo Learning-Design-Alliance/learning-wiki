@@ -44,6 +44,9 @@ The project's guiding hypothesis is that computational thinking should be taught
 ## Claims
 
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate
+
 ## Related Strategies
 
 - [Connect computer science learning to Appalachian ingenuity and community identity to move it from novelty to change](connect-ct-to-appalachian-ingenuity.md)

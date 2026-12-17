@@ -40,9 +40,6 @@ A four-hour simulation-based ABCDE training session within a three-week emergenc
 - [Peer Assessment Observation Improves In Training Performance](../claims/peer-assessment-observation-improves-in-training-performance.md) [+M]
 - [Peer Assessment No Retention Benefit Two Weeks](../claims/peer-assessment-no-retention-benefit-two-weeks.md) [+M]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing the four-hour session as cognitive introduction (Learn), video expert demonstration (See), mannequin megacode practice (Practice), and checklist scoring against a fixed acceptability standard with a global-rating threshold (Prove)
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Introduction** (orient): no wiki element named. Opens the four-hour ABCDE session within the three-week emergency medicine course.

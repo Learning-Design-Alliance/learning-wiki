@@ -57,6 +57,9 @@ Scaffolding works because it keeps task demands within working memory limits whi
 5. Fade support progressively — reduce prompt specificity, then frequency, then remove entirely — as independent success is demonstrated [Fading support promotes transfer of responsibility.](../claims/fading-support-promotes-transfer-of-responsibility.md) [+M].
 6. Assess independent performance without the scaffold before declaring the goal met.
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Scaffold the task
+
 ## Related Strategies
 
 - [Worked examples](../principles/worked-examples.md) — a scaffold in problem-solving contexts; the example-to-problem sequence is a fading schedule [Worked examples reduce unnecessary search for novices.](../claims/worked-examples-reduce-novice-search.md) [+M]

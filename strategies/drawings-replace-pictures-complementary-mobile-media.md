@@ -41,6 +41,9 @@ A concrete implementation of the complementary-media recommendation: when learne
 - [Redundancy effect on comprehension: TP and TO conditions outperformed the TPO condition in a mobile learning experiment](../claims/redundancy-effect-comprehension-mobile-learning.md) [+M]
 - [No split-attention difference in comprehension or learning efficiency between text+picture on a mobile device and text on a mobile device plus real objects](../claims/no-split-attention-effect-mobile-text-picture-versus-text-real-objects.md) [~W]
 
+## Related Patterns
+- [Multimedia Learning](../patterns/multimedia-learning.md): carries out Configure the candidate
+
 ## Related Strategies
 
 - [Illustrate Through Multiple Media](illustrate_through_multiple_media.md)

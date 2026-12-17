@@ -45,6 +45,9 @@ The authors recommend promoting their combined online-to-offline and problem-bas
 - [Nephrology residency trainees taught with O2O/PBL scored higher on theoretical knowledge examinations than trainees taught with lecture-based teaching](../claims/o2o-pbl-higher-theory-scores-nephrology-residency.md) [+W]
 - [Teaching satisfaction did not differ significantly between O2O/PBL and LBT trainees across five surveyed aspects](../claims/o2o-pbl-teaching-satisfaction-no-difference-nephrology.md) [~W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Knowledge preparation, Case analysis
+
 ## Related Strategies
 - 
 

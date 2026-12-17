@@ -50,6 +50,9 @@ Based on the finding that skills and experience, not traits, predict DT-aligned 
 - [Trait-based DT dispositions add no incremental explanatory value for teaching behaviours once skills are controlled](../claims/trait-based-dt-dispositions-no-incremental-value.md) [+W]
 - [Trait-based DT competencies relate to teaching behaviours indirectly and fully through skill-based competencies](../claims/trait-dt-full-mediation-through-skills.md) [+W]
 
+## Related Patterns
+- [Professional Development](../patterns/professional-development.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Direct faculty development funding for a multiplier effect rather than standalone student workshops](faculty-development-multiplier-effect-strategy.md)

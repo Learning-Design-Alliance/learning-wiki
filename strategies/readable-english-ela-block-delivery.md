@@ -38,6 +38,9 @@ In the qualifying study, the intervention was delivered "as a whole class and in
 - Reading fluency
 - Reading comprehension
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Targeted Small-Group Intervention
+
 ## Related Strategies
 
 - [Pair program adoption with two days of initial training and weekly coaching meetings](readable-english-training-and-weekly-coaching.md)

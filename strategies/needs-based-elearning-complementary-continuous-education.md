@@ -47,6 +47,9 @@ The authors recommend extending their approach — needs assessment, expert-vali
 - [Most operating room nurses scored at the very poor knowledge level on placement tests before training](../claims/placement-test-baseline-very-poor-levels.md) [+W]
 - [Overall knowledge scores of operating room nurses rose significantly after needs-based leveled web-application e-learning](../claims/webapp-elearning-knowledge-gain-or-nurses.md) [+W]
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Segmented presentation
+
 ## Related Strategies
 
 - [Use virtual simulation games as a preliminary or complementary method to face-to-face simulation and clinical practice](vsg-as-preliminary-or-complementary-simulation.md)

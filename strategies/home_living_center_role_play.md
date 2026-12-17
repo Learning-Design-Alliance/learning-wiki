@@ -59,6 +59,9 @@ Role play in a familiar, realistic setting lets learners externalize and rehears
 4. Coach in the moment: pause to ask "What is your character feeling right now? How can you show it?" ([Coaching](../elements/coaching.md))
 5. Close with a [Check-In](../elements/check-in.md) and individual reflection: learners name the emotions they portrayed, what caused them, and what they noticed about others' characters ([Application](../elements/application.md), [Practice](../elements/practice.md)).
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Acting-Role-Play](acting-role-play.md) — the broader strategy; the home living center is a themed, early-childhood instantiation of it

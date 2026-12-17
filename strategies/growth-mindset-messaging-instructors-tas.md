@@ -46,6 +46,9 @@ Based on the finding that agreeing with the gender stereotype correlates with de
 - [The gender gap on the FCI is largest between male and female students who agree with the gender stereotype](../claims/gender-gap-largest-among-stereotype-agreeers.md) [+W]
 - [Female introductory physics students who agree with the gender stereotype perform worse on the FCI than female students who disagree, especially in calculus-based courses](../claims/female-stereotype-agreement-lower-fci-performance.md) [+M]
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe
+
 ## Related Strategies
 
 - [Instructors and TAs should avoid propagating gender stereotypes and message that physics success comes from effort and deliberate practice](instructors-avoid-propagating-gender-stereotypes-strategy.md)

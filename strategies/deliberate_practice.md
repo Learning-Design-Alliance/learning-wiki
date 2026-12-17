@@ -59,6 +59,9 @@ Deliberate practice reframes practice time as a design problem: the quality of t
 5. Repeat with adjustment until the component is stabilized, then reintegrate into whole-task performance ([Practice](../elements/practice.md)).
 6. Distribute future practice of the component over time rather than massing it ([Spaced Repetition](../elements/spaced-repetition.md)).
 
+## Related Patterns
+- [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): carries out Rewind and repeat
+
 ## Related Strategies
 
 - [Spaced Practice](../principles/spaced-learning.md) — distributes deliberate practice sessions for durable retention

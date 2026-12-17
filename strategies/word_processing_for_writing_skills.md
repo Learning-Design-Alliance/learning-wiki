@@ -61,6 +61,9 @@ Word processing shifts writing from a product to a process: revision cost drops 
 5. **Revise and reflect.** Learners act on feedback and briefly annotate their major changes, making revision decisions explicit ([Application](../elements/application.md)).
 6. **Review the process.** Use version history to discuss how the text evolved, reinforcing that writing is iterative.
 
+## Related Patterns
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out the whole pattern
+
 ## Related Strategies
 - Peer review and structured feedback routines — word processing provides the medium that makes iterative peer feedback logistically feasible
 - Process writing workshop approaches — the word processor is the infrastructure for draft–feedback–revision cycles

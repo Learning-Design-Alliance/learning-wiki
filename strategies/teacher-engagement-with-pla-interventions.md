@@ -51,6 +51,9 @@ The article's central recommendation is that teachers be engaged with predictive
 - [Teachers perceived OUA as useful and easy to use, with positive cognitive evaluations suggesting low academic resistance](../claims/teachers-perceive-oua-useful-easy.md) [+W]
 - [Predictive learning analytics can generate early warnings of dropout risk and trigger targeted interventions in adult education](../claims/predictive-analytics-early-warning-dropout-adults.md) [+W]
 
+## Related Patterns
+- [Mentor Support in Self-Paced Online Learning](../patterns/mentor-support-in-self-paced-online-learning.md): carries out Triggered outreach
+
 ## Related Strategies
 
 - [Use discussion analytics to alert instructors about students who may need more assistance](instructor-alerts-from-discussion-analytics.md)

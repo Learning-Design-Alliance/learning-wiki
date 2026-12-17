@@ -43,6 +43,9 @@ The authors advise that because immersion in IBL "may not be effective for stude
 - [Immersion in IBL improves student teachers' self-reported understanding of the interpretative nature of historical research](../claims/ibl-immersion-improves-understanding-historical-inquiry.md) [+W]
 - [Student teachers' value for procedural knowledge goals and self-efficacy for inquiry rose significantly from pre-test to post-test, while value for substantive knowledge goals did not change, in one uncontrolled pre-post study of immersion in inquiry-based learning](../claims/immersion-ibl-increases-procedural-knowledge-goals-self-efficacy.md) [+W]
 
+## Related Patterns
+- [Assumption Surfacing and Revision](../patterns/assumption-surfacing-and-revision.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Teacher AI professional development should pair readiness-building with structured engagement with attribution and pedagogy](pd-pairs-readiness-with-attribution-engagement.md)

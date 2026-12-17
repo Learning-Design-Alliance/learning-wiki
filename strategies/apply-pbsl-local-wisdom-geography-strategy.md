@@ -45,6 +45,9 @@ The article recommends that "teachers, lecturers and practitioners of geography 
 - [Scientific writing gains varied across rubric indicators: the PBSL group was higher on six indicators and the control group higher on two](../claims/pbsl-writing-indicator-differences.md) [~W]
 - [Experimental classes taught with local-wisdom-based social studies materials scored higher on knowledge than control classes after one semester](../claims/local-wisdom-materials-higher-knowledge-ttest.md) [+W]
 
+## Related Patterns
+- [Project-Based Learning](../patterns/project-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Lecturers apply collaborative, innovative, local wisdom-based learning models to develop students' 21st century skills](apply-collaborative-local-wisdom-models-strategy.md)

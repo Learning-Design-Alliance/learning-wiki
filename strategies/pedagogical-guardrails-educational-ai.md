@@ -39,6 +39,9 @@ The paper recommends that developers of educational AI treat the purpose of AI i
 - genuine capability development rather than superficial task completion
 - preventing metacognitive offloading
 
+## Related Patterns
+- [AI Tutoring](../patterns/ai-tutoring.md): carries out Configure the tutor
+
 ## Related Strategies
 
 - [Embed AI as a learning partner and redesign assessments for AI-rich contexts](ai-learning-partner-assessment-redesign-strategies.md)

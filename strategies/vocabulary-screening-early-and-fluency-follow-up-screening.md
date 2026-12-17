@@ -45,6 +45,9 @@ The article recommends screening practices at two points. In early grades, "The 
 - [Fluency difficulties are more common than vocabulary difficulties among adolescents with low reading comprehension](../claims/fluency-difficulties-more-common-than-vocabulary.md) [+W]
 - [Despite an average of 94 well-implemented intervention sessions, students remained about one standard deviation below national norms in reading comprehension with low vocabulary](../claims/students-remained-sd-behind-norms-after-94-sessions.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Address fluency and word-meaning deficits before or alongside higher-order comprehension strategy instruction for struggling adolescent readers](foundational-skills-before-comprehension-strategies-adolescents.md)

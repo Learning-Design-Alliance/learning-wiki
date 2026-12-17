@@ -41,9 +41,6 @@ The curriculum comprised three SCORM 2004 e-learning courses (Job Site Safety Pl
 ### Claims
 - Proficiency Based Progression Training Paradigm [+M]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing the utility-crew curriculum as cognitive pre-learning (three e-learning modules gated at a 90% pass mark), then feedback-rich hands-on practice in the constructed underground-services simulation area, then performance assessment against fixed checklist benchmarks with trained raters before real-world work
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **E-learning modules** (instruct & gate): [Mastery Progression](../elements/mastery-progression.md). Complete the three SCORM courses with animated narrated walkthroughs and pass the 90% multiple-choice benchmark before moving on.

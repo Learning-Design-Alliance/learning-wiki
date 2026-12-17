@@ -40,6 +40,9 @@ The article recommends adopting computer-based simulations for chemistry instruc
 ## Claims
 
 
+## Related Patterns
+- [Linked Multiple Representations](../patterns/linked-multiple-representations.md): carries out World view
+
 ## Related Strategies
 
 - [Chemistry teachers should employ varied effective pedagogies, especially inquiry-based and problem-based approaches, supplemented with visualization and real-world materials](employ-varied-effective-chemistry-pedagogies.md)

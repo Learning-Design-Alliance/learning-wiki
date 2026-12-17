@@ -45,6 +45,9 @@ The article presents four common Cooperative Learning activities as concrete str
 ## Claims
 
 
+## Related Patterns
+- [Think-Pair-Share](../patterns/think-pair-share.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use named cooperative learning structures adapted to adult classrooms, including Student Team Learning, Think-Pair-Share, Jigsaw, Teaming Together, and Group Investigation](cooperative-structures-for-adult-classrooms.md)

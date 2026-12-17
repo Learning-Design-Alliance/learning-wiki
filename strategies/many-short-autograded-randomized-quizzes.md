@@ -41,6 +41,9 @@ Once automatic grading removed the grading burden, the author switched from abou
 - [Automatically graded online exercises with unlimited attempts were frequently used by students, saving instructor grading time](../claims/automatic-grading-unlimited-exercise-attempts.md) [+W]
 - [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](../claims/classroom-quizzing-improves-exam-performance-across-grades-and-content.md) [+W]
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Low-stakes quiz
+
 ## Related Strategies
 
 - [Pair automated online problem-set quizzes with lectures, with rapid scored feedback and immediate posting of solutions](automated-online-quiz-rapid-feedback-strategy.md)

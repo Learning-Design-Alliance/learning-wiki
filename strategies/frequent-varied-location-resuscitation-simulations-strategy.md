@@ -42,6 +42,9 @@ The authors recommend repeated, distributed delivery of this brief simulation: "
 - [In situ simulation improved teamwork behaviours in 12 of 14 domains during the simulation phase, but benefits returned to baseline when the program was discontinued](../claims/in-situ-simulation-teamwork-gains-lost-without-continuation.md) [+M]
 - [The 2025 framework recommends simulation-based training as a means of maintaining procedural knowledge and skills](../claims/shm-2025-recommends-simulation-based-training-procedural-maintenance.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Use standalone VR for repeated self-directed skill maintenance between certification cycles](standalone-vr-skill-maintenance-strategy.md)

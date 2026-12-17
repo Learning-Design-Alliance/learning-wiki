@@ -58,6 +58,9 @@ Impressions First is a form of [Activation](../principles/activation.md): elicit
 4. Name and cluster recurring impressions on the board; note genuine disagreements as questions worth investigating.
 5. Proceed into analysis or craft study, returning to the recorded impressions as evidence of how understanding evolved.
 
+## Related Patterns
+- [Develop Understanding](../patterns/develop-understanding.md): carries out Elicit prior thinking
+
 ## Related Strategies
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — the broader family this strategy belongs to; Impressions First applies activation to literary and mentor texts
 - [Annotating](../principles/annotating.md) — a written form of first impressions that leaves a trace in the text itself

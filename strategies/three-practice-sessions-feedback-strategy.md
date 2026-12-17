@@ -42,6 +42,9 @@ The article recommends structuring standardized assessment training around repea
 - [Both online and offline FMA-LE training groups significantly improved overall scoring accuracy from first practice to final test](../claims/fma-le-scoring-accuracy-improves-with-training.md) [+M]
 - [Scoring accuracy reaches its peak by the third practice session, with no further significant gains afterward](../claims/third-practice-session-learning-threshold.md) [+M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Train faculty and students in rubric use with calibration strategies to maximize agreement and self-assessment accuracy](rubric-calibration-training-strategy.md)

@@ -71,6 +71,9 @@ Explicit teaching reduces ambiguity about what success looks like and lowers the
 4. Move to guided practice, then independent practice, fading support as competence grows.
 5. Close the lesson by revisiting what was covered and connecting it to the success criteria and prior learning.
 
+## Related Patterns
+- [Direct Instruction](../patterns/direct-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Direct Instruction](../patterns/direct-instruction.md) — the highly scripted pattern that explicit teaching generalizes from

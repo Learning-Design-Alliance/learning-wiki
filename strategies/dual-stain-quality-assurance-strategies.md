@@ -42,6 +42,9 @@ The authors propose concrete quality-assurance activities for laboratories imple
 - [Discordant dual stain results were mostly slides scored positive by novices but negative by the expert, sometimes explained by strong background staining obscuring single positive cells](../claims/discordance-driven-by-background-staining.md) [+W]
 - [Novice cytotechnicians achieved good overall concordance with an expert in p16/Ki67 dual stain interpretation of slides from older women (κ = 0.68; 84% agreement), slightly below the manufacturer-recommended ≥90%](../claims/novice-expert-dual-stain-concordance-good-overall.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 - 
 

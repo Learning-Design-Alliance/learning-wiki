@@ -42,6 +42,9 @@ The article proposes simulation-based acquisition of AI tool use skills: 'Expert
 
 - [Physicians need awareness that AI tools can negatively influence their cognitive processes, including over-reliance on AI-generated advice](../claims/ai-tools-negative-cognitive-influence-physicians.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Practise prompt engineering through simulations, prompt-a-thons and scenario exercises to obtain accurate LLM outputs](prompt-engineering-practice-simulations-prompt-a-thons.md)

@@ -52,6 +52,9 @@ This strategy structures each IWB/CRL session around the serial-cue method: one 
 - [Students from third to sixth year overwhelmingly expressed need for more courses on diagnostic test ordering and interpretation](../claims/student-demand-more-test-ordering-courses.md) [~W]
 - [All students improved over time in hypothesis-test alignment, indication specification, and extra-clinical sign identification regardless of group](../claims/time-effect-improvement-both-groups.md) [~W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 - 
 

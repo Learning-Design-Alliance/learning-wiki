@@ -36,6 +36,9 @@ The report describes a training approach in which "Teachers can be trained on th
 ### Target Learning Goals
 - implementing interactive shared book reading techniques with young children
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See, Practice
+
 ## Related Strategies
 - 
 

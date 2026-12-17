@@ -46,6 +46,9 @@ The authors recommend applying their framework and Structural Model 1 in educati
 - [Academic engagement and regulation of behavior and context show incremental validity over cognitive predictors of university GPA](../claims/engagement-and-behavior-context-regulation-incremental-validity.md) [+W]
 - [A reduced set of non-cognitive factors alone explains 17–25% of the variance in university GPA across three years of a degree](../claims/noncognitive-factors-explain-17-25-percent-gpa-variance-three-years.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Diagnose needs
+
 ## Related Strategies
 
 - [MTSS wraparound services with adequate counseling ratios and continuous improvement monitoring](mtss-wraparound-services-counseling-ratio.md)

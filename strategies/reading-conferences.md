@@ -79,6 +79,9 @@ Reading conferences operationalize individualized instruction within a workshop 
 5. **Provide specific, actionable feedback** at the process level — what the learner did and what to try next — not generic praise [Feedback is most effective when directed at the task and process rather than the person.](../claims/feedback-most-effective-at-task-and-process-levels.md) [+S].
 6. **Record and follow up** — log the teaching point, then check on it in the next conference, creating a feedback loop ([Assessment](../elements/assessment.md) for learning).
 
+## Related Patterns
+- [Workshop Model](../patterns/workshop-model.md): carries out Work session
+
 ## Related Strategies
 - [5-minute_writing_conferences](5-minute_writing_conferences.md) — the same conferring structure applied to writing; the two are often paired in workshop classrooms
 - Conferring shares its one-on-one coaching logic with [Coaching](../elements/coaching.md) as an element

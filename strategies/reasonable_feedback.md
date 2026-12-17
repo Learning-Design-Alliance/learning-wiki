@@ -56,6 +56,9 @@ Feedback has among the largest documented effects on achievement, but only when 
 3. Have the student record the goal and revisit it before the next attempt ([Check-Ins](../principles/check-ins.md)).
 4. Require application: the next draft or task must show movement on the goal, and feedback on the new attempt should acknowledge that movement.
 
+## Related Patterns
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out Expert feedback
+
 ## Related Strategies
 - [Action-oriented feedback](action-oriented-feedback.md) — reasonable feedback is a scoping discipline applied to action-oriented comments
 - [5-minute writing conferences](5-minute_writing_conferences.md) — a natural setting for delivering one-focus feedback orally

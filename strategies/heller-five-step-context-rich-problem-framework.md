@@ -41,6 +41,9 @@ Heller and colleagues formalized problem-solving tasks into "a coherent framewor
 - [Novice and expert problem solvers differ in how they characterize complex problems and in the skills they employ](../claims/expert-novice-differences-complex-problem-characterization.md) [+W]
 - [Following a formal problem-solving rubric without activating sense-making intuition can produce nonsense, even by professionals](../claims/rubric-without-intuition-produces-nonsense.md) [-W]
 
+## Related Patterns
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Five-Stage Problem-Solving Model](five-stage_problem-solving_model.md)

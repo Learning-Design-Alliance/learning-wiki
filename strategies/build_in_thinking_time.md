@@ -57,6 +57,9 @@ Thinking time converts discussion from a race to respond into a structured seque
 4. Open [Practice](../elements/practice.md) in pairs: each partner speaks in turn, starting from their prepared answer.
 5. Debrief to whole class, drawing on prepared contributions to raise the floor of participation.
 
+## Related Patterns
+- [Think-Pair-Share](../patterns/think-pair-share.md): carries out Think alone
+
 ## Related Strategies
 
 - Cold calling with preparation — thinking time makes cold calling equitable by guaranteeing everyone has something to say

@@ -45,9 +45,6 @@ The review proposes a structured, competency-based training pathway for novice r
 - [Expert Anchored Vr Benchmarks Modifiable](../claims/expert-anchored-vr-benchmarks-modifiable.md) [+M]
 - [R Osats Construct Validity Benchmark 14](../claims/r-osats-construct-validity-benchmark-14.md) [+M]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): structuring the novice surgeon's pathway as sequential stages—observation of experts, feedback-rich dry/wet-lab practice, competency-gated assessment, then supervised console work before independent practice
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Observe experts** (Observe): [Observation Shadowing](../elements/observation-shadowing.md). Start the pathway by watching expert robotic surgery before any hands-on role.

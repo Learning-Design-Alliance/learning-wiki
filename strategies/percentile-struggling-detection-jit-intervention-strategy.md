@@ -42,6 +42,9 @@ The article describes an implementable detection-and-intervention strategy for p
 - [Just-in-time interventions had no significant effects on course dropout rates or scores](../claims/jit-interventions-no-effect-scores-dropout.md) [-W]
 - [RFC just-in-time interventions significantly increase the rate of Requests for Comments by students in a programming MOOC](../claims/rfc-intervention-increases-help-requests-mooc.md) [+W]
 
+## Related Patterns
+- [Mentor Support in Self-Paced Online Learning](../patterns/mentor-support-in-self-paced-online-learning.md): carries out Triggered outreach
+
 ## Related Strategies
 
 - [Identify struggling students early from in-unit assignment interactions and provide timely personalized support](early-identification-of-struggling-students-from-in-unit-interactions.md)

@@ -41,6 +41,9 @@ In the debriefing stage, the facilitator reiterates the simulation objective, in
 
 - [Filmed simulation validation showed briefing actions matched the checklist and the debriefing domain received 100% favorable expert responses](../claims/filmed-simulation-validation-briefing-debriefing.md) [~W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Debriefing](debriefing.md)

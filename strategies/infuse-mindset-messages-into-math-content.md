@@ -46,6 +46,9 @@ The article argues that much mindset research changed students' beliefs outside 
 - [Students who took the mathematical-mindset MOOC achieved significantly higher scores on SBAC mathematics assessments than control students](../claims/mooc-treatment-higher-sbac-math-scores.md) [+M]
 - [Growth-mindset interventions have weak average effects on achievement, including a negligible GPA gain (d = 0.11) for lower-achieving US ninth-graders in one preregistered national trial](../claims/growth-mindset-improves-achievement.md) [-M]
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe
+
 ## Related Strategies
 
 - [Build active engagement into MOOCs through frequent prompts to answer, comment, and interact](active-engagement-in-mooc-design.md)

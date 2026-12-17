@@ -46,6 +46,9 @@ On the basis of strongly positive student evaluations, the authors recommend tha
 - [Students rated the training method positively, with 71% stating aims were clearly defined and 83% rating demonstrations clear and detailed, but 48% found the time allotted to practice not fully satisfactory](../claims/simulation-lab-method-ratings-practice-time-insufficient.md) [+W]
 - [Students rated trainers highly, with the highest average values for approachability (4.5) and cooperativeness (4.75)](../claims/trainers-rated-high-approachability-cooperativeness.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Embed simulation-based scenarios into the curriculum as structured learning modules with guided debriefings and reflective exercises](simulation-modules-debriefing-strategy.md)

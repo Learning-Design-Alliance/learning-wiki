@@ -42,6 +42,9 @@ Faculty recommendations and the reviewed literature support extensive use of int
 - [Physics faculty attribute student difficulty in quantum physics chiefly to its abstract, non-intuitive nature and, for some, to heavy mathematical demands](../claims/faculty-attribute-qp-difficulty-abstractness-math.md) [+W]
 - [Many students in quantum physics courses endorse mechanistic (Newtonian) statements about electrons and atomic structure that quantum theory contradicts](../claims/students-endorse-mechanistic-qp-statements.md) [+W]
 
+## Related Patterns
+- [Linked Multiple Representations](../patterns/linked-multiple-representations.md): carries out World view (anchor)
+
 ## Related Strategies
 
 - [Avoid classical-physics framing and the Bohr atom model when introducing quantum concepts such as electron orbits](avoid-bohr-model-and-classical-references-in-qp.md)

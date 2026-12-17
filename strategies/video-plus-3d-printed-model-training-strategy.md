@@ -44,6 +44,9 @@ The article's training recipe: all groups first viewed a standard instructional 
 - [Operation time on the 3D-printed simulation model decreases across repeated training sessions and plateaus by the fifth session](../claims/repeated-3d-simulation-training-reduces-operation-time.md) [+W]
 - [High-fidelity simulation methods (simulators, 3D models, cadaver-based practice) are associated with superior Acquisition retention, though some studies report contradictory findings](../claims/high-fidelity-simulation-associated-with-superior-acquisition-retention.md) [+M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See (show expert performance): Demonstration, Practice (rehearse with feedback): Simulation
+
 ## Related Strategies
 
 - [Structured simulation session combining an instructional video demonstration with hands-on endoscopic stapes surgery on a patient-specific 3D-printed simulator, scored with modified OSATS](3dst-training-session-structure-strategy.md)

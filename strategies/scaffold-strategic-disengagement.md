@@ -44,6 +44,9 @@ The authors argue disengagement can be purposeful, goal-oriented self-regulation
 - [Process mining showed LPK students began with preparatory tasks and achieved a higher proportion of correct decisions, while HPK students skipped preparation and increasingly took advanced tasks](../claims/process-mining-correct-decision-lpk.md) [+W]
 - [Self-regulated learning improves achievement](../claims/self-regulated-learning-improves-achievement.md) [+M]
 
+## Related Patterns
+- [Self-Regulated Learning](../patterns/self-regulated-learning.md): carries out Prompt at natural pauses
+
 ## Related Strategies
 
 - [Adaptive systems should deliver prior-knowledge-tailored discrepancy prompts and regular self-assessment calibration prompts](pk-tailored-discrepancy-prompts.md)

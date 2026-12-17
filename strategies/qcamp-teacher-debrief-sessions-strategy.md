@@ -40,6 +40,9 @@ During the teacher camp, debrief sessions were intentionally placed throughout t
 
 - [Teachers reported strong positive impacts after the QCaMP teacher camp, including increased confidence delivering quantum, computing, math, and physics instruction](../claims/qcamp-teacher-survey-positive-impacts.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [After Action Review](after-action-review.md)

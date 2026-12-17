@@ -48,6 +48,9 @@ In the discussion the authors recommend sequencing behaviourist and cognitive ap
 - [Patients cared for by programmed-instruction students reported higher satisfaction than patients cared for by traditionally taught students](../claims/programmed-instruction-patient-satisfaction.md) [+W]
 - [Programmed instruction improved nursing students' general self-efficacy more than traditional teaching, though the authors caution the contribution cannot be isolated](../claims/programmed-instruction-self-efficacy-gses.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 
 - [Tiered ECE implementation: virtual and case-based learning first, then simulated patient interaction, then supervised real patient contact](tiered-ece-implementation-strategy.md)

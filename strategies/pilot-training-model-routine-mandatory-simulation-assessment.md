@@ -47,6 +47,9 @@ The review proposes that further investigation and deployment of ultrasound simu
 - [Meta-analysis finds a favorable effect of high-fidelity ultrasound simulation training on accuracy of fetal biometry in obstetric ultrasound](../claims/simulation-favorable-effect-fetal-biometry-accuracy.md) [+M]
 - [All four meta-analyzed studies reported positive effects of simulator training on novice performance, in CRL and FL measurement regardless of simulator model](../claims/simulator-training-positive-effect-crl-fl-novices.md) [+M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 - 
 

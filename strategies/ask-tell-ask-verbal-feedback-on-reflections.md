@@ -44,6 +44,9 @@ After each daily reflective activity, the same facilitator read students' reflec
 - [Feedback-integrated reflection yielded higher percentage and normalized learning gains than reflection alone (78.77% vs 35.43%; NLG 69.07% vs 29.18%)](../claims/learning-gains-nlg-feedback-integrated-reflection.md) [+W]
 - [Scores in both the feedback-integrated reflection and reflection-alone groups were significantly higher at post-test than at pre-test](../claims/within-group-significant-improvement-both-groups.md) [+W]
 
+## Related Patterns
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out Expert feedback
+
 ## Related Strategies
 
 - [One-on-One Conference](one-on-one_conference.md)

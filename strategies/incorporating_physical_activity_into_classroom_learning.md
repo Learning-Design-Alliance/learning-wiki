@@ -57,6 +57,9 @@ Movement-based instruction works when the physical activity is *semantically con
 4. Follow enactment with seated consolidation — labeling, writing, or [Application](../elements/application.md) to a new problem — so the motor encoding is connected to symbolic representation.
 5. Use short activity breaks between instructional blocks when content itself is not movement-compatible, and re-establish attention before resuming instruction.
 
+## Related Patterns
+- [Physically Active Lessons](../patterns/physically-active-lessons.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Act It Out](act_it_out.md) — a specific enactment technique for narratives and processes

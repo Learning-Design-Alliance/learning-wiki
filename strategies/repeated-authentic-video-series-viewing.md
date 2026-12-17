@@ -44,6 +44,9 @@ The article recommends exposing learners to authentic recorded models: "Educator
 - [Experimental-group mean prosodic scores rose from 58.2 to 70.6 while control-group means rose only from 59.85 to 61.1](../claims/descriptive-gain-videos-vs-traditional.md) [+M]
 - [Within the experimental group, pre-to-post gains in prosodic ability were significant, while the control group's pre-to-post change was not](../claims/paired-gains-experimental-significant-control-not.md) [+M]
 
+## Related Patterns
+- [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): carries out Guided viewing
+
 ## Related Strategies
 
 - [Use movies or TV series clips so learners notice how formulaic sequences are used among speakers](tv-series-clips-fs-noticing-strategy.md)

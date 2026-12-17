@@ -47,6 +47,9 @@ Pre-questioning introduces "a summary that echoes the text content," after which
 - [The review reports that readers' proficiency, not the kind of schemata activated, moderates the benefit of pre-reading approaches](../claims/proficiency-moderates-prereading-benefit.md) [~W]
 - [The review reports vocabulary pre-teaching was less effective than pictorial context and pre-questioning in prior EFL studies](../claims/vocabulary-preteaching-less-effective-than-other-prereading-strategies-prior-studies.md) [+W]
 
+## Related Patterns
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): carries out Elicit questions
+
 ## Related Strategies
 
 - [Pre Questioning](pre-questioning.md)

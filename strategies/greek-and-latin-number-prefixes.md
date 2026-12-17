@@ -58,6 +58,9 @@ Number prefixes are among the highest-frequency, most transportable morphemes in
 4. Have students analyze and generate words in pairs, then verify meanings in context — analysis must end in connected reading, not the chart alone.
 5. Revisit the prefix set briefly across subsequent lessons (2–5 minute reviews) rather than one massed lesson [Distributed practice improves retention.](../claims/spaced-practice-improves-retention.md) [+S].
 
+## Related Patterns
+- [Part-Based Decomposition of Complex Terms](../patterns/part-based-decomposition-of-complex-terms.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Acronyms and acrostics](acronyms_and_acrostics.md) — a complementary mnemonic technique for anchoring the prefix set itself

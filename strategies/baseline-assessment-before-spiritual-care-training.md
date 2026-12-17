@@ -45,6 +45,9 @@ The article recommends that organizations first measure nurses' readiness and co
 - [Hospital-type differences vary by RSIPAS subscale: general-hospital nurses higher on self-efficacy and attitudes, psychiatric nurses higher on perceived feasibility, with no difference on behaviors](../claims/rsipas-subscale-hospital-differences.md) [+W]
 - [Twelve factors are significantly associated with nurses' spiritual care competency (p < 0.01)](../claims/twelve-factors-influence-nurse-spiritual-care-competency.md) [+W]
 
+## Related Patterns
+- [Competency-Based Learning](../patterns/competency-based-learning.md): carries out Elicit a starting response
+
 ## Related Strategies
 
 - [Build spiritual care competency through team learning and multidisciplinary collaboration with religious/spiritual care professionals](multidisciplinary-team-approach-spiritual-care.md)

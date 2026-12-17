@@ -40,6 +40,9 @@ A simple, effective talking strategy for even very large classes: ask students t
 
 - [Active-learning techniques improve STEM student performance relative to traditional lecture, including reduced failure and withdrawal among underrepresented groups](../claims/active-learning-outperforms-lecture-stem.md) [+W]
 
+## Related Patterns
+- [Peer Instruction](../patterns/peer-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Clicker Questions](clicker-questions.md)

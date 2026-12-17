@@ -41,6 +41,9 @@ The article's peer tutor preparation involved selecting six phase 2 MBBS student
 - [Peer tutors using Peyton's four-step method taught basic suturing skills to undergraduates as effectively as faculty, with no significant OSCE score difference between PAL and FAL groups](../claims/pal-fal-equivalent-suturing-osce.md) [+W]
 - [Students trained by peer tutors reported significantly higher confidence in performing suturing in the skill lab and on real patients than faculty-trained students](../claims/pal-higher-confidence-suturing.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 
 - [Integrate theory with clinical practice through coordinated planning and structured procedural teaching methods such as Peyton's four-step approach](theory-clinical-integration-peyton-four-step.md)

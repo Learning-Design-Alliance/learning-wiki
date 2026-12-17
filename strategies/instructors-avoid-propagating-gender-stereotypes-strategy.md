@@ -43,6 +43,9 @@ The article recommends using its findings in professional development for physic
 - [Male students' FCI performance shows no difference by stereotype agreement in calculus-based physics](../claims/male-performance-unrelated-to-stereotype-agreement.md) [+W]
 - [Only a small minority of introductory physics students endorse the stereotype that men generally perform better in physics than women](../claims/gender-stereotype-belief-prevalence-7-13-percent.md) [+W]
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe
+
 ## Related Strategies
 
 - [Instructors and TAs should send the message that physics success is determined by effort and learning strategies rather than innate traits](growth-mindset-messaging-instructors-tas.md)

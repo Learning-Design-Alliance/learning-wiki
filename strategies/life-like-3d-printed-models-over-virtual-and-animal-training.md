@@ -46,6 +46,9 @@ The authors recommend replacing wet lab animal models and virtual simulators wit
 - [Porcine heart tissue measurements guided development of a PVA model material with breaking strength of 20 MPa, elastic modulus of 0.17 MPa, and 85% moisture content that realistically simulated heart tissue](../claims/pva-cardiac-model-material-biotexture-parameters.md) [+W]
 - [Surgeons trained on a 3D-printed biliary-enteric anastomosis model complete the procedure on an animal model faster than surgeons trained by video observation or general suture practice](../claims/3d-printed-model-training-shorter-transfer-operation-time.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Replace live animal and cadaver robotic surgery training with validated synthetic organ models, enabled by scalable mass production](scale-mass-production-synthetic-models.md)

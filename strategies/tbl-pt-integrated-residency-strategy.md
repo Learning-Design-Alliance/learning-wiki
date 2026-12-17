@@ -52,6 +52,9 @@ The article's TBL+PT intervention combines TBL's readiness-assurance structure w
 - [TBL + peer teaching cohort achieved significantly higher total OSCE clinical skills scores than the traditional cohort](../claims/tbl-pt-higher-total-osce-score-dental-residency.md) [+W]
 - [TBL + peer teaching cohort outperformed the traditional cohort on complex OSCE procedures (pulpotomy, tooth preparation, incision and suturing, curettage, patient intake) but not on routine skills (rubber dam, periodontal probing)](../claims/tbl-pt-osce-complex-not-routine-skills.md) [+W]
 
+## Related Patterns
+- [Team Based Learning](../patterns/team-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Implement TBL for chest radiograph interpretation using pre-class recordings, readiness assurance tests, and the 4S framework](tbl-chest-radiograph-session-implementation-strategy.md)

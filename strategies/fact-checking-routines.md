@@ -57,6 +57,9 @@ Explicit instruction in evaluation routines produces measurable gains in student
 4. **Embed in authentic tasks** — require the routine before citing any source in research or discussion work ([Annotating](../principles/annotating.md) sources with verification notes)
 5. **Debrief failures** — examine cases where the routine caught a false claim and cases where it was skipped, connecting misses to the specific move that was omitted ([Argumentation](../elements/argumentation.md) about why the evidence did or did not hold up)
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 - [A Finder's Guide to Facts](a_finders_guide_to_facts.md) — a published framework for evaluating sources that pairs naturally with a checking routine
 - [Case-Based Learning](case-based-learning.md) — real viral-claim cases provide the varied practice the routine requires

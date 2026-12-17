@@ -45,6 +45,9 @@ The article recommends organizing YouTube integration into three phases, stating
 - [The article's discussion reports an improvement of at least 60% in usage of new words and 50% in listening skills](../claims/youtube-efl-discussion-reported-60-vocab-50-listening-gains.md) [+W]
 - [Teachers of the YouTube-integrated classes reported strong exposure to natural language use and boosted student morale and motivation](../claims/youtube-efl-teacher-reported-authentic-exposure-motivation.md) [+W]
 
+## Related Patterns
+- [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Videos (Pre-Reading)](videos-pre-reading.md)

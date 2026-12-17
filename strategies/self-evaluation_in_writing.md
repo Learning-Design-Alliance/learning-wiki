@@ -60,6 +60,9 @@ Self-evaluation is the self-assessment step within self-regulated writing cycles
 5. Provide feedback on the accuracy of students' self-evaluations, not only on the writing itself ([Provide Feedback](../elements/provide-feedback.md)).
 6. Fade the supports: move from full checklists to student-generated criteria as evaluation skill grows ([Fading](../elements/fading.md)).
 
+## Related Patterns
+- [Self-Regulated Strategy Development (SRSD)](../patterns/self-regulated-strategy-development.md): carries out Independent use with self-monitoring
+
 ## Related Strategies
 
 - [Self-Monitoring](self-monitoring-strategies.md) — the broader self-regulation behavior of which writing self-evaluation is a specific instance

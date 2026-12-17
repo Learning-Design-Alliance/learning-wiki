@@ -43,6 +43,9 @@ The article recommends that future feasibility studies use tools like ENACT-E in
 - [CBR worker competence varied between workers with consistent rankings over time, and those with prior community work experience tended to score higher](../claims/prior-community-work-experience-linked-higher-competence.md) [+M]
 - [A structured feedback-and-reflection cycle (pre-lesson plan review, immediate verbal comments, written feedback, take-up time, and open-ended questioning) supported the mentee's reflective development](../claims/structured-feedback-reflection-cycle-mentoring.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Schedule top-up or refresher sessions after short SBE workshops to maintain knowledge gains](top-up-sessions-maintain-sbe-gains.md)

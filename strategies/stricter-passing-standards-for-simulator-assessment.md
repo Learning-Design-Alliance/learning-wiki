@@ -41,6 +41,9 @@ Because simulator scores run higher than real-patient scores, the article recomm
 - [Obstetric ultrasound residents' simulator assessment scores correlated strongly and positively with their scores on assessments with pregnant volunteers](../claims/simulator-assessment-scores-correlate-with-real-patient-performance.md) [+W]
 - [Residents scored significantly higher on simulator assessments than on assessments with pregnant volunteers at both pre-test and post-test](../claims/simulator-scores-higher-than-real-patient-scores.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove (assess to standard): Performance-Based Assessment
+
 ## Related Strategies
 - 
 

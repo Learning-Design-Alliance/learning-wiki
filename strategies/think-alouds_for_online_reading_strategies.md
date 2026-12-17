@@ -59,6 +59,9 @@ Think-alouds work because they externalize expert strategy use at the moment it 
 5. **Guide practice.** Learners attempt a similar task while verbalizing their own thinking to a partner or in a structured log, with the teacher coaching at decision points.
 6. **Fade support.** Shift from teacher modeling to prompted self-verbalization to silent independent reading, transferring responsibility for strategy deployment to the learner [Fading support promotes transfer of responsibility.](../claims/fading-support-promotes-transfer-of-responsibility.md) [+S].
 
+## Related Patterns
+- [Self-Regulated Strategy Development (SRSD)](../patterns/self-regulated-strategy-development.md): carries out Model it
+
 ## Related Strategies
 - Reciprocal Teaching — the natural extension: students take turns leading strategy application after expert modeling fades
 - Internet Reciprocal Teaching — a directly researched adaptation of reciprocal teaching to online reading comprehension

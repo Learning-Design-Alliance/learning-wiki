@@ -45,6 +45,9 @@ The article recommends that nursing programs integrate simulation-based training
 - [Self-efficacy scores rose from pre-test to post-test after simulation-based training among Vietnamese nursing students, in one single-group study with no comparison group](../claims/simulation-training-increased-self-efficacy-nursing-vietnam.md) [+W]
 - [Critical thinking skills scores rose from pretest to posttest after simulation-based training among Vietnamese nursing students in a single-group pre-post study; the change was not statistically significant](../claims/simulation-training-no-critical-thinking-change-vietnam.md) [-W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Systematically integrate high-fidelity simulation into maternal-newborn courses with faculty development and gender-inclusive support](systematic-hfs-integration-maternal-newborn-courses.md)

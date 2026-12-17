@@ -48,6 +48,9 @@ In the conclusions the article recommends that workplace trainers become acquain
 - [CATM-trained cleaning workers outperformed certified cleaners and supervisors on chemicals-hazard knowledge](../claims/catm-trained-outperform-certified-control.md) [+W]
 - [Switching from written short-answer to multiple-choice test format did not substantially change score levels](../claims/test-format-written-vs-mcq-little-difference.md) [+W]
 
+## Related Patterns
+- [Concept Attainment](../patterns/concept-attainment.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

@@ -74,6 +74,9 @@ The CRAAP Test gives learners a concrete, structured procedure for a judgment ta
 4. Extend beyond the checklist: ask students to verify one factual claim from each site by searching what independent sources say (lateral reading), and compare what this reveals that the checklist missed.
 5. Fade the worksheet over successive tasks so students internalize evaluation as habitual questioning rather than form-filling ([Fading](../elements/fading.md)).
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 
 - **Lateral Reading** — the expert strategy research recommends supplementing or replacing checklist evaluation; leave the page to check the source

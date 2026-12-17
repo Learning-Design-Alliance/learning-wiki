@@ -39,6 +39,9 @@ The implementable delivery recipe the article describes is that “Students meet
 ## Claims
 
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Targeted Small-Group Intervention
+
 ## Related Strategies
 - 
 

@@ -118,7 +118,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Two-stage counterbalanced STEAM curriculum (Lock Science Courses then STEAM-based courses, or reverse)](../designs/two-stage-counterbalanced-steam-curriculum.md)
 - [Interdisciplinary curriculum design crossing physics, computer science, engineering, and mathematics with collaborative projects](../designs/uqtep-interdisciplinary-design.md)
 - [Master's pattern splitting study between education and a specialization, with the thesis discussed in light of educational principles](../designs/uvm-masters-half-education-half-specialization.md)
-- [CDIO-ILB structure: three same-semester courses (one foundational at 50%, two supporting at 25% each) around an industry-driven PBL project](../designs/cdio-ilb-three-course-block-structure.md)
 
 ## Key Sources
 - Benoit Tonnetti and Vanessa Lentillon-Kaestner. (2023). Interdisciplinarity in Physical Education: Effect on Students' Situational Interest. Educ. Sci. 13(4), 373. https://doi.org/10.3390/educsci13040373

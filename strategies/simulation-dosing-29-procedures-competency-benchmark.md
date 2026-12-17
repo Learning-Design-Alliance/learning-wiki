@@ -43,6 +43,9 @@ A training-dosage recommendation derived from the learning curve results: "This 
 - [Novices needed an average of 28.92 ± 4.68 simulated RFA procedures to reach technical competency, after which success improved from 88.2% to 96.7%](../claims/rfa-traps-simulator-29-procedures-competency.md) [+W]
 - [Needle insertion time plateaued at 27.54 s, with 90% of the plateau reached after 21 procedures and early procedure groups significantly slower than the reference group](../claims/needle-insertion-time-plateau-27-5s-21-procedures.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use a 20-case CUSUM-derived threshold to structure training programs for US-guided distal radial artery cannulation](twenty-case-threshold-training-program-dra.md)

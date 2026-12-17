@@ -75,6 +75,9 @@ Direct Instruction manages working memory load by sequencing content in small st
 5. Release to independent [Practice](../elements/practice.md), [Fading](../elements/fading.md) support as fluency develops.
 6. Assess performance and [Fading](../elements/fading.md)-adjust pacing based on mastery data ([Assess Performance](../elements/assess-performance.md)).
 
+## Related Patterns
+- [Direct Instruction](../patterns/direct-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Explicit Teaching](explicit-teaching.md) — the broader principle; DI is its most structured implementation

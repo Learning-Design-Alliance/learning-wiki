@@ -36,6 +36,9 @@ The article recommends that "Readers who benefit from a structured advance organ
 ### Target Learning Goals
 - comprehension of complex expository text
 
+## Related Patterns
+- [Text-Set Reading](../patterns/text-set-reading.md): carries out Orient
+
 ## Related Strategies
 
 - [Pre-Reading Strategies](pre-reading_strategies.md)

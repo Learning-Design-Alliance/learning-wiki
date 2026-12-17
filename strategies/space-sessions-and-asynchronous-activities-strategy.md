@@ -42,6 +42,9 @@ Based on students reporting insufficient time for self-directed learning, the au
 
 - [The full potential of the Moodle platform was not used due to the short course timeline, a missed opportunity for a cross-institution community of inquiry](../claims/moodle-platform-underused-short-timeline.md) [+W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Choose or blend asynchronous and synchronous e-learning based on skills targeted, student and teacher preferences, and organisational needs rather than performance alone](blend-sync-async-by-needs-and-preferences.md)

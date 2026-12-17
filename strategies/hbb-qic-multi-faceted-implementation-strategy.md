@@ -51,6 +51,9 @@ The HBB-QIC is a multi-faceted implementation strategy pairing the two-day Helpi
 - [HBB simulation training significantly increases health care workers' newborn resuscitation knowledge at district hospitals in northern Tanzania](../claims/hbb-training-increases-hcw-knowledge-tanzania.md) [+W]
 - [In a single-group pre-post study, the percentage of neonates not breathing at 1 minute and not appropriately receiving bag and mask ventilation fell from pretraining to post-training](../claims/hbb-training-increases-appropriate-bag-mask-ventilation.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use digital refresher training (VR, video or digital guide) after in-person neonatal resuscitation training to support skills retention in resource-scarce settings](digital-refresher-training-after-in-person-resuscitation-course.md)

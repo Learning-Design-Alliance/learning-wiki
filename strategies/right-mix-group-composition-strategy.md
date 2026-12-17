@@ -47,6 +47,9 @@ Facilitators recommended that grouping, currently based on race and gender, shou
 - [Unequal social status in heterogeneous PBL groups disempowers students and hinders participation and productivity](../claims/heterogeneous-pbl-status-inequality-hinders-participation.md) [-W]
 - [Heterogeneous PBL group learning serves as a transformative academic development tool, including for ESL students](../claims/heterogeneous-pbl-transformative-academic-development.md) [+W]
 
+## Related Patterns
+- [Mentored Small-Group Research Projects](../patterns/mentored-small-group-research-projects.md): carries out Form working groups
+
 ## Related Strategies
 
 - [Managing a PBL class: heterogeneous small groups, facilitator monitoring, and a closing debriefing to correct misconceptions](pbl-class-management-groups-debriefing.md)

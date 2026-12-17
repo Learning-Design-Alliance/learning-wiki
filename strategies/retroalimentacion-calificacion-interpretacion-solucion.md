@@ -38,6 +38,9 @@ Después del botón calificar, el sistema entrega tres capas de retroalimentaci�
 - Comparar las respuestas propias con las soluciones para identiﬁcar discrepancias
 - Fortalecer la capacidad de solución de ejercicios cerrados
 
+## Related Patterns
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): carries out Compare
+
 ## Related Strategies
 - 
 

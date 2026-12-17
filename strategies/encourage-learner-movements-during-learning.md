@@ -48,6 +48,9 @@ The review's discussion translates its six avenues into instructional implicatio
 - [Pointing and tracing gestures improved retention and comprehension over no gesturing (review attributes this to Macken & Ginns, 2014)](../claims/pointing-tracing-gestures-improve-retention-comprehension.md) [+W]
 - [Specific pointing by pedagogical agents was more effective than nonspecific pointing, which beat non-pointing gestures (review attributes this to Li et al., 2019)](../claims/specific-pointing-signaling-more-effective.md) [+W]
 
+## Related Patterns
+- [Physically Active Lessons](../patterns/physically-active-lessons.md): carries out Content-linked movement
+
 ## Related Strategies
 
 - [Use four embodied strategies — gestures, manipulation, body metaphors, and reconstructive eye movements — to ground animation movements in learners' bodies](four-embodied-strategies-dynamic-visualizations.md)

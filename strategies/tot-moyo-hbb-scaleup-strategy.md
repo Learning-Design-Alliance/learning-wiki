@@ -47,6 +47,9 @@ The project used a trainer-of-trainees (TOT) cascade: master trainers at Haydom 
 - [A data-guided HBB QI/simulation intervention increased the proportion of nonbreathing newborns ventilated within 60 seconds from 15.8% to 68.5%, with partial reversal after the intervention ended](../claims/golden-minute-campaign-increased-ventilation-within-60-seconds.md) [+W]
 - [A train-the-trainer, mono-professional simulation-based obstetric training program did not change the combined maternal and perinatal mortality rate in a low-resource referral hospital](../claims/mono-professional-obstetric-simulation-no-combined-mortality-change.md) [-W]
 
+## Related Patterns
+- [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Optimizing MECC TtT delivery: skills-based experiential training, clear cascade expectations, trainer flexibility, and quality-based evaluation](mecc-ttt-optimization-recommendations.md)

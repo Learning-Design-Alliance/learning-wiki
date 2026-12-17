@@ -42,6 +42,9 @@ Because novel techniques are initially performed by few experts and pilgrimage t
 
 - [Most participants favor simulator implementation in endoscopy training, but few have institutional access](../claims/endonix-implementation-attitudes-and-access.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use validated simulators to widen access to Aquablation training where clinical cases and robotic systems are scarce](simulator-training-access-scarce-robotic-procedures.md)

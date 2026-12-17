@@ -79,6 +79,9 @@ PBIS treats behavior as a learnable skill rather than an innate trait, applying 
 6. **Escalate support** for non-responders: function-based individual plans at Tier 3, developed with family input.
 7. **Sustain** through annual staff training, fidelity self-assessment, and celebrating implementation wins — treat adult behavior with the same reinforcement logic as student behavior.
 
+## Related Patterns
+- [Positive Behavioral Interventions And Supports](../patterns/positive-behavioral-interventions-and-supports.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Check-Ins](../principles/check-ins.md) — the Tier 2 Check-In/Check-Out structure is a formalized daily check-in with a consistent adult

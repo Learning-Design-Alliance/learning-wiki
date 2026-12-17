@@ -42,6 +42,9 @@ The article recommends that "future research into the differentiation of learnin
 - [Study-related self-efficacy (PsyCap) and eagerness to study do not change over the year and do not differ between SDL and IBL conditions](../claims/psycap-eagerness-no-change-no-group-difference.md) [+W]
 - [Self-directed learning and instruction-based learning produce equal knowledge and performance outcomes at the end of year two in physical therapy education](../claims/sdl-ibl-equal-study-outcomes-pt.md) [+W]
 
+## Related Patterns
+- [Self-Directed Learning](../patterns/self-directed-learning.md): carries out Probe readiness
+
 ## Related Strategies
 - 
 

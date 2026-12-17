@@ -47,6 +47,9 @@ The authors recommend that CPR education go beyond theory: students "should be e
 - [Only 59.4% of students correctly answered all options under the purpose-of-CPR question](../claims/purpose-of-cpr-partial-knowledge.md) [+W]
 - [Twelfth-class nursing students scored significantly better than eleventh-class students on both the importance-of-CPR and the indications/methods/effectiveness sections](../claims/twelfth-class-cpr-scores-better-than-eleventh.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Encourage continuous school-based CPR training with refresher courses, supported by policymakers, schools, parents and teachers](continuous-school-cpr-training-with-refreshers.md)

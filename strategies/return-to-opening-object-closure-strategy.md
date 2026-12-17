@@ -36,6 +36,9 @@ The chapter ends by returning to the soccer ball that motivated the lesson, now 
 ### Target Learning Goals
 - consolidate new geometric concepts by re-explaining a familiar object
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Summary
+
 ## Related Strategies
 
 - [Anchor spherical-geometry calculations in real-world cases such as the New York–Paris flight path and the Bermuda Triangle](real-world-spherical-geometry-anchor-strategy.md)

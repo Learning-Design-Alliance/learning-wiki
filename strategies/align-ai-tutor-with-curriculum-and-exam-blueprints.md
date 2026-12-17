@@ -44,6 +44,9 @@ The article recommends structuring customized GPT tools by uploading official co
 - [Students rate the GPT companion's formative assessment features highly, including question quality, feedback usefulness, and critical thinking support](../claims/positive-perceptions-formative-assessment-features-gpt-companion.md) [+W]
 - [AI-generated homework hints were positively associated with exam performance only when exam questions closely matched the homework content](../claims/ai-hints-aligned-exam-performance-only.md) [+W]
 
+## Related Patterns
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): carries out Set criteria and AI role
+
 ## Related Strategies
 
 - [Extend AI tutor implementation across modules, expand question banks, and establish ethical oversight guidelines](future-directions-ai-tutor-expansion-and-oversight.md)

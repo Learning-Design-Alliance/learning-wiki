@@ -40,6 +40,9 @@ The article concludes that "these results highlight the importance of morphology
 
 - [Operator experience shows no significant main effect on full-arch scanning trueness](../claims/operator-experience-no-main-effect-trueness.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Learn
+
 ## Related Strategies
 
 - [Phased training sequence: prepare and peer-evaluate a standard tooth, then practice with a colored tooth and iterative digital feedback before the exam](phased-colored-tooth-digital-feedback-sequence.md)

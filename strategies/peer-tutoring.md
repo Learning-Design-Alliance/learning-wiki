@@ -119,6 +119,7 @@ Peer tutoring works largely because explaining material to another person forces
 - [Cooperative Learning](../patterns/cooperative-learning.md) — peer tutoring is the structured asymmetric case; group rewards with individual accountability apply directly to tutoring points systems
 - [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md) — tutoring operationalizes the coaching and articulation phases with peers rather than experts
 - [Reciprocal Teaching](../elements/reciprocal-teaching.md) — the reading-comprehension-specific pattern built on role rotation
+- [Peer Teaching](../patterns/peer-teaching.md): carries out the whole pattern
 
 <!-- merged 2026-10-09 from strategies/peer_tutoring ("Peer Tutoring"),  a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
 

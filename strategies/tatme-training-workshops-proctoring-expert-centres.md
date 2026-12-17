@@ -43,6 +43,9 @@ As an implementable training arrangement, the review describes expert centres pr
 - [New hazardous complications of TaTME (urethral lesions, pelvic side-wall damage) are reported and the authors state they need further attention in education](../claims/tatme-hazardous-complications-need-education.md) [~W]
 - [No actual learning curve for TaTME could be extracted from the included studies because a proficiency curve has yet to be determined](../claims/tatme-learning-curve-not-extractable.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Do (supervised real-world performance)
+
 ## Related Strategies
 - 
 

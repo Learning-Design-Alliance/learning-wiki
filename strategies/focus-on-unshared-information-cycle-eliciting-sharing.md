@@ -41,6 +41,9 @@ Because group members tend to share too little relevant information and shared i
 - [Pre-service teachers' collaborative diagnostic accuracy does not per se exceed individual diagnostic accuracy, but collaboration support can significantly enhance the added value of collaborative diagnosis](../claims/collaboration-support-enhances-added-value-collaborative-diagnosis.md) [+W]
 - [Increased information sharing appears to be the reason collaboration support enhances the added value of collaborative diagnosis](../claims/information-sharing-mechanism-collaborative-diagnosis-support.md) [+W]
 
+## Related Patterns
+- [Collaborative Learning](../patterns/collaborative-learning.md): carries out Joint-reasoning task
+
 ## Related Strategies
 
 - [Use a collaboration script structured by scientific-reasoning phases to prompt sharing, eliciting, and negotiating diagnostic information](collaboration-script-diagnostic-phases.md)

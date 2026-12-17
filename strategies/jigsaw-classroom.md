@@ -56,6 +56,9 @@ Jigsaw operationalizes cooperative learning by combining individual accountabili
 4. **Teach-back**: learners return to home groups and teach their segment, checking peers' understanding rather than just reciting.
 5. **Synthesize and assess**: the group or class integrates the segments; each learner completes an individual assessment covering *all* segments, preserving individual accountability.
 
+## Related Patterns
+- [Cooperative Learning](../patterns/cooperative-learning.md): carries out Set interdependence and accountability
+
 ## Related Strategies
 
 - [Think-Pair-Share](../patterns/think-pair-share.md) — a lighter-weight interdependence structure; jigsaw adds the expert-teaching layer

@@ -42,6 +42,9 @@ When developing the e-learning used in the flipped classroom, "conscious attenti
 - [Flipped classroom students outperform classic classroom students on nearly all OSCE item-group clusters, with non-significant differences in two clusters (BLS AED ABCDE and Stroke management)](../claims/flipped-classroom-osce-item-group-clusters.md) [+W]
 - [Media-rich videos combining text, pictures and voiceovers are rated more engaging than text-only videos](../claims/media-rich-videos-more-engaging-than-text-only.md) [+W]
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Embedded prompt
+
 ## Related Strategies
 
 - [Videos](videos.md)

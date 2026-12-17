@@ -57,6 +57,9 @@ The micro flipped approach combines first exposure outside class with active lea
 5. Circulate, question, and give feedback during in-class work ([Provide Feedback](../elements/provide-feedback.md)).
 6. Close by having learners consolidate — a summary prompt or exit ticket that connects the pre-class concepts to the in-class application.
 
+## Related Patterns
+- [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Flipped Classroom](../principles/flipped-learning.md) — the parent pattern; the micro variant differs mainly in granularity of pre-class content and tighter accountability loops

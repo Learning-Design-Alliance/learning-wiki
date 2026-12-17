@@ -45,6 +45,9 @@ The authors recommend a balanced training program in which intraoperative video-
 - [INVEST shows no significant skill-acquisition benefit for respect for tissue, instrument handling, and knowledge of instruments](../claims/invest-no-gain-three-osats-items.md) [~W]
 - [INVEST yields statistically significant and clinically relevant (ES > 0.80) skill gains on four OSATS items: time and motion, use of assistants, flow of operation, and knowledge of the procedure](../claims/invest-significant-four-osats-items.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Do
+
 ## Related Strategies
 
 - [Include video-based SA training with interposed questions as one component of a multimodal laparoscopic training curriculum](video-sa-training-multimodal-curriculum-strategy.md)

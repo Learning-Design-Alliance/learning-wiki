@@ -41,9 +41,6 @@ A responsive website developed to support pre-class learning, studio readiness, 
 - [Interviews indicated flipped learning supported studio readiness while the GenAI module served as a supplementary tool for early-stage visual ideation](../claims/interviews-flipped-readiness-genai-supplementary.md) [+W]
 - [Students rated the flipped-learning component highest and the GenAI module lower, with GenAI rated stronger for ideation than for time saving or direct output use](../claims/genai-rated-for-ideation-not-time-saving.md) [+W]
 
-## Patterns Used
-- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): delivering pre-class foundational content (yarn production, machine operation, yarn selection) in the Course module as ~5-minute micro-videos with embedded formative readiness checks that prepare students for the studio session
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Pre-class micro-videos** (build foundations): no wiki element named. Watch eight five-minute micro-videos covering yarn production, machine operation, and yarn selection before class.

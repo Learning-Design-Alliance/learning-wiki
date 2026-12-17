@@ -40,6 +40,9 @@ Because the OSCE was performed immediately after the workshop and retention of t
 
 - [The essentials of the IO access procedure can be taught to medical students in a four-hour human cadaver course using a modified Walker and Peyton four-step approach](../claims/io-access-taught-four-step-cadaver-course.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Use trained raters, a crossover design, and comparison of learning modalities when implementing checklist-based IO assessment](rater-training-crossover-design-recommendation.md)

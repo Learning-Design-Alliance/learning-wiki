@@ -41,6 +41,9 @@ Drawing on evidence about retraining frequency, the article points toward a mini
 - [The skills that decline over the 3–4 months follow-up are predominantly Crew Resources Management (CRM) skills](../claims/declining-skills-are-mostly-crm-skills.md) [+M]
 - [Crisis resource management training improved NTS at follow-up in some studies, but other studies do not show retention](../claims/crm-training-nts-retention-mixed.md) [~M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Emphasize systematic use of behavioural marker systems for NTS assessment in HEMS, including fatigue management](systematic-behavioural-marker-assessment-hems.md)

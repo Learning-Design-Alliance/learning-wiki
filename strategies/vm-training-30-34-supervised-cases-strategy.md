@@ -44,6 +44,9 @@ The article proposes that surgical training programs use its observed learning c
 - [Estimated blood loss and hematocrit decrease were significantly higher in the first 15 vaginal myomectomy cases than in subsequent groups](../claims/vm-bleeding-higher-first-15-cases.md) [+W]
 - [Preoperative characteristics, symptoms, and myoma features were statistically similar across the four learning-curve groups](../claims/vm-groups-comparable-baseline-characteristics.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Do
+
 ## Related Strategies
 
 - [Stepwise progression pathway integrating theoretical instruction, simulation, and supervised clinical practice](stepwise-progression-theory-simulation-supervised-practice.md)

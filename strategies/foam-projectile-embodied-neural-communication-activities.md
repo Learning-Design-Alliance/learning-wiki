@@ -48,6 +48,9 @@ A four-part classroom activity sequence in which students in pairs or small grou
 - [Embodied Nerf-gun activities increased students' self-reported understanding of, and ability to explain, key neural communication concepts in a pre-post seminar design](../claims/embodied-nerf-activities-increase-self-reported-understanding-neural-communication.md) [+W]
 - [In an initial feedback survey, students strongly agreed the embodied activities were memorable, helped learning beyond lecture alone, and were recommendable to future groups](../claims/initial-student-feedback-memorability-and-recommendation.md) [+W]
 
+## Related Patterns
+- [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Mitigate reluctance to participate in group activities with clearly defined roles and an icebreaker interaction with the materials](defined-roles-and-nerf-icebreaker-for-group-activities.md)

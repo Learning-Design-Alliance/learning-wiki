@@ -47,6 +47,9 @@ The article recommends prediction generation as an efficient, curiosity-stimulat
 - [Generating a prediction enhances pupil dilation both during anticipation of the answer and in response to seeing it](../claims/prediction-enhances-pupil-dilation-anticipation-and-surprise.md) [+W]
 - [Generating predictions does not by itself improve overall memory performance relative to generating examples](../claims/prediction-no-memory-advantage-over-example.md) [~W]
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out Predict
+
 ## Related Strategies
 
 - [Active Learning](../principles/active-learning.md)

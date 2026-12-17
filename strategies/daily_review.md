@@ -60,6 +60,9 @@ Daily review converts the lesson opening from administrative routine into distri
 5. Bridge explicitly from review to the new lesson, activating the prior knowledge the new content builds on ([Activation](../elements/activation.md)).
 6. Rotate formats (quiz, flashcards, oral chains, games) to sustain engagement without lowering retrieval demand.
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Cumulative retrieval
+
 ## Related Strategies
 
 - [Spaced practice](../principles/cognitive-load-management.md) — daily review is the classroom implementation of spacing; expanding intervals outperform massed review

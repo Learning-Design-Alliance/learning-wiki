@@ -41,6 +41,9 @@ POE is a constructivist strategy in which students first make a prediction about
 ## Claims
 
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Predict Observe Explain](predict-observe-explain.md)

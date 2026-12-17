@@ -56,6 +56,9 @@ Question generation is one of the better-supported comprehension strategies: int
 3. **After reading:** Learners answer their own questions, identify which remain unanswered, and use the question set to build a summary.
 4. **Fading:** Progressively remove stems and modeling as learners internalize the strategy, moving toward independent use across texts and subjects [Fading support promotes transfer of responsibility.](../claims/fading-support-promotes-transfer-of-responsibility.md) [+M].
 
+## Related Patterns
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): carries out Elicit questions
+
 ## Related Strategies
 
 - [Reciprocal Teaching](../elements/reciprocal-teaching.md) — the best-validated multi-strategy package that includes question generation

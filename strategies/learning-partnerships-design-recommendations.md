@@ -45,6 +45,9 @@ From their evaluation the authors draw three sets of implications for training d
 - [Prior to the workshops, medical students felt uncomfortable initiating proactive screening conversations with adolescents about sensitive topics](../claims/medical-students-uncomfortable-initiating-adolescent-screening-preworkshop.md) [+W]
 - [Participating school students reported increased confidence that doctors may be useful sources of help and perceived doctors as more approachable](../claims/school-students-perceived-doctors-as-more-approachable-help-sources.md) [+W]
 
+## Related Patterns
+- [Practice with Simulated People](../patterns/practice-with-simulated-people.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

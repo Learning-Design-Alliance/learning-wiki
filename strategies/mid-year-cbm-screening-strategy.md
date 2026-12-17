@@ -46,6 +46,9 @@ This strategy uses dynamic, curriculum-based measurement (CBM) tools at multiple
 - [Mid-year LNF and LSF assessments identify at-risk readers more accurately than fall assessments, correctly classifying 64–73% of below-25th-percentile students](../claims/mid-year-screening-accuracy-at-risk-readers.md) [+W]
 - [Phoneme Segmentation Fluency added little to predicting end-of-year Word Reading Fluency: non-significant in the multiple regressions, with one grade 1 mid-year hierarchical model at p = .032](../claims/psf-limited-predictive-value-wrf.md) [-W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Response To Intervention](response-to-intervention.md)

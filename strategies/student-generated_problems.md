@@ -59,6 +59,9 @@ Problem generation converts learners from consumers to constructors of tasks, fo
 4. Exchange problems for peer solving ([Practice](../elements/practice.md)); solvers give feedback on clarity and difficulty ([Check-In](../elements/check-in.md) structures help surface confusion).
 5. Debrief as a class: compare generated problems, identify which target deep structure, and resolve disputes about solvability — this discussion is where much of the learning occurs.
 
+## Related Patterns
+- [Scaffolded Student Question Authoring](../patterns/scaffolded-student-question-authoring.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Peer Instruction](peer-instruction.md) — shares the peer-exchange mechanism but centers on answering rather than authoring

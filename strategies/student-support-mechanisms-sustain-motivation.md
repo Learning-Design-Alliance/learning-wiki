@@ -42,6 +42,9 @@ The article recommends that educators use longitudinal monitoring of motivation 
 - [Willingness to Sacrifice and Persistence subscales decline over training while Readiness to Start does not change significantly](../claims/willingness-sacrifice-persistence-decline-readiness-stable.md) [+M]
 - [Strength of motivation shows no significant correlation with examination performance at any corresponding measurement point](../claims/no-correlation-motivation-exam-scores.md) [~W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Diagnose needs
+
 ## Related Strategies
 
 - [Sustain engagement across the programme with system-level reforms, collaborative and experiential activities, and stimulating environments](sustain-engagement-system-level-strategies.md)

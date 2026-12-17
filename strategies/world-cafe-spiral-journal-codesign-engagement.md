@@ -43,6 +43,9 @@ The co-design workshops used interactive discussions based on liberating structu
 - [A structured co-design process engaging 89 diverse stakeholders through a Delphi survey, workshops and online discussions produced Ireland's National QPS Competency Framework](../claims/codesign-89-stakeholders-produced-irish-qps-framework.md) [+M]
 - [Participants reported that the trust-building collaborative environment enabled open and vulnerable sharing](../claims/trust-climate-enabled-open-sharing.md) [+W]
 
+## Related Patterns
+- [Shared power: previously excluded students, families, and communities co-create and shape educational systems, policies, and practices](../patterns/shared-power-co-creation-of-educational-systems.md): carries out Redesign the meeting's tools
+
 ## Related Strategies
 
 - [Co-design process practices for national-scale projects: shared goals, panel-set timelines, sub-group co-leadership, and adequate resourcing](national-scale-codesign-process-practices.md)

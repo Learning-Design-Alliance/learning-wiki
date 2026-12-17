@@ -57,6 +57,9 @@ Explicit instruction in online evaluation produces large gains in students' abil
 5. Have learners [Annotating](../principles/annotating.md) sources with credibility judgments and justifications, then discuss disagreements in a [Class Discussion](../elements/class-discussion.md).
 6. Fade support: move from modeled demonstrations to independent evaluation of unfamiliar sources, with periodic check-ins.
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 - [A Finder's Guide to Facts](../strategies/a_finders_guide_to_facts.md) — a structured framework for interrogating sources that operationalizes this strategy
 - [3-Source Rule](../strategies/3-source_rule.md) — a simple corroboration heuristic supporting the verification component

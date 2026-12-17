@@ -42,6 +42,9 @@ Based on participant feedback and observed difficulties, the authors recommend t
 - [Participants trained with the intelligent AR tutor completed the unassisted physical assembly task significantly faster, with no significant difference in errors](../claims/intelligent-ar-faster-unassisted-assembly-no-error-difference.md) [+W]
 - [Intelligent AR tutoring produces significantly higher post-test performance than non-intelligent AR training for motherboard assembly](../claims/intelligent-ar-tutor-outperforms-traditional-ar-posttest.md) [+W]
 
+## Related Patterns
+- [Multimedia Learning](../patterns/multimedia-learning.md): carries out Configure the candidate
+
 ## Related Strategies
 
 - [Use arrows as visuospatial cues to direct the learner's attention to relevant regions of an animation.](arrows-visuospatial-cues-animation-strategy.md)

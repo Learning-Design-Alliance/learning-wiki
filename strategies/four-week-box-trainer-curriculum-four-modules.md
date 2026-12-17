@@ -51,6 +51,9 @@ The article's curriculum consisted of a standardized 90-minute training session 
 - [Baseline visuospatial ability independently predicted final camera navigation and hand–eye coordination performance](../claims/baseline-visuospatial-ability-predicts-laparoscopic-performance.md) [+W]
 - [Baseline bimanual coordination on the 2HAND test correlated positively with hand–eye coordination performance](../claims/baseline-2hand-correlates-hand-eye-coordination.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use baseline visuospatial and bimanual profiling to personalize laparoscopic simulation training](visuospatial-profiling-personalized-laparoscopic-training.md)

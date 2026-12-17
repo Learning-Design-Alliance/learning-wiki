@@ -38,6 +38,9 @@ Because the permittivity, permeability, and conductivity are definable at every 
 - reflection at dielectric boundaries
 - physical versus optical path length
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out Modify
+
 ## Related Strategies
 
 - [Progression of four simulations — narrow single slit, double slits, triple slits, wide single slit — as the heart of an interference and diffraction laboratory](four-simulation-progression-interference-lab.md)

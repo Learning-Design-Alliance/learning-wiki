@@ -57,6 +57,9 @@ Feedback is among the most powerful influences on learning, but its effect depen
 4. Deliver instructor feedback on the same drafts, modeling the diagnostic depth you want peers to approximate.
 5. Require revision in response to feedback, and have authors briefly note which comments they acted on and why ([Assessment](../elements/assessment.md) for learning, not just of it).
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Formative Assessment](../patterns/formative-assessment.md) — feedback is the mechanism that makes formative assessment work

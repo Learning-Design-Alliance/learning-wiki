@@ -44,6 +44,9 @@ The article notes that assessing confidence and competence of trainees is challe
 - [There is no unified pathway for training, curricula, and formal assessments across UEMS member countries](../claims/no-unified-neonatal-training-pathway-uems.md) [+W]
 - [Trainees were more confident in endotracheal intubation and postnatal surfactant administration than in nasal intubation, ECMO referral, and tracheostomy referral](../claims/trainee-confidence-varies-by-procedure.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 
 - [Pair VR haptic training with Entrustable Professional Activities (EPA) assessment to gauge trainee readiness for independent surgical practice](epa-assessment-for-vr-trainees.md)

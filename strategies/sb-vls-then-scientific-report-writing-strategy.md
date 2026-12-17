@@ -50,6 +50,9 @@ The article recommends that students in medical laboratory technology programs c
 - [80% of students presented their scientific reports in an appropriate written style, judged on technical and scientific communication](../claims/eighty-percent-appropriate-scientific-writing-style.md) [+W]
 - [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](../claims/students-report-simulation-lesson-fun-and-concept-figuring.md) [+W]
 
+## Related Patterns
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): carries out Simulate
+
 ## Related Strategies
 
 - [Integrate interactive digital tools into large-enrollment courses to teach conceptually demanding content where lab access is limited](digital-tools-for-large-enrollment-conceptually-dense-content.md)

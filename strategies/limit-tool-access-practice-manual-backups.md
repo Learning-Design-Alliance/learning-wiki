@@ -43,6 +43,9 @@ To prepare operators for software latency or outages during time-critical operat
 
 - [Representative simulators are the safest way to gain repetitions in dynamic decision-making and fault response](../claims/simulators-safest-repetitions-dynamic-decisions.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Prepare backup head-mounted displays and on-site technical knowledge for VR simulation sessions, and develop scenarios through co-creative processes with end-users](vr-simi-backup-hmd-cocreative-scenario-development-strategy.md)

@@ -36,6 +36,9 @@ The review's first pedagogical guideline directs online teachers to structure co
 ### Target Learning Goals
 - knowledge creation through cycling through experience, reflection, principle identification, and application
 
+## Related Patterns
+- [Experiential Learning Cycle](../patterns/experiential-learning-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Experiential Learning Cycle](../patterns/experiential-learning-cycle.md)

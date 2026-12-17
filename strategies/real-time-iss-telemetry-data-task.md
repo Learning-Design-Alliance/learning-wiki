@@ -37,6 +37,9 @@ Schülerinnen und Schüler rufen über die Felder LiveData und SPARTAN auf issli
 - Ermittlung momentaner Spannungs- und Stromwerte
 - Berechnung der elektrischen Leistung aus U und I
 
+## Related Patterns
+- [Real-Time Data Representation](../patterns/real-time-data-representation.md): carries out Capture and display
+
 ## Related Strategies
 
 - [Quiz-basierter Einstieg mit Kahoot! oder Farbkarten zur Aktivierung vor der ISS-Stromaufgabe](kahoot-quiz-introduction-iss-electricity.md)

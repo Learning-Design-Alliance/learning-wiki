@@ -42,6 +42,9 @@ The article recommends VR as an alternative when patients with the needed sympto
 - [Students rated realness and satisfaction of the VRNET-supported SP scenario similar to the conventional SP scenario](../claims/vrnet-realness-satisfaction-no-difference.md) [+W]
 - [The VRNET study did not evaluate whether students recognized abnormal neurological findings, and its results may not transfer to actual clinical situations](../claims/vrnet-study-limitations-recognition-and-transfer.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - Vr Plus Sp For Findings Sps Cannot Express

@@ -42,6 +42,9 @@ The article recommends structuring assessment tasks so students critique, refine
 
 - [AI functioned primarily as a source of preliminary ideas and cognitive support rather than as a substitute for professional judgment, with students identifying contextual limitations of AI recommendations](../claims/ai-as-support-not-substitute-for-judgment.md) [+W]
 
+## Related Patterns
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): carries out Human critical evaluation of AI output
+
 ## Related Strategies
 
 - [Design PjBL projects so students must evaluate, critique, and improve AI-generated outputs rather than prohibiting AI use](design-projects-for-evaluating-ai-outputs.md)

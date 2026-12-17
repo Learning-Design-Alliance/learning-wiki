@@ -41,6 +41,9 @@ The authors suggest providing students with strategies for explicitly comparing 
 
 - [Erroneous examples improve conceptual understanding by forcing comparison with correct models.](../claims/erroneous-examples-build-conceptual-knowledge.md) [+M]
 
+## Related Patterns
+- [Develop Understanding](../patterns/develop-understanding.md): carries out Explain and refute
+
 ## Related Strategies
 
 - [Embrace Errors as Learning Opportunities](embrace_errors_as_learning_opportunities.md)

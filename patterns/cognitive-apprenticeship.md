@@ -109,6 +109,15 @@ Ask for three facts when the brief omits them: **the learner's unassisted attemp
 | Learners are learning to program or debug | Order tasks from completing a program to fixing a faulty one to building one; reasoning shifted toward diagnosis as tasks moved on | [Scaffolded task progression shifts novices toward diagnosis](../claims/scaffolded-task-progression-diagnostic-shift.md) [+W] |
 | The brief fixes a length for each phase (weeks of modelling, then coaching) | Move learners between phases on their unaided performance instead; no phase length is established | untested proposal |
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Elicit** (probe): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Ask for an unassisted attempt and the learner's reasoning before any modeling, and record it.
+2. **Model with reasons** (demonstrate): [Modeling](../elements/modeling.md). Show expert performance on a representative task while narrating the decisions and cues, shortening or skipping it if the learner already reasons adequately.
+3. **Coach and scaffold contingently** (support): [Coaching](../elements/coaching.md). Have the learner attempt a comparable task while support is raised after failure and lowered after success, from the least support that might do.
+4. **Check before withdrawing** (fade): [Fading](../elements/fading.md). Ask the learner to do or explain the next step without a support before removing it, withdrawing gradually and announcing it.
+5. **Articulate and reflect** (consolidate): no wiki element named. Ask the learner to state their reasoning and compare their process with the model, naming one difference that mattered.
+6. **Explore and reobserve** (transfer): no wiki element named. Pose a changed problem with minimal guidance under the agreed aids, and revise the interpretation if the response disagrees with expectation.
+
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-01 (maintainer's decision): claims this page cited before the 2026-10-01 rewrite, which kept only claims whose sources it had re-read. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 Claims this page cited before it was rewritten as a conditional model. They are evidence about the relationship, but none has yet been re-read against the model above; each says how far its own sources have been checked.
@@ -181,7 +190,6 @@ This pattern is general across domains; a clinical round, a writing workshop or 
 - [Hybrid teaching setting pairing iVR phases with classroom modules across the six cognitive apprenticeship phases](../designs/hybrid-ivr-cognitive-apprenticeship-setting.md)
 - [Stratified cognitive apprenticeship model teaching module (SCTM)](../designs/sctm-stratified-cognitive-teaching-module.md)
 - [SRI program: sustained multiple-strategy instruction grounded in self-regulated learning and cognitive apprenticeship](../designs/sri-strategic-reading-instruction-program.md)
-- [Yearlong coteaching residency with gradual release into full instructional responsibility](../designs/coteaching-gradual-release-residency-pattern.md)
 - [WMU co-teaching model: five activities mapped onto cognitive apprenticeship](../designs/wmu-coteaching-model-five-activities.md)
 
 ## Key Sources

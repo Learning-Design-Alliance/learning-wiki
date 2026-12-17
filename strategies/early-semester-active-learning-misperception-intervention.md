@@ -44,6 +44,9 @@ The authors recommend that instructors counter students' inherent bias against a
 - [Interviewed students described active classrooms as disjointed and frustrating and preferred the fluent passive lecture](../claims/interviews-active-classrooms-disjointed-frustrating.md) [+M]
 - [Fluent Illusions Mislead Self Assessment](../claims/fluent-illusions-mislead-self-assessment.md) [+M]
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe
+
 ## Related Strategies
 
 - [Address student expectations of passive instruction early in the semester to promote buy-in](address-passive-expectations-early-buy-in-strategy.md)

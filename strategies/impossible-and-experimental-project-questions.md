@@ -43,6 +43,9 @@ The author proposes two future question-design possibilities for project-based e
 - [Project-based take-home exams in graduate physics produced reports of about 15 pages typical and noticeably improved oral presentation quality](../claims/project-exams-scientific-communication-practice.md) [+W]
 - [Students in a graduate electromagnetic theory course reported learning more from project-based take-home exams than from any other assessment](../claims/project-exams-student-reported-more-learning.md) [+W]
 
+## Related Patterns
+- [Project-Based Learning](../patterns/project-based-learning.md): carries out Launch with driving question
+
 ## Related Strategies
 
 - [Pair project-based take-home exams with written reports and oral presentations to assess understanding and expose plagiarism](oral-presentation-pairing-for-project-exams.md)

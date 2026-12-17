@@ -46,6 +46,9 @@ Based on the improvement of clinical competency in the intervention group, the a
 - [Clinical competency scores increased significantly within both the Mini-CEX and portfolio groups over the course](../claims/within-group-competency-increase-both-groups.md) [+W]
 - [SBAR combined with mini-CEX improves mini-CEX-rated comprehensive clinical ability across all seven core competencies](../claims/sbar-minicex-comprehensive-ability-minicex.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 
 - [Implement the Mini-CEX as a three-step direct-observation assessment with feedback at one-week intervals during surgery clerkships](mini-cex-three-step-observation-feedback-strategy.md)

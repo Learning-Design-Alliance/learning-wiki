@@ -58,6 +58,9 @@ Explicit strategy instruction works because it converts the tacit processes expe
 5. **Guided practice** — collaborative and supported writing with instructor [coaching](../elements/coaching.md) and feedback at the process level [Feedback is most effective at task and process levels.](../claims/feedback-most-effective-at-task-and-process-levels.md) [+S]
 6. **Independent practice** — students apply the strategy alone; support is faded as proficiency grows
 
+## Related Patterns
+- [Self-Regulated Strategy Development (SRSD)](../patterns/self-regulated-strategy-development.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Process Writing](process-writing.md) — strategy instruction is often embedded within a process-writing classroom

@@ -47,9 +47,6 @@ A reusable session-level design in which interprofessional teams of about five e
 - [Medical students and interns poorly identified pressure ulcer risk in a patient-safety simulation](../claims/poor-pressure-ulcer-risk-identification-room-of-horrors.md) [+W]
 - [ISS used to assess performance and identify risks: eighteen studies, mostly observational, reported positive benefits for identifying hazards, latent safety threats and guideline non-adherence](../claims/iss-assessment-identifies-risks.md) [+W]
 
-## Patterns Used
-- [Error-Embedded Simulation (Room of Horrors)](../patterns/error-embedded-simulation.md): The session's core sequence runs the pattern's phases: interprofessional teams enter a realistic virtual patient room with 13 deliberately planted safety hazards, hunt and document the errors under time pressure, then consolidate learning around the underlying patient-safety principles
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Form the interprofessional team** (assemble): no wiki element named. Mix learners into interprofessionally composed teams of about five who will communicate verbally during the session.

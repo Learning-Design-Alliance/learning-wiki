@@ -41,6 +41,9 @@ Debriefing was "structured based on the three-phase approach, including reaction
 
 - [Feedback via simulation debriefing acts as a mirroring tool that builds self-knowledge and ownership of actions](../claims/debrief-feedback-mirror-self-knowledge-ownership.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Use a structured 3-phase debriefing model as the core of in situ simulation training](three-phase-debriefing-model-in-situ-simulation.md)

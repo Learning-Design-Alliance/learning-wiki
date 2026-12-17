@@ -39,6 +39,9 @@ The review's instructional implication is that STEAM instruction should move bey
 ### Affordances
 - [Revised Tiecd Aile Framework Ten Elements](../products/revised-ai-literacy-framework-tiecd-dimensions-specified-into-ten-ai-literacy-elements-ail.md)
 
+## Related Patterns
+- [Integrated-Discipline Project Curriculum](../patterns/integrated-discipline-project-curriculum.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Strategies for integrating GenAI in STEAM teaching: outcome-anchored lesson planning, differentiation, inquiry and project variants, assessment redesign, and integrity as pedagogy](genai-steam-integration-strategies.md)

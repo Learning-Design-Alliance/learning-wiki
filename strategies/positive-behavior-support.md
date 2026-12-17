@@ -79,6 +79,9 @@ PBS reframes behavior management from reactive discipline to instructional desig
 5. Monitor referral and engagement data; move students showing repeated need into Tier 2 supports such as check-in/check-out.
 6. For persistent cases, conduct a functional behavior assessment and build an individualized plan that teaches a replacement behavior serving the same function.
 
+## Related Patterns
+- [Positive Behavioral Interventions And Supports](../patterns/positive-behavioral-interventions-and-supports.md): carries out the whole pattern
+
 ## Related Strategies
 
 - Classroom management strategies generally — PBS is the preventive, instructional end of that continuum

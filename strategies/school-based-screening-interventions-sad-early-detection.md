@@ -49,6 +49,9 @@ The article recommends prioritising early detection and treatment of SAD, noting
 - [Individuals with social anxiety disorder are less likely to be eligible for vocational or academic upper secondary programmes than the general population](../claims/sad-lower-upper-secondary-eligibility.md) [+W]
 - [Sibling comparison attenuates but does not eliminate the association between social anxiety disorder and educational impairment, indicating SAD is associated with impairment in its own right](../claims/sibling-comparison-attenuated-persistent-association.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Strengthen school-based mental health services, special educators and early-detection awareness programmes for depression and learning disorders](strengthen-school-mental-health-and-educator-services.md)

@@ -45,6 +45,9 @@ Based on their findings, the authors recommend peer-led debriefing, "with the pr
 - [Peer tutors reported adopting a teacher's viewpoint, enhancing comprehensive abilities, and facing higher pressure in the facilitator role](../claims/peer-tutor-role-transition-and-pressure.md) [~W]
 - [Students in the peer-led group reported positive experiences with peer-led simulated teaching, citing a better atmosphere but a lack of professional authority](../claims/positive-student-experience-peer-led-debriefing.md) [~W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Include an immediate, structured debriefing session with descriptive, analysis and application phases in every high-fidelity simulation training](immediate-structured-debriefing-hf-simulation.md)

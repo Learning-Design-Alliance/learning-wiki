@@ -40,6 +40,9 @@ During post-case debriefing, the faculty observer reviews critical actions and t
 
 - [Most emergency medicine residents requested a medical interpreter during the simulation, but a minority did not](../claims/minority-residents-did-not-request-interpreter.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [When adding a language barrier to a simulation case, allocate time for recognizing the need for interpretation, interpreter arrival, and third-person history-taking](allocate-time-for-interpreter-case-design.md)

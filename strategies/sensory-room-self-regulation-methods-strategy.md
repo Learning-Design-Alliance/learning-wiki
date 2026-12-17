@@ -40,6 +40,9 @@ The article recommends its approach for practitioners: it reports that adolescen
 ## Claims
 
 
+## Related Patterns
+- [Stress Inoculation Training](../patterns/stress-inoculation-training.md): carries out Skill acquisition and rehearsal
+
 ## Related Strategies
 
 - [Structure sensory-room lessons in stages: affirmation-based opening, relaxation, activation exercises, and reflection](sensory-room-lesson-stage-structure.md)

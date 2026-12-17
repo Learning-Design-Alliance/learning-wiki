@@ -42,6 +42,9 @@ The article recommends giving every student, not only aspiring surgeons, chances
 - [Aspiring surgeons acquired endoscopic forceps skills significantly faster than non-aspiring students during the second half of training despite comparable baseline performance](../claims/aspiring-surgeons-faster-skill-acquisition.md) [+W]
 - [Medical students' VAS-rated aspiration to become a surgeon rose from 60 to 65 after two-hour hands-on suture training with objective assessment, in one uncontrolled pre-post study](../claims/suture-training-objective-assessment-increased-surgical-aspiration.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use anatomy-faithful dry-lab simulators as an off-the-job alternative to animal and cadaver surgical training](dry-lab-off-jt-alternative-animal-cadaver-training.md)

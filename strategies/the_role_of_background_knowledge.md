@@ -58,6 +58,9 @@ Comprehension and learning depend far more on prior knowledge than on general ab
 5. Reduce linguistic load without reducing conceptual demand: rephrase problems, cross out unnecessary vocabulary, pre-teach key terms ([Accessible Vocabulary & Syntax](../principles/accessible-vocabulary-syntax.md))
 6. Confront predictable misconceptions directly rather than hoping new instruction will overwrite them
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — the focused activation move this strategy depends on when knowledge exists

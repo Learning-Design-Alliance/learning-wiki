@@ -45,6 +45,9 @@ The authors recommend deploying VUMIE™ before live laboratory sessions: 'VUMIE
 - [VUMIE™ produced learning outcomes statistically comparable to the wetlab, with no significant difference between the two interventions](../claims/vumie-wetlab-comparable-outcomes-no-significant-difference.md) [+W]
 - [Both VUMIE™ and wetlab interventions produced statistically significant improvements from baseline in knowledge, skills and confidence](../claims/vumie-wetlab-significant-gains-from-baseline.md) [+W]
 
+## Related Patterns
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): carries out Simulate
+
 ## Related Strategies
 - 
 

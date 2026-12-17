@@ -48,6 +48,9 @@ This strategy operationalizes disciplinary authenticity in course materials: rat
 - [Students' epistemologies about math-physics-biology connections can shift through biologically authentic instruction, though many introductory biology students initially see no connection](../claims/student-epistemology-shifts-interdisciplinary-biology.md) [+W]
 - [In a reformed introductory biology course, instructors used equations as referents for reasoning about biological systems rather than for problem-solving with precise answers, unlike typical introductory physics use](../claims/biology-equations-as-referents-not-problem-solving.md) [+W]
 
+## Related Patterns
+- [Cross-Disciplinary Contextualization](../patterns/cross-disciplinary-contextualization.md): carries out Assess in context
+
 ## Related Strategies
 
 - [Interdisciplinary Activities](interdisciplinary_activities.md)

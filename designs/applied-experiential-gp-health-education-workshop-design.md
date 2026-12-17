@@ -47,9 +47,6 @@ The workshop combined short didactic presentations on adolescent health topics w
 - [Gp Adolescent Health Workshop Knowledge Increase](../claims/gp-adolescent-health-workshop-knowledge-increase.md) [+M]
 - [Gp Adolescent Health Workshop Confidence Teaching Increase](../claims/gp-adolescent-health-workshop-confidence-teaching-increase.md) [+M]
 
-## Patterns Used
-- [Content-Pedagogy-Practice Integration](../patterns/content-pedagogy-practice-integration.md): interleaving didactic study of adolescent health content, training in research-informed experiential teaching strategies, and collaborative planning and delivery of real health education sessions in schools as its content, pedagogy, and authentic-practice strands
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Didactic presentations** (present content): [Direct instruction](../elements/direct-instruction.md). Deliver short didactic presentations on adolescent health topics.

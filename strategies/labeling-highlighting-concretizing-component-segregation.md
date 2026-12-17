@@ -43,6 +43,9 @@ To help learners see components as separate units, the article describes three m
 - [Pre-training before the animation outperformed identical training after it on pump transfer in Experiment 3](../claims/pretraining-order-effect-pump-transfer.md) [+M]
 - [Pre-training improved retention in Experiments 1 and 2 but not in Experiment 3](../claims/pretraining-retention-benefit-mixed-across-experiments.md) [+M]
 
+## Related Patterns
+- [Multimedia Learning](../patterns/multimedia-learning.md): carries out Configure the candidate
+
 ## Related Strategies
 
 - [Use a 3-phase half-wave rectification demonstration to make the 120-degree phase separation visually concrete](three-phase-rectifier-visual-phase-separation.md)

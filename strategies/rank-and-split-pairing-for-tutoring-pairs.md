@@ -40,6 +40,9 @@ A concrete pairing procedure for peer tutoring: "the teacher ranks students from
 
 - [PALS shows potentially positive effects on reading fluency for students with learning disabilities, with a substantively important but not statistically significant WWC-calculated effect size of 0.41 in Saenz et al. (2005)](../claims/pals-potentially-positive-reading-fluency-ld.md) [+M] (evidence on PALS as a whole, not on the pairing step)
 
+## Related Patterns
+- [Peer Teaching](../patterns/peer-teaching.md): carries out Form pairs
+
 ## Related Strategies
 
 - [Paragraph Shrinking](../strategies/paragraph_shrinking.md): a PALS activity the pairs then carry out

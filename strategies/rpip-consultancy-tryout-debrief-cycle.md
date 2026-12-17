@@ -36,6 +36,9 @@ This professional learning strategy, used within the Research-Practice-Industry 
 ### Target Learning Goals
 - Teacher professional learning about product features and UDL-aligned instructional practices
 
+## Related Patterns
+- [Professional Development](../patterns/professional-development.md): carries out the enactment-and-check portion of the cycle (teachers enact a new practice with their own students over an extended period, then its use is checked and discussed afterwards)
+
 ## Related Strategies
 
 - [Reflection with Others](reflection_with_others.md)

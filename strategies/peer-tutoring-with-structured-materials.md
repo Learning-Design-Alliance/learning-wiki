@@ -62,6 +62,9 @@ Peer tutoring works because explaining material to another person forces the tut
 5. **Run sessions with monitoring.** Circulate, check recording sheets, and correct propagated errors quickly ([Check-Ins](../elements/check-in.md)).
 6. **Rotate roles and review.** Reverse roles on a fixed schedule; debrief what explanations worked and where the tutee got stuck.
 
+## Related Patterns
+- [Peer Teaching](../patterns/peer-teaching.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Reciprocal Teaching](../elements/reciprocal-teaching.md) — a scripted peer-dialogue routine for reading comprehension; the closest structural cousin

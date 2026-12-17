@@ -42,6 +42,9 @@ The handbook catalogs the most commonly used cooperative learning structures and
 - Efficient dissemination of information
 - Group problem solving and content learning
 
+## Related Patterns
+- [Think-Pair-Share](../patterns/think-pair-share.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Implement cooperative learning with real problems, slow growth, team building, a safe environment, teacher modeling, mixed academic levels, and a teacher shift from directing to facilitating](aids-to-cooperative-learning-implementation.md)

@@ -44,6 +44,9 @@ The authors recommend a set of forward-looking actions to enhance the platform's
 - [Free-text feedback was dominated by praise (71.3% of 384 comments), with improvement suggestions including more interactive cases, more algorithms, and less text-heavy content](../claims/espe-cme-free-text-feedback-themes.md) [+W]
 - [Learners completing the ESPE CME e-learning modules came from all inhabited continents, with most practicing in Europe (59%) and 12% in resource-limited countries](../claims/espe-cme-global-participation-distribution.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Pre-assessment, Post-Assessment
+
 ## Related Strategies
 
 - [Use professional exchange programs and technology-supported CME to extend ID training beyond local provision](exchange-programs-and-cme-technology-id-training.md)

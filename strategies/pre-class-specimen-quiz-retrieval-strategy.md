@@ -42,6 +42,9 @@ Before each flipped anatomy session, students take a short closed-book specimen 
 - [Pre-class quiz performance correlates with memory-item scores (r=0.528) and laboratory examination scores (r=0.254) in FCCL students](../claims/pre-class-quiz-correlates-memory-lce.md) [+W]
 - [The same quizzing or concept-mapping activity produces more learning when done without viewing the material, as retrieval, than while viewing it](../claims/closed-book-versions-of-quizzes-and-concept-maps-outperform-open-book-versions.md) [+W]
 
+## Related Patterns
+- [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): carries out Pre-class assignment
+
 ## Related Strategies
 
 - [Use start-of-class quizzes on pre-class video content as a regular part of flipped in-class sessions](start-of-class-quiz-strategy-flipped-classroom.md)

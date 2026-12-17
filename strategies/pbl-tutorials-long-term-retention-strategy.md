@@ -43,6 +43,9 @@ The article's conclusion recommends PBL as a learning tool for durable learning:
 - [At post-course evaluation, lecture-based and PBL knowledge scores did not differ significantly, but lecture-based confidence scores were significantly higher than problem-based confidence scores](../claims/post-course-knowledge-parity-confidence-gap.md) [~M]
 - [Post-course knowledge and confidence correlated moderately and positively for both pedagogies (r = 0.514 lecture-based; r = 0.495 problem-based), but no significant correlation existed at pre-course or pre-clinics evaluation](../claims/post-course-knowledge-confidence-moderate-correlation.md) [+W]
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use targeted educational interventions — continuing education, dissection courses, generative retrieval and integrated anatomy training — to sustain basic science retention](targeted-interventions-sustain-basic-science-retention.md)

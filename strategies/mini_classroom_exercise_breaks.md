@@ -57,6 +57,9 @@ Brief aerobic activity acutely improves subsequent attention and executive funct
 4. Return to instruction with a brief re-focusing cue; do not extend the break informally.
 5. Monitor on-task behavior after breaks and adjust intensity, duration, and timing accordingly.
 
+## Related Patterns
+- [Physically Active Lessons](../patterns/physically-active-lessons.md): carries out Energizer break
+
 ## Related Strategies
 
 - [Check-ins](../principles/check-ins.md) — brief structured moments that, like exercise breaks, regulate readiness before instruction

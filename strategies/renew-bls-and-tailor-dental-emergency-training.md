@@ -44,6 +44,9 @@ The article recommends shortening the BLS renewal interval below the usual 24 mo
 
 - [Self-efficacy for medical emergency management is lower in 4th-year students, interns, females, higher-GPA trainees, and with longer time since BLS certification](../claims/factors-lowering-emergency-self-efficacy.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Sustain certification through dynamic renewal, multi-channel feedback, and a training–certification–motivation–development cycle](dynamic-certification-renewal-cycle-strategy.md)

@@ -37,6 +37,9 @@ A one-hour demonstration in which balloons are sealed over the mouths of dry pla
 ### Target Learning Goals
 - Charles' law: the direct proportionality of gas volume and temperature at constant pressure
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out Observe
+
 ## Related Strategies
 
 - [Estimating absolute zero by measuring gas volume in a frictionless syringe at different temperatures and extrapolating to zero volume](syringe-extrapolation-absolute-zero.md)

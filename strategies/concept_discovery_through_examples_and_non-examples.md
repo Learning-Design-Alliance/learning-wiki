@@ -59,6 +59,9 @@ Concept learning depends on exposure to varied, well-chosen instances: comparing
 5. Ask learners to state the rule and generate their own example and non-example ([Articulation](../elements/articulation.md))
 6. Fade support: move from prompted comparison to independent classification as accuracy grows ([Fading](../elements/fading.md))
 
+## Related Patterns
+- [Concept Attainment](../patterns/concept-attainment.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use Worked Examples](worked-examples-first.md) — the procedural analogue: studying solved instances rather than inducing a concept

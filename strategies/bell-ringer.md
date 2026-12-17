@@ -60,6 +60,9 @@ Bell ringers exploit the opening minutes of class, when attention is unclaimed a
 5. Debrief in 2–3 minutes — connect retrieval answers to today's lesson or use activation responses to bridge into new content ([Activation](activation.md)).
 6. Vary the format (question, image, error to fix, prediction) to keep attention engaged ([Attention](../elements/attention.md)).
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Bridge-in
+
 ## Related Strategies
 
 - [Exit Ticket](exit-ticket.md) — the closing counterpart; together they bracket the lesson with retrieval

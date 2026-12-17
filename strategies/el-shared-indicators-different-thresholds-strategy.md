@@ -41,6 +41,9 @@ The study's policy takeaway is that "Schools do not need different systems of ea
 - [Ninth grade GPAs are the single most predictive indicator of high school graduation, college enrollment, and degree completion for all English Learner groups](../claims/gpa-most-predictive-attainment-english-learners.md) [~W] — (also cited [+W])
 - [Indicator performance differs across EL subgroups: former and late-arriving ELs had stronger ninth-grade GPAs and attendance than never ELs, while long-term ELs without IEPs had much lower GPAs](../claims/el-subgroup-indicator-distributions.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Tailor indicator-based support by English Learner subgroup: raise former ELs' GPAs toward 3.0, monitor late-arriving ELs' grades and attendance through tenth grade, prioritize attendance and course passing for long-term ELs, and attendance for long-term ELs with IEPs](subgroup-specific-el-support-strategies.md)

@@ -46,6 +46,9 @@ The IL course pursues explicit objectives through concrete activities: students 
 - [Students concurrently enrolled in the IL and introductory biology courses outperformed biology-only students, with a mean final grade of 83% versus 70%](../claims/il-biology-outperformed-biology-only.md) [+W]
 - [TRIO students enrolled in the IL course linked to introductory psychology earned higher final course grades than matched and TRIO control students, significantly so against the TRIO controls](../claims/il-course-higher-psychology-final-grades.md) [+W]
 
+## Related Patterns
+- [Linked-Course Learning Community](../patterns/linked-course-learning-community.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

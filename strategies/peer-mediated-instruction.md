@@ -58,6 +58,9 @@ Peer mediation works because explaining material to another person forces retrie
 4. Launch with a short [Demonstration](../elements/demonstration.md) or think-aloud of the peer interaction itself, so students see what a productive exchange sounds like.
 5. Monitor and intervene on content errors and participation inequities; debrief both the content and the collaboration quality.
 
+## Related Patterns
+- [Peer Teaching](../patterns/peer-teaching.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Reciprocal Teaching](../strategies/reciprocal_teaching.md) — the canonical peer-mediated reading routine with rotating roles

@@ -47,6 +47,9 @@ The article recommends that critical care nursing programmes add obstetric emerg
 - [Personalised video-assisted feedback in simulation significantly increases student satisfaction and self-confidence compared to structured self-debriefing](../claims/personalised-video-feedback-raises-satisfaction-self-confidence.md) [+W]
 - [Simulation alone significantly improves satisfaction and self-confidence within both groups regardless of feedback condition](../claims/simulation-alone-improves-satisfaction-both-groups.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Operationalise workplace-based learning within national obstetric emergency training programmes, embedding learning visibly into real clinical settings alongside simulation](operationalise-wpbl-in-oe-training-programmes.md)

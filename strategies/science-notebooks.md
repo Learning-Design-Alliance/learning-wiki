@@ -62,6 +62,9 @@ Science notebooks operationalize the "writing to learn" tradition: transforming 
 ## Claims
 
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Claim-Evidence-Reasoning Frameworks](../strategies/claim-evidence-reasoning.md) — the explanation scaffold most commonly embedded in notebook prompts

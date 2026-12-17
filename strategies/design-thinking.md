@@ -66,6 +66,9 @@ Design Thinking situates learning in ill-structured, authentic problems, which s
 5. **Prototype and test** — build low-fidelity artifacts, gather user feedback, iterate; structure critique with task- and process-level feedback prompts
 6. **Reflect** — debrief on both the solution and the process, connecting experience to underlying concepts
 
+## Related Patterns
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Case-Based Learning](../patterns/case-based-learning.md) — like design thinking, grounds learning in authentic problems, but analyzes existing cases rather than generating new solutions

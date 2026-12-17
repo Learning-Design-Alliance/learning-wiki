@@ -55,6 +55,9 @@ Requiring a written response from every student converts a passive listening mom
 4. Have students share — pairs compare, or the instructor selects and reads several sentences anonymously.
 5. Respond to the collected sentences: reteach, contrast strong and weak reasoning ([Non-Examples](../elements/non-examples.md)), and [Assess Performance](../elements/assess-performance.md) for the whole class.
 
+## Related Patterns
+- [Think-Pair-Share](../patterns/think-pair-share.md): carries out Think alone
+
 ## Related Strategies
 
 - [Think-Pair-Share](../patterns/think-pair-share.md) — the oral sibling; writing first improves the quality of pair talk

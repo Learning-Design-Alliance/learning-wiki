@@ -50,6 +50,9 @@ The article's recommendation for educational practice is to embed single bouts o
 - [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](../claims/classroom-physical-activity-improves-attention.md) [+M]
 - [Evidence for effects of acute bouts of physical activity on children's attention is weak and inconclusive](../claims/acute-physical-activity-children-attention-weak-evidence.md) [~W]
 
+## Related Patterns
+- [Physically Active Lessons](../patterns/physically-active-lessons.md): carries out Energizer break
+
 ## Related Strategies
 
 - [Mini Classroom Exercise Breaks](mini_classroom_exercise_breaks.md)

@@ -43,6 +43,9 @@ The article's pedagogical implications point to the correction methodologies of 
 - [Metalinguistic written CF was equivalent, not superior, to non-metalinguistic direct CF, contrasting with previous studies whose metalinguistic CF also contained correct forms.](../claims/metalinguistic-cf-equivalent-not-superior-to-direct.md) [+W]
 - [Most students judge written corrective feedback alone insufficient and want accompanying metalinguistic explanation](../claims/wcf-alone-insufficient-need-metalinguistic-explanation.md) [+W]
 
+## Related Patterns
+- [Direct Instruction](../patterns/direct-instruction.md): carries out State goal and model
+
 ## Related Strategies
 
 - [Use metalinguistic naught CF (rule explanations without error marking) to ease teachers' corrective feedback workload while retaining long-term effectiveness.](mn-cf-teacher-workload-strategy.md)

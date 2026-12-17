@@ -43,6 +43,9 @@ The article recommends implementing problem-based learning through a practicum s
 - [Among Malay students, PBL through practicum with authentic assessment significantly exceeded both PBL and conventional learning](../claims/malay-group-combined-model-significant-gains.md) [+W]
 - [Learning model significantly influences students' science process skills in Animal Physiology lectures](../claims/learning-model-influences-science-process-skills.md) [+W]
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

@@ -40,6 +40,9 @@ The textbook runs Qiskit code directly on its website via Thebe, letting readers
 - experimenting with quantum computing code
 - testing hypotheses about quantum computer behaviour
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out Modify
+
 ## Related Strategies
 
 - [Use Python quantum code libraries such as Qiskit and Netsquid to deliver simulation-based exercises and support autonomous learning](python-quantum-libraries-simulation-exercises.md)

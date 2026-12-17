@@ -50,6 +50,9 @@ The article recommends that, if subsequent research supports its conclusions, on
 - [Onset-rime-level phonological awareness training significantly improves onset awareness, rime awareness, and rapid naming in Chinese children with dyslexia](../claims/phonological-training-improves-onset-rime-awareness-rapid-naming.md) [+W]
 - [Training changed the association between rime awareness and Chinese character reading from non-significant to significant in the experimental group only](../claims/rime-awareness-reading-correlation-changed-after-training.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Targeted Small-Group Intervention
+
 ## Related Strategies
 - 
 

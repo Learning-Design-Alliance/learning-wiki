@@ -75,6 +75,9 @@ Diagnostic assessment is the evidence-gathering half of [Assessment for Learning
 5. Respond instructionally: re-teach prerequisites, activate relevant prior knowledge ([Activating Prior Knowledge](../strategies/activating-prior-knowledge.md)), or accelerate learners who demonstrate readiness.
 6. Re-diagnose at natural checkpoints to verify that gaps have actually closed.
 
+## Related Patterns
+- [Differentiated Instruction](../patterns/differentiated-instruction.md): carries out Diagnose learners
+
 ## Related Strategies
 
 - [Formative Assessment](formative-assessment-cycles.md) — diagnostic assessment is its pre-instructional counterpart; both use evidence to adjust teaching

@@ -42,6 +42,9 @@ Because SPs are "trained to perform" and cannot comment on skill correctness, th
 - [Students' perceptions of the simulated learning environment cluster into three positive themes (preparation for professional practice, exposure to different body types, positive challenge) and two negative themes (lack of feedback, stressful situation)](../claims/sp-perceptions-five-themes.md) [+W]
 - [Students reported very high satisfaction with the standardised patient interactions, valuing realism, SP feedback and debrief sessions](../claims/sp-workshop-high-satisfaction.md) [+W]
 
+## Related Patterns
+- [Practice with Simulated People](../patterns/practice-with-simulated-people.md): carries out Feedback and debrief
+
 ## Related Strategies
 
 - [Trainer education for SBL should explicitly include building trust and giving feedback](trainer-education-trust-feedback-strategy.md)

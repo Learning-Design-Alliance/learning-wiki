@@ -40,9 +40,6 @@ A lesson-level instructional pattern designed according to Merrill's first princ
 ### Claims
 - 
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing its 160-minute nursing skills lab from pre-class video study and group self-directed learning through targeted live demonstration, guided re-practice and evaluated scenario simulation to post-class review, adapting the learn–see–practice–prove arc to an in-class flipped setting
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Pre-class distribution** (prepare): [Pre-Class Preparation](../elements/pre-class-preparation.md). Videos and materials are distributed to students via Rain Classroom before class.

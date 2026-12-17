@@ -46,6 +46,9 @@ The article recommends following Healthcare Simulation Standards of Best Practic
 - [Before using the tool, undergraduate dental students mainly did not feel confident performing endodontic diagnostics independently and wanted more diagnostic training opportunities](../claims/baseline-low-endodontic-diagnostic-confidence.md) [+W]
 - [The study's evidence for effectiveness is limited to self-assessment; the authors note a possible mismatch with objectively measured skill acquisition, selection bias, and a 21.7% drop-out rate](../claims/self-assessment-limitation-ai-virtual-patient-pilot.md) [-W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Debriefing](debriefing.md)

@@ -40,6 +40,9 @@ Drawing on student feedback, the author distilled implementation cautions for in
 
 - [Student grades were higher in the 2013 demonstration-rich course than in the conventionally taught 2011 course, and 2013 students rated the course highly](../claims/demonstration-rich-course-grade-improvement-2013.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 
 - [Dilute laboratory work across more sessions, plan each step, and avoid dead times when running labs with low-motivation vocational students](dilute-lab-work-plan-steps-avoid-dead-times-strategy.md)

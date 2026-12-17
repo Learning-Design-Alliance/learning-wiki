@@ -36,6 +36,9 @@ The brief suggests that "summer programs can be learning labs for new practices,
 ### Target Learning Goals
 - teacher adoption of new instructional practices in mathematics
 
+## Related Patterns
+- [Professional Development](../patterns/professional-development.md): carries out enact with the teacher's own students
+
 ## Related Strategies
 
 - [Two-tier professional development: intensive teacher training with weekly coach follow-up, plus a five-day summer institute and weekly seminars for coaches](ellm-two-tier-professional-development.md)

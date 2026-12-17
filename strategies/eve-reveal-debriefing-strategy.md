@@ -42,6 +42,9 @@ After the hacking succeeds, the workshop closes with a debriefing in which the e
 - [The apparent failure of the QKD system during the hacking attempt creates cognitive conflict that the authors link to greater learning gains](../claims/cognitive-conflict-hacking-bb84.md) [+W]
 - [Pre-university students responded positively to the hands-on BB84 workshop and found its difficulty well balanced](../claims/bb84-workshop-student-feedback.md) [+W]
 
+## Related Patterns
+- [Error-Embedded Simulation (Room of Horrors)](../patterns/error-embedded-simulation.md): carries out Debrief
+
 ## Related Strategies
 
 - [BB84 classroom activity with eavesdropper roles and a security test on part of the key](bb84-classroom-eavesdropping-activity.md)

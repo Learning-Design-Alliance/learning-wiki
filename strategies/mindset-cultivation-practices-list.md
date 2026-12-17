@@ -39,6 +39,9 @@ The synthesis recommends that "Teachers can cultivate positive student mindsetsâ
 ### Affordances
 - [Four Learning Mindsets Framework](../theories/four-learning-mindsets-framework.md)
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Growth Mindset Feedback](growth_mindset_feedback.md)

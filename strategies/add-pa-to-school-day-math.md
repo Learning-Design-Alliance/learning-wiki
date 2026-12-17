@@ -49,6 +49,9 @@ The review concludes that several types of school-based PA can be recommended to
 - [Type of PA may moderate acute effects: coordinative exercises outperformed a normal PE lesson of the same intensity](../claims/coordinative-exercises-attention-advantage.md) [~W]
 - [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](../claims/classroom-physical-activity-improves-attention.md) [+M]
 
+## Related Patterns
+- [Physically Active Lessons](../patterns/physically-active-lessons.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Deliver classroom-based physical activity with an academic focus to potentially support both academic performance and overall physical activity levels](classroom-based-pa-academic-focus-strategy.md)

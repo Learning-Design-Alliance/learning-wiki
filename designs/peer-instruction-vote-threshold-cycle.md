@@ -40,9 +40,6 @@ Peer Instruction, developed by Eric Mazur, is a student-centered approach in whi
 ### Claims
 - [Clickers No Added Learning Benefit Over Flashcards](../claims/clickers-no-added-learning-benefit-over-flashcards.md) [+M]
 
-## Patterns Used
-- [Peer Instruction](../patterns/peer-instruction.md): running each ConcepTest as an individual commit-to-an-answer vote, followed by 2-3 minutes of peer discussion and a revote, with the vote proportion deciding whether to revisit the concept or have the instructor address remaining misconceptions
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **ConcepTest vote** (commit): [ConcepTest](../elements/conceptest.md). Students individually commit to an answer on a multiple-choice conceptual question.

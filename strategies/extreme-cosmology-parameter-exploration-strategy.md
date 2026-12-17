@@ -41,6 +41,9 @@ AHaH lets students form an approximate image of any cosmology by varying paramet
 - [Introductory astronomy students rate the AHaH tool good to excellent at roughly 90% rates for understanding, interest, and answering questions](../claims/ahah-survey-90-percent-approval.md) [+W]
 - [Students and teaching assistants qualitatively reported preference for AHaH activities over standard lab exercises](../claims/ahah-qualitative-preference-ta-feedback.md) [+W]
 
+## Related Patterns
+- [Linked Multiple Representations](../patterns/linked-multiple-representations.md): carries out World view
+
 ## Related Strategies
 
 - [Provide a sonified HUDF alternative for visually impaired students alongside the visualization](hudf-sonification-visually-impaired-accommodation.md)

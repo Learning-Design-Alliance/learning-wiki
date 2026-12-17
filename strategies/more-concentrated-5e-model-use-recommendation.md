@@ -46,6 +46,9 @@ Based on the pooled positive effect sizes for achievement, retention and attitud
 - [Diagnostic analyses show the pooled effect sizes for achievement, attitude and retention are robust and not attributable to publication bias](../claims/learning-styles-meta-analysis-no-publication-bias.md) [+W]
 - [The 5E and related models significantly improve mathematics achievement (g = 0.70), though sensitivity analyses suggest the estimate may be smaller in practice](../claims/5e-model-improves-math-achievement.md) [+W]
 
+## Related Patterns
+- [5E Instructional Model](../patterns/5e-instructional-model.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Teachers should prepare active learning environments and create 5E-based techniques across subjects](prepare-active-5e-learning-environments.md)

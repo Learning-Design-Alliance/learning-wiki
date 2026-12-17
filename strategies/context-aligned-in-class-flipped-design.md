@@ -42,6 +42,9 @@ The article recommends that instructional design align with the learning context
 - [Nursing students raised concerns about group formation, teaching pace, evaluation methods, and off-task risk during self-directed study](../claims/concerns-grouping-pace-evaluation-self-discipline.md) [+W]
 - [Nursing students experienced initial confusion followed by progressive exploration and problem-solving in the in-class flipped classroom](../claims/progressive-learning-experience-confusion-to-problem-solving.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Pre-assessment
+
 ## Related Strategies
 
 - [Use asynchronous AI tutoring for students' first engagement with challenging material, reserving class time for higher-order skills](ai-tutor-first-exposure-flipped-strategy.md)

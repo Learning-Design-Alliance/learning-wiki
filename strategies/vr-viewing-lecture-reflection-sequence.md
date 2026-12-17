@@ -51,6 +51,9 @@ The learning design places an individually-oriented VR medium inside a three-par
 - [Teachers adopted varying levels and strategies of guidance during reflective dialogues about VR experiences, which shaped students' meaning making](../claims/teacher-guidance-varied-in-vr-reflections.md) [+M]
 - [The editorial reports that immersive VR became a resource for collaborative meaning making through 'emancipatory immersion' (Silseth et al.)](../claims/vr-collaborative-meaning-making-emancipatory-immersion.md) [+W]
 
+## Related Patterns
+- [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Design VR lessons with structured pre-, during-, and post-experience tasks](structured-pre-during-post-vr-tasks.md)

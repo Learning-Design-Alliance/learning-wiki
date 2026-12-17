@@ -97,9 +97,9 @@ This pattern is scoped to one assessment cycle with a human checkpoint. It adds 
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
-1. **Declare terms** (set rules and starting point): an element the wiki does not have yet (ai-use-declaration). The assessment brief states which AI functions are permitted, and students submit a declared starting point with annotated sources and a declaration of their AI use.
-2. **Documented drafting** (make process visible): an element the wiki does not have yet (process-artefact-log). Students produce versioned drafts plus a raw record of prompts and AI responses that are submitted as assessable process artefacts.
-3. **Critique AI output** (evaluate assistance): an element the wiki does not have yet (ai-output-critique). Students comment on the AI-generated answers, judging accuracy and deciding what to adopt, adapt, or reject.
+1. **Declare terms** (set rules and starting point): [AI Use Agreement](../elements/ai-use-agreement.md). The assessment brief states which AI functions are permitted, and students submit a declared starting point with annotated sources and a declaration of their AI use.
+2. **Documented drafting** (make process visible): [Process Artefact Log](../elements/process-artefact-log.md). Students produce versioned drafts plus a raw record of prompts and AI responses that are submitted as assessable process artefacts.
+3. **Critique AI output** (evaluate assistance): [AI Output Critique](../elements/ai-output-critique.md). Students comment on the AI-generated answers, judging accuracy and deciding what to adopt, adapt, or reject.
 4. **Verify mastery** (confirm individual understanding): [Performance-Based Assessment](../elements/performance-based-assessment.md). Targeted oral questions or in-class tasks check that the student can do what the documented process claims.
 
 ## Further evidence, not yet read against this model

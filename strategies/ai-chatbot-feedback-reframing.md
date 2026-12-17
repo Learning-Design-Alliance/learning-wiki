@@ -46,6 +46,9 @@ The article proposes using LLM-based chatbots, sideloaded with an appropriate se
 - [The article argues current AI tools focus on the products of learning rather than the human process of learning](../claims/ai-focus-products-not-processes.md) [+W]
 - [Students enact agency toward the self by maintaining motivation through embracing uncertainty and learning from mistakes, and by taking time for reflection and serendipity](../claims/agency-toward-self-actions.md) [+W]
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe
+
 ## Related Strategies
 
 - [Emotion-aware AI and multimodal analytics to support self-regulation of emotions in mathematics](emotion-aware-ai-multimodal-support.md)

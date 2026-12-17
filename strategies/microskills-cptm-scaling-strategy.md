@@ -51,6 +51,9 @@ To address scalability, the authors recommend that "future implementations in re
 - [Integrated model improves all seven Mini-CEX domains, largest gain in physical examination](../claims/microskills-cptm-minicex-all-domains.md) [+W]
 - [Integrated model raises satisfaction, clinical thinking, practical skill self-ratings and engagement, with no difference in resource utilization](../claims/microskills-cptm-questionnaire-engagement.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 
 - [Adopt mastery learning and peer-assisted learning models to maximize ultrasound training effectiveness in resource-limited settings](mastery-peer-assisted-ultrasound-resource-limited.md)

@@ -45,6 +45,9 @@ To meet local demand for large numbers of EFL teachers, the program recruited 21
 - [Trainee interviews indicated the phonics-oriented training improved EFL teachers' pronunciation, vocabulary and attitudes toward learning](../claims/phonics-training-improved-teacher-pronunciation-vocabulary.md) [+W]
 - [Classroom observations showed trained teachers taught more actively and vividly than untrained teachers](../claims/trained-teachers-more-active-vivid-teaching.md) [+W]
 
+## Related Patterns
+- [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): carries out Train first-tier trainers
+
 ## Related Strategies
 
 - [Multi-layered, multi-year rollout combining guidance resources, webinars, workshops, and training-of-trainers to build local capacity for a new assessment tool](multi-layered-rollout-capacity-building-optel.md)

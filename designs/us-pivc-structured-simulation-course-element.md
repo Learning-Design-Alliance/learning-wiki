@@ -43,9 +43,6 @@ The course comprised "six sessions over three full days" at a clinical skills te
 - [Us Pivc Course 98 Percent Objective Pass Rate](../claims/us-pivc-course-98-percent-objective-pass-rate.md) [+M]
 - [Us Pivc Training Large Confidence Gains](../claims/us-pivc-training-large-confidence-gains.md) [+M]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing the US-PIVC course as pre-session online theory and a demonstration video (Learn–See), closely supervised phantom practice with individual equipment (Practice), and a 1-1 objective assessment against the validated P-UGVA pass threshold (Prove)
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Asynchronous theory module** (preparation): [Assigned Readings](../elements/assigned-readings.md). Works through the teaching handbook and step-by-step guide in the online module before the hands-on session.

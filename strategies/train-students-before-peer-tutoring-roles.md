@@ -39,6 +39,9 @@ Before peer tutoring or response groups are used routinely, students must be tau
 - structured peer feedback on writing
 - second language interaction
 
+## Related Patterns
+- [Peer Teaching](../patterns/peer-teaching.md): carries out Teach the roles
+
 ## Related Strategies
 
 - [Peer Tutoring With Structured Materials](peer-tutoring-with-structured-materials.md)

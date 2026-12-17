@@ -43,6 +43,9 @@ A concrete team-learning recipe in which a recurring meeting on work time follow
 ### Affordances
 - Pt2 Team Learning Ipv Programme Theory
 
+## Related Patterns
+- [Case-Based Learning](../patterns/case-based-learning.md): carries out Elicit
+
 ## Related Strategies
 
 - [Structure each in situ simulation session as short interprofessional scenario practice followed by extended structured debriefing](interprofessional-sbt-with-structured-debriefing-strategy.md)

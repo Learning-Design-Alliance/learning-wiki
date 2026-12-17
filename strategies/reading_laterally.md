@@ -57,6 +57,9 @@ Lateral reading works because it shifts evaluation from judging a source's self-
 4. Record the verdict: trusted, untrusted, or unresolved, with the external evidence that supports it (see [Annotating](../principles/annotating.md) for structured note-taking during this step).
 5. Only then decide whether to read, cite, or share the original source; pair the routine with [Case Studies](../patterns/case-based-learning.md) using real deceptive sites to build discrimination.
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 
 - [3-Source Rule](3-source_rule.md) — a corroboration heuristic that operationalizes lateral triangulation for content claims

@@ -44,6 +44,9 @@ The authors derive a curriculum recommendation from their own plateau observatio
 - [Procedural checklist scores improve over the sessions with similar plateauing, and all steps except the timed basket catch are accomplished](../claims/checklist-scores-improve-plateau-steps-mastered.md) [+W]
 - [Time needed to catch the stone in the basket shows no significant improvement across the six ureterorenoscopy simulation sessions](../claims/basket-stone-retrieval-time-no-improvement.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice, Learn
+
 ## Related Strategies
 - 
 

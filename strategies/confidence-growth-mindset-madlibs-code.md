@@ -39,6 +39,9 @@ The article recommends countering learners' belief that they are "just not good 
 - programming and statistics persistence
 - self-efficacy in data science
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Promote a Growth Mindset](promote_a_growth_mindset.md)

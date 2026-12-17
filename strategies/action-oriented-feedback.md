@@ -73,6 +73,9 @@ Feedback is among the most powerful influences on learning, but its effects are 
 5. Provide time and structure for learners to act on the feedback ([Practice](../elements/practice.md), revision time, or a [Coaching](../elements/coaching.md) check-in).
 6. Fade directiveness over successive cycles, asking learners to propose their own next steps.
 
+## Related Patterns
+- [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): carries out Coach interruption
+
 ## Related Strategies
 
 - [Formative feedback cycles](formative-assessment-cycles.md) — action oriented feedback is the delivery mechanism inside a formative loop

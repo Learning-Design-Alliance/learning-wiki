@@ -40,6 +40,9 @@ This strategy involves introducing prototyping activities—creating designs tha
 - collaborative problem-solving
 - design-mode thinking
 
+## Related Patterns
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): carries out Build
+
 ## Related Strategies
 
 - [Multiple Writing Surfaces](multiple_writing_surfaces.md)

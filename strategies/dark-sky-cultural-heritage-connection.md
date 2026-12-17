@@ -44,6 +44,9 @@ Link night-sky observation to local history, stories, and cultural heritage to g
 
 - [Uncritically centering Greek and Arabic constellations in planetariums disconnects audiences from their local night sky](../claims/eurocentric-constellations-disconnect-audiences.md) [+W]
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate (contextualize)
+
 ## Related Strategies
 
 - [Use a planetarium set to historical sky conditions to let students learn by experience](planetarium-historical-sky-conditions-strategy.md)

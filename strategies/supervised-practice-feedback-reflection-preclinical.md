@@ -46,6 +46,9 @@ Drawing on education research the article cites, it argues that curricula struct
 - [First-year students' critical discourse identifies decontextualized knowledge, poor pedagogy, lack of critical thinking, and isolation from faculty in a traditional preclinical curriculum](../claims/critical-discourse-four-lines-reasoning.md) [+W]
 - [Trust in the educational system within a substandard learning environment creates cognitive dissonance that students resolve through rationalization, possibly normalizing inferior teaching](../claims/dissonance-rationalization-normalizes-poor-teaching.md) [~W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Supervised authentic application
+
 ## Related Strategies
 - 
 

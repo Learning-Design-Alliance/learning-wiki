@@ -42,6 +42,9 @@ After introducing G(n,p) random graphs, pupils in four groups created undirected
 
 - [A two-week network science summer course for high-school pupils was overall successful and positively received](../claims/network-science-summer-course-high-school-successful.md) [+W]
 
+## Related Patterns
+- [Analog Enactment Game](../patterns/analog-enactment-game.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Graph-communication task in which groups recreate each other's graphs from written descriptions](communicate-graph-written-task-strategy.md)

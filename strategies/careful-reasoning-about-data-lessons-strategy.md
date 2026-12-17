@@ -40,6 +40,9 @@ The comment argues that the recruitment materials' claim that high MCAT and LSAT
 
 - [Recent studies found LSAT-measured effect sizes three times smaller than CCTST-measured effect sizes for critical-thinking training](../claims/lsat-effect-sizes-smaller-than-cctst.md) [+W]
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 - 
 

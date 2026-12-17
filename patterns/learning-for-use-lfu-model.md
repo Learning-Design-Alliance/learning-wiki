@@ -111,6 +111,13 @@ Do not rank LfU against direct instruction or other inquiry designs from these c
 - *Should learners meet the task that needs the idea before the idea is taught, and what must the teaching afterwards do?* [Productive Failure Improves Conceptual Learning](../claims/productive-failure-improves-conceptual-learning.md) [~S]
 - *Does guided inquiry raise science learning over the usual instruction, and is it the guidance that carries it?* [Inquiry Based Teaching Improves Science Achievement](../claims/inquiry-based-teaching-improves-science-achievement.md) [+S]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Motivate** (creates need): [Invention](../elements/invention.md). Present a motivating task and let learners attempt it before any teaching, collecting what they tried and what they would need to know.
+2. **Construct** (builds knowledge): [Guided Inquiry](../elements/guided-inquiry.md). Investigate with data, simulations, readings or experiments chosen so the target idea explains the results, ending each session with a teacher-led synthesis.
+3. **Refine** (applies knowledge): [Application of Knowledge](../elements/application-of-knowledge.md). Apply the built knowledge to the motivating task in full or to a new task that cannot be done without the idea, explaining why the solution follows.
+4. **Revisit** (extends transfer): [Transfer Tasks](../elements/transfer-tasks.md). Revisit the idea on a new case later so it is used on a case not yet seen.
+
 ## Further evidence, not yet read against this model
 
 Claims bearing on the page that are not used as core evidence above.

@@ -58,6 +58,9 @@ Scaffolding works because it keeps tasks within the learner's zone of proximal d
 5. Fade support systematically as performance improves — from full models to partial prompts to independent work [Fading support promotes transfer of responsibility.](../claims/fading-support-promotes-transfer-of-responsibility.md) [+M].
 6. Assess independent performance and re-scaffold only where breakdowns occur ([Assess performance](../elements/assess-performance.md)).
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Scaffold the task
+
 ## Related Strategies
 
 - [Gradual Release of Responsibility](gradual-release-of-responsibility.md) — the "I do, we do, you do" operationalization of scaffolded fading

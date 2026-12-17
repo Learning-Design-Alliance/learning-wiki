@@ -46,6 +46,9 @@ The article's forward-looking recommendation is that "it is important to develop
 - [Lecturers rated trainee interaction as worse or significantly worse in the digital format, and a majority assessed trainee learning success as worse than classical teaching.](../claims/lecturers-worse-interaction-learning-online.md) [+W]
 - [For 52% of participating GP-trainees the attitude towards e-learning changed positively through participation in the digital seminars.](../claims/positive-attitude-change-e-learning-trainees.md) [+W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Future red flag trainings should keep asynchronous flexible learning, vary formats, and add complex vignettes with detailed background information](red-flag-training-enhancement-strategy.md)

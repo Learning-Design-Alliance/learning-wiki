@@ -59,6 +59,9 @@ Design challenges sit at the productive end of inquiry-based learning: they work
 5. **Revise and re-test** — iterate at least once, documenting what changed and why
 6. **Extract and share principles** — teams present designs and articulate generalizable lessons; instructor consolidates target concepts
 
+## Related Patterns
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Case-Based Learning](case-based-learning.md) — analyzing existing designs complements creating new ones

@@ -38,6 +38,9 @@ Before hands-on training, all participants complete two hours of standardized on
 - knowledge of laparoscopic cholecystectomy anatomy and procedural techniques
 - operating room set-up and trocar placement
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Learn
+
 ## Related Strategies
 
 - [Give all trainees a standardized video-based introduction to the technique before hands-on training](standardized-video-introduction-surgical-skills-strategy.md)

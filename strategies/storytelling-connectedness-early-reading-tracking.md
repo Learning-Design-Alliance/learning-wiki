@@ -47,6 +47,9 @@ Because the storytelling task "does not require the child to be able to read," t
 - [Single-point connectedness measures from three stories are stable across the study period.](../claims/single-point-connectedness-measures-stable.md) [+W]
 - [Girls showed higher oral narrative connectedness than boys, with a different pattern of association with reading performance.](../claims/sex-difference-narrative-connectedness.md) [~W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 - Ai Narrative Collection Screening App
 

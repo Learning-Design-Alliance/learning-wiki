@@ -37,6 +37,9 @@ Following Lee, the module introduced symbolism through texts from the everyday w
 ### Target Learning Goals
 - recognizing symbols and articulating criteria for symbolism
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate
+
 ## Related Strategies
 
 - [Culturally and Historically Responsive Literacy](culturally_and_historically_responsive_literacy.md)

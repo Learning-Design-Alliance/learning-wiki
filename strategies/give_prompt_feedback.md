@@ -54,6 +54,10 @@ Feedback is among the most powerful influences on achievement, but its effects a
 4. Limit each feedback episode to one or two high-leverage points to avoid overload
 5. Follow up with an assignment or task that requires the learner to *apply* the feedback and monitor their own progress
 
+## Related Patterns
+- [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): carries out Coach interruption
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Immediate clarification
+
 ## Related Strategies
 
 - [Action-Oriented Feedback](action-oriented-feedback.md) — the specific framing of feedback as a next step rather than a verdict

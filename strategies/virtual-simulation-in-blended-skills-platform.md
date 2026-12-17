@@ -42,6 +42,9 @@ As a forward-looking design recommendation, the authors propose that future blen
 - [Blended teaching outperformed traditional offline teaching on every individual OSCE station, with the largest gaps in physical examination and disinfection & draping](../claims/blended-teaching-osce-item-differences.md) [+W]
 - [Blended teaching's advantage was smaller for practice-demanding skills (CPR, puncture operations) than for content-rich, simpler skills](../claims/blended-teaming-advantage-smaller-practice-demanding-skills.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Design and implement VS teaching with simplified interfaces, multimodal feedback, multilingual diverse case libraries, pre-training, and controlled VR session lengths](vs-design-recommendations-strategy.md)

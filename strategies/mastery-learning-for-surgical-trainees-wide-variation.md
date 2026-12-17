@@ -40,6 +40,9 @@ The authors state that their "findings of wide variation in individual final-pro
 
 - [Mastery learning effects are larger for lower-aptitude students, narrowing the spread of achievement in a class](../claims/mastery-learning-effects-larger-for-lower-aptitude-students.md) [+M]
 
+## Related Patterns
+- [Mastery Learning](../patterns/mastery-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Screen for and monitor children at risk of nonresponse to universal SWPBIS and target nonresponders for more intensive tiered interventions](screen-and-target-swpbis-nonresponders.md)

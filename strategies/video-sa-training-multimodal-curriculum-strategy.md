@@ -48,6 +48,9 @@ The article recommends adding video-based situational awareness training with in
 - [Error reduction after SA training is specific: clip misplacement improved while liver-bed preparation errors did not](../claims/sa-error-reduction-structure-specific.md) [+W]
 - [SA training also improves GOALS-rated performance as an exploratory secondary outcome](../claims/sa-training-improves-goals-score.md) [+W]
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Embedded prompt
+
 ## Related Strategies
 
 - [Sequence laparoscopic training from box trainers and simulators with preset proficiency benchmarks before cadaver training](simulator-benchmarks-before-cadaver-training.md)

@@ -44,6 +44,9 @@ Based on their findings, the authors recommend that emergency team training prog
 - [Debriefing and reflective learning were perceived to change mindsets and transfer to clinical practice, including new ward morning reports](../claims/debriefing-reflection-transfer-pph-training.md) [+W]
 - [Students identified hands-on learning, debriefing and facilitator continuity as the key beneficial features of the pre-foundation simulation course](../claims/simulation-course-features-hands-on-debriefing-continuity.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Structure VRS sessions as group scenario drills followed by peer discussion and instructor-led debriefing](vrs-group-drills-feedback-debriefing-strategy.md)

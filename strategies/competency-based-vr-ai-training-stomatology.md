@@ -44,6 +44,9 @@ The article recommends that educators translate bibliometric insights on virtual
 - [Several included studies found no significant difference between haptic VR and conventional dental training, rather than an advantage for VR](../claims/ir-dental-equivalence-mixed-findings.md) [~W]
 - [Immersive reality training produced higher knowledge and skill scores than conventional training in dental studies](../claims/ir-improves-dental-knowledge-skill-scores.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice, Prove
+
 ## Related Strategies
 
 - [Integrate AI-based diagnostic analysis into preclinical coursework while keeping AI complementary to instructor-student interaction](ai-diagnostic-training-preclinical-integration.md)

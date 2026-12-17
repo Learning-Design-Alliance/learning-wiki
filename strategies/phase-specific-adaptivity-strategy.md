@@ -43,6 +43,9 @@ The article's third design recommendation is to vary adaptivity intensity across
 - [Moderate adaptivity, but not high adaptivity, significantly increases visual attention to the AI tutor avatar relative to a non-adaptive baseline](../claims/moderate-adaptivity-increases-avatar-dwell-time.md) [~W]
 - [Moderate adaptivity significantly reduces exploratory head movement compared with a non-adaptive baseline](../claims/moderate-adaptivity-reduces-head-movement.md) [~W]
 
+## Related Patterns
+- [AI Tutoring](../patterns/ai-tutoring.md): carries out Configure the tutor
+
 ## Related Strategies
 
 - [Discourage mental offloading to AI by balancing guidance depth and frequency with application opportunities](discourage-mental-offloading-balance-guidance-application.md)

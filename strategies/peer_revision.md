@@ -58,6 +58,9 @@ Peer revision works because evaluating someone else's work against criteria forc
 5. Require a revision memo: authors state what feedback they acted on, what they rejected, and why — this converts feedback receipt into [Articulation](../elements/articulation.md).
 6. Close the loop: spot-check revisions and occasionally grade the *quality of the review given*, signaling that critiquing is itself assessed work.
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Instructor Feedback Loops](../strategies/instructor-feedback-loops.md) — peer review supplements rather than replaces expert feedback; combine for high-stakes work

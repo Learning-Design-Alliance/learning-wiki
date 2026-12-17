@@ -46,6 +46,9 @@ The article describes Eric Mazur's peer instruction method: after explaining a c
 - [High-achieving first-year physics students with strong FCI scores still struggle with fundamental concepts on estimation and conceptual-reasoning problems](../claims/high-fci-scores-mask-fundamental-difficulties.md) [+W]
 - [Students cannot distinguish Newton's second from third law, treating any equal-and-opposite force pair as a third-law pair](../claims/second-third-law-confusion.md) [+W]
 
+## Related Patterns
+- [Peer Instruction](../patterns/peer-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use concept tests with peer instruction: poll challenging multiple-choice questions, then have students discuss and repoll](concept-tests-peer-instruction-improve-conceptual-understanding.md)

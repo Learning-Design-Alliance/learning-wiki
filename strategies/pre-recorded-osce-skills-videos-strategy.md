@@ -42,6 +42,9 @@ The article recommends providing students with step-by-step pre-recorded demonst
 
 - [Students preferred flexible recorded online sessions over face-to-face teaching after completing SATMAS](../claims/satmas-online-preference.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 
 - [Demonstration-Based Flipped Classroom](demonstration-based_flipped_classroom.md)

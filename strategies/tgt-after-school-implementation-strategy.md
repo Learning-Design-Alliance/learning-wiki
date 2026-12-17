@@ -42,6 +42,9 @@ The article recommends practical adjustments for integrating web-based game play
 ## Claims
 
 
+## Related Patterns
+- [Gamified Team Competition](../patterns/gamified-team-competition.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Adopt cooperative TGT as an alternative mathematics teaching approach, supported by teacher training and ministry guidelines](tgt-implementation-strategy-religious-schools.md)

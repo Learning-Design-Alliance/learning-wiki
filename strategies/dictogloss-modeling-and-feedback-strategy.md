@@ -43,6 +43,9 @@ The article advises that 'familiarity with the task procedures is a key point in
 - [Form-focused dictogloss tasks improve collocation knowledge more than meaning-focused discussion tasks or conventional instruction among intermediate EFL learners](../claims/dictogloss-outperforms-discussion-collocation.md) [+W]
 - [The authors attribute the dictogloss advantage to depth of processing, discovery learning, pushed output, noticing, awareness raising, negotiation, and collaboration](../claims/dictogloss-advantage-processing-noticing-negotiation-account.md) [+W]
 
+## Related Patterns
+- [Teaching-Learning Cycle (Model–Joint Construction–Independent Construction)](../patterns/teaching-learning-cycle.md): carries out Joint construction
+
 ## Related Strategies
 
 - [Use dictogloss tasks in listening lessons to raise motivation and integrate all four language skills](dictogloss-for-motivation-and-skills-integration.md)

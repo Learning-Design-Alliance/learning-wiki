@@ -56,6 +56,9 @@ Strengths-based framing changes what staff notice and ask: instead of cataloguin
 4. Design from the data — teams plan instruction that uses elicited knowledge as content or context, applying [Application of Knowledge](../elements/application-of-knowledge.md) so family expertise does real instructional work.
 5. Follow up with coaching cycles and family feedback so the practice is reinforced rather than abandoned after initial training.
 
+## Related Patterns
+- [Assumption Surfacing and Revision](../patterns/assumption-surfacing-and-revision.md): carries out the whole pattern
+
 ## Related Strategies
 
 - Activating prior knowledge — the classroom-facing counterpart: strengths thinking extends activation of learner knowledge to family and community knowledge

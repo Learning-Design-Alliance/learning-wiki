@@ -60,6 +60,9 @@ Goal setting is one of the most robustly supported motivational interventions in
 4. Establish a monitoring routine — learning log, dashboard, or conference — where progress is compared against the goal and [feedback](../elements/assessment.md) is actioned.
 5. Revise goals based on evidence: raise challenge when goals are met early, recalibrate when they are out of reach.
 
+## Related Patterns
+- [Self-Directed Learning](../patterns/self-directed-learning.md): carries out Agree a written plan
+
 ## Related Strategies
 
 - [Achievable micro-goals](achievable_micro-goals.md) — the proximal-goal variant: very short-horizon targets that keep commitment high

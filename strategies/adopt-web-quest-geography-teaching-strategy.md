@@ -43,6 +43,9 @@ Based on the study's positive results, the author recommends "Using the Web Ques
 ## Claims
 
 
+## Related Patterns
+- [WebQuest](../patterns/webquest.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Integrate WebQuests into teachers' class planning with teacher training](webquest-class-planning-teacher-training-strategy.md)

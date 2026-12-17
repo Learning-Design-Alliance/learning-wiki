@@ -42,6 +42,9 @@ The article recommends activating students' bodies, emotions, and cognition thro
 ### Affordances
 - [Oamas Effective Teaching Model](../products/o-amas-effective-teaching-model.md)
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Bridge-in
+
 ## Related Strategies
 
 - [Brain-Based Learning Through Movement](brain-based_learning_through_movement.md)

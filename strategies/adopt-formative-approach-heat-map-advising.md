@@ -46,6 +46,9 @@ The authors recommend transferring the formative approach and its student-by-exa
 - [Skill with data-evaluation problems develops gradually and does not plateau until about six exam iterations](../claims/six-iterations-plateau-data-evaluation.md) [+W]
 - [Weekly formative midterms improve final exam performance on higher-order items but not on remember-level items in introductory biology](../claims/weekly-formative-midterms-higher-order-gains.md) [+W]
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

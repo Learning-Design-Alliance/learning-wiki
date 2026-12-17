@@ -46,6 +46,9 @@ A face-to-face workshop implementing Peyton's four-step approach for teaching no
 - [Satisfaction and confidence in using PPE were significantly higher after blended learning](../claims/blended-higher-satisfaction-confidence-ppe.md) [+W]
 - [About half of student paramedics performed hand disinfection incorrectly, with no significant difference between groups](../claims/hand-disinfection-errors-common-paramedic-students.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See, Practice
+
 ## Related Strategies
 - 
 

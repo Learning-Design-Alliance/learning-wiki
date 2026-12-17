@@ -44,6 +44,9 @@ The article recommends that iCCM programs pair initial clinical training with fo
 - [Routine supportive supervision on iCCM was not significantly associated with correct management of childhood illness](../claims/routine-supervision-not-associated-correct-management.md) [-W]
 - [Health workers strongly desire regular refresher and observation-based training to improve iCCM knowledge and skills](../claims/refresher-training-demand-iccm.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Add a case observation with feedback component to supportive supervision rather than relying entirely on register review](supervision-case-observation-feedback-strategy.md)

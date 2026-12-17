@@ -59,6 +59,9 @@ Editing as a formative activity improves writing quality when it is criterion-re
 5. **Revise:** Students produce a revised draft incorporating accepted changes ([Revision](../elements/revision.md)).
 6. **Apply:** The criteria are applied to the next writing task, transferring the editing routine ([Application](../elements/application.md)).
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Process Writing](process-writing.md) — self- and peer-editing are the revising and editing stages of the writing process cycle

@@ -52,6 +52,9 @@ The strategy uploads preparatory materials — protocols, a lecture video on the
 - [Flipped-learning pre-simulation briefing did not change satisfaction with simulation practice relative to a general briefing](../claims/flipped-briefing-no-satisfaction-difference.md) [-W]
 - [Flipped-learning pre-simulation briefing based on Tanner's clinical judgement model increased nursing students' clinical judgement ability relative to a general pre-simulation briefing](../claims/flipped-tanner-briefing-increased-clinical-judgement.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Learn
+
 ## Related Strategies
 
 - [Use asynchronous instructional videos as preparatory scaffolding before simulation-based workshops to enable more efficient use of supervised training time.](asynchronous-videos-as-preparatory-scaffolding.md)

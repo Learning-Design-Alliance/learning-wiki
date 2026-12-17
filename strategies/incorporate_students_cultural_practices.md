@@ -61,6 +61,9 @@ Culturally responsive teaching improves engagement and achievement when cultural
 5. Use [Practice](../elements/practice.md) and [Class Discussion](../elements/class-discussion.md) to connect cultural contributions back to disciplinary concepts, ensuring cultural knowledge functions as a bridge, not a detour.
 6. Assess whether cultural connections deepened disciplinary learning (student work analysis, feedback on relevance and belonging), and revise.
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — the general mechanism this strategy applies to cultural knowledge specifically

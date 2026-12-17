@@ -60,6 +60,9 @@ Morphological analysis functions as a generative decoding strategy: a few hundre
 5. Have learners [Annotate](../principles/annotating.md) morpheme boundaries in authentic discipline texts.
 6. Review previously taught roots on a spaced schedule [Distributed practice improves retention.](../claims/spaced-practice-improves-retention.md) [+S].
 
+## Related Patterns
+- [Part-Based Decomposition of Complex Terms](../patterns/part-based-decomposition-of-complex-terms.md): carries out the whole pattern
+
 ## Related Strategies
 
 - **Morphological analysis instruction** — the broader research category; root teaching is its Latin/Greek-specific strand

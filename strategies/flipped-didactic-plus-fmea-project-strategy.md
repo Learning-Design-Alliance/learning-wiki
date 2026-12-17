@@ -44,6 +44,9 @@ The program delivers didactic content through recorded lectures reviewed in adva
 - [Remote flipped classrooms give pharmacy students time flexibility to engage with recorded lectures and revisit content at their convenience](../claims/remote-flipped-flexibility-recorded-lectures.md) [+W]
 - [Students most frequently reported active participation, student-teacher interaction, flexibility, repetitive watching, and peer interaction as advantages of the flipped classroom](../claims/flipped-classroom-perceived-advantages.md) [+M]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Knowledge preparation
+
 ## Related Strategies
 
 - [Focus a resident's first root-cause analysis on a near-miss event rather than a reportable incident](first-rca-on-near-miss-strategy.md)

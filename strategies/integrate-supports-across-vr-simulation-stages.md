@@ -43,6 +43,9 @@ The article recommends an integrative, model-based approach to supporting preser
 - [Model-based support in an AI-enhanced VR teaching simulation improved teaching knowledge and skills more than a no-treatment control](../claims/model-based-support-vr-teaching-knowledge-gains.md) [+W]
 - [Only the model-based support group showed a significant within-group improvement in teaching self-efficacy from pre- to post-test](../claims/model-based-support-within-group-self-efficacy-gain.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use AI-based simulations as low-risk environments for practising and making visible teacher noticing](ai-simulations-low-risk-noticing-practice.md)

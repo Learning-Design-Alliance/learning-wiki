@@ -74,6 +74,9 @@ Sustained attention degrades over continuous instructional periods, and physical
 4. Use a consistent, quick signal to end the break and re-establish focus.
 5. Over time, hand the decision to learners — when to take a break and which kind — to build self-monitoring of attentional state [Self-monitoring improves self-regulation.](../claims/self-monitoring-improves-self-regulation.md) [+M]
 
+## Related Patterns
+- [Physically Active Lessons](../patterns/physically-active-lessons.md): carries out Energizer break
+
 ## Related Strategies
 
 - [Active Recess](../strategies/active-recess.md) — a longer, unstructured physical activity period serving the same attention-restoration function at the schedule level

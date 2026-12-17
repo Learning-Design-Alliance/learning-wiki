@@ -58,6 +58,9 @@ Formative loops work because they surface misconceptions while they are still co
 5. Give learners feedback that specifies the gap and the next action, and time to act on it ([Action-Oriented Feedback](../strategies/action-oriented-feedback.md)).
 6. Re-elicited evidence in the next loop verifies whether the adjustment worked; repeat until the goal is met.
 
+## Related Patterns
+- [Formative Assessment](../patterns/formative-assessment.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Action-Oriented Feedback](action-oriented-feedback.md) — the feedback step of the loop must specify next moves to close the gap

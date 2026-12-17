@@ -44,6 +44,9 @@ The article describes individual student-faculty debriefing meetings scheduled f
 - [Scheduled student-faculty debriefing meetings significantly increase student review of F-OSCE scores, checklists, and videos](../claims/debriefing-meetings-increase-osce-data-review.md) [+W]
 - [Medical students voluntarily review F-OSCE scores most often, checklists less, and videos least, with checklists and videos reviewed less than 50% of the time](../claims/f-osce-data-review-frequency-scores-checklists-videos.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Consider alternative and multi-modal approaches to promote OSCE data review, including peer-assisted review, grade weighting, and extended SP feedback time](alternative-osce-data-review-promotion-options.md)

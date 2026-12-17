@@ -58,6 +58,9 @@ Fading combines the working-memory benefits of [Worked Examples](../principles/w
 5. Add self-explanation prompts ("Why is this step valid?") at worked steps to prevent passive copying.
 6. Monitor completion accuracy; slow the fade if error rates spike, accelerate it for learners solving completions quickly ([Adaptive Difficulty](../elements/adaptive-difficulty.md)).
 
+## Related Patterns
+- [4C/ID (Four-Component Instructional Design)](../patterns/4cid-four-component-instructional-design.md): carries out Task class with fading support
+
 ## Related Strategies
 
 - [Use Worked Examples](worked-examples-first.md) — the non-faded parent strategy; fading is its dynamic extension

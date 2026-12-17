@@ -17,8 +17,8 @@ Page counts are regenerated with every index rebuild.
 | Type | Pages | Description |
 |------|-------|-------------|
 | [Principles](principles/) | 175 | Research-backed design commitments: what to do and why. |
-| [Elements](elements/) | 1,057 | Instructional building blocks — the components you compose into patterns. |
-| [Patterns](patterns/) | 130 | Reusable instructional designs at the lesson or unit level. |
+| [Elements](elements/) | 1,086 | Instructional building blocks — the components you compose into patterns. |
+| [Patterns](patterns/) | 131 | Reusable instructional designs at the lesson or unit level. |
 | [Designs](designs/) | 6,946 | Designs for a particular setting, course, population or product: what a design uses the general patterns for. A pattern is general across contexts; a design is not. |
 | [Products & Programmes](products/) | 6,813 | Named products and programmes others adopt: software and platforms, curricula, assessments and instruments, datasets, and branded programmes and initiatives, each with its own frameworks and the evidence about it. A design is one setting's. |
 | [Strategies](strategies/) | 19,765 | Concrete teaching activity recipes — specific, implementable approaches. |

@@ -39,6 +39,9 @@ The guide recommends seven strategies for local leaders to disrupt power imbalan
 ### Target Learning Goals
 - equitable experiences and outcomes in whole-person learning and development
 
+## Related Patterns
+- [Shared power: previously excluded students, families, and communities co-create and shape educational systems, policies, and practices](../patterns/shared-power-co-creation-of-educational-systems.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Listen to the Voices of Students](listen_to_the_voices_of_students.md)

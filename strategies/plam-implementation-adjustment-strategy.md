@@ -47,6 +47,9 @@ The article's recommendations for implementing PLAM focus on organization and tr
 - [After reducing group size to 5–7, all four PLAM dimensions were significantly correlated and explained 56.4% of model effect evaluation](../claims/adjusted-group-size-plam-follow-up.md) [+W]
 - [Learning attitude, participation, and interpersonal relationships explained 71.3% of model effect evaluation while organizational style did not](../claims/attitude-participation-interpersonal-predict-plam-evaluation.md) [~W]
 
+## Related Patterns
+- [Cooperative Learning](../patterns/cooperative-learning.md): carries out Set interdependence and accountability
+
 ## Related Strategies
 
 - [Mitigate the free-rider phenomenon in TBL through peer assessment and individual accountability](tbl-free-rider-mitigation-peer-assessment.md)

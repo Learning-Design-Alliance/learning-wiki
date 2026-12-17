@@ -98,10 +98,10 @@ This pattern is scoped to a unit with shared goals and a teacher or system able 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
 1. **Diagnose learners** (assess starting points): [Formative Assessment](../elements/formative-assessment.md). Gather baseline evidence of each learner's readiness, interests, and learning profile before planning variation.
-2. **Vary content** (tier input): an element the wiki does not have yet (tiered-content). Offer the same concepts at multiple levels of complexity, text difficulty, or modality matched to diagnosed readiness.
-3. **Vary process** (tier practice): an element the wiki does not have yet (tiered-activities). Run parallel activities or tasks at different scaffolding levels through which students work toward the same goals.
+2. **Vary content** (tier input): [Tiered Content](../elements/tiered-content.md). Offer the same concepts at multiple levels of complexity, text difficulty, or modality matched to diagnosed readiness.
+3. **Vary process** (tier practice): [Tiered Activities](../elements/tiered-activities.md). Run parallel activities or tasks at different scaffolding levels through which students work toward the same goals.
 4. **Vary products** (tier output): an element the wiki does not have yet (choice-of-product). Let students demonstrate the same learning through different product formats or challenge levels.
-5. **Regroup and adjust** (flexible grouping): an element the wiki does not have yet (flexible-grouping). Form and dissolve groups by readiness, interest, or profile as new formative evidence arrives, re-tiering content and tasks.
+5. **Regroup and adjust** (flexible grouping): [Flexible Grouping](../elements/flexible-grouping.md). Form and dissolve groups by readiness, interest, or profile as new formative evidence arrives, re-tiering content and tasks.
 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
@@ -121,13 +121,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 
 ## Examples
 - [Individualized intensive reading intervention class: 50 minutes daily in groups of two to four, data-driven clinical teaching with weekly time allocations per component](../designs/grade8-individualized-small-group-reading-intervention-class.md)
-- [Differentiated Science Inquiry (DSI) model](../designs/differentiated-science-inquiry-model.md)
-- [Differentiated swimming-training program pattern: specialization-specific exercise sets with assistive equipment, per-group plans and varied exercise dosage](../designs/differentiated-swimming-training-program-pattern.md)
-- [Multi-dimensional framework of classroom reading instruction: grouping, content, and management](../designs/multidimensional-reading-instruction-framework.md)
 - [A subject-based differentiation approach for teaching mathematics to gifted students built on project-based learning, multiple intelligences, and enrichment.](../designs/subject-based-differentiation-approach-gifted-math.md)
-- [Technology-oriented differentiated instructional plan for two third-grade science units](../designs/technology-oriented-di-instructional-plan-grade3-science.md)
-- [Six-level supportive education routed by WBES diagnostic reports](../designs/wbes-report-based-six-level-supportive-education.md)
-- [Weekly instructional cycle combining whole-class fluency instruction with ability-differentiated small-group practice](../designs/weekly-fluency-cycle-ability-differentiated-practice.md)
 
 ## Key Sources
 - Kopatz, M., Wagner, W., Neuendorf, C., Trautwein, U., Nagengast, B., and Bardach, L. (2025). Class Composition Effects in Achievement and Interest and the Role of the Learning Environment Revisited: A Conceptual Replication and Extension of Lavrijsen et al. (2022). Preprint. https://osf.io/n5xur/?view_only=48daea427ab44c9abd13b21b1e2b42f6. [doi:10.31234/osf.io/zkg9r_v1](https://doi.org/10.31234/osf.io/zkg9r_v1)

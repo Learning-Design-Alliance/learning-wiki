@@ -47,6 +47,9 @@ The article's implementable recipe is to teach geography through REACT by assign
 - [Learner activity and participation increased under the REACT strategy compared with the previous learning model](../claims/react-increases-participation-geography.md) [+M]
 - [In a grade XI geography class, learning with the REACT strategy raised geography skills from a pretest average of 76.08 to a posttest average of 84.41, an N-gain of 0.901 in the high category](../claims/react-strategy-raises-geography-skills-high-ngain.md) [+M]
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Reading and Writing for Real-World Math Applications](reading_and_writing_for_real-world_math_applications.md)

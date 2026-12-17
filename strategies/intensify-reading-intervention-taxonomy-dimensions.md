@@ -46,6 +46,9 @@ Drawing on the Taxonomy of Intervention Intensity, the article recommends concre
 - [A standard Tier 2 multi-component reading intervention produced no statistically significant differences versus business-as-usual on any of seven reading outcomes for fourth graders at or below the 15th percentile in comprehension](../claims/standard-reading-intervention-no-significant-effect-lowest-comprehension.md) [+W]
 - [Despite an average of 94 well-implemented intervention sessions, students remained about one standard deviation below national norms in reading comprehension with low vocabulary](../claims/students-remained-sd-behind-norms-after-94-sessions.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Targeted Small-Group Intervention
+
 ## Related Strategies
 
 - [Investigate limited responders' response to increasingly intensive levels of mathematics intervention within tiered systems of support](intensify-math-intervention-tiered-support-research.md)

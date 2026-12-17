@@ -48,6 +48,9 @@ The curriculum asked residents to submit one task video every two weeks, with ad
 - [Most surveyed residents reported laparoscopic skill improvement and endorsed continuing the at-home curriculum](../claims/residents-report-skill-improvement-at-home-laparoscopic-curriculum.md) [+W]
 - [Residents found the curriculum's grading rubrics helpful and reported knowing how to improve after graded feedback](../claims/rubric-feedback-helped-residents-know-how-to-improve.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Platform-based flexible practice scheduling with logged attendance](platform-appointment-practice-logging-strategy.md)

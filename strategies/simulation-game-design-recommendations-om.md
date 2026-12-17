@@ -45,6 +45,9 @@ The article's conclusion lists design and implementation issues for web-based si
 - [Playing a web-based simulation game produces significantly higher deep-learning strategy use than no-game conventional teaching, controlling for pre-game strategy use](../claims/simulation-game-increases-deep-learning-strategy.md) [+W]
 - [The simulation game group felt significantly less competent than the no-game group, with no significant differences in interest or effort](../claims/simulation-game-lowers-competence-no-interest-effort-effect.md) [-W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 - 
 

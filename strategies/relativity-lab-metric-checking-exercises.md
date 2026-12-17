@@ -41,6 +41,9 @@ In the relativity lab classroom, the teacher proposes that students check whethe
 
 - [Two years of classroom use of computer algebra packages produced visible good results in differential geometry and general relativity, including with computer beginners](../claims/cas-teaching-gr-visible-good-results.md) [+W]
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out Modify
+
 ## Related Strategies
 
 - [Teach computation via guided lab-built programs that students independently alter to solve modified homework problems, checked against a provided test case before a graded case.](lab-built-program-modification-homework-strategy.md)

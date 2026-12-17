@@ -36,6 +36,9 @@ The article advises that prompts to NOVA follow the structure presented in the w
 ### Target Learning Goals
 - effective interaction with an AI assistant during data-generating inquiry
 
+## Related Patterns
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): carries out Craft prompt
+
 ## Related Strategies
 
 - Nova Chatgpt Virtual Observatory

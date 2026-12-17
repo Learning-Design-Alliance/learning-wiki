@@ -36,6 +36,9 @@ A delivery strategy used throughout the program's sessions: rather than relying 
 ### Target Learning Goals
 - motor skill acquisition and participation in PE activities
 
+## Related Patterns
+- [Direct Instruction](../patterns/direct-instruction.md): carries out State goal and model
+
 ## Related Strategies
 
 - [Use ASD-friendly visual and interactive methods when delivering oral health education to autistic children](asd-friendly-visual-interactive-education-methods.md)

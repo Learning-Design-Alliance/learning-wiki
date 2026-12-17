@@ -40,6 +40,9 @@ The article recommends perceptual retraining through comparative analysis of tex
 ### Affordances
 - Form Substance Discrimination Construct
 
+## Related Patterns
+- [Text-Set Reading](../patterns/text-set-reading.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Teach the linguistic fingerprints of AI-generated text to build algorithmic skepticism](ai-linguistic-fingerprints-instruction-strategy.md)

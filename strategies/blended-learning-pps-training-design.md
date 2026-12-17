@@ -38,6 +38,9 @@ The review's evaluative synthesis found blended learning delivery was well recei
 - confidence and self-efficacy in managing PPS
 - providing plausible biopsychosocial explanations for symptoms
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Deliver social-emotional skills through short, frequent structured lessons with teacher manuals and parallel parent handbooks](positive-action-lesson-delivery-strategy.md)

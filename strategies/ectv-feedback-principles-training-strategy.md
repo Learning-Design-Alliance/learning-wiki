@@ -46,6 +46,9 @@ Because feedback quality and features were the factors most strongly associated 
 - [Feedback quality, consistency with supervisor feedback, and discussion of time management and investigations are associated with registrars' likelihood to change practice](../claims/feedback-features-associated-practice-change-likelihood.md) [+M]
 - [Feedback rated as focused/specific and easy to translate into action is strongly associated with registrars rating ECTV overall educational utility as very useful (OR 12.8)](../claims/feedback-quality-associated-ectv-utility-rating.md) [+M]
 
+## Related Patterns
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out Expert feedback
+
 ## Related Strategies
 
 - [Adopt a hybrid ECTV delivery model mixing face-to-face and remote modalities across training](hybrid-ectv-delivery-model-strategy.md)

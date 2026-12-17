@@ -47,6 +47,9 @@ Because all necessary content cannot be covered in a one-hour lecture and data a
 - [The deliberate practice transformation process covered 90% of the material of the traditional lecture format](../claims/deliberate-practice-90-percent-coverage.md) [+W]
 - [The inquiry- and research-based BioLEd curriculum yields improved student performance and confidence as assessed by multiple metrics](../claims/bioled-improves-performance-confidence.md) [+W]
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Segmented presentation
+
 ## Related Strategies
 - 
 

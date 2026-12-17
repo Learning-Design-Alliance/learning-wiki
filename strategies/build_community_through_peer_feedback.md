@@ -59,6 +59,10 @@ Peer feedback works when it is treated as formative [assessment](../elements/ass
 5. Build in time for [Revision](../elements/revision.md) based on the feedback received.
 6. Debrief the process itself ([class discussion](../elements/class-discussion.md)) to reinforce norms and improve feedback quality over time.
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out the whole pattern
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out Peer feedback
+
 ## Related Strategies
 
 - Peer critique and revision cycles pair naturally with portfolio and draft-based writing approaches; see [Assessment for Learning](../principles/assessment-for-learning.md) for the underlying formative-assessment principle.

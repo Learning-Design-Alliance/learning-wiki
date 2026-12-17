@@ -50,6 +50,9 @@ This strategy schedules a three-to-three-and-a-half-hour experiential learning s
 - [Dementia supporters who completed a Kolb-based experiential learning program after training showed significant increases in motivation at every follow-up, while control-group motivation gains did not persist](../claims/kolb-experiential-program-sustains-supporter-motivation.md) [+M]
 - [After the experiential learning program, intervention-group supporters' SOC-13J meaningfulness subscale scores increased significantly, with no significant SOC-13J change in the control group](../claims/meaningfulness-subscale-increase-experiential-program.md) [+M]
 
+## Related Patterns
+- [Experiential Learning Cycle](../patterns/experiential-learning-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Add a scaffolded group video-production project to conventional lectures to build health education competencies](scaffolded-group-video-production-strategy.md)

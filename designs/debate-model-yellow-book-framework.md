@@ -43,9 +43,6 @@ The article proposes a debate model for yellow book learning structured in three
 
 ### Claims
 
-## Patterns Used
-- [Debate](../patterns/debate.md): running the classroom strand as a moderated debate between supporter and denier parties on a pre-published controversial theme, so santri learn to build strong arguments in yellow book study
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Guided independent study** (prepare): no wiki element named. Learners study the yellow book texts independently under guidance before group activity.

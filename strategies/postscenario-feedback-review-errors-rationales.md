@@ -41,6 +41,9 @@ The review found that feedback delivered at the end of each scenario supports cl
 
 - [The teacher played a vital role in the session's success by providing guidance, expert comments and a supportive environment](../claims/teacher-guidance-vital-holistic-feedback-session.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Debriefing](debriefing.md)

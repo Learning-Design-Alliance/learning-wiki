@@ -45,6 +45,9 @@ Based on the observed dilution of effects and the fact that only about 21% of el
 - [PRONTO training increased delayed cord clamping at 12 months post-intervention](../claims/pronto-increased-delayed-cord-clamping-twelve-months.md) [+W]
 - [PRONTO training showed a marginal increase in skin-to-skin contact at 4 months post-intervention](../claims/pronto-marginal-increase-skin-to-skin-contact.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Provide regular, periodic refresher training on frailty rather than one-time orientation programs](regular-frailty-refresher-training-strategy.md)

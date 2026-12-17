@@ -43,6 +43,9 @@ The authors recommend that escape rooms go beyond hands-on experience to simulat
 - [High school students report they learn best through interactive, hands-on projects, real-world applications, and discussions rather than lectures, note-taking, and worksheets](../claims/students-report-hands-on-learning-most-effective.md) [+W]
 - [Students perceive wellness course content as immediately applicable to daily life, which they describe as heightening motivation and sustained engagement](../claims/perceived-relevance-heightens-engagement.md) [+W]
 
+## Related Patterns
+- [Educational Escape Room](../patterns/educational-escape-room.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Deepen personalization for low-motivation learners with narrative elements, everyday-life relevance, and fewer tasks to prevent overload](narrative-relevance-reduced-tasks-low-motivation.md)

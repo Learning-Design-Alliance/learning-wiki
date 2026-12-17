@@ -113,6 +113,18 @@ Do not read a fall in suspensions in one school after adoption as an effect of P
 - *Does school-wide PBIS reduce office discipline referrals and exclusions compared with schools not running it?* [SWPBIS reduces the odds of receiving an office discipline referral](../claims/swpbis-reduces-office-discipline-referrals.md) [+M]
 - *Does PBIS reduce students' problem behaviour and raise prosocial behaviour, as teachers rate it?* [SWPBIS produces a very small reduction in teacher-rated aggressive and disruptive behavior among elementary school children over 4 years (ES = 0.12)](../claims/swpbis-reduces-disruptive-behavior.md) [+M]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Form team and read data** (diagnose): [Data Analysis](../elements/data-analysis.md). A leadership team forms before the year starts and disaggregates discipline data by student group from its first meeting.
+2. **Choose expectations and build matrix** (define): no wiki element named. The team picks three to five positively stated expectations and specifies observable behaviours for each setting.
+3. **Teach expectations like content** (teach): [Modeling](../elements/modeling.md). Adults teach each expectation in its setting with modelling, a non-example, and practice, then boost and re-teach as data demand.
+4. **Acknowledge meeting expectations** (reinforce): [Provide Feedback](../elements/provide-feedback.md). Staff acknowledge students who meet the expectations, specifically and often.
+5. **Correct briefly** (correct): no wiki element named. Staff correct behaviour briefly and without exclusion where it can.
+6. **Review discipline data** (monitor): [Formative Assessment](../elements/formative-assessment.md). The team reviews discipline data on a fixed cycle to spot settings or times that spike.
+7. **Add Tier 2 support** (support): no wiki element named. A daily small-group support is added for students who do not respond to the universal tier.
+8. **Add Tier 3 plan** (intensify): no wiki element named. An individual, function-based plan is added for students who still do not respond.
+9. **Check fidelity** (verify): no wiki element named. The team checks how faithfully each tier is running.
+
 ## Further evidence, not yet read against this model
 
 Claims the earlier page cited that are not part of the model above, and claims found while converting it.

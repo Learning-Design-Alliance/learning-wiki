@@ -57,6 +57,9 @@ BSP works through two mechanisms: it increases the future frequency of the prais
 4. Fade frequency as the behavior becomes habitual, shifting from teacher-delivered praise to learner self-monitoring.
 5. Maintain the positive-to-corrective ratio; if corrective statements rise, re-teach the expectation rather than increasing reprimands.
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - **Token economies** — BSP often serves as the verbal accompaniment to token delivery; the praise carries the informational content while the token carries the exchangeable value

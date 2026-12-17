@@ -44,6 +44,9 @@ The article's closing recommendation: repeat performance-based clinical skills a
 - [Neither physiological stress nor self-reported anxiety correlated with physical therapy students' OSCE scores](../claims/osce-stress-anxiety-not-correlated-with-scores.md) [-W]
 - [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](../claims/ai-simulation-safe-practice-environments.md) [+M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 
 - [Screen for SMA and nomophobia and build academic self-efficacy through mastery experiences, role models, feedback, and coaching](ase-building-and-digital-wellbeing-strategy-nursing-interns.md)

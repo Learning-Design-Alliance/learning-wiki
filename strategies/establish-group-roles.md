@@ -76,6 +76,9 @@ Role assignment converts loose cooperation into structured collaboration, which 
 5. Monitor and intervene when roles are ignored or dominated; use a [Check-In](../elements/check-in.md) mid-task to surface participation problems.
 6. Rotate roles across sessions and debrief what each role contributed (see [Class Discussion](../elements/class-discussion.md)).
 
+## Related Patterns
+- [Cooperative Learning](../patterns/cooperative-learning.md): carries out Set interdependence and accountability
+
 ## Related Strategies
 
 - [Jigsaw](../strategies/jigsaw.md) — an extreme form of role structure where each member owns unique material and must teach it

@@ -118,6 +118,13 @@ Each question below links a general claim that gathers the studies behind it int
 
 - *Should practice before the assessment match the assessed task's format and level?* [The classroom testing effect transfers to mismatched test formats, but consistent quiz–exam formats yield a significantly larger effect (g = 0.531 vs. g = 0.399).](../claims/format-consistency-moderates-classroom-testing-effect.md) [+M]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Practise the outcome** (build capability): [Practice](../elements/practice.md). Performs each outcome in activities with feedback before it is graded, practising at or above the assessed level.
+2. **Low-stakes checkpoint** (show partial understanding): [Formative Assessment](../elements/formative-assessment.md). Completes a checkpoint per outcome before the graded task, read against the same criteria.
+3. **Revise** (repair understanding): no wiki element named. Revises responses after the checkpoint's feedback, with stakes low enough that partial understanding can show.
+4. **Graded task** (demonstrate capability): no wiki element named. Performs an assessed task that demands the outcome's capability, graded against published criteria rather than ranked.
+
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-02: claims this page cited before the 2026-10-02 rewrite. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 Claims this page cited before it was rewritten as a conditional model. They are evidence about the relationship, but none has yet been re-read against the model above; each says how far its own sources have been checked.

@@ -47,6 +47,9 @@ Based on findings that video teaching matched demonstration on knowledge and mos
 - [Video-assisted teaching improves the skill of opening a sterile package but not other aseptic skills compared with demonstration](../claims/video-improves-sterile-package-skill-only.md) [+W]
 - [Video-assisted teaching and skill demonstration produce equivalent post-test knowledge of surgical aseptic technique in first-year nursing students](../claims/video-vs-demonstration-equivalent-aseptic-knowledge.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 
 - [Combine virtual and traditional teaching methods to facilitate knowledge transfer in competency-based nursing skills courses](combine-virtual-traditional-nursing-skills-teaching.md)

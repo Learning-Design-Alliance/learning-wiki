@@ -42,6 +42,9 @@ The article's conclusion recommends attending to students in reform efforts and 
 - [Students report low motivation for English writing due to lack of real-life application and formulaic compositions](../claims/low-motivation-formulaic-writing.md) [+W]
 - [Students want curriculum connected to real life, careers, and life skills, and report that the majority of the high school curriculum lacks real-world application](../claims/students-want-curricular-relevance-and-life-skills.md) [+W]
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate
+
 ## Related Strategies
 
 - [Use real-life scenarios requiring learners to produce goal-directed language with target vocabulary](real-life-scenario-vocabulary-strategy.md)

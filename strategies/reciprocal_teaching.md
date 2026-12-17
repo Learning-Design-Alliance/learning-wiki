@@ -58,6 +58,9 @@ Reciprocal Teaching works because it combines explicit strategy instruction with
 4. Rotate the leader each section or session, fading teacher prompts as groups sustain the dialogue independently ([Fading](../elements/fading.md)).
 5. Debrief with the class on which strategies helped and where comprehension broke down, connecting group dialogue to independent reading ([Class Discussion](../elements/class-discussion.md)).
 
+## Related Patterns
+- [Fostering Communities of Learning (FCL)](../patterns/fostering-communities-of-learning-fcl.md): carries out Research with reciprocal teaching
+
 ## Related Strategies
 
 - [Think-Aloud Modeling](../strategies/think-aloud-modeling.md) — the modeling phase that precedes student-led dialogue

@@ -43,6 +43,9 @@ The lighthouse strategy spreads CLE literacy programs by training key personnel 
 - classroom management and group learning processes
 - language testing, evaluation, and assessment of literacy teaching
 
+## Related Patterns
+- [Train-the-Trainer Cascade](../patterns/train-the-trainer-cascade.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Brief initial training with extensive follow-up coaching and on-site facilitation for whole-school program implementation](brief-initial-training-extensive-coaching-facilitation.md)

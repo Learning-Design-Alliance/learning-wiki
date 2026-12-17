@@ -42,6 +42,9 @@ Before showing the elevator experiment, students were asked to predict what a pe
 
 - [Students' attention and engagement grew markedly when classical physics was questioned, and nearly all students were astonished by the experiment's outcome](../claims/student-engagement-questioning-classical-physics.md) [+W]
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Implementing the predict-observation-explain (POE) sequence inside a virtual laboratory](poe-sequence-in-virtual-laboratory.md)

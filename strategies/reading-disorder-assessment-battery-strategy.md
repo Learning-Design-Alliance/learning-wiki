@@ -48,6 +48,9 @@ The review recommends that assessment of reading go beyond a single standardized
 - [Phoneme awareness is a stronger predictor of reading development than rhyme awareness](../claims/phoneme-awareness-stronger-predictor-than-rhyme.md) [+M]
 - [Phonological awareness and rapid naming differentiate inadequate responders with word reading deficits from those without](../claims/phonological-processing-separates-inadequate-responder-subgroups.md) [+M]
 
+## Related Patterns
+- [Differentiated Instruction](../patterns/differentiated-instruction.md): carries out Diagnose learners
+
 ## Related Strategies
 - 
 

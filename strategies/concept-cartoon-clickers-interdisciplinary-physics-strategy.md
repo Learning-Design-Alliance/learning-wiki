@@ -45,6 +45,9 @@ The article recommends teaching interdisciplinary scaling concepts via concept c
 - [Students' epistemologies about math-physics-biology connections can shift through biologically authentic instruction, though many introductory biology students initially see no connection](../claims/student-epistemology-shifts-interdisciplinary-biology.md) [+W]
 - [Physics instructors and biology students have different go-to epistemological resources, creating instructional conflict](../claims/instructor-student-epistemological-stance-mismatch.md) [~W]
 
+## Related Patterns
+- [Peer Instruction](../patterns/peer-instruction.md): carries out Pose and vote
+
 ## Related Strategies
 
 - Concept Cartoon Clicker Questions Av Ratio

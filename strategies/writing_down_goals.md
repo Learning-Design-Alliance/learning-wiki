@@ -54,6 +54,9 @@ Written goals function as external memory and self-regulatory anchors: they cue 
 4. Schedule regular check-ins ([Check-ins](../principles/check-ins.md)) where learners compare progress against the written goal and revise as needed [Monitoring goal progress increases goal attainment.](../claims/self-monitoring-improves-self-regulation.md) [+S].
 5. Connect goals to [Practice](../elements/practice.md) — the written goal should name the recurring activities that produce progress.
 
+## Related Patterns
+- [Self-Directed Learning](../patterns/self-directed-learning.md): carries out Agree a written plan
+
 ## Related Strategies
 
 - **Learning Contracts** — formalized written goals agreed with an instructor, adding accountability

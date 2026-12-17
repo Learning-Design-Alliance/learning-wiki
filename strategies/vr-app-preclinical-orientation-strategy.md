@@ -44,6 +44,9 @@ Deploy the VR application-based patient safety management programme as orientati
 - [Confidence in patient safety management differed significantly between the groups after using the application](../claims/vr-app-patient-safety-confidence-gain.md) [+M]
 - [Using the VR application significantly improved patient safety management knowledge compared with the control group](../claims/vr-app-patient-safety-knowledge-gain.md) [+M]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Knowledge preparation
+
 ## Related Strategies
 
 - [Deliver 360-video/VR orientation resources before first clinical exposure, timed to the pre-clinical years and in concise, accessible formats](timed-preclinical-360-video-delivery-strategy.md)

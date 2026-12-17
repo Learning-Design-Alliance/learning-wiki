@@ -45,6 +45,9 @@ The article recommends leveraging LLMs in medical education so that "Medical stu
 - [Structured LLM-generated feedback improves medical students' clinical decision-making performance across four AI-simulated history-taking scenarios](../claims/ai-feedback-improves-clinical-decision-making-rct.md) [+M]
 - [Beneficial design features include diverse, authentic case variation and immediate, individualized, actionable, transparent feedback, yet only 52.6% of studies incorporated feedback](../claims/ai-virtual-patients-feedback-feature-underincorporated.md) [+M]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Simulated rehearsal
+
 ## Related Strategies
 
 - [Use LLM-based virtual patient simulations to provide on-demand, repeated standardized interview practice for rater training and calibration](virtual-patient-rater-training-strategy.md)

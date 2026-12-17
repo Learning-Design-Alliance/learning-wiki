@@ -37,6 +37,9 @@ The authors recommend designing and dividing knowledge points so that lengthy te
 ### Target Learning Goals
 - efficient pre-class self-learning of course content
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Segmented presentation
+
 ## Related Strategies
 
 - [Supervise and score pre-class self-learning through the learning management system to support students who struggle with autonomy](platform-supervised-scored-pre-class-self-learning.md)

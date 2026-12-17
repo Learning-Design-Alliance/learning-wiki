@@ -47,6 +47,9 @@ The article details a five-part implementation: preparing typical spinal cases w
 - [Spinal surgery trainees taught with PBL plus 3D visualization self-rated their professional knowledge higher than traditionally taught trainees](../claims/pbl-3dv-higher-self-rated-professional-knowledge.md) [+W]
 - [The combination of PBL with 3D visualization improved clinical trainee performance, learning efficiency, interest and clinical thinking in spinal surgery](../claims/pbl-3dv-overall-benefit-spinal-surgery-teaching.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 
 - [Structure PBL sessions around case-specific 3D-printed models with teacher-facilitated group inquiry and self- and peer-assessment](3dp-integrated-pbl-session-structure-strategy.md)

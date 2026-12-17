@@ -43,6 +43,9 @@ The treatment lasted for 12 weeks with 5 hours per week as required for training
 
 - [The PRO-SDLS showed a high degree of reliability in this study's test-retest sample, with a Pearson coefficient of 0.91.](../claims/pro-sdls-reliability-confirmed-study-sample.md) [+W]
 
+## Related Patterns
+- [Project-Based Learning](../patterns/project-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Train EFL university instructors on how to use Edmodo in developing SDL among students and provide published handouts on its use.](train-efl-instructors-edmodo-handouts.md)

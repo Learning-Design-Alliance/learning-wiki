@@ -120,6 +120,15 @@ Do not rank emergent curriculum against a planned curriculum from these claims: 
 - *Does seeing a task as interesting, important or useful raise the effort learners invest in it?* [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals](../claims/task-value-increases-motivation-and-engagement.md) [+M]
 - *Should novices be left to discover the target content without support?* [Minimal guidance is less effective for novices than explicit instruction](../claims/minimal-guidance-less-effective-for-novices.md) [~S]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Offer an entry point** (launches interest): no wiki element named. Offer a planned activity or topic, held loosely, chosen because it can lead in several directions.
+2. **Observe and record** (captures interest): no wiki element named. Write down learners' questions, comments and what they keep returning to, dated and attributed.
+3. **Web the interest** (connects content): [Concept Map](../elements/concept-map.md). Brainstorm connections between learners' questions and content, activities, materials and visitors, marking target ideas.
+4. **Follow the thread** (guides inquiry): [Guided Inquiry](../elements/guided-inquiry.md). Bring in materials, visitors or projects serving the learners' question while the adult keeps the activity aimed at the webbed ideas.
+5. **Redraw the web** (assesses ongoing): [Formative Assessment](../elements/formative-assessment.md). Keep observing as the topic evolves, treating the notes and products as ongoing assessment of each learner.
+6. **Close the thread** (consolidates learning): no wiki element named. End on a product, display or shared account of what was found, then offer the next entry point.
+
 ## Further evidence, not yet read against this model
 
 Claims bearing on the pattern that are not used as core evidence above, each with what it is and how far it bears.

@@ -48,6 +48,9 @@ Based on student recommendations and the Dartmouth-Hitchcock example, the author
 - [The study's evaluation system was limited: paper-and-pencil memory-focused tests could capture only a small part of the difference between groups](../claims/paper-pencil-assessment-limits-radiology-study.md) [~W]
 - [Medical imaging interns in a Radiology Assistant–based blended learning group achieved significantly higher total examination scores than interns in a traditional internship group](../claims/blended-radiology-assistant-higher-total-exam-score.md) [+M]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Supervised authentic practice
+
 ## Related Strategies
 
 - [Replicate the internship model in Type 1 and 2 universities and apply corrective processes to eliminate identified weaknesses](replicate-anesthesia-internship-corrective-processes.md)

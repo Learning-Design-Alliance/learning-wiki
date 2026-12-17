@@ -38,6 +38,9 @@ Students in the focus groups recommended concrete assessment changes: test retak
 - demonstrating knowledge through multiple formats
 - developing planning, self-direction, and communication skills
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out later reassessment of missed items
+
 ## Related Strategies
 
 - [Offer candidates multiple ways of demonstrating competence, crediting prior teaching experience and using performance-based alternative assessments](multiple-demonstration-competence-ec-credential.md)

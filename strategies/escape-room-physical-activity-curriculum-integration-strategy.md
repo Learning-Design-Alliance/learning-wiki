@@ -47,6 +47,9 @@ This strategy embeds gamified, time-bound escape room challenges combining moder
 - [A 16-week escape room-based physical activity intervention significantly increases heart rate variability in adolescents](../claims/escape-room-pa-increases-hrv-adolescents.md) [+W]
 - [The escape room-based physical activity intervention significantly increases adolescent well-being](../claims/escape-room-pa-increases-well-being.md) [+W]
 
+## Related Patterns
+- [Educational Escape Room](../patterns/educational-escape-room.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Physical Activity & Recess](physical-activity-recess.md)

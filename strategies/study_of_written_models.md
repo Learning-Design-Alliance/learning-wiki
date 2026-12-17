@@ -58,6 +58,9 @@ Models work the way worked examples do in problem solving: they eliminate unguid
 5. Assign an imitation task ([Practice](../elements/practice.md)) in which learners apply the identified moves to new content.
 6. Provide feedback specifically on how well the imitation captures the model's craft features ([Provide Feedback](../elements/provide-feedback.md)), then fade the model as competence grows.
 
+## Related Patterns
+- [Teaching-Learning Cycle (Model–Joint Construction–Independent Construction)](../patterns/teaching-learning-cycle.md): carries out Model and deconstruct
+
 ## Related Strategies
 
 - [Sentence Combining](sentence-combining.md) — a complementary skill-focused writing strategy from the same evidence base

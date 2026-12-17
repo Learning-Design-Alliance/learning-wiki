@@ -36,6 +36,9 @@ The article recommends extending supplementary reading passages into other langu
 ### Target Learning Goals
 - Reading comprehension, listening, speaking, and vocabulary development in EFL
 
+## Related Patterns
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Retell and check, Extend
+
 ## Related Strategies
 
 - [Story Retelling](story-retelling.md)

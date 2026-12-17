@@ -41,6 +41,9 @@ The article recommends that nontechnical skills objectives, "including communica
 - [Nontechnical skills performance improved after scenario distractors were removed, as measured by the NOTSS scale](../claims/notss-improvement-after-scenario-simplification.md) [+W]
 - [Simulation-based training is associated with communication and teamwork gains of approximately 2–3 points and NOTSS domain means of 2.8–3.5 on 4-point scales](../claims/simulation-communication-teamwork-gains-notss.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 - 
 

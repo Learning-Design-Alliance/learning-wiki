@@ -40,9 +40,6 @@ The professional development element at CHS consisted of two, two-week summer wo
 ### Claims
 - Modeling Instruction Pedagogy [+M]
 
-## Patterns Used
-- [Professional Development](../patterns/professional-development.md): running the summer workshops as model-and-rehearse immersion in modeling instruction, then sustaining the pattern's enact-with-feedback coaching cycles through weekly peer meetings and thrice-yearly observations with written feedback to secure fidelity of implementation
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Summer workshop immersion** (Immerse): [Role-Playing](../elements/role-playing.md). Teachers are immersed in the modeling methodology, taking on the roles of student and teacher while conducting paradigm labs.

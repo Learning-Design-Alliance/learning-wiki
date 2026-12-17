@@ -43,6 +43,9 @@ The brief states there is 'no single strategy for cultivating effective family e
 ### Affordances
 - [Relationship Centered Schooling Framework](../products/relationship-centered-schools-rcs-campaign.md)
 
+## Related Patterns
+- [Shared power: previously excluded students, families, and communities co-create and shape educational systems, policies, and practices](../patterns/shared-power-co-creation-of-educational-systems.md): carries out Grant decision standing
+
 ## Related Strategies
 
 - [Remove language and participation barriers by communicating with families in multiple languages through varied channels with interpreters available](multilingual-communication-channels-el-families.md)

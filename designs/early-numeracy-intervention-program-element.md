@@ -41,9 +41,6 @@ A Tier 2 preventative early numeracy intervention focused on number and operatio
 - [Tier2 Early Numeracy Intervention Temi Pm Total Gain](../claims/tier2-early-numeracy-intervention-temi-pm-total-gain.md) [+M]
 - [Temi O Computation Gain Sat10 Mp Marginal](../claims/temi-o-computation-gain-sat10-mp-marginal.md) [+M]
 
-## Patterns Used
-- [Structured High-Dosage Tutoring Cycle](../patterns/structured-high-dosage-tutoring-cycle.md): Runs recurring small-group tutoring sessions four days per week for 19 weeks, each following the same fixed routine of a 3-minute warm-up on familiar material followed by two 10-minute scripted targeted lessons with concrete/visual representations and daily progress monitoring that informs subsequent instruction
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Screening and grouping** (place): [Assess performance](../elements/assess-performance.md). Beginning-of-year TEMI-PM screening identifies at-risk first graders and forms them into small tutoring groups.

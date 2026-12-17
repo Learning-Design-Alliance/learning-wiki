@@ -51,6 +51,9 @@ The commentary recommends that instructors "use frequent, low-stakes, cumulative
 - [A systematic review of 50 classroom experiments found retrieval practice yields medium-to-large benefits in most cases, but only 6% were conducted in non-WEIRD countries](../claims/retrieval-practice-review-50-classroom-experiments.md) [+M]
 - [Group testing shows advantages in some studies but mixed results overall for long-term retention and transfer](../claims/collaborative-testing-mixed-results.md) [~W]
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Frequent, Low-Stakes Quizzes](frequent-low-stakes-quizzes.md)

@@ -43,6 +43,9 @@ Based on the finding that the intervention effect was concentrated on conditiona
 - [High baseline word-reading performers also benefit from the embodied learning intervention in letter-sound knowledge and spelling](../claims/high-performers-benefit-embodied-letter-sound-spelling.md) [+W]
 - [Low baseline word-reading performers in the embodied learning group improve letter-sound knowledge and spelling more than low performers in regular teaching](../claims/low-performers-benefit-embodied-letter-sound-spelling.md) [+W]
 
+## Related Patterns
+- [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): carries out Enact with the body
+
 ## Related Strategies
 
 - [Air Writing](air_writing.md)

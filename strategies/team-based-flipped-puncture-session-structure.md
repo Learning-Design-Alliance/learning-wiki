@@ -44,6 +44,9 @@ In the flipped sessions, the student group responsible for the week's puncture p
 - [Medical students reported that the flipped classroom improved self-learning ability and supported its continued use](../claims/students-report-fc-improved-self-learning.md) [+W]
 - [Students viewed the OSCE as more innovative and objective than traditional assessment and supported extending it to the residency exam](../claims/students-view-osce-innovative-objective.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Participatory learning
+
 ## Related Strategies
 - 
 

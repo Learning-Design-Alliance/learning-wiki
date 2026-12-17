@@ -43,6 +43,9 @@ In DigiPlay, an on-site facilitator who is a member of the exhibit development t
 - [Public code play supports visitors' multi-level explanations of emergent patterns in agent-level terms](../claims/public-code-play-supports-agent-level-explanations.md) [+W]
 - [In a public computation space, visitors appropriate designers' code, producing figured worlds dissonant from the designers' intent](../claims/visitor-appropriation-of-code-dissonant-figured-worlds.md) [+W]
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out Modify
+
 ## Related Strategies
 
 - [Keep the outreach experiment scientist-operated rather than automated so visitors can ask questions and meet a living experimenter](scientist-operated-outreach-demonstration.md)

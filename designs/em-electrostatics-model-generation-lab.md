@@ -43,9 +43,6 @@ A second-semester E&M lab activity in which "students generate models of electro
 
 - [Transformed electrostatics courses score significantly higher on the CUE post-test than traditional lecture-based courses](../claims/cue-transformed-courses-higher-posttest.md) [+W]
 
-## Patterns Used
-- [Modeling Cycle](../patterns/modeling-cycle.md): running an electrostatics lab sequence in which student groups construct models of electrostatics from unexplained demonstrations, design experiments to test those models, and use them to predict other groups' outcomes
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Unexplained demonstration** (present phenomenon): [Demonstration](../elements/demonstration.md). The instructor shows each group a different electrostatics set-up without explaining any aspect of it.

@@ -41,9 +41,6 @@ RoSTraC is a structured curriculum for surgical residents combining "a three-ste
 - [Rostrac Step2 Gears Improvement](../claims/rostrac-step2-gears-improvement.md) [+M]
 - [Rostrac Step3 Console Procedures](../claims/rostrac-step3-console-procedures.md) [+M]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing residents' hands-on robotic-surgery training as theory pre-learning, feedback-rich VR and lab practice in a safe setting, proficiency assessment against expert benchmark standards, then supervised real operating-room performance
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Step 1: theory with VR simulation** (build foundations): [Simulation](../elements/simulation.md). Studies theory and trains in VR simulation for about 3 months.

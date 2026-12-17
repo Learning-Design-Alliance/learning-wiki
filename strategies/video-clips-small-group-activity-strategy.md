@@ -39,6 +39,9 @@ The article recommends that speaking teachers use video clips as supportive lear
 ## Claims
 
 
+## Related Patterns
+- [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Videos](videos.md)

@@ -39,6 +39,9 @@ For students learning English, the paper recommends emphasizing hands-on instruc
 ### Affordances
 - [Situational Leadership Model Library Instruction](../theories/situational-leadership-model-library-instruction.md)
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Start adult learners in homogeneous small groups and use individual instruction with gradual release](small-group-library-instruction-adult-learners.md)

@@ -45,9 +45,6 @@ The PPD model is the article's explanatory framework for game-based learning des
 - Alkhimia Outperformed Control Separation Effectiveness [+M]
 - Alkhimia Outperformed Control Conceptual Understanding [+M]
 
-## Patterns Used
-- [Epistemic Games](../patterns/epistemic-games.md): students enact the work of apprentice chemists in the Alkhimia game simulation, developing the profession's ways of inquiring and arguing (chemistry inquiry, nature of science, argumentation) and an identity as a chemist across game levels, with teacher-facilitated dialog after play serving as the debrief and outcomes judged outside the game
-
 ## Related Designs
 
 - [Performance–play–dialog (PPD) design model for game-based learning](ppd-performance-play-dialog-model.md)

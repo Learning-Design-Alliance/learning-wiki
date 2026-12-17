@@ -62,6 +62,9 @@ Peer review doubles as assessment and learning: reviewing others' work requires 
 5. Have authors revise based on feedback and optionally rate the helpfulness of comments received
 6. Fade supports over successive cycles: fewer prompts, broader scope, more reviewer autonomy
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Calibrated Peer Review](calibrated_peer_review.md) — a specific technology-supported implementation of the calibration variation

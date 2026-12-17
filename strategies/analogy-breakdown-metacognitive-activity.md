@@ -41,6 +41,9 @@ After the concept has been introduced, students are asked reflective questions a
 
 - [Classical analogies can hinder learning of quantum topics such as wave–particle duality and tunnelling](../claims/classical-analogies-hinder-quantum-topics.md) [~W]
 
+## Related Patterns
+- [Teaching with Analogies](../patterns/teaching-with-analogies.md): carries out Breakdown
+
 ## Related Strategies
 
 - [Metacognitive Reflection Prompts](metacognitive_reflection_prompts.md)

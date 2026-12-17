@@ -38,6 +38,9 @@ Office Hours: A Conversational Series was SEERNet's first application of its gui
 ### Affordances
 - [Participatory Design Practitioner Engagement](../theories/participatory-design-practitioner-engagement.md)
 
+## Related Patterns
+- [Participatory Action Research](../patterns/participatory-action-research.md): carries out Define questions
+
 ## Related Strategies
 
 - [Plan an extended feasibility phase in which research and platform teams jointly refine design, implementation, and logistics](extended-feasibility-phase-dlp-research.md)

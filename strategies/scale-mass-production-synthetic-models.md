@@ -46,6 +46,9 @@ The review recommends transitioning robotic surgical education to validated digi
 - [Validated PVA-hydrogel synthetic organ models for urological robotic procedures demonstrate face, content and construct validity, and a perfused prostatectomy model objectively discriminated experts from novices](../claims/pva-hydrogel-urology-models-validated.md) [+W]
 - [Evidence supporting live animal models for robotic surgery training is sparse, with limited validity assessment, though a porcine kidney model improved trainee performance over repeated attempts](../claims/sparse-evidence-live-animal-robotic-training.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Structure robotic surgery curricula as a stepwise progression in which training modalities complement rather than replace each other](stepwise-complementary-robotic-training-curriculum.md)

@@ -36,6 +36,9 @@ The article recommends that instructors gradually build foundations for low-perf
 ### Target Learning Goals
 - Language learning effectiveness
 
+## Related Patterns
+- [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): carries out Guided viewing
+
 ## Related Strategies
 
 - [Express Confidence in Learners](express_confidence_in_learners.md)

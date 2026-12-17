@@ -44,6 +44,9 @@ The article recommends that instructors support persistence of all students, esp
 
 - [Fixed mindset peer cultures are theorized to erode belonging via identity threat, especially for minoritized students](../claims/fixed-mindset-peer-culture-identity-threat.md) [+W]
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe
+
 ## Related Strategies
 
 - [Addressing Stereotype Threat](addressing_stereotype_threat.md)

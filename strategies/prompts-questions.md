@@ -60,6 +60,9 @@ Guiding questions work because they induce [self-explanation](../claims/self-exp
 5. Gradually hand question generation to students using stems, fading your prompts as they internalize the moves ([Scaffolding](../elements/scaffolding.md)).
 6. Close with a reflective prompt that asks students to connect the discussion to their own reasoning or to issues of power and equity in the material.
 
+## Related Patterns
+- [Think-Pair-Share](../patterns/think-pair-share.md): carries out Pose the prompt
+
 ## Related Strategies
 
 - [Think-Aloud](../elements/think-aloud.md) — modeling the question-asking moves students are later prompted to make themselves

@@ -39,6 +39,9 @@ The article lists modifications educators can layer onto the base game. "Explora
 - explore the interplay between information redundancy and noise levels
 - understand how stabiliser size affects error localisation
 
+## Related Patterns
+- [Analog Enactment Game](../patterns/analog-enactment-game.md): carries out Enact the system
+
 ## Related Strategies
 
 - [Use guided focus-point questions during play to direct attention to redundancy–noise trade-offs](qec-game-focus-point-questions.md)

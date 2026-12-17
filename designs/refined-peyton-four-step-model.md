@@ -47,9 +47,6 @@ A refinement of the Peyton four-step method (demonstration, deconstruction, comp
 - [Refined Peyton Higher Teaching Satisfaction](../claims/refined-peyton-higher-teaching-satisfaction.md) [+M]
 - [Refined Peyton No Theoretical Knowledge Difference](../claims/refined-peyton-no-theoretical-knowledge-difference.md) [~M]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): The design runs the staged sequence for teaching OB-GYN procedural skills: pre-course videos as cognitive pre-learning, expert demonstration (live/video), feedback-rich peer practice in simulation, and independent performance assessed against a fixed scoring standard with PEARLS feedback
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Pre-course video study** (self-paced preparation): [Demonstration](../elements/demonstration.md). Watch pre-course instructional videos to study the skill at their own pace before the session.

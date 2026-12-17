@@ -57,6 +57,9 @@ Skimming functions as a form of advance organizer: a brief exposure to the struc
 4. Briefly discuss predictions to surface prior knowledge and misconceptions ([Activation](activation.md)).
 5. Assign the thorough reading, asking learners to confirm or revise their predictions ([Annotating](../principles/annotating.md)).
 
+## Related Patterns
+- [Text-Set Reading](../patterns/text-set-reading.md): carries out Orient
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — skimming is a text-based route to the same goal

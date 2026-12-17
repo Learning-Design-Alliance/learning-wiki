@@ -42,6 +42,9 @@ When students struggled during the dynamic friction activity, the authors recomm
 
 - [Prior research over nearly thirty years reports that students have serious difficulties learning constant-acceleration motion, mainly in mathematical operation, graph narration, and reading graphs, areas and slopes](../claims/student-difficulties-mua-graphs-mathematics.md) [+W]
 
+## Related Patterns
+- [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): carries out Tailored active class
+
 ## Related Strategies
 
 - [Incorporate individual and group activities about introductory student difficulties using conceptual assessments like the TUG-K into TA training and professional development](pck-tugk-activities-ta-training-strategy.md)

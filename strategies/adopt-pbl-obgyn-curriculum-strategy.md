@@ -42,6 +42,9 @@ Based on the review's synthesis, the authors recommend PBL as an interesting too
 ## Claims
 
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Scaffold method choice by student progression: CBL early, transitioning to PBL and TBL](scaffold-cbl-early-transition-pbl-tbl.md)

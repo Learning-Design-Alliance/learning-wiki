@@ -40,6 +40,9 @@ The article advocates teachers customizing existing Open Source Physics simulati
 
 - [Teachers can deepen their professional practice in physics education through informal professional learning with the Open Source Physics and Easy Java Simulation community, with remixing simulations as a form of self-directed professional learning](../claims/ejs-remixing-as-self-directed-professional-learning.md) [+W]
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out Modify
+
 ## Related Strategies
 
 - [Teacher-led networked learning: remixing peer-reviewed Open Source Physics templates and contributing models back to digital libraries](osp-networked-teacher-remixing-strategy.md)

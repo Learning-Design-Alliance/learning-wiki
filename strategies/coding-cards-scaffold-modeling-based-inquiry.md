@@ -40,6 +40,9 @@ The article's fifth design principle recommends revising coding cards for the mo
 
 - [Qualitative analysis showed PSTs shifted focus from programming content to science content when inquiry and modeling elements were made explicit](../claims/explicit-inquiry-modeling-shifts-focus-to-science.md) [+W]
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out Modify
+
 ## Related Strategies
 
 - [Use UMC rather than PRIMM to scaffold PSTs' learning with programmable simulations in science education](use-umc-to-scaffold-pst-programming-simulations.md)

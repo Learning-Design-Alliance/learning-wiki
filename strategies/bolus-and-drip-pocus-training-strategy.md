@@ -42,6 +42,9 @@ The review describes "a 'bolus and drip' approach" that "effectively integrat[es
 - [PoCUS competency declines across all I-AIM domains over 1–12 months, with Acquisition showing the most pronounced decline (median −11.8%)](../claims/pocus-acquisition-domain-most-pronounced-retention-decline.md) [+W]
 - [Short-course PoCUS programs (≤4 h) show greater competency decline (median −11.8%) than long courses (>4 h; median −2.6%)](../claims/short-courses-greater-pocus-decline-than-long-courses.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Brief initial training with extensive follow-up coaching and on-site facilitation for whole-school program implementation](brief-initial-training-extensive-coaching-facilitation.md)

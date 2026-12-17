@@ -44,6 +44,9 @@ Based on student comments and the view that cognitive abilities must stay anchor
 - [A 13-week creativity course produced significant pre-post CEDA gains in fluidity, flexibility and usefulness but not originality among engineering students](../claims/ind8108-ceda-significant-gains-fluidity-flexibility-usefulness-not-originality.md) [+W]
 - [Students reported changed perceptions of creativity after the course, viewing it as multifaceted, learnable and requiring practice](../claims/ind8108-students-perception-of-creativity-changed.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 - 
 

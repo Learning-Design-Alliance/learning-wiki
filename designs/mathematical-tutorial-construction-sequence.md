@@ -43,9 +43,6 @@ The Mathematical Description of Pulses tutorial sequences student activity so th
 - [Non Function Pulse Equation Error](../claims/non-function-pulse-equation-error.md) [+M]
 - [Exponential Negative Power Variable Misinterpretation](../claims/exponential-negative-power-variable-misinterpretation.md) [+M]
 
-## Patterns Used
-- [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): Sequences the tutorial as a pretest on known pulse-equation difficulties, small-group guided worksheets (groups of three or four) that confront those difficulties, and a later unguided revisit of the pretest equation where students reconcile conflicts with their earlier answers, extended by homework-style follow-up work
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Pretest on pulse difficulties** (diagnose): [Misconception Probes](../elements/misconception-probes.md). Students complete a pretest targeting known pulse-equation difficulties before the tutorial begins.

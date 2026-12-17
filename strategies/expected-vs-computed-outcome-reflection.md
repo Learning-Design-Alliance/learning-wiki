@@ -42,6 +42,9 @@ The article recommends using the gap between prediction and evaluation as a lear
 
 - [Trial games with voluntary physics students showed considerably improved understanding of quantum operations and positive feedback](../claims/endless-fun-trial-games-improved-understanding.md) [+W]
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - Endless Fun Evaluation Software

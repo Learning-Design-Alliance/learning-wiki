@@ -45,6 +45,9 @@ This strategy supplements a deliberate-practice simulation program with three co
 - [Classic procedural assessment indicators (global rating scale, checklist, execution time) show no intergroup difference despite process-level gains from process-oriented feedback](../claims/classic-indicators-miss-process-level-gains.md) [-W]
 - [Simulation-based training with deliberate practice improves residents' ultrasound-guided central venous catheter placement performance regardless of process-oriented supplementation](../claims/deliberate-practice-improves-cvc-performance-both-groups.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Implement process-oriented procedural training programs and then assess transfer of the approach to real-world clinical settings](assess-transfer-process-oriented-training-clinical-settings.md)

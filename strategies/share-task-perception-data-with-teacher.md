@@ -40,6 +40,9 @@ The authors propose extending the situational task perception data collected in 
 
 - [Teachers used student perception data to shift lesson design, modify norms, and target personalized intervention, but heavy workload inhibited data integration](../claims/perception-data-use-and-workload-barrier.md) [+W]
 
+## Related Patterns
+- [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): carries out Just-in-time review
+
 ## Related Strategies
 - 
 

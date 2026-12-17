@@ -45,6 +45,9 @@ The PRIMAIR study used an author-constructed, patient-case-based questionnaire a
 - [GPs frequently choose incorrect corticosteroid treatment for COPD, omitting oral steroids in exacerbations and over-selecting ICS in maintenance therapy](../claims/gp-incorrect-corticosteroid-choices-copd.md) [+W]
 - [GPs' use of interprofessional interventions and pulmonary rehabilitation referrals is low, with only 28% receiving full points](../claims/low-gp-use-interprofessional-interventions-copd.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Pre-assessment
+
 ## Related Strategies
 
 - [Constructive Alignment](../patterns/constructive-alignment.md)

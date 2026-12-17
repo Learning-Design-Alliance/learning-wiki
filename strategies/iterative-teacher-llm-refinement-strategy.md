@@ -43,6 +43,9 @@ The article recommends that teachers treat LLM output as a starting point for co
 ### Affordances
 - Responsive Teaching Framework Nguyen Cao
 
+## Related Patterns
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use LLM-generated lessons within a human-AI collaborative workflow where educators review and refine AI drafts](human-ai-collaborative-lesson-refinement-workflow.md)

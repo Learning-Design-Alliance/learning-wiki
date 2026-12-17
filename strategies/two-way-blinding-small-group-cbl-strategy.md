@@ -43,6 +43,9 @@ The authors recommend adapting the blinded format to traditional small-group cas
 - [First-year participants in a blinded prospective case-based course self-assessed significantly greater improvement than controls in step-by-step clinical reasoning, longitudinal case work-through, and sharing information with patients](../claims/cl-first-year-blinded-cbl-reasoning-gains.md) [+M]
 - [Full disclosure of case content to faculty introduces hindsight bias into traditional case-based learning, risking reduced student exposure to diagnostic uncertainty](../claims/cl-full-disclosure-cbl-hindsight-bias.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 
 - [Blinded prospective case-based session with an unblinded facilitator, a think-aloud discussant, and prompted student engagement](blinded-prospective-case-discussion-strategy.md)

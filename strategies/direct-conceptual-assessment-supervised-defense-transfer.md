@@ -38,6 +38,9 @@ A concrete response to LLM outsourcing: allow students to use AI for syntax, set
 - predicting circuit outcomes before execution
 - transferring algorithmic understanding across structural changes
 
+## Related Patterns
+- [Declared-Use Process Assessment](../patterns/declared-use-process-assessment.md): carries out human-mediated checkpoint
+
 ## Related Strategies
 
 - [Use weekly oral code review interviews to incentivize students to understand AI-assisted code](code-review-interviews-ai-mitigation.md)

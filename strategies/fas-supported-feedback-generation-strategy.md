@@ -45,6 +45,9 @@ This strategy implements the study's manipulation: support students' feedback ge
 - [FAS support partially improves internal feedback: more comments on and fewer ignored erroneous elements in students' own drafts](../claims/fas-partially-improves-internal-feedback.md) [+W]
 - [Generating peer feedback prior to internal feedback does not improve the quality of assessors' subsequent internal feedback](../claims/peer-feedback-first-no-effect-internal-feedback.md) [-W]
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out Review peers' drafts
+
 ## Related Strategies
 
 - [Rubric Based Feedback](rubric-based-feedback.md)

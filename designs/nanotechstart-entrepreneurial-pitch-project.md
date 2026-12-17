@@ -46,7 +46,6 @@ NanoTechStart is a collaborative project activity modeled after the HealthStart 
 
 ## Patterns Used
 - [Project-Based Learning](../patterns/project-based-learning.md): teams launch from an authentic driving problem (applying cutting-edge nanotechnology to a real biomedical need), sustain inquiry through the curated article database and mentoring to build a tangible product (application proposal, elevator pitch, video), and present it to a panel of faculty and industry experts for evaluation
-- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): students choose their project topic from an instructor-curated menu of nanotechnology articles, refine a proposal through guided mentoring and brainstorming feedback, and culminate in a public pitch/defense before an expert panel with peer voting
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

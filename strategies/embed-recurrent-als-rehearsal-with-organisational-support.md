@@ -45,6 +45,9 @@ The review recommends treating ALS competence maintenance as an ongoing workplac
 - [Educational factors were the most frequently reported domain influencing ALS competence maintenance, followed by institutional and individual determinants](../claims/educational-factors-most-reported-als-maintenance.md) [+W]
 - [Spaced simulation reinforcement showed selective benefits: some psychomotor measures improved while written knowledge and time to shock did not](../claims/spaced-simulation-reinforcement-selective-benefits.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Design CPR education as an ongoing, reinforcement-based process combining spaced intervals, feedback, and cognitive components](cpr-education-reinforcement-based-design-strategy.md)

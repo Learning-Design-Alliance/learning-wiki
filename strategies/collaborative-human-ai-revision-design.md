@@ -36,6 +36,9 @@ The article proposes a "Collaborative Human-AI Revision Design" that systematica
 ### Target Learning Goals
 - Deep revision, critical synthesis of AI feedback, and human-AI collaboration as academic competency
 
+## Related Patterns
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Implement AI-peer integrated feedback as a standardized two-phase revision cycle with rubric-aligned prompting and instructor monitoring](ai-peer-integrated-feedback-cycle-strategy.md)

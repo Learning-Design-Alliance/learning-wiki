@@ -39,6 +39,9 @@ The article's practical implications recommend incorporating WebQuests into phys
 ## Claims
 
 
+## Related Patterns
+- [WebQuest](../patterns/webquest.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Integrate WebQuests into teachers' class planning with teacher training](webquest-class-planning-teacher-training-strategy.md)

@@ -58,6 +58,9 @@ Struggling to generate solutions before instruction prepares learners to learn d
 4. Deliver explicit instruction on the canonical method, explicitly linking it to the invented strategies ("Notice that Maria's method is the same idea, organized differently") ([Direct Instruction](../patterns/direct-instruction.md)).
 5. Follow with [Practice](../elements/practice.md) on the canonical method, including problems that reward comparing it with invented alternatives.
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out Run the problem phase
+
 ## Related Strategies
 
 - [Productive Failure](productive-failure.md) — the most researched formalization of this strategy (Kapur)

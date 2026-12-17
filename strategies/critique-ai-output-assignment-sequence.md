@@ -40,6 +40,9 @@ A strategy from the Evaluating & Fixing AI-Produced Work room in which the objec
 - code reading, evaluation, and critique
 - software engineering practices such as testing and code review
 
+## Related Patterns
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): carries out Evaluate
+
 ## Related Strategies
 
 - [Use weekly oral code review interviews to incentivize students to understand AI-assisted code](code-review-interviews-ai-mitigation.md)

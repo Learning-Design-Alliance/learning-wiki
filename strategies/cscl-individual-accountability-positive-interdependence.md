@@ -36,6 +36,9 @@ Within the CSCL environment, assignments stimulated collaboration through "indiv
 ### Target Learning Goals
 - Information sharing, shared decision making, and collaborative problem solving in domain tasks
 
+## Related Patterns
+- [Cooperative Learning](../patterns/cooperative-learning.md): carries out Set interdependence and accountability
+
 ## Related Strategies
 
 - [Support group cohesion by cultivating belongingness and interdependence through the chatbot](chatbot-group-cohesion-belongingness-interdependence.md)

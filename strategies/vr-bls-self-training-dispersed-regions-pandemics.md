@@ -44,6 +44,9 @@ The article recommends extending VR and comparable technology-based methodologie
 - [VR-based BLS training yields better short-term knowledge consolidation than role-playing training among primary healthcare professionals](../claims/vr-bls-short-term-knowledge-advantage.md) [+W]
 - [VR-based BLS training costs 9.1 euros more per student than role-playing training, due to software licensing](../claims/vr-bls-training-costs-9-1-euros-more-per-student.md) [-W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Combine a web-based theory seminar with a VR BLS training when hands-on training is not possible](web-seminar-plus-vr-bls-training-strategy.md)

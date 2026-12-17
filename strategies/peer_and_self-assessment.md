@@ -77,6 +77,9 @@ Peer and self-assessment work because evaluating work against criteria requires 
 5. Build in revision time so feedback is actually used — assessment without the opportunity to act on it is wasted [Formative assessment requires follow-up action to affect learning.](https://doi.org/10.1080/0969595980050102) [+S].
 6. Compare peer and self-marks with instructor marks over time and discuss discrepancies to sharpen judgment.
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Rubric-based feedback](../strategies/rubric-based-feedback.md) — the criteria infrastructure that makes peer and self-judgment reliable

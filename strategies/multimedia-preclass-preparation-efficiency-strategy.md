@@ -43,6 +43,9 @@ The article supports assigning multimedia skill videos before class so that in-p
 - [Student attitudes toward instructional multimedia and live demonstration do not significantly differ for psychomotor skill learning](../claims/no-attitude-difference-multimedia-vs-live-demo-pt-skills.md) [+W]
 - [Instructional multimedia and live demonstration show no significant differences in study time alone or total study time](../claims/no-study-time-difference-alone-total.md) [-W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See (show expert performance): Demonstration
+
 ## Related Strategies
 
 - [Use asynchronous instructional videos as preparatory scaffolding before simulation-based workshops to enable more efficient use of supervised training time.](asynchronous-videos-as-preparatory-scaffolding.md)

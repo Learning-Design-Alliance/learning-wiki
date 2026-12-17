@@ -45,6 +45,9 @@ The article recommends administering the SYMP Test as an early screening tool: b
 - [Typically achieving children outperform children with mathematical learning difficulties on the SYMP one-digit subtest in Grades 1–5 and the two-digit subtest in Grades 2–5, but not in Grade 6](../claims/symp-mld-lower-except-grade-6.md) [+W]
 - [The SYMP Test shows satisfactory test-retest reliability, with overall-score correlations between .72 and .86 across Grades 1–6](../claims/symp-test-reliable-test-retest-overall-scores.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Assess Arabic numeral identification and symbolic magnitude estimation to identify children likely to struggle with math](assess-symbolic-number-skills-for-early-identification.md)

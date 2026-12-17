@@ -38,6 +38,9 @@ Because growth mindset in technology was the most consistent psychological predi
 - growth mindset in technology
 - engagement with AI systems
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe
+
 ## Related Strategies
 
 - [Growth Mindset Feedback](growth_mindset_feedback.md)

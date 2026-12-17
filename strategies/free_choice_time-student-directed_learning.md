@@ -59,6 +59,9 @@ Choice taps learners' needs for autonomy, one of the three basic psychological n
 4. **Confer during work.** Circulate, observe, and coach; use [Check-Ins](../elements/check-in.md) to redirect off-track choices without taking the choice away.
 5. **Reflect and share.** Close with brief reflection on what was accomplished and what to choose next time, building self-regulation over successive cycles.
 
+## Related Patterns
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): carries out Frame and choose
+
 ## Related Strategies
 
 - [Academic Choice (Planning, Working, Reflecting)](academic-choice-planning-working-reflecting.md) — the canonical routine structure for making free choice time productive

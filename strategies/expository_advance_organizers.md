@@ -55,6 +55,9 @@ Advance organizers work by giving learners a pre-existing schema to subsume new 
 4. Refer back to the organizer at key points during instruction, showing how each activity or concept fits the structure
 5. Close the lesson by returning to the organizer and having learners elaborate it with what they learned
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Objectives
+
 ## Related Strategies
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — the retrieval step that makes the organizer's anchor meaningful
 - [Advance Organizers (narrative/skimming variants)](../elements/advance-organizers.md) — comparative and narrative variants serve the same orienting function

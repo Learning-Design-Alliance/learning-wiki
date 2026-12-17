@@ -41,6 +41,9 @@ Peer Instruction restructures lecture so short presentations on key points are e
 
 - [In Harvard's introductory physics course, average FCI posttest scores and normalized gain rose sharply in the year it switched from traditional lectures to Peer Instruction](../claims/fci-gain-increased-peer-instruction-harvard.md) [+W]
 
+## Related Patterns
+- [Peer Instruction](../patterns/peer-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Peer Instruction](peer-instruction.md)

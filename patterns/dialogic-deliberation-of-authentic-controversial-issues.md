@@ -122,7 +122,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Interdisciplinary Societal Dilemma Units](../designs/interdisciplinary-societal-dilemma-units.md)
 - [Six-phase controversy mapping project sequence for science classrooms](../designs/controversy-mapping-project-sequence.md)
 - [DIALOGOS focus days: interdisciplinary dialogic argumentation program for Grade 7](../designs/dialogos-focus-days-interdisciplinary-program.md)
-- [Dialogue-based values and policy curriculum module for graduate environmental science courses](../designs/dialogue-based-values-policy-curriculum-module.md)
 - [Two-part guided discussion pattern pairing standards analysis with application to a contested science-standards controversy](../designs/nature-of-science-standards-discussion-pattern.md)
 - [Three pedagogical dimensions of Newsgame design activities](../designs/three-pedagogical-dimensions-newsgame-design.md)
 

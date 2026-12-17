@@ -40,6 +40,9 @@ Because diagnostic imaging documentation correlated only weakly and non-signific
 
 - [Diagnostic imaging chart documentation scores show only a slight, non-significant correlation with clerkship performance](../claims/diagnostic-imaging-documentation-nonsignificant-correlation.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Use simulation-based medical chart documentation as an alternative OSCE component, including during pandemics](chart-documentation-simulation-as-osce-alternative.md)

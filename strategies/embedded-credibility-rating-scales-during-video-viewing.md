@@ -43,6 +43,9 @@ This strategy embeds source credibility rating scales directly in the video play
 - [Embedded source credibility rating scales during video viewing improve middle-schoolers' source identity recognition, especially at delayed posttest](../claims/embedded-rating-scales-improve-source-recognition-videos.md) [+W]
 - [Embedded rating scales make middle-schoolers more likely to judge the expert (researcher) speaker as the most convincing](../claims/embedded-rating-scales-researcher-most-convincing.md) [+W]
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Embedded prompt
+
 ## Related Strategies
 - 
 

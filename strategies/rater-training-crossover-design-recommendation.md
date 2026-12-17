@@ -42,6 +42,9 @@ For future implementation of checklist-based assessment of IO access, the author
 - [The weighted IO-access checklist showed substantial overall inter-rater reliability (Randolph's free-marginal multi-rater kappa 0.71)](../claims/io-checklist-reliable-kappa-071.md) [+M]
 - [The checklist assessment showed strong interrater reliability, contributing validation evidence](../claims/checklist-interrater-reliability-kappa-0875.md) [+M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove (assess to standard): Performance-Based Assessment
+
 ## Related Strategies
 
 - [Provide pre-assessment training to raters before video-based quality assessment](pre-assessment-rater-training-strategy.md)

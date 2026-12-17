@@ -41,6 +41,9 @@ Before the VR simulation, students complete a hands-on VR tutorial practising al
 
 - [Adding a hardware podcast and tutorial reduced the time students needed for the VR simulation](../claims/preparatory-podcast-tutorial-reduced-simulation-time.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Learn
+
 ## Related Strategies
 
 - [Iteratively improve a VR course through continuous evaluation and informal feedback](iterative-evaluation-driven-vr-course-improvement.md)

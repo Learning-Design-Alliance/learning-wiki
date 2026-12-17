@@ -58,6 +58,9 @@ Observation of a modeled performance reduces the working-memory and comprehensio
 4. Have learners imitate immediately with [Coaching](../elements/coaching.md) and corrective [Feedback](../elements/feedback.md), fading the model as competence grows ([Fading](../elements/fading.md)).
 5. Where misconceptions are predictable, contrast a correct demonstration with a flawed one [Multiple contrasting cases support abstraction.](../claims/comparing-contrasting-cases-improves-learning.md) [+M].
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 
 - [Act It Out](act_it_out.md) — learners enact content bodily, the learner-side counterpart to instructor demonstration

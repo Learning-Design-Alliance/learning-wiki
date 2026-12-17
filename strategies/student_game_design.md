@@ -59,6 +59,9 @@ Student game design is a constructionist strategy — learning happens through b
 5. Playtest with peers or the target audience and revise based on whether the game actually teaches ([Feedback](../elements/feedback.md))
 6. Present the game with a design rationale connecting each mechanic to the learning objective
 
+## Related Patterns
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Learning by Teaching](../strategies/learning-by-teaching.md) — designing a game that teaches others is a form of preparation for teaching that demands deep processing

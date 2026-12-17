@@ -45,6 +45,9 @@ The article proposes that nonverbal rhythm assessment, possibly combined with th
 - [Synchronizers outperform Non-synchronizers on musical rhythm discrimination but not on melody discrimination](../claims/synchronizers-rhythm-not-melody-subtest.md) [+W]
 - [Children who synchronize at only one beat rate fall statistically between the other two groups, with mostly non-significant differences](../claims/synchronizers-one-rate-only-intermediate.md) [~W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Use a 30-minute neurophysiological assessment of consonants-in-noise coding for early identification of children at risk for language and literacy problems](early-neurophysiological-screening-for-literacy-risk.md)

@@ -75,6 +75,9 @@ Decoding is a prerequisite skill: until word or symbol recognition is automatic,
 5. Reduce incidental load by [Chunking](../principles/chunking.md) complex expressions into meaningful units and using consistent formatting.
 6. Fade supports as decoding becomes automatic, monitoring for the expertise-reversal point where supports begin to hinder.
 
+## Related Patterns
+- [Part-Based Decomposition of Complex Terms](../patterns/part-based-decomposition-of-complex-terms.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Accessible Syntax](accessible_syntax.md) — the complementary language-level strategy: simplifying sentence structure so syntax does not compete with content for working memory

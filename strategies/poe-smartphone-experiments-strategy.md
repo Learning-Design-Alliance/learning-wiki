@@ -41,6 +41,9 @@ This strategy adapts the POE method so that students first predict an experiment
 
 - [Smartphone experiments may improve students' understanding of acceleration more than traditional cookbook and real-time experiments, especially for critical deductive thinking](../claims/smartphone-experiments-improve-acceleration-understanding.md) [+W]
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Predict Observe Explain](predict-observe-explain.md)

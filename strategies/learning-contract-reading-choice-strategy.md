@@ -42,6 +42,9 @@ The article's learning-contract activity had students state specific objectives 
 - [Both BA and CA groups significantly increased overall self-directed learning ability after the intervention](../claims/sdl-ability-increased-both-groups.md) [+W]
 - [Students in both groups hold highly positive opinions toward self-directed learning activities](../claims/positive-opinions-toward-sdl-activities.md) [+W]
 
+## Related Patterns
+- [Self-Directed Learning](../patterns/self-directed-learning.md): carries out Agree a written plan
+
 ## Related Strategies
 
 - [Learning Contracts](learning_contracts.md)

@@ -71,6 +71,9 @@ SIFT operationalizes the observed practices of professional fact-checkers, who s
 3. **Find better coverage.** Search for the claim itself; prioritize reporting that cites original evidence and agrees across independent outlets.
 4. **Trace to the original.** Follow quotes, images, and statistics back to their original context to check for distortion (reverse image search, following citations).
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 - [Lateral Reading](lateral-reading.md) — the core investigative move within SIFT, extracted as a standalone technique
 - [A Finder's Guide to Facts](a_finders_guide_to_facts.md) — companion approach emphasizing locating authoritative coverage over judging individual pages

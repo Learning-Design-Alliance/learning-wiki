@@ -59,6 +59,9 @@ Valuing reasoning over answers converts errors from endpoints into learning oppo
 5. Give feedback on the process — strategy choice, justification quality, where reasoning went off track — before or instead of verdicts on the answer [Feedback is most effective at task and process levels.](../claims/feedback-most-effective-at-task-and-process-levels.md) [+S].
 6. Align assessment: use rubrics and formative assessment that score reasoning explicitly [Assessment for Learning](../principles/assessment-for-learning.md).
 
+## Related Patterns
+- [Socratic Tutoring Dialogue](../patterns/socratic-tutoring-dialogue.md): carries out Elicit reasoning
+
 ## Related Strategies
 
 - **Error Analysis with Erroneous Examples** — a specific enactment: diagnosing wrong answers builds conceptual knowledge more than studying correct ones alone

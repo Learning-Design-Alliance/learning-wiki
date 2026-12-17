@@ -43,6 +43,9 @@ The article describes how its course integrated ED into the laboratory component
 
 - [Design thinking and science thinking appear naturally interwoven throughout students' ED-based activities](../claims/design-science-thinking-interwoven.md) [+W]
 
+## Related Patterns
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Layered supports easing students into open-ended laboratory work: workshops, pre-class homework, notebooks, and CPHWs](data-lab-scaffolded-supports-strategy.md)

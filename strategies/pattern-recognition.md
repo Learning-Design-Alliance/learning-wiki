@@ -79,6 +79,9 @@ Learning a concept means learning which features matter and which do not; multip
 4. Have learners classify new, unseen cases, including near-miss non-instances ([Case Studies](../elements/case-studies.md) work well as source cases).
 5. Name and consolidate the pattern after learners attempt articulation, then connect it to the target procedure or concept.
 
+## Related Patterns
+- [Concept Attainment](../patterns/concept-attainment.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Case-based learning](../patterns/case-based-learning.md) — cases are the raw material from which patterns are extracted

@@ -45,6 +45,9 @@ The article recommends that instructors scaffold self-regulated learning by desi
 
 - [No existing AI literacy framework explicitly names prompt construction as a competency](../claims/prompt-literacy-left-unnamed.md) [~W]
 
+## Related Patterns
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Self Regulated Learning Instruction](self-regulated-learning-instruction.md)

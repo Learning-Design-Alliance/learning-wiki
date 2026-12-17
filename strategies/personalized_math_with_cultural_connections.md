@@ -59,6 +59,9 @@ Relevant, interest-based contexts increase engagement and can improve performanc
 5. **[Apply](../elements/application.md)** — have students solve problems in a context of their choosing, then write or discuss their own context-based problems.
 6. **Discuss and generalize.** Use [Peer Discussion](../elements/peer-discussion.md) to name the shared mathematical structure across contexts, then move toward formal, context-free representation.
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — cultural contexts work by surfacing what students already know

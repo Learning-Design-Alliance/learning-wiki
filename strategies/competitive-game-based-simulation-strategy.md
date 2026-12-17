@@ -48,6 +48,9 @@ The article's teaching recipe combines simulation-based training with gamificati
 - [Male residents reported larger self-efficacy gains than female residents for professionalism and general knowledge](../claims/gender-difference-se-gains-knowledge-assessment.md) [~W]
 - [The largest hands-on self-efficacy gain was performing hip ultrasound on a neonate, while making a final diagnosis showed the least](../claims/largest-se-gain-hip-ultrasound-neonate.md) [~W]
 
+## Related Patterns
+- [Gamified Team Competition](../patterns/gamified-team-competition.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use a structured one-day simulation program combining pre-briefing, theoretical training, practical skills practice, scenario-based simulation, and video-based debriefing](structured-one-day-simulation-caregiver-training.md)

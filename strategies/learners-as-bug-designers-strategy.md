@@ -46,6 +46,9 @@ The article's DbD approach positions learners as creators of intentional bugs fo
 - [Across DbD and comparison activities, project completion correlated with significant increases in CS creative expression and e-textiles coding self-efficacy](../claims/project-completion-cs-creative-expression-coding-self-efficacy.md) [+W]
 - [Peer praise and support centered on effort framed setbacks as aspects of learning overcome with persistence](../claims/peer-effort-praise-frames-setbacks-as-learning.md) [+W]
 
+## Related Patterns
+- [Error-Embedded Simulation (Room of Horrors)](../patterns/error-embedded-simulation.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Educators should consider integrating Debugging by Design projects to support students' self-beliefs when making projects](integrate-dbd-projects-strategy.md)

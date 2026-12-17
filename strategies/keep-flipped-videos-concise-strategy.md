@@ -36,6 +36,9 @@ The authors recommend that teachers new to flipped learning "make an extra effor
 ### Target Learning Goals
 - English composition writing proficiency
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Segmented presentation
+
 ## Related Strategies
 
 - [Keep online lecture videos under twenty minutes and segment by topic with speed control](online-lecture-under-twenty-minutes.md)

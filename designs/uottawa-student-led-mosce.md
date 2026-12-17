@@ -44,9 +44,6 @@ A yearly, voluntary, student-led mock OSCE launched in 2015 to give third-year s
 - [Mosce Participation No Osce Score Effect](../claims/mosce-participation-no-osce-score-effect.md) [-M]
 - [Mosce Osce Score Correlation](../claims/mosce-osce-score-correlation.md) [+M]
 
-## Patterns Used
-- [Practice with Simulated People](../patterns/practice-with-simulated-people.md): M3 students rehearse history-taking, physical examination, and counseling encounters with peer standardized patients (M1/M2 acting as SPs) in short timed stations, judged against a checklist and global rating scale with examiner feedback, as rehearsal for the real OSCE
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Mock stations** (practice): [Simulation](../elements/simulation.md). M3 examinees rotate through five clerkship-level stations covering history-taking, physical examination, counseling, and management.

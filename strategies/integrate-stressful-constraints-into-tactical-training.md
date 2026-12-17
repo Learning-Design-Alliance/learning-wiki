@@ -44,6 +44,9 @@ The article recommends that coaches build stress, adversity and coping demands i
 - [A stressful-constraints program reduced worry from preintervention to postintervention, with no significant further change at follow-up](../claims/stressful-constraints-reduce-worry.md) [+W]
 - [Stressful-constraints training prevented the progressive increase in team vulnerability under pressure shown by the control group](../claims/stressful-constraints-vulnerability-under-pressure.md) [+W]
 
+## Related Patterns
+- [Stress Inoculation Training](../patterns/stress-inoculation-training.md): carries out Application and follow-through
+
 ## Related Strategies
 - 
 

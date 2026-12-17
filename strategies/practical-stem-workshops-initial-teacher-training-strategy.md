@@ -47,6 +47,9 @@ The article recommends that initial teacher education incorporate practical, int
 - [Practical STEM workshops raise trainee primary teachers' teaching self-efficacy more than traditional expository teaching](../claims/stem-workshops-raise-trainee-teacher-self-efficacy.md) [+W]
 - [Trainee primary teachers rate practical STEM workshops as useful for their training as future teachers](../claims/trainee-teachers-rate-stem-workshops-useful.md) [+W]
 
+## Related Patterns
+- [Content-Pedagogy-Practice Integration](../patterns/content-pedagogy-practice-integration.md): carries out Learn the subject
+
 ## Related Strategies
 
 - [Incorporate STEM projects, hands-on scientific investigations, and play-based STEM activities to enrich students' conceptions of science and scientific careers](stem-projects-hands-on-activities-scientist-conceptions.md)

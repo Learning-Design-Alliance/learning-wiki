@@ -59,6 +59,9 @@ Fluency develops through a progression from counting and derived strategies to a
 5. Feed findings into instruction: learners relying on counting need strategy-building activities; learners with efficient strategies need brief distributed practice to build automaticity [Spaced repetition improves retention.](../claims/spaced-practice-improves-retention.md) [+S].
 6. Reassess periodically to track progression along the fluency trajectory, using [assessment for learning](../principles/assessment-for-learning.md) rather than one-shot evaluation.
 
+## Related Patterns
+- [Formative Assessment](../patterns/formative-assessment.md): carries out Interpret (diagnose)
+
 ## Related Strategies
 - [Assess Performance](../elements/assess-performance.md) — the general assessment element this strategy specializes for fluency
 - [Individual Reflection](../elements/individual-reflection.md) — written self-assessment of strategy use complements interviews

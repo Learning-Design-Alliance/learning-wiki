@@ -61,6 +61,9 @@ Guided reading operationalizes [Scaffolding](../principles/scaffolding.md) in th
 5. **Discuss and teach.** Lead a short comprehension conversation and name one explicit teaching point drawn from what was observed.
 6. **Extend and fade.** Send learners to reread the text independently or with a partner, and progressively shift prompting responsibility to the reader [Fading](../elements/fading.md).
 
+## Related Patterns
+- [Direct Instruction](../patterns/direct-instruction.md): carries out Guide practice and check
+
 ## Related Strategies
 
 - [Reciprocal Teaching](../elements/reciprocal-teaching.md) — a peer-led guided reading variant that fades teacher support into student-led strategy roles

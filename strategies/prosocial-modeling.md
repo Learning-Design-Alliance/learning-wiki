@@ -42,6 +42,9 @@ Bandura's observational-learning research showed that model consequences shape i
 3. Make the model's engagement visible and discussable (e.g., talking about favorite books while visibly reading them) rather than private or assumed.
 4. Where possible, pair modeling with the natural or social consequences the model experiences, since observers are more motivated to imitate a model they see reinforced rather than punished.
 
+## Related Patterns
+- [Social Emotional Learning](../patterns/social-emotional-learning.md): carries out Modelling
+
 ## Related Strategies
 
 - [Conditioning Natural Reinforcers](conditioning-natural-reinforcers.md) — both rely on the target behavior eventually carrying its own reinforcing consequence, whether observed vicariously (modeling) or experienced directly (natural reinforcement)

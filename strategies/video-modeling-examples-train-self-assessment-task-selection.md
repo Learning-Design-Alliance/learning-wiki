@@ -46,6 +46,9 @@ Before independent task selection, students observe video models who perform a p
 - [Heuristic task-selection training is not more effective for transfer than algorithmic training](../claims/heuristic-not-superior-to-algorithmic-transfer.md) [~W]
 - [Heuristic and algorithmic training conditions do not differ in posttest problem-solving performance](../claims/no-posttest-difference-between-training-conditions.md) [~W]
 
+## Related Patterns
+- [Self-Regulated Learning](../patterns/self-regulated-learning.md): carries out Model the regulation
+
 ## Related Strategies
 
 - [Model Assignment or Skill](model_assignment_or_skill.md)

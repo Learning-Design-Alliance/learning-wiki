@@ -46,6 +46,9 @@ The article recommends exploiting isomorphic problems as teaching tools: give st
 - [Transfer between isomorphic questions depends on contextual closeness: no significant gain for the far pair (7)-(8) but significant gain for the closer pair (9)-(10)](../claims/transfer-depends-on-context-closeness.md) [~W]
 - [Introductory students overlooked the similarity between isomorphic friction and tension problems: 28% correct on the friction problem versus 72% on the tension problem](../claims/isomorphic-friction-tension-overlooked-similarity.md) [+W]
 
+## Related Patterns
+- [Teaching with Analogies](../patterns/teaching-with-analogies.md): carries out Feature mapping
+
 ## Related Strategies
 
 - [Assign paired problems as quizzes or homework so students transfer the tutorial-taught approach without help](paired-problems-quizzes-homework-strategy.md)

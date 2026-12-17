@@ -40,6 +40,9 @@ The article developed a role-based intervention strategy for human-GAI online co
 ### Affordances
 - [Symbiosis Theory Human Ai Role Design](../designs/symbiosis-theory-human-ai-role-design.md)
 
+## Related Patterns
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): carries out Set criteria and AI role
+
 ## Related Strategies
 
 - [Explicitly frame a group AI agent's role and design introductory activities that encourage collaborative dialogue rather than system testing](frame-agent-role-and-design-dialogue-based-introductory-activities.md)

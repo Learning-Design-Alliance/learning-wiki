@@ -44,6 +44,9 @@ After the demonstration, students practiced on phantom heads under assistant tea
 - [Dental students rated the usefulness of remote guidance in improving practical skills highly, with 69.33% strongly agreeing and 28.49% agreeing](../claims/remote-guidance-improving-practical-skills-high-ratings.md) [+W]
 - [Haptic simulator trials more frequently show superior accuracy outcomes when force-feedback and structured guidance are included](../claims/haptic-simulator-force-feedback-accuracy-gains.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback)
+
 ## Related Strategies
 
 - [Use multi-camera close-ups and point-of-view shots during live-streamed clinical demonstrations to enhance visibility](multi-camera-live-streamed-demonstration-strategy.md)

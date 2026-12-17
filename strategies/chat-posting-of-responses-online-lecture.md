@@ -42,6 +42,9 @@ An online-specific adaptation of the communication exercise: after students draf
 - [The communication lecture significantly improved understanding of patient communication and confidence in both online and face-to-face groups](../claims/lecture-main-effect-understanding-confidence-gains.md) [+M]
 - [Online and face-to-face interactive communication education showed no statistically significant group-by-time interaction on communication education outcomes](../claims/online-f2f-interaction-null-communication-outcomes.md) [+M]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Participatory learning
+
 ## Related Strategies
 
 - [Authors' Chair](authors_chair.md)

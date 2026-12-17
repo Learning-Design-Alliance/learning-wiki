@@ -38,6 +38,9 @@ The first part of the article's four-part framework directs educational settings
 - unassisted clinical reasoning
 - demonstration and assessment of baseline capability
 
+## Related Patterns
+- [AI Tutoring](../patterns/ai-tutoring.md): carries out Unaided attempt
+
 ## Related Strategies
 
 - [Realign: deploy Socratic withholding protocols that delay direct answers for conceptual or diagnostic queries](realign-socratic-withholding-protocol.md)

@@ -44,6 +44,9 @@ The article's practical implications recommend paired actions by teachers and pa
 - [Teacher support and parental involvement correlate positively with self-efficacy, buoyancy, and mathematics performance](../claims/support-correlations-noncognitive-math.md) [+W]
 - [Perceived teacher support has a significant positive direct effect on middle school students' mathematics performance after controlling for gender and age](../claims/teacher-support-direct-effect-math-performance.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Utilize Text Messaging for Parent Engagement](utilize_text_messaging_for_parent_engagement.md)

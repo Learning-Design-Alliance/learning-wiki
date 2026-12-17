@@ -46,6 +46,9 @@ The article states a concrete classroom sequence: 'students first propose and re
 
 - [Pretest-adjusted algorithm development performance favored the data-driven inquiry condition by 4.90 points on a 24-point proximal measure](../claims/adjusted-algorithm-development-gain-inquiry-condition.md) [+W]
 
+## Related Patterns
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Card Sorting](card-sorting.md)

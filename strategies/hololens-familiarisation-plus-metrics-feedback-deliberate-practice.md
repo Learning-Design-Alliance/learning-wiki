@@ -46,6 +46,9 @@ The tutorial recipe used in this study: students complete a familiarisation sess
 - [Students reported usability and technological limitations including headaches, visual fatigue, gesture misinterpretation and restricted field of view](../claims/hololens-usability-limitations-cybersickness-gestures.md) [~W]
 - [Students and the tutor evaluated the remote MR tutorials positively, with all interviewees rating them equally or more effective than in-person tutorials](../claims/positive-student-tutor-perceptions-hololens-tutorials.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Structure a simulation-based mastery learning program as sequential steps: video tutorial, MCQ with feedback, supervised practice, then repeated self-directed practice with video-based assessment](sbml-sequential-training-protocol-probing.md)

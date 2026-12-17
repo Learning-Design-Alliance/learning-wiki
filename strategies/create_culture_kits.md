@@ -58,6 +58,9 @@ Culture kits work by activating students' funds of knowledge and positioning the
 5. **Debrief toward generalization.** Ask what surprised students, what cultures have in common, and how cultures change — moving from artifacts to concepts.
 6. **Reflect and connect.** Students write about one thing they learned about a peer and one thing the exercise revealed about their own identity; revisit kits when relevant content arises.
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — culture kits are an identity-centered variant that makes students' prior knowledge a classroom resource

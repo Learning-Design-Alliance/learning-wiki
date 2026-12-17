@@ -39,6 +39,9 @@ The article recommends embedding the ReACT cycle — reasoning, acting, observin
 - self-regulated learning
 - scientific hypothesis testing
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Simulation Learning](simulation-based-learning.md)

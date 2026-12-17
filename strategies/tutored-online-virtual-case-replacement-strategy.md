@@ -45,6 +45,9 @@ When in-hospital training is impossible, split students into small groups (18-23
 - [Students judged the virtual patient platform realistic for clinical assessment, diagnostic activity and treatment management](../claims/virtual-platform-realism-ratings.md) [+W]
 - [Students recommended virtual patient simulation only in addition to bedside training, never as stand-alone use](../claims/vr-recommended-only-additional-to-bedside.md) [~W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use virtual patients to replace passive instruction and train clinical reasoning before bedside learning, without diminishing bedside teaching hours](vp-replace-passive-before-bedside-strategy.md)

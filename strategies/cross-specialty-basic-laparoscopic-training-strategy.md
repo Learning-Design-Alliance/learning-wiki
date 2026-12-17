@@ -48,6 +48,9 @@ The article recommends training novice laparoscopic surgeons across specialties 
 - [TABLT performance score correlates positively with laparoscopic operative experience (Pearson correlation coefficient of 0·73)](../claims/tablt-score-correlates-with-experience.md) [+W]
 - [Participation in the at-home laparoscopic curriculum did not significantly differ by specialty or training level](../claims/at-home-laparoscopic-participation-no-specialty-level-difference.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove (assess to standard)
+
 ## Related Strategies
 - 
 

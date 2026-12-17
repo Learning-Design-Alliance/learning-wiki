@@ -45,6 +45,9 @@ The article recommends that when the decision-maker's willingness-to-pay is low,
 - [Self-debriefing is cost-effective when willingness-to-pay is ≤Can$200, while instructor debriefing is preferred when WTP >Can$300](../claims/self-debriefing-cost-effective-wtp-threshold-200.md) [+W]
 - [Self-debriefing costs less than instructor debriefing in CRM simulation training (Can$233.50 vs Can$437.60)](../claims/self-debriefing-lower-cost-than-instructor-debriefing.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 - 
 

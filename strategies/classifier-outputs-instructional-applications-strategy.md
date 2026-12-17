@@ -47,6 +47,9 @@ The article describes three classroom analyses and applications of a constructed
 - [Biology and Introduction to Health Sciences midterm scores are the strongest predictors of at-risk classification, with SHAP analyses showing the largest case-level impact](../claims/biology-intro-midterms-strongest-predictors.md) [+W]
 - [Decision trees achieve accuracy competitive with LR, RF and SVM, which performed slightly better but are less interpretable (RF and SVM black-box, LR partially explainable)](../claims/dt-competitive-with-black-box-classifiers.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening, Progress Monitoring
+
 ## Related Strategies
 
 - [Use classification results only to support, not to exclude, students: keep interventions open to all while encouraging the most at-risk students to use them](ethical-use-classification-open-to-all-students.md)

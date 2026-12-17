@@ -50,6 +50,9 @@ The article recommends deploying immersive VR training alongside traditional cli
 - [Students rated the VR system as more realistic and immersive than theoretical coursework and complementary to it](../claims/vr-system-rated-realistic-immersive-complementary.md) [+W]
 - [Post-training satisfaction and self-confidence ratings were significantly higher for VR training than traditional training](../claims/vr-training-higher-satisfaction-self-confidence.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Position immersive technologies and virtual patients as supplementary components within blended learning rather than stand-alone replacements for established clinical communication training](immersive-tech-adjunctive-blended-not-replacement.md)

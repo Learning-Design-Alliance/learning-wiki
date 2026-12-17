@@ -60,6 +60,9 @@ Discussion of authentic cases forces learners to apply concepts under the ambigu
 6. Close with an instructor wrap-up that names the concepts the case illustrates, contrasts defensible positions, and connects to other cases or principles — after learners have committed, not before.
 7. Follow with a second, contrasting case or a written reflection to consolidate the schema ([Anchored Instruction](../elements/anchored-instruction.md)).
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 
 - [Case Studies](../elements/case-studies.md) — the case material itself; discussion is the processing method applied to it

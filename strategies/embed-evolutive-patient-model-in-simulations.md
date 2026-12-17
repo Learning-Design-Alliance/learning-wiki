@@ -50,6 +50,9 @@ The authors recommend a next step for the validated model: "Embedding this model
 - [Some individual parameters received lower realism ratings for specific simulated patients, such as the oxygen saturation of the patient with a complete left pneumothorax (median 4)](../claims/humans-lower-ratings-specific-patients.md) [+W]
 - [Experienced prehospital professionals rated the overall physiological parameters of all 9 simulated trauma patients as absolutely realistic (median 5, IQR 3-5)](../claims/humans-physiological-parameters-rated-realistic.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Tiered competency training for mobile nurses: simulation-based serious games for junior nurses and crisis-leadership modules for senior nurses](tiered-mobile-nurse-competency-training.md)

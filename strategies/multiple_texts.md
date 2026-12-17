@@ -58,6 +58,9 @@ Multiple texts push learners beyond single-document comprehension toward the dis
 5. Facilitate discussion where learners reconcile or adjudicate conflicting information ([Class Discussion](../elements/class-discussion.md)).
 6. Require a synthesis product — written integration, annotated diagram, or sketch — that cites multiple sources and addresses the conflict explicitly.
 
+## Related Patterns
+- [Text-Set Reading](../patterns/text-set-reading.md): carries out the whole pattern
+
 ## Related Strategies
 
 - **Document-Based Questions (DBQs)** — a formalized assessment version of multiple-texts work used in history education

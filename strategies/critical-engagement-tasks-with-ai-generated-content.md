@@ -39,6 +39,9 @@ The article recommends that "Curricula and instructional design should aim to pr
 ### Affordances
 - Epistemic Interpretation Model Of Ai Adoption
 
+## Related Patterns
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Support learners to evaluate AI outputs by verifying sources, reporting errors, and overriding recommendations](evaluate-ai-outputs-verify-override.md)

@@ -42,6 +42,9 @@ During build-and-test blocks the teacher responds to failed trials with question
 
 - [Formative assessment probes indicate improved density understanding after the submarine project](../claims/density-understanding-gains-submarine-project.md) [+W]
 
+## Related Patterns
+- [Socratic Tutoring Dialogue](../patterns/socratic-tutoring-dialogue.md): carries out Probe errors
+
 ## Related Strategies
 
 - [After Action Review](after-action-review.md)

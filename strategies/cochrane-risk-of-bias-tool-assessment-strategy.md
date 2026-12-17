@@ -44,6 +44,9 @@ The article describes using the Cochrane Collaboration's risk of bias tool (vers
 - [Intra-student agreement between baseline and post-training responses is low, suggesting answers reflect learning rather than consistency](../claims/intra-student-agreement-low-t0-t1.md) [+W]
 - [Student–expert agreement on bias assessment improves significantly after EBD training](../claims/student-expert-agreement-improves-post-ebd-training.md) [+W]
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 - 
 

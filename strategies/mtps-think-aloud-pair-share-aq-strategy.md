@@ -44,6 +44,9 @@ MTPS integrates the think-aloud metacognitive strategy, in which students verbal
 - [The MTPS strategy group contained the largest share of very-high-AQ (Climber) students and no very-low-AQ students](../claims/mtps-group-aq-category-distribution.md) [+W]
 - [MTPS yields the highest student AQ, followed by CC then MTPQ, with CC and MTPQ not significantly different](../claims/mtps-highest-aq-tukey-ordering.md) [+W]
 
+## Related Patterns
+- [Think-Pair-Share](../patterns/think-pair-share.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Group cooperative think-aloud teams by both academic ability and communication activeness, and use a reminder code to keep students talking](think-aloud-grouping-and-reminder-code-strategy.md)

@@ -62,6 +62,9 @@ Process praise works because it makes the *causal attribution* for success or fa
 - Research demonstrates that effort-based praise enhances motivation and performance, while intelligence-based praise can undermine it (reference Dweck's research on mindset). Learners who receive effort-based praise are more likely to embrace challenges and persist through setbacks (reference research on resilience).
 - The specific mechanism: telling a student they are smart when they produce a good result implicitly commits them to that same explanation when they later do poorly — if a good result means "you're smart," a poor result on the very same logic means "you're not smart" (Dweck, 2000). Effort-based praise avoids setting up this trap because it never ties the outcome to a fixed personal trait in the first place.
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Formative Feedback](../strategies/formative-feedback.md) — process praise is a motivational subset of process-level feedback

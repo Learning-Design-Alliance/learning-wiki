@@ -47,6 +47,9 @@ Based on the fine-grained conversation analysis of real-life feedback conversati
 - [In real-world semi-annual evaluation meetings between program directors and residents, unidirectional feedback prevails over dialogic feedback](../claims/unidirectional-feedback-prevails-in-resident-evaluation-meetings.md) [+W]
 - [Unidirectional feedback in evaluation meetings shows three interactional features: the PD introduces the topic, the PD evaluates it, and resident responses are minimal](../claims/unidirectional-feedback-three-interactional-features.md) [+W]
 
+## Related Patterns
+- [Socratic Tutoring Dialogue](../patterns/socratic-tutoring-dialogue.md): carries out Elicit reasoning
+
 ## Related Strategies
 
 - [Use conversation analysis of real interactions to underpin and enhance role play and simulated patient training rather than replace it](use-ca-to-enhance-simulation-design.md)

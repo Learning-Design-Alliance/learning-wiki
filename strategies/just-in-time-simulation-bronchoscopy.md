@@ -41,6 +41,9 @@ The authors recommend that "the effect of the training intervention could be max
 - [A 40-minute AI-guided simulation-based training intervention did not significantly improve clinical bronchoscopy performance in intermediate and experienced bronchoscopists](../claims/ai-simulation-training-no-clinical-bronchoscopy-gain.md) [+W]
 - [AccuTouch VR simulator training improved live fibreoptic intubation performance in inexperienced paediatric residents, reducing time to intubation from 5.15 to 0.88 minutes](../claims/accutouch-training-improves-live-intubation-time.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Simulated rehearsal
+
 ## Related Strategies
 
 - [Just-in-time training: stop-and-go simulation debriefing and over-the-shoulder clinical coaching](just-in-time-stop-and-go-over-the-shoulder.md)

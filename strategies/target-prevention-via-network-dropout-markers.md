@@ -46,6 +46,9 @@ The authors recommend using occurrences of dropout among an adolescent's same-ag
 - [The main dropout-contagion findings remained essentially unchanged across five robustness checks including unmatched samples, IPTW, and conditional regression](../claims/robustness-checks-support-dropout-contagion-findings.md) [+M]
 - [The association between network dropout and adolescents' own dropout does not significantly differ by gender or by regular versus special education sector](../claims/no-moderation-gender-special-education-dropout-contagion.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Use an early warning system based on linked school and human services data to target resources and lessen risks before they become more serious](early-warning-system-target-resources-near-term-risks.md)

@@ -40,6 +40,9 @@ Based on student feedback that open-ended script modification was not favoured, 
 
 - [Students preferred structured consolidation tasks over open-ended exploration of the exercise scripts](../claims/students-prefer-structured-tasks-over-open-exploration.md) [+W]
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out Modify
+
 ## Related Strategies
 
 - [Decompose complex open statistics exercises into path-dependent stages with fallback stages and accepted input corridors](staged-path-dependent-exercise-decomposition.md)

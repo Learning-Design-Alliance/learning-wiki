@@ -43,6 +43,10 @@ Rather than recording entire lectures, the authors recommend short videos that s
 - [Pre-recording lectures added little production time once equipment was set up, but moving problem sets online increased grading workload](../claims/production-time-and-grading-workload-remote.md) [~W]
 - [Students in a large analytical chemistry course preferred synchronous videoconference lectures over pre-recorded asynchronous lectures](../claims/students-prefer-synchronous-lectures-large-course.md) [~W]
 
+## Related Patterns
+- [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): carries out Guided viewing
+- [Peer Instruction](../patterns/peer-instruction.md): carries out Pose and vote
+
 ## Related Strategies
 
 - [Pre-recorded Instructional Video](pre-recorded_instructional_video.md)

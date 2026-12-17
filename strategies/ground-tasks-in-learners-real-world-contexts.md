@@ -46,6 +46,9 @@ The article recommends incorporating learners' real-world context meaningfully d
 - [Learners in the integrated-format condition experienced fewer cognitive-load challenges than learners in the split-attention condition](../claims/split-attention-integrated-format-fewer-challenges.md) [+W]
 - [Desktop VR with scaffolded interaction and reflective self-explanation reduces extraneous and intrinsic cognitive load compared to traditional instruction](../claims/desktop-vr-scaffolded-self-explanation-cognitive-load.md) [+W]
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Apply
+
 ## Related Strategies
 
 - [Real World Math Applications](real-world_math_applications.md)

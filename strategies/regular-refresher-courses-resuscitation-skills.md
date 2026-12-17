@@ -44,6 +44,9 @@ Because the study observed that resuscitation skills and patient safety attitude
 - [Five months after the booster workshop, the SET-CPR group still scored significantly higher than the regular low-dose group on medical task performance and teamwork behavior performance](../claims/set-cpr-booster-post-test-retention.md) [+W]
 - [The SET-CPR group showed a statistically significant decline in medical task performance, team behavior performance, patient safety attitude, and time to deliver defibrillation between mid-test and post-test](../claims/set-cpr-skill-decline-mid-to-post.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Use regular refresher training to counter significant decline in BLS knowledge and skills at 3 months](regular-refresher-training-for-bls-decline.md)

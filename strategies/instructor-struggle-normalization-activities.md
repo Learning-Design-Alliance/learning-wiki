@@ -48,6 +48,9 @@ The article reports, citing prior research, that short instructor-led activities
 - [The flipped classroom significantly reduced, but did not eliminate, the gender gap in introductory physics performance](../claims/flipped-classroom-reduced-gender-gap.md) [+W]
 - [Large gender differences on FCI and CSEM appear on both pretest and post-test in introductory physics courses, with FCI gaps of 10%–20%](../claims/gender-gap-fci-csem-pre-post.md) [+W]
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe
+
 ## Related Strategies
 
 - [Implement a range of frequent formative assessments that each count for a small portion of the grade](range-of-frequent-formative-assessments-low-anxiety.md)

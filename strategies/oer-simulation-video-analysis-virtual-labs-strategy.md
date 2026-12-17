@@ -41,6 +41,9 @@ The manual's core strategy is to replace physical lab equipment with open educat
 - [Virtual experiments built on OER simulations are designed to simulate in-person physical lab experiments](../claims/oer-simulations-simulate-in-person-labs.md) [+W]
 - [Simulations can supplement experiential learning where hands-on activities are absent](../claims/simulations-supplement-hands-on-physics.md) [+W]
 
+## Related Patterns
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): carries out Simulate
+
 ## Related Strategies
 
 - [Fully web-enhanced lab delivery through an LMS with recorded sessions in synchronous and asynchronous modes](lms-recorded-synchronous-asynchronous-lab-delivery.md)

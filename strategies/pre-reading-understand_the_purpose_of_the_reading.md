@@ -54,6 +54,9 @@ Purpose-setting is a form of [Activation](../principles/activation.md): it prime
 4. Have learners read with the purpose visible (posted, on a bookmark, in margin notes via [Annotating](../principles/annotating.md))
 5. Debrief against the purpose: did the text answer it? What was left open?
 
+## Related Patterns
+- [Text-Set Reading](../patterns/text-set-reading.md): carries out Orient
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — the companion pre-reading move; purpose directs attention, activation supplies content to connect it to

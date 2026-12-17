@@ -41,9 +41,6 @@ A self-contained learning cart deployed in each ICU that let nurses learn ultras
 - [Asynchronous Cart Training Feasible Us Piv Nurses](../claims/asynchronous-cart-training-feasible-us-piv-nurses.md) [+M]
 - [Us Guided Piv Higher Success Than Anatomy](../claims/us-guided-piv-higher-success-than-anatomy.md) [+M]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): Sequencing nurses through didactic video pre-learning, recorded simulator practice with expert feedback, competence judged against a global-rating standard, then real PIV placement in the unit
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Watch didactic video** (instruct): no wiki element named. The nurse independently watches the recorded 17 min 23 s didactic video on the cart's laptop.

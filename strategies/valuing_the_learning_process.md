@@ -58,6 +58,9 @@ Mastery-oriented classroom climates produce higher engagement, persistence after
 5. Praise strategy use, effort, and progress specifically — never ability in the abstract [Dweck, 1986](https://doi.org/10.1037/0003-066x.41.10.1040) [+M]
 6. Offer meaningful choices in topic, method, or pacing to support autonomy [Autonomy supports intrinsic motivation.](../claims/autonomy-supports-intrinsic-motivation.md) [+S]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 - [Formative Assessment](../patterns/formative-assessment.md) — the assessment infrastructure that makes process-focused evaluation possible
 - [Competency-Based Learning](../patterns/competency-based-learning.md) — grading on criterion mastery rather than averages enacts process valuation structurally

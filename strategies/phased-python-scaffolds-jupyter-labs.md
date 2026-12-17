@@ -51,6 +51,9 @@ A implementable approach in which computational tasks are introduced gradually a
 - [High rubric scores in the introductory Jupyter Notebook sessions of a first-semester physics lab course indicated an early grasp of Python data-analysis essentials, particularly Implement skills](../claims/jn-intro-sessions-high-implement-scores.md) [+W]
 - [Students held generally positive views about integrating computation into the physics laboratory course and maintained them throughout the intervention](../claims/positive-student-attitudes-computation-integration.md) [+W]
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out Modify
+
 ## Related Strategies
 
 - [Introduce LLM concepts through hands-on Python activities that progress from simple examples to increasing complexity with physics-related tasks](hands-on-python-llm-introduction-strategy.md)

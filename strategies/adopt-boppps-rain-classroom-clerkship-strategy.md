@@ -49,6 +49,9 @@ Based on their findings, the authors conclude that the BOPPPS model integrated w
 - [Supplementary questionnaire responses from the experimental group indicate perceived gains in learning experience, problem-solving, cooperation, communication, and commitment](../claims/boppps-rain-classroom-supplementary-questionnaire-perceptions.md) [+W]
 - [BOPPPS-based blended teaching produces significantly higher overall course scores than traditional lecture-based teaching](../claims/boppps-higher-overall-course-scores.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Implement blended BOPPPS teaching by combining online platform phases with the six BOPPPS steps](blended-boppps-implementation-strategy.md)

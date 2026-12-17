@@ -42,6 +42,9 @@ The article recommends using the Sim-OSSCAR during initial instruction as a clea
 - [Sim-OSSCAR shows strong face and content validity as rated by international expert surgeons](../claims/sim-osscar-face-content-validity.md) [+W]
 - [Interobserver reliability is acceptable for 17 of 20 Sim-OSSCAR items](../claims/sim-osscar-interobserver-reliability.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 
 - [Stepwise progression pathway integrating theoretical instruction, simulation, and supervised clinical practice](stepwise-progression-theory-simulation-supervised-practice.md)

@@ -42,6 +42,9 @@ The article reports that a voluntary peer-led practice day was offered prior to 
 - [Pilot OSCEs proved feasible despite high staffing demands and were favourable for student learning.](../claims/pj-osce-pilots-feasible-despite-staffing-demands.md) [+M]
 - [Students rated the PJ-OSCE favourably, with 41.0% reporting substantial learning gains.](../claims/pj-osce-student-evaluation-learning-gains.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Peer-led mock OSCE as a cost-effective strategy to reduce anxiety and support well-being before high-stakes clinical assessments](peer-led-mock-osce-strategy.md)

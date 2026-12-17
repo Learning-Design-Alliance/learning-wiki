@@ -41,6 +41,9 @@ To elicit self-explanations from young children in a procedural domain, the arti
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [+M]
 - [Requiring self-explanations did not significantly improve problem-solving performance, and did not interact with example format](../claims/self-explanation-no-effect-procedural-word-problems.md) [-W]
 
+## Related Patterns
+- [Develop Understanding](../patterns/develop-understanding.md): carries out Guide with self-explanation
+
 ## Related Strategies
 - 
 

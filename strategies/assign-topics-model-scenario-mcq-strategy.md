@@ -43,6 +43,9 @@ The authors recommend redesigning student MCQ-writing tasks to reduce perceived 
 
 - [The absence of an exam-performance difference is interpreted via distinct cognitive pathways: NT supporting organisation and rehearsal, MCQ creation demanding deeper generative processing offset by higher cognitive load for novices](../claims/cognitive-accounts-of-null-nt-mcq-difference.md) [~W]
 
+## Related Patterns
+- [Scaffolded Student Question Authoring](../patterns/scaffolded-student-question-authoring.md): carries out Author questions
+
 ## Related Strategies
 
 - [Reduce extraneous uncertainty and cognitive load through a thorough pre-brief, clear simulation plan and educator support](prebrief-reduce-extraneous-uncertainty-cognitive-load.md)

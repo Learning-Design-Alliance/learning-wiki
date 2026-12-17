@@ -41,6 +41,9 @@ The article describes a nine-step remediation procedure in which test items are 
 - [Formative testing with feedback and remediation yields higher junior secondary mathematics achievement than feedback alone or test-only control](../claims/feedback-remediation-outperforms-feedback-only-math-jss.md) [+W]
 - [Formative testing with feedback alone yields higher mathematics achievement than testing without feedback](../claims/feedback-only-outperforms-test-only-control-math-jss.md) [+W]
 
+## Related Patterns
+- [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): carries out Tailored active class
+
 ## Related Strategies
 - 
 

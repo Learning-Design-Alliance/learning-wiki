@@ -58,6 +58,9 @@ The model works only when both halves are redesigned: pre-class materials must b
 5. Circulate and provide [Coaching](../elements/coaching.md) and feedback during group work, targeting feedback at processes and tasks rather than the person [Feedback is most effective at task and process levels.](../claims/feedback-most-effective-at-task-and-process-levels.md) [+S]
 6. Close with synthesis or exit tickets; use results to adjust the next cycle
 
+## Related Patterns
+- [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): carries out Just-in-time review
+
 ## Related Strategies
 
 - See the [Flipped Classroom](../principles/flipped-learning.md) pattern — the standard inverted classroom is the canonical implementation of this pattern

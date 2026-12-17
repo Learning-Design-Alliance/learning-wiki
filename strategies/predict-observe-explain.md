@@ -75,6 +75,9 @@ POE works because committing to a prediction activates prior knowledge and expos
 3. **Explain**: Ask learners to write whether their prediction matched and why. Use [Peer Instruction](../patterns/peer-instruction.md)-style pair discussion, then whole-class [Class Discussion](../elements/class-discussion.md), before the instructor resolves the science.
 4. **Consolidate**: Name the target conception explicitly, connect it to the discrepant event, and follow with application ([Application of Knowledge](../elements/application-of-knowledge.md)) or a second POE on a related phenomenon.
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Peer Instruction](peer-instruction.md) — shares the commit-then-discuss-then-resolve structure, applied to conceptual questions rather than physical events

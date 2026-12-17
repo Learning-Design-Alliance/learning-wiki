@@ -43,6 +43,9 @@ Each automatically generated MicroSim lesson plan structures learner activity as
 
 - [Interactive simulations improve conceptual understanding by up to 30-40% compared with traditional instruction, per research the paper cites](../claims/interactive-simulations-30-40-faster-mastery-cited.md) [+W]
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use UMC rather than PRIMM to scaffold PSTs' learning with programmable simulations in science education](use-umc-to-scaffold-pst-programming-simulations.md)

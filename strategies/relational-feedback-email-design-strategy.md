@@ -42,6 +42,9 @@ This strategy turns the relational feedback framework into an implementable emai
 ### Affordances
 - [Relational Feedback Framework Four Principles](../theories/relational-feedback-framework-four-principles.md)
 
+## Related Patterns
+- [Mentor Support in Self-Paced Online Learning](../patterns/mentor-support-in-self-paced-online-learning.md): carries out Triggered outreach
+
 ## Related Strategies
 - 
 

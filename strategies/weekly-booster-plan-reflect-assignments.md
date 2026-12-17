@@ -45,6 +45,9 @@ Optional extra-credit booster assignments gave students "weekly opportunities to
 - [Metacognitive self-regulation is positively associated with college course grades and GPA](../claims/metacognitive-self-regulation-grades-gpa-association.md) [+W]
 - [The Metacognition+TM intervention especially increased time management tool use among students from minoritized groups](../claims/minoritized-group-moderation-time-tools.md) [+W]
 
+## Related Patterns
+- [Self-Regulated Learning](../patterns/self-regulated-learning.md): carries out Prompt at natural pauses
+
 ## Related Strategies
 
 - [Writing weekly reflection diaries on weblogs, with freedom to add representative images and pictures, as an additional assignment for lower achieving students during learning processes.](weekly-weblog-reflection-diary-strategy.md)

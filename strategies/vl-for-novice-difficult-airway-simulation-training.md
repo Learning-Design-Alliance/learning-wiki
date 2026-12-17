@@ -52,6 +52,9 @@ The article's own recommendation is that non-physician novices facing difficult 
 - [With the AMT manikin, the AirwayScope gave sufficient vocal-cord visualization from day 1, and both video-laryngoscopes produced significantly higher average POGO scores than the Macintosh laryngoscope](../claims/aws-highest-pogo-amt-day-1.md) [+W]
 - [Intensive repeated practice over 3 days reduced Macintosh intubation failures to zero by day 3 on both manikins, indicating skill improvement with repeated performance](../claims/three-day-repeated-practice-reduces-intubation-failures.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 - 
 

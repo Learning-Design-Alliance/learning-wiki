@@ -61,6 +61,9 @@ Dialogic reading converts a typically receptive activity into [Active Learning](
 5. [Practice](../elements/practice.md) across repeated readings, gradually shifting narrative responsibility to the child until the child is telling most of the story.
 6. [Demonstration](../elements/demonstration.md) of rich story-telling language comes early in the sequence; reduce modeling as the child takes over the telling.
 
+## Related Patterns
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Interactive read-aloud
+
 ## Related Strategies
 
 - Interactive read-alouds — a broader classroom technique; dialogic reading is its most structured, research-validated form for young children

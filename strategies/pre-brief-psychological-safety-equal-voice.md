@@ -42,6 +42,9 @@ The article recommends an effective pre-brief and brief in which clear, explicit
 - [Learner knowledge and confidence in delivering peer feedback rose from pre-test to post-test after a pre-course interprofessional peer feedback module plus trauma simulation, in one single-group pre-post study](../claims/peer-feedback-module-improved-knowledge-confidence.md) [+W]
 - [All learners found the peer feedback received during the simulations useful to their daily clinical practice](../claims/peer-feedback-useful-daily-practice.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Prebrief
+
 ## Related Strategies
 
 - [Establish Guidelines for Discussions](establish_guidelines_for_discussions.md)

@@ -80,6 +80,9 @@ Literature circles combine [Collaborative Learning](../principles/collaborative-
 5. Build in individual processing between meetings — reflection journals or quick writes ([Individual Reflection](../elements/application.md))
 6. Close with student-chosen projects that demonstrate understanding (maps, timelines, poems, performances), followed by individual reflection on what the book and the discussion taught them
 
+## Related Patterns
+- [Collaborative Learning](../patterns/collaborative-learning.md): carries out Joint-reasoning task
+
 ## Related Strategies
 
 - [Reciprocal Teaching](../elements/reciprocal-teaching.md) — shares the small-group, student-led discussion structure but targets specific comprehension strategies with fixed roles

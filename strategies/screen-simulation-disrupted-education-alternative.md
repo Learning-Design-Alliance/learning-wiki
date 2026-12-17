@@ -44,6 +44,9 @@ The article recommends screen-based simulation for contexts where face-to-face e
 - [Both SCLS sub-dimensions — student satisfaction and self-confidence in learning — show significant post-test advantages for the simulation group](../claims/screen-simulation-scls-subdimension-advantages.md) [+W]
 - [Within the intervention group, self-efficacy scores improved significantly from pre-test to post-test after screen-based simulation](../claims/screen-simulation-within-group-self-efficacy-gain.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use virtual patients to replace passive instruction and train clinical reasoning before bedside learning, without diminishing bedside teaching hours](vp-replace-passive-before-bedside-strategy.md)

@@ -40,6 +40,9 @@ A Letter to the Reviewer is a short reflective note or memo submitted with each 
 ### Affordances
 - [Involve Students In Revision Process](../principles/process-based-writing.md)
 
+## Related Patterns
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out Self-assessment
+
 ## Related Strategies
 
 - [Hold one-on-one writing conferences to negotiate feedback and revision](one-on-one-writing-conferences.md)

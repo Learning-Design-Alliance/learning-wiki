@@ -57,6 +57,9 @@ Assessment only improves learning when the results actually change subsequent in
 4. **Differentiate the process or product.** Assign targeted scaffolds — sentence frames, [Analogies](../elements/analogies.md), tiered texts, or choice of output mode — while keeping the essential learning goal constant.
 5. **Reassess and fade.** Check whether the scaffold closed the gap, then remove it as proficiency grows so support does not become permanent ([Reassessment](../elements/reassessment.md)).
 
+## Related Patterns
+- [Differentiated Instruction](../patterns/differentiated-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Scaffold Language Through Content](#) — the instructional counterpart: once assessment reveals language needs, scaffolds are delivered within content teaching

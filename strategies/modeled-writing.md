@@ -60,6 +60,9 @@ Modeled writing makes the normally invisible process of composition visible, con
 5. Reread the completed text aloud, modeling evaluation against the intended purpose.
 6. Transition immediately to [Guided Writing](guided-writing.md) or independent drafting of a parallel prompt, with the model text available as a reference.
 
+## Related Patterns
+- [Direct Instruction](../patterns/direct-instruction.md): carries out State goal and model
+
 ## Related Strategies
 - [Shared Writing](shared-writing.md) — the next scaffold step, where learners contribute text while the teacher scribes
 - [Guided Writing](guided-writing.md) — practice phase following modeling, with teacher support during independent composition

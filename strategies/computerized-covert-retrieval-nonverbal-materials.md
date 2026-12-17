@@ -44,6 +44,9 @@ The authors recommend replacing standard practice in which "a learner [tries] to
 - [The testing benefit for map learning holds under both quadrant-based and relative-position-based scoring, liberal and stringent](../claims/testing-benefit-all-four-scoring-procedures.md) [+W]
 - [Offering a monetary incentive in both test and study conditions strengthens the case that testing has a true learning advantage over motivated restudy](../claims/monetary-incentive-rules-out-motivation-confound.md) [+W]
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Embedded prompt
+
 ## Related Strategies
 
 - [Graphic Organizers for Retrieval Practice](graphic_organizers_for_retrieval_practice.md)

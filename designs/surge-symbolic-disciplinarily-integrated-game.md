@@ -41,9 +41,6 @@ SURGE Symbolic is an example of a disciplinarily integrated game that inverts ea
 
 - [A student checked his algebraic results against physical expectations and explicitly connected coordinate system, equation, and physical situation.](../claims/student-checks-math-against-physical-intuition.md) [+W]
 
-## Patterns Used
-- [Linked Multiple Representations](../patterns/linked-multiple-representations.md): running the game's concrete world view (spacecraft, storms, rewards) alongside synchronized Cartesian position-time graphs, so players interpret, plan trajectories, and translate between the world and the formal representations during play
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Interpret the graphs as instruments** (interpret): [Data Analysis](../elements/data-analysis.md). Reads the synchronized position graph to locate storm regions and the positions of rewards or allies, accessing data unavailable through other means.

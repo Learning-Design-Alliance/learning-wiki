@@ -46,6 +46,9 @@ A concrete implementation recipe drawn from the study's procedures: run a semest
 - [Students reported that SP simulation practice helped them see patients as people and validated their feelings, supporting rapport building](../claims/sp-simulation-supports-rapport-and-patient-personhood.md) [+W]
 - [SP simulations evoked perceived ambiguity among nursing students about the psychiatric-mental health nurse's role, blurring therapeutic communication and psychotherapy](../claims/sp-simulation-role-ambiguity-psychiatric-nurses.md) [-W]
 
+## Related Patterns
+- [Practice with Simulated People](../patterns/practice-with-simulated-people.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Simulation-based safety training plus institutionalized safety case conferences for psychiatric nurses](simulation-training-safety-case-conferences.md)

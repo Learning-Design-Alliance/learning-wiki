@@ -35,6 +35,9 @@ The article describes extending the problem-based learning model used in medical
 - collaborative clinical problem solving
 - effective teacher scaffolding
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Alternate between structuring (decreasing task complexity) and problematizing (increasing task complexity) as learners' competence develops](structuring-and-problematizing-scaffolding-strategies.md)

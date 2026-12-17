@@ -42,6 +42,9 @@ The article's training regimen: students complete a formative test with real-tim
 - [Repeated practice in a case-based VR suture simulation significantly improved stomatology undergraduates' item and total scores from formative to final test](../claims/vr-facial-wound-suture-score-improvement.md) [+M]
 - [Performance in the VR suture training improved with practice repetitions but reached a plateau after 2 to 4 practices](../claims/vr-suture-practice-plateau.md) [+M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Replace massed Halstedian-style training with spaced VR simulator-based psychomotor training for novice doctors](implement-spaced-vr-simulator-training-novice-doctors.md)

@@ -49,6 +49,9 @@ This strategy maps each ARCS dimension to a specific BOPPPS phase: clinical case
 - [The ARCS + BOPPPS blended learning model achieves higher attainment rates for knowledge, skills, and professionalism objectives and greater overall teaching satisfaction](../claims/arcs-boppps-blended-model-higher-objective-attainment-and-satisfaction.md) [+W]
 - [The ARCS + BOPPPS blended learning model significantly improves practical skills, innovative ability, and overall comprehensive competency but not theoretical knowledge](../claims/arcs-boppps-blended-model-improves-competencies-not-theoretical-knowledge.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Constructing a multi-dimensional evaluation system aligned with three-dimensional teaching objectives](multi-dimensional-evaluation-system-three-dimensional-objectives.md)

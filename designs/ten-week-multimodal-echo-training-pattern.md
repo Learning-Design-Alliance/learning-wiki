@@ -45,9 +45,6 @@ A training sequence based on American Society of Echocardiography recommendation
 - [Residents Focused Echo Agreement Final Eval](../claims/residents-focused-echo-agreement-final-eval.md) [+M]
 - [Echo Agreement Improved Over Timepoints](../claims/echo-agreement-improved-over-timepoints.md) [+M]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing focused echocardiography training from didactic pre-learning and expert observation, through proctored scanning with immediate feedback, to independent imaging and interpretation before final evaluation
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Didactic lectures** (teach foundations): [Direct instruction](../elements/direct-instruction.md). Covers ultrasound principles, cardiac anatomy and physiology, machine orientation and scanning windows.

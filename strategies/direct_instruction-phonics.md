@@ -60,6 +60,9 @@ Explicit, systematic phonics produces stronger word-reading and decoding outcome
 5. **Dictation/spelling** — students write words containing the new pattern to strengthen the sound-to-letter direction.
 6. **Apply in decodable text** — students read connected text composed mostly of taught patterns, transferring blending to real reading.
 
+## Related Patterns
+- [Direct Instruction](../patterns/direct-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — phoneme awareness activities activate the oral-language base that letter–sound mapping attaches to

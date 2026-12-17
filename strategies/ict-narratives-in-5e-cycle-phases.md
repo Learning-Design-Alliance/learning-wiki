@@ -45,6 +45,9 @@ The article's implementable teaching recipe: compose short fables aligned to cur
 ## Claims
 
 
+## Related Patterns
+- [5E Instructional Model](../patterns/5e-instructional-model.md): carries out Engage, Explore, Evaluate
+
 ## Related Strategies
 
 - [Phase-aligned teaching applications for LLM-supported learning across five phases](phase-aligned-llm-teaching-applications.md)

@@ -39,6 +39,9 @@ The article recommends that PLL designers and coordinators build sessions around
 ## Claims
 
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

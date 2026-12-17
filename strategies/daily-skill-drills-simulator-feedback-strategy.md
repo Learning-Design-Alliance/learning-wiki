@@ -43,6 +43,9 @@ The strategy is to have health workers perform brief daily resuscitation skill d
 - [Across 331 skill drills, 68.9% achieved adequate ventilation, with no correlation between adequate ventilation and drill category or skill level](../claims/adequate-ventilation-no-drill-category-correlation.md) [+W]
 - [Participants averaging about 8 skill drills over 3 months achieved effective ventilation, and drill count was associated with effective ventilation (p = 0.032)](../claims/eight-skill-drills-effective-ventilation.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Pair initial newborn-care coaching with complementary quality-improvement and refresher strategies to sustain resuscitation skills](complementary-strategies-sustain-resuscitation-skills.md)

@@ -48,6 +48,9 @@ The article recommends that mCME interventions use daily SMS multiple-choice qui
 - [Performance on daily SMS quizzes is the strongest predictor of endline medical knowledge scores among HIV clinicians in an mCME intervention](../claims/sms-quiz-performance-predicts-endline-knowledge.md) [+W]
 - [Intervention-prompted behaviors explain a substantial share of endline score variance, led by quiz performance (43%), then daily readings (10%) and CME courses (3%)](../claims/variance-decomposition-intervention-prompted-behaviors.md) [+W]
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Low-stakes quiz
+
 ## Related Strategies
 - 
 

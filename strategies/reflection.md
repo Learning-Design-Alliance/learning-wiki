@@ -58,6 +58,9 @@ Reflection converts experience into transferable knowledge by forcing learners t
 4. Require one forward-looking commitment or revision ([Action Planning](../strategies/action_planning.md))
 5. Close the loop: revisit the reflection at the next attempt, or use it as formative data ([Assessment](../elements/assessment.md))
 
+## Related Patterns
+- [Experiential Learning Cycle](../patterns/experiential-learning-cycle.md): carries out Debrief straight after
+
 ## Related Strategies
 
 - [3-2-1 Reflection](../strategies/3-2-1_reflection.md) — a lightweight structured protocol for end-of-session reflection

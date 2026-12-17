@@ -42,6 +42,9 @@ Send short procedural training videos to learners via text message before practi
 
 - [Video-assisted instruction improved CVC psychomotor skill performance one week after training, with large effect sizes](../claims/video-assisted-instruction-cvc-psychomotor-skills.md) [+M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See (show expert performance): Demonstration
+
 ## Related Strategies
 
 - [Utilize Text Messaging for Parent Engagement](utilize_text_messaging_for_parent_engagement.md)

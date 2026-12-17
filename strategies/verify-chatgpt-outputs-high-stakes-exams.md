@@ -36,6 +36,9 @@ The review recommends that although ChatGPT versions showed potential in answeri
 ### Target Learning Goals
 - accurate medical and health knowledge for licensing examination preparation
 
+## Related Patterns
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): carries out Critical evaluation
+
 ## Related Strategies
 
 - [Use ChatGPT as a supplementary educational tool alongside traditional study methodology rather than as a standalone resource](chatgpt-as-supplementary-educational-tool.md)

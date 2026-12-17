@@ -38,6 +38,9 @@ The article recommends tabulating reader scores across the eleven R-AMSTAR domai
 - evaluating clinical relevance of systematic reviews
 - interpreting evidence quality for clinical decisions
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 - 
 

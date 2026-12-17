@@ -57,6 +57,9 @@ Modeling works because observation of a competent model provides a template for 
 4. Move to guided practice with [Coaching](../elements/coaching.md) — learners attempt the task while the instructor prompts or scaffolds the same verbalization.
 5. Fade support: shift from instructor think-aloud, to prompted learner think-aloud, to independent silent performance.
 
+## Related Patterns
+- [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): carries out Model with reasons
+
 ## Related Strategies
 
 - [Gradual release of responsibility](gradual-release-of-responsibility.md) — the "I do, we do, you do" arc that modeling initiates

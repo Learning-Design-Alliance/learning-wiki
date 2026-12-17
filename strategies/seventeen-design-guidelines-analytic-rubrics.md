@@ -43,6 +43,9 @@ The article compiles seventeen guidelines for formative assessment with analytic
 - [Video-enhanced analytic rubrics did not significantly outperform text-based analytic rubrics on oral presentation performance, though a marginal trend favored video-enhanced rubrics](../claims/video-enhanced-no-significant-advantage-over-text-rubrics.md) [~M]
 - [Text-based rubrics alone provide insufficient contextual, dynamic and procedural information to support rich mental model development of complex skills](../claims/text-rubrics-lack-contextual-dynamic-procedural-information.md) [~W]
 
+## Related Patterns
+- [Authentic Assessment](../patterns/authentic-assessment.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Six practical design guidelines for building a Video Enhanced Rubric](six-ver-design-guidelines.md)

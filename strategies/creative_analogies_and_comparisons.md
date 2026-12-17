@@ -58,6 +58,9 @@ Analogies reduce intrinsic load by letting learners import an existing schema in
 4. State explicitly where the analogy breaks down, and contrast the analogy with a [Non-Example](../elements/non-examples.md) to prevent overextension
 5. Ask learners to apply the concept in a new situation, or to critique or generate analogies themselves, to check that they mapped structure rather than surface features
 
+## Related Patterns
+- [Teaching with Analogies](../patterns/teaching-with-analogies.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — analogies are a specific, structured way of doing this

@@ -38,6 +38,9 @@ In advanced practica, the author requires students to begin and end field work w
 - critical self-reflection
 - preparation to act as change agents in human service organizations
 
+## Related Patterns
+- [Assumption Surfacing and Revision](../patterns/assumption-surfacing-and-revision.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Field Journals](field-journals.md)

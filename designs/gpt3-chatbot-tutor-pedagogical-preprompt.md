@@ -41,9 +41,6 @@ A GPT-3-based chat interface serving as a chatbot tutor in both studies. In the 
 ### Claims
 - 
 
-## Patterns Used
-- [AI Tutoring](../patterns/ai-tutoring.md): running the GPT-3 chatbot as a tutor whose pre-prompt sets how much the tutor gives away (never the solution or SQL query, only brainstorms/explanations), keeping the learner doing the reasoning in both the classroom and online settings
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Bring the problem** (pose problem): no wiki element named. Learner brings a database assignment problem or math question to work on with the tutor.

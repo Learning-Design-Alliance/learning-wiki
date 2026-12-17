@@ -43,6 +43,9 @@ The article's method pairs preliminary catalogs developed by specialty Scientifi
 - [A two-round modified Delphi process achieved consensus on 273 of 343 preliminary psychomotor competency statements (79.6%) for Brazilian medical graduates](../claims/delphi-consensus-273-of-343-preliminary-competencies.md) [+W]
 - [The final national consensus catalog comprised 363 specialty-specific psychomotor competencies, corresponding to 244 unique competencies after harmonization](../claims/final-catalog-363-specialty-specific-244-unique-competencies.md) [+W]
 
+## Related Patterns
+- [Competency-Based Learning](../patterns/competency-based-learning.md): carries out Map the competencies
+
 ## Related Strategies
 
 - [Use a systematic review plus Delphi process to derive competency frameworks from empirical evidence](systematic-review-delphi-competency-derivation.md)

@@ -44,6 +44,9 @@ The authors' forward-looking design recommendation arising from the digital teac
 - [Digital SP-based teaching units on medical conversation received positive feedback from students and SPs and allowed conversation techniques to be trained](../claims/digital-sp-teaching-positive-feedback-technique-training.md) [+M]
 - [Video analysis suggested SP role portrayal of highly emotional scenarios remained authentic in the digital format](../claims/sp-role-portrayal-authenticity-unaffected-digital.md) [~M]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Adopt the flipped classroom when sufficient teaching resources are available, and design distance courses progressively with clearly instructed in-class group activities](adopt-flipped-classroom-with-sufficient-resources.md)

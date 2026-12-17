@@ -52,6 +52,9 @@ The article recommends embedding verification behaviors into teacher preparation
 - [AI hallucination can be turned into a pedagogical resource by making verification and collaborative fact evaluation integral to AI-supported learning](../claims/hallucination-as-pedagogical-resource.md) [+W]
 - [GenAI use involves substantial hidden labor of prompting, verification, and correction that remains invisible in productivity evaluation](../claims/genai-hidden-verification-labor-invisible.md) [~W]
 
+## Related Patterns
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): carries out Evaluate
+
 ## Related Strategies
 
 - [Integrate structured opportunities for critical engagement with AI into teacher education programs](structured-critical-ai-engagement-teacher-education.md)

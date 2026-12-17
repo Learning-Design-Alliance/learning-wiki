@@ -44,6 +44,9 @@ Based on the null effect of anatomical variation in novices, the authors recomme
 - [Novices trained with VR anatomy materials request less assistance during their first mastoidectomy than novices trained with traditional materials](../claims/vr-anatomy-training-less-assistance-first-mastoidectomy.md) [+M]
 - [Complete novices rate VR-based mastoidectomy training higher than traditional book-based training, especially for 3D perception](../claims/vr-training-higher-satisfaction-mastoidectomy-novices.md) [+M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Add real‐time AR anatomical overlay to single‐session drilling practice on 3D‐printed temporal bone models for novices](real-time-ar-overlay-during-3d-printed-drilling-practice.md)

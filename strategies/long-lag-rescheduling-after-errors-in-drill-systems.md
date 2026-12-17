@@ -43,6 +43,9 @@ For computer-aided instruction and flashcard-style drill, the article advises th
 - [In paired vocabulary drill, longer lags between feedback tests sharply reduce accuracy on the second same-day test](../claims/longer-lags-reduce-sameday-test2-accuracy.md) [~M]
 - [Errors of commission on the first test predicted better final-test recall than errors of omission](../claims/commission-errors-better-final-recall-than-omission.md) [+W]
 
+## Related Patterns
+- [Spaced Learning](../patterns/spaced-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Spaced Repetition Scheduling](spaced-repetition-scheduling.md)

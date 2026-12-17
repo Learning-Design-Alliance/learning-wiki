@@ -48,6 +48,9 @@ The article proposes a training recipe for source evaluation skills that "seems 
 - [No intervention benefits on source references in students' written conclusions (far transfer question)](../claims/sourcing-intervention-no-far-transfer-benefit.md) [-W]
 - [Trained students increased references to the more reliable source in justifications, specifically for the more reliable source](../claims/sourcing-intervention-source-references-justifications.md) [+W]
 
+## Related Patterns
+- [Case-Based Learning](../patterns/case-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Compare and Contrast Sources](compare_and_contrast_sources.md)

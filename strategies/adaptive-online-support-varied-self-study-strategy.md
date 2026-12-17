@@ -42,6 +42,9 @@ A forward-looking implementation strategy the authors derive from their mixed su
 
 - [Blended Learning Improves Outcomes](../claims/blended-learning-improves-outcomes.md) [+M]
 
+## Related Patterns
+- [Mentor Support in Self-Paced Online Learning](../patterns/mentor-support-in-self-paced-online-learning.md): carries out Triggered outreach
+
 ## Related Strategies
 
 - [Adopt the flipped classroom when sufficient teaching resources are available, and design distance courses progressively with clearly instructed in-class group activities](adopt-flipped-classroom-with-sufficient-resources.md)

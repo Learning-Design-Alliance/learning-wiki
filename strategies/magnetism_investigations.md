@@ -58,6 +58,9 @@ Hands-on investigation makes an invisible force observable and testable, which i
 5. Debrief: groups state a rule supported by their evidence; the class tests edge cases (aluminum coin, nickel) against the rule ([Class Discussion](../elements/class-discussion.md))
 6. Assess with novel objects and a "explain the compass" transfer prompt ([Assessment](../elements/assessment.md))
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Predict-Observe-Explain](predict-observe-explain.md) — the prediction-observation-explanation cycle is the core structure of each investigation

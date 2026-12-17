@@ -94,7 +94,7 @@ This pattern is scoped to a unit with fixed required outcomes. It fits poorly wh
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
 1. **Elicit questions** (surface curiosity): [Question Formulation](../elements/question-formulation.md). Learners explore the upcoming topic or phenomenon and record their own questions about it.
-2. **Curate** (select and align): an element the wiki does not have yet (question-curation). The teacher, optionally with experts, selects the learner questions that are meaningful and aligned with curriculum goals.
+2. **Curate** (select and align): [Question Curation](../elements/question-curation.md). The teacher, optionally with experts, selects the learner questions that are meaningful and aligned with curriculum goals.
 3. **Investigate** (resolve questions): [Guided Inquiry](../elements/guided-inquiry.md). Lessons run as guided investigations in which learners work to answer the selected questions.
 4. **Consolidate** (close the loop): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Learners report findings and the class reconciles answers with the canonical content, addressing leftover questions.
 

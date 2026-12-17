@@ -41,9 +41,6 @@ The article describes a repeating session structure for its 61 resident webinars
 ### Claims
 - [Webinar Case Question Feedback Active Participation](../claims/webinar-case-question-feedback-active-participation.md) [+M]
 
-## Patterns Used
-- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): running each webinar as a closed-loop session: the expert-presented clinical case bridges in, the individual pre-content questions pre-assess, the objectives-and-content conference with work documents delivers instruction around active question-answer-feedback participation, and the closing questions post-assess before the session ends
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Clinical case** (Anchor): [Case-Based Learning](../elements/case-based-learning.md). Opens each webinar with an expert presenting a clinical case on the topic.

@@ -40,6 +40,9 @@ In the indirect training component, regular German language classes were adapted
 
 - [Training in metacognitive regulation combined with a cognitive learning strategy transfers to better metacognitive regulation of mental effort (far transfer), with small effect sizes](../claims/far-transfer-metacognitive-regulation-mental-effort.md) [+W]
 
+## Related Patterns
+- [Self-Regulated Learning](../patterns/self-regulated-learning.md): carries out Prompt at natural pauses
+
 ## Related Strategies
 
 - [Include explicit transfer instructions discussing how trained strategies could apply to new tasks to promote transfer of metacognitive training](explicit-transfer-discussion-strategy.md)

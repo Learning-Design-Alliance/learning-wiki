@@ -43,6 +43,9 @@ The article recommends that hearing-impaired students who struggle with basic mo
 - [A ten-week therapeutic recreational gymnastic programme is reported to produce significant developments in most gross motor skills of hearing-impaired children aged 6-9](../claims/therapeutic-gymnastics-gross-motor-gains-hearing-impaired.md) [+W]
 - [A video-guided educational technology intervention improved academic self-concept of adolescents with hearing impairment more than care-as-usual at posttreatment](../claims/video-guided-intervention-improves-academic-self-concept-hearing-impairment.md) [+W]
 
+## Related Patterns
+- [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): carries out Guided viewing
+
 ## Related Strategies
 
 - [Provide video-guided educational technology interventions in physical education courses for students with hearing impairment](video-guided-interventions-physical-education-hearing-impairment.md)

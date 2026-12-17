@@ -42,6 +42,9 @@ The library implements learning-science techniques by distributing rather than m
 - [Review-quiz accuracy within the library rises as students answer more questions in a lecture module](../claims/geas-accuracy-rises-with-questions-answered.md) [+W]
 - [Students completing more review quizzes than the graded goal continue to improve in accuracy while normal-studiers plateau beyond the 50-question mark](../claims/geas-super-studiers-continue-improving.md) [+W]
 
+## Related Patterns
+- [Spaced Learning](../patterns/spaced-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Distributed Practice (Spacing Effect)](distributed-practice-spacing-effect.md)

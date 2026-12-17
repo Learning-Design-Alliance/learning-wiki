@@ -48,6 +48,9 @@ The article recommends that teachers identify students who blame external factor
 - [Low academic achievement with external attribution tendency positively moderates the effect of negative life events on externalizing problem behaviors](../claims/low-achievement-external-attribution-moderates-externalizing.md) [+W]
 - [Internalizing and externalizing problem behaviors fully mediate the relationship between negative life events and dropout tendency](../claims/problem-behaviors-fully-mediate-life-events-dropout.md) [+W]
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe
+
 ## Related Strategies
 
 - [Attribution Retraining](attribution-retraining.md)

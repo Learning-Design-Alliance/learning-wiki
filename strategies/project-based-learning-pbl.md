@@ -106,6 +106,9 @@ PBL situates learning in meaningful contexts, which supports motivation and know
 5. **Build in critique and revision cycles.** Use drafts, peer critique protocols, and rubrics so the product improves through iteration [Feedback at task and process levels drives improvement.](../claims/feedback-most-effective-at-task-and-process-levels.md) [+S]
 6. **Present publicly and reflect.** End with a public product or exhibition, followed by structured reflection connecting the work back to the underlying concepts.
 
+## Related Patterns
+- [Project-Based Learning](../patterns/project-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Case-Based Learning](../patterns/case-based-learning.md) — shares authenticity and complex problems but centers on analysis of given cases rather than producing an artifact

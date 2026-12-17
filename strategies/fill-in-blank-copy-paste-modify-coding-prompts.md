@@ -41,6 +41,9 @@ The activities scaffold programming by having students complete partially writte
 - [Undergraduate students, most new to the Fourier transform, completed the three FT lab activities, found them manageable, and most correctly identified an unknown compound from a processed FID](../claims/ft-lab-activities-completed-manageable-unknown-identified.md) [+W]
 - [In the pilot workshop, the LLM unreliably produced fill-in-the-blank snippets, often returning complete code solutions instead](../claims/pilot-llm-unreliable-fill-in-blank.md) [-W]
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out Modify
+
 ## Related Strategies
 
 - [Completion Problems First](completion-problems-first.md)

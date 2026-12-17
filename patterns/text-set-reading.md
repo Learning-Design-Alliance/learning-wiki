@@ -94,7 +94,7 @@ The pattern is scoped to a unit organised around one dimension of variation. It 
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
-1. **Curate text set** (compose): an element the wiki does not have yet (text-set-curation). Assemble several texts that vary on one instructive dimension such as genre, stance, or reliability.
+1. **Curate text set** (compose): [Text Set Curation](../elements/text-set-curation.md). Assemble several texts that vary on one instructive dimension such as genre, stance, or reliability.
 2. **Orient** (prepare): [Advance Organizers](../elements/advance-organizers.md). Activate prior knowledge and set a purpose before reading.
 3. **Read and respond** (comprehend): [Assigned Readings](../elements/assigned-readings.md). Students read each text and produce a short response such as a summary, review, or stance rating.
 4. **Compare across texts** (contrast): [Comparing Cases](../elements/comparing-cases.md). Students contrast the texts' genres, stances, or claims.

@@ -46,6 +46,9 @@ The article's experimental treatment combined teacher-led classification of targ
 - [Cognitive-linguistic approach fosters learner autonomy and motivation in phrasal-verb learning](../claims/cognitive-linguistics-fosters-autonomy-motivation.md) [+W]
 - [Selecting less-frequent versus most-productive particles made no meaningful difference to cognitive-linguistic treatment outcomes](../claims/particle-selection-no-meaningful-difference.md) [+W]
 
+## Related Patterns
+- [Part-Based Decomposition of Complex Terms](../patterns/part-based-decomposition-of-complex-terms.md): carries out Part inventory
+
 ## Related Strategies
 - 
 

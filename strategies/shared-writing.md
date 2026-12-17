@@ -77,6 +77,9 @@ Shared writing makes the composition process visible and distributed: students o
 4. Use [Class Discussion](../elements/class-discussion.md) norms to distribute contributions across students rather than relying on volunteers.
 5. Read the finished text together, then transfer responsibility: students write their own related piece independently.
 
+## Related Patterns
+- [Teaching-Learning Cycle (Model–Joint Construction–Independent Construction)](../patterns/teaching-learning-cycle.md): carries out Joint construction
+
 ## Related Strategies
 
 - [Interactive Writing](interactive-writing.md) — a variant in which students share the pen for known text features

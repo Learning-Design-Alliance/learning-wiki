@@ -59,6 +59,9 @@ Movement that is meaningfully tied to content — rather than incidental — sup
 4. Keep sessions short and repeat across days; spaced repetition of the song or sequence drives consolidation.
 5. Connect explicitly back to the content: after the activity, ask learners to explain or demonstrate the concept without the music to check that learning transferred beyond the ritual.
 
+## Related Patterns
+- [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): carries out Enact with the body
+
 ## Related Strategies
 
 - [Act It Out](act_it_out.md) — the broader family of embodied enactment strategies; music and dance activities are its rhythmic, musical subset

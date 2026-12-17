@@ -60,6 +60,9 @@ Gamification reliably increases short-term engagement and activity completion, b
 4. [Provide guidance](../elements/provide-guidance.md) on what the rewards signify — connect badges to competencies, not just completion.
 5. Monitor participation and outcome data; retire mechanics that reward volume over quality, and watch for disengagement among low-ranked learners.
 
+## Related Patterns
+- [Gamified Team Competition](../patterns/gamified-team-competition.md): carries out Challenge rounds
+
 ## Related Strategies
 
 - [Micro-credentials and badging](micro-credentials-and-badging.md) — formalized, credential-bearing version of badge systems

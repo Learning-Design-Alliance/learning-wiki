@@ -40,9 +40,6 @@ A structured surgical education system in which trainees "received systematic ed
 - [Trainee Tldg Complications Similar To Trainers](../claims/trainee-tldg-complications-similar-to-trainers.md) [+M]
 - [Trainee Tldg Learning Curve Plateau Five Cases](../claims/trainee-tldg-learning-curve-plateau-five-cases.md) [+M]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): Sequencing trainee surgeons from theoretical study and repeated video viewing (Learn/See), through box-trainer, simulator and porcine-lab practice (Practice), to graduated intraoperative roles as scope operator then assistant (Prove/Do), before performing real TLDG with a trainer as first assistant (supervised real-world performance)
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Theoretical grounding** (Builds foundational knowledge): [Demonstration](../elements/demonstration.md). Studies anatomy and standard procedures and repeatedly views non-edited operative videos.

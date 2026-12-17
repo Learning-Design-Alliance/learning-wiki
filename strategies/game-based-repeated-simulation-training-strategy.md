@@ -50,6 +50,9 @@ A training strategy in which trainees repeatedly practice instrument recognition
 - [Spaced VR simulator training yields better performance and faster skill acquisition than massed training for surgical psychomotor skills](../claims/spaced-vr-training-superior-to-massed-surgical-psychomotor.md) [+M]
 - [Short-interval (2.5-minute) spaced practice outperformed massed practice on a laparoscopic transfer task in Mackay et al.](../claims/mackay-short-interval-spaced-outperformed-massed.md) [+M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Schedule repeated daily VR simulation sessions with formative feedback before a delayed practical test](daily-repeated-vr-practice-then-final-test.md)

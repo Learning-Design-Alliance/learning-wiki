@@ -42,6 +42,9 @@ A concrete activity recipe from the program's main and final lesson parts: pupil
 - [Post hoc tests showed no significant difference between the experimental and control groups at either initial or final testing](../claims/no-between-group-difference-post-hoc.md) [-W]
 - [In the owl game, being shown the solids and working with pictures and labels did not help two boys distinguish solids; body-based experience with contrastive guidance was needed](../claims/owl-game-body-based-experience-needed-for-solids.md) [+W]
 
+## Related Patterns
+- [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): carries out Enact with the body
+
 ## Related Strategies
 
 - [Music and Dance Integration](music_and_dance_integration.md)

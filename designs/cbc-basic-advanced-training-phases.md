@@ -40,9 +40,6 @@ The Colégio Brasileiro de Cirurgiões training pathway is divided into a basic 
 ### Claims
 - 
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing robotic surgery training from theoretical didactics (Learn) through procedural observation (See) and simulation practice (Practice) to supervised real console surgery (Do) with a final standard-based evaluation (Prove)
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Theoretical training** (build knowledge): no wiki element named. Complete at least 30 hours of theoretical training in robotic surgery.

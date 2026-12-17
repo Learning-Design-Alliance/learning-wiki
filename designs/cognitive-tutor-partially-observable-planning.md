@@ -43,9 +43,6 @@ An intelligent tutoring system that teaches MGPO-discovered planning strategies 
 ### Claims
 - [Tutor Improves Human Planning Partially Observable](../claims/tutor-improves-human-planning-partially-observable.md) [+M]
 
-## Patterns Used
-- [AI Tutoring](../patterns/ai-tutoring.md): a step-based software tutor that presents highlighted planning-action choices, keeps the learner doing the planning reasoning, penalizes and corrects suboptimal selections via VOC-based feedback, and demonstrates the optimal strategy with step-by-step videos
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Planning-action choice** (decide): [Decision-Making](../elements/decision-making.md). Learner selects among highlighted planning-action choices in the environment.

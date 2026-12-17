@@ -44,9 +44,6 @@ The Jordan Chatbot is a human-centred, pedagogical support agent built on the GP
 - [Chatbot After Hours Usage Demand](../claims/chatbot-after-hours-usage-demand.md) [+M]
 - [Chatbot Ux Clear Relevant Popup Annoyance](../claims/chatbot-ux-clear-relevant-popup-annoyance.md) [+M]
 
-## Patterns Used
-- [AI Tutoring](../patterns/ai-tutoring.md): the unit-specific chatbot acts as a conversational software tutor in the LMS, with its giving-away constrained (no assessment answers, curated knowledge base) and its role defined as extending rather than replacing teacher guidance
-
 ## Related Designs
 
 - [Aspen: a prompt-engineered AI chatbot peer mentor for inquiry revision](aspen-ai-chatbot-peer-mentor.md)

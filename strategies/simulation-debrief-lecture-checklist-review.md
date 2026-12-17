@@ -36,6 +36,9 @@ After the 20–25 minute simulation, the authors ran a 30–40 minute debrief co
 ### Target Learning Goals
 - Consolidating knowledge of GI bleed management topics encountered during the simulation and reflecting on team performance
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - Gi Bleed Hands On Simulation Case

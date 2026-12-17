@@ -45,6 +45,9 @@ The editorial's second theme concerns designing the generation task to activate 
 - [Mixed-ability groups generated a broader range of RSMs than all-low and all-high ability groups, relating to better uptake of the canonical formula](../claims/mixed-ability-groups-broader-rsm-range.md) [+M]
 - [Diversity of student-generated representations and solution methods is significantly correlated with learning from PF](../claims/rsm-diversity-correlates-with-pf-learning.md) [+M]
 
+## Related Patterns
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): carries out Commit
+
 ## Related Strategies
 - 
 

@@ -51,6 +51,9 @@ The educators proposed concrete ways to integrate physiological indicators into 
 - [During-simulation physiological synchrony is positively correlated with team leaders' CRM performance scores (preliminary, 9 teams)](../claims/ps-correlates-leader-crm-performance.md) [+W]
 - [Higher physiological synchrony relates to less monitoring with positive valence](../claims/synchrony-negative-predictor-positive-valence.md) [~W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 - 
 

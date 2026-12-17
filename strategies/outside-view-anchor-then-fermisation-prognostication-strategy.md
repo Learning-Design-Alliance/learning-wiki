@@ -48,6 +48,9 @@ The article's training programme teaches a two-step approach to prognostic estim
 - [Prognostic errors are direction-dependent: survival is overestimated for patients surviving under 9 months and underestimated for those surviving longer](../claims/overestimation-under-9-months-underestimation-beyond.md) [+W]
 - [Collective probabilistic estimates calibrated with real group survival: higher predicted survival likelihoods correlated with higher actual survival (p<0.0001)](../claims/collective-prognostic-estimates-track-group-survival.md) [+W]
 
+## Related Patterns
+- [Dual-Perspective Modeling (cycling between embedded and external viewpoints)](../patterns/dual-perspective-modeling.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

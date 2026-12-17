@@ -73,6 +73,9 @@ TWPS converts passive question-and-answer routines into structured [active learn
 3. **Pair.** Partners exchange written responses, then discuss differences and refine their answers. Assign roles (explainer / questioner) to prevent one-sided talk.
 4. **Share.** Randomly select pairs to report — ideally the *partner's* idea, which keeps both accountable. Record responses visibly and connect them, moving toward synthesis rather than a list of answers.
 
+## Related Patterns
+- [Think-Pair-Share](../patterns/think-pair-share.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Jigsaw](jigsaw.md) — a complementary cooperative structure; TWPS handles single-question discussion, jigsaw handles distributed content expertise

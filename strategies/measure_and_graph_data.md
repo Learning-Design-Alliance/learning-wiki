@@ -58,6 +58,9 @@ Measurement grounds abstract concepts in observable quantities, and graphing ext
 5. Compare graphs across groups or conditions to support abstraction of the underlying relationship [Multiple contrasting cases support abstraction.](../claims/comparing-contrasting-cases-improves-learning.md) [+M]
 6. Provide [Feedback](../elements/feedback.md) focused on interpretation and graph-choice reasoning, not just correctness of plotted points [Feedback is most effective at task and process levels.](../claims/feedback-most-effective-at-task-and-process-levels.md) [+S]
 
+## Related Patterns
+- [Real-Time Data Representation](../patterns/real-time-data-representation.md): carries out Capture and display
+
 ## Related Strategies
 
 - [Predict-Observe-Explain](../strategies/predict-observe-explain.md) — measurement and graphing supply the "observe" phase with quantitative evidence

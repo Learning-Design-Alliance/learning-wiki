@@ -39,9 +39,6 @@ Mastery learning, in which "students are asked to master one topic before procee
 ### Claims
 - [Mastery Following Classes Master More Sections Per Hour](../claims/mastery-following-classes-master-more-sections-per-hour.md) [+M]
 
-## Patterns Used
-- [Mastery Learning](../patterns/mastery-learning.md): running its Cognitive Tutor sequence as a per-knowledge-component mastery gate, in which students keep completing problems until BKT judges each component mastered and they automatically advance to the next section
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Practice problems** (practice): [Drill & Practice](../elements/drill-practice.md). Complete problems within the current section until each knowledge component is mastered.

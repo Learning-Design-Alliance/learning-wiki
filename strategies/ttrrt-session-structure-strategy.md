@@ -46,6 +46,9 @@ The TTRRT session recipe: participants complete prescribed web-based pre-learnin
 - [Participation in the TTRRT programme increased the proportion of participants leading trauma teams from 44.2% to 61.7%, independent of clinician role or experience](../claims/ttrrt-increased-trauma-team-leadership.md) [+W]
 - [The TTRRT primary outcome of undertaking team leading roles after not leading previously was achieved by 29 participants (24.4%; 95% CI 17.0–33.0)](../claims/ttrrt-new-leaders-primary-outcome.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Structure each in situ simulation session as short interprofessional scenario practice followed by extended structured debriefing](interprofessional-sbt-with-structured-debriefing-strategy.md)

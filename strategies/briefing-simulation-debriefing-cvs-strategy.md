@@ -47,6 +47,9 @@ The article describes a concrete lesson recipe: a 45-minute laboratory class in 
 - [Clinical virtual simulation improves nursing students' knowledge retention and clinical reasoning immediately after a lesson and 2 months later](../claims/cvs-improves-knowledge-retention-nursing.md) [+W]
 - [Knowledge gains over time are group dependent: significant time × group interaction favoring the virtual simulation group](../claims/cvs-time-group-interaction-knowledge.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - Body Interact Virtual Simulator

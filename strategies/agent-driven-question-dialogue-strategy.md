@@ -49,6 +49,9 @@ The article recommends using an agent-driven question dialogue with three purpos
 - [Teachable agents in educational games can help achieve deeper levels of learning that transfer outside the game](../claims/teachable-agents-deeper-learning-transfer.md) [+W]
 - [Young primary school students can act as successful tutors of a teachable agent](../claims/young-students-successful-agent-tutors.md) [+W]
 
+## Related Patterns
+- [Socratic Tutoring Dialogue](../patterns/socratic-tutoring-dialogue.md): carries out Elicit reasoning
+
 ## Related Strategies
 
 - [Grade AI-dialogue assignments on evidence of sustained dialogue, and explicitly teach students to answer the AI's questions](grade-ai-assignments-on-dialogue.md)

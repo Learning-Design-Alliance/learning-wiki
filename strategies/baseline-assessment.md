@@ -60,6 +60,9 @@ Baseline assessment enables instruction to start where learners actually are rat
 4. Use results to set starting difficulty and groupings; in adaptive systems, feed them into [Adaptive Difficulty](../elements/adaptive-difficulty.md) as the initial estimate.
 5. Re-baseline at major transitions (new unit, new term) rather than treating the first snapshot as permanent.
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Pre-assessment
+
 ## Related Strategies
 
 - [Formative Assessment](../principles/assessment-for-learning.md) — baseline assessment is the first data point in an ongoing assessment-for-learning cycle

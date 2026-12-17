@@ -40,6 +40,9 @@ During lecture the instructor poses multiple-choice and True-False questions eve
 
 - [Treatment and control sections showed similar, statistically indistinguishable FCI conceptual gains](../claims/fci-gains-similar-not-significant.md) [-W]
 
+## Related Patterns
+- [Peer Instruction](../patterns/peer-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use concept tests with peer instruction: poll challenging multiple-choice questions, then have students discuss and repoll](concept-tests-peer-instruction-improve-conceptual-understanding.md)

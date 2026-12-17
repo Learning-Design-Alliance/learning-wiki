@@ -48,6 +48,9 @@ The article recommends that "future educational video resources could benefit fr
 - [Pseudo-interactive videos also outperformed non-interactive videos by 0.16 standard deviations on science learning](../claims/pseudo-interactive-beats-non-interactive.md) [+W]
 - [Pseudo-interactive responses showed significantly more repetition: a lower type-token ratio than interactive responses (t = 3.371, p = .001)](../claims/pseudo-interactive-repetition-type-token.md) [+W]
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Embedded prompt, Immediate clarification
+
 ## Related Strategies
 
 - [Use local-potential-integrated science videos to replace costly, risky, and inefficient site visits](local-potential-video-replaces-site-visits.md)

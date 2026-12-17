@@ -43,6 +43,9 @@ The editors argue that corrective measures for poor reading and writing skills s
 - [Combining reading comprehension and writing strategy instruction in an ITS is significantly more effective than either strategy alone](../claims/combined-reading-writing-strategy-instruction-its.md) [+M]
 - [The ten special-issue papers collectively indicate near-term feasibility of automated guidance and feedback on reading and writing skills](../claims/near-term-feasibility-automated-reading-writing-feedback.md) [+M]
 
+## Related Patterns
+- [Structured High-Dosage Tutoring Cycle](../patterns/structured-high-dosage-tutoring-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Explicit Instruction](explicit_instruction.md)

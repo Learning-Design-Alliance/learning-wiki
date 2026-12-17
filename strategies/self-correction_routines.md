@@ -60,6 +60,9 @@ Self correction works because it activates self-monitoring during learning: lear
 5. **Log error patterns.** Learners record recurring error types across tasks, turning individual corrections into a personal error profile that guides future practice.
 6. **Fade the scaffold.** Reduce the checklist to a brief self-prompt ("Did I check units? Did I answer the question asked?") as monitoring becomes habitual.
 
+## Related Patterns
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out Self-assessment
+
 ## Related Strategies
 
 - [Error analysis](../principles/error-analysis.md) — the diagnostic cousin: classifying *why* errors occurred rather than only fixing them

@@ -42,6 +42,9 @@ The authors propose replacing or supplementing the physical Poisson-distribution
 
 - [Simulations can supplement experiential learning where hands-on activities are absent](../claims/simulations-supplement-hands-on-physics.md) [+W]
 
+## Related Patterns
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): carries out Simulate
+
 ## Related Strategies
 
 - [Divide collected measurement data into sets so different student groups get different statistical tasks in the computer lab](divide-datasets-group-tasks-computer-lab.md)

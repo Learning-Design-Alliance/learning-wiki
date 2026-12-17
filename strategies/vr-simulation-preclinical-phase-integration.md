@@ -41,6 +41,9 @@ The article recommends that simulation-based training with VR platforms "may be 
 - [Preclinical dental students improve significantly in tooth volume loss, procedural error scores, and task completion time after either VR or phantom head training](../claims/pre-post-improvement-vr-ph-endodontics.md) [+M]
 - [Procedural error score improvements are comparable across VR and phantom head groups and across access techniques (no significant effects)](../claims/error-scores-no-training-or-technique-effect.md) [+M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Sequence VR haptic simulator training before students' first artificial-tooth access cavity preparation in preclinical endodontic curricula](sequence-vr-simulator-before-artificial-teeth.md)

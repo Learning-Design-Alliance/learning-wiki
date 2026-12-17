@@ -43,6 +43,9 @@ The article recommends inducing "cognitive conflict" so students realize there i
 - [Cognitive conflict induced by refutational texts and conflicting perspectives may promote epistemic belief change in student teachers](../claims/cognitive-conflict-interventions-change-epistemic-beliefs.md) [+W]
 - [Conflict with a machine-learning decision support system's output induces deeper reflection than confirmation](../claims/conflict-seed-induces-deeper-reflection.md) [+W]
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

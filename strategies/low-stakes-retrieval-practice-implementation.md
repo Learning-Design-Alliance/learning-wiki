@@ -48,6 +48,9 @@ The review recommends incorporating frequent quizzes (short-answer or multiple-c
 - [Retrieval practice produced greater meaningful learning than elaborative concept mapping, including on inference and concept-map final tests (review-reported)](../claims/retrieval-practice-beats-concept-mapping.md) [+W]
 - [Benefits of testing extend to classroom settings, including daily exams, online quizzes, and end-of-lecture recall (review-reported)](../claims/testing-benefits-extend-to-classroom.md) [+W]
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Low-stakes quiz
+
 ## Related Strategies
 
 - [Use frequent, low-stakes, cumulative tests in varied formats, including pretests, and encourage student self-testing](frequent-low-stakes-cumulative-testing-strategy.md)

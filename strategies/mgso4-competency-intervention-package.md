@@ -54,6 +54,9 @@ The study's conclusion recommends four interventions: "1. Structured refresher t
 - [Interventions combining core simulation with in-situ refreshers, visual prompts, and structured micro-debriefs more often reported larger or more durable behavioural improvements.](../claims/workflow-reinforcement-durable-behavioural-change.md) [+W]
 - [In situ simulated emergency training added to routine training raises self-rated first aid ability in junior nurses](../claims/in-situ-set-improves-first-aid-junior-nurses.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Deliver NTS training through simulation-based courses with structured debriefing focused on Crisis Resource Management principles, supplemented by in-situ refreshers and visual reminders.](simulation-crm-debriefing-delivery-strategy.md)

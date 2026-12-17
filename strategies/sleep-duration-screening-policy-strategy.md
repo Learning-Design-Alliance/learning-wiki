@@ -47,6 +47,9 @@ The article recommends that government and education departments prioritize stud
 - [Sleep duration recommendations were the most affected movement behaviour 1-year into the Covid-19 pandemic among Spanish adolescents, met by only 4.0%](../claims/sleep-recommendations-most-affected-spanish-adolescents-pandemic.md) [+W]
 - [Spanish adolescents assessed 1-year into the Covid-19 pandemic reported lower physical activity, shorter sleep, lower academic performance, and higher recreational screen time than those assessed before it](../claims/movement-behaviours-and-academic-performance-worsened-1-year-pandemic.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Use teacher-rated school performance screening alongside sleep surveillance to identify sleepy learners](sleep-surveillance-with-teacher-rated-performance-screening.md)

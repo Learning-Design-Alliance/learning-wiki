@@ -60,6 +60,9 @@ Well-implemented SEL programs produce measurable gains in social-emotional skill
 5. **Reinforce in context** — cue and praise the skill during authentic moments throughout the day rather than confining it to the SEL lesson block.
 6. **Offer choice in application** — letting students select practice scenarios or goals supports ownership [Autonomy supports intrinsic motivation.](../claims/autonomy-supports-intrinsic-motivation.md) [+M].
 
+## Related Patterns
+- [Social Emotional Learning](../patterns/social-emotional-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Academic Choice (Planning, Working, Reflecting)](academic-choice-planning-working-reflecting.md) — structures student autonomy, which supports the self-management competencies SEL curricula target

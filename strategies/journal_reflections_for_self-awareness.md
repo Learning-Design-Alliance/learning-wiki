@@ -76,6 +76,9 @@ Reflection journals operationalize the self-regulation cycle of forethought, per
 5. **Respond selectively.** Provide brief process-level feedback on entries — acknowledging strategy insights rather than evaluating honesty [Feedback most effective at task and process levels.](../claims/feedback-most-effective-at-task-and-process-levels.md) [+S]
 6. **Review periodically.** Every few weeks, students reread earlier entries to identify patterns — this synthesis step is where self-awareness consolidates.
 
+## Related Patterns
+- [Self-Regulated Learning](../patterns/self-regulated-learning.md): carries out Prompt at natural pauses
+
 ## Related Strategies
 
 - [Learning Journals](learning-journals.md) — content-focused variant tied to subject-matter synthesis

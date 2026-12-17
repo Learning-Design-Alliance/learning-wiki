@@ -49,6 +49,9 @@ The article recommends building predictive models of intervention responsiveness
 - [Phoneme awareness is a stronger predictor of reading development than rhyme awareness](../claims/phoneme-awareness-stronger-predictor-than-rhyme.md) [~W]
 - [Teacher-rated behavioral attention significantly predicts first-grade word reading growth among at-risk readers receiving intensive one-on-one intervention, controlling for literacy, language, cognitive, and behavioral covariates](../claims/attention-predicts-word-reading-growth-at-risk-first-graders.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Use a 30-minute neurophysiological assessment of consonants-in-noise coding for early identification of children at risk for language and literacy problems](early-neurophysiological-screening-for-literacy-risk.md)

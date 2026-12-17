@@ -45,6 +45,9 @@ The article recommends assessing emergency trainings with a validated, scenario-
 - [Trauma-care procedures were performed faster after PHTLS training and remained faster one year later](../claims/phtls-training-faster-procedures.md) [+W]
 - [PHTLS training significantly improved simulated trauma team performance scores, with a slight decline one year later that remained above baseline](../claims/phtls-training-improved-team-performance-scores.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 - 
 

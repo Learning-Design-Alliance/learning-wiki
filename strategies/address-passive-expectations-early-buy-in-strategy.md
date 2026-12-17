@@ -42,6 +42,9 @@ Drawing on Expectancy Violation Theory, the article recommends that instructors 
 - [Student buy-in to the IBIS curriculum increased with each successive cohort, with students increasingly reporting instructional methods as responsible for large learning gains](../claims/ibis-buy-in-increased-across-cohorts.md) [+M]
 - [Instruction should present the learning task as engaging and meaningful and promote positive expectations of success, because effort requires that learners value the task and believe they can succeed](../claims/effort-requires-task-value-and-expectation-of-success-arcs-rationale.md) [+W]
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe
+
 ## Related Strategies
 
 - [Intervene early in the semester to address students' misperception that the cognitive effort of active learning signals poor learning](early-semester-active-learning-misperception-intervention.md)

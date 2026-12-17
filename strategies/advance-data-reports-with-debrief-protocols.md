@@ -37,6 +37,9 @@ To support teachers reviewing vulnerable data about their own practice, research
 ### Target Learning Goals
 - productive data sense-making and instructional improvement
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Use EQUIP data to take action: test new strategies, collect data again, and align professional development to surfaced needs](use-equip-data-to-take-action.md)

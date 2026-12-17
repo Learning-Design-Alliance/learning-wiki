@@ -46,6 +46,9 @@ The article recommends that "every teacher should, at intervals, test all the pu
 - [Group averages are misleading when applied to individual pupils because of extensive overlapping in weight and height across grades](../claims/group-averages-misleading-individual-overlap.md) [+W]
 - [An extra year of school life produced no discernible improvement in the traits tested, with possible deterioration in addition and spelling](../claims/extra-school-year-no-improvement-traits.md) [+W]
 
+## Related Patterns
+- [Differentiated Instruction](../patterns/differentiated-instruction.md): carries out Diagnose learners
+
 ## Related Strategies
 
 - [Use mental tests as supplementary evidence of pupils' abilities in dealing with the apparently bright and the apparently stupid](mental-tests-supplementary-evidence-strategy.md)

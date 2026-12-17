@@ -41,6 +41,9 @@ The authors suggest that when students feel frustrated selecting a research topi
 
 - [Students named conducting research among the difficult aspects of the CRE and called for clearer guidelines, topic options, and more class time](../claims/cre-student-difficulties-and-suggestions.md) [+W]
 
+## Related Patterns
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): carries out Frame and choose
+
 ## Related Strategies
 
 - [Student Choice](student_choice.md)

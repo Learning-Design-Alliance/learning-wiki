@@ -45,6 +45,9 @@ The authors recommend that clinical skills teaching be supplemented with a mobil
 - [Nursing students taught with mobile-based learning show significantly higher skill performance than conventionally taught peers across all four operating theatre procedures](../claims/mbl-higher-skills-all-four-ot-procedures.md) [+W]
 - [Within the mobile-based learning group, skill scores rose significantly from pre-test to post-test on all four operating theatre procedures](../claims/mbl-within-group-skill-gains-pre-post.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See (show expert performance): Demonstration
+
 ## Related Strategies
 
 - [Use screen-based 360° contextual simulation videos as a scalable supplement when supervised practice opportunities are constrained](360-video-scalable-supplement-nursing.md)

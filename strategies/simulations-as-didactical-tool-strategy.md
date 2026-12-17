@@ -44,6 +44,9 @@ The article recommends using the counseling talk simulations "as a didactical to
 - [Participation in the counseling talk simulations improved overall counseling competence, problem-solving and coping skills, knowledge, and professional self-concept, but not communication skills, diagnostic skills, or experience](../claims/simulations-as-intervention-effects.md) [+W]
 - [Counseling talk simulations detect significant pretest-to-posttest gains in prospective teachers’ overall counseling competence and in communication, diagnostic, and problem-solving skills](../claims/simulations-detect-counseling-competence-gains.md) [+W]
 
+## Related Patterns
+- [Practice with Simulated People](../patterns/practice-with-simulated-people.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Systematically integrate high-fidelity simulation into maternal-newborn courses with faculty development and gender-inclusive support](systematic-hfs-integration-maternal-newborn-courses.md)

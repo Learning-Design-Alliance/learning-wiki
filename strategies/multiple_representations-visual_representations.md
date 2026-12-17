@@ -57,6 +57,9 @@ Pairing words with meaningful graphics improves learning because verbal and visu
 5. Segment the presentation so each segment stays within working memory limits ([Chunking](../principles/chunking.md)).
 6. Follow with an activity requiring learners to translate between representations (e.g., produce a graph from a description) ([Application](../elements/application.md)).
 
+## Related Patterns
+- [Multimedia Learning](../patterns/multimedia-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Advance Organizers](../elements/advance-organizers.md) — a structural visual presented before content primes integration of subsequent representations

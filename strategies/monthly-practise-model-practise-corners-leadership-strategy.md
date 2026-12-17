@@ -44,6 +44,9 @@ The authors recommend reshaping the intervention for future evaluation around a 
 - [Providers completed about two self-practise sessions per month over three months, fewer than the expected fortnightly schedule, with a median of 30 minutes spent practising](../claims/eenc-self-practise-two-sessions-per-month-fidelity.md) [+W]
 - [Time constraints were the main barrier to the intervention, while facilitator feedback and hospital leadership commitment sustained provider motivation](../claims/eenc-time-barrier-feedback-leadership-enablers.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Use standalone VR for repeated self-directed skill maintenance between certification cycles](standalone-vr-skill-maintenance-strategy.md)

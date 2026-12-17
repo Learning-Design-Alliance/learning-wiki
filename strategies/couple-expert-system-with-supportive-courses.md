@@ -40,6 +40,9 @@ The authors recommend that education ministries or schools couple the WBES syste
 ## Claims
 
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 - 
 

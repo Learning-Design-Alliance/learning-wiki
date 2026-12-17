@@ -92,7 +92,7 @@ The arc fits a single session built around a case. It does not replace direct te
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
-1. **Prebrief** (prepare): an element the wiki does not have yet (prebriefing). Orients learners to objectives, roles, equipment and the fiction/ground rules before immersion.
+1. **Prebrief** (prepare): [Prebriefing](../elements/prebriefing.md). Orients learners to objectives, roles, equipment and the fiction/ground rules before immersion.
 2. **Enact scenario** (practice): [Simulation](../elements/simulation.md). Immerses individuals or teams in managing a realistic case under authentic constraints.
 3. **Debrief** (consolidate): [Debrief](../elements/debrief.md). Leads a structured reflective discussion linking performance and decisions to underlying principles.
 

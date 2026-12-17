@@ -48,6 +48,9 @@ The article recommends that researchers and instructors gather information about
 - [When told increase is correct, most students (65%) supply valuable reasoning to justify it, including formal and informal reasoning, though only 8% spontaneously endorse it](../claims/students-justify-increase-when-given-correct.md) [+W]
 - [On the traditional select-and-justify pretest question, most students do not answer correctly, with remains the same the most chosen response](../claims/traditional-pretest-most-students-incorrect.md) [+W]
 
+## Related Patterns
+- [Develop Understanding](../patterns/develop-understanding.md): carries out Elicit prior thinking
+
 ## Related Strategies
 
 - [De-emphasize Answers, Emphasize Reasoning](de-emphasize-answers-emphasize-reasoning.md)

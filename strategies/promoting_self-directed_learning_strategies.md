@@ -65,6 +65,9 @@ Self-directed learning is not discovery learning: the strategies that make indep
 - Collect artifacts: goal-setting sheets, monitoring logs, reflective journals
 - Measure transfer: performance on tasks where the teacher has not pre-selected the approach
 
+## Related Patterns
+- [Self-Regulated Strategy Development (SRSD)](../patterns/self-regulated-strategy-development.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Teaching Metacognitive Strategies](teach-metacognitive-strategies.md) — the monitoring and evaluation component of the self-direction cycle

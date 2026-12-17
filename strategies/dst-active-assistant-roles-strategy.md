@@ -49,6 +49,9 @@ The article recommends giving assistant surgeons active roles in robotic gastrec
 - [Robotic distal gastrectomy induction-phase performance did not differ significantly between a DST-experienced surgeon and conventionally trained, ESSQS-qualified surgeons](../claims/rdg-induction-no-dst-difference.md) [+W]
 - [The authors state the study's design limits causal attribution of the observed improvements to DST](../claims/dst-study-design-limitations.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Do
+
 ## Related Strategies
 
 - [Pair robot-system training with systematic team training including assistants and nurses when introducing robotic surgery](robotic-surgery-team-training-strategy.md)

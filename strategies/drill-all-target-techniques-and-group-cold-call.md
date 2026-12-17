@@ -46,6 +46,9 @@ Two design recommendations drawn from the study's findings. First, because nondr
 - [Given practice-based training, GTAs implemented drilled evidence-based techniques at high frequency and most classrooms reached high student participation levels](../claims/gta-practice-training-high-adoption-drilled-techniques.md) [+W]
 - [Techniques discussed in training but not drilled were used at frequencies too low to quantify, supporting practice-based rather than discussion-based training](../claims/nondrilled-techniques-rarely-used.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 - 
 

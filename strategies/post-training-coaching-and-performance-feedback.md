@@ -39,6 +39,9 @@ Because follow-up knowledge showed a small decrease that the authors attributed 
 ## Claims
 
 
+## Related Patterns
+- [Professional Development](../patterns/professional-development.md): carries out Enact with coaching feedback
+
 ## Related Strategies
 
 - [Brief initial training with extensive follow-up coaching and on-site facilitation for whole-school program implementation](brief-initial-training-extensive-coaching-facilitation.md)

@@ -44,6 +44,9 @@ The article describes TPS as an active-learning strategy in which "Students stud
 ## Claims
 
 
+## Related Patterns
+- [Think-Pair-Share](../patterns/think-pair-share.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Manage TPS discussion challenges by having the instructor circulate among pairs and by using classroom response systems for evaluating responses and managing time](tps-engagement-and-noise-management.md)

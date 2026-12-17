@@ -45,9 +45,6 @@ P-A.I.R. is a structured pedagogical approach designed to transform AI use into 
 - [Pair Clarity Replication Helpfulness Correlation](../claims/pair-clarity-replication-helpfulness-correlation.md) [+M]
 - [Pair Perceived Conceptual Improvement](../claims/pair-perceived-conceptual-improvement.md) [+M]
 
-## Patterns Used
-- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): running its AI-supported practice as a cycle in which students first attempt new problems independently, then compare their own solutions against the AI's solutions and reflect on the differences
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Identify** (select): no wiki element named. The student picks a challenging concept or problem to run the cycle on.

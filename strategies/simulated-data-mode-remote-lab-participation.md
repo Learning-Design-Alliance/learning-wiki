@@ -41,6 +41,9 @@ When physical lab access is impossible, add a simulation mode to the lab's analy
 - [Remote students reconstructed more exotic quantum states, including single-photon states and squeezed vacuum, from simulated data](../claims/remote-students-simulated-exotic-state-reconstruction.md) [+W]
 - [The authors report the activity's virtual component proved highly valuable for distance learning in quantum optics](../claims/virtual-component-valuable-distance-learning-quantum-optics.md) [+W]
 
+## Related Patterns
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): carries out Simulate
+
 ## Related Strategies
 
 - [Future iterations should add maximum-likelihood reconstruction and detector characterization](maximum-likelihood-and-detector-characterization-improvements.md)

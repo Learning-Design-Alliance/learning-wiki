@@ -41,9 +41,6 @@ The capstone is structured across four years of medical school with defined deli
 ### Claims
 - 
 
-## Patterns Used
-- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): structuring the four-year capstone as a student-chosen, open-ended project that moves from selecting a global health issue, through proposing a project with role, methods and timeline, to implementation and a culminating public oral presentation
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Issue identification & literature review** (investigate): [Knowledge Synthesis](../elements/knowledge-synthesis.md). In the first year, each student chooses a particular global health issue and reviews the literature on it.

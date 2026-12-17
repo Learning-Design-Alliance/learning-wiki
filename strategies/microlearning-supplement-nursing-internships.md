@@ -44,6 +44,9 @@ The authors recommend adding micro-learning content to routine internship traini
 - [Self-efficacy rose from pre to post in the experimental group but not in the control group, and post-intervention self-efficacy differed between groups](../claims/microlearning-raises-nursing-self-efficacy.md) [+W]
 - [Post-intervention learning scores in the experimental micro-learning group were significantly higher than the control group's (p = 0.041)](../claims/microlearning-videos-raise-clinical-learning-nursing.md) [+W]
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Segmented presentation
+
 ## Related Strategies
 
 - [Combine virtual and traditional teaching methods to facilitate knowledge transfer in competency-based nursing skills courses](combine-virtual-traditional-nursing-skills-teaching.md)

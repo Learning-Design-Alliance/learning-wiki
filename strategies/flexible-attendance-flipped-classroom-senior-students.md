@@ -41,6 +41,9 @@ The article recommends that "Colleges should also consider more flexible, compet
 
 - [Students' perceptions of mandatory attendance are significantly below neutral and decline across academic years](../claims/attendance-perceptions-below-neutral-decline-by-year.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 
 - [Adopt standardized, competency-based frameworks that align instructional content and assessment strategies with clearly defined clinical outcomes](standardized-competency-based-frameworks-orthodontic-education.md)

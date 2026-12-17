@@ -45,6 +45,9 @@ The article recommends that faculty start JiTT in small pieces, using course man
 - [Cooperative learning exercises were rated highly useful by >94% of students and were associated with roughly doubled class attendance](../claims/cooperative-learning-usefulness-attendance.md) [+W]
 - [Optional 'What is Biology Good For?' essays achieved >75% weekly participation and >90% of students reported they made science relevance clear](../claims/good-for-essays-relevance-motivation.md) [+W]
 
+## Related Patterns
+- [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Adopt Blackboard-based blended teaching in universities with faculty training and equipped classrooms](adopt-blackboard-blended-faculty-training-classrooms.md)

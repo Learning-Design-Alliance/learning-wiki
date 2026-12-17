@@ -45,6 +45,10 @@ In the history of computer science course at KSPU and KazNPU, learning followed 
 ## Claims
 
 
+## Related Patterns
+- [Layered Curriculum (Choice-Based Tiered Activity Progression)](../patterns/layered-curriculum.md): carries out Build choice menus, Set progression rules
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): carries out Frame and choose
+
 ## Related Strategies
 - 
 

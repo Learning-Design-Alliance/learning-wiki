@@ -45,6 +45,9 @@ The authors recommend implementing blended learning comprising 'internet plus' a
 - [Blended learning produced higher self-evaluated scientific-problem-solving improvement than traditional lecture, with Q2 marginal](../claims/blended-learning-higher-self-evaluation-ebm.md) [+W]
 - [Flipped classroom instruction is associated with higher student satisfaction than traditional instruction in medical education (SMD 0.82), but a trim-and-fill adjustment for publication bias reduces it to SMD 0.07](../claims/flipped-classroom-higher-student-satisfaction-medical-education.md) [+W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use IBL material prior to traditional lecture to reduce lecture time and increase learner satisfaction](ibl-prior-to-lecture-reduced-time-strategy.md)

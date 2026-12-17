@@ -61,6 +61,9 @@ Conferences concentrate the teacher's diagnostic attention on a single learner, 
 6. **Record**: log the focus, teaching point, and next step so the next conference continues the thread ([check-in](../elements/check-in.md) records serve this function).
 7. **Follow up**: begin the next conference by checking the agreed next step, closing the feedback loop ([assessment for learning](../principles/assessment-for-learning.md)).
 
+## Related Patterns
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out Expert feedback
+
 ## Related Strategies
 - [5-Minute Writing Conferences](5-minute_writing_conferences.md) — a tightly time-boxed variant designed for whole-class coverage
 - [Active listening](active-listening.md) — the core interactional skill that makes conferences learner-driven rather than teacher-driven

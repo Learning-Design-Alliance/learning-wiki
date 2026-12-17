@@ -46,6 +46,9 @@ The article recommends implementing blended learning for paragraph writing: onli
 - [Between-group post-test differences were significant for content, marginal for vocabulary, and not significant for organization, language use, or mechanics](../claims/posttest-component-comparisons-mixed-significance.md) [~W]
 - [EFL students taught paragraph writing with Edmodo as a blended follow-up tool outperformed traditionally taught peers on post-test paragraph writing](../claims/edmodo-blended-improves-efl-paragraph-writing.md) [+W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Build a collaborative online discourse community for peer review in learning cycles to develop integrated reading/writing skills](build-collaborative-online-discourse-community.md)

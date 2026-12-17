@@ -44,6 +44,9 @@ The article recommends applying the ComOn check where quick, structured feedback
 - [ComOn check items A1 and A2 are uncorrelated with other subscales, while domains B, C, E, and item D correlate small to large, strongest between C and E (rho = 0.59)](../claims/comon-check-partially-independent-domains.md) [+W]
 - [ComOn check subscales B, C, and E and the overall sum score show Cronbach's alpha greater than 0.77](../claims/comon-check-subscale-internal-consistency.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove (assess to standard)
+
 ## Related Strategies
 
 - [Use a short post-consultation questionnaire to give fast formative feedback between simulated patient interviews](quick-formative-feedback-between-simulated-consultations.md)

@@ -50,6 +50,9 @@ The article recommends adding visual AR telestration to verbal instruction when 
 - [AR telestration guidance (iSurgeon) yields higher cumulative global and task-specific OSATS and GOALS scores than verbal-only guidance across ten repeated laparoscopic cholecystectomies](../claims/isurgeon-telestration-higher-osats-goals-scores.md) [+W]
 - [AR training is consistently associated with reduced procedural errors across all studies measuring that outcome](../claims/ar-reduces-procedural-errors.md) [+M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback)
+
 ## Related Strategies
 - 
 

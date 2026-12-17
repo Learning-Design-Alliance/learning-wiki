@@ -59,6 +59,9 @@ Classification tasks build conceptual structure through comparison. Contrasting 
 5. Follow with explicit instruction that names the canonical categories and explains why the expert scheme works.
 6. Assess with novel items: can learners classify examples they have never seen and justify the placement?
 
+## Related Patterns
+- [Concept Attainment](../patterns/concept-attainment.md): carries out the whole pattern
+
 ## Related Strategies
 - [Case Studies](../patterns/case-based-learning.md) — extended classification of a single rich instance rather than many small ones
 - [Comparing Cases](../elements/comparing-cases.md) — the comparison mechanism that makes classification tasks build abstractions

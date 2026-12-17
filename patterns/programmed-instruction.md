@@ -116,6 +116,16 @@ Do not rank programmed instruction against teacher-led instruction, worked examp
 - *Self-paced or group-paced progression through small units, at what criterion, measured how?* [Mastery learning effects vary with the mastery standard, pacing, test type and the control group's feedback](../claims/mastery-learning-effects-vary-with-standard-pacing-and-test-type.md) [~M]
 - *Does confirming or correcting each response add to learning from making the response?* [Feedback Enhances Retrieval Practice](../claims/feedback-enhances-retrieval-practice.md) [+M]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Placement** (diagnose entry): [Assess performance](../elements/assess-performance.md). Give starting items so a learner meeting the unit criterion skips the frames and one missing a prerequisite starts with its frames.
+2. **Frame** (present step): no wiki element named. Present one piece of information or one step, with examples then incomplete examples for the learner to complete.
+3. **Respond** (elicit response): [Retrieval Practice](../elements/retrieval-practice.md). Require a written or selected answer before the answer is shown.
+4. **Confirm** (give feedback): [Immediate Feedback](../elements/immediate-feedback.md). Confirm correct answers briefly and, after an error, show the correct answer and, for a rule, the reason.
+5. **Branch** (adapt path): [Adaptive Learning](../elements/adaptive-learning.md). Route to remedial frames after repeated errors and offer a skip ahead after a run of correct, fast responses.
+6. **Self-pace** (set pace): [Self-Paced Learning](../elements/self-paced-learning.md). Let the learner work through the frames on their own time inside a dated schedule.
+7. **Unit gate** (gate advance): [Mastery Progression](../elements/mastery-progression.md). End the unit with unseen, cue-free items and advance only at or above the criterion, else give corrective frames and a parallel recheck.
+
 ## Further evidence, not yet read against this model
 
 Claims read for this page that bear on it less directly; each says how far.
@@ -166,8 +176,6 @@ This pattern is scoped to well-defined content whose steps have checkable answer
 - [Team Assisted Individualised (TAI) instruction combining cooperative learning with individualised programmed instruction](../strategies/tai-cooperative-individualised-strategy.md)
 - [Use a five-question PI compliance checklist when designing course material](../strategies/pi-compliance-checklist-strategy.md)
 - [Self-paced CALL grammar program with audio-visual explanation, exercises, and immediate feedback per section](../designs/self-paced-call-grammar-feedback-pattern.md)
-- [Computerized Grammar Program for seventh-grade Arabic grammar unit](../designs/computerized-grammar-program-arabic-unit.md)
-- [Thirty-frame PI sequence teaching entanglement coding in Qiskit for early-stage quantum software engineers](../designs/pi-entanglement-qiskit-frame-sequence.md)
 
 ## Key Sources
 - Molenda, M. (2008). The programmed instruction era: When effectiveness mattered. *TechTrends, 52*(2), 52–58. Republished in R. West (Ed.), *Foundations of Learning and Instructional Design Technology*. EdTech Books. [https://edtechbooks.org/lidtfoundations/programmed_instruction](https://edtechbooks.org/lidtfoundations/programmed_instruction)

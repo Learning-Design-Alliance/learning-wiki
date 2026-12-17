@@ -59,6 +59,9 @@ Embodied activity is most effective when the movement maps transparently onto th
 5. Debrief with [Class Discussion](../elements/class-discussion.md): learners state the mapping in words and symbols, then transfer it to a purely symbolic problem ([Application](../elements/application.md)).
 6. Optionally, have student groups choreograph their own concept — designing the mapping is itself the deepest learning activity.
 
+## Related Patterns
+- [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Act It Out](act_it_out.md) — the general embodied-enactment strategy of which mathematical dance is a domain-specific case

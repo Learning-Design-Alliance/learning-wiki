@@ -42,6 +42,9 @@ The authors recommend assessing perceived Medical School stress with the PMSS re
 - [PMSS sum scores measured 2 and 14 months before the first medical examination independently predict medical students' M1 grade, with better grades for students with lower stress scores](../claims/pmss-scores-predict-m1-grade.md) [+M]
 - [Students who did not pass the M1 exam were older, more likely female, and had higher mean PMSS scores at both time points, consistent with the risk-group finding](../claims/non-passers-older-female-higher-stress.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - Pmss Instrument 13 Items

@@ -40,6 +40,9 @@ This strategy trains children in two brief relaxation techniques: elevator breat
 ## Claims
 
 
+## Related Patterns
+- [Stress Inoculation Training](../patterns/stress-inoculation-training.md): carries out Skill acquisition and rehearsal
+
 ## Related Strategies
 
 - [Breathing Exercises](breathing_exercises.md)

@@ -45,6 +45,9 @@ Because the study found marked skill decay within three months, the article reco
 - [Three months after training, laypersons taught BLS/AED with a two-stage teaching technique show no difference in skill retention compared to those taught with a four-stage technique](../claims/two-stage-vs-four-stage-bls-aed-retention-null.md) [+W]
 - [Most laypersons felt capable of performing BLS/AED three months after course completion irrespective of teaching technique](../claims/bls-aed-self-confidence-retained-three-months.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Use e-learning as a low-dose, high-frequency skill maintenance tool after an initial blended learning course to counter skill decay](e-learning-low-dose-high-frequency-maintenance-strategy.md)

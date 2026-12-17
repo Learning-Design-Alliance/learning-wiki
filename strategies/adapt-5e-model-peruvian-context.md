@@ -44,6 +44,9 @@ The article's concluding recommendation is that, because well-structured didacti
 - [The animation-assisted 5E application produced a significant pre-to-post attitude change in the experimental group while the control group's attitudes did not change](../claims/animation-5e-attitude-change-experimental-only.md) [+W]
 - [The 5E intervention produced no significant differences on any of the three attitude-scale subfactors](../claims/5e-attitude-scale-no-significant-differences.md) [~W]
 
+## Related Patterns
+- [5E Instructional Model](../patterns/5e-instructional-model.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Teachers should prepare active learning environments and create 5E-based techniques across subjects](prepare-active-5e-learning-environments.md)

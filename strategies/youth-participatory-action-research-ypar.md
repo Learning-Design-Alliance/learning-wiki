@@ -59,6 +59,9 @@ YPAR is a form of [Community-Based Learning](../principles/community-based-learn
 5. **Act and disseminate** — present findings to authentic decision-makers through reports, testimony, infographics, or video ([Application](../elements/application.md))
 6. **Reflect and iterate** — assess what changed, what didn't, and what the next cycle should investigate ([Assess Performance](../elements/assess-performance.md))
 
+## Related Patterns
+- [Participatory Action Research](../patterns/participatory-action-research.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Action Research](action-research.md) — YPAR applies the same inquiry cycle with youth as the researchers rather than teachers

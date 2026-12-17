@@ -44,6 +44,9 @@ The review recommends exploiting serious games' assessment functions in three wa
 - [Pre-course preparation with NRP eSim plus textbook improved performance on several NRP algorithm steps but not the time to perform key steps](../claims/nrp-esim-improves-algorithm-steps-not-time.md) [+W]
 - [Playing the RETAIN board game improved NRP providers' knowledge retention of the neonatal resuscitation algorithm in a small single-site study](../claims/retain-board-game-improves-knowledge-retention.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 
 - [Design recommendations for game-based performance assessment of professional competencies](serious-game-assessment-design-recommendations.md)

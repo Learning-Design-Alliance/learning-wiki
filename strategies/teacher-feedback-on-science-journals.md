@@ -39,6 +39,9 @@ The teacher collected journals at the start of each lesson, commented on them, a
 ## Claims
 
 
+## Related Patterns
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out Expert feedback
+
 ## Related Strategies
 
 - [Encourage reflective journal writing in science teaching and build it into science textbooks](encourage-reflective-journal-writing-science.md)

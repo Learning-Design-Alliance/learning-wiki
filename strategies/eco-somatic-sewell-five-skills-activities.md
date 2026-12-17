@@ -39,6 +39,9 @@ The article translates Sewell's five skills of ecological perception—"(1) payi
 ### Affordances
 - [Body Listening Five Somatic Components Framework](../theories/body-listening-five-somatic-components-framework.md)
 
+## Related Patterns
+- [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): carries out Enact with the body
+
 ## Related Strategies
 
 - [Thread conscious breathing strategies through warm-up, center work, and class conclusion](breath-strategies-across-dance-class-phases.md)

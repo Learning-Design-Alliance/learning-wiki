@@ -37,6 +37,9 @@ The Coaching Specialist "supports all data-driven decision-making practices (e.g
 ### Target Learning Goals
 - Literacy benchmark attainment and appropriate tutoring entry and exit decisions
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Progress Monitoring
+
 ## Related Strategies
 
 - [Multi-level coaching structure for tutors: internal school coach plus program Coaching Specialist](multi-level-tutor-coaching-structure.md)

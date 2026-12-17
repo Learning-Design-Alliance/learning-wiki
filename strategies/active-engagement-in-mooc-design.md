@@ -42,6 +42,9 @@ Contrasting this course with lecture-based MOOCs that show low retention, the au
 
 - [Treatment students showed significantly higher teacher-rated classroom engagement, with an effect size of 0.47 SD, participating more in discussions and giving up less quickly](../claims/mooc-treatment-higher-classroom-engagement.md) [+M]
 
+## Related Patterns
+- [Massive Open Online Course (MOOC)](../patterns/massive-open-online-course.md): carries out Study released segments
+
 ## Related Strategies
 
 - [Intensive Instruction/Active Engagement](intensive-instruction-active-engagement.md)

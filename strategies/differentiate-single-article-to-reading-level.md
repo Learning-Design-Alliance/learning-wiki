@@ -37,6 +37,9 @@ The reviewed program's core design strategy is whole-class assignment of a singl
 ### Target Learning Goals
 - reading comprehension of nonfiction text
 
+## Related Patterns
+- [Differentiated Instruction](../patterns/differentiated-instruction.md): carries out Vary content
+
 ## Related Strategies
 
 - [Achieve3000 Five Step Literacy Routine](../products/achieve3000.md)

@@ -38,6 +38,9 @@ The article proposes having professionals work through realistic case scenarios 
 ### Target Learning Goals
 - standardized correct completion of the HHSAF
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Simulated rehearsal
+
 ## Related Strategies
 
 - Hhsaf Case Scenario Simulations

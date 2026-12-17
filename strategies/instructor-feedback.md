@@ -57,6 +57,9 @@ Feedback is one of the most powerful influences on learning, but also one of the
 4. Require a response — revision, retry, or [Articulation](../elements/articulation.md) of what changed — so feedback is acted on, not filed.
 5. Fade over time: shift from directive correction toward prompts for self-assessment as competence grows.
 
+## Related Patterns
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out Expert feedback
+
 ## Related Strategies
 
 - [Action-Oriented Feedback](action-oriented-feedback.md) — the specific framing of feedback as a next action rather than a judgment

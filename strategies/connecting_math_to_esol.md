@@ -59,6 +59,9 @@ Contextualized, meaningful tasks direct learner attention and effort more effect
 4. **Have learners work the task in pairs or small groups**, using [Act It Out](../elements/act-it-out.md) or role-play (customer and clerk, patient and pharmacist) to make the exchange genuinely communicative.
 5. **Close with structured explanation**: learners justify their answers to another group, with the instructor giving feedback focused on reasoning and language use rather than a bare right/wrong verdict [Feedback most effective at task and process levels.](../claims/feedback-most-effective-at-task-and-process-levels.md) [+S]
 
+## Related Patterns
+- [Content and Language Integrated Learning (CLIL)](../patterns/content-and-language-integrated-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — learners' everyday quantitative experience in any currency or counting system is the entry point for new math-in-English tasks

@@ -40,9 +40,6 @@ The article describes a suite of VPython computational assignments that compleme
 ### Claims
 - [Third Of Ninth Graders Succeed Vpython Proctored Model](../claims/third-of-ninth-graders-succeed-vpython-proctored-model.md) [+M]
 
-## Patterns Used
-- [Modeling Cycle](../patterns/modeling-cycle.md): after in-class experiments, students build explicit VPython computational models of the force and motion models, check them against the collected data (reproducing the wind-up car graphs), and use them to generate predictions, running the construct–compare–predict cycle computationally within Modeling Instruction
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **In-class experiments** (collect data): [Experimentation](../elements/experimentation.md). Students run in-class experiments, such as collecting wind-up car data, before any computational work.

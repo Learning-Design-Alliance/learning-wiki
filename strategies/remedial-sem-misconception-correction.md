@@ -36,6 +36,9 @@ Remedial knowledge consists of remedial SEMs that mirror the structure of domain
 ### Target Learning Goals
 - correction of misconceptions about devices and processes
 
+## Related Patterns
+- [Develop Understanding](../patterns/develop-understanding.md): carries out Explain and refute
+
 ## Related Strategies
 
 - [Multimedia-based tutoring strategies exploiting spatial and temporal relationships](multimedia-tutoring-strategies-spatial-temporal.md)

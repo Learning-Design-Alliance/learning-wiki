@@ -42,6 +42,9 @@ For the course paper program, the authors did not offer topics to students; inst
 - [Program alumni published in leading journals and students attribute their research consciousness to the introductory courses](../claims/alumni-research-outcomes-anecdotal.md) [+W]
 - [The course paper program produced thousands of academic-standard papers in introductory physics courses](../claims/course-paper-program-4682-papers.md) [+M]
 
+## Related Patterns
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): carries out Frame and choose
+
 ## Related Strategies
 
 - [Implement choice-based personalization at scale by letting learners focus assignments on their own locale or background](choice-based-personalization-at-scale-strategy.md)

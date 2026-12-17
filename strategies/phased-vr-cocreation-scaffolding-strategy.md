@@ -48,6 +48,9 @@ The article's forward-looking design recommendations for immersive co-creation: 
 - [Nearly all 3D VR co-creators brokered contacts across the network while many 2D digital co-creators showed no betweenness](../claims/vr-cocreators-brokerage-betweenness.md) [+W]
 - [Network connectivity rose across four weeks in 3D VR co-creation while 2D digital co-creation connectivity declined after week 2](../claims/vr-network-connectivity-rises-2d-declines.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Scaffold the task
+
 ## Related Strategies
 
 - [Improve UI consistency and network system before scaling VR classroom use](improve-ui-consistency-vr-classroom.md)

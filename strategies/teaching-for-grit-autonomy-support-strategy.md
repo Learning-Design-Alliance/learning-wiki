@@ -45,6 +45,9 @@ The authors' instructional-practice recommendations follow from their finding th
 - [Perceived autonomy support relates indirectly to academic performance through needs satisfaction, intrinsic motivation, and perseverance, but not through passion](../claims/perseverance-mediation-autonomy-support-grades.md) [+W]
 - [Grit-perseverance, but not grit-passion, is significantly and positively related to college academic performance](../claims/perseverance-not-passion-predicts-grades.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Differentiate cultivating perseverance from supporting intrinsic interest in exam-oriented EFL classrooms: effort-to-mastery pathways plus structured autonomy](effort-mastery-pathways-plus-structured-autonomy.md)

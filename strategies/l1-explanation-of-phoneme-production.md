@@ -48,6 +48,9 @@ The article identifies teacher explanation in students' own language as the dist
 - [Indonesian EFL learners' ability to pronounce the target English phonemes rose significantly from pretest to posttest in a single-group pretest-posttest study of QDPR](../claims/qdpr-improved-pronunciation-ability.md) [+W]
 - [QDPR accounted for 53% of variance in phoneme knowledge and 24% of variance in pronunciation ability in simple regressions](../claims/qdpr-regression-contributions-knowledge-ability.md) [+W]
 
+## Related Patterns
+- [Direct Instruction](../patterns/direct-instruction.md): carries out State goal and model
+
 ## Related Strategies
 
 - [Address Mother Tongue Interference](address_mother_tongue_interference.md)

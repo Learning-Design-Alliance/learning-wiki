@@ -56,6 +56,9 @@ Teaching is a highly generative activity: explaining requires retrieving knowled
 4. Close with a reflection step where tutors identify what they could not explain well and revisit it ([Reflection](../elements/reflection.md)).
 5. Verify learning with an individual assessment so accountability does not rest on the tutoring interaction alone.
 
+## Related Patterns
+- [Peer Teaching](../patterns/peer-teaching.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Peer Tutoring](peer-tutoring.md) — the reciprocal, program-level version of the same mechanism

@@ -40,6 +40,9 @@ The review recommends that where duty hour restrictions reduce operative exposur
 
 - [Restricted work hours show mixed-to-neutral effects on surgical residents' operating room experience, with reduced resident case coverage](../claims/duty-hour-restrictions-mixed-or-experience.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback)
+
 ## Related Strategies
 
 - [Adopt competency-based residency curricula to improve training without lengthening its duration](competency-based-curriculum-duty-hour-era.md)

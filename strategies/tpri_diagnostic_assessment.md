@@ -66,6 +66,9 @@ The TPRI operationalizes [Assessment for Learning](../principles/assessment-for-
 4. Translate profiles into differentiated small-group instruction and targeted intervention; feedback to students should address the task and process level, not the child globally [Feedback is most effective at task and process levels.](../claims/feedback-most-effective-at-task-and-process-levels.md) [+S].
 5. Re-administer at middle and end of year; adjust grouping based on growth, and intensify support for non-responders ([Scaffolding](../principles/scaffolding.md) and [Accommodations](../elements/accommodations.md) as needed).
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Curriculum-Based Measurement](curriculum-based-measurement.md) — a complementary frequent-monitoring approach; TPRI provides the deeper diagnostic profile, CBM the growth trajectory

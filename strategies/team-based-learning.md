@@ -58,6 +58,9 @@ TBL operationalizes [Active Learning](../principles/active-learning.md) at scale
 5. Run 1–3 team application activities using significant problems with specific answers; have all teams commit simultaneously, then facilitate inter-team debate.
 6. Conclude with structured peer evaluation and periodic team maintenance check-ins ([Check-In](../elements/check-in.md)).
 
+## Related Patterns
+- [Team Based Learning](../patterns/team-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Case-Based Learning](case-based-learning.md) — TBL application activities are frequently built as cases; the case supplies the "significant problem" TBL requires

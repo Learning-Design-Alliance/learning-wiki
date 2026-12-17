@@ -47,6 +47,9 @@ The article recommends team training through in situ simulation that includes al
 - [All three centres changed staff training and equipment practices after the simulation, mainly to increase equipment familiarity and training frequency](../claims/postparticipation-training-changes.md) [+W]
 - [Protected teaching time and dedicated space are reported barriers, while equipment cost is not for clinical staff](../claims/time-space-equipment-barriers-ed-sbt.md) [~W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Deliver brief, interprofessional, in situ simulation drills in vacant clinical spaces within days of real cases to implement urgent workflow changes](jit-in-situ-simulation-implementation-strategy.md)

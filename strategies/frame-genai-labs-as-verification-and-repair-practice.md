@@ -42,6 +42,9 @@ The article's deployment strategy: at the start of the activity, students were e
 
 - [Manual reasoning is the most consistently used verification method across assignments, with no significant difference in its use across subfields](../claims/manual-reasoning-consistent-verification-across-subfields.md) [~W]
 
+## Related Patterns
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): carries out Evaluate, Refine
+
 ## Related Strategies
 
 - [Scaffolded critique-of-AI-output assignment sequence with paired verification of individual understanding](critique-ai-output-assignment-sequence.md)

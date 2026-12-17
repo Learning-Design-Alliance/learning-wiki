@@ -48,6 +48,9 @@ The article recommends adding team-based learning to the curriculum, or raising 
 - [Medical students' quiz marks are significantly higher with TBL than interactive lecture in most quiz comparisons, though not in the endocrinology quiz2](../claims/tbl-outperforms-il-quiz-marks-medical-modules.md) [+M]
 - [Students in the TBL with video vignettes group score higher on the clinical-skills component of the OSCE than students in the TBL-alone group](../claims/tbl-video-vignettes-higher-clinical-skills.md) [+M]
 
+## Related Patterns
+- [Team Based Learning](../patterns/team-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Incorporate formative active learning focused on clinical reasoning so students deliberately practise a hypothetico-deductive approach](formative-active-learning-clinical-reasoning-practice.md)

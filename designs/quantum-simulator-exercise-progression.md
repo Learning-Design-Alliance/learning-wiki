@@ -42,9 +42,6 @@ The article demonstrates three exercise types used in its online courses, formin
 ### Claims
 - 
 
-## Patterns Used
-- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): Its three-tier exercise sequence runs the progression's phases in the simulator setting: students first explore given gates' input-output behavior (use), then rework given circuits into fewer-gate equivalents (modify), and finally compose their own circuits to identify an unknown gate (create)
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Probabilistic gate exploration** (discover): [Experimentation](../elements/experimentation.md). Students explore that Hadamard and square-root-X gates lead to random outcomes while two similar gates give deterministic outcomes.

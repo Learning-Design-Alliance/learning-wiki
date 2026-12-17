@@ -42,6 +42,9 @@ Because endotracheal intubation and the EasyTube showed the longest insertion ti
 - [Multivariate analysis identified experience with the respective device, and level of medical education, as factors influencing insertion success, and device experience as the only factor influencing time to first ventilation](../claims/device-experience-predicts-success-and-speed.md) [+W]
 - [A single 6-month-delayed second run showed significantly faster insertion times for all devices under tongue edema, and higher success rates mainly for ET and EzT, in one group measured before and after with no comparison group](../claims/six-month-skill-retaining-training-effect.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Simulation-based refresher training and proactive skills maintenance for physicians who infrequently perform intubation](simulation-refresher-training-infrequent-intubators.md)

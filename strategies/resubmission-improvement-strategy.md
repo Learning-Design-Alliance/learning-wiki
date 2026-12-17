@@ -36,6 +36,9 @@ Because most proposals and applications fail but can be re-used and improved, th
 ### Target Learning Goals
 - improving resubmitted proposals and managing the emotional and practical side of rejection
 
+## Related Patterns
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out Expert feedback
+
 ## Related Strategies
 
 - [Revise proposals by removing dead wood, avoiding generic opening statements, writing short clear sentences, and playing the critical reviewer of your own draft](proposal-revision-strategy.md)

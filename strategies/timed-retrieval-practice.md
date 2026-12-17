@@ -59,6 +59,9 @@ Retrieval practice is among the most robustly supported learning strategies: tes
 5. Repeat at spaced intervals with expanding time between sessions; gradually tighten time limits only as accuracy stabilizes.
 6. Follow with application tasks so retrieved knowledge is connected to use, not just stored.
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Low-stakes quiz
+
 ## Related Strategies
 
 - Spaced retrieval — spacing multiplies the retention benefit of each retrieval attempt

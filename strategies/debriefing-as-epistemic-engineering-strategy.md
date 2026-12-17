@@ -36,6 +36,9 @@ The editorial highlights Solberg and Sellberg's notion of epistemic engineering,
 ### Target Learning Goals
 - joint remembering, distributed metacognition, and actionable takeaways from simulation
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Use debriefing to enable multiple viewpoints, shared cognitive resources, and challenge students' assumptions to foster critical thinking](debriefing-multiple-viewpoints-critical-thinking.md)

@@ -37,6 +37,9 @@ The report recommends that districts deliver summer ed-tech programs as structur
 ### Target Learning Goals
 - Maintaining math and reading skills over summer break
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Blended Learning](blended_learning.md)

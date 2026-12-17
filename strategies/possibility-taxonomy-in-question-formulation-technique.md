@@ -40,6 +40,9 @@ The authors recommend extending classroom question-posing practices such as the 
 
 - [During exam uncertainty, child question types became dependent on parent question types, with preliminary evidence of possibility-thinking transmission](../claims/uncertainty-question-type-trajectory-dependence.md) [+W]
 
+## Related Patterns
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): carries out Elicit questions
+
 ## Related Strategies
 
 - [Question Formulation Technique (QFT)](question-formulation-technique-qft.md)

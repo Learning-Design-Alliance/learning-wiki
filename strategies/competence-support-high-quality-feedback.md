@@ -46,6 +46,9 @@ Because competence was the strongest need predictor of self-determined motivatio
 - [Competence is the strongest independent psychological predictor of AI literacy performance, followed by autonomy; relatedness has no significant independent effect](../claims/competence-strongest-predictor-relatedness-null.md) [+W]
 - [Psychological needs correlate more strongly with more self-determined motivation types, from intrinsic motivation down to near-zero with external regulation](../claims/needs-gradient-correlations-motivation-types.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Target teachers first in autonomy-support interventions to foster student autonomous motivation](autonomy-support-interventions-target-teachers-first.md)

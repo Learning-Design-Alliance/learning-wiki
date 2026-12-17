@@ -43,6 +43,9 @@ The article recommends MAS-based revision as "a desirable revision alternative w
 - [Students rated app-based revision as a useful curriculum addition and rated the MAS useful and user-friendly, with post-test catheterisation confidence non-significantly highest in the MAS group](../claims/positive-student-ratings-of-mas-revision.md) [+W]
 - [All three revision groups improved OSCE scores between baseline and post-revision catheterisation attempts, with mean gains of 8.7% (no resources), 19.8% (traditional resources) and 15.9% (mobile application simulator)](../claims/three-group-significant-pre-post-osce-gains-mas-trial.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Offer mental practice as a portable, accessible, inexpensive and safe adjunct to simulation and cadaveric dissection in surgical training](mental-practice-portable-adjunct-surgical-training.md)

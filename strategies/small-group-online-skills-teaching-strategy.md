@@ -49,6 +49,9 @@ The authors conclude that "Small group online teaching for early training years 
 - [Self-rated competency scores rose from pre-test to post-test for all technical skills after the online surgical skills course, in one uncontrolled pre-post study](../claims/self-rated-competency-improves-online-course.md) [+W]
 - [Small-group teaching, online or face-to-face, receives higher satisfaction ratings than didactic large-group lectures for feedback, instruction clarity and answers to questions](../claims/small-group-higher-satisfaction-than-didactic.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See (show expert performance): Demonstration, Practice (rehearse with feedback): Simulation, Prove (assess to standard): Performance-Based Assessment
+
 ## Related Strategies
 
 - [Offer lecture-based online skills teaching with written questions as a scalable first step for first-year medical students](lecture-based-online-skills-first-step.md)

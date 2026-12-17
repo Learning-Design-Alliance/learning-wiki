@@ -46,6 +46,9 @@ The article recommends a specific appraisal practice: before accepting or publis
 - [ICEMAN was developed through a literature survey, an expert consensus study, and feedback from applied user groups](../claims/iceman-development-consensus-and-user-feedback.md) [+W]
 - [Usability testing with seventeen potential users improved ICEMAN's user-friendliness](../claims/iceman-seventeen-users-usability-testing.md) [+W]
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 - 
 

@@ -41,6 +41,9 @@ For online learning during difficult periods, the authors recommend that "a teac
 - [Having choice (autonomy support) promotes self-reliance persistence but not help-seeking persistence in online problem-solving](../claims/choice-promotes-self-reliance-persistence-online.md) [+W]
 - [Choice condition did not significantly affect college students' real-time joy or anxiety during online tasks](../claims/choice-no-effect-online-emotions-joy-anxiety.md) [-W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Build autonomy-supportive learning contexts through perspective-taking, choice, self-initiation, and non-controlling language](autonomy-supportive-context-components.md)

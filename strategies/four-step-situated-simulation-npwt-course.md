@@ -44,6 +44,9 @@ The article implements situated simulation teaching as a 3-hour course in four s
 - [Before training, few nurses knew that patient pain complaints should prompt physician consultation and analgesia rather than shutting down the NPWT device](../claims/nurse-pain-response-misconception-npwt.md) [+W]
 - [Surgical nurses' total knowledge of NPWT-related care rose significantly from pre-test to post-test after situated simulation teaching, in a one-group pretest/posttest study](../claims/situated-simulation-improves-npwt-knowledge-surgical-nurses.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Integrate BPSO guidelines into core courses through evidence-based situational simulations](bpso-guideline-integration-simulations.md)

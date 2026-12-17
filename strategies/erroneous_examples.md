@@ -57,6 +57,9 @@ Diagnosing errors forces learners to articulate *why* a step is wrong, which eng
 4. Follow with standard [practice](../elements/practice.md) problems, prompting learners to check their own solutions for the class of error just diagnosed.
 5. Provide feedback confirming or correcting the diagnosis before misconceptions consolidate.
 
+## Related Patterns
+- [Error-Embedded Simulation (Room of Horrors)](../patterns/error-embedded-simulation.md): carries out Hunt and document
+
 ## Related Strategies
 
 - [Use Worked Examples](worked-examples-first.md) — the correct-solution counterpart; erroneous examples are typically sequenced after or alongside them

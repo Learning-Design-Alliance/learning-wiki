@@ -45,6 +45,9 @@ A strategy in which teachers plan scaffolding for groups or subgroups of learner
 
 - [Scenario-based reading and writing education yields a small significant positive effect on VET students' text quality over one semester](../claims/scenario-based-reading-writing-improves-vet-text-quality.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Scaffold the task
+
 ## Related Strategies
 
 - [Guided Writing](guided-writing.md)

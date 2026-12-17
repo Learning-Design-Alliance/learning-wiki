@@ -40,6 +40,9 @@ This strategy involves recording the learner's simulation performance and review
 - adherence to emergency bleeding protocols
 - self-assessment and self-regulation
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Analyzing Video Replays](analyzing_video_replays.md)

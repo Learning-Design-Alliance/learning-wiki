@@ -59,6 +59,9 @@ Choice supports motivation primarily by satisfying the need for autonomy [Autono
 5. Follow choice with structured work and feedback ([Practice](../elements/practice.md), [Check-In](../elements/check-in.md)) so autonomy does not become abandonment.
 6. Debrief the choice ("What did you pick, and was it a good fit?") to build evaluative judgment for future selections.
 
+## Related Patterns
+- [Layered Curriculum (Choice-Based Tiered Activity Progression)](../patterns/layered-curriculum.md): carries out Build choice menus
+
 ## Related Strategies
 
 - [Academic Choice (Planning, Working, Reflecting)](academic-choice-planning-working-reflecting.md) — a structured cycle that wraps choice in planning and reflection

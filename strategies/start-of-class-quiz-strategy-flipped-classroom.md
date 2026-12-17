@@ -41,6 +41,9 @@ The article recommends that instructors use short quizzes at the beginning of fa
 - [Flipped classroom effects are larger when instructors use quizzes at the start of in-class sessions](../claims/in-class-quiz-moderator-flipped-classroom-effect.md) [+W]
 - [Flipped classroom design features — start-of-class quizzes, patient case discussion, and short pre-class videos — are each associated with advantages over traditional teaching](../claims/flipped-pharmacy-design-features-subgroups.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Pre-assessment
+
 ## Related Strategies
 
 - [Limit flipped classroom video duration to around 20 minutes and use opening quizzes](limit-flipped-classroom-video-duration-and-use-quizzes.md)

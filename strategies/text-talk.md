@@ -58,6 +58,9 @@ Text Talk operationalizes dialogic questioning and vocabulary-in-context instruc
 5. After reading, revisit target words with questions requiring children to use them in new contexts ([Spaced Retrieval](spaced-retrieval-practice.md) across subsequent days strengthens retention).
 6. Extend with follow-up activities such as [Act It Out](../elements/act-it-out.md) or drawing/writing that reuses story language.
 
+## Related Patterns
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Interactive read-aloud
+
 ## Related Strategies
 
 - [Dialogic Reading](../elements/dialogic-reading.md) — the broader parent/teacher questioning practice Text Talk builds on, adapted for group settings and vocabulary goals

@@ -39,6 +39,9 @@ Because the study found no significant difference among oral, written, or combin
 ## Claims
 
 
+## Related Patterns
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out Expert feedback
+
 ## Related Strategies
 
 - [Respect Diverse Talents and Ways of Learning](respect_diverse_talents_and_ways_of_learning.md)

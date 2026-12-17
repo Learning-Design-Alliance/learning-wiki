@@ -41,6 +41,9 @@ The paper offers a concrete recipe for educator remixing: obtain a community-sha
 ### Affordances
 - [Educator As Designer Participatory Computer Modeling](../theories/constructionism.md)
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out Modify
+
 ## Related Strategies
 
 - Easy Java Simulations Authoring Tool

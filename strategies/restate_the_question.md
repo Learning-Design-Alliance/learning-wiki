@@ -60,6 +60,9 @@ Restatement is a comprehension check that precedes problem solving: generating a
 5. Accept only genuine reformulation; a copied version of the question does not count.
 6. Fade the requirement as interpretation becomes automatic, shifting to self-prompting ("Did I restate this? Do I know what's being asked?").
 
+## Related Patterns
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): carries out Understand the problem
+
 ## Related Strategies
 - [Think-Aloud Modeling](../strategies/think-aloud-modeling.md) — instructors model restatement aloud so learners hear what accurate interpretation sounds like
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — restatement connects a new problem to what learners already know

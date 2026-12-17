@@ -59,6 +59,9 @@ The strategy operationalizes Bloom's "learning for mastery" model: with adequate
 5. Administer a parallel-form retest on missed objectives only; replace the earlier score.
 6. Cap retests (typically one or two per unit) and set a window, so preparation effort stays distributed across the term [Distributed practice improves retention.](../claims/spaced-practice-improves-retention.md) [+S].
 
+## Related Patterns
+- [Mastery Learning](../patterns/mastery-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Standards-Based Grading](standards-based-grading.md) — the reporting system that makes replacement scores coherent

@@ -50,6 +50,9 @@ The authors recommend that nursing educators and administrators adopt gamified, 
 - [Medication performance improved significantly from before to after intervention in the gamified group but not in the lecture control group](../claims/performance-gain-significant-only-in-gamified-group.md) [+W]
 - [Medication knowledge and performance improved significantly from before to after the education program (P < 0.001)](../claims/pre-post-knowledge-performance-gains-both-groups.md) [+W]
 
+## Related Patterns
+- [Gamified Team Competition](../patterns/gamified-team-competition.md): carries out Challenge rounds
+
 ## Related Strategies
 
 - [Use team-based gamified quizzes at the start and end of teaching sessions to complement traditional histology teaching](team-based-gamified-quiz-strategy.md)

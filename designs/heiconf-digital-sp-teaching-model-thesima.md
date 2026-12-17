@@ -44,9 +44,6 @@ A pandemic-era conversion of SP-based communication teaching at the Mannheim lea
 - [Digital Sp Teaching Positive Feedback Technique Training](../claims/digital-sp-teaching-positive-feedback-technique-training.md) [+M]
 - [Digital Sp Teaching Nonverbal Group Dynamics Deficits](../claims/digital-sp-teaching-nonverbal-group-dynamics-deficits.md) [-M]
 
-## Patterns Used
-- [Practice with Simulated People](../patterns/practice-with-simulated-people.md): rehearsing doctor–patient communication through repeated short SP conversations (via HeiConf) followed by structured feedback and debrief from SPs, peers and lecturers
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Connect via HeiConf** (setup): [Digital Tools](../elements/digital-tools.md). Students join the lesson from home through the data-protection-secure conference platform while the SP participates digitally from a hygiene-compliant room.

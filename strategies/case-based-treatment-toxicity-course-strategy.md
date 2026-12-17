@@ -43,6 +43,9 @@ Medical faculty run a case-based course describing common treatment toxicities, 
 - [The training program was designed in collaboration with medical school faculty and emphasizes experiential, practice-based learning over didactic presentations](../claims/experiential-practice-based-communication-training-medical-physicists.md) [+W]
 - [Radiation therapy questions tend to focus on treatment toxicity (37%), comparable to systemic therapy (49%) but not surgery (21%), p = 0.005](../claims/rt-questions-focus-on-toxicity.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 
 - [Train-the-trainer workshops to disseminate the program to residency programs](train-the-trainer-workshops-medical-physics-residency.md)

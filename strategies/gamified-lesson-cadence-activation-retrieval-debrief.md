@@ -48,6 +48,9 @@ A lesson-orchestration recipe the review distils from EFL/ESL classroom studies:
 - [Students report gamified EFL/ESL activities as enjoyable and motivating, with low-to-moderate anxiety](../claims/students-report-enjoyment-low-moderate-anxiety-gamified-efl.md) [~W]
 - [Team-based competitive–collaborative setups outperform pure competition on behavioural indicators](../claims/team-competitive-collaborative-beats-pure-competition.md) [~W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Pre-assessment, Post-assessment
+
 ## Related Strategies
 - 
 

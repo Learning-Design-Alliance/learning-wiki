@@ -46,6 +46,9 @@ The authors propose adaptations for settings with larger classes or limited facu
 - [No significant difference between CBL-FC and LBL groups in theoretical knowledge after intervention](../claims/cbl-fc-no-gain-theoretical-knowledge.md) [~W]
 - [Baseline test scores did not differ significantly between the CBL-FC and LBL groups](../claims/cbl-fc-lbl-baseline-equivalence-untested.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Knowledge preparation, Case analysis
+
 ## Related Strategies
 
 - [Use third-party video resources as preassignment work for flipped classrooms to lessen faculty burden](third-party-preassignment-strategy.md)

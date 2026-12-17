@@ -47,6 +47,9 @@ For curriculum planners and medical teachers, the review recommends small-group 
 - [Students trained with virtual patients outperformed a control group that had seen patients in the surgery clinic, with significant differences only in the history-taking area (Vash 2007)](../claims/virtual-patients-better-history-taking-area.md) [+W]
 - [Authentic cases incorporating patient encounters, role-plays or multimedia motivate preclinical students' engagement and support knowledge gains](../claims/cbl-authentic-cases-motivate-engagement-knowledge.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback): Simulation
+
 ## Related Strategies
 
 - [Embed trained simulated patients in teaching and assessment of communication skills, including a longitudinal Year 1 curriculum thread and an SP patient bank](sp-feedback-communication-curriculum-strategy.md)

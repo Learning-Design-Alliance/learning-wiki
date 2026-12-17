@@ -44,6 +44,9 @@ The article recommends lending nano boards to students for at-home experiments, 
 - [The nano board's RGB light sensor supports crude Beer-Lambert spectrometry experiments, including for iPhone owners](../claims/nano-board-rgb-beer-lambert-spectrometry.md) [+W]
 - [A Bluetooth microcontroller paired with a smartphone addresses the three main problems of using smartphones directly in physics experiments](../claims/nano-board-solves-smartphone-teaching-issues.md) [+W]
 
+## Related Patterns
+- [Real-Time Data Representation](../patterns/real-time-data-representation.md): carries out Capture and display
+
 ## Related Strategies
 
 - [Deploy smartphone-based labs as flexible, low-cost complements to traditional labs across classroom, home, and remote settings](smartipl-flexible-low-cost-deployment-strategy.md)

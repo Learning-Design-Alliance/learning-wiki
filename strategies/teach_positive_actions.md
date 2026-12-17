@@ -59,6 +59,9 @@ Positive actions function like any other learnable skill: they benefit from expl
 4. Have learners set personal goals using the positive action and track progress, building self-monitoring routines.
 5. Reinforce the same actions school-wide — in academic lessons, discipline interactions, and family communications — so the behavior is practiced across contexts.
 
+## Related Patterns
+- [Social Emotional Learning](../patterns/social-emotional-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Class Discussion](../elements/class-discussion.md) — class meetings are the primary vehicle for processing positive-action lessons

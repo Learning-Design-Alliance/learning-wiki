@@ -43,6 +43,9 @@ The simulation uses Point and Click interactions and Quests that participants tr
 
 - [Transitioning a realistic simulation to a virtual environment requires refocusing learning objectives from technical skills to non-technical competencies](../claims/virtualization-refocuses-objectives-to-nontechnical-competencies.md) [~W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Misconception-aware contrastive remediation videos triggered by incorrect quiz answers](misconception-aware-contrastive-remediation-videos.md)

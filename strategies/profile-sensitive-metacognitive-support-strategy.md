@@ -48,6 +48,9 @@ The article's practical implications recommend that "students should be provided
 - [Both metacognitive awareness dimensions correlate positively with deep approach and organized studying and negatively with an unreflective approach](../claims/metacognitive-awareness-correlates-approaches-learning.md) [+W]
 - [Three learning profiles emerge among university students: organized-deep, unorganized-deep, and dissonant](../claims/three-learning-profiles-kmeans.md) [+W]
 
+## Related Patterns
+- [Self-Regulated Learning](../patterns/self-regulated-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Provide opportunities for independent practice with repeated cycles of use and structured reflection to strengthen regulatory skills over time](independent-practice-cycles-for-ai-regulation.md)

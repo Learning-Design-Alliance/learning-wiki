@@ -56,6 +56,9 @@ Feedback is among the most powerful influences on achievement, but its effects a
 4. Pair feedback with an immediate opportunity to revise ([Practice](../elements/practice.md)) or a plan for the next attempt
 5. Follow up with a brief [Check-In](../elements/check-in.md) to confirm the learner understood and acted on the feedback
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 - [Action-Oriented Feedback](action-oriented-feedback.md) — the sibling strategy emphasizing that feedback must specify what to do next
 - [Formative Assessment Loops](../patterns/formative-assessment.md) — the pattern in which mastery feedback is the corrective step

@@ -47,6 +47,9 @@ The article's lessons used a paper prototyping activity in which students brains
 - [Students developed mobile CT concepts, practices, and perspectives through app development activities](../claims/students-developed-mobile-ct-competencies.md) [+W]
 - [Students successfully transformed mathematical area formulas into computational representations using blockly components](../claims/students-transform-area-formulas-blockly.md) [+W]
 
+## Related Patterns
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): carries out Ideate
+
 ## Related Strategies
 
 - [Use prototyping tasks to help students unfamiliar with design-mode thinking share incomplete ideas](prototyping-tasks-for-design-mode-thinking-novices.md)

@@ -44,6 +44,9 @@ The article suggests that "the development of online video simulations based on 
 - [No improvement was seen in the 'specificity of instructions and feedback' or 'progression of the practical skill' examination components](../claims/eskills-resource-no-gain-feedback-progression-components.md) [~W]
 - [Participants perceived video as well-suited to displaying clinical procedures, though this was not tested by the intervention](../claims/vp-pbl-video-suited-procedures-perception.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 
 - [Add virtual simulation to the online platform of blended clinical skills courses](virtual-simulation-in-blended-skills-platform.md)

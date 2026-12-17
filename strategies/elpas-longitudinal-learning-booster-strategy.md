@@ -49,6 +49,9 @@ Based on their results, the authors recommend reinforcing patient safety educati
 - [Error reporting confidence and the perceived importance of patient safety in the curriculum did not change significantly after the course](../claims/gapsq-subscales-unchanged-elpas.md) [~W]
 - [Pre-course attitude differences by prior healthcare experience levelled out after the e-learning course](../claims/prior-experience-attitude-differences-levelled-elpas.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Learn, Maintain
+
 ## Related Strategies
 
 - [Supplement e-learning modules with in-person practice and formative OSCEs with feedback](elearning-plus-hands-on-bpm-strategy.md)

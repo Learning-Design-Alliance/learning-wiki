@@ -37,6 +37,9 @@ After the formal training period, the study team established a pathway for conti
 ### Target Learning Goals
 - sustained accuracy in image acquisition and interpretation after training
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Provide ongoing objective feedback and structured, supervised POCUS training to maintain emergency physicians' competencies](ongoing-objective-feedback-pocus-training.md)

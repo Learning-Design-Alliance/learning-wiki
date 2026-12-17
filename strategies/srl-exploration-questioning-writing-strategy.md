@@ -43,6 +43,9 @@ The article concludes that when students are exposed to "learning through explor
 
 - [Stress-exposed adolescents fail to follow the optimal exploratory strategy of initial indiscriminate responding](../claims/early-stress-reduced-exploration-learning-task.md) [~W]
 
+## Related Patterns
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): carries out Elicit questions
+
 ## Related Strategies
 
 - [One-Sentence Response](one-sentence_response.md)

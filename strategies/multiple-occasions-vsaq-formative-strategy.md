@@ -47,6 +47,9 @@ The article recommends implementing "multiple occasions with at least two format
 - [In ISF-VSAQ path analysis, the second-attempt self-reflected understanding level directly affects final MCQ score (β = 0.25, p = 0.033), while passing the VSAQ does not](../claims/understanding-level-predicts-mcq-not-vsaq-score.md) [+W]
 - [VSAQ scores differ by self-reflected understanding tertile on both attempts (η² = 0.44 and 0.45), and overall understanding scores rose from first to second attempt (d = 0.24)](../claims/vsaq-scores-stratified-understanding-tertiles.md) [+W]
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Low-stakes quiz
+
 ## Related Strategies
 
 - [Balance retrieval effort and retrieval success by adding feedback, repeated spaced retrieval, and hybrid question formats to VSAQ practice](balance-retrieval-effort-success-strategies.md)

@@ -49,9 +49,6 @@ A grading pipeline in which GPT-4o grades student written explanations against a
 - [GPT-4o significantly outperformed GPT-3.5 on every grading measure under all prompt versions for Question 1, and outperformed it across all conditions for Questions 2 and 3](../claims/gpt4o-outperforms-gpt35-grading.md) [+W]
 - [Preliminary re-testing found scaffolded COT unstable across runs while GPT-4o in chat mode reliably reached about 75% agreement using Detailed-Rubric COT](../claims/gpt4o-chat-mode-detailed-rubric-reliability.md) [~W]
 
-## Patterns Used
-- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): structuring the grading workflow so criteria and the AI's constrained role are fixed first (binary rubric, replaceable prompt template), GPT-4o generates only scores/feedback within that role, and human graders evaluate the AI's grading—using the entropy confidence index to route low-confidence cases for human review and final decision
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Submit written explanation** (submit work): [Submission](../elements/submission.md). The learner's written problem-solving explanation enters the pipeline as the student response.

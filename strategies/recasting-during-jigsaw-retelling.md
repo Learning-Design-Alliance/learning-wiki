@@ -42,6 +42,9 @@ The study's treatment involved organizing learners into jigsaw task teams where 
 - [Incidental focus on form improves accuracy of pronouns and tenses](../claims/incidental-fof-improves-pronoun-tense-accuracy.md) [+W]
 - [Incidental focus on form has no effect on the accuracy of prepositions](../claims/incidental-fof-no-effect-on-prepositions.md) [+W]
 
+## Related Patterns
+- [Fostering Communities of Learning (FCL)](../patterns/fostering-communities-of-learning-fcl.md): carries out Teach in jigsaw groups
+
 ## Related Strategies
 - 
 

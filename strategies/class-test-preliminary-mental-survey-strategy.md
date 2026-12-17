@@ -43,6 +43,9 @@ The article recommends giving a set of standardized group class tests to an enti
 - [If the lowest half of the home children as ranked by class tests had been individually tested, all feeble-minded cases and almost all definitely backward cases would have been detected](../claims/testing-lowest-half-detects-all-feeble-minded.md) [+W]
 - [Against Stanford Binet criteria for 300 grade 3–6 children, the mental index correlated .47, the educational index .52, crude score with mental age .80, mental with educational index .62, and Difference with I.Q. .21](../claims/binet-agreement-correlations.md) [~W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 - 
 

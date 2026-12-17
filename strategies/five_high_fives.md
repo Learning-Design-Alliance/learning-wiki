@@ -60,6 +60,9 @@ The activity pairs whole-body movement with a genuine mathematical puzzle, so it
 6. Guide students toward the key insight — every high-five involves two people, so the total must split evenly — using [Act It Out](../elements/act-it-out.md) with a small demonstration group if needed.
 7. Extend: ask what happens with four or six high-fives, and why; for older students, introduce the vertex-and-edge representation.
 
+## Related Patterns
+- [Analog Enactment Game](../patterns/analog-enactment-game.md): carries out the whole pattern
+
 ## Related Strategies
 - [Act It Out](act_it_out.md) — the same embodied-modeling move applied to word problems and processes
 - [Acting-Role-Play](acting-role-play.md) — dramatizing structure through physical movement

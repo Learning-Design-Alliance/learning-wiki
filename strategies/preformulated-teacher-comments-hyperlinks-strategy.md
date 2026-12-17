@@ -46,6 +46,9 @@ After each free-text student answer, the VP presents a short preformulated teach
 - [Final-semester medical students reported that a primary care virtual patient supported self-directed learning and stimulated reflection](../claims/vp-primary-care-supports-self-directed-learning-student-reports.md) [+W]
 - [Students found the VP model structure easy to follow and flexible across program levels](../claims/vp-structure-easy-to-follow-student-reports.md) [+W]
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Immediate clarification
+
 ## Related Strategies
 - 
 

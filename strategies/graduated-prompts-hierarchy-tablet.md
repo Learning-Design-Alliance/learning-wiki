@@ -42,6 +42,9 @@ The dynamic training procedure provides standardized prompts in a "gradual, hier
 - [Dynamic training shifts children's verbal explanations: fewer non-inductive and more full-inductive explanations, but no significant change for no-answer or partial-inductive categories](../claims/dynamic-training-verbal-explanation-shifts.md) [+W]
 - [Condition and initial ability are the strongest predictors of gain scores; trained children with lower initial ability, and trained higher-ability children with lower auditory working memory, improved most](../claims/predictors-of-dynamic-testing-gains.md) [+W]
 
+## Related Patterns
+- [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): carries out Coach and scaffold contingently
+
 ## Related Strategies
 
 - [Scaffolded Instruction](scaffolded_instruction.md)

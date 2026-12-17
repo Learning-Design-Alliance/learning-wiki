@@ -50,6 +50,9 @@ During resuscitation training, give learners a feedback device that displays com
 - [Some accelerometer-based and AED-integrated audiovisual feedback devices improved certain CPR parameters but reduced compression depth](../claims/some-feedback-devices-reduce-compression-depth.md) [~W]
 - [An augmented-reality CPR training application did not improve CPR quality compared with a standard audio-visual feedback manikin](../claims/ar-cpr-training-no-improvement-over-manikin.md) [-W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - Truecpr Feedback Device

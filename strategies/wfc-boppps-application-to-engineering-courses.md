@@ -46,6 +46,9 @@ The authors recommend that the "W + flipped classroom" teaching design combined 
 - [Students and teachers reported improved autonomous learning, participation, and peer interaction in interviews after the integrated course](../claims/wfc-boppps-interviews-autonomous-learning.md) [+W]
 - [Critical thinking gains concentrated in seeking truth, open-mindedness, confidence, curiosity, and cognitive maturity, with no significant gains in analytical skills or systematic capabilities](../claims/wfc-boppps-critical-thinking-dimensions-mixed.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Integrate BOPPPS, flipped classroom, and case-based learning into a single pedagogical model for residency training](integrate-boppps-fc-cbl-single-model-residency.md)

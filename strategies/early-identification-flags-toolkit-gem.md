@@ -49,6 +49,9 @@ The article applies the flag toolkit developed for the Nottingham undergraduate 
 - [Students with poorer first degrees (2.2 or 3rd class) were more likely to be in the struggler study group](../claims/poorer-first-degree-predicts-gem-struggling.md) [+W]
 - [Students whose problems were confined to the clinical years were undetectable by early-course flags](../claims/clinical-problems-group-undetectable-early.md) [-M]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Routinely monitor combined academic and non-academic markers to trigger early targeted support for struggling students](routine-flag-monitoring-early-support-strategy.md)

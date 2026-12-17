@@ -46,6 +46,9 @@ Design training modules according to deliberate practice theory, which "posits t
 - [Nurses report competency enhancement in pain assessment through PainScan training](../claims/qualitative-competency-enhancement-painscan.md) [+W]
 - [Clearest LLM-teaching signals appear in settings with clearly defined tasks, immediate feedback, and repeated practice, such as simulated patients and structured feedback](../claims/llm-teaching-benefits-task-defined-feedback-settings.md) [+M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Simulation Based Medical Training](simulation-based-medical-training.md)

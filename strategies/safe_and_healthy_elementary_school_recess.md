@@ -60,6 +60,9 @@ Structured recess leverages the fact that social skills and self-regulation are 
 6. Debrief: use brief [whole-class sharing](../elements/whole-class-sharing.md) or morning-meeting [check-ins](../elements/check-in.md) to name what worked, resolve lingering disputes, and connect recess norms to classroom expectations.
 7. Monitor and iterate: track activity levels, incident reports, and student feedback; adjust game offerings and roles.
 
+## Related Patterns
+- [Social Emotional Learning](../patterns/social-emotional-learning.md): carries out Coached real use
+
 ## Related Strategies
 
 - [Active Recess](active-recess.md) — the overlapping strategy of raising physical activity levels during recess; safe-and-healthy recess adds the social-climate and conflict-resolution layer

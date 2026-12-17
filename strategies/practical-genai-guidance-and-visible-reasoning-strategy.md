@@ -42,6 +42,9 @@ The article's participants recommended institutional support centered on practic
 
 - [Students' open-response institutional-support recommendations centre on practical GenAI guidance and preserving independent thinking](../claims/student-recommendations-guidance-and-independent-thinking.md) [+W]
 
+## Related Patterns
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): carries out Compare
+
 ## Related Strategies
 
 - [Teach AI literacy as epistemic calibration and design assessment that preserves visible spaces for human reasoning and ownership](ai-literacy-epistemic-calibration-assessment-strategy.md)

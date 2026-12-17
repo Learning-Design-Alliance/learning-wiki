@@ -46,6 +46,9 @@ The article recommends that each tutorial problem be matched with paired problem
 - [Preliminary evaluations show that a majority of students unable to solve tutorial problems without help can solve similar problems after working through the video tutorial](../claims/video-tutorials-enable-solving-similar-problems.md) [+W]
 - [Physics learning is context-dependent: beginning students may not map a principle learned in one context (spinning ballerina) onto an isomorphic problem in another context (collapsing neutron star)](../claims/context-dependence-physics-transfer.md) [+W]
 
+## Related Patterns
+- [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): carries out Homework
+
 ## Related Strategies
 
 - [Use isomorphic problem pairs in instruction and discuss or require justification of their isomorphism](isomorphic-problem-pairs-instruction-strategy.md)

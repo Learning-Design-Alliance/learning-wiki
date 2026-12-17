@@ -46,6 +46,9 @@ A concrete strategy for elementary social studies: gather local wisdom material 
 - [Teachers and students judge the local-wisdom-based model feasible in one-on-one and small-group trials, with CVR > 0 on all items](../claims/local-wisdom-model-user-trial-feasibility.md) [+W]
 - [Baseline social studies learning in the two Muna elementary schools was non-contextual, with low student interest and very low social attitudes](../claims/muna-baseline-noncontextual-low-attitudes.md) [+W]
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate
+
 ## Related Strategies
 - 
 

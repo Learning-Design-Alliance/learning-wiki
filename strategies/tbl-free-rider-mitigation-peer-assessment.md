@@ -44,6 +44,9 @@ The authors identify the "free-rider" phenomenon in teams as a threat to TBL lea
 - [Game-structured forced collaboration prevented free riding and made continuous information sharing the most important learning outcome](../claims/forced-collaboration-prevents-free-riding.md) [+M]
 - [In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than methods without such rewards](../claims/cooperative-learning-group-rewards-and-individual-accountability.md) [+M]
 
+## Related Patterns
+- [Cooperative Learning](../patterns/cooperative-learning.md): carries out Set interdependence and accountability
+
 ## Related Strategies
 
 - [Team Based Learning](team-based-learning.md)

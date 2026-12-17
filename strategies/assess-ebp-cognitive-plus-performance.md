@@ -44,6 +44,9 @@ Following the CREATE recommendation, the study assessed EBP knowledge and skills
 - [The group-by-time interaction was significant for general EBP knowledge and Fresno Test scores but not for the ACE test](../claims/group-time-interaction-ebp-outcomes.md) [+W]
 - [A longitudinal multifaceted EBM curriculum for medical students significantly increased Berlin questionnaire and Fresno test knowledge scores over two and three years](../claims/west-longitudinal-ebm-curriculum-knowledge-gains.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 - 
 

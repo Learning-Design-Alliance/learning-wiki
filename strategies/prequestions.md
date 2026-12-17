@@ -57,6 +57,9 @@ Prequestions work through two complementary mechanisms: they activate relevant p
 4. Proceed directly into instruction that explicitly resolves each prequestion, referencing learners' guesses ([Advance Organizers](../elements/advance-organizers.md) can frame this structure).
 5. Revisit the same questions after instruction as a closing check, converting them into [Retrieval Practice](retrieval-practice-activities.md).
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Embedded prompt
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — prequestions serve double duty as activation when they connect to learners' existing experience

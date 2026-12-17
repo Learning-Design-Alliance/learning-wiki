@@ -108,9 +108,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Programmed Instruction](../patterns/programmed-instruction.md): small steps with response and feedback inside self-paced material. This cycle works at the scale of weeks, around whole chunks of content, with cumulative items drawn from earlier units.
 
 ## Examples
-- [Structure the preclinical curriculum with frequent testing, intentional repetition, and explicit exam/study skills instruction](../designs/frequent-testing-repetition-curriculum-structure.md)
-- [Cumulative assessment program of the University of Groningen bachelor's medical curriculum](../designs/groningen-cumulative-assessment-program.md)
-- [Horn-Ashbaugh Speller weekly curriculum: distributed practice and retrieval practice with pretesting, self-testing, and spaced review](../designs/horn-ashbaugh-speller-weekly-cycle.md)
 - [Spiral curriculum design for pre-clerkship medical education grounded in spaced repetition, active recall, and the testing effect](../designs/spiral-curriculum-adult-learning-design.md)
 - [Weekly formative midterm course pattern with creative grading, feedback, and metacognitive pep talks](../designs/weekly-formative-midterm-course-pattern.md)
 

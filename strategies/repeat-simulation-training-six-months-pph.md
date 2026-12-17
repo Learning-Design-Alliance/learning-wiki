@@ -46,6 +46,9 @@ The authors conclude that simulation-trained providers' skills "remain effective
 - [Simulation-trained providers scored significantly higher than theory-only providers on all three OSCEs at immediate, 3-month and 6-month assessments (p < 0.05)](../claims/osce-skills-significantly-better-in-simulation-group.md) [+M]
 - [One-time educational interventions show transient effects, with knowledge and performance declining within months of initial training](../claims/one-time-education-transient-effects-infection-control.md) [+M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Provide regular refresher sessions and periodic reassessment to sustain caregiver emergency-response skills over time](refresher-sessions-sustain-caregiver-skills.md)

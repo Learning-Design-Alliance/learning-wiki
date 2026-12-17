@@ -39,6 +39,9 @@ To facilitate information retrieval in a field with no shared vocabulary, the re
 ### Affordances
 - [Abr Definition Community Based Inquiry](../research-methods/arts-based-research-abr.md)
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Guided search
+
 ## Related Strategies
 
 - [Direct Instruction: Keyword Search](direct_instruction-keyword_search.md)

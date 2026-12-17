@@ -42,6 +42,9 @@ Students convert a twenty-sided die roll into a quantum measurement outcome by c
 - [Replicating a study many times by simulation lets students evaluate error probabilities and distinguish a single study from a collection of estimates](../claims/replication-teaches-error-probabilities.md) [+W]
 - [A bias-free experimental-probability subcategory (o**) emerged only in the die-rolling task](../claims/o-star-star-law-of-large-numbers.md) [+W]
 
+## Related Patterns
+- [Analog Enactment Game](../patterns/analog-enactment-game.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use active-learning techniques throughout — dice-rolling, think–pair–share, and role-playing — to elicit and combat probability misconceptions](dice-rolling-think-pair-share-roleplay-strategy.md)

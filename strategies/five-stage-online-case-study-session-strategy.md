@@ -52,6 +52,9 @@ Five stages: case setting, playing, discussion, summary, and writing. Teachers s
 - [Students rated the online case-study MOOC mode higher than offline teaching for interest, problem solving, communication and clinical thinking, team cooperation, and independent innovation](../claims/online-case-mooc-satisfaction-engagement-higher.md) [+W]
 - [Satisfaction with strengthening theoretical understanding was lower in the online mode but the difference was not statistically significant](../claims/theoretical-understanding-satisfaction-lower-not-significant.md) [~W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Debriefing](debriefing.md)

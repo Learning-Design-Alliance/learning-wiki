@@ -42,6 +42,9 @@ In its future-directions section the article recommends that interventions "coul
 
 - [Children randomly assigned to play the magnitude comparison card game at home did not significantly improve their numerical skills relative to children who played the shape game](../claims/number-card-game-no-numerical-gains.md) [+W]
 
+## Related Patterns
+- [Game-Based Mastery Learning](../patterns/game-based-mastery-learning.md): carries out Placement
+
 ## Related Strategies
 
 - [Determine children's ability level at program start and adaptively match instruction, for example via dynamic testing](adaptive-dynamic-testing-at-program-start.md)

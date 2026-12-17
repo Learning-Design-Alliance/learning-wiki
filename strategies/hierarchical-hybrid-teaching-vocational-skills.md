@@ -48,6 +48,9 @@ The article's practical implications recommend that vocational instructors adopt
 - [Video review scaffolds self-regulated learning, and hands-on activity groups show greater self-regulation than virtual simulation groups](../claims/video-review-scaffolds-self-regulated-learning.md) [+W]
 - [Video review produces more structured reflective behavior patterns, with modality-specific video interaction sequences](../claims/video-review-structured-reflective-behavior-patterns.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use virtual simulations to enhance cognitive learning while prioritizing in-person laboratory sessions for psychomotor and technical skills](virtual-simulations-cognitive-in-person-psychomotor.md)

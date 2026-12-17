@@ -48,6 +48,9 @@ The authors conclude that "implementing programs such as Second Step in schools 
 - [Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic achievement](../claims/sel-programs-improve-behavior-and-achievement.md) [~M]
 - [SEL programs improve social emotional skills](../claims/sel-programs-improve-social-emotional-skills.md) [+M]
 
+## Related Patterns
+- [Social Emotional Learning](../patterns/social-emotional-learning.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

@@ -43,6 +43,9 @@ Instruction across all QLP tiers is anchored in observable quantum phenomena —
 
 - [The QLP is a conceptual proposal whose effectiveness requires future empirical evaluation](../claims/qlp-requires-empirical-evaluation.md) [+W]
 
+## Related Patterns
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Minimum viable implementation: adopt QLP Tiers 1–2 in one course with free platforms and a pre/post concept inventory](qlp-minimum-viable-implementation.md)

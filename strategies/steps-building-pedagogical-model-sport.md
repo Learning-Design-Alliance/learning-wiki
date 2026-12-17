@@ -42,6 +42,9 @@ The article offers practical recommendations aimed at building a pedagogical mod
 ## Claims
 
 
+## Related Patterns
+- [Modeling Cycle](../patterns/modeling-cycle.md): carries out Model construction
+
 ## Related Strategies
 - 
 

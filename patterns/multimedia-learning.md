@@ -108,6 +108,15 @@ Ask for four facts when the brief omits them: **who controls the pace** (system-
 - *Does adding a picture help at all?* [Words with graphics beat words alone on transfer](../claims/generative-processing-principles-mayer-2008.md) [+M], qualified by [instructional visuals did not affect test performance](../claims/instructional-visuals-no-effect-test-performance-or-test-explain-accuracy.md) [~M]
 - *Will learners use pause and replay?* [Strategy guidance beats unguided learner control](../claims/strategy-guidance-beats-unguided-learner-control-immediate.md) [+M]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Elicit briefly** (elicit): [Self-Explanation](../elements/self-explanation.md). Have the learner explain or sketch how the thing works, or predict a change, before the lesson and record the response.
+2. **Decide whether a picture has a job** (decide): no wiki element named. Check whether the explanation concerns a structure, process or spatial relation the learner cannot yet describe before adding a picture.
+3. **Configure the candidate** (configure): [Multimedia Instruction](../elements/multimedia-instruction.md). Set pretraining, picture type, label placement, narration-versus-text split, and pause points, then record exactly what was delivered.
+4. **Observe and choose the next activity provisionally** (observe): no wiki element named. Read the learner's response against the observation table and vary one feature at a time.
+5. **Reobserve** (reobserve): no wiki element named. Check a new representative task under the agreed aids, criterion and horizon, revising the configuration rather than adding more media if the response disagrees.
+6. **Withdraw support across sessions** (fade): no wiki element named. Lengthen segments, drop pretraining and offer narration on request once the learner answers a new what-if question unaided twice.
+
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-01 (maintainer's decision); reread 2026-10-15: every claim listed here then was worked into the model above (configuration rules, situation rows or scope). -->
 <!-- Reread 2026-10-19 (wave 2): of the 45 bullets then here and in a linker-added "## Claims" section, 33 claims were worked into the model above (configuration rules, sequence steps 3 and 6, the observation table, situation rows, the evidence-by-question list); the rest stay below with a note. The SOL lesson-sequence design moved to Examples. -->

@@ -43,6 +43,9 @@ The article's classroom procedure runs the experiment before the correlated cont
 - [86% of students said the Arduino-based experiment contributed significantly to learning the content presented](../claims/86-percent-experiment-contributed-significantly-learning.md) [+W]
 - [Students' spontaneous questions during the experiments showed investigative engagement and transfer of concepts to everyday situations](../claims/student-questions-investigative-engagement-arduino-experiments.md) [+W]
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Learning Cycles](learning-cycles.md)

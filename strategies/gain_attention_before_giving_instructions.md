@@ -71,6 +71,9 @@ Attention is a prerequisite for instruction: information arriving while learners
 5. Follow through consistently; if attention drifts mid-instruction, re-signal rather than continuing.
 6. Periodically refresh or rotate the signal if responsiveness declines.
 
+## Related Patterns
+- [Gagné's 9 Events of Instruction](../patterns/gagnes-9-events-of-instruction.md): carries out Gain attention
+
 ## Related Strategies
 - Establishing and teaching classroom routines — the attention signal is one instance of a broader routine system; consistency across routines is what makes any single cue work
 - Wait time after questions — like the attention signal, it structures the timing of teacher talk relative to student processing

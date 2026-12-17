@@ -45,6 +45,9 @@ The article recommends preparing CSA implementation by structuring assessment me
 - [Most surveyed Doctors of Korean Medicine (81.9%) agree that a clinical skills assessment should be introduced in the national licensure examination](../claims/dkm-survey-819-agree-csa-necessary.md) [+W]
 - [Headache, lower back pain, chronic abdominal pain, dizziness, and tingling/paresthesia were the most requested patient encounter test topics, with priorities varying by training and institution](../claims/patient-encounter-topics-headache-top.md) [+W]
 
+## Related Patterns
+- [Competency-Based Learning](../patterns/competency-based-learning.md): carries out Map the competencies
+
 ## Related Strategies
 
 - [Advance PMSC training through explicit competency definitions, structured workplace-based learning, competency-oriented assessment, national training modules, and faculty development.](strategy-advance-pmsc-cbme-framework.md)

@@ -43,6 +43,9 @@ For future implementation, the authors propose a governance-oriented credentiali
 - [Confidence retention at last follow-up was variable, with some technical steps showing limited retention without ongoing practice](../claims/neurosave-variable-retention-followup.md) [+W]
 - [Lack of standardised universally adopted training curricula persists across the literature](../claims/lack-standardised-training-curricula-heterogeneity.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove (assess to standard): Performance-Based Assessment
+
 ## Related Strategies
 
 - [Pair cadaveric workshops with a longitudinal pathway of refreshers, mentorship and task trainers to consolidate skills](neurosave-longitudinal-refreshers-mentorship-strategy.md)

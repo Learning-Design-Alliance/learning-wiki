@@ -46,6 +46,9 @@ Extra assignments implement the contract component of LBCG through a lifecycle: 
 - [In two iterations of an LBCG physics course, all students remained enrolled and core assignment completion was high, with all missed core assignments in iteration two attributable largely to one student](../claims/lbcg-high-core-completion-two-iterations.md) [+W]
 - [Students who responded to end-of-semester questionnaires commented favorably on the LBCG scheme, with no critical comments on it in either iteration](../claims/lbcg-positive-student-feedback.md) [+W]
 
+## Related Patterns
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): carries out Propose and refine
+
 ## Related Strategies
 
 - [Contract Grading](contract_grading.md)

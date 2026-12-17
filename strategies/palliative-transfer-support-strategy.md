@@ -43,6 +43,9 @@ The authors recommend that palliative care education should not be treated as a 
 - [Students perceived barriers to transfer in four areas: their student status, qualified nurses, the practice setting, and patients and family caregivers](../claims/palliative-transfer-barriers.md) [+W]
 - [Students identified the palliative care course competencies, supportive qualified nurses and supportive family caregivers as facilitators of learning transfer](../claims/palliative-transfer-facilitators.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Incorporate palliative care into nursing curricula and provide regular palliative care training and continuing education for nurses](regular-palliative-care-training-and-curriculum-incorporation.md)

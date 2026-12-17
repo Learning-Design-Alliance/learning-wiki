@@ -36,6 +36,9 @@ Instructors in the case study courses assigned guided lecture outlines or note-t
 ### Target Learning Goals
 - Extracting information from lecture videos and maintaining steady engagement with course content
 
+## Related Patterns
+- [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): carries out Guided viewing
+
 ## Related Strategies
 
 - [Micro Flipped Classroom](micro_flipped_classroom.md)

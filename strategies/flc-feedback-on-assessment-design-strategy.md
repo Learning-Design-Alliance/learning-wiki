@@ -42,6 +42,9 @@ The article's cases suggest that professional development programs support uptak
 - [Interactions inside the Fellowship support material design through sharing ideas and feedback, while interactions outside the Fellowship can hinder implementation of new ideas](../claims/social-interactions-inside-outside-flc.md) [+W]
 - [Assessment-instructional alignment, material placement and instructional participation, and social interactions are cross-case themes influencing faculty uptake of 3DL](../claims/three-themes-faculty-uptake-3dl-flc.md) [+W]
 
+## Related Patterns
+- [Professional Development](../patterns/professional-development.md): carries out feedback in coaching cycles
+
 ## Related Strategies
 - 
 

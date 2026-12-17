@@ -59,6 +59,9 @@ Media literacy instruction works best when it teaches specific, transferable eva
 5. Move to [Argumentation](../elements/argumentation.md): learners justify credibility judgments with evidence and critique peers' evaluations
 6. Culminate in media creation for an [Authentic Audience](../principles/authentic-audiences-purposes.md) so learners experience persuasive intent from the producer's side
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 
 - [A Finder's Guide to Facts](a_finders_guide_to_facts.md) — a structured protocol for evaluating factual claims that operationalizes media literacy in the classroom

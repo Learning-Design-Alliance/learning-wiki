@@ -49,6 +49,9 @@ The article recommends that, after the pandemic shift to full distance learning,
 - [Perceived efficiency had the highest odds ratio among factors associated with students' preference for distance learning](../claims/efficiency-highest-odds-ratio-distance-learning-preference.md) [+W]
 - [First-year dental students showed higher preference for distance learning than their senior students](../claims/year-of-study-influences-distance-learning-preference.md) [~W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Blended Learning](../patterns/blended-learning.md)

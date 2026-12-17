@@ -63,6 +63,9 @@ PBL enacts [Active Learning](../principles/active-learning.md) by placing learne
 6. **Require articulation of reasoning.** Have groups present solutions and defend their mathematical choices [Articulation](../elements/articulation.md), ideally to an authentic audience beyond the teacher.
 7. **Debrief and consolidate.** After the product is complete, explicitly connect the project experience to the generalizable mathematics, so knowledge detaches from the specific context.
 
+## Related Patterns
+- [Project-Based Learning](../patterns/project-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Anchored Instruction](../patterns/anchored-instruction.md) — the broader pattern of situating learning in a realistic problem context; PBL in math is an extended form of it

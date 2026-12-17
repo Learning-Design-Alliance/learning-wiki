@@ -40,6 +40,9 @@ For courses larger than the 39-participant program, the authors recommend a semi
 
 - [Personalized email reminders raised the probability of being on time with online coursework by an estimated 14 percentage points (95% CI 3%-25%) compared with general reminders among adult professionals](../claims/personalized-reminders-increase-ontime-probability.md) [+M]
 
+## Related Patterns
+- [Mentor Support in Self-Paced Online Learning](../patterns/mentor-support-in-self-paced-online-learning.md): carries out Triggered outreach
+
 ## Related Strategies
 
 - [Align AI learning-support communication and nudges with empirically observed usage windows and adapt support to learner groups](align-ai-support-nudges-observed-usage-windows.md)

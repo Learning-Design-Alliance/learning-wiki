@@ -47,6 +47,9 @@ The article recommends reallocating ultrasound training resources based on its f
 - [Years of musculoskeletal ultrasound experience correlate positively with pre- and post-course self-reported confidence but negatively with self-reported confidence improvement](../claims/usg-experience-confidence-correlations.md) [+W]
 - [Weekly ultrasound-guided injection volume correlates moderately with pre-course confidence, weakly with post-course confidence, and negatively with confidence improvement](../claims/weekly-injection-volume-confidence-correlations.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Pair cadaveric workshops with a longitudinal pathway of refreshers, mentorship and task trainers to consolidate skills](neurosave-longitudinal-refreshers-mentorship-strategy.md)

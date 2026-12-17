@@ -42,6 +42,9 @@ For closed-source LLM misconception generation, the article systematically evalu
 - [Qwen 2.5 7B performs comparably to Claude Sonnet 4.5 for dialogue-based misconception diagnosis despite being much smaller](../claims/qwen-7b-comparable-to-claude-misconception-diagnosis.md) [+W]
 - [Semantic similarity between predicted and true misconceptions does not guarantee mathematical coherence](../claims/semantic-similarity-not-mathematical-coherence.md) [-W]
 
+## Related Patterns
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): carries out Constrained AI output
+
 ## Related Strategies
 
 - [Calibrate LMM danmaku generation with explicit length, frequency, count, and highlight constraints derived from prior danmaku research](calibrated-danmaku-generation-constraints.md)

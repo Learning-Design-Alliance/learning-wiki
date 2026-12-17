@@ -58,6 +58,9 @@ Embedded questions work primarily as retrieval practice: answering a question ab
 5. Follow the video with an application task ([Practice](../elements/assessment.md)) so quiz performance feeds into use, not just recall.
 6. Review platform analytics to find segments with high error rates and revise those segments.
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Embedded prompt, Immediate clarification
+
 ## Related Strategies
 
 - [Retrieval Practice](retrieval-practice-activities.md) — the testing effect is the core mechanism; embedded questions are retrieval practice delivered in-video

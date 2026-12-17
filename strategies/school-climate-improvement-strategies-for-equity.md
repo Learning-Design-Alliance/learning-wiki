@@ -43,6 +43,10 @@ The article recommends that because within-school racial gaps contribute most to
 
 - [A racial school-climate gap exists: White and Asian students generally report higher safety, support, and connectedness than African American, American Indian, and Hispanic students](../claims/racial-school-climate-gap-students.md) [+W]
 
+## Related Patterns
+- [Positive Behavioral Interventions And Supports](../patterns/positive-behavioral-interventions-and-supports.md): carries out the whole pattern
+- [Social Emotional Learning](../patterns/social-emotional-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Provide universal schoolwide supports for educator wellbeing through peer-to-peer structures, leader actions, and shared community norms](universal-schoolwide-educator-wellbeing-supports.md)

@@ -48,6 +48,9 @@ Participants and authors propose concrete teaching activities: dedicated lecture
 - [Interns expressed a low sense of responsibility towards lymphoedema care, deferring to seniors or specialists they could not identify](../claims/intern-low-responsibility-lymphoedema-care.md) [+W]
 - [A discord exists between what interns recall being taught about lymphoedema and what the literature suggests newly graduated doctors should know](../claims/discord-recalled-teaching-expected-lymphoedema-knowledge.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Learn
+
 ## Related Strategies
 
 - [Integrate targeted one-hour interactive online lectures on common orofacial conditions into continuing dental education, with periodic reinforcement](targeted-online-lecture-continuing-dental-education.md)

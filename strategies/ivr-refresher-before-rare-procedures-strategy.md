@@ -39,6 +39,9 @@ The article recommends immersive virtual reality simulation as an adjunctive ref
 - Visuospatial understanding of distorted three-dimensional anatomy
 - Fluoroscopic localization and screw placement
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Integrate IVR as warmup or refresher training with self-guided or peer-to-peer debriefs followed by facilitated large-group debriefing](ivr-warmup-refresher-self-guided-debrief-strategy.md)

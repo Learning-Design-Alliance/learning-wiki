@@ -40,9 +40,6 @@ A required pre-clerkship curriculum for OMS III students in the Clinical Clerksh
 - [Efast Curriculum Student Perceived Confidence Knowledge Gains](../claims/efast-curriculum-student-perceived-confidence-knowledge-gains.md) [+M]
 - [Simulated Environment Valued Efast Training](../claims/simulated-environment-valued-efast-training.md) [+M]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing the hands-on EFAST exam as didactic pre-learning, then feedback-rich practice with standardized patients, then an OSCE performance assessment before students enter supervised clerkship use
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Didactic sessions** (teach): [Conceptual Overviews](../elements/conceptual-overviews.md). Delivers two 50-minute didactic sessions presenting the EFAST exam before hands-on work.

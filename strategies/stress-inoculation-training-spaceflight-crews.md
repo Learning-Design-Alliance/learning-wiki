@@ -36,6 +36,9 @@ The review recommends stress inoculation training, drawn from high-tempo operati
 ### Target Learning Goals
 - anticipating stress responses, coping under uncertainty, emotional regulation, resilience under fatigue
 
+## Related Patterns
+- [Stress Inoculation Training](../patterns/stress-inoculation-training.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Phase-based behavioral readiness training spanning pre-flight, in-flight, and post-flight](phase-based-behavioral-readiness-training.md)

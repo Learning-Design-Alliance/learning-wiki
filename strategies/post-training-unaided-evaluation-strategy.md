@@ -42,6 +42,9 @@ To determine whether improvements are retained independently of AI support, the 
 - [Exposure to AI-assisted training did not impair students' independent radiographic interpretation when AI support was removed](../claims/ai-training-did-not-impair-independent-interpretation.md) [+W]
 - [The decisive empirical test of AI-augmented instruction frameworks is whether students retain representational competence when AI support is withdrawn](../claims/withdrawal-condition-ai-instruction-frameworks.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove (assess to standard)
+
 ## Related Strategies
 
 - [Sequence future adult-learning evaluation from usability observation to assistance-condition comparison with supervised independent assessment](praxis-future-evaluation-sequence.md)

@@ -43,6 +43,9 @@ Because roughly a quarter million students enroll in introductory astronomy each
 - [At least 300,000 students take introductory astronomy annually in the United States, with 33 to 42 percent doing so at a community college](../claims/astro101-enrollment-300k-community-college-share.md) [+W]
 - [Two-thirds or more of Astro 101 students report a non-STEM major or area of interest, and up to 40% of introductory science students plan to become licensed teachers](../claims/astro101-students-nonstem-majors-future-teachers.md) [+W]
 
+## Related Patterns
+- [Dialogic Deliberation of Authentic Controversial Issues](../patterns/dialogic-deliberation-of-authentic-controversial-issues.md): carries out Build disciplinary grounding, Construct arguments
+
 ## Related Strategies
 - 
 

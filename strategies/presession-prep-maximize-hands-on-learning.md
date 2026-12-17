@@ -43,6 +43,9 @@ Residents received all handouts by email one week before sessions and were requi
 - [Pediatric residents rated the three-session NICU boot camp highly useful, with 86.95% combined very/extremely useful responses for the overall program](../claims/nicu-boot-camp-high-usefulness-ratings.md) [+W]
 - [Most residents (80.40%) agreed that holding the boot camp prior to each NICU rotation would be useful](../claims/residents-support-repeat-boot-camp-each-rotation.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Knowledge preparation
+
 ## Related Strategies
 
 - [Implement a two-stage integrated PBL process: pre-class preparation, in-class group case discussion, self-study, and next-class group reporting](integrated-pbl-session-implementation-strategy.md)

@@ -36,6 +36,9 @@ The article recommends that virtual simulation complement physical training for 
 ### Target Learning Goals
 - complex procedural skill mastery before live clinical practice
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Virtual Reality Training](virtual-reality-immersive-training.md)

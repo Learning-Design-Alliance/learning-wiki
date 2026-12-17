@@ -57,6 +57,9 @@ Self-reflection on identity functions as a form of [Activation](../principles/ac
 4. Connect insights to practice: identify specific facilitation moves (question framing, response to student comments, curriculum choices) that your identity position makes easier or harder.
 5. Revisit and reassess periodically; treat identity reflection as ongoing inquiry rather than a completed credential.
 
+## Related Patterns
+- [Assumption Surfacing and Revision](../patterns/assumption-surfacing-and-revision.md): carries out Surface beliefs
+
 ## Related Strategies
 
 - [Active Listening](active-listening.md) — the facilitation stance that identity reflection prepares educators to adopt

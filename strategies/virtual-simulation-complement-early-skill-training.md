@@ -47,6 +47,9 @@ The article recommends combining virtual simulation with traditional training ra
 - [Virtual simulation training reduced incisor buccolingual bracket deviation by approximately 32.69% compared with traditional training](../claims/virtual-simulation-reduced-incisor-buccolingual-deviation.md) [+W]
 - [Virtual simulation training reduced incisor mesiodistal bracket placement deviation compared with traditional training in a pilot RCT](../claims/virtual-simulation-reduced-incisor-mesiodistal-deviation.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Incorporate VR-based simulation training into spine surgery residency curricula as an adjunct to traditional methods](incorporate-vr-training-into-residency-curricula-strategy.md)

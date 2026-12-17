@@ -37,6 +37,9 @@ The article recommends beginning F2F sessions with a quick verification quiz or 
 - preparation for classroom learning
 - identification of misconceptions
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Pre-assessment
+
 ## Related Strategies
 
 - [Retrieval Practice Openers](retrieval-practice-openers.md)

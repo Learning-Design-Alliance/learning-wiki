@@ -62,6 +62,9 @@ Physical manipulation of concrete materials grounds abstract force-and-motion co
 
 - [A remote individual working from photographs completed a full and physically correct ISLE cycle, but the inquiry was disembodied](../claims/remote-case-d-full-cycle-disembodied.md) [-W]
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 - Prediction–observation–explanation cycles — the canonical lesson structure for prediction-violation experiments
 - Simulation-based inquiry — virtual manipulation when variables are impractical to control physically

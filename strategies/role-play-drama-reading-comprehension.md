@@ -38,6 +38,9 @@ The article recommends role-play, scenarios and other drama techniques as a way 
 - Deep understanding of reading materials
 - Global use of language in lifelike situations
 
+## Related Patterns
+- [Structured Creative Drama Session Cycle](../patterns/structured-creative-drama-session-cycle.md): carries out Improvisation
+
 ## Related Strategies
 
 - [Apply six questioning techniques in whole-class discussion: simplify, moderate, provoke thought, challenge, follow up, and relate to students](six-teacher-questioning-techniques-reading-discussion.md)

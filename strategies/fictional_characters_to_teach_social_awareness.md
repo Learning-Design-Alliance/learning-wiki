@@ -59,6 +59,9 @@ Fictional narrative engages the same social-cognitive machinery used to understa
 5. Introduce a contrasting narrative or real-world case presenting the same dilemma differently, and have learners abstract the shared social principle.
 6. Bridge outward: connect the fictional analysis to a current event, school issue, or learner action (letter-writing, campaign design, community project).
 
+## Related Patterns
+- [Narrative-Based Learning](../patterns/narrative-based-learning.md): carries out Guided narrative analysis
+
 ## Related Strategies
 
 - [Acting/Role-Play](acting-role-play.md) — embodiment of the character deepens the perspective-taking this strategy initiates

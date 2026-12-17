@@ -60,6 +60,9 @@ Reading aloud exposes learners to language and text structures above their indep
 5. **Pause for structured interaction** — use CROWD-style prompts (completion, recall, open-ended, wh-, distancing) and brief [Think-Aloud](../elements/think-aloud.md) moves at planned stops.
 6. **Close with discussion and extension** — return to the purpose, invite [Class Discussion](../elements/class-discussion.md), and connect to writing, [Act It Out](../elements/act-it-out.md), or retelling.
 
+## Related Patterns
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Interactive read-aloud
+
 ## Related Strategies
 
 - [Shared Reading](shared-reading.md) — learners see the print and join in; read aloud shifts more print work to the learner

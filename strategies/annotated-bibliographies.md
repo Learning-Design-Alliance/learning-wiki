@@ -59,6 +59,9 @@ Annotated bibliographies work because they force generative engagement with text
 5. Peer-review annotations against the criteria, then revise ([Assessment](../elements/assessment.md)).
 6. Connect forward: require each learner to cite at least some annotated sources in the subsequent product, closing the loop.
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 
 - [Literature Reviews](../strategies/literature_reviews.md) — the annotated bibliography is a scaffolded precursor; annotations become the raw material for synthesis

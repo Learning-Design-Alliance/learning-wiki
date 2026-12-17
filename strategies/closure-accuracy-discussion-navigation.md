@@ -37,6 +37,9 @@ The closure section invites students to evaluate the method they just used rathe
 - Evaluating the accuracy and limitations of celestial-clock navigation
 - Contrasting historical navigation with GPS-based navigation
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Summary
+
 ## Related Strategies
 
 - [Two Step Longitude Clock Activity](two-step-longitude-clock-activity.md)

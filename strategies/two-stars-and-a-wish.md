@@ -74,6 +74,9 @@ The protocol operationalizes [Assessment for Learning](../principles/assessment-
 4. Authors read feedback and identify one change to make; build in time for revision ([Practice](../elements/practice.md) with feedback as the scaffold).
 5. Debrief: collect example stars and wishes that were most useful, refining the class's feedback quality over successive rounds.
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out Review peers' drafts
+
 ## Related Strategies
 - [Gallery Walk](../strategies/gallery-walk.md) — a common delivery format for the protocol
 - [Peer Review](../elements/peer-review.md) — the broader family; Two Stars and a Wish is its most scaffolded entry point

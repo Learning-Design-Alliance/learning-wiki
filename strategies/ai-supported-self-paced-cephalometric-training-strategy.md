@@ -44,6 +44,9 @@ The article recommends integrating AI-supported teaching tools like MCAT into or
 - [AI-supported self-training with MCAT reduced variability in students' cephalometric assessment tracings, yielding a lower interquartile range than conventional training](../claims/mcat-reduced-tracing-variability.md) [+W]
 - [Students most valued MCAT's large radiograph pool, fast simple operation, immediate feedback, and linking of theoretical and practical knowledge](../claims/mcat-valued-design-features.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Integrate simulation technologies with traditional teaching through blended approaches tailored to specific clinical tasks](blended-simulation-integration-orthodontic-curricula.md)

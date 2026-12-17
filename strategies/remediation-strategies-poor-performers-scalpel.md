@@ -42,6 +42,9 @@ The article reports a range of remedial strategies nominated by educators for st
 - [From educators' perspectives, the key issues in teaching podiatry manual clinical skills are students' clinical exposure, motivation, levels of anxiety and dexterity](../claims/key-issues-exposure-motivation-anxiety-dexterity.md) [+W]
 - [The greatest disparity between podiatry programs in scalpel skill teaching lies in the duration and structure of clinical practice arrangements, with some programs using massed practice and others distributed practice](../claims/practice-structure-duration-greatest-disparity-scalpel.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Scaffolded Practice Sequences](scaffolded-practice-sequences.md)

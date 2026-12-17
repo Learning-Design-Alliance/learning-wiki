@@ -46,6 +46,9 @@ A 5-minute online activity in which students read a letter from a similar, succe
 - [The role model letter lowered the DEW rate for women in introductory chemistry (OR = .23)](../claims/role-model-letter-lower-chemistry-dew.md) [+W]
 - [The role model letter lowered the DEW (fail/withdraw) rate for women in introductory psychology (OR = .38)](../claims/role-model-letter-lower-psychology-dew.md) [+W]
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe
+
 ## Related Strategies
 
 - [Promoting Belonging Through Instruction](promoting_belonging_through_instruction.md)

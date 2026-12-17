@@ -46,6 +46,9 @@ When parents of top performers objected that peer assistance wasted their childr
 - [Student engagement increased across all performance levels over three DBR cycles, with low-performing students moving from 7–10 teacher prompts per lesson to 95–100% sustained attention by Cycle 3](../claims/tprs-mtss-engagement-gains-all-performance-levels.md) [+W]
 - [Reading proficiency improved across all performance groups, with low performers reaching Grade 3b reading standards and top performers reaching Grade 6a–7a levels by Cycle 3](../claims/tprs-mtss-reading-proficiency-gains.md) [+W]
 
+## Related Patterns
+- [Peer Teaching](../patterns/peer-teaching.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Reciprocal Peer Tutoring](reciprocal-peer-tutoring.md)

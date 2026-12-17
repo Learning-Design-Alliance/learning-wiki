@@ -41,6 +41,9 @@ During the four-week intervention, a researcher blinded to allocation met partic
 - [Participants sought support beyond learning strategies, asking about memorization, time management, health, and career role models during coached sessions](../claims/participants-sought-support-beyond-learning-strategies.md) [+W]
 - [Interviewed students reported that the SRL intervention elicited self-regulated learning behaviors across goal setting, strategic planning, self-observation, and self-reflection](../claims/srl-intervention-elicited-srl-behaviors.md) [+W]
 
+## Related Patterns
+- [Mentor Support in Self-Paced Online Learning](../patterns/mentor-support-in-self-paced-online-learning.md): carries out Scheduled check-ins
+
 ## Related Strategies
 
 - [Weekly SRL intervention cycle pairing goal-setting forms, rehearsal videos, VideoAnt annotation, and progress reports](weekly-srl-video-annotation-cycle.md)

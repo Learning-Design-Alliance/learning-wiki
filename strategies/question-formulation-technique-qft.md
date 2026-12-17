@@ -80,6 +80,9 @@ QFT treats question-asking as a teachable skill rather than a fixed disposition,
 5. Move prioritized questions into the next activity — [Class Discussion](../elements/class-discussion.md), research, or [Case Studies](../elements/case-studies.md) — so the questions do real work.
 6. Close with reflection: what did learners learn from producing and choosing questions, and how might they use the process again?
 
+## Related Patterns
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): carries out Elicit questions
+
 ## Related Strategies
 
 - [Socratic Questioning](../elements/socratic-questioning.md) — instructor-led questioning; QFT reverses the direction of questioning to learners

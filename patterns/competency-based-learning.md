@@ -127,6 +127,16 @@ Ask for four facts when the brief omits them: **how far learners' pace may vary 
 - *Can an AI score competency evidence as well as a person?* [An LLM assessor rated clinical communication with agreement comparable to individual human raters](../claims/llm-assessor-agrees-with-human-raters-3e.md) [~M]. One validation on one rubric; the wiki has no claim comparing advancement decisions made by AI with those made by people.
 - *Should prior experience earn credit?* The wiki has no claim on credit for prior learning or prior-learning assessment; the placement probe in the sequence above is the untested proposal in its place.
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Map the competencies** (structure): no wiki element named. Name each competency with its representative performance, criterion, permitted aids and dependencies, including at least one integrated task.
+2. **Elicit a starting response** (place): [Assess performance](../elements/assess-performance.md). Place each learner by a criterion-referenced response on the competencies, recording what is already shown and what remains unknown.
+3. **Set pacing and progression rules** (pace): [Personalized Pacing](../elements/personalized-pacing.md). Decide and agree how far pace may vary, what checkpoints or deadlines apply, and what happens when time runs out.
+4. **Teach not-yet-shown competencies** (instruct): [Adaptive Learning](../elements/adaptive-learning.md). Direct instruction, practice and support at the competencies each learner has not yet shown, recording what each learner actually received.
+5. **Gather performance evidence** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Score responses against the criterion, recording reasoning or error, and run the mastery-learning loop where a check falls short.
+6. **Advance on demonstrated competence** (advance): no wiki element named. Advance the learner on criterion, or by the agreed rule when the attempt or time limit is reached.
+7. **Check integration and retention** (verify): [Performance-Based Assessment](../elements/performance-based-assessment.md). Re-observe the competencies in the integrated task and at a stated delayed horizon, since single-competency passes are not yet evidence of integration.
+
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-02: claims this page cited before the 2026-10-02 rewrite and did not use in the model above. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 Claims this page cited before it was rewritten as a conditional model. They are evidence about the relationship, but none has yet been re-read against the model above; each says how far its own sources have been checked.
@@ -203,7 +213,6 @@ This pattern is scoped to a course organised around a competency map with criter
 - Modular technical training where prior experience allows early demonstration and faster progression.
 - [Promote student agency by letting students decide the pace of their work and whether to complete it independently or collaboratively](../strategies/student-agency-pace-and-work-mode.md)
 - [Simulation-based assessment gate requiring three passed assessments before clinical intubation practice](../strategies/simulation-assessment-gate-clinical-practice.md)
-- [ALPaCA: Assessment of Learning Proficiency and Competency Achievement grading system](../designs/alpaca-competency-grading-system.md)
 
 ## Key Sources
 - Le, C., Wolfe, R. E., & Steinberg, A. (2014). *The past and the promise: Today's competency education movement*. Jobs for the Future.

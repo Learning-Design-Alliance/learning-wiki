@@ -59,6 +59,9 @@ The strategy inverts the usual instruction-then-practice sequence: exploration p
 4. **Consolidate.** Deliver explicit instruction on the canonical solution, then lead a whole-class comparison of student-generated approaches against it — the contrast is the mechanism, similar to [Case Studies](../elements/case-studies.md) discussion of why one approach works and others do not.
 5. **Practice and assess.** Follow with [Practice](../elements/practice.md) on the canonical method and transfer items to consolidate the conceptual gains.
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out Run the problem phase
+
 ## Related Strategies
 
 - [Problem-Based Learning](problem-based-learning.md) — shares a problem-first structure but typically embeds instruction throughout rather than deferring it to a consolidation phase

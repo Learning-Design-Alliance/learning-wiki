@@ -60,6 +60,9 @@ Discussion improves outcomes when it requires learners to generate explanations 
 5. **Distribute participation** deliberately — cold-call with warning, use talking pieces or [Assigned Positions](../elements/assigned-positions.md), and track airtime
 6. **Close with synthesis** — publicly summarize the ideas surfaced, name disagreements that remain, and connect to the day's learning goal; unresolved tension can be carried forward deliberately [Cognitive disequilibrium motivates conceptual change.](../claims/cognitive-disequilibrium-motivates-conceptual-change.md) [+M]
 
+## Related Patterns
+- [Peer Instruction](../patterns/peer-instruction.md): carries out Peer discussion
+
 ## Related Strategies
 
 - [Think-Aloud](../elements/think-aloud.md) — modeling the reasoning that discussion then asks students to perform

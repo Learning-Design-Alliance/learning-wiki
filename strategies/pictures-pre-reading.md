@@ -55,6 +55,9 @@ Pre-reading pictures work as a schema-activation device: they give learners a sh
 3. Have each group present its prediction to the class; record predictions visibly so they can be revisited ([Advance Organizers](../elements/advance-organizers.md) can frame this as a "what we expect" chart).
 4. Learners read the text, then compare it against their predictions to consolidate comprehension ([Application](../elements/application.md) of the prediction task).
 
+## Related Patterns
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Prepare
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — pictures are one concrete vehicle for the same activation function

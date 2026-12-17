@@ -48,6 +48,9 @@ The article recommends that airway management, including tracheal intubation, be
 - [Simulated tooth damage is more frequent with the Macintosh blade than with the Bonfils fibrescope in novice intubation training](../claims/mb-more-simulated-tooth-damage-than-bonfils.md) [+W]
 - [Predictive validity of airway simulators is rarely evaluated, and the two tracheal-intubation studies assessing it found no improvement in real-world neonatal intubation outcomes after simulator training](../claims/airway-simulator-predictive-validity-rarely-shown.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 - 
 

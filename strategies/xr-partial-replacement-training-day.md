@@ -47,6 +47,9 @@ The authors recommend implementing the XR application "as a partial replacement 
 - [Time to visualize the PLAX view is longer in the XR training group than the standard group](../claims/xr-training-slower-plax-acquisition.md) [-W]
 - [Approximately one quarter of XR-group participants reported cybersickness complaints](../claims/xr-cybersickness-complaints.md) [-W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback): Simulation
+
 ## Related Strategies
 
 - [Use VR simulation as a complementary, not competing, component of hazardous-drug spill-management training](vr-complementary-hazardous-drug-training.md)

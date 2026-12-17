@@ -46,6 +46,9 @@ In transformed CU lab courses, lab guides explicitly prompted students to engage
 - [Modeling is taken up differently in optics than in electronics lab courses, particularly for the comparisons subtask](../claims/domain-differences-optics-electronics-modeling.md) [+W]
 - [Students' unarticulated assumptions and unfamiliar concepts act as barriers to modeling during experiments](../claims/student-barriers-assumptions-model-limitations.md) [+W]
 
+## Related Patterns
+- [Modeling Cycle](../patterns/modeling-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Fade explicit comparison-cycle support across the course (instructions first, then marks, then instructor support)](fading-comparison-cycle-support-strategy.md)

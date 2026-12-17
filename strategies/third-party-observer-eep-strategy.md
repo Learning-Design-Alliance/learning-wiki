@@ -39,6 +39,9 @@ When covering the Einstein equivalence principle, the authors suggest comparing,
 ### Affordances
 - Sr Handles Accelerated Frames Flat Spacetime
 
+## Related Patterns
+- [Develop Understanding](../patterns/develop-understanding.md): carries out Explain and refute
+
 ## Related Strategies
 
 - [Add introductory coverage of Einstein field equations, metrics, geodesics and the Einstein summation convention to sophomore-level courses](intro-gr-field-equations-metrics-geodesics-strategy.md)

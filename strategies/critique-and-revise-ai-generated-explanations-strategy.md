@@ -41,6 +41,9 @@ The article recommends shifting the pedagogical focus "from locating explanation
 
 - [Assessment design functions as a pedagogical condition shaping how students engage with GenAI during learning](../claims/assessment-design-shapes-genai-engagement.md) [+W]
 
+## Related Patterns
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use structured exercises requiring students to compare, critique, and justify against AI-generated code](compare-critique-ai-generated-code-exercises.md)

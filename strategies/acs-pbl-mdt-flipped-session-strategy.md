@@ -49,6 +49,9 @@ An implementable session recipe drawn from the article's experimental group proc
 - [Undergraduate medical students taught acute coronary syndrome with combined PBL, MDT, and flipped classroom methods scored higher on a theoretical exam than students taught by traditional didactic lectures](../claims/pbl-mdt-flipped-higher-theoretical-exam-scores-acs.md) [+W]
 - [Students in the combined PBL-MDT-flipped classroom group reported more positive learning outcomes than the traditional group across seven survey dimensions](../claims/pbl-mdt-flipped-survey-seven-dimensions-favorable.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Mitigate CBL-MDT implementation challenges through fixed protected scheduling, pre-course orientation, quarterly case review, and OSCE-based assessment.](cbl-mdt-implementation-challenges-mitigation-strategies.md)

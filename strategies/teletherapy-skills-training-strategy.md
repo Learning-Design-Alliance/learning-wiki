@@ -46,6 +46,9 @@ The article recommends moving teletherapy training beyond ethics and guidelines 
 - [Therapists self-report lower therapeutic interpersonal skills in teletherapy than in in-person therapy](../claims/self-reported-skills-lower-teletherapy.md) [+W]
 - [Specific skills — verbal fluency, hope, persuasiveness, emotional expression, empathy and alliance bond capacity — are lower in teletherapy, while warmth and rupture-repair responsiveness show no overall difference](../claims/teletherapy-item-level-skill-deficits.md) [+W]
 
+## Related Patterns
+- [Practice with Simulated People](../patterns/practice-with-simulated-people.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

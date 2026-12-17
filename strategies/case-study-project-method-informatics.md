@@ -43,6 +43,9 @@ At the practical stage the authors used "an innovative Case study method in teac
 - [Knowledge mastery in the informative component was equivalent between groups at the first stage but significantly higher in the experimental group at the second and third stages](../claims/informative-component-stage-differences.md) [+W]
 - [The multimedia-based methodology produced a significantly higher share of students reaching high and medium levels of the integrative cognitive independence indicator than traditional teaching](../claims/multimedia-methodology-higher-integrative-cognitive-independence.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 
 - [Combine CBL and PBL approaches in clinical teaching settings to target both theory and practical outcomes](combine-cbl-pbl-clinical-teaching.md)

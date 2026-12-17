@@ -44,6 +44,9 @@ Drawing on prior work on healthcare students' satisfaction with small-group acti
 
 - [PBL significantly increases student satisfaction compared with traditional teaching in Chinese gynecology and obstetrics education (RR 1.29)](../claims/pbl-increases-student-satisfaction-china-obgyn.md) [+W]
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Problem Based Learning](problem-based-learning.md)

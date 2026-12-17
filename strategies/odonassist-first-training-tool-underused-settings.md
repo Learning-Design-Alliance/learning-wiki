@@ -44,6 +44,9 @@ Because the OdonAssist technique was easier to learn and required fewer repetiti
 - [Most vacuum errors occur at the cup-placement step, suggesting case-specific cup adjustment drives the learnability gap](../claims/vacuum-step3-cup-placement-errors.md) [+W]
 - [Individual vacuum procedures are faster than OdonAssist procedures, but duration is not independently associated with technique](../claims/vacuum-faster-per-case-not-independent.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 - 
 

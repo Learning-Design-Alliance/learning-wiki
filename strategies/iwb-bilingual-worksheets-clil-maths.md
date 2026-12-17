@@ -42,6 +42,9 @@ The article describes preparing digital teaching materials in the SMART Notebook
 - [Learning from interactive whiteboard lessons supported by visual materials persisted, with only a small significant decline four weeks after the post-test](../claims/iwb-visual-persistence-of-learning.md) [+W]
 - [Interactive whiteboard lessons supported by visual materials produce higher listening comprehension achievement than regular 2018 Turkish Course Curriculum teaching in middle school students](../claims/iwb-visual-materials-improve-listening-comprehension.md) [+W]
 
+## Related Patterns
+- [Content and Language Integrated Learning (CLIL)](../patterns/content-and-language-integrated-learning.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

@@ -40,6 +40,9 @@ The authors recommend an advocacy-inquiry approach to debriefing this simulation
 
 - [Simulation-based practice with advocacy-inquiry and 2-challenge techniques increased residents' appropriate challenging behavior from 27% to 67%](../claims/simulation-speak-up-challenging-behavior-increase.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Use a structured three-phase debriefing after each resuscitation scenario, including reaction, advocacy-inquiry, and generalization phases](three-phase-debriefing-shock-simulation-strategy.md)

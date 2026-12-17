@@ -42,6 +42,9 @@ To teach students about fitting, the authors use an invention task. "An inventio
 - [Invention Tasks Prepare Future Learning](../claims/invention-tasks-prepare-future-learning.md) [+M]
 - [Inventing-phase failure was unproductive: invented solutions did not correlate with transfer, but suboptimal inventions related to lower interest and learning time](../claims/inventing-failure-unproductive-no-transfer-correlation.md) [-M]
 
+## Related Patterns
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): carries out Commit
+
 ## Related Strategies
 
 - [Invented Strategies Before Instruction](invented-strategies-before-instruction.md)

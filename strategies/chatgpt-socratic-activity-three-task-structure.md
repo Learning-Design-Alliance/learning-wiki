@@ -50,6 +50,9 @@ The pilot activity asked pre-service teachers to engage with ChatGPT as part of 
 - [A single correction by ChatGPT-4 is insufficient: the same physics error re-emerges after further probing questions](../claims/chatgpt4-error-reemerges-after-probing.md) [~W]
 - [Some pilot participants reported frustration with ChatGPT dialogues, sometimes becoming overly exhausting](../claims/chatgpt-dialogue-frustration-pilot.md) [~W]
 
+## Related Patterns
+- [Socratic Tutoring Dialogue](../patterns/socratic-tutoring-dialogue.md): carries out Probe errors
+
 ## Related Strategies
 
 - [Paired-question technique: matching questions so students get one right and one wrong, then guiding refinement of raw intuition](paired-question-technique-elby.md)

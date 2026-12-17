@@ -43,6 +43,9 @@ A quick physical demonstration to address the student question of whether partia
 - [Many students treat the pressure of a moving fluid as equal to the hydrostatic pressure of a fluid at rest](../claims/moving-fluid-pressure-equals-hydrostatic.md) [+W]
 - [An important set of students maintains the everyday prior idea that greater fluid velocity implies greater pressure, which competes with the taught inverse relation](../claims/students-maintain-higher-pressure-higher-velocity-prior-idea.md) [+W]
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out Observe
+
 ## Related Strategies
 - 
 

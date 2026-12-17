@@ -45,6 +45,9 @@ The review recommends that, "integrated alongside active participation, the obse
 - [Across Kirkpatrick Levels 1 and 2, most studies found no statistically significant differences between observer and active participant roles in simulation-based education](../claims/observer-vs-active-role-mostly-no-difference-kirkpatrick-1-2.md) [+W]
 - [Skills outcomes mostly showed no between-role differences, with active participant advantages limited to delayed technical skills, non-technical affective outcomes, and role-continuity effects](../claims/skills-outcomes-delayed-technical-advantage.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Simulation Based Learning](simulation-based-learning.md)

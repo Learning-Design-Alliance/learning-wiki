@@ -74,6 +74,9 @@ New learning is stored in relation to existing knowledge structures; when releva
 5. Bridge to new content with an [Advance Organizers](../elements/advance-organizers.md) statement or visual that explicitly links what was recalled to what comes next.
 6. Revisit the activated knowledge during [Application](../elements/application.md) tasks so the connection is used, not just stated.
 
+## Related Patterns
+- [Develop Understanding](../patterns/develop-understanding.md): carries out Elicit prior thinking
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — the closely overlapping routine; this page treats activation as a deliberate instructional strategy rather than a momentary warm-up

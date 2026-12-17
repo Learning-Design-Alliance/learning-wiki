@@ -59,6 +59,9 @@ Culturally responsive practice is not a separate activity but a design lens appl
 5. **Give feedback that signals high expectations and belonging.** Feedback should be action-oriented and communicate that the student can meet rigorous standards [Feedback is most effective at task and process levels.](../claims/feedback-most-effective-at-task-and-process-levels.md) [+S]
 6. **Reflect and revise.** Examine your own patterns — whose hands go up, whose work is praised, who is disciplined — and adjust practices accordingly.
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate
+
 ## Related Strategies
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — culturally responsive practice depends on treating students' existing knowledge as an asset to build from
 - [Accessible Syntax](../strategies/accessible_syntax.md) — linguistic access is a core dimension of cultural responsiveness for multilingual learners

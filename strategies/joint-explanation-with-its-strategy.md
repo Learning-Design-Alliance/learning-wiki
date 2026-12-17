@@ -45,6 +45,9 @@ The article structures collaboration loosely in two ways: instructions prompting
 - [Dyads requested nearly half as many total on-demand hints as individual self-explainers while solving Andes physics problems](../claims/joint-explanation-fewer-on-demand-hints.md) [+M]
 - [Dyads instructed to jointly explain requested bottom-out hints at a lower rate than individual self-explainers in the Andes physics tutor](../claims/joint-explanation-lower-bottom-out-hint-rate.md) [+M]
 
+## Related Patterns
+- [Collaborative Learning](../patterns/collaborative-learning.md): carries out Joint-reasoning task
+
 ## Related Strategies
 
 - [Self Explanation Prompts](self-explanation-prompts.md)

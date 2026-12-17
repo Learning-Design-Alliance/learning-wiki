@@ -48,6 +48,9 @@ Based on the finding that students performed with higher change scores in units 
 - [On the soil science unit, cognitive sequence of instruction interacted with student preference for grasping information in predicting pretest-to-posttest change scores](../claims/soil-unit-grasping-sequence-interaction.md) [+W]
 - [On the water science unit, student preference for grasping information interacted with cognitive sequence of instruction in predicting pretest-to-posttest change scores](../claims/water-unit-grasping-sequence-interaction.md) [+W]
 
+## Related Patterns
+- [Differentiated Instruction](../patterns/differentiated-instruction.md): carries out Vary process
+
 ## Related Strategies
 
 - [Brief professional development plus sequenced curriculum units with videoed implementation to support Pre-K teachers' engineering teaching](sos-pd-and-sequenced-implementation-strategy.md)

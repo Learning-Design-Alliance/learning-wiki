@@ -56,6 +56,9 @@ TPS operationalizes [Active Learning](../principles/active-learning.md) by repla
 2. Pair learners and set a clear time limit for discussion; circulate and listen — see [Peer Discussion](../elements/peer-discussion.md) and [Coaching](../elements/coaching.md)
 3. Facilitate whole-class sharing using pair nomination or random selection, connecting and contrasting pair responses — see [Class Discussion](../elements/class-discussion.md)
 
+## Related Patterns
+- [Think-Pair-Share](../patterns/think-pair-share.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Jigsaw](../strategies/jigsaw.md) — a more elaborate cooperative structure; TPS is the minimal unit of the same peer-talk logic

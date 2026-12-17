@@ -37,6 +37,9 @@ An implementable preparation step the author recommends for instructors adopting
 ### Target Learning Goals
 - Effective use of blogs for writing instruction
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Pre-assessment
+
 ## Related Strategies
 
 - [Four practical suggestions for designing and implementing technology-enhanced pre-instructional peer assessment](pre-instructional-peer-assessment-design-suggestions.md)

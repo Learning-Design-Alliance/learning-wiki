@@ -39,6 +39,9 @@ The authors recommend structuring labs so that experimental observations feed ba
 - a more realistic understanding of how physical models develop and evolve
 - understanding the relationship between theory, models, and physical systems
 
+## Related Patterns
+- [Modeling Cycle](../patterns/modeling-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - Mock Data Verify Before Experiment Pattern

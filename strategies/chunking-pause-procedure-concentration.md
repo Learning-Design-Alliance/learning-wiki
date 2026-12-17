@@ -41,6 +41,9 @@ For curriculum planning, the authors recommend two simple faculty techniques: ch
 
 - [Concentration is the only LASSI study strategy correlated with USMLE Step 1 performance among pre-clinical medical students](../claims/concentration-only-study-strategy-correlated-step1.md) [+W]
 
+## Related Patterns
+- [Physically Active Lessons](../patterns/physically-active-lessons.md): carries out Brief seated input
+
 ## Related Strategies
 
 - [Segmenting](segmenting.md)

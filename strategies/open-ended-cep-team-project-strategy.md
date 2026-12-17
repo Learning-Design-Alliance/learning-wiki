@@ -47,6 +47,9 @@ This strategy implements the open-ended phase: student groups of 4-5 propose and
 - [Student feedback after the redesigned course showed a positive learning curve and experiences](../claims/micro-lab-student-survey-positive-experience.md) [+M]
 - [Faculty-level analysis identified the previous curriculum as outdated, insufficiently demanding, and misaligned with complex engineering problem attributes](../claims/previous-curriculum-drawbacks-motivated-redesign.md) [+W]
 
+## Related Patterns
+- [Project-Based Learning](../patterns/project-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Complex engineering problem mapping questions (P1-P7) in the project report to evidence Washington Accord attributes](cep-mapping-questions-project-report-strategy.md)

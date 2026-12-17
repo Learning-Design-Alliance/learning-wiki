@@ -45,6 +45,9 @@ Given competence need satisfaction's highest centrality among correlates, the au
 
 - [In the AI motivation network with correlates, autonomy need satisfaction was strongly related to competence need satisfaction](../claims/autonomy-competence-satisfaction-strong-edge-ai.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Cultivate identified and intrinsic AI motivation through curriculum integration, activities, workshops, and real-world AI applications](cultivate-intrinsic-identified-ai-motivation-strategies.md)

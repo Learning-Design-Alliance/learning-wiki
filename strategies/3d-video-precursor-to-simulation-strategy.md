@@ -47,6 +47,9 @@ The article proposes pairing a short stereoscopic first-person video of a proced
 - [Trainees support extending the 3D video format to other medical procedures](../claims/support-extending-vr-to-other-procedures.md) [+W]
 - [Stereoscopic 3D shows a negative (non-significant) effect on real and virtual learning gains compared with monoscopic 3D](../claims/stereo-3d-negative-learning-gains-vr-dental.md) [-W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 
 - [Use short 3D VR procedural-video acclimatisation before introductory robotic simulator training](3d-vr-video-acclimatisation-before-robotic-simulator-training.md)

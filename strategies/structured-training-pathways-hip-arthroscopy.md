@@ -50,6 +50,9 @@ The article's clinical implications translate its learning-curve findings into a
 - [Late-experience hip arthroscopy cases show significantly shorter traction time than early-experience cases](../claims/hip-arthroscopy-experience-shorter-traction-time.md) [+W]
 - [Revision arthroscopy rates do not differ significantly between late and early hip arthroscopy experience phases](../claims/hip-arthroscopy-revision-no-experience-difference.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Do
+
 ## Related Strategies
 
 - [Tiered ECE implementation: virtual and case-based learning first, then simulated patient interaction, then supervised real patient contact](tiered-ece-implementation-strategy.md)

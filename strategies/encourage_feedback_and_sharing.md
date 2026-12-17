@@ -58,6 +58,9 @@ Sharing work with peers converts writing from a private performance into a socia
 4. Build revision into the cycle — authors respond to feedback and document what they changed and why ([Assessment](../elements/assessment.md) as formative, not summative).
 5. Extend to a broader audience once norms are secure: class publication, blog, or showcase, with consent and moderation.
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out the whole pattern
+
 ## Related Strategies
 
 - Peer review and workshop models — the formalized, assessable version of this strategy

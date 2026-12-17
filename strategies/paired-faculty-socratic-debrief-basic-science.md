@@ -44,6 +44,9 @@ Each debrief pairs a basic science faculty member (Ph.D. in immunology/microbiol
 - [More than 90% of participating second-year medical students endorsed each objective on the post-simulation Likert survey](../claims/pidd-simulation-likert-90-percent-endorsement.md) [+W]
 - [Second-year medical students taking a PIDD OSCE question after simulation scored modestly but statistically significantly higher than students taking it before simulation](../claims/post-simulation-osce-scores-higher-pidd.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Use a locally trained facilitator to lead debriefings and sustain the curriculum, with debriefing time lengthened as learners gain experience](local-facilitator-debriefing-sustainability.md)

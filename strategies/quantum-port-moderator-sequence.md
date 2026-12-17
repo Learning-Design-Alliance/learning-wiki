@@ -42,6 +42,9 @@ The article prescribes an introduction sequence in which the moderator first und
 - [The diagrammatically matched game design allows jargon-free teaching and implicit learning of quantum teleportation](../claims/quantum-port-jargon-free-implicit-learning.md) [+W]
 - [Quantum Port was prototyped and featured at three public engagement events](../claims/quantum-port-three-engagement-events.md) [+W]
 
+## Related Patterns
+- [Analog Enactment Game](../patterns/analog-enactment-game.md): carries out Build the analog
+
 ## Related Strategies
 
 - [Extend the game with a state-measurement operation to introduce simple quantum algorithms](measurement-operation-future-extension.md)

@@ -43,6 +43,9 @@ The article reports that "feedback given after a resuscitation to a senior learn
 - [Perceived ideal training methods differ by learner level: novices benefit from supervision, role modeling, simulation, and didactics, while senior learners benefit from hands-on practice, feedback, and autonomy](../claims/learner-level-adaptation-trauma-leadership.md) [+W]
 - [Immediate-feedback tutors allow learning from errors but deny learning from their downstream consequences](../claims/immediate-feedback-limits-downstream-error-learning.md) [+W]
 
+## Related Patterns
+- [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): carries out Coach interruption
+
 ## Related Strategies
 - 
 

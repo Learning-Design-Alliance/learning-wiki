@@ -97,6 +97,9 @@ The game pairs two mechanisms known to support learning: enacting content improv
 5. **Confirm and refine.** The actor reveals the answer; the teacher resolves near-misses (frustrated vs. angry) and adds precise vocabulary. Whole-group discussion of ambiguous cases deepens the discrimination ([Class Discussion](../elements/class-discussion.md)).
 6. **Rotate and debrief.** Rotate actors across several rounds, then close with a short reflection: which emotions were hardest to read, and why?
 
+## Related Patterns
+- [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): carries out Act It Out
+
 ## Related Strategies
 - [Acting-Role-Play](acting-role-play.md) — the broader family of embodiment activities; this game is a constrained, single-emotion variant
 - [Active Listening](active-listening.md) — the cue-attention skill the guessing round exercises, extended to verbal and paralinguistic cues

@@ -43,6 +43,9 @@ Based on grader feedback, the article recommends the AI "should first identify t
 - [Expert annotation found nearly 20% of AI interactions contained a definitively incorrect statement, yet 86% of students accepted the AI explanation](../claims/ai-peer-interaction-quality-annotations.md) [~M]
 - [Post-test performance was approximately equal regardless of AI explanation quality, suggesting the dialogue process rather than explanation correctness drives the gain](../claims/post-test-performance-independent-of-ai-explanation-quality.md) [+M]
 
+## Related Patterns
+- [Socratic Tutoring Dialogue](../patterns/socratic-tutoring-dialogue.md): carries out Probe errors
+
 ## Related Strategies
 
 - [Directly teach students when, why, and how to elaborate on new information](directly-teach-elaborative-processing-strategies.md)

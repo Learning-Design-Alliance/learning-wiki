@@ -111,8 +111,8 @@ This pattern is scoped to belief change within a unit. It does not replace instr
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
-1. **Reframe** (reinterpret): an element the wiki does not have yet (belief-reframing-message). Presents a credible, often stealthy message that reinterprets difficulty (worries are common and temporary, ability is malleable, failure reflects strategy, comparisons mislead).
-2. **Self-persuade** (internalize): an element the wiki does not have yet (self-persuasion-exercise). Students elaborate the reframe in their own words through structured writing or reflection tied to their own experience.
+1. **Reframe** (reinterpret): [Belief Reframing Message](../elements/belief-reframing-message.md). Presents a credible, often stealthy message that reinterprets difficulty (worries are common and temporary, ability is malleable, failure reflects strategy, comparisons mislead).
+2. **Self-persuade** (internalize): [Self-Persuasion Exercise](../elements/self-persuasion-exercise.md). Students elaborate the reframe in their own words through structured writing or reflection tied to their own experience.
 3. **Plan application** (enact): [Goal Setting](../elements/goal-setting.md). Students convert the reframe into concrete if-then plans or goals for upcoming setbacks.
 4. **Reinforce** (consolidate): an element the wiki does not have yet (reinforcement-cue). Follow-up cues such as teacher notes, personalized messages, or spaced prompts reiterate the reframe over time.
 
@@ -127,8 +127,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 
 ## Examples
 - [Eight-session CBT-based psycho-educational group program for academic procrastination](../designs/cbt-psychoeducational-procrastination-group-program.md)
-- [Growth mindset reading–writing assignment (adapted scientific article plus saying-is-believing letter)](../designs/growth-mindset-reading-writing-assignment-platte.md)
-- [Short online growth mindset intervention module (two self-administered sessions)](../designs/online-growth-mindset-intervention-module-nslm.md)
 - [Online self-administered strategic mindset intervention for secondary school students](../designs/strategic-mindset-online-intervention-secondary.md)
 
 ## Key Sources

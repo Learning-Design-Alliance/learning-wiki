@@ -38,6 +38,9 @@ The paper recommends resolving Constructivist evaluation problems through instru
 - self-regulatory learning
 - participation in evaluation
 
+## Related Patterns
+- [Exemplar-Based Criteria Co-Construction](../patterns/exemplar-based-criteria-co-construction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Implement Measures for Student Self-Knowledge](implement_measures_for_student_self-knowledge.md)

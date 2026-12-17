@@ -48,6 +48,9 @@ Two concrete recommendations follow from the survey's knowledge and retrieval fi
 - [A two-hour single intervention on Medline searching led intervention students to have fewer search errors and higher quality searches than control students](../claims/medline-searching-intervention-fewer-errors.md) [+W]
 - [A single two-hour EBM literature searching workshop did not significantly improve medical students' overall EBM literature searching skills at one week (10.51 vs. 10.50, P=0.99)](../claims/single-workshop-no-literature-searching-gain.md) [-W]
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Guided search
+
 ## Related Strategies
 - 
 

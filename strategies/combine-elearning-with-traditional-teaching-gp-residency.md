@@ -44,6 +44,9 @@ The article recommends integrating E-learning technologies into traditional GP r
 - [GP residents valued the E-learning programme's uniform format and constant availability as a starting point for learning](../claims/elearning-uniform-format-starting-point-residents.md) [+W]
 - [Post-knowledge test scores did not differ significantly between the E-learning group and the traditional teaching group](../claims/no-significant-posttest-difference-elearning-vs-traditional.md) [-W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Integrate TBL with other teaching methods and modern educational technologies](tbl-integration-with-other-methods.md)

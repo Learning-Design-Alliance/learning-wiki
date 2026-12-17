@@ -50,6 +50,9 @@ The article recommends a basic experimental design using SPFA: collect a pre flo
 - [Multidisciplinary undergraduates' flowcharts rarely connect inspiration to question, conclusion to hypothesis, conclusion to communication, or science to society](../claims/spfa-specific-connection-deficits.md) [+W]
 - [Pre-to-post term use in one group with no comparison group shifted toward experimental-design terms actually practiced: classic scientific-method terms did not change significantly, data-analysis terms increased significantly, and bias terms did not increase significantly](../claims/spfa-term-shifts-data-analysis.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Pre-assessment, Post-Assessment
+
 ## Related Strategies
 - 
 

@@ -42,6 +42,9 @@ Just-in-time teaching defers new skills and concepts — here Python programming
 
 - [End-of-year focus groups revealed that students left the quantum computing course with a stronger self-reported understanding of matrix algebra and classical computing, beyond quantum topics](../claims/quantum-course-transfer-matrix-algebra-classical-computing.md) [+W]
 
+## Related Patterns
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): carries out Equip just in time
+
 ## Related Strategies
 
 - [Just In Time Learning](just-in-time-learning.md)

@@ -41,6 +41,9 @@ The authors recommend, invoking cognitive load theory, that "instructors should 
 - [CLT-aligned e-learning modules improved cognitive load profiles and OSCE performance in simulation-based medical training (review-attributed to Gutierrez et al., 2023)](../claims/clt-aligned-e-learning-modules-improve-osce-performance.md) [+W]
 - [Simulator practice produces greater quiz-score improvement than video review after an identical didactic lecture](../claims/simulator-practice-beats-video-review-eom-quiz-gain.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Learn
+
 ## Related Strategies
 
 - [Manage cognitive load in complex resuscitation simulation through scenario sequencing, role rotation, and immediate feedback](cognitive-load-management-resuscitation-simulation-strategy.md)

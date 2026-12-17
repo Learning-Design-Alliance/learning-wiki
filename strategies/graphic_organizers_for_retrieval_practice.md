@@ -77,6 +77,9 @@ The strategy combines two complementary mechanisms: retrieval strengthens memory
 4. **Reflect:** Briefly prompt students to note what they could not recall and what they misorganized, so gaps guide the next study session.
 5. **Space:** Repeat the cycle in a later session on the same topic to gain the spacing benefit [+S].
 
+## Related Patterns
+- [Spaced Learning](../patterns/spaced-learning.md): carries out Unassisted sample
+
 ## Related Strategies
 
 - Brain Dump — the retrieval-only precursor; this strategy adds structure and verification

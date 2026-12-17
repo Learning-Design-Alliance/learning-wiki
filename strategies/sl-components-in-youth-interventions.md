@@ -43,6 +43,9 @@ The conclusions draw a forward-looking recommendation for higher education profe
 - [Business undergraduates at one Hong Kong university who chose a six-month service learning programme improved more on all four CO2RE adversity quotient domains than non-participants (non-randomised comparison)](../claims/sl-improves-adversity-quotient-co2re.md) [+W]
 - [A six-month service learning programme improved Chinese undergraduates' trait emotional intelligence on all four WLEIS dimensions relative to a comparison group of non-participants](../claims/sl-improves-trait-ei-wleis-dimensions.md) [+W]
 
+## Related Patterns
+- [Service-Learning](../patterns/service-learning.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

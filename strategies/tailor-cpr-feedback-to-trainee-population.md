@@ -43,6 +43,9 @@ Based on the observed (mostly non-significant) larger effects in healthcare prof
 - [CPR feedback devices during training improve overall CPR quality immediately after training, with a larger effect in healthcare professionals](../claims/feedback-devices-improve-overall-cpr-quality-acquisition.md) [+W]
 - [CPR feedback devices during training improve chest recoil compliance, with a larger effect in healthcare professionals (SMD 0.53)](../claims/feedback-devices-improve-recoil-compliance-acquisition.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Tailor AI literacy instructional modalities to each audience: interactive K-12 activities, discipline-specific higher-ed applications, and workflow-focused workforce workshops](tailor-ai-literacy-modalities-by-audience.md)

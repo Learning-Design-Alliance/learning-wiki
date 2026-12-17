@@ -49,6 +49,9 @@ The PEIM proposes that the teacher, through individual interviews, defines the s
 - [In Experiment 2, the PEIM and control groups differed significantly on the TEDI-MATH test for both measurement time and group](../claims/peim-experiment2-tedimath-main-effects.md) [+W]
 - [Learning evolution under PEIM was similar across IQ categories, though higher-ability students scored slightly higher](../claims/peim-learning-evolution-similar-across-iq.md) [+W]
 
+## Related Patterns
+- [Differentiated Instruction](../patterns/differentiated-instruction.md): carries out Diagnose learners
+
 ## Related Strategies
 
 - [Use highly individualized instruction tailored to each specific student with ASD, aligned with their level of mathematical thinking](individualized-instruction-for-asd-math.md)

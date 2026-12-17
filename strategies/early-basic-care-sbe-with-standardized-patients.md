@@ -49,6 +49,9 @@ The authors recommend integrating simulation-based experiences centered on basic
 - [Simulation with standardized patients supports theoretical-practical integration and spontaneous activation of clinical reasoning in first-year nursing students](../claims/simulation-supports-theory-practice-integration.md) [+W]
 - [Scenario realism and interaction with standardized patients, rather than mannequins, generate immersion and emotional involvement in novice nursing students](../claims/sp-realism-drives-immersion-and-involvement.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Integrate caring-ability training into novice nurse development with theory-practice curricula and senior-nurse mentorship](caring-ability-training-novice-nurse-development.md)

@@ -59,6 +59,9 @@ Calming strategies are a form of emotion-regulation skill training: they work be
 5. Support in-the-moment use through [Coaching](../elements/coaching.md) — prompt and cue the strategy during early escalation, then fade prompts as the learner initiates independently.
 6. Review and personalize — after incidents, reflect with the learner on which strategies worked and update their personal toolkit.
 
+## Related Patterns
+- [Stress Inoculation Training](../patterns/stress-inoculation-training.md): carries out Skill acquisition and rehearsal
+
 ## Related Strategies
 - Check-ins — brief emotional state check-ins build the self-monitoring foundation that tells learners *when* to deploy a calming strategy
 - Achievable micro-goals — framing regulation as small, attainable steps ("try one breath") supports early success and self-efficacy

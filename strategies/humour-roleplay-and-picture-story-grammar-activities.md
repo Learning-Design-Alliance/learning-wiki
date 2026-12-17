@@ -45,6 +45,9 @@ The article describes two concrete activities used with the experimental group. 
 - [Teaching English grammar with humorous activities produced more correct quiz answers than traditional instruction in a small classroom experiment](../claims/humour-teaching-improves-grammar-quiz-results.md) [+W]
 - [The authors report that humorous instruction changed students' mood, encouraged oral participation and reduced hesitation in speaking English](../claims/humour-instruction-improves-classroom-mood-and-speaking-confidence.md) [+W]
 
+## Related Patterns
+- [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): carries out Act It Out
+
 ## Related Strategies
 
 - [Teach equivocal words (false friends) by embedding each target term in a short humorous story that makes the false-friend reading nonsensical](joke-embedding-false-friends-strategy.md)

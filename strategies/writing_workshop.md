@@ -81,6 +81,9 @@ The workshop format concentrates writing practice into large uninterrupted block
 5. **Share (5–10 min):** one or two students read work illustrating the day's strategy; peers name what they notice, building an audience sensibility and [active learning](../principles/active-learning.md) engagement
 6. **Cycle through the writing process:** over days or weeks, drafts move from seed ideas through revision and editing to publication for a real audience
 
+## Related Patterns
+- [Workshop Model](../patterns/workshop-model.md): carries out the whole pattern
+
 ## Related Strategies
 - [5-minute writing conferences](5-minute_writing_conferences.md) — the high-frequency conferring variant that fits within the work block
 - Peer response protocols — the trained feedback routines that make the peer component effective

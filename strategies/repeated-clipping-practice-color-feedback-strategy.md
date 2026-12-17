@@ -37,6 +37,9 @@ An implementable drill in which a trainee applies aneurysm clips to the pulsatin
 - aneurysm clip occlusion technique
 - recognizing failed occlusion during simulated surgery
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Develop and validate a reusable, cost-effective, high-fidelity training platform and build homogeneous assessment tools for aneurysm clipping simulation](develop-validated-reusable-cost-effective-aneurysm-training-platform.md)

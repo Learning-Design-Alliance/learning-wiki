@@ -78,6 +78,9 @@ Jigsaw converts reading comprehension into a social obligation: because each mem
 5. Return to home groups: each expert teaches their segment while teammates take notes and ask questions ([Class Discussion](../elements/class-discussion.md) norms help here).
 6. Close with an individual accountability task — a quiz, synthesis writing, or concept map — that requires knowledge of *all* segments, so no member can opt out of teaching or listening.
 
+## Related Patterns
+- [Fostering Communities of Learning (FCL)](../patterns/fostering-communities-of-learning-fcl.md): carries out Teach in jigsaw groups
+
 ## Related Strategies
 
 - [Reciprocal Teaching](../elements/reciprocal-teaching.md) — shares the structure of learners taking turns leading comprehension of a text, but rotates roles rather than partitioning content

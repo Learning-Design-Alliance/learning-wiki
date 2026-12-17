@@ -48,6 +48,9 @@ An implementable recipe for running the CDIO-CT strategy: "It is feasible to org
 
 - [Sheridan implemented a first-year CDIO-ILB integrating a design course with programming and physics courses, run as twelve three-student design teams choosing among three projects](../claims/first-year-cdio-ilb-twelve-teams-three-projects.md) [+W]
 
+## Related Patterns
+- [Project-Based Learning](../patterns/project-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Implement a two-stage integrated PBL process: pre-class preparation, in-class group case discussion, self-study, and next-class group reporting](integrated-pbl-session-implementation-strategy.md)

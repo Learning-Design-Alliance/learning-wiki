@@ -61,6 +61,9 @@ Word-problem failure is often a comprehension failure rather than an arithmetic 
 5. Provide daily brief problem-solving practice with hands-on materials, fading supports as interpretation becomes fluent
 6. Use learners' enthusiasm and oral explanations as a bridge into reading fluency work with math texts
 
+## Related Patterns
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): carries out Understand the problem
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — connecting the problem's story to familiar situations supports the situation model

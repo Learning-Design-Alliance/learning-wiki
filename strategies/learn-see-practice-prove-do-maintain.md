@@ -43,6 +43,9 @@ The article describes a six-step approach developed by Sawyer et al. (2016) comb
 - [Systematic review shows strong evidence for simulation with repetitive practice, mastery learning, and deliberate practice in teaching procedural skills](../claims/simulation-competency-based-strong-evidence.md) [+W]
 - [Stepped teaching models enhance acquisition of simple procedural skills but may have limited utility for complex skills](../claims/stepped-models-simple-vs-complex-skills.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use web-based learning as an on-demand reinforcing agent to maintain newly acquired ECG skills](wbl-on-demand-reinforcement-strategy.md)

@@ -46,6 +46,9 @@ The authors recommend hybrid simulation as "a valuable complement to clinical sk
 - [Patient interaction scores increased significantly within both the hybrid simulation and control groups after training (p < 0.001 for both)](../claims/patient-interaction-improved-within-both-groups.md) [+M]
 - [GPA shows no significant main effect or interaction with group on patient interaction or suturing scores, though post-hoc power was moderate (0.648)](../claims/gpa-no-significant-effect-or-interaction-moderate-power.md) [~M]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Position AI simulation as a complement to—not a replacement for—traditional clinical placements, with faculty preparation and dedicated quiet spaces](ai-simulation-as-complement-not-replacement.md)

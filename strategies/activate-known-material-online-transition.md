@@ -40,6 +40,9 @@ The article identifies activation of known material as a major design considerat
 
 - [Simulation games are more effective when they actively rather than passively convey course material](../claims/simulation-games-effective-when-instruction-active.md) [+W]
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Embedded prompt
+
 ## Related Strategies
 
 - [Provide appropriate feedback when designing online courses](appropriate-feedback-online-course-design.md)

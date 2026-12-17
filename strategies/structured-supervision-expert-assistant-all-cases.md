@@ -41,6 +41,9 @@ The article's implementation recipe pairs a procedure-naïve surgeon with a sing
 - [A standardized double-armed suture laparoscopic hepaticojejunostomy performed by a procedure-naïve surgeon under supervision produced no bile leakage and one anastomotic stricture (4.3%) in 23 consecutive patients](../claims/double-armed-suture-hj-no-bile-leakage-23-patients.md) [+W]
 - [Reconstruction time showed minimal variability from the early phase of the series (median 26 min, IQR 22–30 min), which the authors interpret as stable procedural performance without a prolonged learning curve](../claims/hj-reconstruction-time-stable-early-phase.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Do
+
 ## Related Strategies
 
 - [Pair robot-system training with systematic team training including assistants and nurses when introducing robotic surgery](robotic-surgery-team-training-strategy.md)

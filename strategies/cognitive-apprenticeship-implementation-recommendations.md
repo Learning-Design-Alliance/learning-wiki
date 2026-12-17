@@ -42,6 +42,9 @@ Based on the formative evaluation of the quasi-experiment, the authors propose t
 ### Affordances
 - [Cognitive Apprenticeship Hybrid Model Six Strategies](../theories/cognitive-apprenticeship-hybrid-model-six-strategies.md)
 
+## Related Patterns
+- [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Extend STEM-based learning to technical vocational learning requiring practice and daily-life problem solving](stem-learning-technical-vocational-extension.md)

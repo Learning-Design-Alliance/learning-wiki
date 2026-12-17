@@ -39,6 +39,9 @@ The review's search strategy is developed with the help of experienced librarian
 ### Target Learning Goals
 - comprehensively identifying randomised trials of educational interventions
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Guided search
+
 ## Related Strategies
 
 - [Librarians teaching librarians as peer knowledge sharing for systematic review training](librarians-teaching-librarians-peer-knowledge-sharing.md)

@@ -106,7 +106,7 @@ Limits. The cited courses are health-professions settings, and most results come
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
 1. **Authentic trigger** (anchor): [Problem Scenario](../elements/problem-scenario.md). Present a real case or decision that raises a question worth answering.
 2. **Question formulation** (focus): [Question Formulation](../elements/question-formulation.md). Learners convert the trigger into a structured, answerable question.
-3. **Guided search** (gather): an element the wiki does not have yet (guided-evidence-search). Learners run structured searches and assemble candidate sources.
+3. **Guided search** (gather): [Research](../elements/research.md). Learners run structured searches and assemble candidate sources.
 4. **Critical appraisal** (evaluate): [Evidence-Based Reasoning](../elements/evidence-based-reasoning.md). Learners judge each source's validity and applicability against explicit criteria.
 5. **Apply and justify** (transfer): [Justification & Argumentation](../elements/justification-argumentation.md). Learners apply the appraised evidence to the original case and defend the resulting decision.
 
@@ -136,9 +136,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Puzzle-based card-sorting and sequencing activities organizing the sequential EBM decision-making pathway](../designs/puzzle-card-sorting-ebm-sequence-pattern.md)
 - [Stellenbosch 12-week fully online EBM module for Family Medicine registrars](../designs/stellenbosch-12-week-online-ebm-module.md)
 - [TCLEBL: an integrated team-, case-, lecture- and evidence-based learning model for medical postgraduate education](../designs/tclebl-integrated-learning-model.md)
-- [Integrate EBM, clinical decision-making, nutrition, exercise, and personalized patient care in one active collaborative session rather than separately](../designs/integrate-ebm-nutrition-decision-making-active-session.md)
-- [Online-only eight-week competency-based medical course with virtual patient encounters (Microsoft Teams, BYOD)](../designs/online-only-competency-course-teams-virtual-patients.md)
-- [WeChat-based school-family-hospital collaborative communication mechanism (SFHC)](../designs/wechat-sfhc-collaborative-mechanism.md)
 - [EBVM written assignment and rounds on the DERM and FAMS clinical rotations](../designs/ebvm-clinical-rotation-assignment-derm-fams.md)
 - [Five-step operationalization of evidence-based veterinary medicine as sequential clinical competencies](../designs/ebvm-five-step-operationalization-framework.md)
 

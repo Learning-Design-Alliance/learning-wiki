@@ -41,6 +41,9 @@ The authors recommend using the agreed competency set as the reference for workf
 ## Claims
 
 
+## Related Patterns
+- [Competency-Based Learning](../patterns/competency-based-learning.md): carries out Elicit a starting response
+
 ## Related Strategies
 
 - [Use the competency model to guide recruitment, evaluation, and residency training of cardiovascular physicians in China](cv-competency-model-recruitment-assessment-training-strategy.md)

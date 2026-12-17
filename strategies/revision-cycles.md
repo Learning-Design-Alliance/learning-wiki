@@ -76,6 +76,9 @@ Revision cycles operationalize [Assessment for Learning](../principles/assessmen
 5. Repeat for one or more cycles, shifting feedback responsibility progressively from instructor to peers to self ([Fading](../elements/fading.md))
 6. Conclude with publication or final assessment so revision has an authentic endpoint ([Authentic Audiences & Purposes](../principles/authentic-audiences-purposes.md))
 
+## Related Patterns
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Peer Review](../elements/peer-review.md) — a common feedback source within a revision cycle that also builds reviewers' judgment

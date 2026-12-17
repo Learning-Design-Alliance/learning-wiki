@@ -44,6 +44,9 @@ The authors recommend using validated endoscope-control metrics to improve surge
 - [Experienced surgeons completed all simulation exercises significantly faster than new surgeons, with no significant completion-time differences between intermediate and experienced surgeons](../claims/comptime-expertise-differences.md) [+W]
 - [Experienced surgeons had significantly higher camera movement frequency and shorter camera movement duration and interval than new surgeons in most exercises](../claims/experienced-vs-new-camera-behavior.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Integrate the validated SP chicken anastomosis task into SP-specific Proficiency Based Progression training pathways](sp-pbp-training-pathway-strategy.md)

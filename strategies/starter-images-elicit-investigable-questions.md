@@ -39,6 +39,9 @@ Students view pictures of stars one at a time and write questions on large sente
 - question generation
 - stellar populations content
 
+## Related Patterns
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): carries out Elicit questions
+
 ## Related Strategies
 
 - [Set aside off-topic student questions as QWWNDW ATTs and tell students in advance that many questions will fall in this category](qwwndw-att-question-parking.md)

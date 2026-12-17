@@ -45,6 +45,9 @@ When a struggling student requests help in an AI-supported programming environme
 - [Students applied more scaffolded practice elements independently on the posttest after using CodeTailor than after receiving an AI-generated solution](../claims/codetailor-higher-scaffolding-apply-rate.md) [+M]
 - [Posttest programming scores did not differ significantly between CodeTailor support and receiving an AI-generated solution](../claims/codetailor-posttest-performance-null.md) [~M]
 
+## Related Patterns
+- [AI Tutoring](../patterns/ai-tutoring.md): carries out Configure the tutor
+
 ## Related Strategies
 
 - [Design AI tutoring behaviors that withhold solutions, prompt recall, and ask critical questions](withhold-answers-prompt-recall-ask-questions.md)

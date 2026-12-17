@@ -43,6 +43,9 @@ A scaling recipe the authors propose for delivering simulator-based POCUS traini
 - [Both educational groups had significantly lower exercise time and probe movement distance in later than in earlier simulator exercises, in within-group pre-post comparisons](../claims/simulator-training-efficiency-gains-both-groups.md) [+W]
 - [The OSATS grid and checklist discriminated ultrasound experts from students-in-training in preliminary validation](../claims/osats-checklist-expert-student-discriminant-validation.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Learn (build knowledge), Practice (rehearse with feedback)
+
 ## Related Strategies
 
 - [Implement XR-based ultrasound training as partial replacement of standard training during a dedicated training day](xr-partial-replacement-training-day.md)

@@ -58,6 +58,9 @@ CBM operationalizes [Assessment for Learning](../principles/assessment-for-learn
 4. Apply decision rules: above aim line — continue; below — analyze error patterns and adjust instruction (e.g., add [Direct Instruction](../patterns/direct-instruction.md) routines or increase [Practice](../elements/assessment.md) opportunities).
 5. Review graphs with the student, moving toward student-managed graphing as responsibility fades [Fading support promotes transfer of responsibility.](../claims/fading-support-promotes-transfer-of-responsibility.md) [+M].
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Progress Monitoring
+
 ## Related Strategies
 
 - [Formative assessment cycles](../patterns/formative-assessment.md) — CBM is a specialized, high-frequency form of the assess-adjust loop

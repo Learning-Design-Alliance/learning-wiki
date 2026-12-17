@@ -60,6 +60,9 @@ Pair talk is a form of [Active Learning](../principles/active-learning.md), but 
 4. Close the talk on time and require a visible product — a pair reports, a vote is taken, or answers are written.
 5. Debrief the *reasoning*, not just the answer, connecting pair ideas to the target concept; use [Check-In](../elements/check-in.md) routines to keep the reporting phase fast and inclusive.
 
+## Related Patterns
+- [Think-Pair-Share](../patterns/think-pair-share.md): carries out Pair exchange
+
 ## Related Strategies
 
 - [Think-Pair-Share](../patterns/think-pair-share.md) — the canonical protocol this strategy generalizes; structured questioning is what supplies its "think" and "share" phases with substance

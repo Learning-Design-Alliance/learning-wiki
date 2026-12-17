@@ -39,6 +39,9 @@ The course maintains "a password-protected Confluence wiki" where students post 
 - data quality judgment
 - collaboration across sections
 
+## Related Patterns
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): carries out the whole pattern
+
 ## Related Strategies
 
 - Pathways Over Time Module Microreport Structure

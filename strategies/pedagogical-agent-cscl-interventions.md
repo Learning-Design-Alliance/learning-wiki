@@ -45,6 +45,9 @@ The article lists example interventions a pedagogical agent can make during coll
 - [Dialogue acts can distinguish balanced, supportive collaborative learning groups from unbalanced, unsupportive ones](../claims/dialogue-acts-distinguish-group-types.md) [+W]
 - [Instructional roles of group members can be deduced from machine-inferable factors, and presence or absence of roles indicates learning effectiveness](../claims/instructional-roles-deduced-from-collaboration-factors.md) [+W]
 
+## Related Patterns
+- [Collaborative Learning](../patterns/collaborative-learning.md): carries out Joint-reasoning task
+
 ## Related Strategies
 
 - [Open research directions for learning companions: domain portability, multiple companions, group models, and natural dialogue beyond menus](learning-companion-open-research-directions.md)

@@ -40,6 +40,9 @@ The course pairs roughly ten hours of self-paced online study with two interacti
 - clinical reasoning
 - collaborative problem-solving
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 
 - [Tiered ECE implementation: virtual and case-based learning first, then simulated patient interaction, then supervised real patient contact](tiered-ece-implementation-strategy.md)

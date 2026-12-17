@@ -43,6 +43,9 @@ The article outlines three directions for student research work with Earth remot
 - [Remote sensing data characteristics map onto distinct skill formations and pedagogical results in school geography](../claims/rsd-characteristics-skills-formation-table.md) [+W]
 - [Practical work with aerospace images yields specific measurable geographic knowledge types, from morphometry to spectral indicators](../claims/practical-work-rsd-knowledge-types.md) [+W]
 
+## Related Patterns
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): carries out Independent research production
+
 ## Related Strategies
 
 - [Organize geography lessons around four lesson types using interactive geoservices based on remote sensing data](ilt-geoservice-four-lesson-types.md)

@@ -41,6 +41,9 @@ The article concludes that "in science education, it is important to map out pri
 - [Younger children in the BB condition showed larger learning gains, consistent with inquiry-based learning benefiting low-prior-knowledge learners](../claims/younger-children-larger-gains-bb.md) [+W]
 - [Children with lower prior certainty beliefs benefited more from the intervention than those with higher prior certainty beliefs](../claims/lower-prior-certainty-benefited-more.md) [+W]
 
+## Related Patterns
+- [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): carries out Pretest
+
 ## Related Strategies
 - 
 

@@ -45,6 +45,9 @@ The paper recommends a visual indicator showing the percentage of students who p
 - [Even students who choose the wrong answer on a multiple-choice physics question can generate the correct explanation when prompted for alternatives](../claims/wrong-answer-students-generate-correct-explanations.md) [+W]
 - [Asking students to draw a graph before showing multiple-choice options leads to a significantly higher percentage ultimately answering the clicker question correctly](../claims/draw-graph-first-improves-clicker-answers.md) [+W]
 
+## Related Patterns
+- [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): carries out Just-in-time review
+
 ## Related Strategies
 
 - [Embrace Errors as Learning Opportunities](embrace_errors_as_learning_opportunities.md)

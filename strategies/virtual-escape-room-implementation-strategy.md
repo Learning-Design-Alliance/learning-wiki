@@ -48,6 +48,9 @@ The authors conclude that delivering a virtual escape room "may be a feasible wa
 - [Knowledge retention from escape rooms versus lectures remains untested, and the study's design carries stated limitations](../claims/escape-room-retention-untested-limitations.md) [~W]
 - [Emergency medicine residents showed significant pre-to-post quiz gains on escape-room content but not on lecture content at both programs](../claims/virtual-escape-room-knowledge-gains-over-lecture.md) [+M]
 
+## Related Patterns
+- [Educational Escape Room](../patterns/educational-escape-room.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Enhance escape room simulation fidelity with AR, VR, AI, and real-time adaptive data](er-emerging-technology-fidelity-strategy.md)

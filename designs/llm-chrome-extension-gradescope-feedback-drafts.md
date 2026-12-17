@@ -40,9 +40,6 @@ A lightweight, LLM-backed Chrome extension integrated into the Gradescope gradin
 ### Claims
 - [Ai Drafts Increase Discretionary Feedback Provision](../claims/ai-drafts-increase-discretionary-feedback-provision.md) [+M]
 
-## Patterns Used
-- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): TAs do their own grading before any AI output appears (drafts are deliberately withheld until 'Done Grading' to curb over-reliance), the AI then generates only within its constrained role—a personalized feedback draft built from the rubric, solution, and submission—and the TA critically evaluates it and makes the final decision to send it as-is, edit it, or ignore it
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Grade submission** (assess): [Assess performance](../elements/assess-performance.md). The TA grades the student's written assessment in Gradescope before any draft appears.

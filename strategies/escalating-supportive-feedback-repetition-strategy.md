@@ -41,6 +41,9 @@ In Living Letters, errors when solving games are followed by "increasingly suppo
 - [At-risk kindergartners using Living Letters outperformed controls on phonological skills, invented spelling and word recognition, with a marginal effect on decoding and no effect on letter knowledge](../claims/living-letters-short-term-code-related-gains.md) [+W]
 - [Higher error rates in the program's games predicted smaller code-related skill gains at post-test and at grade 2](../claims/program-errors-predict-smaller-gains.md) [+W]
 
+## Related Patterns
+- [Game-Based Mastery Learning](../patterns/game-based-mastery-learning.md): carries out Attempt-feedback-retry
+
 ## Related Strategies
 - 
 

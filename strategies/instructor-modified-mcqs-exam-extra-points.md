@@ -45,6 +45,9 @@ The review recommends modifying student-generated MCQs before exam use: "includi
 - [Student satisfaction with MCQ writing is generally favorable but time consumption is the most prominent reservation](../claims/mcq-writing-satisfaction-time-consumption.md) [~W]
 - [Combining MCQ writing with peer review is more beneficial than writing alone in four studies, but not all studies support this](../claims/mcq-writing-peer-review-combination.md) [~W]
 
+## Related Patterns
+- [Scaffolded Student Question Authoring](../patterns/scaffolded-student-question-authoring.md): carries out Author questions
+
 ## Related Strategies
 
 - [Scaffold student problem generation gradually: vote on homework problems first, then modify the most-voted problems, then create new ones](scaffolded-student-problem-generation.md)

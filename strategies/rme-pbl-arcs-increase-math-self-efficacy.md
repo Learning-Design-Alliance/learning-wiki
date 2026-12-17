@@ -45,6 +45,9 @@ The discussion lists learning models "reported to be able to increase students' 
 - [Each of the four ARCS motivational components (attention, relevance, confidence, satisfaction) was rated significantly higher in the e-learning group](../claims/arcs-components-all-higher-ecme.md) [+M]
 - [Implementing RME has a large positive overall effect on students' mathematical abilities compared to conventional approaches (g = 0.97)](../claims/rme-overall-positive-effect-mathematical-ability.md) [+M]
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Adopt culture-based RME and strengthen prerequisite mastery to improve critical thinking and character](adopt-rme-culture-based-strengthen-prerequisites.md)

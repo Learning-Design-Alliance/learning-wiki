@@ -61,6 +61,9 @@ PQP works because it scaffolds the peer-feedback genre: unstructured peer review
 5. **Revise.** The author revises the draft using the feedback, then optionally submits the PQP forms alongside the revision so the teacher can see how feedback was used.
 6. **Provide feedback on the feedback.** Briefly review PQP forms and coach responders on specificity — the reviewing skill itself improves with [Feedback](../elements/feedback.md).
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out Review peers' drafts
+
 ## Related Strategies
 
 - [Peer Review](../elements/peer-review.md) — PQP is a scaffolded protocol within the broader practice of peer review

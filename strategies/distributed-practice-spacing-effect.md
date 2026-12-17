@@ -58,6 +58,9 @@ Spacing is one of the most robust findings in learning science: distributed prac
 5. Use cumulative quizzes and exams so spaced material continues to carry assessment weight.
 6. Where volume is high, use adaptive spaced-repetition software to individualize item scheduling ([Adaptive Learning](../principles/adaptive-learning.md)).
 
+## Related Patterns
+- [Spaced Learning](../patterns/spaced-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Retrieval Practice](retrieval-practice-activities.md) — the mechanism spacing amplifies; spaced retrieval is the strongest known combination for retention

@@ -58,6 +58,9 @@ Response devices convert passive audiences into active respondents and give inst
 4. If answers diverge, have learners discuss with neighbors and re-vote ([Peer Discussion](../elements/peer-discussion.md), [Class Discussion](../elements/class-discussion.md))
 5. Address the remaining confusion explicitly and adjust instruction ([Provide Feedback](../elements/provide-feedback.md), [Assess Performance](../elements/assess-performance.md))
 
+## Related Patterns
+- [Peer Instruction](../patterns/peer-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Peer Instruction](peer-instruction.md) — the canonical response-device pedagogy: vote, discuss, re-vote

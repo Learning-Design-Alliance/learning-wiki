@@ -42,9 +42,6 @@ A single-class-meeting module for upper-division undergraduate or early graduate
 ### Claims
 - 
 
-## Patterns Used
-- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): its predict–observe–explain structure, in which students commit to their own predictions about the coincidence/correlation/noise metrics, compare them against the simulator's results across the input families, and explain or reconcile any discrepancies
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Predict** (commit): [Prediction](../elements/prediction.md). Commit to their own predictions about how the coincidence, cross-correlation, and noise-reduction metrics will behave.

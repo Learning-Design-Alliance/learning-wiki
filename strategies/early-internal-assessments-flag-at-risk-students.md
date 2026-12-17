@@ -41,6 +41,9 @@ The authors recommend leveraging the strong relationship between internal exam p
 - [Internal pharmacology exam scores strongly correlate with NBME Pharmacology Subject Exam scores (r = 0.69)](../claims/internal-pharmacology-exam-strong-correlation-nbme.md) [+M]
 - [Internal pharmacology exam score and MCAT are significant regression predictors of NBME Pharmacology scores; GPA and BCPM are not](../claims/regression-internal-exam-mcat-significant-predictors.md) [+M]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Incorporate early in-program performance indicators alongside admissions metrics for a fuller picture of student outcomes](in-program-indicators-alongside-admissions-metrics.md)

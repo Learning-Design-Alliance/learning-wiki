@@ -57,6 +57,9 @@ Modeling empathy works through the same observational mechanisms as skill demons
 4. Reaffirm empathic responses when students produce them, keeping reactions consistent across students and situations ([Coaching](../elements/coaching.md)).
 5. Provide structured rehearsal through [Role-Play](../strategies/acting-role-play.md) so observation converts into practiced behavior.
 
+## Related Patterns
+- [Social Emotional Learning](../patterns/social-emotional-learning.md): carries out Modelling
+
 ## Related Strategies
 - [Active Listening](active-listening.md) — the conversational skill through which empathic modeling is most often enacted
 - [Role-Play](../strategies/acting-role-play.md) — converts observed empathic behavior into rehearsed practice

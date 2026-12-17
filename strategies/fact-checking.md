@@ -58,6 +58,9 @@ Fact checking instruction improves learners' ability to evaluate online informat
 5. **Fade the protocol.** Move from rubric-supported evaluation to independent verification, using [Fading](../elements/fading.md) as learners internalize the moves.
 6. **Assess with transfer tasks.** Evaluate with novel sources not seen in instruction, since the goal is a portable disposition, not recall of a checklist [Assessment for learning improves achievement.](../claims/assessment-for-learning-improves-achievement.md) [+S].
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 
 - [Lateral Reading](lateral-reading.md) — the core professional technique that fact checking instruction centers on

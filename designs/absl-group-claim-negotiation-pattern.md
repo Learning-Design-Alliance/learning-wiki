@@ -39,9 +39,6 @@ A recurring lesson-level design in which students first form self-selected group
 
 ### Claims
 
-## Patterns Used
-- [Debate](../patterns/debate.md): running each sample question as a prepare–defend–challenge cycle: groups agree a claim internally, a spokesman publicly defends it with evidence while other groups support or invalidate it, the researcher moderates the exchange with probing questions, and the example closes with a summary of the agreed solution
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Form groups** (organize): no wiki element named. Students form self-selected groups of 4-6 people to work on the sample question.

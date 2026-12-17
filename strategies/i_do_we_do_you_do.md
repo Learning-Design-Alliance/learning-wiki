@@ -56,6 +56,9 @@ The sequence embodies [Scaffolding](../principles/scaffolding.md) and [Fading](.
 3. **You Do:** Learners complete an independent task of comparable structure; withhold help initially to build independence, then review ([Practice](../elements/practice.md), [Assess Performance](../elements/assess-performance.md)).
 4. **Fade and cycle:** On subsequent lessons, shorten or skip the "I do" phase as fluency grows ([Fading](../elements/fading.md)).
 
+## Related Patterns
+- [Direct Instruction](../patterns/direct-instruction.md): carries out State goal and model, Guide practice and check
+
 ## Related Strategies
 
 - [Worked Example → Completion → Problem Fading](../strategies/worked-example-fading.md) — a problem-solving-specific version of the same release sequence

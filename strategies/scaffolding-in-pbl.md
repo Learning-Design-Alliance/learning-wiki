@@ -59,6 +59,9 @@ Well-scaffolded PBL consistently outperforms unscaffolded inquiry and often matc
 6. Build in reflection and self-assessment checkpoints ([Assessment for Learning](../principles/assessment-for-learning.md)) [Assessment for learning improves achievement.](../claims/assessment-for-learning-improves-achievement.md) [+S].
 7. Fade supports systematically: full prompts → partial prompts → none, keyed to demonstrated competence.
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Scaffold the task
+
 ## Related Strategies
 - [Case-Based Learning](../patterns/case-based-learning.md) — a scaffolded variant of PBL using structured cases instead of open problems
 - [Direct Instruction](../patterns/direct-instruction.md) — the comparison condition; scaffolding in PBL borrows its explicitness for the inquiry process itself

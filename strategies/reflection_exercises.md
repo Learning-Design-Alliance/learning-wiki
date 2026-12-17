@@ -60,6 +60,9 @@ Reflection converts experience into learning by forcing reprocessing of events t
 4. **Protect privacy and stakes.** Let most entries be low-stakes or private; respond occasionally with brief acknowledgment rather than evaluation.
 5. **Close the loop.** Have learners revisit earlier entries periodically to identify patterns and revise goals — reflection without revisiting rarely changes behavior.
 
+## Related Patterns
+- [Experiential Learning Cycle](../patterns/experiential-learning-cycle.md): carries out Debrief straight after
+
 ## Related Strategies
 
 - [Goal-Setting](../elements/goal-setting.md) — reflection cycles typically pair goal-setting with progress review

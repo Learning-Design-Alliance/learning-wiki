@@ -37,6 +37,9 @@ The authors recommend that RAT questions cover not only conceptual content but a
 - procedural laboratory skills such as handling, sexing, and observing organisms
 - incorporating environmental variables into experimental designs
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Pre-assessment
+
 ## Related Strategies
 
 - [Use IRAT as an indicator of subsequent assessment performance and exam-condition practice in pharmacy calculations](irat-as-subsequent-assessment-indicator-strategy.md)

@@ -41,9 +41,6 @@ A demonstration-series design wrapping each of four spectrometry demonstrations 
 ### Claims
 - 
 
-## Patterns Used
-- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): wrapping each of the four spectrometry demonstrations in a predict–explain–observe–explain cycle, with pre-, during-, and post-demo questionnaires eliciting predictions, revealing the demonstration, and prompting reconciliation
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Pre-series scaffolding** (prepare): [Conceptual Scaffolding](../elements/conceptual-scaffolding.md). Builds prerequisite ideas like diffraction gratings and the Bohr model before the demonstration series begins.

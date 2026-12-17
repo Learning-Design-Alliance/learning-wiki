@@ -39,9 +39,6 @@ The article enumerates the Cooperative Learning activities the researcher select
 ### Claims
 - [Cooperative Learning Activities Improve Efl Oral Fluency](../claims/cooperative-learning-activities-improve-efl-oral-fluency.md) [+M]
 
-## Patterns Used
-- [Cooperative Learning](../patterns/cooperative-learning.md): running its seven small-group structures (jigsaw, round robin, three-step interview, think-pair-share, etc.) under positive interdependence, face-to-face interaction and individual accountability to build each first-year EFL student's oral fluency
-
 ## Related Designs
 - 
 

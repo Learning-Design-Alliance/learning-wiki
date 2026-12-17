@@ -58,6 +58,9 @@ Probing questions work because they elicit elaboration and self-explanation, whi
 4. Redirect to peers — have other learners evaluate or extend the reasoning rather than routing everything through the facilitator.
 5. Close by having learners articulate what changed in their thinking ([Individual Response](../elements/individual-response.md) or written synthesis).
 
+## Related Patterns
+- [Socratic Tutoring Dialogue](../patterns/socratic-tutoring-dialogue.md): carries out Probe errors
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — probing builds on what learners already hold; activation supplies the raw material the probes work on

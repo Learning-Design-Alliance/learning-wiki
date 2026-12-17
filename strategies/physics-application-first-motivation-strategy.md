@@ -36,6 +36,9 @@ Each chapter opens by anchoring the mathematics in physics use. The vectors chap
 ### Target Learning Goals
 - connecting mathematical formalism to physical phenomena
 
+## Related Patterns
+- [Cross-Disciplinary Contextualization](../patterns/cross-disciplinary-contextualization.md): carries out Open in context
+
 ## Related Strategies
 
 - [Real World Math Applications](real-world_math_applications.md)

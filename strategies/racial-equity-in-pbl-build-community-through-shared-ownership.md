@@ -61,6 +61,9 @@ Shared ownership operationalizes culturally relevant pedagogy's "academic succes
 6. **Present to an authentic audience.** Culminate with [Authentic Audiences & Purposes](../principles/authentic-audiences-purposes.md) — community panels, real clients, published work — so ownership extends beyond the grade.
 7. **Reflect on the community, not just the content.** Close with structured reflection on how the team shared ownership and whose knowledge shaped the product.
 
+## Related Patterns
+- [Project-Based Learning](../patterns/project-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Academic Choice (Planning, Working, Reflecting)](academic-choice-planning-working-reflecting.md) — the choice-and-reflection cycle that operationalizes student ownership day to day

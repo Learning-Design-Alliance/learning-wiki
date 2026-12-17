@@ -53,6 +53,9 @@ The article recommends that, given the visual nature of classroom events, teache
 - [Experienced teachers can deduce student engagement profiles from visual observation, while beginning teachers struggle](../claims/experienced-teachers-deduce-engagement-profiles-visually.md) [+W]
 - [Novice teachers notice more negative classroom events than positive ones, whereas expert teachers show the opposite pattern when reflecting on their own MET videos](../claims/novices-more-negative-noticing-valence.md) [+W]
 
+## Related Patterns
+- [Professional Vision Development through Video Analysis](../patterns/professional-vision-development-through-video-analysis.md): carries out Model
+
 ## Related Strategies
 
 - [Design training scenarios featuring misbehaviours in varied contexts and provide data-driven feedback to strengthen professional vision](varied-context-misbehaviour-scenarios-feedback-strategy.md)

@@ -41,6 +41,9 @@ In Stony Brook's upper-level AST 341 Stars and Radiation course, students had no
 - [Since 2015 MESA-Web has delivered over 17,000 calculations to over 2,200 unique learners at more than 50 institutions](../claims/mesa-web-17000-calculations-2200-learners.md) [+W]
 - [An anonymous survey found 62% of courses using MESA-Web use it repeatedly during the term and most courses enroll 20 or fewer learners](../claims/mesa-web-course-usage-survey.md) [+W]
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out Use, Create
+
 ## Related Strategies
 
 - [Run intensive hands-on computing schools with small groups, one teaching assistant per table of three learners, and mostly lab time](mesa-summer-school-small-group-lab-format.md)

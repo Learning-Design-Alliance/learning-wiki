@@ -57,6 +57,9 @@ Extended latency converts questioning from rapid recall checking into genuine [c
 4. Ask a colleague or use video to chart latency per learner and identify which students you are cutting short; share the data with the teacher.
 5. Fold the questioning cycle into [Formative Assessment](../patterns/formative-assessment.md): use the extended answers as evidence for the next instructional move, and close the loop with [Provide Feedback](../elements/provide-feedback.md).
 
+## Related Patterns
+- [Think-Pair-Share](../patterns/think-pair-share.md): carries out Think alone
+
 ## Related Strategies
 
 - [Cold Calling](cold-call.md) — pairing cold call with prior wait time captures the equity benefit without the anxiety cost

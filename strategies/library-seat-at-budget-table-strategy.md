@@ -42,6 +42,9 @@ Based on interview findings, the article recommends formal library representatio
 - [Library directors at U.S. colleges of osteopathic medicine report that their libraries contribute licensing, vendor relations, and usage analytics expertise regardless of whether they hold the budget](../claims/library-expertise-essential-regardless-of-funding-source.md) [+W]
 - [High-cost board exam prep subscriptions are often funded outside the library budget, and about half of board prep funding overall originates outside it](../claims/high-cost-board-prep-funding-often-non-library.md) [~W]
 
+## Related Patterns
+- [Shared power: previously excluded students, families, and communities co-create and shape educational systems, policies, and practices](../patterns/shared-power-co-creation-of-educational-systems.md): carries out Grant decision standing
+
 ## Related Strategies
 
 - [Aggregate board exam prep resources into one-stop student-facing guides, portals, or boot camps](one-stop-board-prep-guides-strategy.md)

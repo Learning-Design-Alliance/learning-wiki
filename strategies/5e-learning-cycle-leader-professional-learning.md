@@ -39,6 +39,9 @@ A district science coordinator interviewed for the framework describes designing
 ### Affordances
 - [Six Leadership Knowledge Areas Ngss](../products/ngss-implementation-leadership-framework.md)
 
+## Related Patterns
+- [5E Instructional Model](../patterns/5e-instructional-model.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Eleven critical actions executed through a Plan-Do-Reflect-Revise cycle](critical-actions-plan-do-reflect-revise-ngss.md)

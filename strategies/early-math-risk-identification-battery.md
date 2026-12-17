@@ -48,6 +48,9 @@ The article recommends that children at risk for long-term mathematics difficult
 - [Children from college households know more numerals than children from other households, controlling IQ and executive function](../claims/parental-education-numeral-recognition-home-numeracy.md) [+W]
 - [ANS acuity correlates with later number sets fluency but does not emerge as a unique predictor once symbolic knowledge is controlled](../claims/ans-acuity-not-unique-predictor-of-number-sets.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Assess Arabic numeral identification and symbolic magnitude estimation to identify children likely to struggle with math](assess-symbolic-number-skills-for-early-identification.md)

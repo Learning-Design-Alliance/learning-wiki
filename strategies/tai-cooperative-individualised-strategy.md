@@ -39,6 +39,9 @@ TAI combines cooperative learning in small mixed-ability groups with individuali
 ## Claims
 
 
+## Related Patterns
+- [Programmed Instruction](../patterns/programmed-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Student-Teams Achievement Divisions (STAD)](student-teams-achievement-divisions.md)

@@ -59,6 +59,9 @@ Enactment converts abstract or social knowledge into concrete, embodied experien
 4. **Debrief against the goal.** Ask performers first how it felt and what they intended, then the audience what they noticed; name the principles the enactment surfaced.
 5. **Replay or transfer.** Rerun with different choices or performers, or ask learners to apply the insight to a written or real case [Case-based learning improves exam performance.](../claims/case-based-learning-improves-exam-performance.md) [+M].
 
+## Related Patterns
+- [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): carries out Enact with the body
+
 ## Related Strategies
 - [Acting-Role-Play](acting-role-play.md) — the broader family of dramatic techniques; Act It Out is the targeted, problem-focused variant
 - [Active Listening](active-listening.md) — a skill frequently rehearsed through enactment and debriefed as its core content

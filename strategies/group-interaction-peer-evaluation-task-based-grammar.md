@@ -39,6 +39,9 @@ Drawing on the sociocultural aspects of language development, the article recomm
 ## Claims
 
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out Review peers' drafts
+
 ## Related Strategies
 
 - [Involve learners in negotiating course plans and evaluation criteria](negotiate-course-plan-and-criteria-with-learners.md)

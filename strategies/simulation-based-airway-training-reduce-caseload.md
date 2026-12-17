@@ -42,6 +42,9 @@ The strategy is to embed simulation-based training covering recognition and prep
 - [At least 119 cumulative ETI cases are required for EM trainees to reach an 85% first attempt success probability, with lower thresholds for less strict criteria](../claims/119-eti-cases-for-85-percent-fas.md) [+W]
 - [A first attempt success rate of ≥ 85% is a defensible proficiency benchmark for emergency intubation, consistent with a meta-analytic ED benchmark of 84.1%](../claims/fas-85-percent-proficiency-benchmark.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use difficulty-scored manikins to sequence airway management training from standard to advanced modules](difficulty-scored-manikin-sequencing-strategy.md)

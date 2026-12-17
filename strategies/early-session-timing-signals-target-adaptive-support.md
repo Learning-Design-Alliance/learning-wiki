@@ -40,6 +40,9 @@ The article recommends that timing-based signals be used to identify early risk 
 ### Affordances
 - [Response Time Propensities Construct](../research-methods/response-time-effort-rte.md)
 
+## Related Patterns
+- [Mentor Support in Self-Paced Online Learning](../patterns/mentor-support-in-self-paced-online-learning.md): carries out Triggered outreach
+
 ## Related Strategies
 
 - [Use an early warning system based on linked school and human services data to target resources and lessen risks before they become more serious](early-warning-system-target-resources-near-term-risks.md)

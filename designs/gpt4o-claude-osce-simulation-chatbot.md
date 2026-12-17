@@ -42,9 +42,6 @@ A proprietary educational AI chatbot combining GPT-4o and Claude 3.5 Sonnet in a
 - [Chatbot Usability Strengths Feedback Weaknesses Tkm Speed](../claims/chatbot-usability-strengths-feedback-weaknesses-tkm-speed.md) [+M]
 - [Chatbot Tends Higher Patient Education Ppi Shoulder Osce](../claims/chatbot-tends-higher-patient-education-ppi-shoulder-osce.md) [~M]
 
-## Patterns Used
-- [Practice with Simulated People](../patterns/practice-with-simulated-people.md): Rehearsing the clinical interview/history-taking performance with an AI chatbot as a simulated patient, running repeated dizziness and shoulder-patient encounters judged by automated OSCE-style scoring with individualized text feedback after each interview, with unrestricted repeat practice
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Case scenario setup** (engage): [Problem Scenario](../elements/problem-scenario.md). OSCE cases are delivered as chart-style prompts that set up the simulated patient encounter.

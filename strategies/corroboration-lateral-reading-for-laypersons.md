@@ -47,6 +47,9 @@ The article presents corroboration—verifying the accuracy of information using
 - [Five prior knowledge types map onto first-, second-, and third-hand credibility evaluation strategies](../claims/five-knowledge-types-map-onto-evaluation-strategy-tiers.md) [+W]
 - [Instruction improves adolescents' metastrategic knowledge of sourcing and corroboration, with gains reflected in evaluation performance](../claims/instruction-improves-metastrategic-knowledge-and-evaluation.md) [+W]
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 
 - [Evaluating Online Sources](evaluating_online_sources.md)

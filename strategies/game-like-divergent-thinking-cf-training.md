@@ -43,6 +43,9 @@ The article's cognitive flexibility training consisted of game-like problem-solv
 ### Affordances
 - [Cognitive Flexibility Theory Early Literacy](../theories/cognitive-flexibility-theory-early-literacy.md)
 
+## Related Patterns
+- [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): carries out Model with reasons
+
 ## Related Strategies
 - 
 

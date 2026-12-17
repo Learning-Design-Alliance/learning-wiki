@@ -38,6 +38,9 @@ USC's approach centers on systematically identifying students at risk of not gra
 ### Target Learning Goals
 - Timely degree completion and closing graduation-rate gaps
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening, Progress Monitoring
+
 ## Related Strategies
 
 - [Colleges can adopt evidence-based support practices—wrap-around advising, proactive advising, non-tuition financial support, co-requisite courses, early alert systems, and disaggregated data—to improve completion](evidence-based-college-completion-practices.md)

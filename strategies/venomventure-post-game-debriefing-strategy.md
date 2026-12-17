@@ -42,6 +42,9 @@ After Phase 2 gameplay, VENOMventure participants took part in a debriefing peri
 - [Playing VENOMventure produced significant pre-to-post gains on a five-item tree-annotation knowledge quiz among 446 family participants at informal science sites.](../claims/venomventure-prepost-quiz-gains.md) [+W]
 - [Knowledge quiz scores increased from pre to post within every age group, with a large effect in the 9–13 target group.](../claims/venomventure-learning-all-age-groups.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Use a structured debrief based on PEARLS covering teamwork, communication, and clinical reasoning](pearls-structured-debrief-strategy.md)

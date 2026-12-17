@@ -40,6 +40,9 @@ The article recommends embedding dynamic user models that monitor students' inte
 ### Affordances
 - [Dynamical Systems Theory Its Behavior](../research-methods/dynamical-systems-analysis-of-intelligent-tutoring-system-process-data.md)
 
+## Related Patterns
+- [AI Tutoring](../patterns/ai-tutoring.md): carries out Early tutored practice
+
 ## Related Strategies
 
 - [Move beyond static skill-targeted rewriting toward interaction-aware adaptive error explanations](interaction-aware-adaptive-error-explanations.md)

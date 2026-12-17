@@ -47,6 +47,9 @@ The authors recommend MET video feedback sessions in which an instructor listens
 - [Novice teachers overwhelmingly frame alternative teaching strategies as improvements to their own teaching, whereas expert teachers weigh alternatives as improvements and inferior options about equally often](../claims/novices-more-critical-alternatives-valence.md) [+W]
 - [Novice teachers notice more negative classroom events than positive ones, whereas expert teachers show the opposite pattern when reflecting on their own MET videos](../claims/novices-more-negative-noticing-valence.md) [+W]
 
+## Related Patterns
+- [Professional Vision Development through Video Analysis](../patterns/professional-vision-development-through-video-analysis.md): carries out reflection on their own recorded practice
+
 ## Related Strategies
 
 - [Analyzing Video Replays](analyzing_video_replays.md)

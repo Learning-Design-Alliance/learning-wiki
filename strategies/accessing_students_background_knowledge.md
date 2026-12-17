@@ -57,6 +57,9 @@ Prior knowledge is among the strongest predictors of new learning: what students
 4. **Model** the connection explicitly — briefly [Demonstrate](../elements/demonstration.md) how prior experience relates to the new concept so students learn to make such links themselves.
 5. **Apply and check** — have students [Practice](../elements/practice.md) the new content in a context that draws on their own experience, and [Provide Feedback](../elements/provide-feedback.md) that corrects misconceptions surfaced during activation.
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — the general-case sibling strategy; this page emphasizes the cultural and personal-knowledge dimension

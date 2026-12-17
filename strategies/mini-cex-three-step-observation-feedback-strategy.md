@@ -43,6 +43,9 @@ The article recommends implementing the Mini-CEX tool as an assessment and teach
 - [Mean assessment scores rise across the three tests in both groups (Mini-CEX 81.57 to 97.42; Logbook 44.36 to 65.64)](../claims/mini-cex-logbook-scores-rise-across-three-tests.md) [+W]
 - [Scores improve over the three assessment stages in both groups, with a significant time-by-group interaction](../claims/mini-cex-logbook-time-group-interaction-significant.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 
 - [Three-week staged SBAR plus mini-CEX clinical teaching sequence with one-on-one mentoring](three-week-sbar-minicex-teaching-sequence.md)

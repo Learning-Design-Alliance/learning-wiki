@@ -44,6 +44,9 @@ The article recommends a recurring low-dose training structure: deliver all HBB 
 - [Community midwives' OSCE B (bag-mask ventilation and decision-making) pass rates rose from pre-test to post-test after each of three simulation-based high-frequency HBB training sessions, in one uncontrolled pre-post study](../claims/hbb-osce-b-improved-each-training.md) [+W]
 - [Participants rated the training positively on organization, content, material, assessment, and overall competency after each session, with slight declines in most domains except materials.](../claims/hbb-training-satisfaction-positive-all-domains.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Place mannequins and self-study resources in each community midwife's practice setting with virtually proctored practice sessions by peer mentors to reduce dropout at scale-up.](mannequins-self-study-peer-mentored-practice-strategy.md)

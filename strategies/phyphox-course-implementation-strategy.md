@@ -43,6 +43,9 @@ The article outlines how educators can adopt collaborative smartphone experiment
 - [The phyphox network interface enables real-time collaborative lecture-hall experiments in which students jointly determine a spring constant from a live frequency-over-mass plot](../claims/real-time-lecture-hall-network-experiment.md) [+W]
 - [Collaborative smartphone pendulum data collected via a web form let students conduct an experiment before the lecture explains the theory, reproducing the expected pendulum behavior](../claims/web-form-flipped-lecture-experiment.md) [+W]
 
+## Related Patterns
+- [Real-Time Data Representation](../patterns/real-time-data-representation.md): carries out Capture and display
+
 ## Related Strategies
 
 - Phyphox Network Interface

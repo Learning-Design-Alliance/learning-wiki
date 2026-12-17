@@ -97,7 +97,7 @@ The pattern fits an artifact that can be improved in steps and judged against cr
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
-1. **Initial draft** (produce): an element the wiki does not have yet (artifact-drafting). Learners independently create a first version of a solution, design, or product.
+1. **Initial draft** (produce): [Product](../elements/product.md). Learners independently create a first version of a solution, design, or product.
 2. **Self-assessment** (self-evaluate): [Self-Assessment](../elements/self-assessment.md). Learners critique their own draft against criteria or goals before external feedback.
 3. **Peer feedback** (exchange critique): [Peer Review](../elements/peer-review.md). Peers exchange work and give structured, specific feedback on the draft.
 4. **Expert feedback** (authoritative critique): [Formative Assessment](../elements/formative-assessment.md). The instructor or an expert pinpoints gaps and suggests concrete next steps.

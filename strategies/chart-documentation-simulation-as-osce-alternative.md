@@ -44,6 +44,9 @@ The article recommends adding simulation-based chart documentation components to
 - [Informed consent chart documentation OSCE scores correlate significantly with clerkship performance](../claims/informed-consent-documentation-correlates-with-clerkship.md) [+W]
 - [Resuscitation chart documentation OSCE scores correlate significantly with clerkship performance](../claims/resuscitation-documentation-correlates-with-clerkship.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 
 - [Deploy screen-based simulation as an accessible training alternative when face-to-face clinical education is disrupted](screen-simulation-disrupted-education-alternative.md)

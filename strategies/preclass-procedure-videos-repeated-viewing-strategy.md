@@ -42,6 +42,9 @@ The authors recommend providing videos of the clinical procedure before class, s
 - [Nursing students' self-efficacy scores for urinary catheterization rose from pre-test to post-test after a flipped classroom intervention, in one single-group pre-post study with no comparison group](../claims/fc-increases-catheterization-self-efficacy.md) [+W]
 - [Nursing students who had previously observed professionals perform urinary catheterization scored higher on post-test self-efficacy](../claims/observing-professionals-raises-catheterization-self-efficacy.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 
 - [Use pre-recorded OSCE-style skills videos with pause and replay to build procedural knowledge before practice](pre-recorded-osce-skills-videos-strategy.md)

@@ -39,6 +39,9 @@ A proposed instructor-training approach in which novice teachers review recordin
 ## Claims
 
 
+## Related Patterns
+- [Professional Vision Development through Video Analysis](../patterns/professional-vision-development-through-video-analysis.md): carries out reflection on their own recorded practice
+
 ## Related Strategies
 
 - [Analyzing Video Replays](analyzing_video_replays.md)

@@ -41,6 +41,9 @@ A concrete program practice for supporting novice learners doing authentic resea
 
 - [Explicitly discussing that feeling stupid is a legitimate part of science reduced educator disengagement in NITARP](../claims/nitarp-feeling-stupid-discussion-reduces-disengagement.md) [+W]
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe
+
 ## Related Strategies
 
 - [Validate Feelings](validate_feelings.md)

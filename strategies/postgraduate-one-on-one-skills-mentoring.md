@@ -46,6 +46,9 @@ During in-class operation practice, postgraduates provide immediate, individuali
 - [PUC-FC students scored highest on all three practical skill examinations (full crown preparation, pit and fissure sealing, intraoral suture)](../claims/puc-fc-skill-exam-advantage.md) [+W]
 - [Backwall catches are the most frequent needle-passage error, described in 21 of the reviewed articles](../claims/backwall-catches-most-frequent-needle-passage-error.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use error-based learning and standardized error classification to accelerate microsurgical skill acquisition](error-based-learning-microsurgery-training-strategy.md)

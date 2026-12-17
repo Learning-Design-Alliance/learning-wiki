@@ -44,6 +44,9 @@ Before teaching basic concepts, administer a success test and concept test to li
 - [On distractor-driven science items, instruction can first strengthen students' attraction to an alternative conception before that preference declines](../claims/instruction-can-raise-attraction-to-alternative-conceptions-before-decline.md) [~M]
 - [Instruction that confronts science misconceptions (conceptual-conflict interventions, refutation text) produces conceptual change more often than standard exposition](../claims/misconceptions-interfere-with-new-learning.md) [+M]
 
+## Related Patterns
+- [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): carries out Pretest
+
 ## Related Strategies
 - 
 

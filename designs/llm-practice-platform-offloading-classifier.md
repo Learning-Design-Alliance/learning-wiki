@@ -39,9 +39,6 @@ The article built a custom web platform (React frontend, Python backend, Postgre
 ### Claims
 - 
 
-## Patterns Used
-- [AI Tutoring](../patterns/ai-tutoring.md): Running the fraction-arithmetic practice as software tutoring in which the tutor's system prompt is frozen to control exactly how much help the LLM gives away, support is tiered from no AI use to complete answer, and the key measure is the extent of assistance the learner requests rather than assisted performance
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Fraction practice** (practice): [Drill & Practice](../elements/drill-practice.md). Practices fraction-arithmetic items in a logged session on the custom web platform.

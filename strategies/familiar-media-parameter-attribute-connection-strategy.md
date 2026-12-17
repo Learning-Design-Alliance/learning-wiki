@@ -41,6 +41,9 @@ After students implement the SIZR model, the instructor discusses "different zom
 
 - [SIZR zombie apocalypse epidemiology model as an engaging course example](../claims/sizr-zombie-epidemiology-course-example.md) [+W]
 
+## Related Patterns
+- [Teaching with Analogies](../patterns/teaching-with-analogies.md): carries out Feature mapping
+
 ## Related Strategies
 
 - [Use movies or TV series clips so learners notice how formulaic sequences are used among speakers](tv-series-clips-fs-noticing-strategy.md)

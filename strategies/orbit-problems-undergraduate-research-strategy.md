@@ -40,6 +40,9 @@ The article recommends identifying applications of general relativity that are a
 
 - [An informal survey found only a handful of mid-western research universities offered an intermediate general relativity course to undergraduates](../claims/few-universities-offer-undergraduate-gr-course.md) [+W]
 
+## Related Patterns
+- [Mentored Small-Group Research Projects](../patterns/mentored-small-group-research-projects.md): carries out Set research topics
+
 ## Related Strategies
 
 - [Use simple spreadsheet-based numerical simulation of orbital systems as an engaging team-based learning activity](spreadsheet-numerical-simulation-team-learning-strategy.md)

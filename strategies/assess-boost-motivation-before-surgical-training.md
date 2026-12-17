@@ -40,6 +40,9 @@ The article recommends assessing motivation before training and actively increas
 
 - [In medical students, motivation and personality contribute most to surgical training performance, with motivation explaining 8.4% and personality 4.5% of variance](../claims/students-motivation-personality-drive-surgical-training-performance.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Diagnose needs
+
 ## Related Strategies
 - 
 

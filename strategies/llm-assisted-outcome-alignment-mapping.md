@@ -40,6 +40,9 @@ For non-formal e-learning systems that lack formulated outcomes, the article's p
 
 - [Subject-matter experts correctly labeled 400 of 570 learning-outcome pairs (70%), supporting the use of large language models in curriculum mapping.](../claims/expert-validation-70-percent-pairs.md) [+W]
 
+## Related Patterns
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

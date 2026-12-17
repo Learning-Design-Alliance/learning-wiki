@@ -53,6 +53,9 @@ A concrete session recipe from the ten-week Introduction to Clinical Medicine co
 - [The median percentage of clinical performance scores significantly increased in the third practice (p = 0.03) and then remained unchanged](../claims/clinical-performance-increased-third-practice.md) [+W]
 - [GPAX, clinical performance scores and history-taking OSCE scores were positively correlated in this cohort (GPAX–OSCE r = 0.56)](../claims/gpax-clinical-performance-osce-correlations.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Structure VRS sessions as group scenario drills followed by peer discussion and instructor-led debriefing](vrs-group-drills-feedback-debriefing-strategy.md)

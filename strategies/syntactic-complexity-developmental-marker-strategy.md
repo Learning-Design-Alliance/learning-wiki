@@ -44,6 +44,9 @@ The article recommends a specific assessment practice: "syntactic complexity cou
 - [Executive functions do not directly predict syntactic complexity or story content once transcription and language skills are controlled](../claims/ef-no-direct-effect-syntactic-complexity-story-content.md) [+W]
 - [In a cross-sectional path model of fourth graders, handwriting fluency statistically mediated the relation between inhibition/updating and all narrative outcomes (text length, syntactic complexity, story content)](../claims/handwriting-fluency-mediates-ef-narrative-writing.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Progress Monitoring
+
 ## Related Strategies
 
 - [Use progress monitoring to tailor math instruction to each child's position on a developmental progression](progress-monitoring-tailor-early-math-instruction.md)

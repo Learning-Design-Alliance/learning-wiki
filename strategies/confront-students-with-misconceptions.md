@@ -44,6 +44,9 @@ Among the new kinds of studies the review proposes, such as design experiments, 
 - [Alternative conceptions persist alongside scientific conceptions and resist change even after instruction](../claims/alternative-conceptions-persist-coexist.md) [+W]
 - [Verification-lab predictions derive from authoritative sources rather than students' own ideas, so students may never confront their misconceptions](../claims/verification-lab-predictions-authoritative-source.md) [+W]
 
+## Related Patterns
+- [Develop Understanding](../patterns/develop-understanding.md): carries out Explain and refute
+
 ## Related Strategies
 
 - [Confront students directly with their alternative conceptions using student-centred, hands-on experiences or concept cartoons in real-world contexts](confront-alternative-conceptions-hands-on-concept-cartoons.md)

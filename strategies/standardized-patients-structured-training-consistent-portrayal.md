@@ -42,6 +42,9 @@ The article describes using standardized patients including trained actors, comm
 
 - [CHW trainees value realistic standardized patient scenarios as a key benefit of simulation-based MI training](../claims/chws-value-realistic-sp-scenarios-in-mi-simulation-training.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Use student standardized patients with role rotation and multi-source debriefing in scenario-based skills training](ssp-role-rotation-debriefing-strategy.md)

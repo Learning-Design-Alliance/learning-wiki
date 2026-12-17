@@ -47,6 +47,9 @@ The article recommends that teachers aiming to support sensemaking leverage recu
 - [A recurring question served three distinct conversational functions in one sensemaking episode: focusing attention on a knowledge gap, opening new explanatory directions, and expressing dissatisfaction to keep sensemaking going](../claims/recurring-question-three-functions.md) [+W]
 - [Recurring questions may help counteract the inherent slipperiness or dynamism of sensemaking frames, keeping students engaged when they otherwise might move on](../claims/recurring-questions-stabilize-frame.md) [+W]
 
+## Related Patterns
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): carries out Elicit questions
+
 ## Related Strategies
 
 - [Questioning Techniques](questioning-techniques.md)

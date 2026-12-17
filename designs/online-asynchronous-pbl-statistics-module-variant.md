@@ -42,9 +42,6 @@ An 8-week online variant of a problem-based statistics module on multilevel anal
 ### Claims
 - [Online Variant Higher Satisfaction Except Feedback Timeliness](../claims/online-variant-higher-satisfaction-except-feedback-timeliness.md) [+M]
 
-## Patterns Used
-- [Online Course Design (Community of Inquiry)](../patterns/online-course-design.md): structuring the module as an asynchronous online course with a constant weekly cycle of recorded lectures and SPSS activities, an opening week centred on face-to-face contact to build cognitive presence, and a student-facilitated discussion board in place of classroom tutorials
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Orientation** (orient): no wiki element named. Meet face-to-face in week 1 to foster commitment and cognitive presence before the online module starts.

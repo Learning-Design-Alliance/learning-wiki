@@ -37,6 +37,9 @@ After the initial customer meeting, teams create a survey of five features using
 - requirements elicitation
 - distinguishing tailored solutions from general product discovery
 
+## Related Patterns
+- [Project-Based Learning](../patterns/project-based-learning.md): carries out Sustained inquiry
+
 ## Related Strategies
 
 - [Use physical design probes to elicit customer feedback on subjective requirements](design-probes-for-customer-feedback.md)

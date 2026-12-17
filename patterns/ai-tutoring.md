@@ -130,6 +130,14 @@ Ask for four facts when the brief omits them: **is the task structured enough fo
 - *Does the tutor need the course's materials?* [Ungrounded self-study taught a fabricated answer](../claims/genai-self-study-fabrication-curated-resources.md) [-M]; [a tutor given the slides made no false statements where its control made ten](../claims/kbd-manipulation-check-behavioral-differences-transcripts.md) [+M]
 - *Do assisted gains carry over once the AI is removed?* [Peer-feedback gains diminished without assistance](../claims/genai-performance-gains-diminish-without-assistance.md) [-M]; [a pooled g = 0.7 reflects task success, not learning](../claims/genai-meta-analysis-g-0-7-performance-not-learning.md) [~M]; [effects vanished when the AI was not allowed in the test](../claims/exam-environment-moderates-genai-learning-effects.md) [~M]; [AI writing practice improved unaided writing a day later](../claims/ai-practice-improved-writing-skill-persisted-one-day.md) [+M]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Unaided attempt** (baseline): no wiki element named. Elicit the learner's own attempt and reasoning on a representative task before the tutor opens, recorded as the baseline for later practice.
+2. **Configure the tutor** (configure): no wiki element named. Set the tutor to work step by step, withhold final answers by default, and give contingent problem-specific hints grounded in the course's own materials.
+3. **Early tutored practice** (guided practice): [Guided Practice](../elements/guided-practice.md). Run 20–40 minutes of step-based practice with hints available and an explanation request at each step.
+4. **Raise the help threshold** (fade support): [Fading](../elements/fading.md). Make help contingent on an attempt and require a learner explanation before any worked step, with prompts to check the tutor's claims.
+5. **Unaided practice set** (independent practice): no wiki element named. Turn the tutor off for at least one unaided practice set before the assessment.
+
 ## Further evidence, not yet read against this model
 <!-- Added 2026-10-17 on writing the page; re-read 2026-10-19: all 154 bullets were read against the model, 74 were moved into it, and those left here carry a note saying why. Second pass 2026-10-19: 93 claims the linker added afterwards under a separate Claims section were read; 38 moved into the model, 2 were already cited in a situation row, and 53 are listed below under "Linked after the first re-read" with a dated note. Each marker is capped by the claim's recorded evidence (strength_cap). -->
 Claims linked to this pattern that the model above does not use. All were read against the model on 2026-10-19; each note says why it stays here (most restate a study the model already cites, test a tutor's outputs rather than learners' learning, or argue rather than measure).
@@ -457,19 +465,9 @@ This pattern is scoped to the tutor's moves within tasks and the handoff to peop
 - [Teachy Mini: a knowledge-based generative social robot tutoring prototype on the Reachy Mini platform](../designs/teachy-mini-gsr-tutoring-prototype.md)
 - [Ten-module AI-guided asynchronous PD program on proportional reasoning with eight designed AI-mediated mechanisms](../designs/ai-guided-pd-proportional-reasoning-modules.md)
 - [AIfred: desk-based robotic arm with end-effector projector delivering spatially co-located generative AI assistance](../designs/aifred-robotic-projection-system.md)
-- [Intelligent cognitive tutor for planning in partially observable environments](../designs/cognitive-tutor-partially-observable-planning.md)
 - [Controlled tutor-audit testbed: ConvTutor, PedTutor, and cold baseline over identical frozen weights with a weak simulated student](../designs/conv-ped-tutor-audit-testbed.md)
-- [Custom-configured pedagogical AI chatbot for physics problem solving (OpenAI o3-mini via Fobizz)](../designs/custom-configured-physics-chatbot-o3-mini-fobizz.md)
-- [Dialogic teaching theory as scaffolding framework for AI tutors](../designs/dialogic-teaching-theory-scaffolding-framework.md)
-- [A co-orchestration technology ecosystem combining intelligent tutoring systems, peer tutoring, and a teacher-facing orchestration tool.](../designs/element-dynamic-pairing-co-orchestration-ecosystem.md)
-- [ExperiMentor: a custom GPT-based chatbot that generates and executes Python code for guided physics data analysis](../designs/experimentor-custom-gpt-physics-chatbot.md)
-- [GPT-3-based chatbot tutor with instructor-designed pedagogical pre-prompt](../designs/gpt3-chatbot-tutor-pedagogical-preprompt.md)
-- [Jordan Chatbot: a unit-specific GPT-4o pedagogical support agent grounded in constructivist and socio-cultural learning theory](../designs/jordan-chatbot-unit-specific-gpt4o-agent.md)
-- [Custom LLM practice platform with validated offloading classifier for extent-of-support labeling](../designs/llm-practice-platform-offloading-classifier.md)
 - [Mathbot's design framework: Constructionism combined with Reinforcement Learning Theory for adaptive AI-driven learning](../designs/mathbot-constructionism-reinforcement-framework.md)
-- [NuPaD framework: three coupled components transforming GenAI into an inquiry-driven tutor](../designs/nupad-framework.md)
 - [PUMP Algebra Cognitive Tutor curriculum with embedded intelligent tutoring system](../designs/pump-algebra-cognitive-tutor-curriculum.md)
-- [RL-based adaptive pedagogical policy optimization framework for narrative tutoring](../designs/rl-pedagogical-policy-optimization-framework.md)
 - [Teachable agent game environment combining learning-by-doing and learning-by-teaching for arithmetic](../designs/teachable-agent-arithmetic-game-environment.md)
 
 ## Related Patterns

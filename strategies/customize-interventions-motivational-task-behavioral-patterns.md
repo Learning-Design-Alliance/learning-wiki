@@ -46,6 +46,9 @@ The article's Educational Impact and Implications Statement recommends that educ
 - [Prior profile research links maladaptive motivational profiles to poorer school adjustment and achievement](../claims/prior-profiles-maladaptive-school-adjustment.md) [+W]
 - [Students with SEN are more likely to belong to motivational profiles with maladaptive patterns](../claims/sen-students-more-likely-maladaptive-motivational-profiles.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Diagnose needs
+
 ## Related Strategies
 
 - [Targeted interventions and adaptive feedback to move learners from Observation toward full-cycle Exploration](adaptive-feedback-move-observation-to-exploration.md)

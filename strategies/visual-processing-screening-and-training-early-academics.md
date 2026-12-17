@@ -45,6 +45,9 @@ The article recommends that educators, psychologists, and parents attend to how 
 - [Kindergarten visual processing uniquely predicts grade-one Chinese character reading after controlling for prior reading and general cognitive abilities](../claims/visual-processing-predicts-grade-one-character-reading.md) [+W]
 - [Kindergarten visual processing uniquely predicts grade-one early mathematics after controlling for prior mathematics and general cognitive abilities](../claims/visual-processing-predicts-grade-one-mathematics.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 - 
 

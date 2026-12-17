@@ -40,6 +40,9 @@ The article's design implication is structural rather than tool-based: because g
 - reasoning behind AI-assisted work
 - critical evaluation and understanding of AI models
 
+## Related Patterns
+- [Declared-Use Process Assessment](../patterns/declared-use-process-assessment.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Redesign AI-era physics courses around an unaided written examination with mock exams, prepared tutorial discussion, and research-shaped tasks as bonus work with scaffolding](kt1-next-course-redesign-strategy.md)

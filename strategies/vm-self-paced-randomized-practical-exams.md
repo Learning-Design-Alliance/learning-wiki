@@ -43,6 +43,9 @@ The article describes a practical exam mode with several hundred exam-only slide
 
 - [Transitioning histology practical exams from microscopes to a virtual microscope was not associated with a significant difference in identical practical exam performance](../claims/vm-adoption-identical-practical-exam-no-significant-difference.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 - 
 

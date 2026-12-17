@@ -45,6 +45,9 @@ Because VR's head-mounted displays prevented tutors from observing intern perfor
 - [Simulation training in VR or HFS significantly improves medical interns' self-reported confidence in managing oxygen desaturation](../claims/vr-hfs-desaturation-confidence-gain.md) [+W]
 - [In one meta-analysis, modality-effect studies using virtual reality head-mounted displays show larger effects than studies using computer screens or audio-tapes](../claims/modality-effect-stronger-in-virtual-reality.md) [+M]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Virtual Reality Immersive Training](virtual-reality-immersive-training.md)

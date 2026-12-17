@@ -47,6 +47,9 @@ The study's practical conclusion for rich domains is that extracting a common re
 - [For heat flow scenarios, both joint presentation conditions produced more alignable differences than sequential presentation, but only the instructed joint-presentation condition outperformed sequential presentation on causal relevance and similarity rating](../claims/heat-flow-joint-presentation-alignable-differences.md) [+W]
 - [Joint presentation alone, without explicit comparison instructions, still showed some potential for analogical encoding but was not consistently effective](../claims/joint-presentation-alone-partial-effect.md) [~W]
 
+## Related Patterns
+- [Case-Based Learning](../patterns/case-based-learning.md): carries out Compare cases
+
 ## Related Strategies
 
 - [Compare and Contrast Sources](compare_and_contrast_sources.md)

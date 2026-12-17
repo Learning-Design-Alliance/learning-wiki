@@ -44,6 +44,9 @@ A preparation strategy in which institutions give students extended, OSCE-specif
 - [Prepandemic students significantly outperformed postpandemic students at OSCE station 1, associated by the authors with reduced in-person practical training](../claims/station1-osce-decline-postpandemic.md) [+W]
 - [Male nursing students reported a theory-practice gap and insufficient simulation lab time before OSCE examinations](../claims/theory-practice-gap-insufficient-simulation-lab-time.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Peer-led mock OSCE as a cost-effective strategy to reduce anxiety and support well-being before high-stakes clinical assessments](peer-led-mock-osce-strategy.md)

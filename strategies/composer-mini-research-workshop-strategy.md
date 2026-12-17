@@ -42,6 +42,9 @@ The article describes a workshop, given to all new students and interns joining 
 
 - [A full assessment of a potentially expansive mini-cycle of learning calls for extending the time scale of the analysis beyond a single session](../claims/assessing-minicycle-requires-extended-time-scale.md) [+W]
 
+## Related Patterns
+- [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Process Writing Approach](process_writing_approach.md)

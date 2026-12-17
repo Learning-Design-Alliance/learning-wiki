@@ -58,6 +58,9 @@ Checklists work by converting expert tacit knowledge into an external procedure,
 5. Teach lateral moves alongside on-page criteria: search for the author or organization, check corroborating sources ([3-Source Rule](../strategies/3-source_rule.md)).
 6. [Fading](../elements/fading.md): reduce checklist support across successive tasks until learners evaluate independently.
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 
 - [A Finder's Guide to Facts](../strategies/a_finders_guide_to_facts.md) — a broader framework for verifying factual claims online

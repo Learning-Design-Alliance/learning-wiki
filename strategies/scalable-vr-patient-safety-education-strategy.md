@@ -47,6 +47,9 @@ The article recommends immersive VR-based patient safety education programs as a
 - [Immersive VR simulation is noninferior to live simulation for developing teamwork and communication skills](../claims/vr-noninferior-to-live-simulation-teamwork-communication.md) [+W]
 - [Qualitative analysis of 492 participant quotes suggests the observed behavioral changes resulted from sense-making emerging from five themes about the training experience](../claims/vr-training-sense-making-five-themes.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use standalone VR for repeated self-directed skill maintenance between certification cycles](standalone-vr-skill-maintenance-strategy.md)

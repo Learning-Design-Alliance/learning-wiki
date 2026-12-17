@@ -37,6 +37,9 @@ Receta implementable: antes del práctico, entregar a cada grupo un imán de bar
 ### Target Learning Goals
 - Comprender el campo magnético como magnitud vectorial y cómo medir campos con una brújula
 
+## Related Patterns
+- [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): carries out Group tutorial
+
 ## Related Strategies
 
 - [Ubicar el norte marcando la sombra de la punta de un gnomon sobre una circunferencia, en lugar de usar una brújula](find-north-with-gnomon-shadow-curve.md)

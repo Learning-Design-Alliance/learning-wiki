@@ -42,9 +42,6 @@ A lesson-level design that runs two sequential measurement sets — particles no
 ### Claims
 - 
 
-## Patterns Used
-- [Analog Enactment Game](../patterns/analog-enactment-game.md): having blindfolded volunteers enact Alice and Bob generating joint measurement outcomes under without/with-entanglement rules, then tabulating the runs and comparing cross-correlation symbols so the uniform symbol column operationally maps onto entanglement
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Blindfold setup** (prepare): no wiki element named. Blindfold volunteers A and B and silence the audience so joint outcomes are the only evidence available.

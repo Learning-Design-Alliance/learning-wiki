@@ -41,6 +41,9 @@ The dome's tangible format makes it adaptable for tactile perception. When print
 - [Tactile 3D sky models help BVI users build a spatial mental image of the distribution of sky elements](../claims/tactile-sky-models-spatial-mental-image-bvi.md) [+W]
 - [Early workshops with students and teachers in Brazil confirm the dome's effectiveness as a hands-on astronomy learning tool](../claims/nox-minima-workshop-reports.md) [+W]
 
+## Related Patterns
+- [Dual-Perspective Modeling (cycling between embedded and external viewpoints)](../patterns/dual-perspective-modeling.md): carries out Build the external model
+
 ## Related Strategies
 
 - [Augment 3D tactile prints with audio, colored light, and heat cues for features such as stars and galaxy centers](multimodal-augmentations-audio-light-heat.md)

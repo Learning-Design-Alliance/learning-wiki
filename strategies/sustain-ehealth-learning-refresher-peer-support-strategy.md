@@ -42,6 +42,9 @@ In the Limitations section, the authors recommend strategies to sustain long-ter
 - [The experiential learning program improves patient health engagement at the immediate posttest, but the difference is no longer significant 3 months later](../claims/elt-ehealth-program-patient-engagement-mixed.md) [+W]
 - [An eHealth care experiential learning program significantly improves eHealth literacy among patients with type 2 diabetes, with effects persisting 3 months after the intervention](../claims/elt-ehealth-program-improves-ehealth-literacy.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Provide regular, periodic refresher training on frailty rather than one-time orientation programs](regular-frailty-refresher-training-strategy.md)

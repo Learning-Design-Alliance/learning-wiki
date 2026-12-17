@@ -60,6 +60,9 @@ One-on-one conferences function as a form of [Assessment for Learning](../princi
 6. Close by having the student restate the strategy and commit to applying it; record the date, teaching point, and next step in your conference notes
 7. Follow up in the next conference by checking whether the student applied the previous teaching point, making the sequence cumulative
 
+## Related Patterns
+- [Structured High-Dosage Tutoring Cycle](../patterns/structured-high-dosage-tutoring-cycle.md): carries out Targeted instruction
+
 ## Related Strategies
 - [5-Minute Writing Conferences](5-minute_writing_conferences.md) — the same one-on-one conference structure applied to writing; the two rotate on parallel schedules in workshop classrooms
 - [Action-Oriented Feedback](action-oriented-feedback.md) — the teaching point delivered in a conference is feedback made actionable in the student's own text

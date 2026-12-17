@@ -40,6 +40,9 @@ This is the concrete integration recipe the article implemented in the experimen
 
 - [Science learning integrated with Islamic values has a significant effect on seventh-grade MTs students' learning results, with a corrected mean score 15.196% higher than conventional learning](../claims/islamic-values-integration-improves-science-learning-results.md) [+W]
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate
+
 ## Related Strategies
 
 - [Incorporate Students' Cultural Practices](incorporate_students_cultural_practices.md)

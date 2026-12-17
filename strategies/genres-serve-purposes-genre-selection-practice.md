@@ -38,6 +38,9 @@ The guide defines a genre as "a form of writing with specific features that prov
 - writing to describe, narrate, inform, persuade, or analyze
 - matching genre to purpose and audience
 
+## Related Patterns
+- [Teaching-Learning Cycle (Model–Joint Construction–Independent Construction)](../patterns/teaching-learning-cycle.md): carries out Build the field
+
 ## Related Strategies
 
 - [Expand students' concept of audience by writing the same topic for different audiences](expand-audience-concept-adjust-tone-word-choice.md)

@@ -41,6 +41,9 @@ Wholetheme teaching structures instruction around an overarching theme so studen
 ### Affordances
 - [Wholetheme Constructivism Biofunctional Cognition](../theories/wholetheme-constructivism-biofunctional-cognition.md)
 
+## Related Patterns
+- [Integrated Spiral Curriculum](../patterns/integrated-spiral-curriculum.md): carries out Organize around themes
+
 ## Related Strategies
 
 - [Interdisciplinary Unit Built on a Student's Household Knowledge](household-knowledge-interdisciplinary-thematic-unit.md)

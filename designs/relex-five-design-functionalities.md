@@ -39,9 +39,6 @@ RELEX operationalizes personalized example-based feedback through five interface
 ### Claims
 - 
 
-## Patterns Used
-- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): Learners first write their own procedural text, then on demand juxtapose it with a retrieved better, similar example (F2) and use the highlighting and Reflection Space (F3, F5) to compare, self-explain, and revise their writing
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Write procedural text** (produce draft): no wiki element named. Writes a procedural text, such as a recipe, that the system will analyze.

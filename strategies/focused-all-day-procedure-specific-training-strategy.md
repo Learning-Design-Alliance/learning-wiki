@@ -42,6 +42,9 @@ The article describes the exposure that defined the trained surgeon group: "all 
 - [No statistically significant difference in 6-year reoperation rate between PFA-trained and nontrained surgeons after confounder adjustment](../claims/pfa-training-reoperation-rate-no-significant-difference.md) [~W]
 - [Trial surgeons performed PFA far more often than nontrial surgeons, but adjusting for accumulated surgeon experience did not reveal a clear revision-rate pattern, suggesting an association with training](../claims/surgeon-pfa-experience-volume-did-not-explain-revision-difference.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Learn
+
 ## Related Strategies
 
 - [Stepwise progression pathway integrating theoretical instruction, simulation, and supervised clinical practice](stepwise-progression-theory-simulation-supervised-practice.md)

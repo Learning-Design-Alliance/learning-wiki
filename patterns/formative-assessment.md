@@ -102,6 +102,15 @@ Ask for five facts when the brief omits them: **the length of the cycle (minutes
 - *Should learners assess their own work, and can their self-ratings be trusted?* [Self Assessment Improves Self Regulated Learning](../claims/self-assessment-improves-self-regulated-learning.md) [+M]
 - *How accurately can a teacher read a learner's state from the evidence in front of them?* [Teachers judge more accurately with diagnostic cues](../claims/diagnostic-cues-improve-teacher-judgment-accuracy.md) [+M]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Elicit** (surface evidence): [Practice Testing](../elements/practice-testing.md). Elicit an unassisted explanation or application aligned with the intended capability, plus the learner's reasoning and confidence, recording prompt, response mode, language demand, stakes and assistance.
+2. **Self-judge** (prepare feedback use): [Self-Assessment](../elements/self-assessment.md). Have the learner judge their response against the criterion before feedback is given.
+3. **Interpret** (diagnose): [Assess performance](../elements/assess-performance.md). Score the response and interpret it using explicit rival hypotheses, reading from performance evidence rather than impressions of the learner.
+4. **Act** (correct): [Provide Feedback](../elements/provide-feedback.md). Give high-information feedback about the task and how to do it, directed at the errors, not a verdict or praise.
+5. **Adapt** (adjust support): no wiki element named. Make the next action contingent on the response, raising support after failure and lowering it after success.
+6. **Reobserve** (verify): [Practice Testing](../elements/practice-testing.md). Ask for a new unassisted case and justification, then repeat at the intended delay to discriminate revised understanding from answer copying.
+
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-01 (maintainer's decision): claims this page cited before the 2026-09-30 rewrite. Read against the model on 2026-10-15 and worked into it. -->
 The seventeen claims restored here on 2026-10-01 were read against the model on 2026-10-15 and sit in the model above. Of the seventeen claims the orphan-claim linker added under `## Claims` (read 2026-10-19), thirteen now sit in the interpretation step, the evidence-bounded expectation, the situation rows or the evidence-by-question list; these four were read and do not change the model:

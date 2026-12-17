@@ -44,6 +44,9 @@ The author proposes a four-session training course/seminar for secondary teacher
 - [Two thirds of surveyed teachers had taken digital-tools training in the last year, largely driven by COVID-19 confinement](../claims/teachers-recent-training-two-thirds.md) [+W]
 - [Students' feedback on embedding wxMaxima and other CAS in Calculus courses was predominantly negative](../claims/student-feedback-negative-toward-cas-embedding.md) [-W]
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Segmented presentation
+
 ## Related Strategies
 
 - [Proposed research agenda: wider survey, teacher-training follow-up experiment, and advanced-course comparison](digital-tools-research-agenda-secondary-math.md)

@@ -62,6 +62,9 @@ RTI replaces a wait-to-fail referral model with proactive, data-based prevention
 
 - [Data-based decision making is the least-met full-implementation criterion while universal screening is the most-met](../claims/kansas-mtss-data-decision-making-least-met-criterion.md) [~W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Universal Design for Learning](../principles/universal-design-for-learning.md) — complements RTI by making Tier 1 instruction accessible to the widest range of learners, reducing false referrals

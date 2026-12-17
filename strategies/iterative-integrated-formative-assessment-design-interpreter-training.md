@@ -45,6 +45,9 @@ The review's forward-looking recommendation is that developers of formative asse
 - [Documented formative assessment practices in interpreter training predominantly use a mono-strategic design, with only 31.3% of reviewed studies using multiple strategies](../claims/mono-strategic-formative-assessment-interpreter-training.md) [~W]
 - [Peer rating accuracy in interpreting varies by directionality, rating domain, rater experience, and interpretation quality](../claims/peer-rating-accuracy-varies-direction-domain-experience.md) [~W]
 
+## Related Patterns
+- [Formative Assessment](../patterns/formative-assessment.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

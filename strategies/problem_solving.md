@@ -60,6 +60,9 @@ Problem solving works because generating a solution forces retrieval, elaboratio
 6. Debrief: compare solution approaches across learners or against an expert solution, and name the principles the problem illustrated ([Class Discussion](../elements/class-discussion.md)).
 7. Follow with a second, structurally similar problem to consolidate the schema ([Analogical Reasoning](../principles/analogical-reasoning.md)).
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out Run the problem phase
+
 ## Related Strategies
 
 - [Case-Based Learning](../patterns/case-based-learning.md) — problems embedded in narrative cases; supplies the authenticity problem solving needs

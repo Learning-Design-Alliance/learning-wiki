@@ -44,6 +44,9 @@ The authors propose that "Dedicated learning centers could be incorporated withi
 - [Friedman's prediction that training could occur anytime and anywhere has proven only partially true, as most simulation training still depends on dedicated centers with specialized equipment](../claims/space-dimension-partially-realized.md) [+W]
 - [Students valued desktop VE-based simulation for its accessibility, allowing them to log in anytime and anywhere and to stop and resume sessions](../claims/dvsim-accessible-repeatable-practice.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Schedule laparoscopic skills training during working hours with motivational structures such as competitions, rewards and mandatory requirements](train-during-working-hours-with-incentives-strategy.md)

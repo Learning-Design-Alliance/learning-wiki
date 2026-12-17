@@ -40,6 +40,9 @@ The article proposes that a learning environment use a hint-taking prediction mo
 ### Affordances
 - [Colearn Multi Task Hint Knowledge Model](../theories/colearn-multi-task-hint-knowledge-model.md)
 
+## Related Patterns
+- [AI Tutoring](../patterns/ai-tutoring.md): carries out Configure the tutor
+
 ## Related Strategies
 
 - [Hint Design](hint-design.md)

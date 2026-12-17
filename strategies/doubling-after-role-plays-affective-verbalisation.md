@@ -46,6 +46,9 @@ This strategy modifies AFT by verbalising the affective experience exclusively v
 - [Prior AFT studies demonstrated effects on therapists' skills, while patient-outcome evidence is promising for dropout reduction but unclear for symptom improvement](../claims/prior-aft-evidence-skills-dropout-unclear-symptoms.md) [+W]
 - [Alliance ruptures are linked to poor psychotherapy outcome and dropout, and therapists' ability to repair ruptures improves outcome and prevents dropout](../claims/alliance-ruptures-linked-outcome-dropout-repair-improves.md) [+W]
 
+## Related Patterns
+- [Practice with Simulated People](../patterns/practice-with-simulated-people.md): carries out Feedback and debrief
+
 ## Related Strategies
 
 - [Use role-play and drama techniques after reading to deepen understanding through lifelike language use](role-play-drama-reading-comprehension.md)

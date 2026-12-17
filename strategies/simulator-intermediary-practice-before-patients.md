@@ -44,6 +44,9 @@ The article supports inserting a simulation stage between didactic training and 
 - [Residents' confidence increased significantly after two rounds of simulator practice in both feedback and no-feedback groups, with no significant difference between groups](../claims/simulator-confidence-increases-both-groups.md) [~W]
 - [Residents rated the TAD insertion simulator positively as a learning tool, with an average rating of 4.30 out of 5](../claims/tad-simulator-positive-acceptance-rating.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback): Simulation
+
 ## Related Strategies
 
 - [Use self-directed simulator practice as an adjunct to early colonoscopy training, with future curricula adding targeted instructor feedback](self-directed-simulator-adjunct-colonoscopy-training.md)

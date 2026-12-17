@@ -36,6 +36,9 @@ The article recommends that medical educators embed simulation-based education a
 ### Target Learning Goals
 - Low-frequency clinical and emergency skills not exercised during routine clerkships
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 - 
 

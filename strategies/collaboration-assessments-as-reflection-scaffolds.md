@@ -36,6 +36,9 @@ The article recommends treating LLM-generated 7C collaboration assessments as st
 ### Target Learning Goals
 - Building collaboration literacy through faster structured reflection on group process
 
+## Related Patterns
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): carries out humans critically evaluate every AI output against the criteria
+
 ## Related Strategies
 
 - [Allocate human and AI effort by dimension type: automate explicit-criteria dimensions, retain human review for pedagogical judgment](human-ai-division-of-labor-mcq-generation.md)

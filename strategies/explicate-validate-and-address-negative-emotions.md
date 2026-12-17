@@ -59,6 +59,9 @@ Emotions are not noise around cognition; they are part of it. Control-value theo
 5. **Follow through structurally.** Ensure the course design confirms the message — early achievable wins, [Scaffolding](../principles/scaffolding.md) on hard tasks, and periodic [Check-Ins](../principles/check-ins.md) at predictable stress points.
 6. **Close the loop.** Return to learners' stated concerns mid-course and end-of-course, showing that the emotional climate is monitored, not just managed once.
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — surfacing prior experience includes surfacing prior emotional associations with the subject

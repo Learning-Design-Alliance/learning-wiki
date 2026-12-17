@@ -36,6 +36,9 @@ The article recommends that practice resources be used in a frequent manner thro
 ### Target Learning Goals
 - pharmacotherapy knowledge and prescribing skills
 
+## Related Patterns
+- [Spaced Learning](../patterns/spaced-learning.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

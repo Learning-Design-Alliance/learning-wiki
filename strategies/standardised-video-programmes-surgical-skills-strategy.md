@@ -47,6 +47,9 @@ Based on its findings, the review recommends creating standardised video program
 - [Video-based interventions improved trainee satisfaction, with 3 of 22 studies scoring LOE 1 and 6 of 7 survey studies favourable](../claims/video-surgical-education-trainee-satisfaction.md) [+W]
 - [Immersive virtual reality and simulation-based education outperformed standard video in the studies that compared them](../claims/vr-outperforms-standard-video-surgical-skills.md) [-W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See (show expert performance): Demonstration
+
 ## Related Strategies
 - 
 

@@ -57,6 +57,9 @@ Learners are systematically miscalibrated: they overestimate what they know and 
 4. Guide a short written or discussed reflection on the cause of any gap ([Individual Reflection](../elements/individual-reflection.md))
 5. Repeat across multiple cycles and have learners track their calibration trend over time ([Check-In](../elements/check-in.md) routines work well as the recurring touchpoint)
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - **Pretesting** — prediction before instruction doubles as a retrieval event that primes subsequent learning

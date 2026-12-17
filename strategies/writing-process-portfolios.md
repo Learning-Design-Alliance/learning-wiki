@@ -59,6 +59,9 @@ Portfolios operationalize process-oriented writing instruction, which meta-analy
 5. Assign a reflective cover letter analyzing growth across the collection — model one first, and prompt for specific before/after evidence ([Articulation](../elements/articulation.md))
 6. Score with an analytic rubric covering both product quality and documented process; return feedback before final grading ([Assessment](../elements/assessment.md))
 
+## Related Patterns
+- [Portfolio Assessment Cycle](../patterns/portfolio-assessment-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [5-minute writing conferences](5-minute_writing_conferences.md) — the individual feedback mechanism that keeps a portfolio alive mid-process

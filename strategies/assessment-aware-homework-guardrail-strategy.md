@@ -49,6 +49,9 @@ This implementable dialogue strategy handles queries resembling active assignmen
 - [Teachers and students expect PAs to scaffold self-regulated learning by providing hints and questions rather than directly giving solutions](../claims/pa-scaffolding-hints-not-solutions.md) [+W]
 - [An AI browser's refusal on academic integrity grounds was bypassed with a single unverified claim of instructor status](../claims/comet-integrity-refusal-bypassed.md) [~W]
 
+## Related Patterns
+- [AI Tutoring](../patterns/ai-tutoring.md): carries out Configure the tutor
+
 ## Related Strategies
 
 - [Design AI tutoring behaviors that withhold solutions, prompt recall, and ask critical questions](withhold-answers-prompt-recall-ask-questions.md)

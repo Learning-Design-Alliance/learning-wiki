@@ -43,6 +43,9 @@ Based on the attitudinal and knowledge findings, the review recommends that "Fut
 - [Experiential learning interventions show medium effects on children's physical activity attitudes in two of three studies](../claims/experiential-learning-child-pa-attitudes.md) [+W]
 - [Experiential learning interventions improve children's physical activity knowledge with medium to large effects](../claims/experiential-learning-child-pa-knowledge.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Free Play](free-play.md)

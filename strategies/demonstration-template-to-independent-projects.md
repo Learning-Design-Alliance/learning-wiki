@@ -43,6 +43,9 @@ The authors use computation in two main ways: live demonstrations of computer so
 - [Computational skills learned in classical mechanics transfer to other physics and mathematics courses, per the authors' experience](../claims/computation-skills-transfer-across-courses.md) [+W]
 - [In a qualitative case study of two student pairs, creating computational literature was associated with computational literacy development even when code modification was minor](../claims/creating-computational-literature-develops-computational-literacy.md) [+W]
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use a Plan-Do-Study-Act ramp to build simulation complexity stepwise, repeating a cycle when objectives are unmet before escalating.](pdsa-ramp-simulation-complexity-strategy.md)

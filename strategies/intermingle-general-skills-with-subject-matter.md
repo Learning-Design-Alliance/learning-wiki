@@ -49,6 +49,9 @@ The article recommends that instruction call for "the intimate intermingling of 
 - [When experts face atypical problems, general Polya-like heuristics play a prominent role alongside domain knowledge](../claims/experts-deploy-general-heuristics-on-atypical-problems.md) [~W]
 - [Expert performance rests on a large base of domain-specific patterns accessed by recognition, not on general reasoning alone](../claims/expertise-depends-on-domain-specific-pattern-base.md) [~W]
 
+## Related Patterns
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use intentional, scenario‐based curriculum design with AI literacy embedded across subjects](scenario-based-ai-literacy-curriculum-design.md)

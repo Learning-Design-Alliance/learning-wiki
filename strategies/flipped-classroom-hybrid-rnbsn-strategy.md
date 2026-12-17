@@ -44,6 +44,9 @@ The authors conclude that combining a flipped classroom structure (online pre-cl
 - [A flipped classroom approach produces greater improvement than traditional teaching in the self-modification metacognition subscale of nursing students](../claims/flipped-classroom-self-modification-metacognition-gain.md) [+W]
 - [The self-awareness metacognition subscale improved more in the traditionally taught control group than in the flipped classroom group](../claims/self-awareness-gain-greater-in-control-group.md) [-W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Integrate TBL with other teaching methods and modern educational technologies](tbl-integration-with-other-methods.md)

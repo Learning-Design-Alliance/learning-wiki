@@ -41,6 +41,9 @@ The article offers a seven-step implementation recipe for professional writing c
 - criteria-based feedback evaluation
 - revision planning and rhetorical awareness
 
+## Related Patterns
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): carries out the whole pattern
+
 ## Related Strategies
 
 - Pairr Peer And Ai Review Plus Reflection

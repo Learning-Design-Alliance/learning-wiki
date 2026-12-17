@@ -40,6 +40,9 @@ In the NIHSS e-learning module, each chapter begins with challenging questions p
 
 - [Paramedics taught the NIHSS with an interactive e-learning module achieved better overall quiz scores than paramedics taught with the subtitled NIHSS video](../claims/elearning-module-better-nihss-quiz-scores-paramedics.md) [+M]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Bridge-in
+
 ## Related Strategies
 
 - [Pre Questioning](pre-questioning.md)

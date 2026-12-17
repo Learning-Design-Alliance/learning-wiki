@@ -37,6 +37,9 @@ A specific think-pair-share implementation in which, after students pair up and 
 - critical thinking about who does science
 - equitable verbal participation
 
+## Related Patterns
+- [Think-Pair-Share](../patterns/think-pair-share.md): carries out Share outward
+
 ## Related Strategies
 
 - [Think-Pair-Share (Turn & Talk)](think-pair-share-turn-talk.md)

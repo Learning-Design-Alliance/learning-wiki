@@ -42,6 +42,9 @@ To facilitate the low floor and ease-of-access that are pedagogic characteristic
 ## Claims
 
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out Use, Create
+
 ## Related Strategies
 
 - Poem Generator Microworld

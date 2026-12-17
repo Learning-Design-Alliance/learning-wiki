@@ -40,6 +40,9 @@ As one possible solution to improve residency training under restricted hours wi
 
 - [Restricted work hours show mixed-to-neutral effects on surgical residents' operating room experience, with reduced resident case coverage](../claims/duty-hour-restrictions-mixed-or-experience.md) [+W]
 
+## Related Patterns
+- [Competency-Based Learning](../patterns/competency-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use simulation technologies and skills labs to accelerate learning when operative exposure is reduced](simulation-skills-labs-reduced-operative-exposure.md)

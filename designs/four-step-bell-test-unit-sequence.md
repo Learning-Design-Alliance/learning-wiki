@@ -41,9 +41,6 @@ The article proposes a lesson-level sequence for the Bell test that begins with 
 ### Claims
 - Chsh Maximal Violation Pi Over 4 [+M]
 
-## Patterns Used
-- [Analog Enactment Game](../patterns/analog-enactment-game.md): students enact Bell-test measurements through the entangled-pair game and then debrief by comparing their initial locality/realism intuitions with the data they gathered
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Elicit intuitions** (elicit): [Eliciting Student Thinking](../elements/eliciting-student-thinking.md). Students discuss their own concepts of locality and realism.

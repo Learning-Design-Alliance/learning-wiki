@@ -41,6 +41,9 @@ The activity adds an extra team of three professors closely related to the cours
 
 - [Open-ended survey responses highlighted competition as motivating deeper understanding and the activity's value as a review tool](../claims/open-ended-survey-competition-and-review-themes.md) [+W]
 
+## Related Patterns
+- [Gamified Team Competition](../patterns/gamified-team-competition.md): carries out Challenge rounds
+
 ## Related Strategies
 
 - [Award extra credit and small rewards to sustain engagement in an optional review game](extra-credit-incentives-optional-game.md)

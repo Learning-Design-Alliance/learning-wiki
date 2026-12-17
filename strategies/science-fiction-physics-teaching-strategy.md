@@ -42,6 +42,9 @@ A strategy, attributed to Krauss (1998) and Stannard (1991), of using science fi
 - [Teaching a Newtonian framework as unproblematic makes subsequent learning of 20th-century relativistic ideas extremely difficult](../claims/newtonian-framework-hinders-later-modern-physics-learning.md) [+W]
 - [Children regularly encounter modern physics concepts through media and technologies, in startling contrast to the physics taught in schools](../claims/children-encounter-modern-physics-via-media-and-technology.md) [+W]
 
+## Related Patterns
+- [Narrative-Based Learning](../patterns/narrative-based-learning.md): carries out Narrative exemplar
+
 ## Related Strategies
 
 - [Introduce modern physics concepts through conceptually accurate visual models such as Feynman diagrams, suited to animated ICT presentation](feynman-diagram-visual-models-strategy.md)

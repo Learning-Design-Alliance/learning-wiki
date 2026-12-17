@@ -43,6 +43,9 @@ Before the student session, staff prepare the plasmid and RNA samples and charac
 - [Most students correctly performed agarose-gel quality control of plasmid DNA and RNA during the practical, with 5 errors over 81 attempts (6.17%)](../claims/students-gel-qc-5-errors-81-attempts.md) [+W]
 - [The large majority of students obtained the expected multiplex RT-PCR results, discriminating plasmid, control A549 RNA and A549-Spike RNA templates](../claims/students-rt-pcr-expected-results-majority.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 - 
 

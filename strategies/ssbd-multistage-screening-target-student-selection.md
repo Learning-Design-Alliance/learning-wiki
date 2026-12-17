@@ -36,6 +36,9 @@ The program and its studies identify participants through a standardized multi-s
 ### Target Learning Goals
 - Accurate identification of students needing early behavioral intervention
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Response To Intervention](response-to-intervention.md)

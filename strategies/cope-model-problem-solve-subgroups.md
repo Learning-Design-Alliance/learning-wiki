@@ -36,6 +36,9 @@ The coping–modeling–problem-solving approach uses "videotaped vignettes of e
 ### Target Learning Goals
 - Parenting skills acquisition and generalization across father–child contexts
 
+## Related Patterns
+- [Error-Embedded Simulation (Room of Horrors)](../patterns/error-embedded-simulation.md): carries out Hunt and document
+
 ## Related Strategies
 
 - [Deliver parenting guidance through structured Tip Sheets during home visits, using role modeling, coaching, discussion, encouragement, and feedback](pfl-tip-sheets-home-visit-strategy.md)

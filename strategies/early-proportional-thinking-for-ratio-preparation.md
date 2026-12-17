@@ -41,6 +41,9 @@ Beyond sharing and dividing, the presentation reports that researchers and mathe
 
 - [Learning is effective when it builds on children's existing knowledge in real-world contexts, and early fraction foundations matter because many older children struggle with rational numbers](../claims/early-fraction-foundations-given-rational-number-difficulty.md) [+W]
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate
+
 ## Related Strategies
 
 - [Introduce unit fractions through partitioning a single object among sharers](unit-fractions-by-partitioning-single-objects.md)

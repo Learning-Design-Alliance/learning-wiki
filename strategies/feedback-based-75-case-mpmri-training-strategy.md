@@ -49,6 +49,9 @@ The article proposes structured, feedback-based interpretation training in which
 - [Feedback-based prostate mpMRI training plateaus after 69–75 cases, with most learning in the first 50 cases](../claims/prostate-mpmri-learning-plateau-69-75-cases.md) [+W]
 - [After 200 feedback-based cases, urology and radiology trainees reach similar final PI-RADSv2.1 agreement matching inter-expert agreement](../claims/similar-final-performance-across-specialties.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback): Simulation
+
 ## Related Strategies
 
 - [Sequence cases from classic to ambiguous and require two full case-review cycles within one month](graduated-case-sequence-two-cycle-completion.md)

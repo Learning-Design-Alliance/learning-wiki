@@ -37,6 +37,9 @@ The protocol pairs a structured appraisal tool with a confidence-grading approac
 ### Target Learning Goals
 - Producing trustworthy, confidence-graded findings on stakeholder experiences of AAC implementation
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 
 - [Use SPIDER to structure inclusion criteria and search strings for a qualitative evidence synthesis of AAC in education](spider-structured-aac-search-strategy.md)

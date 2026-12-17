@@ -38,6 +38,9 @@ The review recommends forming groups "based on students' knowledge backgrounds, 
 - communication skills
 - complementary role performance
 
+## Related Patterns
+- [Time-Bounded Collaborative Project Sprint (Hackathon Format)](../patterns/time-bounded-collaborative-project-sprint.md): carries out Team formation
+
 ## Related Strategies
 
 - [Combine CTF performance data with team discussion for role assignment in team projects](combine-ctf-data-with-team-discussion-strategy.md)

@@ -40,6 +40,9 @@ The chapter concludes that "For practical purposes, multiple-choice questions pr
 - Retention of tested facts
 - Performance on related questions not directly tested
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Low-stakes quiz
+
 ## Related Strategies
 - [Feedback Enhances Retrieval Practice](../claims/feedback-enhances-retrieval-practice.md) [+M]
 

@@ -123,6 +123,15 @@ Do not rank these against one another: their comparators (traditional instructio
 - *Does building a representation of the content teach more than studying one that is provided?* [Learner-constructed graphic organizers are not shown to outperform provided ones: the one direct test, with college readers, favoured provided organizers on transfer](../claims/learner-constructed-graphic-organizers-outperform-provided.md) [~M]
 - *Does writing or presenting for a real reader beyond the teacher-as-grader improve the product?* [Authentic Audiences Improve Student Work](../claims/authentic-audiences-improve-student-work.md) [+M]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Study exemplar products** (Set standards): [Comparing Cases](../elements/comparing-cases.md). Study two or three products of the kind they will make, including a weak one, and derive criteria for content and media quality.
+2. **Investigate the content** (Build knowledge): [Direct instruction](../elements/direct-instruction.md). Learn the subject content the product will carry, with explicit teaching for novices and an individual check before planning.
+3. **Plan scenario and blueprint** (Design the product): no wiki element named. State what the audience should understand, then storyboard or script each segment with its content point and evidence, subject to teacher approval.
+4. **Produce the parts** (Make in roles): no wiki element named. Create the named parts in assigned roles, each responsible for blueprint content, with just-in-time tool instruction and a fixed product length.
+5. **Assemble and rehearse** (Combine parts): no wiki element named. Put the finished parts together into the product and rehearse it before presenting.
+6. **Present and appreciate** (Perform for audience): [Public Product](../elements/public-product.md). Present or perform the finished product to an audience and appreciate one another's work.
+
 ## Further evidence, not yet read against this model
 
 - "Learning By Producing Multimedia" [+M] was listed as this page's claim before the rewrite, as plain text with no link. No claim page by that name exists; the source (Tanaka 1997) is a descriptive article with no comparison, so nothing stands behind the marker.

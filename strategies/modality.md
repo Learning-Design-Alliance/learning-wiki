@@ -57,6 +57,9 @@ When learners must read text and simultaneously view an animation, both compete 
 5. Provide captions or a transcript for accessibility and noisy contexts.
 6. For static, self-paced content, prefer text-and-graphics layout over forced audio.
 
+## Related Patterns
+- [Multimedia Learning](../patterns/multimedia-learning.md): carries out Configure the candidate
+
 ## Related Strategies
 
 - [Segmenting](../strategies/segmenting.md) — controls pacing of transient narration

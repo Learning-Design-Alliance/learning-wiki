@@ -95,7 +95,7 @@ This pattern is scoped to a skills lesson with an observable checklist and a coa
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
-1. **Prebrief** (orient): an element the wiki does not have yet (prebriefing). Orients learners to the scenario, expectations, and the coach's interruption signal before practice begins.
+1. **Prebrief** (orient): [Prebriefing](../elements/prebriefing.md). Orients learners to the scenario, expectations, and the coach's interruption signal before practice begins.
 2. **Brief performance cycle** (perform): [Simulation](../elements/simulation.md). Learners run a short scenario or task segment.
 3. **Coach interruption** (correct): [Immediate Feedback](../elements/immediate-feedback.md). The coach stops the action at the critical error and delivers a brief, directive correction.
 4. **Rewind and repeat** (rehearse): [Practice](../elements/practice.md). Learners restart at the interruption point and repeat the segment, with cycles growing more complex until they meet the criterion.
@@ -127,7 +127,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Rapid cycle deliberate practice (RCDP): short practice–feedback–rewind cycles with immediate correction of performance gaps](../designs/rcdp-short-cycle-deliberate-practice-model.md)
 - [Pragmatic weekly low-fidelity RCDP curriculum with rotating scenarios covering shared objectives and a formative capstone assessment](../designs/rcdp-weekly-icu-rotation-curriculum-pattern.md)
 - [Reflective Deliberate Practice (RDP): a combined debriefing framework pairing deliberate practice with reflective debriefing](../designs/reflective-deliberate-practice-framework.md)
-- [Rapid-cycle deliberate practice as a framework for high-acuity, low-occurrence procedural training](../designs/rapid-cycle-deliberate-practice-afio-framework.md)
 
 ## Key Sources
 - Bosse Hans Martin, Mohr Jonathan, Buss Beate, Krautter Markus, Weyrich Peter, Herzog Wolfgang, Jünger Jana, Nikendei Christoph. (2015). The benefit of repetitive skills training and frequency of expert feedback in the early acquisition of procedural skills. BMC Medical Education. https://doi.org/10.1186/s12909-015-0286-5

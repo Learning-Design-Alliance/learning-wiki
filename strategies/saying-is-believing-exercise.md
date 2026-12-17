@@ -50,6 +50,9 @@ The saying-is-believing exercise is the closing component of the intervention se
 - [Persistence benefits held regardless of disadvantaged students' prior performance, but GPA gains were greatest among students who struggled most in their first semester.](../claims/belonging-gains-greatest-among-struggling-students.md) [+M]
 - [Treated disadvantaged students outperformed campus-wide no-treatment comparison cohorts on sophomore-year continuous enrollment and GPA.](../claims/belonging-treatment-institutional-cohort-gains.md) [+M]
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Self-persuade
+
 ## Related Strategies
 
 - [Run a half-recitation social-psychological activity combining concern writing, peer quotes, small-group discussion, and a letter to a future student](half-recitation-social-psychological-activity-recipe.md)

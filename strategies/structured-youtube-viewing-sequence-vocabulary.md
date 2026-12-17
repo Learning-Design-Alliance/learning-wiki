@@ -46,6 +46,9 @@ The article's administration procedure, following Berk (2009), gives an implemen
 - [Students positively perceived YouTube's usefulness, ease of use, and their attitude toward it for vocabulary learning](../claims/student-positive-perceptions-youtube-vocabulary.md) [+W]
 - [Teachers perceived YouTube videos as beneficial for teaching English vocabulary, and unanimously agreed they need special training to use it effectively](../claims/teacher-perceptions-youtube-beneficial-training.md) [+W]
 
+## Related Patterns
+- [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Video Based Instruction](video-based-instruction.md)

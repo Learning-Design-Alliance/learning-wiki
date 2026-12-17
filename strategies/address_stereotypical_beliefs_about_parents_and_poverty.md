@@ -58,6 +58,9 @@ Teacher expectations and beliefs shape interaction quality with families and stu
 5. Establish ongoing norms: name deficit talk when it occurs, and celebrate counter-stereotypical examples of family expertise.
 6. Pair belief work with empathic, non-punitive responses to families and students, which measurably improves relational outcomes [Brief intervention in empathic discipline cuts suspensions.](../claims/brief-intervention-empathic-discipline-cuts-suspensions.md) [+M].
 
+## Related Patterns
+- [Assumption Surfacing and Revision](../patterns/assumption-surfacing-and-revision.md): carries out the whole pattern
+
 ## Related Strategies
 
 - Building empathy — the broader intergroup mechanism this strategy applies to the specific case of class-based stereotypes

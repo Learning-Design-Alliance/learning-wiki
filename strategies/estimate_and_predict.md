@@ -57,6 +57,9 @@ Prediction before learning is itself a learning event: attempting an answer or f
 4. After outcomes are known, run a structured [Individual Reflection](../elements/individual-reflection.md): Was the estimate accurate? What caused the gap? What will change next time?
 5. Repeat across tasks and show learners their own calibration trend over time so improvement is visible.
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — prediction forces retrieval attempts that surface what learners actually know before instruction

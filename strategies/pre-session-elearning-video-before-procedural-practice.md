@@ -48,6 +48,9 @@ Provide learners with a short instructional video available for flexible, repeat
 - [Face-to-face lecture teaching alone produced no statistically significant pre-to-post gain in funduscopic diagnostic accuracy](../claims/f2f-lecture-no-accuracy-gain.md) [+M]
 - [Focus-group content analysis finds flexible e-learning video students describe cognition at four revised Bloom's taxonomy levels versus three for lecture students](../claims/elearning-video-bloom-taxonomy-levels.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Learn
+
 ## Related Strategies
 
 - Flexible Elearning Video Fundus Examination

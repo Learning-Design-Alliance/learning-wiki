@@ -57,6 +57,9 @@ Video introductions build the instructor's social presence, which the [Community
 4. Pair it with a reciprocal activity — a [Check-In](../elements/check-in.md) thread or [Class Discussion](../elements/class-discussion.md) where students post their own introductions — and respond personally to at least a sample of them.
 5. Refer back to the introduction ("as I mentioned in my intro video…") in early feedback to reinforce the personal connection.
 
+## Related Patterns
+- [Online Course Design (Community of Inquiry)](../patterns/online-course-design.md): carries out first week centres on contact with a person
+
 ## Related Strategies
 
 - [Welcome messages and course orientation](../strategies/welcome-messages.md) — the text-based companion to the video introduction

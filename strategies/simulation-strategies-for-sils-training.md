@@ -42,6 +42,9 @@ The authors recommend that surgical training programs take the lead in safely te
 - [Resident mean operative time for SILS appendectomy (73 min) was longer than attending operative times (35 to 55 min)](../claims/resident-operative-time-longer-than-attending-sils.md) [~W]
 - [SILS appendectomy was completed successfully in 19 of 20 pediatric patients, with one conversion to conventional multiport laparoscopy](../claims/sils-appendectomy-success-and-conversion-rate.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback): Simulation
+
 ## Related Strategies
 
 - [Teach a defined SILS skill set: crossed instruments, ambidextrous dissection, left-handed endoloop application, and angled-scope navigation](sils-skill-set-training-strategy.md)

@@ -37,6 +37,9 @@ To avoid emotional barriers with students passionate about science fiction, the 
 - basic notions of quantum mechanics
 - critical evaluation of physics in popular media
 
+## Related Patterns
+- [Error-Embedded Simulation (Room of Horrors)](../patterns/error-embedded-simulation.md): carries out Hunt and document
+
 ## Related Strategies
 
 - [Use fiction-based cases — short stories with correct or deliberately mixed science, dialogues, and novel-versus-movie comparisons — to teach physics and astronomy content](fiction-based-case-strategy.md)

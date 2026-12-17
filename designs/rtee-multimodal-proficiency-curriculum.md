@@ -41,9 +41,6 @@ A pilot curriculum combining clinical introduction (observing clinical rTEEs wit
 - [Rtee 41 Percent Decay Six Months](../claims/rtee-41-percent-decay-six-months.md) [+M]
 - [Spaced Repetition Reduces Rtee Decay](../claims/spaced-repetition-reduces-rtee-decay.md) [+M]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): Sequences rTEE skill acquisition from web-based didactics and supervised clinical observation through monthly simulator practice with feedback to criterion-based proficiency testing, then continues monthly sessions for four months to maintain the skill
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Clinical introduction** (Orient): [Demonstration](../elements/demonstration.md). Observe real clinical rTEE exams and try probe manipulation under supervision before formal instruction.

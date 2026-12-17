@@ -41,6 +41,9 @@ The article's practical recommendations for educators: teachers can "devote more
 - [Student creators portray the A-level Physics examination system as a flawed, hostile gatekeeper marked by unpredictable papers, erroneous questions and specific mark schemes](../claims/exam-system-flawed-gatekeeper-tiktok.md) [+W]
 - [TikTok creators construct a peer pedagogy of four success pathways: strategic resource curation, relentless practice, systematic memorisation with active recall, and deliberate over-preparation](../claims/tiktok-peer-pedagogy-four-pathways.md) [+W]
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe
+
 ## Related Strategies
 
 - [Explain flipped classroom principles and the integration of online and in-person activities at the start of the course to foster favourable perceptions](explaining-flipped-classroom-design-and-integration.md)

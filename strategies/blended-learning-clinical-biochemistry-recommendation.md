@@ -50,6 +50,9 @@ The authors' forward-looking recommendation from the discussion: combine online 
 - [Most students found the teaching mode combining virtual simulation experiments with Icourse useful, though a small number experienced discomfort](../claims/virtual-simulation-acceptance-clinical-biochemistry.md) [+W]
 - [Semi-structured interviews identified time and energy demands, lack of realism in simulated scenes, and network connectivity issues as drawbacks of the blended teaching mode](../claims/interview-identified-blended-mode-limitations.md) [~W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Adopt blended learning combining e-learning with traditional classrooms for medical education amid crises](blended-learning-medical-education-crisis-strategy.md)

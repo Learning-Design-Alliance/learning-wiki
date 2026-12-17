@@ -43,6 +43,9 @@ The authors recommend that simulation courses with fixed module time adopt maste
 - [Post-training performance relative to experts varied by module: inexperienced trainees matched experts in modules 1–3 but stayed inferior in module 4, while experienced trainees outperformed experts in module 3](../claims/obstetric-sim-module-specific-mastery.md) [~M]
 - [OUCAT operational skill scores rose significantly from pre-test to post-test after a 4-hour modular simulation course among inexperienced and experienced obstetric ultrasound residents, and gain scores did not differ significantly between groups in a pre-test–post-test study](../claims/obstetric-sim-oucat-score-gains.md) [~M]
 
+## Related Patterns
+- [Game-Based Mastery Learning](../patterns/game-based-mastery-learning.md): carries out Level check (gate)
+
 ## Related Strategies
 
 - Four Hour Modular Obstetric Us Sim Course

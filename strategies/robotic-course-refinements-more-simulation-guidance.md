@@ -41,6 +41,9 @@ The article reports students' own recommendations for refining the pilot course:
 - [Students perceived outside-OR robotic simulation as a safe place to learn and make mistakes, contrasting with high-stakes robotic OR settings](../claims/simulation-safe-place-versus-high-stakes-or.md) [+W]
 - [Senior medical students rated the pilot robotic training as valuable and increasing preparedness for surgical sub-internships and surgical training](../claims/students-rate-robotic-training-valuable-preparedness.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Continuously optimize BOPPPS-simulation training by refining objectives, personalizing scenario difficulty, and tracking long-term outcomes](optimize-boppps-training-objectives-difficulty-tracking.md)

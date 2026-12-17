@@ -42,6 +42,9 @@ The authors' design recommendation from the pilot: future trials should restruct
 - [Aerobically intense PE sessions produced significantly higher physical activity and MVPA and lower sedentary time than standard PE sessions in young children](../claims/intense-pe-higher-mvpa-than-standard-pe-young-children.md) [+W]
 - [Fitness infusion is the most effective strategy for increasing MVPA during physical education lessons, and prior PE interventions raised MVPA by 24% on average](../claims/fitness-infusion-most-effective-mvpa-strategy.md) [+W]
 
+## Related Patterns
+- [Physically Active Lessons](../patterns/physically-active-lessons.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Refine movement-competence pedagogies with specific MVPA-promoting practices (small-sided activity, verbal PA promotion, less management and knowledge time)](refine-pedagogies-for-mvpa-strategies.md)

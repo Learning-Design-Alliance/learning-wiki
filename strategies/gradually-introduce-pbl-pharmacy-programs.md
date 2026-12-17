@@ -46,6 +46,9 @@ The review concludes that directors and teachers of pharmacy graduate and underg
 - [PBL produces higher examination scores than LBL in undergraduate pharmacology education (SMD = 2.03)](../claims/pbl-higher-examination-scores-pharmacology.md) [+W]
 - [PBL yields higher course examination scores than LBL in introductory Chinese undergraduate medical courses](../claims/pbl-higher-examination-scores-chinese-medical-courses.md) [+W]
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Introduce and promote PBL pedagogy in undergraduate pharmacology education](promote-pbl-undergraduate-pharmacology.md)

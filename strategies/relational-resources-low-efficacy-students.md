@@ -45,6 +45,9 @@ Based on the moderated mediation findings, the authors recommend that schools su
 - [Self-efficacy did not significantly moderate the mediation of the value-to-mastery relation through SRL](../claims/no-efficacy-moderation-value-path.md) [~W]
 - [SRL partially mediates the positive relations of both academic value and school belonging to mastery orientation among African American and Latino adolescents](../claims/srl-partially-mediates-identity-mastery.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner (motivate)
+
 ## Related Strategies
 
 - [Structure group work to facilitate collaborative discussions and help-seeking behaviors among peers, particularly for low self-efficacy students](structure-group-work-for-discussion-and-help-seeking.md)

@@ -39,6 +39,9 @@ All teachers were positive about the use of a filmed experiment in the learning 
 ## Claims
 
 
+## Related Patterns
+- [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): carries out Guided viewing
+
 ## Related Strategies
 - 
 

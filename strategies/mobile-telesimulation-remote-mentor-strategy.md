@@ -46,6 +46,9 @@ The article recommends mobile telesimulation as a way to provide expert mentorsh
 - [Skill retention one week after training did not differ significantly between remote, face-to-face, and control groups](../claims/no-retention-difference-three-groups.md) [~W]
 - [Both trained groups (remote and face-to-face) significantly outperformed the untrained control group on procedural performance](../claims/trained-groups-outperform-control-chest-tube.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use video-based 'indirect' rating as a resource-sparing alternative to on-site expert rating of procedural skills](indirect-video-rating-procedural-skills-strategy.md)

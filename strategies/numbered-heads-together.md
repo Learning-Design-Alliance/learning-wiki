@@ -56,6 +56,9 @@ NHT combines the benefits of peer discussion with individual accountability — 
 3. Randomly select a number; the matching student from each team reports ([Assess Performance](../elements/assess-performance.md)).
 4. Give brief whole-class feedback, then pose the next question ([Check-In](../elements/check-in.md) on team accuracy between rounds).
 
+## Related Patterns
+- [Cooperative Learning](../patterns/cooperative-learning.md): carries out Set interdependence and accountability
+
 ## Related Strategies
 
 - [Think-Pair-Share](../patterns/think-pair-share.md) — a lighter-weight discussion structure without team accountability

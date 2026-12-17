@@ -42,6 +42,9 @@ After further research, the authors propose that "BlindAid could play a central 
 ## Claims
 
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 - 
 

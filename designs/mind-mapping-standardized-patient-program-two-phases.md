@@ -45,9 +45,6 @@ A two-phase clinical program for postgraduate nursing students: an intensive wee
 - [Mm Sp Program Improved Communication Competence](../claims/mm-sp-program-improved-communication-competence.md) [+M]
 - [Mm Sp Program Improved Self Efficacy](../claims/mm-sp-program-improved-self-efficacy.md) [+M]
 
-## Patterns Used
-- [Practice with Simulated People](../patterns/practice-with-simulated-people.md): the second week has each student rehearse patient-education encounters (COPD and orthopaedic surgery scenarios) with a standardized patient played by a nursing educator, who then gives individualized feedback and advice
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Mind mapping classes** (Train): no wiki element named. Build patient-education mind maps in an intensive week of face-to-face classes using XMind software.

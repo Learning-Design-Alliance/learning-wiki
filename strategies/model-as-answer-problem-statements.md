@@ -40,6 +40,9 @@ A problem-design and grading strategy in which standard textbook problems are re
 ### Affordances
 - [Modeling Theory Of Instruction University Physics](../products/modeling-instruction.md)
 
+## Related Patterns
+- [Modeling Cycle](../patterns/modeling-cycle.md): carries out Model construction
+
 ## Related Strategies
 
 - [Replace textbook problems with authentic real-world problems that require deciding what information is needed and justifying assumptions](authentic-real-world-problems-strategy.md)

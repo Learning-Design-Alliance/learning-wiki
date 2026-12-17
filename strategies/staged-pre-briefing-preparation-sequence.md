@@ -37,6 +37,9 @@ The article's pre-briefing sequence prepares students over roughly two weeks bef
 - clinical judgment for pain assessment and control
 - confidence and psychomotor readiness before simulation
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Prebrief
+
 ## Related Strategies
 
 - [Provide preparatory materials, scenario introductions, adequate practice time, and constructive feedback in simulation teaching](simulation-teaching-preparation-practice-feedback.md)

@@ -47,6 +47,9 @@ The authors recommend a sequence for curricular integration: "First, it is neces
 - [Patient-rated communication shows no significant change over time and no significant group × time difference in either simulation modality, though a nonsignificant large between-group effect favors the individual group descriptively](../claims/sbl-communication-no-change-group-trend.md) [~W]
 - [Observer-rated therapeutic alliance declines from pre to post intervention across both simulation modalities, with a significant overall time effect whose group-specific declines do not survive Bonferroni correction](../claims/sbl-therapeutic-alliance-decline.md) [~W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Scaffolded curricular progression: peer-designed collaborative simulation early, transitioning to individual encounters with professional standardized patients and then real patients](scaffolded-collaborative-to-individual-simulation-progression.md)

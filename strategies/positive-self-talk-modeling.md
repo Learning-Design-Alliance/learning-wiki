@@ -78,6 +78,9 @@ Modeling self-talk converts an invisible self-regulatory process into observable
 5. Fade support ([Coaching](../elements/coaching.md)) and prompt learners to generate their own statements rather than reciting yours.
 6. Revisit and refine the scripts after real difficulty episodes ("What did you tell yourself when you got stuck?").
 
+## Related Patterns
+- [Self-Regulated Strategy Development (SRSD)](../patterns/self-regulated-strategy-development.md): carries out Model it
+
 ## Related Strategies
 
 - [Think-Aloud Modeling](think-aloud-modeling.md) — the general method of verbalizing cognition; positive self-talk modeling is its affective-motivational subset

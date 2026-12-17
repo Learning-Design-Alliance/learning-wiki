@@ -45,6 +45,9 @@ The article recommends integrated units as an educational-practice response to t
 - [The physics-term network has power-law exponent γ = 4.08, resembling a random network without prominent hub nodes](../claims/physics-term-network-gamma-4-08-random-like.md) [+W]
 - [Middle school Science serves as a core component connecting elementary school Science to high school physics subjects](../claims/middle-school-science-core-connector.md) [+W]
 
+## Related Patterns
+- [Integrated Spiral Curriculum](../patterns/integrated-spiral-curriculum.md): carries out Organize around themes
+
 ## Related Strategies
 
 - [Reinforce central OSCE modules and build integrated teaching modules around strongly connected skills](reinforce-central-modules-integrated-skill-teaching.md)

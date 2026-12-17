@@ -46,6 +46,9 @@ The article's closing recommendation for educators is that "practice tests plus 
 - [More frequent practice-test participation predicts higher absolute accuracy of item-specific judgments in the final exam, regardless of feedback](../claims/practice-tests-improve-absolute-judgment-accuracy.md) [+W]
 - [More frequent practice-test participation predicts higher sensitivity (better detection of correct answers) in final-exam judgments, with and without feedback](../claims/practice-tests-improve-judgment-sensitivity.md) [+W]
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Low-stakes quiz
+
 ## Related Strategies
 
 - [Frequent, Low-Stakes Quizzes](frequent-low-stakes-quizzes.md)

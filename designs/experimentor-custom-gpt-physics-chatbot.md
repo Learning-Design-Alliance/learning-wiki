@@ -43,9 +43,6 @@ ExperiMentor is a custom GPT-based chatbot built on the GPT-4o model that "suppo
 - [Across 28 project contexts, human-in-the-loop and independent peer review identified no conceptual or mathematical hallucinations, and Python visualization scripts executed without compilation errors on the zero-shot attempt.](../claims/no-conceptual-hallucinations-28-contexts.md) [+W]
 - [External plugins such as Wolfram and the Advanced Data Analysis mode significantly improve ChatGPT-4's ability to perform calculations that LLMs cannot reliably do alone](../claims/plugins-improve-chatgpt4-calculation-ability.md) [+W]
 
-## Patterns Used
-- [AI Tutoring](../patterns/ai-tutoring.md): the chatbot acts as a software tutor with an explicit mentor-not-solver role and step-by-step flow that manages how much it gives away while students do the data-analysis reasoning
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Authenticate** (verify access): no wiki element named. Enters an identification code to access the chatbot.

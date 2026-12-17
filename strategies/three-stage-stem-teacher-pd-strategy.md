@@ -40,6 +40,9 @@ The teachers of the experimental group voluntarily participated in a 50-h profes
 
 - [Professional learning experiences shift teachers' beliefs away from traditional views toward practice-based science and increase implementation confidence, with gains leveling off after initial workshops](../claims/openscied-pd-shifts-teacher-beliefs-confidence.md) [+W]
 
+## Related Patterns
+- [Content-Pedagogy-Practice Integration](../patterns/content-pedagogy-practice-integration.md): carries out Teach real learners
+
 ## Related Strategies
 
 - [Sustained, rigorous, relevant technology-centered PD with school-district support, collaborative facilitation, and lesson-plan sharing to promote faithful implementation](sustained-collaborative-dg-pd-design.md)

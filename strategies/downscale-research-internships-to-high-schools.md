@@ -42,6 +42,9 @@ The authors argue the LEAPS concept of training students through hands-on resear
 
 - [More than 50% of LEAPS participants in almost every cohort subsequently undertook a PhD, with 67% of tracked alumni overall](../claims/leaps-majority-progress-to-phd.md) [+W]
 
+## Related Patterns
+- [Mentored Small-Group Research Projects](../patterns/mentored-small-group-research-projects.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Summer internships at national laboratories and industrial affiliates provide hands-on training and mentoring that enrich on-campus coursework](national-lab-summer-internship-mentoring-strategy.md)

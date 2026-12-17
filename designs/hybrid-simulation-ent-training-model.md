@@ -44,9 +44,6 @@ The article's training model combines a 1-hour lecture-based teaching program wi
 - [Ent Post Test Improvement All Groups](../claims/ent-post-test-improvement-all-groups.md) [+M]
 - [Simulation Raises Ent Confidence](../claims/simulation-raises-ent-confidence.md) [+M]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing ENT emergency procedure training as didactic lecture (Learn), video demonstration (See), hands-on mannequin practice (Practice), and objective checklist-based performance assessment (Prove)
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Lecture program** (instruct): [Conceptual Overviews](../elements/conceptual-overviews.md). Deliver a 1-hour lecture-based teaching program on ENT emergencies using PowerPoint.

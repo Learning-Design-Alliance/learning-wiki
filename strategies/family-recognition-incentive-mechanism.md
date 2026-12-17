@@ -50,6 +50,9 @@ The article describes an incentive mechanism in which "the 3-person guidance tea
 - [In a nonrandomized cohort, nursing interns taught with SFHC scored higher on learning self-efficacy after the intervention than interns taught traditionally](../claims/sfhc-improved-nursing-self-efficacy.md) [+W]
 - [SFHC intervention improved doctor-patient communication (SEGUE) scores post-intervention](../claims/sfhc-improved-segue-communication.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Use real family health questions as the driver for intern literature retrieval and response](family-health-questions-drive-learning.md)

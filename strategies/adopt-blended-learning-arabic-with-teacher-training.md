@@ -46,6 +46,9 @@ Based on the study's results, the author recommends a package of implementation 
 - [Blended learning improves the fluency skill of verbal creative thinking](../claims/blended-learning-improves-fluency-skill.md) [+W]
 - [Blended learning improves the originality skill of verbal creative thinking](../claims/blended-learning-improves-originality-skill.md) [+W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Adopt blended teaching in elementary mathematics and provide the resources and staff to support it](adopt-blended-teaching-elementary-maths-strategy.md)

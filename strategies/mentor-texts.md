@@ -79,6 +79,9 @@ Mentor texts are demonstrations of craft rather than content, and their effectiv
 6. Assign an imitation task: learners try the move in their own piece, then share and compare against the mentor.
 7. Return to the same mentor across the unit as learners revise ([Practice](../elements/practice.md) with revisiting deepens internalization).
 
+## Related Patterns
+- [Teaching-Learning Cycle (Model–Joint Construction–Independent Construction)](../patterns/teaching-learning-cycle.md): carries out Model and deconstruct
+
 ## Related Strategies
 
 - [Use Worked Examples](worked-examples-first.md) — the problem-solving analogue: a fully worked solution studied before independent attempts

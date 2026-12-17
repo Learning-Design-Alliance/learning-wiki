@@ -42,6 +42,9 @@ The article recommends that where commercial surgical trainers are unavailable, 
 - [Cost, equipment availability, maintenance and faculty training are reported implementation barriers for laparoscopic simulation, especially in resource-constrained settings](../claims/laparoscopic-simulation-implementation-barriers.md) [+M]
 - [Camera choice and image quality are the most relevant limitations of homemade laparoscopic boxes](../claims/camera-image-quality-limitation-homemade-laparoscopic-boxes.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Extend the low-cost homemade simulator principle to other basic, highly structuralized, standardized surgical procedures](extend-homemade-simulator-principle-other-procedures.md)

@@ -41,6 +41,9 @@ The prebriefing prepares participants for the scenario: participants previously 
 ### Affordances
 - [Jeffries Framework Inacsl Scenario Development](../products/jeffriesnational-league-for-nursing-framework-for-designing-implementing-and-evaluating-si.md)
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Prebrief
+
 ## Related Strategies
 
 - [Prebriefing with hands‐on manikin familiarisation before the simulation scenarios](manikin-familiarisation-prebriefing-strategy.md)

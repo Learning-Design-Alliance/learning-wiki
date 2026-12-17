@@ -40,6 +40,9 @@ Based on the study's findings, the author recommends "Adopting a teaching method
 
 - [Fourth graders taught science with the Jigsaw strategy acquired more scientific concepts than peers taught the traditional way](../claims/jigsaw-improves-scientific-concept-acquisition-fourth-grade.md) [+W]
 
+## Related Patterns
+- [Fostering Communities of Learning (FCL)](../patterns/fostering-communities-of-learning-fcl.md): carries out Form research groups
+
 ## Related Strategies
 
 - [Train students in cooperative learning before applying cooperative techniques](train-students-before-cooperative-learning.md)

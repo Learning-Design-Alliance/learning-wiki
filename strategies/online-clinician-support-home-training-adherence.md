@@ -41,6 +41,9 @@ The trial pairs its home-based online training programs with online clinician su
 - [The REPeaT trial hypothesizes that Cogmed training will improve working memory and decision-making post childhood TBI compared with an active-control group, immediately and at 6 months post-intervention](../claims/cogmed-hypothesized-improve-wm-dm-pediatric-tbi.md) [~W]
 - [The REPeaT trial hypothesizes that improvements in working memory will be associated with gains in decision-making, mathematics achievement, social skills, behaviour, and quality of life (far transfer)](../claims/wm-gains-hypothesized-transfer-functional-outcomes-tbi.md) [~W]
 
+## Related Patterns
+- [Mentor Support in Self-Paced Online Learning](../patterns/mentor-support-in-self-paced-online-learning.md): carries out Scheduled check-ins
+
 ## Related Strategies
 - 
 

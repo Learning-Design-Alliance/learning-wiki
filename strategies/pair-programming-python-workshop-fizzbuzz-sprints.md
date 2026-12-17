@@ -46,6 +46,9 @@ A 3-hour introductory workshop supporting the rubric, built on "a series of pair
 - [Most students found the course contained more programming than they expected, and found the amount of new material and the steep learning curve challenging](../claims/students-surprised-programming-level-steep-learning-curve.md) [~W]
 - [Software environment set-up remained a significant pain point for students despite careful course design](../claims/environment-setup-pain-point-introductory-coding-course.md) [~W]
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out Review peers' drafts, Calibrate on an anchor draft
+
 ## Related Strategies
 
 - [CAE two-day workshops with microteaching to prepare instructors in active-learning strategies](cae-workshop-microteaching-preparation.md)

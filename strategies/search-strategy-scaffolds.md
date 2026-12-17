@@ -59,6 +59,9 @@ Unscaffolded search is dominated by keyword matching and surface cues; learners 
 5. Have learners execute searches, log decisions, and compare selected sources with peers ([Comparing Cases](../claims/comparing-contrasting-cases-improves-learning.md) [+W]).
 6. Fade the scaffolds: move from full search plans to prompts to independent searching as learners show competent self-regulation.
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Guided search
+
 ## Related Strategies
 
 - [Think-Aloud Modeling](../strategies/think-aloud-modeling.md) — the demonstration method that makes expert search decisions visible

@@ -43,9 +43,6 @@ The article presents a reproducible Bayesian inference workflow progressing "fro
 - Closure Testing Pendulum Models Self Consistent [+M]
 - Posterior Predictive Reveals Small Angle Breakdown [+M]
 
-## Patterns Used
-- [Modeling Cycle](../patterns/modeling-cycle.md): structuring the lab data-analysis sequence as constructing a model with motivated priors, generating prior predictions, validating via closure testing, testing against real data, and evaluating/iterating through posterior predictive checks and Bayes-factor model selection
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Motivated prior** (activate): [Recall prior knowledge](../elements/recall-prior-knowledge.md). Encode prior knowledge as a constraining prior that does not pre-determine the result.

@@ -44,6 +44,9 @@ An implementable recipe used in the experimental group: pre-class video preview 
 - [Blended learning produced greater effect sizes than traditional learning in set shots and half-court dribbling and shooting over 16 weeks](../claims/blended-learning-greater-basketball-skill-gains.md) [+W]
 - [Blended learning produced significantly greater effect sizes than traditional learning on seven exercise-attitude dimensions over 16 weeks](../claims/blended-learning-greater-exercise-attitude-gains.md) [+W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use blended designs to optimize classroom time in practical courses by delivering theory through self-paced online modules](blended-pe-classroom-time-optimization.md)

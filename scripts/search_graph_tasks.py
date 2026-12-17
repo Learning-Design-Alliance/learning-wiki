@@ -43,6 +43,13 @@ PROMPTS = ROOT / "eval/search/graph-tasks/prompts"
 SEED = int(os.environ.get("GRAPH_SEED", "20261214"))
 PER_FAMILY = int(os.environ.get("GRAPH_PER_FAMILY", "40"))
 RELINKED = os.environ.get("RELINKED") == "1"
+# The evidence-only test (eval/search/graph-evidence/, 2026-12-15) runs the same code again with RELINKED=1, a
+# draw of family B alone (GRAPH_DRAW_FAMILIES=B), its own id prefix, the judgments it carries over from the
+# re-test (GRAPH_CARRIED_FROM), and one confirmatory comparison (GRAPH_HYPOTHESES="B:G2-route - S").
+DRAW_FAMILIES = os.environ.get("GRAPH_DRAW_FAMILIES", "ABCD")
+ID_PREFIX = os.environ.get("GRAPH_ID_PREFIX") or ("r" if RELINKED else "g")
+CARRIED_FROM = os.environ.get("GRAPH_CARRIED_FROM", "eval/search/graph-tasks/judgments.ndjson")
+HYPOTHESES = [tuple(h.split(":", 1)) for h in os.environ.get("GRAPH_HYPOTHESES", "").split(",") if h.strip()]
 
 ROUTER_MODEL = "z-ai/glm-5.3-flash"
 PRIMARY_JUDGE = "openai/gpt-5.6-luna"
@@ -181,7 +188,7 @@ def cmd_draw(_):
         return ph
 
     ph = phrasings()
-    for i in range(PER_FAMILY):
+    for i in range(PER_FAMILY if "A" in DRAW_FAMILIES else 0):
         band = rng.choice(sorted(POPULATION_AGE))
         rows.append({"family": "A", "phrasing": ph[i], "subject": {
             "population_band": band, "age": rng.choice(POPULATION_AGE[band]),
@@ -190,6 +197,8 @@ def cmd_draw(_):
     for fam, folders in (("B", ["principles", "patterns", "elements"]),
                          ("C", ["theories", "principles"]),
                          ("D", ["patterns", "elements", "principles"])):
+        if fam not in DRAW_FAMILIES:
+            continue
         pool = [p for f in folders for p in pools[f]]
         picks = rng.sample(pool, PER_FAMILY)
         ph = phrasings()
@@ -203,7 +212,7 @@ def cmd_draw(_):
             for k, j in enumerate(idx):
                 cell[j]["split"] = "test" if RELINKED else ("tune" if k < len(cell) // 2 else "test")
     for n, r in enumerate(rows, 1):
-        r["id"] = f"{'r' if RELINKED else 'g'}{n:03d}"
+        r["id"] = f"{ID_PREFIX}{n:03d}"
     out = STUDY / "subjects.ndjson"
     with out.open("w") as fh:
         for r in rows:
@@ -732,7 +741,7 @@ def cmd_score(_):
                     v = metric(fam, lst, grades[q["id"]])
                     if v is not None:
                         per[name][q["id"]] = v
-            famres[split] = {"queries_with_relevant": len(per["S"]), "queries": len(sub),
+            famres[split] = {"queries_with_relevant": len(per.get("S", {})), "queries": len(sub),
                              "mean": {k: round(mean(v.values()), 4) for k, v in per.items()},
                              "by_phrasing": {ph: {k: round(mean(v[q["id"]] for q in sub
                                                                if q["phrasing"] == ph and q["id"] in v) or 0, 4)
@@ -779,7 +788,8 @@ def cmd_score(_):
     if RELINKED:
         # the re-test's five confirmatory comparisons (its PREREGISTRATION.md), Holm across all five,
         # one-sided at 0.025; C is reported and decides nothing
-        hyp = [(f_, "G2-route - S") for f_ in ("A", "B", "D")] + [(f_, "S - S-unfiltered") for f_ in ("A", "D")]
+        hyp = HYPOTHESES or ([(f_, "G2-route - S") for f_ in ("A", "B", "D")]
+                             + [(f_, "S - S-unfiltered") for f_ in ("A", "D")])
         hyp = [h for h in hyp if h[0] in tests]
         order = sorted(hyp, key=lambda h: res["families"][h[0]]["comparisons"][h[1]]["p_one_sided"])
         still = True
@@ -860,7 +870,7 @@ def found_by(q, rank, params, routing, g2):
 def cmd_agree(_):
     prim = [r for r in read_ndjson(STUDY / "judgments.ndjson") if r["grade"] is not None]
     if RELINKED:  # the re-test samples only the pairs it judged, not those carried over from the first study
-        old = {(r["query_id"], r["page"]) for r in read_ndjson(ROOT / "eval/search/graph-tasks/judgments.ndjson")}
+        old = {(r["query_id"], r["page"]) for r in read_ndjson(ROOT / CARRIED_FROM)}
         prim = [r for r in prim if (r["query_id"], r["page"]) not in old]
     rng = random.Random(SEED)
     sample = [r for r in prim if rng.random() < 0.15]

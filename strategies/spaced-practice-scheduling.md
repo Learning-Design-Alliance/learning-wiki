@@ -93,6 +93,9 @@ Spacing is one of the most robust findings in learning science: across hundreds 
 5. Tell learners why the schedule feels harder than cramming and that the difficulty is the point; share delayed-test evidence to sustain buy-in.
 6. Manage total load when adding spaced reviews to new content, so cumulative review does not trigger overload [Cognitive Load Management](../principles/cognitive-load-management.md).
 
+## Related Patterns
+- [Spaced Learning](../patterns/spaced-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Retrieval practice](retrieval-practice-activities.md) — the active mechanism spacing works through; spacing multiplies the value of each retrieval attempt

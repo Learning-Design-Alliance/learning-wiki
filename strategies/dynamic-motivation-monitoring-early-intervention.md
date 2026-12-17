@@ -44,6 +44,9 @@ Given the mediating role of learning motivation, the article recommends continuo
 - [Learning motivation mediates the relationship between all three paternalistic leadership dimensions and learning burnout](../claims/learning-motivation-mediation-leadership-burnout.md) [+W]
 - [Learning motivation has a significant negative effect on learning burnout among medical students on the SRT](../claims/learning-motivation-negative-burnout-srt.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Progress Monitoring
+
 ## Related Strategies
 
 - [Focus intervention and monitoring on abilities with the strongest coupling strengths, not only on outcomes below a desired threshold](monitor-strongest-coupling-abilities.md)

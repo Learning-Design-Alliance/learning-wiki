@@ -38,6 +38,9 @@ The synthesis emphasizes discussing rather than telling mathematical concepts, w
 - classroom discourse
 - multiple solution strategies
 
+## Related Patterns
+- [Think-Pair-Share](../patterns/think-pair-share.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Math Talks](math-talks.md)

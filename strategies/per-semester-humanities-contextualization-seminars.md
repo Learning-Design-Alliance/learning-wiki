@@ -40,6 +40,9 @@ To give the science content its social, political, economic and historical conte
 
 - [Misconceptions acquired in one science area interfere negatively with learning in another area, motivating interdisciplinary treatment of transversal concepts](../claims/misconceptions-one-area-hinder-learning-another.md) [+W]
 
+## Related Patterns
+- [Interdisciplinary Theme Integration](../patterns/interdisciplinary-theme-integration.md): carries out Disciplinary lenses
+
 ## Related Strategies
 
 - [Run the dam visit as a multidisciplinary activity in which Physics, History and Geography teachers contextualize the same site around operation, economy and impacts](multidisciplinary-dam-visit-activity.md)

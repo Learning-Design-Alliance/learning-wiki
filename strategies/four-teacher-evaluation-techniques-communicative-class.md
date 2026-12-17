@@ -39,6 +39,9 @@ The article presents four evaluation techniques for communicative reading classr
 - Self-monitoring of progress
 - Willingness to keep participating
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Use indirect correction and self-correction to avoid face-threatening error treatment](indirect-error-correction-self-correction.md)

@@ -41,6 +41,9 @@ Virtual training lets participants interact with computer-based simulation exerc
 - [Students perceive virtual simulation as reducing geographical and scheduling barriers to interprofessional education](../claims/virtual-simulation-reduces-geographical-scheduling-barriers-ipe.md) [+W]
 - [In situ and off-site simulation-based obstetric anesthesia training produced similar individual and team outcomes, with greater fidelity reported for in situ training](../claims/in-situ-versus-off-site-simulation-similar-outcomes.md) [~W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Videoconferencing-based simulation: distribute participants across locations to reduce on-site numbers while maximizing debriefing participation](videoconferencing-simulation-social-distancing.md)

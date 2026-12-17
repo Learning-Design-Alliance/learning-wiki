@@ -44,6 +44,9 @@ The article recommends incorporating a short instructional video into resuscitat
 - [A purpose-built 24-item trichotomous assessment tool for ABCDE adherence shows high intra-observer reliability (ICC 0.87)](../claims/abcde-adherence-assessment-tool-icc-087.md) [~W]
 - [Neonatal ward clinicians show better ABCDE adherence than nurses, independent of instruction method](../claims/ward-clinicians-better-adherence-than-nurses.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 
 - [Deliver zone 0 preparatory self-directed learning through an interactive video structured on Peyton's 4-step approach](zone0-interactive-video-peyton-four-step-strategy.md)

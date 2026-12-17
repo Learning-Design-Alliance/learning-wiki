@@ -53,6 +53,9 @@ The authors recommend that "medical education policymakers consider the strategi
 - [Flipped classroom significantly improves practical exam scores over lecture-based learning (pooled SMD 0.50)](../claims/fc-practical-exam-smd-050.md) [+W]
 - [Flipped classroom residents report higher perceived teaching effectiveness in clinical skills, learning interest, self-learning, problem-solving, and team collaboration, but not theoretical knowledge](../claims/fc-higher-perceived-effectiveness-domains.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Adopt flipped classroom in preventive medicine courses according to institutional resources, with teacher information-technology training](adopt-fc-per-resources-with-teacher-it-training.md)

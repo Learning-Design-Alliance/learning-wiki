@@ -45,6 +45,9 @@ The article recommends that unfamiliarity with single-site instrumentation can b
 - [In novice and experienced surgeons, FLS pattern cutting scores were lower in the SPIDER measurement than in the conventional-laparoscopy measurement in a single-group pre-post study](../claims/spider-lower-fls-pattern-cutting-scores-than-laparoscopy.md) [+W]
 - [Both inexperienced and experienced surgeons achieve significantly higher FLS peg transfer scores with conventional multiport laparoscopy than with the SPIDER system](../claims/spider-lower-fls-peg-transfer-scores-than-laparoscopy.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Incorporate SILS into surgical training via designated simulator time, simulation technology development, and longer resident operating room times](simulation-strategies-for-sils-training.md)

@@ -40,6 +40,9 @@ Both faculty instructors attended NASA Center for Astronomy Education two-day wo
 
 - [Many faculty who try research-based instructional strategies discontinue use after a single attempt due to lack of success and support](../claims/rbis-discontinuance-lack-of-support.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Support short intensive gifted-education certificate programs with supervision or micro-teaching practices](supervision-microteaching-support-for-certificate-programs.md)

@@ -58,6 +58,9 @@ Peer review operationalizes [Assessment for Learning](../principles/assessment-f
 4. Have reviewees write a short response plan identifying which comments they will act on and why ([Articulation](../elements/articulation.md)).
 5. Build in a revision cycle and a brief whole-class debrief on recurring issues ([Class Discussion](../elements/class-discussion.md)).
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out the whole pattern
+
 ## Related Strategies
 - [Instructor Feedback](../elements/feedback.md) — peer review supplements rather than replaces expert feedback; the two differ in reliability and authority
 - [Writing Conferences](../strategies/5-minute_writing_conferences.md) — one-to-one alternative when peer dynamics or skill levels make written exchange unreliable

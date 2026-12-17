@@ -46,6 +46,9 @@ The article recommends the test as a low-cost, teacher-administered group screen
 - [Magnitude comparison accuracy on the paper-and-pencil test improves with grade level, characterizing developmental change](../claims/grade-effect-magnitude-comparison-accuracy.md) [+W]
 - [Grade 1 correlations between magnitude comparison and Math Fluency were nonsignificant, but Fisher z tests showed no significant grade differences in correlation strength](../claims/grade1-nonsignificant-correlations-no-grade-difference.md) [~W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Use the SYMP Test as a quick screening measure to identify children at risk for mathematical difficulties or dyscalculia](symp-screening-at-risk-children-strategy.md)

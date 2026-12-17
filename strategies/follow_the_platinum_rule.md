@@ -57,6 +57,9 @@ The Platinum Rule operationalizes learner-centeredness: instruction calibrated t
 4. **Adapt** — Adjust pacing, framing, feedback style, or task design to the individual (e.g., process-level feedback for a struggling novice [Feedback is most effective at task and process levels.](../claims/feedback-most-effective-at-task-and-process-levels.md) [+S]).
 5. **Follow up** — Check whether the adjustment worked and revise again; the rule is iterative, not a one-time accommodation.
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Diagnose needs
+
 ## Related Strategies
 - [Active listening](active-listening.md) — the core interactional skill that makes the Platinum Rule possible
 - [Action-oriented feedback](action-oriented-feedback.md) — feedback framed for what the recipient can actually use

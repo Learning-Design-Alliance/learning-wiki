@@ -46,6 +46,9 @@ Because the reduction in perceived costs was minimal among junior students, the 
 - [Dental students' self-rated perceived costs of community engagement showed a large reduction from pre-test to post-test after service-learning participation, in one uncontrolled pre-post study](../claims/service-learning-perceived-costs-reduction.md) [+W]
 - [Attitudinal changes after service-learning did not differ significantly by sex or prior community service experience](../claims/attitude-change-no-sex-or-experience-differences.md) [~W]
 
+## Related Patterns
+- [Service-Learning](../patterns/service-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Tiered ECE implementation: virtual and case-based learning first, then simulated patient interaction, then supervised real patient contact](tiered-ece-implementation-strategy.md)

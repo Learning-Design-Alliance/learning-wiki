@@ -128,6 +128,13 @@ Ask for four facts when the brief omits them: **is the domain well structured or
 - *What supports case work online and asynchronously?* [Co-regulation shows stronger relationships with the three CoI presences than self-regulation in an online case-based course](../claims/co-regulation-stronger-presence-relationships-than-self-regulation.md) [~W]
 - *Can an AI write, run or facilitate the cases?* [Case-based learning benefits were reported particularly when GenAI was embedded in faculty-guided teaching, while complex cases and team workflows showed null or unfavorable effects](../claims/genai-cbl-faculty-guided-conditional-benefits.md) [~W]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Elicit** (elicit): [Case Studies](../elements/case-studies.md). Give one case and ask each learner what matters in it and why, kept short and recorded.
+2. **Compare cases** (compare): [Comparing Cases](../elements/comparing-cases.md). Present at least two cases that share the target principle together and prompt for what is the same, what differs and why.
+3. **Make principle explicit** (instruct): no wiki element named. State the principle connected to what learners found in the cases and correct a wrongly abstracted principle.
+4. **Reobserve** (assess transfer): no wiki element named. Have each learner individually analyse a new case with new surface details, scored separately for recall and use of the principle.
+
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-02 (maintainer's decision): claims this page cited before the 2026-10-02 rewrite, which kept only claims whose sources it had re-read. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 Claims this page cited before it was rewritten as a conditional model. Both claims it cited before the 2026-10-02 rewrite are now read in the model above, so none remains here.

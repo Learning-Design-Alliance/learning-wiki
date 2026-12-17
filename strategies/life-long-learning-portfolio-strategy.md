@@ -41,6 +41,9 @@ The paper proposes replacing disconnected, course-by-course learning portfolios 
 ### Affordances
 - Smart Learning Environments Framework
 
+## Related Patterns
+- [Portfolio Assessment Cycle](../patterns/portfolio-assessment-cycle.md): carries out Collect over time
+
 ## Related Strategies
 
 - [Pizza Box Portfolios](pizza_box_portfolios.md)

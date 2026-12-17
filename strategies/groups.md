@@ -56,6 +56,9 @@ The activity pairs quick [Practice](../elements/practice.md) with physical movem
 5. Repeat with new numbers; each round gives previously left-out students another chance.
 6. Optionally end by keeping the last grouping intact for the next [Practice](../elements/practice.md) or collaborative activity.
 
+## Related Patterns
+- [Physically Active Lessons](../patterns/physically-active-lessons.md): carries out Content-linked movement
+
 ## Related Strategies
 - Think-Pair-Share — a seated, lower-arousal alternative for structuring quick peer grouping
 - Number Talks — oral mental-math practice without the movement component

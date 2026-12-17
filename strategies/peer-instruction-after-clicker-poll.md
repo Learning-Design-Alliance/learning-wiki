@@ -42,6 +42,9 @@ Following the mixed survey response to feeling connected to classmates, the auth
 - [Students strongly preferred anonymous clicker polling and valued it as a positive break, with over 80% agreement on the first three Likert statements](../claims/clicker-anonymity-and-break-likert-results.md) [+M]
 - [Most students in a large numerical analysis class reported that clicker questions helped them better understand lecture material](../claims/clickers-improve-perceived-understanding-numerical-analysis.md) [+M]
 
+## Related Patterns
+- [Peer Instruction](../patterns/peer-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Practical in-class routine for clicker polling: clusters of 3–5 questions, 45–60 second polls, and follow-up discussion when many answers are wrong](clicker-polling-classroom-routine.md)

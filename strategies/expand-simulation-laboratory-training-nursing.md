@@ -43,6 +43,9 @@ The article recommends increasing laboratory practice hours and expanding simula
 - [The vast majority of nursing students report positive emotional experiences in virtual simulation teaching, including excitement, reduced psychological burden, and boosted confidence](../claims/vs-positive-emotional-experiences.md) [+W]
 - [Nursing students report emotional responses of inadequacy, low motivation, low self-confidence and fear during clinical practice](../claims/emotional-responses-inadequacy-low-motivation-fear.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use virtual simulations to enhance cognitive learning while prioritizing in-person laboratory sessions for psychomotor and technical skills](virtual-simulations-cognitive-in-person-psychomotor.md)

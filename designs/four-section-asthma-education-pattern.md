@@ -42,9 +42,6 @@ The article's intervention follows a four-part session structure: "(i) introduct
 ### Claims
 - Apt Asthma Management Program Tech [+M]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): teaching inhaler technique to pediatric asthma patients and caregivers by sequencing disease-knowledge education, educator demonstration, a patient performance scored against the fixed steps 2–8 checklist, and scheduled follow-up sessions
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Introduction** (orient): no wiki element named. Opens the session by introducing the patient and caregiver.

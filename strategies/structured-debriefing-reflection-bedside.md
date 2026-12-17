@@ -41,6 +41,9 @@ Bedside teaching should conclude with structured debriefing, conducted away from
 ### Affordances
 - [Kolb Experiential Cycle Bedside Teaching](../theories/experiential-learning-theory.md)
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Promote learner responsibility and supervised independence to optimise the concrete experience](learner-responsibility-bedside-concrete-experience.md)

@@ -40,6 +40,9 @@ The authors recommend that future work explore whether explanatory feedback abou
 
 - [Longer time on learning tasks and higher feedback-hint ratios were associated with lower normalized learning gains](../claims/time-and-hint-ratio-negatively-associated-gains.md) [+W]
 
+## Related Patterns
+- [Develop Understanding](../patterns/develop-understanding.md): carries out Explain and refute
+
 ## Related Strategies
 
 - [Ask students to explain why wrong multiple-choice answers are wrong and why they chose their answer, then have an AI bot analyze the explanations](ai-analyzed-explanation-strategy.md)

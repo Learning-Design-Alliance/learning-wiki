@@ -43,6 +43,9 @@ Within the technical skills training on hand hygiene guidelines, "Using a fluore
 
 - [Hybrid simulation with role-playing improves hand hygiene compliance and PPE use in medication administration among nursing students](../claims/hybrid-simulation-improves-hand-hygiene-and-ppe-nursing.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use real-time feedback devices during CPR skills training to correct compression quality in real time](real-time-feedback-devices-cpr-training-strategy.md)

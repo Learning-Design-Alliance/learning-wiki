@@ -41,6 +41,9 @@ The article's concluding recommendation is that "it is recommended to use comput
 - [Simulation-assisted application increases nursing students' satisfaction and self-confidence in learning compared with clinical practice alone](../claims/simulation-raises-nursing-satisfaction-self-confidence.md) [+W]
 - [Simulation-assisted application does not significantly change nursing students' state or trait anxiety compared with clinical practice alone](../claims/simulation-no-anxiety-change-nursing-students.md) [~W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use virtual simulations to enhance cognitive learning while prioritizing in-person laboratory sessions for psychomotor and technical skills](virtual-simulations-cognitive-in-person-psychomotor.md)

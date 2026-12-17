@@ -48,6 +48,9 @@ Children trained on the same words as the metalinguistic group but without compo
 - [Only metalinguistic training improved children's phonological skills, in both Chinese and English, with no significant gains in the working-memory or control groups](../claims/metalinguistic-training-phonological-skills-gains.md) [~W]
 - [The larger reading-fluency gains for consistent characters were not restricted to metalinguistic training, suggesting mere exposure to consistency properties during training may sensitize children to them](../claims/mere-exposure-consistency-sensitization.md) [~W]
 
+## Related Patterns
+- [Game-Based Mastery Learning](../patterns/game-based-mastery-learning.md): carries out Level check
+
 ## Related Strategies
 
 - [Eight-week parent-delivered metalinguistic training teaching children to analyze Chinese characters into phonetic and semantic radicals and English words into onsets and rimes](metalinguistic-radical-onset-rime-analysis-training.md)

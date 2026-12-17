@@ -46,6 +46,9 @@ This strategy uses peer feedback during design projects as a trigger for student
 - [ID students' reflective design judgment fluctuates across the design process and often increases as the design progresses, moving from unreflective to reflective judgments](../claims/reflective-judgment-fluctuates-increases-over-design.md) [+M]
 - [The development of ID students' design judgment over a semester is both perceptible and personal](../claims/design-judgment-development-perceptible-and-personal.md) [+M]
 
+## Related Patterns
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out Peer feedback
+
 ## Related Strategies
 
 - [Reflective Prompts](reflective_prompts.md)

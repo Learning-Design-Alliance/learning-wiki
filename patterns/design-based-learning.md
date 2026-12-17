@@ -102,7 +102,7 @@ This pattern is scoped to a unit organised around a testable artifact. It does n
 1. **Design challenge** (launch): [Problem Scenario](../elements/problem-scenario.md). Present an open-ended, authentic design challenge with success criteria and constraints.
 2. **Investigate** (build knowledge): [Guided Inquiry](../elements/guided-inquiry.md). Have students gather the information, concepts, and skills needed to address the challenge.
 3. **Ideate** (generate solutions): [Ideation discussion activities in Design Thinking course](../elements/ideation-discussion-design-thinking-course.md). Generate, discuss, and select candidate solutions or designs.
-4. **Build** (construct artifact): an element the wiki does not have yet (prototyping). Construct a physical or conceptual prototype of the chosen design.
+4. **Build** (construct artifact): [Prototyping](../elements/prototyping.md). Construct a physical or conceptual prototype of the chosen design.
 5. **Test** (evaluate): [Experimentation](../elements/experimentation.md). Test the prototype against the challenge's criteria and constraints.
 6. **Revise** (iterate): [Model Revision](../elements/model-revision.md). Redesign the artifact based on test results and repeat the cycle.
 7. **Share** (culminate): [Performance-Based Assessment](../elements/performance-based-assessment.md). Present and justify the final artifact to an audience.
@@ -153,12 +153,9 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Six-stage UX design process for website products (definition, research, user analysis, information architecture, prototyping, testing)](../designs/six-stage-ux-design-process-websites.md)
 - [Two-phase design-thinking flipped classroom pattern for large classes: teachers design via empathy-define-ideate-prototype-test, then students redesign through the same five steps](../designs/two-phase-dt-flipped-large-class-pattern.md)
 - [Elementary wind tunnel in which students design, test, and revise airfoils](../designs/wind-tunnel-airfoil-testing-element.md)
-- [Biomimetic design task pattern: study animal structure–function, then design and build a robot inspired by that analysis](../designs/biomimetic-robot-design-task-pattern.md)
-- [Nine design principles for teaching digital innovation skills through authentic learning](../designs/digital-innovation-skills-design-principles.md)
 - [Teacher-directed instruction followed by a five-phase design thinking project cycle with per-phase assessment artifacts](../designs/dt-project-cycle-math-functions.md)
 - [Multi-week ED-based physics lab task with interwoven hands-on and computational scaffolds](../designs/ed-based-physics-lab-task-scaffolded-multi-week.md)
 - [Five-phase design-thinking process bridging students as residents and as students in CCS urban development projects](../designs/five-phase-design-thinking-ccs-urban-development.md)
-- [Five-phase course structure for teaching game design through serious game projects](../designs/five-phase-newsgame-course-structure.md)
 
 ## Key Sources
 - Dimitri R. Dounas-Frazer, Jacob T. Stanley, and H. J. Lewandowski (2017). Instructor perspectives on iteration during upper-division optics lab activities. [doi:10.1119/perc.2017.pr.024](https://doi.org/10.1119/perc.2017.pr.024)

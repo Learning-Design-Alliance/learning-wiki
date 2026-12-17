@@ -51,6 +51,9 @@ The strategy is to incorporate simulation sessions in which the simulated patien
 - [Unexpected simulated patient death evokes varying degrees of emotional distress, with the active renunciation of life-sustaining measures felt as particularly formative](../claims/simulated-death-emotional-distress-active-renunciation.md) [~W]
 - [The unexpected character of the confrontation with death was considered the key to the simulation's success](../claims/unexpected-death-confrontation-key-to-success.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Embed simulation-based scenarios into the curriculum as structured learning modules with guided debriefings and reflective exercises](simulation-modules-debriefing-strategy.md)

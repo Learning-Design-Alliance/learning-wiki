@@ -56,6 +56,9 @@ VR's value here comes from situational realism combined with safe, repeatable fa
 4. Debrief with a coach using the rubric, targeting process-level moves ([Coaching](../elements/coaching.md))
 5. Repeat with varied scenarios so learners abstract the underlying skill rather than memorizing one script
 
+## Related Patterns
+- [Practice with Simulated People](../patterns/practice-with-simulated-people.md): carries out the whole pattern
+
 ## Related Strategies
 - [Simulation-based training](../strategies/simulation-based-training.md) — VR assessment is a simulation strategy with an embedded measurement layer
 - [Role-play](../strategies/acting-role-play.md) — the non-immersive predecessor; VR adds standardization and behavioral capture

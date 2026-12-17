@@ -45,6 +45,9 @@ The article proposes three topics addressable with the app. For magnetic force, 
 - [Students over-generalize memorized field configurations, claiming a magnetic force opposite to the velocity and zero net force outside velocity-selector conditions](../claims/velocity-selector-overgeneralization-magnetism.md) [+W]
 - [OSU students scored dramatically higher on multiple-choice than free-response CUE versions for some questions, with a 7-fold increase on the dipole-moment question](../claims/cue-fr-mc-score-discrepancies-osu.md) [+W]
 
+## Related Patterns
+- [Linked Multiple Representations](../patterns/linked-multiple-representations.md): carries out World view
+
 ## Related Strategies
 
 - Simufisica Electric Motor App

@@ -45,6 +45,9 @@ The authors recommend modifying the tutor style during PBL training rather than 
 - [Non-facilitative tuition shows a non-significant trend toward larger knowledge gain in PBL, while both groups improve significantly from pre- to post-test](../claims/nonfacilitative-tuition-knowledge-gain-trend-pbl.md) [~W]
 - [Qualitatively, students rate facilitative tutoring positively while non-facilitative tutoring fosters student autonomy that increases with PBL experience](../claims/qualitative-tutor-style-autonomy-and-uncertainty.md) [+W]
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out Choose guidance level
+
 ## Related Strategies
 
 - [Use faculty development programs to provide structured training in teaching skills and support the transition from teacher to facilitator](faculty-development-teaching-style-transition-strategy.md)

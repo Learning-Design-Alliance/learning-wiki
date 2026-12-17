@@ -59,6 +59,9 @@ Citation chaining shifts information seeking from keyword luck to structured inq
 6. **Map the conversation** — record the chain as a diagram or annotated bibliography, noting agreements and disputes; enforce a [3-Source Rule](3-source_rule.md) minimum of independent sources per key claim.
 7. **Iterate** — treat the strongest new sources as seeds and repeat until the conversation's shape is clear.
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Guided search
+
 ## Related Strategies
 
 - [A Finder's Guide to Facts](a_finders_guide_to_facts.md) — the evaluation dispositions learners apply while judging which chain branches to trust

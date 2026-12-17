@@ -44,6 +44,9 @@ Based on the meta-study account and their own null treatment effect, the authors
 - [Students using stereoscopic VR did not significantly outperform students using WebGL simulations or static 2D images on 3D magnetostatics items](../claims/vr-no-outperform-webgl-images-magnetostatics.md) [+M]
 - [Interactive learning tasks produce larger incidental spoken word-learning gains than noninteractive tasks](../claims/interactive-tasks-beat-noninteractive-spoken-word-learning.md) [+M]
 
+## Related Patterns
+- [Linked Multiple Representations](../patterns/linked-multiple-representations.md): carries out World view
+
 ## Related Strategies
 - 
 

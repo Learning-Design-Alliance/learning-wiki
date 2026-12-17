@@ -44,6 +44,9 @@ Based on its findings, the review advocates adoption of competency-based simulat
 - [Competency-based simulation effects are large for skills measured in the simulation lab but small and non-significant for clinical behaviors and patient outcomes](../claims/competency-simulation-large-skill-small-clinical-effects.md) [~W]
 - [Training-time ratio moderates the competency-based simulation advantage: large effects when competency training takes less time, non-significant when it takes more](../claims/time-ratio-moderates-competency-simulation-effect.md) [~W]
 
+## Related Patterns
+- [Competency-Based Learning](../patterns/competency-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Simulation Based Learning](simulation-based-learning.md)

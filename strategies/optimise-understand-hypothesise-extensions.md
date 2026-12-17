@@ -40,6 +40,9 @@ Students who finish the core analysis are encouraged to extend their work in thr
 - systematic uncertainty evaluation
 - hypothesis generation
 
+## Related Patterns
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): carries out Frame and choose
+
 ## Related Strategies
 
 - Microboone Undergraduate Teaching Laboratory Experiment

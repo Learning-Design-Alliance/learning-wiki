@@ -57,6 +57,9 @@ Model texts function as worked examples for writing: they substitute a completed
 4. Have learners plan and draft their own piece, explicitly borrowing structures or moves from the model
 5. Return to the model during revision as a reference standard for self- and peer-evaluation
 
+## Related Patterns
+- [Teaching-Learning Cycle (Model–Joint Construction–Independent Construction)](../patterns/teaching-learning-cycle.md): carries out Model and deconstruct
+
 ## Related Strategies
 - [Use Worked Examples](worked-examples-first.md) — the problem-solving analogue: a completed solution studied before independent attempts
 - [Think-Aloud Modeling](../strategies/think-aloud-modeling.md) — complements model texts by making the *process* of producing such a text visible

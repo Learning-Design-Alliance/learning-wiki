@@ -44,6 +44,9 @@ The article recommends offering online decision-training resources to medical st
 - [The training effect on agreement with experts (MAD) was not maintained at the 2-week follow-up once the training resource was withdrawn](../claims/oracles-mad-effect-not-maintained-two-weeks.md) [-W]
 - [An online training resource based on expert cue weightings immediately improved medical students' agreement with expert palliative care doctors' estimates of probability of death](../claims/oracles-online-training-improved-agreement-with-experts.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Simulated rehearsal
+
 ## Related Strategies
 
 - [Use virtual simulation games as a preliminary or complementary method to face-to-face simulation and clinical practice](vsg-as-preliminary-or-complementary-simulation.md)

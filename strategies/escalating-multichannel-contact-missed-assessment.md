@@ -36,6 +36,9 @@ The department contacted students by SMS immediately upon missing any continuous
 ### Target Learning Goals
 - timely submission of continuous assessment and sustained engagement
 
+## Related Patterns
+- [Mentor Support in Self-Paced Online Learning](../patterns/mentor-support-in-self-paced-online-learning.md): carries out Triggered outreach
+
 ## Related Strategies
 
 - [Mobile Communication for Family Engagement](mobile_communication_for_family_engagement.md)

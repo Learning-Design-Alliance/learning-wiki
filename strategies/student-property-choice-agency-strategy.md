@@ -40,6 +40,9 @@ Because input and agency are key CURE aspects, the article recommends giving stu
 
 - [CUREs improve learning, motivation, and retention, and are particularly beneficial for under-represented minorities (reported from prior literature)](../claims/cures-improve-motivation-retention-urms.md) [+W]
 
+## Related Patterns
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): carries out Frame and choose
+
 ## Related Strategies
 
 - [Instructor pre-tests the workflow and designates student anomalies as scientifically interesting starting points](instructor-pilot-run-and-anomaly-review-strategy.md)

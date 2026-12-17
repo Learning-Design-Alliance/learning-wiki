@@ -36,6 +36,9 @@ Following Pica, Kanagy and Falodun (1993), the chapter endorses Pellettieri's (2
 ### Target Learning Goals
 - increasing negotiation of meaning and corrective feedback during task-based interaction
 
+## Related Patterns
+- [Collaborative Learning](../patterns/collaborative-learning.md): carries out Joint-reasoning task
+
 ## Related Strategies
 
 - [Design learning tasks for educational technologies with possibilities for embodied collaboration in mind](design-tasks-for-embodied-collaboration.md)

@@ -59,6 +59,9 @@ Mindfulness-based practices in school settings show small-to-moderate positive e
 4. Anchor the practice to a routine (arrival, before tests, after transitions) and repeat daily; fade teacher prompting as students initiate independently.
 5. Offer choice among 2–3 techniques so students build a personal repertoire rather than a single mandated routine.
 
+## Related Patterns
+- [Stress Inoculation Training](../patterns/stress-inoculation-training.md): carries out Skill acquisition and rehearsal
+
 ## Related Strategies
 
 - [Check-ins](../principles/check-ins.md) — brief emotional state check-ins pair naturally with breathing practice as the noticing step

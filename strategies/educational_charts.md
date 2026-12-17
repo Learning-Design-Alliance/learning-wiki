@@ -57,6 +57,9 @@ Well-designed charts exploit the visual system's capacity for rapid pattern dete
 5. Ask learners to generate the takeaway themselves, e.g., "What does this chart show? What does it *not* show?" — prompting [Self-Explanation](../elements/articulation.md) of the displayed relationship [Self-explanation improves conceptual understanding.](../claims/self-explanation-improves-conceptual-understanding.md) [+M].
 6. Follow with application: have learners critique, redraw, or build charts from raw data as [Assessment](../elements/assessment.md) of graph literacy.
 
+## Related Patterns
+- [Multimedia Learning](../patterns/multimedia-learning.md): carries out Configure the candidate
+
 ## Related Strategies
 - [Advance Organizers](../elements/advance-organizers.md) — a chart can serve the same function: a structure presented before detail to anchor incoming information
 - [Analogies](../elements/analogies.md) — pyramid and flowchart forms often encode an analogy between the data structure and a familiar spatial or process schema

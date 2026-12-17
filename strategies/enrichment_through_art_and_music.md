@@ -57,6 +57,9 @@ Art and music function as dual-coding supports: pairing verbal content with visu
 5. Invite students to contribute art or music from their own cultures and, where feasible, [Act It Out](../elements/act-it-out.md) or perform — connecting content to personal experience.
 6. Close by having students articulate the content concept through the artistic lens (e.g., explain the water cycle using a movement or song), consolidating the dual representation.
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Relate
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — cultural art and music are powerful activation prompts because they draw on students' lived experience

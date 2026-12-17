@@ -58,6 +58,9 @@ Writing a problem requires the learner to invert the solution process — to rea
 4. Learners exchange problems and solve a peer's problem, noting any ambiguity or errors
 5. Authors revise based on solver feedback, then the class discusses what made problems clear or confusing — [Peer Discussion](../elements/peer-discussion.md)
 
+## Related Patterns
+- [Scaffolded Student Question Authoring](../patterns/scaffolded-student-question-authoring.md): carries out Author questions
+
 ## Related Strategies
 
 - Problem-solving with worked examples — solving and creating are complementary; creation works best after example study

@@ -58,6 +58,9 @@ Feedback improves learning when learners actually act on it, and drafting cycles
 4. **Require revision with a change memo.** Ask learners to submit the revised draft with a brief note on what they changed and why — this makes feedback uptake visible and builds evaluative judgment.
 5. **Repeat once more if warranted**, then grade the final version only. Keep the grade separate from all feedback events.
 
+## Related Patterns
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Action-Oriented Feedback](action-oriented-feedback.md) — the feedback style that makes each cycle productive

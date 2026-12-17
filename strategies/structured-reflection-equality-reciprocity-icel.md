@@ -40,6 +40,9 @@ The article recommends that "reflective exercises are incorporated into any (I)C
 ### Affordances
 - [Lightbody Equality Framework Cel](../theories/lightbody-equality-framework-cel.md)
 
+## Related Patterns
+- [Assumption Surfacing and Revision](../patterns/assumption-surfacing-and-revision.md): carries out Surface beliefs
+
 ## Related Strategies
 
 - [Incorporate structured reflection activities (group reflection and individual reflective journals) into service-learning subjects](structured-reflection-service-learning.md)

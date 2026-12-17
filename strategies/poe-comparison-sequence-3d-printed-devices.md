@@ -40,6 +40,9 @@ The article organises classroom use in three stages — prediction, observation 
 ### Target Learning Goals
 - constructing and revising physical explanations of dynamical phenomena
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Predict Observe Explain](predict-observe-explain.md)

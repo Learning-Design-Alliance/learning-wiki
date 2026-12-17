@@ -47,6 +47,9 @@ The authors recommend organising EBM instruction around the five steps (Ask, Acq
 - [Prior EBM training is associated with higher self-rated EBM skills across all skill domains among Palestinian medical students](../claims/ebm-training-higher-self-rated-skills-palestinian-students.md) [+W]
 - [Palestinian medical students hold positive attitudes towards EBM, with an attitude-competency gap and only one attitude item differing significantly by training status](../claims/positive-ebm-attitudes-attitude-competency-gap.md) [+W]
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Incorporate puzzle-based blended learning into undergraduate EBM curricula, particularly for complex clinical reasoning and evidence appraisal skills](puzzle-blended-learning-ebm-curriculum-strategy.md)

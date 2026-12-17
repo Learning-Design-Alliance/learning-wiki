@@ -47,6 +47,9 @@ The review advocates competency-based education (CBE) as the framework for desig
 - [Competencies in overarching domains (communication, professionalism) were more consistent across disciplines than clinical domains](../claims/cross-discipline-competency-convergence-communication-professionalism.md) [+W]
 - [Scoping review of obesity competency literature identifies competencies spanning eleven key domains](../claims/obesity-competencies-eleven-domains-scoping-review.md) [+W]
 
+## Related Patterns
+- [Competency-Based Learning](../patterns/competency-based-learning.md): carries out Map the competencies
+
 ## Related Strategies
 
 - [Follow a systematic, theory-informed six-step process when developing competency frameworks](six-step-competency-framework-development-process.md)

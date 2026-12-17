@@ -41,6 +41,9 @@ Based on their findings, the researchers recommend that when using blended learn
 
 - [Blended Learning Improves Outcomes](../claims/blended-learning-improves-outcomes.md) [+M]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Include a variety of online and face-to-face components to accommodate different learning styles](variety-of-components-blend.md)

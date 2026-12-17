@@ -42,6 +42,9 @@ The article recommends that emergency physicians continue to receive objective f
 - [No significant differences in diagnostic performance between physicians with POCUS certification or trainer experience and those without formal training](../claims/pocus-certification-no-performance-difference.md) [+W]
 - [No overestimation effect was detected: physicians did not rate their POCUS competencies higher than their actual loop performance](../claims/pocus-no-overestimation.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Sustain simulation skills through ongoing practice opportunities, logbook signoffs, designated skills leads, collaborative partnerships and equipment maintenance](us-pivc-skill-maintenance-strategies.md)

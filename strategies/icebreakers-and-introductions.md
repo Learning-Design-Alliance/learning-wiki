@@ -57,6 +57,9 @@ Icebreakers work primarily by building belonging and psychological safety, which
 4. Record what is shared (names, interests) and visibly reuse it in later sessions — grouping, examples, references.
 5. Follow with a low-stakes collaborative task so the social opening converts into academic interaction ([Active Learning](../principles/active-learning.md)).
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Bridge-in
+
 ## Related Strategies
 
 - [Check-In](../elements/check-in.md) — the recurring, lightweight version of the same function across a course

@@ -48,6 +48,9 @@ The authors recommend universities administer the UNI to identify which psychoso
 - [The most strongly endorsed student needs are more sleep, time with friends, and help coping with stress](../claims/top-endorsed-student-needs-sleep-friends-stress.md) [+W]
 - [All six UNI psychosocial need factors correlate positively with students' psychological distress](../claims/uni-factors-correlate-distress.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Institutional screening, prevention and gender-oriented mental health support for students in wartime universities](wartime-student-mental-health-screening-strategy.md)

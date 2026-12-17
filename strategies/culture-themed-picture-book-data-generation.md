@@ -38,6 +38,9 @@ This strategy has teachers anchor early data collection in a culture-themed chil
 - data analysis
 - connecting literacy and data practices
 
+## Related Patterns
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Extend
+
 ## Related Strategies
 
 - [Integrate data and analysis into existing K-2 teaching practices through classroom graphs such as birthdays and word walls.](classroom-graphs-integrated-data-practices.md)

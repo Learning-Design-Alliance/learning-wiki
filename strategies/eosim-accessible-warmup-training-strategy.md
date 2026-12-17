@@ -46,6 +46,9 @@ The article recommends the eoSim as a training tool because its mobile case setu
 - [The upside-down needle transfer task differentiates expertise groups on time, distance, off-screen percentage and working area](../claims/eosim-task2-construct-validity.md) [+W]
 - [The anastomosis needle transfer task differentiates expertise groups only after subanalysis on per-stitch parameters and task completion](../claims/eosim-task3-construct-validity-subanalysis.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Develop portable low-cost COTS-based simulators to enable ubiquitous training and presurgical warm-up in minimally invasive surgery](low-cost-portable-cots-simulators-ubiquitous-mis-training.md)

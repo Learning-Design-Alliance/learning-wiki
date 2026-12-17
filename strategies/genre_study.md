@@ -59,6 +59,9 @@ Genre study works because genre knowledge functions as a schema: knowing a text 
 4. **Compose**: learners draft their own piece in the genre, using the class-generated feature chart as success criteria ([Application](../elements/application.md))
 5. **Evaluate**: peer review against the genre criteria, followed by revision; teacher [Coaching](../elements/coaching.md) targets genre-specific moves rather than surface errors
 
+## Related Patterns
+- [Text-Set Reading](../patterns/text-set-reading.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Case-Based Learning](../patterns/case-based-learning.md) — shares the multiple-example induction structure, applied to problems rather than texts

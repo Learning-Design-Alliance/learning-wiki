@@ -36,6 +36,9 @@ The validated scenario organizes each in-situ simulation session into an explici
 ### Target Learning Goals
 - sedation management, complication response, communication with family members, and team coordination under time pressure
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Run standardized 60-minute simulation workshops in small groups of 5 with a fixed sequence of introduction, demonstration, supervised practice, and feedback](standardized-small-group-simulation-workshop-sequence.md)

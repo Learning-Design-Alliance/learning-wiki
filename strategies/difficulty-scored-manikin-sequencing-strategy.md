@@ -45,6 +45,9 @@ The article recommends using the scoring system as an objective yardstick to sel
 - [Model C showed a significantly higher stomach bagging rate than Model D on the first attempt and higher pre-intubation difficulty ratings than Models A and B](../claims/model-c-gastric-insufflation-and-difficulty-ratings.md) [+W]
 - [Model C, with the highest difficulty score (4.430), had the longest intubation time and lowest first-attempt success rate among the four manikins](../claims/model-c-highest-difficulty-score-longest-time-lowest-success.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Design future manikins with adjusted anatomy for Asian populations and simulated airway obstruction](manikin-design-anatomical-realism-strategy.md)

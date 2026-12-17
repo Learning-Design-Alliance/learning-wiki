@@ -48,6 +48,9 @@ The program used a simulation-based gatekeeping strategy: "STRs must pass three 
 - [The pass/fail standard produced false positives and a false negative, possibly because the simulator recognizes a specific fixed pathway](../claims/foi-test-false-positives-fixed-pathway-limitation.md) [~W]
 - [FPS rate gains by training year: third-year STRs improved significantly (50.0% to 85.2%), second-year gains not significant (62.5% to 88.2%)](../claims/pdca-fps-gains-by-training-year.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove (assess to standard)
+
 ## Related Strategies
 
 - [Mandatory pre-intubation airway assessment with retraining for non-compliance](mandatory-airway-assessment-retraining-strategy.md)

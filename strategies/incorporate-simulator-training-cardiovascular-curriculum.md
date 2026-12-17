@@ -45,6 +45,9 @@ The article recommends that "Simulator training should be incorporated into the 
 - [Senior residents showed a significant improvement in S-T-S overall OSATS score while junior residents' overall S-T-S score improvement was not significant](../claims/senior-significant-s-t-s-overall-score-junior-not.md) [+W]
 - [Simulation-based training should be incorporated into surgical curricula targeting novice learners](../claims/simulation-training-should-be-incorporated-into-curricula.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Integrate multiple simulation modalities into a blended simulation-based surgical curriculum rather than using simulation as an adjunct](blended-simulation-curriculum-integration-strategy.md)

@@ -58,6 +58,9 @@ Lab Rotation concentrates the scalable, self-paced parts of instruction (content
 5. **Protect the classroom segment.** Use face-to-face time for [active learning](../principles/active-learning.md) — discussion, [practice](../elements/practice.md) with feedback, application — not for re-delivering what the software already covered [Active learning outperforms lecture alone.](../claims/active-learning-improves-exam-performance.md) [+S].
 6. **Review and adjust.** Periodically audit whether lab time is producing mastery data that changes instruction; if not, the rotation is decorative.
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Station Rotation](station-rotation.md) — the within-classroom counterpart; useful when a dedicated lab is unavailable

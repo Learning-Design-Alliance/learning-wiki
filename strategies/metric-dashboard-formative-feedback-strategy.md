@@ -44,6 +44,9 @@ The article recommends referencing dashboards that display individual data on ma
 - [Experts and novices did not differ in mean margin distance, but novices took longer deep margins and experts kept more consistent margins around the 10 mm target](../claims/deep-margin-difficulty-novice-over-resection.md) [+W]
 - [Experts rated the electrosurgical oral cancer resection task highly for realism and quantitative assessment, with all 10 rating its training usefulness 5 of 5](../claims/expert-questionnaire-ratings-resection-task.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Learning Dashboards](learning-dashboards.md)

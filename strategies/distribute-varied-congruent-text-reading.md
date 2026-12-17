@@ -45,6 +45,9 @@ This strategy follows from the article's own findings: distributing reading over
 - [Rereading raises judgements of learning after each reading while multiple text reading raises them only after the second reading (significant interaction, ηp2 = 0.07)](../claims/rereading-inflates-jols-across-readings.md) [+W]
 - [Rereading Is A Low Utility Study Strategy](../claims/rereading-is-a-low-utility-study-strategy.md) [+W]
 
+## Related Patterns
+- [Spaced Learning](../patterns/spaced-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Rereading](rereading.md)

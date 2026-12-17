@@ -117,7 +117,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Response to Intervention (RTI) tiered literacy programme with needs analysis, intervention menu and progress tracking tools](../designs/rti-tiered-literacy-programme-curee-afa.md)
 - [Three-tier Response to Intervention (RtI) framework for identifying and supporting struggling readers](../designs/three-tier-rti-model-swedish-context.md)
 - [Tiered model in which broad-based tier-two interventions are delivered before diagnosis and non-responders receive additional screening and augmented interventions](../designs/tiered-nonresponder-screening-model-asd.md)
-- [Multiyear tiered reading intervention for middle school struggling readers (Tiers 2–4)](../designs/tiered-reading-intervention-tiers-2-4-middle-school.md)
 
 ## Key Sources
 - Al Otaiba, S., Connor, C. M., Folsom, J. S., Wanzek, J., Greulich, L., Schatschneider, C., & Wagner, R. K. (2015). To Wait in Tier 1 or Intervene Immediately: A Randomized Experiment Examining First Grade Response to Intervention (RTI) in Reading. SREE Spring 2015 Conference. https://eric.ed.gov/?id=ED562485 [doi:10.1177/0014402914532234](https://doi.org/10.1177/0014402914532234)

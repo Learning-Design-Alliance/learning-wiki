@@ -45,6 +45,9 @@ The authors recommend using empathy ratings as formative feedback rather than su
 - [Students requiring the second part of the sequential examination had lower empathy ratings (Cohen's d = 0.81)](../claims/empathy-lower-second-part-examination.md) [+W]
 - [Empathy ratings correlate with OSLER long-case penalty points awarded by a completely separate set of raters](../claims/empathy-osler-penalty-correlation.md) [+W]
 
+## Related Patterns
+- [Practice with Simulated People](../patterns/practice-with-simulated-people.md): carries out Feedback and debrief
+
 ## Related Strategies
 
 - [Use simulated patients actively in debriefing and assessment, and role play for empathetic perspective-taking](simulated-patient-debriefing-role-play-empathy-strategy.md)

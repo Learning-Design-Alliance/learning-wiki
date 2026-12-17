@@ -100,7 +100,7 @@ This pattern is scoped to events that can be measured and rendered during the le
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
 1. **Predict** (elicit expectations): [Prediction](../elements/prediction.md). Students sketch or state the representation (e.g., graph shape, vector behavior) they expect before any data appear.
-2. **Capture and display** (stream live formalism): an element the wiki does not have yet (real-time-data-capture). Sensors, robots, or apps record the event and render measurements in the discipline's standard representational form while it runs.
+2. **Capture and display** (stream live formalism): [Real-Time Data Capture](../elements/real-time-data-capture.md). Sensors, robots, or apps record the event and render measurements in the discipline's standard representational form while it runs.
 3. **Interpret and link** (connect representation to event): [Data Analysis](../elements/data-analysis.md). Students read features of the live display and tie each feature to specific moments of the phenomenon.
 4. **Resolve discrepancy** (revise on the spot): [Immediate Feedback](../elements/immediate-feedback.md). The live trace confirms or contradicts predictions, prompting immediate revision of students' ideas.
 5. **Vary and re-run** (consolidate through repetition): [Guided Inquiry](../elements/guided-inquiry.md). Students change conditions or try new events and repeat the predict-display-interpret cycle, with enough time allocated for gains.

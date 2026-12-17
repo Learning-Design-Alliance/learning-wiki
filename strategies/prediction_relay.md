@@ -60,6 +60,9 @@ Prediction Relay operationalizes the finding that generating predictions before 
 5. Reader B reads the next paragraph; both students check Reader A's prediction against what actually happened and award verification points.
 6. Continue alternating for the timed session (typically 10–15 minutes), then switch roles in the next session ([Practice](../elements/practice.md)).
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out Predict
+
 ## Related Strategies
 
 - [Reciprocal Teaching](../elements/reciprocal-teaching.md) — shares the predict–read–verify cycle but adds questioning, clarifying, and summarizing in a role-rotation format

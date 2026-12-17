@@ -47,6 +47,9 @@ An implementable redesign recipe: form an interdisciplinary team of lecturers, d
 - [Students judged the module's time scope appropriate and prior knowledge sufficient, but rated content difficulty as slightly too high](../claims/time-difficulty-ratings-radiotherapy-module.md) [~W]
 - [Usage of the digital learning module varied widely, with 152 of 351 assigned students visiting all pages and most students spending less time than planned](../claims/variable-usage-digital-radiotherapy-module.md) [~W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Blended Learning](blended_learning.md)

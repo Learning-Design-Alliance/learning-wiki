@@ -43,9 +43,6 @@ The program organizes instruction as a five-day weekly cycle: "The first two day
 ### Claims
 - [Fluency Formula Fluency Effects Differ By Initial Ability](../claims/fluency-formula-fluency-effects-differ-by-initial-ability.md) [~M]
 
-## Patterns Used
-- [Differentiated Instruction](../patterns/differentiated-instruction.md): running its weekly cycle as diagnose-then-differentiate: whole-class fluency instruction for all, then readiness-based variation into teacher-led small-group phonics/word-attack work for below-grade-level readers versus independent fluency practice for on-level readers, with day-5 assessment identifying strugglers and resetting goals
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Whole-class direct instruction** (teach): [Direct instruction](../elements/direct-instruction.md). Teachers devote the first two days of each week to whole-class teaching of fluent reading, prosody, and oral comprehension.

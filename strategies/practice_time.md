@@ -74,6 +74,9 @@ Retrieval and application during practice strengthen retention far more than rer
 5. Debrief: collect common errors and discuss them anonymously with the whole class.
 6. Schedule revisits of the same skill on later days (spaced practice) rather than cramming all practice into one session.
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 - **Spaced practice** — distributing the same practice over time; the single strongest scheduling lever for retention
 - **Retrieval practice** — a practice format where the act of recall itself is the learning event

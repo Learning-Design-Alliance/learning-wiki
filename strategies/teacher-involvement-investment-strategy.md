@@ -44,6 +44,9 @@ Based on the finding that teacher-reported involvement predicted student self-de
 - [Teacher-reported strategies show a different pattern: involvement positively predicts student self-determination via relatedness, autonomy support negatively predicts it, and structure does not predict it](../claims/teacher-reported-strategies-student-sdi.md) [+W]
 - [Student perceptions of autonomy support, structure, and involvement positively predict student self-determination, mediated by autonomy and competence need satisfaction](../claims/student-perceived-strategies-predict-sdi.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Foster self-determined motivation at the start of a learning cycle to support later achievement](foster-self-determined-motivation-before-instruction-cycle.md)

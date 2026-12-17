@@ -47,6 +47,9 @@ The authors recommend combining wearable simulation with structured counseling a
 - [Privacy-protection awareness increased over time across all groups after simulation, with no between-group difference](../claims/privacy-awareness-increased-over-time.md) [+W]
 - [Fear of childbirth decreased immediately after wearable birth simulation across all groups, then rose again during follow-up](../claims/simulation-temporarily-reduced-childbirth-fear.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Integrate EI into health sciences curricula through structured experiential methods such as reflective journaling, simulation, peer mentoring, and structured debriefing](ei-experiential-curriculum-integration-strategy.md)

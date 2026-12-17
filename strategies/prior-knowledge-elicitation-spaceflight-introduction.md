@@ -38,6 +38,9 @@ The handout recommends starting the unit by asking students about their existing
 - activating prior knowledge about spaceflight and the Moon landings
 - building orientation toward the Apollo program and the Saturn V rocket
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Bridge-in
+
 ## Related Strategies
 
 - [Open the lesson with Mars landing videos and phenomenological discussion questions](mars-landing-video-priming-discussion.md)

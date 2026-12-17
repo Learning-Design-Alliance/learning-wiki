@@ -37,6 +37,9 @@ The third strategy is "Consolidating sets of key actions into heuristics or cogn
 - open-ended exploration
 - inquiry skills
 
+## Related Patterns
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Expose learners to real-world problems embedded in complex systems with multiple interactive components](expose-learners-to-complex-system-problems.md)

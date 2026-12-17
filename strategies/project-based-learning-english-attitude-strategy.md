@@ -42,6 +42,9 @@ The article examines project-based learning as the instructional approach for th
 - [The project-based learning group’s post-test attitudes towards English were significantly higher than the control group’s](../claims/pbl-post-test-attitude-exceeds-control.md) [+M]
 - [The experimental group showed significantly more positive attitudes towards learning English than the control group on the post-test attitude scale](../claims/e-mind-maps-attitude-posttest-advantage.md) [+M]
 
+## Related Patterns
+- [Project-Based Learning](../patterns/project-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

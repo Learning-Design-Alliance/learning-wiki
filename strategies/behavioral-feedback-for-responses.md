@@ -46,6 +46,9 @@ Behavioral science distinguishes how to respond to a learner's correct versus in
 3. For learners with persistently high error rates, treat this as a signal to simplify or resequence instruction rather than only adjusting feedback delivery.
 4. For learners who seem to seek attention through mistakes, deliberately shift attention toward correct responses and minimize visible attention to errors.
 
+## Related Patterns
+- [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): carries out Coach interruption
+
 ## Related Strategies
 
 - [Effective Presentation for Errorless Learning](effective-presentation-for-errorless-learning.md) — reduces the error rate this feedback approach is designed to respond to

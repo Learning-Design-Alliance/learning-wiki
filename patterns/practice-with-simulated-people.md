@@ -128,6 +128,15 @@ Ask for four facts when the brief omits them: **what exactly is the performance 
 - *Will the simulated person behave and inform as the role requires?* [Agents differ on knowledge, not role-play](../claims/agents-differ-knowledge-not-role-performance.md) [~M]; [Misconception faithfulness](../claims/multi-turn-reflection-does-not-restore-sfs.md) [-M]; [Trained simulators and guidance](../claims/studentsim-outperforms-baselines-guidance-responsiveness.md) [+M]; [Simulation overestimated adaptiveness](../claims/simulation-overestimated-tutor-adaptiveness.md) [-M]
 - *Does teaching a simulated learner help the one who teaches?* [Learning by teaching](../claims/learning-by-teaching-improves-tutor-learning.md) [+M]; [Teachable agent in fourth grade](../claims/ta-improves-basic-and-added-value-gains-fourth-grade.md) [+M]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Name the performance** (Sets criteria): [Demonstration](../elements/demonstration.md). State the observable behaviours that count and show one strong and one weak example of them.
+2. **Baseline encounter** (Measures and exposes): [Role-Playing](../elements/role-playing.md). Perform one short unscripted encounter with the simulated person, recorded.
+3. **Feedback and debrief** (Explains performance): [Debrief](../elements/debrief.md). Give specific feedback against the rubric, then a short debrief on what happened and what to change.
+4. **Repeat the scenario** (Rehearses change): [Practice](../elements/practice.md). Run the same scenario a second time attempting the named change, followed by feedback again.
+5. **Vary and harden** (Broadens practice): [Fading](../elements/fading.md). Use new scenarios from the same family with complications, and fade the examples and prompts.
+6. **Probe transfer** (Tests carryover): [Performance-Based Assessment](../elements/performance-based-assessment.md). Rate a performance with a different simulated person or a human standardized patient, ideally by a blind rater.
+
 ## Further evidence, not yet read against this model
 
 Read against the model on 2026-10-19; these bear on the page but do not change a configuration, a situation row or the default.
@@ -378,14 +387,7 @@ This pattern is scoped to rehearsal of an interaction with a person who responds
 - [Blended interprofessional pediatric emergency training combining in-house guidelines, profession-specific virtual patients, and simulation-based team training](../designs/blended-interprofessional-pediatric-emergency-training.md)
 - [The eight-day ACP facilitator qualification standard of ACP Germany and ACP Swiss with SP-supported training](../designs/eight-day-acp-facilitator-qualification-standard.md)
 - [Blended flipped classroom with roleplay for psychiatric nursing](../designs/blended-flipped-roleplay-psychiatric-nursing.md)
-- [Simulation-based EOL communication workshop with professional actors and facilitated video-based debriefing at the Israel Center for Medical Simulation](../designs/eol-simulation-workshop-msr.md)
-- [Multi-layered GPT-4o/Claude 3.5 Sonnet OSCE simulation chatbot with automated scoring and text feedback](../designs/gpt4o-claude-osce-simulation-chatbot.md)
-- [HeiConf-based digital SP teaching model at TheSiMa (Mannheim)](../designs/heiconf-digital-sp-teaching-model-thesima.md)
-- [Mind mapping based on standardized patient program: a two-phase clinical patient-education intervention](../designs/mind-mapping-standardized-patient-program-two-phases.md)
-- [Two-day communication skills course structured along the phases of an assessment interview with guided role-play practice ('the playground')](../designs/professional-claimant-communication-course-design.md)
 - [Standardized learner (SL) simulation debriefer training course delivered by video conference](../designs/sl-simulation-debriefer-training-course.md)
-- [SPEED standardized-patient training intervention: 2-day program of didactics, seven SP encounters, SP feedback, and group debriefing](../designs/speed-sp-training-intervention.md)
-- [Student-led peer-assisted mock OSCE (MOSCE) at the University of Ottawa](../designs/uottawa-student-led-mosce.md)
 - [AI-human collaborative closed-loop teaching model combining virtual-case practice, formative feedback, process data and mentor debriefing](../designs/ai-human-collaborative-closed-loop-teaching-model.md)
 
 ## Related Patterns

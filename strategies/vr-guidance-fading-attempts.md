@@ -41,6 +41,9 @@ In the evaluated simulation stage the student first rehearsed unevaluated for fa
 
 - [A postgraduate endodontic resident showed improvement in VR simulator performance metrics (target progress and accuracy) over 10 evaluated sessions of case-specific endodontic microsurgery rehearsal](../claims/vr-haptic-learning-curve-ems-resident.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Virtual Reality Immersive Training](virtual-reality-immersive-training.md)

@@ -44,6 +44,9 @@ The article describes other agile practices suitable for the educational process
 - [Prevailing opinion among SCRUM pilot-group respondents was that communication skills (82%), teamwork skills (77%) and presentation skills (73%) improved after completing the course.](../claims/scrum-pilot-perceived-soft-skill-improvements.md) [+W]
 - [Most SCRUM pilot-group students (86.4%) were satisfied with the completed form of the course and up to 95.4% with the obtained point evaluation.](../claims/scrum-pilot-students-satisfied-with-course-form-and-evaluation.md) [+W]
 
+## Related Patterns
+- [Collaborative Learning](../patterns/collaborative-learning.md): carries out Joint-reasoning task
+
 ## Related Strategies
 
 - [Begin every exercise week with a Daily Scrum in which each group's Scrum Master reports what was learned, what the problem was and what will be done, so the teacher can decide between frontal and group-level remediation.](daily-scrum-opening-exercise-weeks.md)

@@ -39,6 +39,9 @@ Project CRISS® "employs a teaching and learning process in which teachers model
 ### Affordances
 - [Criss Three Concepts Strategic Learning Framework](../products/project-criss.md)
 
+## Related Patterns
+- [Professional Development](../patterns/professional-development.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

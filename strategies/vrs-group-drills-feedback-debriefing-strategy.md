@@ -45,6 +45,9 @@ The article's VRS session recipe combines collaborative drills with structured r
 - [Students' VRS learning experiences formed four themes converging on a core theme of strengthening clinical patient care competencies](../claims/vrs-experience-themes-clinical-competencies.md) [+W]
 - [VRS teaching produced significantly higher posttest infection control knowledge scores than traditional teaching in undergraduate nursing students](../claims/vrs-higher-posttest-infection-control-knowledge.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Include facilitated social learning opportunities (introduction and debriefing) around individual IVR safety scenarios](facilitated-introduction-and-debriefing-around-ivr-scenarios.md)

@@ -48,6 +48,9 @@ Because skills decayed more than knowledge after initial training, the article r
 - [Resuscitation skills decline more than knowledge in the months after initial HBB training](../claims/hbb-skills-decline-more-than-knowledge.md) [+W]
 - [Physicians are less likely than nurses to retain OSCE B resuscitation skills before refresher training](../claims/physicians-less-likely-retain-osce-b.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Schedule refresher sessions and repeated practice opportunities to maintain urgent laryngectomy skills over time](refresher-sessions-skill-maintenance-laryngectomy.md)

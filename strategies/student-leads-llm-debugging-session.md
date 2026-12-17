@@ -41,6 +41,9 @@ The article identifies what a successful Chat-Debugging session includes: "inves
 ### Affordances
 - [Llm Assisted Hardware Debugging Protocol](../designs/llm-assisted-hardware-debugging-protocol.md)
 
+## Related Patterns
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): carries out Interrogate
+
 ## Related Strategies
 - 
 

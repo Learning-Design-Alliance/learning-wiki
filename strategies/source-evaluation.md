@@ -59,6 +59,9 @@ Explicit instruction in evaluation techniques substantially improves learners' a
 4. **Embed in authentic tasks** — require evaluated sources as the evidence base for an [Argument Construction](../elements/argument-construction.md) task or research product, so evaluation has consequences
 5. **Corroboration requirement** — enforce a minimum independent-source standard ([3-Source Rule](3-source_rule.md)) in finished work
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 
 - [3-Source Rule](3-source_rule.md) — a corroboration requirement that operationalizes evaluation in student work

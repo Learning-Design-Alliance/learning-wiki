@@ -45,6 +45,9 @@ The article describes a five-hour instructional sequence: residents receive case
 - [Integrating 3D visualization reconstruction with PBL improves theoretical examination scores versus lecture-based learning in pheochromocytoma training](../claims/3d-visualization-pbl-higher-theoretical-scores-pcc.md) [+W]
 - [The two groups were comparable in gender, age, and educational background before instruction](../claims/3d-visualization-pbl-groups-comparable-baseline.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 - 
 

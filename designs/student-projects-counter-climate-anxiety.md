@@ -42,9 +42,6 @@ Because climate-change lectures often present problems without solutions, studen
 ### Claims
 - [High Student Ratings Project Component](../claims/high-student-ratings-project-component.md) [+M]
 
-## Patterns Used
-- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): running its climate-solution projects as student-chosen open-ended investigations within instructor-set scope constraints, with brainstorming started early and a Project Description form iterated through instructor review (narrowing overly broad topics) before students investigate via simulations, case studies, literature reviews, or experiments
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Topic brainstorm** (Generate ideas): no wiki element named. Brainstorm project ideas early in the course and capture them on a Project Description form.

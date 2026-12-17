@@ -42,6 +42,9 @@ Based on the reviewed evidence, the review highlights concrete instructional str
 - [Experiential learning in authentic clinical environments (community engagement, home visits, outreach rotations) was reported to produce the greatest positive impact on student attitudes, confidence, and perceived competence, but is the most resource-intensive](../claims/experiential-learning-greatest-impact-geriatric-dentistry.md) [+W]
 - [Dental hygiene programs lack adequate preparation of students for care of older adults in alternative practice settings](../claims/dh-geriatric-care-preparedness-gap.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Supervised authentic practice
+
 ## Related Strategies
 
 - [Integrate experiential learning activities — community outreach projects, collaborative policy simulations, and applied research opportunities — into dental hygiene curricula](dh-experiential-learning-policy-research-advocacy.md)

@@ -39,6 +39,9 @@ The article recommends treating VR as a complementary component within a broader
 - Chemotherapy spill-management procedures
 - Safe rehearsal of high-risk, low-frequency clinical procedures
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use risk-free high-fidelity VR simulation to complement physical training for hazardous clinical procedures](risk-free-vr-pretraining-for-hazardous-procedures.md)

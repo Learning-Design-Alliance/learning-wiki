@@ -59,6 +59,9 @@ Centers convert whole-class instruction into distributed [active learning](../pr
 4. Use the teacher-led station for small-group [guided practice](../elements/practice.md), diagnosis, and immediate feedback [Feedback is most effective at task and process levels.](../claims/feedback-most-effective-at-task-and-process-levels.md) [+S].
 5. Close with a whole-class debrief in which learners share strategies and solutions, consolidating what the stations surfaced.
 
+## Related Patterns
+- [Station Rotation Cycle](../patterns/station-rotation-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 - [Guided Math](guided-math.md) — the small-group instructional core that math centers typically wrap around
 - [Station Rotation](station-rotation.md) — the general rotational structure of which math centers are a subject-specific instance

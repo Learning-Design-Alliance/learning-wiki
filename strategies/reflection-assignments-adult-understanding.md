@@ -38,6 +38,9 @@ The article recommends that the educator ensure students display understanding d
 - subject-matter understanding
 - class participation
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Post-assessment
+
 ## Related Strategies
 
 - [One Minute Paper](one-minute-paper.md)

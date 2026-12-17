@@ -95,7 +95,7 @@ This pattern is scoped to a bounded event with a shared challenge. It does not r
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
 1. **Challenge framing** (orient): [Problem Scenario](../elements/problem-scenario.md). Opens the event with a shared, motivating challenge brief and goals so all participants start on common ground.
-2. **Team formation** (organize): an element the wiki does not have yet (team-formation). Forms flat-hierarchy teams around the challenge, often with a team-management plan.
+2. **Team formation** (organize): [Team Formation](../elements/team-formation.md). Forms flat-hierarchy teams around the challenge, often with a team-management plan.
 3. **Skill leveling** (prepare): [Guided Practice](../elements/guided-practice.md). Delivers short tutorials or talks so every participant has the baseline skills to contribute.
 4. **Intensive build** (produce): [Peer Collaboration](../elements/peer-collaboration.md). Teams work intensely and collocatedly toward a working product within the hard time limit.
 5. **Demo and report-out** (showcase): [Performance-Based Assessment](../elements/performance-based-assessment.md). Teams publicly demonstrate or report their product, sometimes in competition.
@@ -121,9 +121,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Scaffolded hackathon structure interweaving tutorials, breakout groups, small group coding challenges, and report-outs](../designs/scaffolded-hackathon-session-structure.md)
 - [Re-designing exercise sessions around the SCRUM framework — teacher as Product Owner, student teams working in sprints aligned to course modules — can structure a compulsory mathematics course while preserving its prescribed content and assessment.](../designs/scrum-framework-in-exercise-sessions.md)
 - [Three-day teaching-hackathon schedule: Common Ground, Project and Analysis, Project Finalization](../designs/teaching-hackathon-3-day-schedule.md)
-- [Beginner-friendly workshop series preceding a hackathon as a gateway to quantum computing learning and outreach](../designs/beginner-friendly-workshop-series-then-hackathon.md)
-- [Course-integrated series of online hackathon events aligned to course content aspects, supported by lecture, feedback, and team management plan interventions](../designs/course-integrated-hackathon-series-pattern.md)
-- [Student-built public exhibit with rapid prototyping as the culminating format](../designs/student-built-exhibit-rapid-prototyping.md)
 
 ## Key Sources
 - Abasi-amefon O. Affia, Alexander Nolte, and Raimundas Matulevičius. (2022). Integrating Hackathons into an Online Cybersecurity Course. arXiv preprint. [doi:10.1145/3510456.3514151](https://doi.org/10.1145/3510456.3514151)

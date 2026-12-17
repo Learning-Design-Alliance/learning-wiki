@@ -56,6 +56,9 @@ Summaries exploit the structure of working memory and long-term consolidation: r
 3. Close the lesson with a synthesis recap that learners produce themselves, then compare against a model summary or [Advance Organizer](../elements/advance-organizers.md)
 4. Revisit the recap at the start of the next session to space retrieval ([Check-In](../elements/check-in.md))
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Summary
+
 ## Related Strategies
 
 - Spaced retrieval practice — recaps at spaced intervals convert review into retrieval practice

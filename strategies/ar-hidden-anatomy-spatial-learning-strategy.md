@@ -47,6 +47,9 @@ The article recommends using AR to integrate simulated fluoroscopic imaging so u
 - [Task completion time for nail insertion decreased significantly across simulation runs and remained stable during retention](../claims/ar-simulator-insertion-time-decrease-retention.md) [+W]
 - [Short-term skill retention after AR-guided training was stable for time and imaging metrics at a minimum one-day follow-up](../claims/ar-simulator-short-term-retention-stable.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use risk-free high-fidelity VR simulation to complement physical training for hazardous clinical procedures](risk-free-vr-pretraining-for-hazardous-procedures.md)

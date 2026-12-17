@@ -78,6 +78,9 @@ Retrieval practice produces substantially larger and more durable learning gains
 5. Provide immediate corrective feedback; have learners restudy only what they missed.
 6. Follow with application or [practice](../elements/practice.md) that uses the retrieved knowledge in a new context.
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Low-stakes quiz
+
 ## Related Strategies
 
 - [Spaced Practice](../principles/spaced-learning.md) — spacing quizzes multiplies the retention benefit of each retrieval event

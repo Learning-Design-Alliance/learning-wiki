@@ -37,6 +37,9 @@ The article argues the goal of student science projects is to build not only the
 ### Target Learning Goals
 - motivation and sustained engagement in science
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Praise Specific Feedback](praise-specific-feedback.md)

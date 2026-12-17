@@ -46,6 +46,9 @@ A concrete workflow for teacher designers: start from an existing simulation in 
 - [Students can conduct inquiry learning of science using teacher-created computer simulations, with more ambitious tasks including students creating and remixing their own simulations as representations of their understanding](../claims/ejs-simulations-support-inquiry-learning.md) [+W]
 - [Elementary teachers review the remixed energy simulation positively, with all six agreeing the added features are useful](../claims/six-teachers-positive-review-remixed-energy-simulation.md) [+W]
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out Modify
+
 ## Related Strategies
 
 - Teachers As Simulation Designers Deepen Practice

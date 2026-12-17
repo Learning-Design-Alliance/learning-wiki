@@ -40,9 +40,6 @@ A teaching plan built by analysing 'the two units of matter and their changes an
 
 - [Technology-oriented differentiated instruction raises third-graders' motivation to learn science more than regular instruction](../claims/technology-oriented-di-raises-third-grade-science-motivation.md) [+M]
 
-## Patterns Used
-- [Differentiated Instruction](../patterns/differentiated-instruction.md): diagnosing each third-grader's learning style through interviews and then varying content, activities, and products (multi-media input and student presentations in more than one medium) for the two science units
-
 ## Related Designs
 
 - [Blended-learning science units for third grade (changes of material; parts and functions of plants)](blended-learning-third-grade-science-units-bani-kenana.md)

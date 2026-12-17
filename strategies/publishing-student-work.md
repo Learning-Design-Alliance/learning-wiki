@@ -57,6 +57,9 @@ Authentic audiences change how students approach their work: knowing that real r
 4. Prepare students for audience response: model constructive commentary and set norms for receiving it.
 5. Publish, then debrief — have students reflect on how the audience shaped their choices and what they would revise next.
 
+## Related Patterns
+- [Learning by Producing (multimedia production as learning)](../patterns/learning-by-producing-pattern.md): carries out Revise against criteria and present
+
 ## Related Strategies
 - Peer review and critique protocols — the internal-audience counterpart that prepares work for wider release
 - Exhibition and performance — the event-based form of publishing, common in project-based learning

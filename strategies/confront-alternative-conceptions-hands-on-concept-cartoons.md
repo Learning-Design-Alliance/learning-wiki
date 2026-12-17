@@ -41,6 +41,9 @@ As effective ways to promote conceptual change, the article recommends "student-
 - [Instruction that confronts science misconceptions (conceptual-conflict interventions, refutation text) produces conceptual change more often than standard exposition](../claims/misconceptions-interfere-with-new-learning.md) [+M]
 - [High school students report they learn best through interactive, hands-on projects, real-world applications, and discussions rather than lectures, note-taking, and worksheets](../claims/students-report-hands-on-learning-most-effective.md) [+W]
 
+## Related Patterns
+- [Develop Understanding](../patterns/develop-understanding.md): carries out Explain and refute
+
 ## Related Strategies
 
 - [Emphasize concepts, hands-on experiments and emotion-raising stories in science teaching to ease conceptual change](concept-oriented-teaching-hands-on-experiments-suspense-stories.md)

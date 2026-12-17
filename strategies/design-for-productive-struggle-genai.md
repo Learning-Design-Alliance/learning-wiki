@@ -48,6 +48,9 @@ Among the review's actionable takeaways, it recommends that instructors "Design 
 - [Hint-not-solution is the most challenging rubric dimension, with scores ranging from 6% to 81% across models](../claims/hint-not-solution-most-challenging-dimension.md) [~W]
 - [Positive GenAI personalization outcomes commonly co-occur with artifact grounding, quality assurance loops, graduated scaffolding, and AI literacy integration](../claims/implementation-conditions-positive-outcomes.md) [+W]
 
+## Related Patterns
+- [AI Tutoring](../patterns/ai-tutoring.md): carries out Configure the tutor
+
 ## Related Strategies
 
 - [Hint Design](hint-design.md)

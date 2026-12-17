@@ -37,6 +37,9 @@ The report states that "Any MAP Reading Fluency assessment can be administered i
 - universal screening for reading difficulties
 - progress monitoring
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 - 
 

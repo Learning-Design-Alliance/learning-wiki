@@ -56,6 +56,9 @@ Movement supports cognition primarily through improved attention and executive f
 4. Return to a brief consolidation activity — [Practice](../elements/practice.md) items or a quick check — while arousal is still elevated.
 5. Schedule short movement breaks between demanding segments rather than during them; keep transitions under a minute.
 
+## Related Patterns
+- [Physically Active Lessons](../patterns/physically-active-lessons.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Act It Out](act_it_out.md) — the content-embedded variant: dramatizing concepts as an encoding strategy

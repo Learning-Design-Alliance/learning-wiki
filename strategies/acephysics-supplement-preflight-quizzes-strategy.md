@@ -44,6 +44,9 @@ The article's participants suggested using the solo AcePhysics tutorial to suppl
 - [The authors interpret the sociocultural context of collaborative group work itself, not content or feedback tone, as a likely contributor to in-person tutorials' high learning gains](../claims/sociocultural-group-context-explains-tutorial-gains-interpretation.md) [-W]
 - [Students in the solo AcePhysics tutorial tend not to use built-in hints despite their availability, reflecting an answer-correctness mindset](../claims/solo-acephysics-students-underuse-hints-answer-matching-mindset.md) [-W]
 
+## Related Patterns
+- [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): carries out Pre-class assignment
+
 ## Related Strategies
 
 - [Flip the classroom by assigning pre-recorded multimedia lectures rather than textbook readings as the pre-class material](assign-multimedia-prelectures-when-flipping.md)

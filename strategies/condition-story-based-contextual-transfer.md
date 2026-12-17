@@ -43,6 +43,9 @@ The authors recommend going beyond implicit transfer: "explicitly condition stud
 - [Scores on two functional-knowledge final exam questions were significantly higher after the story, but a multipart ATP question showed no significant change](../claims/functional-knowledge-exam-questions-mixed.md) [~W]
 - [Students ranked lectures with storytelling among the most helpful learning resources and mentioned the story positively in evaluations](../claims/storytelling-ranked-top-learning-resource.md) [+W]
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Apply
+
 ## Related Strategies
 
 - [Maximize Transfer and Generalization](maximize_transfer_and_generalization.md)

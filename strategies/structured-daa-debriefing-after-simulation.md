@@ -37,6 +37,9 @@ Each simulation session in the program paired 40 minutes of scenario execution u
 - Transfer of prevention skills to clinical practice
 - Teamwork and communication
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Use a structured debriefing session after simulation scenarios to consolidate learning points.](structured-debriefing-after-simulation.md)

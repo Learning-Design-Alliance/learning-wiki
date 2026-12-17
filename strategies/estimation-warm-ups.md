@@ -33,6 +33,9 @@ Estimation warm ups work because they require learners to actively retrieve and 
 - Estimating quantities far outside learners' experience, with no anchors or referents provided, produces wild guesses with little reasoning value [~M]
 - Time pressure can raise anxiety and push math-anxious learners toward impulsive answers rather than reasoning
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Bridge-in
+
 ## Related Strategies
 
 - [Use low-stakes, multiple-entry warm-ups like \"Which One Doesn't Belong?\" to reduce fear of wrong answers](which-one-doesnt-belong-low-stakes-warmup.md)

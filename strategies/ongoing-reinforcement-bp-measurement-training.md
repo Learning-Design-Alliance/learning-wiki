@@ -46,6 +46,9 @@ The article recommends that remediation of nurses' BP measurement deficiencies g
 - [Nurse compliance was poor on 14 of 31 AHA checklist steps, each with a compliance rate below 50%](../claims/poor-compliance-14-of-31-aha-steps.md) [+W]
 - [Nurse knowledge was poor on 18 of 36 questionnaire items, each with a correct response rate below 50%](../claims/poor-knowledge-18-of-36-items.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Supplement e-learning modules with in-person practice and formative OSCEs with feedback](elearning-plus-hands-on-bpm-strategy.md)

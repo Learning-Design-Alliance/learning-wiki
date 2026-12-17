@@ -44,6 +44,9 @@ The article recommends simulation training before actual surgery in circumstance
 - [Novice surgeons trained with the VR simulation-based curriculum committed fewer total errors across their first 20 tunnel-construction procedures than conventionally trained surgeons, though the group effect was not statistically significant for total errors](../claims/vr-simulation-curriculum-fewer-total-errors-msics.md) [+W]
 - [The simulation-based curriculum showed no statistically significant reduction in minor errors compared with conventional training](../claims/simulation-training-minor-errors-not-significant.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use VR surgical simulators to expand training opportunities when operative exposure is reduced, as during the COVID-19 pandemic](vr-simulation-training-during-reduced-operative-exposure.md)

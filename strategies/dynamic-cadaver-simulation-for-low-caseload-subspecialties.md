@@ -45,6 +45,9 @@ The authors argue that subspecialty caseloads during training are insufficient (
 - [Per-procedure performance scores on SimLife vary by procedure type and side](../claims/simlife-procedure-specific-score-ranges.md) [~W]
 - [Gains in patient outcomes rise with clinical experience but plateau once a threshold caseload is reached](../claims/patient-outcomes-plateau-at-threshold-caseload.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback)
+
 ## Related Strategies
 
 - [Match training modality emphasis to trainee proficiency level](match-modality-emphasis-to-proficiency-level.md)

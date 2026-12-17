@@ -60,6 +60,9 @@ Mastery learning rests on the assumption that most learners can reach high stand
 5. Enrich learners who master content early with extension or peer-tutoring activities rather than idle time.
 6. Periodically review thresholds and item quality against actual downstream performance in later units.
 
+## Related Patterns
+- [Mastery Learning](../patterns/mastery-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Competency-Based Assessment](../principles/competency-based-assessment.md) — the assessment philosophy that supplies valid mastery checks

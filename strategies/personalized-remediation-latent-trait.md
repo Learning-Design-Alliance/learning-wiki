@@ -43,6 +43,9 @@ The article recommends using IRT-derived ability estimates to target skill remed
 - [Sequence-level estimates of latent singing ability vary widely, spanning −3.79 to 3.36 logits across 2,432 practice sequences from 1,074 learners](../claims/wide-latent-ability-spread-singing-learners.md) [+W]
 - [The Rasch assessment model demonstrates high discriminative performance with area under the curve of 0.93](../claims/rasch-model-high-discriminative-performance.md) [+W]
 
+## Related Patterns
+- [Game-Based Mastery Learning](../patterns/game-based-mastery-learning.md): carries out Level check (gate)
+
 ## Related Strategies
 
 - [Prioritize high-difficulty competencies such as image optimization and metric precision in curriculum design](prioritize-high-difficulty-competencies-curriculum.md)

@@ -58,6 +58,9 @@ Fading resolves the central tension of example-based learning: full examples are
 5. Pair each example or completion task with immediate feedback and self-explanation prompts ([Self-Explanation](../elements/self-explanation.md), [Feedback](../elements/feedback.md))
 6. Advance learners based on completion accuracy, not time on task ([Mastery Learning](../elements/mastery-learning.md))
 
+## Related Patterns
+- [4C/ID (Four-Component Instructional Design)](../patterns/4cid-four-component-instructional-design.md): carries out Task class with fading support
+
 ## Related Strategies
 
 - [Completion Problems](completion-problems-first.md) — the intermediate task format fading is built from

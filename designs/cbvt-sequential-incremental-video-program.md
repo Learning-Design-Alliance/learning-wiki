@@ -43,9 +43,6 @@ The artifact is a curriculum of 12 stepwise tutorial videos averaging 8 minutes 
 - [Cbvt Improves Pqs Grs Speed Six Skills](../claims/cbvt-improves-pqs-grs-speed-six-skills.md) [+M]
 - [Cbvt High Usage And Course Satisfaction](../claims/cbvt-high-usage-and-course-satisfaction.md) [+M]
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing knot-tying and suturing instruction through its Learn–See–Practice phases—didactics on instruments and technique, expert video demonstration with tips and common mistakes, then self-directed rehearsal on a homemade practice board—with gated release requiring practice submissions before advancing, adapted to an ungraded preclinical elective where supervised real-world performance is deferred
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Watch tutorial didactics** (instruct): [Procedural Information](../elements/procedural-information.md). Watch stepwise tutorial videos teaching knot tying and suturing introduced in discrete, incremental steps.

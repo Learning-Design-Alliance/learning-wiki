@@ -122,7 +122,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Flipped-classroom course pattern combining online pre-class lectures, readiness pre-tests, case-based group discussion, and same-day feedback](../designs/flipped-epidemiology-course-pattern.md)
 - [GAIQ pre-discussion, group-discussion, post-discussion activity sequence](../designs/gaiq-pre-group-post-worksheet-sequence.md)
 - [Lecture-Tutorial implementation pattern: targeted interactive lecture with TPS checks, followed by collaborative in-class worksheet work and a whole-class debrief](../designs/lecture-tutorial-implementation-sequence.md)
-- [Mathematical tutorial design: students construct equations from physical shapes and shapes from equations, then confront their pretest answers](../designs/mathematical-tutorial-construction-sequence.md)
 - [Double-slit experiment QuILT: a guided-inquiry tutorial with pre-test, warm-up, simulation-based main tutorial, homework, and post-test](../designs/quilt-double-slit-experiment-tutorial.md)
 
 ## Key Sources

@@ -44,6 +44,9 @@ The authors offer design guidance for instructors adapting other scenarios to in
 - [Emergency medicine residents scored lower on an eclamptic-seizure simulation case with an added language barrier than another group of residents scored on the prior version without it](../claims/language-barrier-simulation-lowered-resident-scores.md) [+W]
 - [Most emergency medicine residents requested a medical interpreter during the simulation, but a minority did not](../claims/minority-residents-did-not-request-interpreter.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - [Cue learners that interpreter services are available upon request in the case prompt or nurse script](cue-interpreter-availability-in-case-prompt.md)

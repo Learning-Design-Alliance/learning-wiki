@@ -40,6 +40,9 @@ The article recommends leveraging the reporting functionalities of Computer Base
 
 - [QMP reporting functionalities enabled the professor to monitor and timely detect students with performance problems](../claims/qmp-reporting-monitoring-performance-problems.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Progress Monitoring
+
 ## Related Strategies
 - 
 

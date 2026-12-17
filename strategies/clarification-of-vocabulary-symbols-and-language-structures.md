@@ -85,6 +85,9 @@ Vocabulary knowledge is one of the strongest correlates of reading comprehension
 
 - [The CPM definition of slope is verbose, mentioning the unit-rate essence of slope only at the end of a long paragraph, which is unlikely to enhance English Learners' access](../claims/verbose-slope-definition-buries-unit-rate.md) [+W]
 
+## Related Patterns
+- [Content and Language Integrated Learning (CLIL)](../patterns/content-and-language-integrated-learning.md): carries out Language focus
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — clarification connects new terms to what learners already know

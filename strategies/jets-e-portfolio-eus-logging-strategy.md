@@ -43,6 +43,9 @@ Trainees should preferably log all training procedures onto the JETS e-portfolio
 - [The Delphi panel recommends a minimum of 250 hands-on EUS cases before assessment for certification, with 125 pancreatic assessments](../claims/minimum-250-eus-cases-before-competency-assessment.md) [+W]
 - [Summative EUS assessment requires ratings of ready for independent practice across two DOPS by two different assessors, one external to the trainee's unit](../claims/summative-dops-two-assessors-one-external.md) [+W]
 
+## Related Patterns
+- [Portfolio Assessment Cycle](../patterns/portfolio-assessment-cycle.md): carries out Collect over time
+
 ## Related Strategies
 
 - [Pre-procedure trainee preparation: assess skill level, set objectives, and agree on scope takeover](pre-procedure-trainee-preparation-endoscopy.md)

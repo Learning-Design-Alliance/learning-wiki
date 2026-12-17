@@ -39,6 +39,9 @@ Generative prompting is a Contextual Use capacity in which learners employ itera
 ### Affordances
 - Three Part Ai Literacy Epistemic Agency Framework
 
+## Related Patterns
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Counter-prompting: deliberately probing AI systems for their assumptions and using responses as data about the apparatus](counter-prompting-probing-ai-assumptions.md)

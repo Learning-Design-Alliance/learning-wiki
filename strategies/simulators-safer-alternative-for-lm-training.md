@@ -43,6 +43,9 @@ The authors propose that because the landmark learning phase carries significant
 - [The transition from ultrasound-guided to landmark technique causes a marked drop in success rate and rise in complication rate in residents' first landmark procedures](../claims/ug-to-lm-transition-performance-drop.md) [+W]
 - [Ultrasound-guided training transfers device-insertion skills but not vein-localization skills to the landmark technique](../claims/ug-training-transfers-insertion-not-localization-skills.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback)
+
 ## Related Strategies
 
 - [Intensify preclinical training, add early clinical exposure, and use simulation (problem-based learning, high-fidelity and virtual reality simulators) to prepare students for endodontic emergencies](preclinical-intensification-early-exposure-simulation-endodontic-emergencies.md)

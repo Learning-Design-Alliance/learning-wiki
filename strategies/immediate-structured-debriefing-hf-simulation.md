@@ -48,6 +48,9 @@ The review recommends that debriefing be treated as a critical phase of high-fid
 - [Long-term retention of high-fidelity simulation benefits is controversial: one RCT found no difference at 3 months while another found improvement after a median of 107 days](../claims/hf-simulation-retention-controversial.md) [~W]
 - [Improved performance in the simulation environment may not transfer to real-life clinical settings, with almost no studies assessing translated clinical performance](../claims/hf-simulation-transfer-untested.md) [~W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Effects of high-fidelity simulation on teamwork performance are mixed: one RCT found improved teamwork behaviors while three found no significant difference](../claims/hf-simulation-teamwork-mixed.md) [~W]

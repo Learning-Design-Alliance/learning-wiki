@@ -121,6 +121,16 @@ Do not rank this pattern against an ungamified mastery course or a conventional 
 - *Does adding a game layer to instruction raise outcomes, and which outcomes?* [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](../claims/gamification-has-small-positive-effects-on-learning-outcomes.md) [+M] gathers the narrower claims on gamified practice and engagement.
 - For the gate itself (whether it raises examination performance, which variant, at what cost), use the questions on the [Mastery Learning principle](../principles/mastery-learning.md), starting from [Mastery Learning Improves Outcomes](../claims/mastery-learning-improves-outcomes.md) [+M] (7 distinct studies in its table).
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Placement** (test out): [Assess performance](../elements/assess-performance.md). Take a placement check before the first lesson and skip any level whose criterion is already met.
+2. **Attempt-feedback-retry** (practice): [Immediate Feedback](../elements/immediate-feedback.md). Answer each item, see the correct answer with one informational sentence at once, and retry missed items until each is answered correctly once.
+3. **Level check** (gate): [Mastery Progression](../elements/mastery-progression.md). Pass a criterion check on the level's target, taken on a later day, to open the level — not by completing lessons.
+4. **Harder redo** (deepen): [Drill & Practice](../elements/drill-practice.md). Redo the same lesson at a harder setting, such as fewer word banks or typed rather than chosen answers.
+5. **Earn points** (reward): [Gamification](../elements/gamification.md). Gain XP for correct first attempts on new or harder items and for beating one's own previous score, never for log-ins or time.
+6. **Remediate** (correct): [Worked Examples](../elements/worked-examples.md). After failing the level check, study a different explanation or a worked example on the missed items, then take a parallel check.
+7. **Advance with gap** (re-probe): [Continuous Review](../elements/continuous-review.md). After a third failed check, advance with the gap recorded and have it re-probed in the next level's first lesson, or be routed to a person.
+
 ## Further evidence, not yet read against this model
 
 Claims found while converting this page that bear on it but are not part of the model above. Each says what it is and how far it bears on the page.
@@ -179,7 +189,6 @@ This pattern is scoped to cumulative skills that break into items scored on the 
 - [Serious educational game for burn management covering eight content domains with mastery-based progression and instructor feedback](../designs/burn-management-serious-game-platform.md)
 - [Learning in Blocks: HeteroMAD-scored conversational assessment driving mastery-based progression and spaced review](../designs/learning-in-blocks-framework.md)
 - [Stateful Diesel Exercise (SDE): an adaptive gamified thermodynamics exercise on the Diesel cycle](../designs/stateful-diesel-exercise-sde.md)
-- [Tutor-web library model with SmileyCoin tablet-purchase rewards](../designs/tutor-web-library-model-smileycoin.md)
 - [Video-game model of physics learning based on balancing skill and challenge, clear goals and feedback, and repetition without penalty](../designs/video-game-mastery-pedagogy-physics.md)
 
 ## Key Sources

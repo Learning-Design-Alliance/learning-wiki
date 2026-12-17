@@ -46,6 +46,9 @@ The article recommends a compact training recipe: a 3-h theoretical-practical se
 - [COM-VA scores rose 0.08 points from postclass (7.30) to postsimulation (7.38), a statistically significant 1.17% change in one group with no comparison group](../claims/niv-simulation-additional-competence-gain.md) [+W]
 - [Self-perceived clinical competence (COM-VA) increased significantly from a median of 6.82 preintervention to 7.38 postsimulation](../claims/niv-training-comva-competence-increase.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback): Simulation
+
 ## Related Strategies
 - 
 

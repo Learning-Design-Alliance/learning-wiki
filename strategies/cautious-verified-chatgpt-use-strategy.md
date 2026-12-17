@@ -47,6 +47,9 @@ The article recommends using ChatGPT as a thesis-writing assistant while verifyi
 - [Of 30 verified hallucinated references, 13 appeared entirely fabricated and 17 were hybrid references combining a real title with fabricated authorship or metadata](../claims/hybrid-hallucinated-references-real-title-fake-authors.md) [+M]
 - [LLM responses that are incomplete or incorrect prompt students to question, verify and improve the information, fostering critical thinking through cycles of validation and correction](../claims/llm-errors-prompt-validation-cycles-critical-thinking.md) [+W]
 
+## Related Patterns
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): carries out Critical evaluation of AI output
+
 ## Related Strategies
 
 - [Support learners to evaluate AI outputs by verifying sources, reporting errors, and overriding recommendations](evaluate-ai-outputs-verify-override.md)

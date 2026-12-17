@@ -46,6 +46,9 @@ The authors recommend incorporating simulation-based procedural workshops into c
 - [A renal biopsy simulation workshop significantly increased fifth-year medical students' self-perceived ability to perform renal biopsy](../claims/renal-biopsy-simulation-workshop-increased-student-confidence.md) [+W]
 - [The workshop improved students' self-reported knowledge of renal biopsy procedures, least for sterile procedures](../claims/workshop-improved-self-reported-biopsy-knowledge.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback)
+
 ## Related Strategies
 
 - [Practice frame assembly outside the operating room to mitigate prolonged procedure times for trainees](prior-frame-assembly-practice-mitigates-prolonged-times.md)

@@ -59,6 +59,9 @@ Generating questions before reading converts reading from passive reception into
 4. Learners read with their questions visible, marking where the text answers each one.
 5. After reading, revisit the questions: answer them, note what the text did *not* answer, and revise understanding — connecting this step to [Application](../elements/application.md) or a short written response.
 
+## Related Patterns
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): carries out Elicit questions
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — question generation is one of the most reliable activation moves; the questions surface what learners already believe

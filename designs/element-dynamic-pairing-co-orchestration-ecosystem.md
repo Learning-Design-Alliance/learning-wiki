@@ -43,9 +43,6 @@ The article describes a technology ecosystem for dynamic combinations of individ
 - [After pairing, both groups favored saving progress over abrupt transitions and trusted data-informed future pairing over student-only ratings.](../claims/claim-post-pairing-progress-and-data-informed-pairing.md) [+W]
 - [During pairing, both teachers and students favored shared decision-making over full student control for roles, partners, and collaboration content.](../claims/claim-shared-control-roles-and-content.md) [+W]
 
-## Patterns Used
-- [AI Tutoring](../patterns/ai-tutoring.md): running individual algebra practice through step-based ITSs, with the orchestration tool deciding when peer (human) tutoring takes over
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Individual ITS practice** (practice individually): no wiki element named. Practice algebra equation solving individually in the intelligent tutoring system.

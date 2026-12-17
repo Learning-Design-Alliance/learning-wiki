@@ -41,6 +41,9 @@ The article's blended package combined the animated e-learning video with "an in
 - [Blended learning (animated e-learning video plus structured face-to-face training) reduced OASIS incidence by 74% versus baseline and by 52% versus e-learning alone](../claims/blended-learning-reduced-oasis-74-percent.md) [+M]
 - [The e-learning video's effect on OASIS was significant only among parous women, whereas blended learning was significant for both primiparous and parous women](../claims/training-effect-moderated-by-parity.md) [+M]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Bedside hands-on training combining lectures, pelvic model practice, and supervised clinical application](hands-on-bpst-bedside-training-strategy.md)

@@ -49,6 +49,9 @@ The authors propose intervention strategies "that can be employed by stakeholder
 - [Substantial minorities of faculty and students lacked access to hardware, software and reliable internet during the Spring 2020 online transition](../claims/logistical-access-challenges-online-transition.md) [+W]
 - [Engineering students reported high rates of focus, engagement, motivation and private-space challenges during Spring 2020 online instruction](../claims/student-online-learning-challenges-prevalence.md) [+W]
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Segmented presentation
+
 ## Related Strategies
 
 - [Multi-pronged cost-mitigation strategies for deploying live-video teaching equipment in low-resource settings](ltm-cost-mitigation-strategies.md)

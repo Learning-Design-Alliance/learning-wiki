@@ -41,6 +41,9 @@ Because knowledge gains from CBT plus HFS faded by 90 days, the authors recommen
 - [CBT plus high-fidelity simulation significantly improved nurses' sepsis knowledge immediately after the intervention, but the improvement was not sustained at 90 days](../claims/cbt-hfs-improved-sepsis-knowledge-not-sustained-90-days.md) [+M]
 - [High-fidelity simulation training produced knowledge and skill gains in nursing students that persisted at three months](../claims/high-fidelity-simulation-cpr-gains-retained-3-months.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Deliver simulation on nurses' home ward during regular shift hours rather than at a remote simulation centre](home-ward-simulation-during-shift-hours.md)

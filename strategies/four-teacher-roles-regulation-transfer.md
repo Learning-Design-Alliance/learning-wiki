@@ -41,6 +41,9 @@ The article specifies four roles teachers take in process-oriented teaching. As 
 - [Most teacher–student regulation combinations produce friction rather than congruence, with constructive and destructive forms](../claims/six-of-nine-regulation-combinations-are-friction.md) [~W]
 - [Mathemathantic effects: instruction can deteriorate learning when it takes over strategies students already master](../claims/mathemathantic-effects-instruction-takes-over-strategies.md) [~W]
 
+## Related Patterns
+- [Self-Regulated Strategy Development (SRSD)](../patterns/self-regulated-strategy-development.md): carries out Model it
+
 ## Related Strategies
 
 - [Match shared-control teaching to intermediate student self-regulation skill](shared-control-suits-intermediate-self-regulation.md)

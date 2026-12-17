@@ -42,6 +42,9 @@ The article argues that methodological evolution driven by heavy use is often in
 
 - [Elementary-education fraction instruction teaches methods and perspectives that professional users of mathematics have considered obsolete for centuries, and this material is counterproductive for skill development](../claims/elementary-fractions-teach-obsolete-methods.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 
 - [Staff online tutoring with experienced, highly qualified classroom teachers and provide training in literacy, trauma-informed teaching, and remote instruction](hoot-reading-tutor-qualification-and-training-strategy.md)

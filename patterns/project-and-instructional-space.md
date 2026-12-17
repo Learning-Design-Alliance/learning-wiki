@@ -111,6 +111,16 @@ Do not rank this design against an unmodified project unit or against direct ins
 - *Should learners working on a project find what they need by unguided search, or receive targeted instruction when they hit a gap?* [Minimal guidance is less effective for novices than explicit instruction](../claims/minimal-guidance-less-effective-for-novices.md) [+S]
 - *Does gating progress on each learner's mastery of a criterion raise achievement, and how do the standard and the pacing matter?* [Mastery Learning Improves Outcomes](../claims/mastery-learning-improves-outcomes.md) [+M]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Launch the project** (orient and map): no wiki element named. Give the authentic task with milestones and plan freeze points for predictable skill gaps.
+2. **Work in the project space** (apply): no wiki element named. Work on the current milestone of the authentic project, individually or in small teams.
+3. **Freeze at a gap** (pause): no wiki element named. Pause the project when a missing component skill blocks progress, or at a planned freeze point.
+4. **Diagnose the gap** (check): [Formative Assessment](../elements/formative-assessment.md). Test the suspected skill in isolation to confirm the gap before entering instruction.
+5. **Instruct and practise** (teach and drill): [Practice](../elements/practice.md). Tell, show and give feedback on the one missing skill across varied situations.
+6. **Gate the return** (certify): [Mastery criterion with remediation and retesting](../elements/mastery-criterion-remediation.md). Require meeting an explicit correctness and speed criterion, with changed instruction after repeated misses, before resuming.
+7. **Resume the project** (reintegrate): no wiki element named. Return to the project and use the newly certified skill in it, until the next gap.
+
 ## Further evidence, not yet read against this model
 
 Claims this page cited before the 2026-10-15 rewrite, both now also used above for one point each. Neither tests the pattern.

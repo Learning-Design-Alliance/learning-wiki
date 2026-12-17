@@ -37,6 +37,9 @@ ATI-UP requires each school to "designate a team of at least three members (admi
 ### Target Learning Goals
 - improved school attendance
 
+## Related Patterns
+- [Positive Behavioral Interventions And Supports](../patterns/positive-behavioral-interventions-and-supports.md): carries out Form team and read data
+
 ## Related Strategies
 
 - [Provide two days of pre-implementation training plus ongoing technical support for school teams](ati-up-two-day-training-ongoing-support.md)

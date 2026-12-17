@@ -42,6 +42,9 @@ Because users differed in interface preference, the authors recommend that "diff
 - [User preference between chatbot and e-learning prototypes differed by evaluation setting: group sessions favored the e-learning, individual testing favored the chatbot](../claims/e-learning-vs-chatbot-preference-reversed-by-setting.md) [+W]
 - [Video-based peer feedback and expert coaching were valued features of the digital training prototypes, with privacy safeguards and expert involvement recommended](../claims/video-peer-feedback-and-expert-coaching-valued.md) [+W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Blended Learning](blended_learning.md)

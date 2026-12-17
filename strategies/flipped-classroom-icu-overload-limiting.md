@@ -36,6 +36,9 @@ The article recommends the flipped classroom as an overload-limiting format: "Co
 ### Target Learning Goals
 - Foundational critical care knowledge, freeing class time for problem-solving
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Knowledge preparation
+
 ## Related Strategies
 
 - [Micro Flipped Classroom](micro_flipped_classroom.md)

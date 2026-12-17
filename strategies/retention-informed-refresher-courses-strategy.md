@@ -41,6 +41,9 @@ The protocol's discussion recommends that knowledge and skills retention data fr
 - [The adapted OBLS curriculum will be evaluated prospectively at four rural sites with a minimum of 44 trained healthcare workers, powered by pilot cognitive score data](../claims/obls-rural-evaluation-protocol-sample-size.md) [+W]
 - [The original OBLS curriculum, validated in a randomized controlled trial, significantly improved healthcare workers' knowledge and clinical competencies in managing maternal medical emergencies](../claims/obls-rct-improved-knowledge-competencies.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Provide regular refresher sessions and periodic reassessment to sustain caregiver emergency-response skills over time](refresher-sessions-sustain-caregiver-skills.md)

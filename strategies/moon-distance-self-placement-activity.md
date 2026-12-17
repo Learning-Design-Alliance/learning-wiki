@@ -41,6 +41,9 @@ To revisit knowledge of the Sun-Moon-Earth system, the teacher asks students to 
 
 - [Students commonly misplace stars within the solar system and misinterpret parallax and stellar distances, including trainee science teachers](../claims/stars-placed-within-solar-system-misconception.md) [+W]
 
+## Related Patterns
+- [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): carries out Enact with the body
+
 ## Related Strategies
 
 - [Ask students to find an object representing the size of the entire solar system at the installation's scale](solar-system-size-hunt-activity.md)

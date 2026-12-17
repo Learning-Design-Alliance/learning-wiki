@@ -38,6 +38,9 @@ During implementation, teachers went beyond introducing and supervising games an
 - empathy and self-awareness
 - social-emotional learning
 
+## Related Patterns
+- [Social Emotional Learning](../patterns/social-emotional-learning.md): carries out Structured rehearsal
+
 ## Related Strategies
 
 - [Praise And Ignore](praise-and-ignore.md)

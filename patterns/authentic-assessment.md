@@ -108,6 +108,15 @@ Do not rank authentic assessment against tests from these claims: none compares 
 - *Should learners assess their own work, and can their self-ratings be trusted?* [Self Assessment Improves Self Regulated Learning](../claims/self-assessment-improves-self-regulated-learning.md) [+M]
 - *Does writing or presenting for a real reader beyond the teacher-as-grader improve the product?* [Authentic Audiences Improve Student Work](../claims/authentic-audiences-improve-student-work.md) [+M]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Criteria and exemplars** (orient): no wiki element named. Give learners the rubric in plain language with exemplars at different levels and have them score one exemplar against the teacher's score before work starts.
+2. **Supported component practice** (practise): [Worked Examples](../elements/worked-examples.md). Teach and practise the parts the whole task needs on simpler cases, fading support until a component check meets the threshold on core criteria.
+3. **Draft with feedback** (perform): [Whole-task performance](../elements/whole-task-performance.md). Learners produce a draft or rehearsal of the whole performance, self-assess it against the rubric, and receive feedback naming what meets the criteria and the next step.
+4. **Revise** (revise): no wiki element named. Rework the draft in an expected, unpenalised cycle, saying which criterion each change addresses.
+5. **Final performance** (demonstrate): [Performance-Based Assessment](../elements/performance-based-assessment.md). Present or deliver the product to the client, panel, publication or outside peers it is for.
+6. **Judgement** (judge): [Summative Assessment](../elements/summative-assessment.md). Judge the final performance against the shared criteria, with assessors checked for agreement.
+
 ## Further evidence, not yet read against this model
 
 Claims this page cited before the 2026-10-05 rewrite and not used above. Each keeps its old direction, capped by the claim's recorded evidence.
@@ -164,7 +173,6 @@ This pattern is scoped to judging a performance capability through an extended, 
 - [Authentic assessment as a constructivist, real-world alternative assessment approach](../designs/authentic-assessment-constructivist-definition.md)
 - [Medical Expertise assessment framework combining case documentation, tutorial presentations and Mini-CEX](../designs/medical-expertise-assessment-framework.md)
 - [Process-oriented assessment model for the flipped Business English Translation classroom](../designs/process-oriented-assessment-model-flipped-translation.md)
-- [Four-domain structure with descriptive reports and self-assessment fields per domain](../designs/iafee-ecs-four-domain-structure-self-assessment.md)
 
 ## Key Sources
 - Wiggins, G. (1989). A true test: Toward more authentic and equitable assessment. *Phi Delta Kappan, 70*(9), 703–713. [doi:10.1177/003172171109200721](https://doi.org/10.1177/003172171109200721)

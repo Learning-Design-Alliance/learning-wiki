@@ -54,6 +54,9 @@ To better apply the BOPPPS strategy in Chinese medical education, the authors re
 - [BOPPPS effects on knowledge scores differ by course content, with the largest significant advantages in pathology (SMD 3.13) and internal medicine (SMD 2.01)](../claims/boppps-kes-effect-varies-by-course-content.md) [+W]
 - [BOPPPS effect on knowledge examination scores is larger for undergraduates (SMD 1.75) than for university graduates (SMD 0.80)](../claims/boppps-kes-larger-effect-undergraduates-than-graduates.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Continuously optimize BOPPPS-simulation training by refining objectives, personalizing scenario difficulty, and tracking long-term outcomes](optimize-boppps-training-objectives-difficulty-tracking.md)

@@ -43,6 +43,9 @@ The article proposes an educational scenario that keeps the conventional face-to
 - [With-OnLabs students responded positively on an ARCS-based satisfaction questionnaire, with nearly all endorsing the Skype session and a majority wanting it before every lab exercise](../claims/onlabs-skype-satisfaction-arcs-positive.md) [+W]
 - [Rasch-model difficulty estimates confirmed the three test sets were of augmented difficulty and that Post-Tests were less difficult than their corresponding Pre-Tests](../claims/rasch-difficulty-pre-post-tests.md) [~W]
 
+## Related Patterns
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Future work: replicate with larger populations and assess retention time of knowledge gained under the two preparation methods](virtual-lab-replication-and-retention-future-work.md)

@@ -44,6 +44,9 @@ To make peer-led defibrillation training safe without direct supervision, the au
 - [Whether peer-led training yields as many High Pass OSCE grades as expert-led training is inconclusive; the expert-led advantage could exceed the 20% boundary](../claims/high-pass-peer-vs-expert-inconclusive.md) [~W]
 - [Peer-led advanced resuscitation training achieves first-time OSCE Pass rates non-inferior to expert-led training among medical students](../claims/peer-led-resuscitation-osce-pass-non-inferior.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 - 
 

@@ -47,6 +47,9 @@ A concrete implementation recipe: present a problem that cannot be solved with p
 - [AI-assisted adaptive pretesting increases interest and enjoyment relative to fixed pretesting on a complex exploratory task, but not other motivational dimensions](../claims/ai-pretesting-interest-enjoyment-gain.md) [~W]
 - [Fixed pre-written pretesting and adaptive AI-assisted pretesting produce no significant difference in final test performance on a linear, well-structured computational task](../claims/fixed-vs-ai-pretesting-null-structured-task.md) [~W]
 
+## Related Patterns
+- [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): carries out Unaided effort first
+
 ## Related Strategies
 
 - [Pretesting](pretesting.md)

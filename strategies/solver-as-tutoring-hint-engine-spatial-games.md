@@ -46,6 +46,9 @@ The authors propose deploying the human-centric solver as the core of an educati
 
 - [The hybrid qualitative-COM solver solves arbitrary Camelot Jr. configuration challenges within the game's problem space](../claims/camelot-jr-solver-solves-arbitrary-configurations.md) [+W]
 
+## Related Patterns
+- [AI Tutoring](../patterns/ai-tutoring.md): carries out Configure the tutor
+
 ## Related Strategies
 
 - [Apply GAP data in educational game design through difficulty tuning, hints, and feedback](apply-gap-data-tuning-hints-feedback.md)

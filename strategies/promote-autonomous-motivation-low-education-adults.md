@@ -48,6 +48,9 @@ The article proposes concrete practices for educators working with adults of low
 - [Adult learners' motivational profiles differ significantly in self-efficacy, learning strategies and behavioral engagement: the good-quality motivation group scores higher on all three, the high-quantity group on strategies and engagement only](../claims/profiles-predict-self-efficacy-strategies-engagement.md) [+W]
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](../claims/autonomy-supports-intrinsic-motivation.md) [+M]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Apply motivation theory in practical courses by providing choices, setting challenging goals, and emphasizing career relevance](motivation-theory-strategies-practical-courses.md)

@@ -42,6 +42,9 @@ A teaching technique, common in corporate workshops and adapted here for adult s
 - ['Challenge the challenger' was more effective than 'group quiz' for the subjective section, but not for the objective section](../claims/ctc-more-effective-subjective-only.md) [+W]
 - [Students gave positive feedback on both non-conventional activities, reporting greater interest, understanding and proactivity](../claims/positive-student-feedback-interventions.md) [+W]
 
+## Related Patterns
+- [Scaffolded Student Question Authoring](../patterns/scaffolded-student-question-authoring.md): carries out Author questions
+
 ## Related Strategies
 
 - [Two Stage Quizzes](two-stage-quizzes.md)

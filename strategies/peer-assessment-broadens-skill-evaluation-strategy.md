@@ -37,6 +37,9 @@ The article suggests adapting the RPP model to the assessment phase, where peers
 ### Target Learning Goals
 - comprehensive evaluation of operational skill proficiency across multiple procedures
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 
 - [Individual assessment during pair work: rotating roles, separate predictions and explanations, and independently-demonstrated ratings per outcome](individual-assessment-during-pair-work-robotics.md)

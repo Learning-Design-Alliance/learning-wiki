@@ -325,7 +325,9 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
   and `## Principles Applied` where the page says so (`scripts/sequence_designs.py --new`). Audited 2026-12-15: element
   links 98/100 correct, pattern links 86/100 (`eval/design-links-audit/`). A pattern mined
   from designs (`mine_patterns.py`, `write_mined_patterns.py`) names a wiki element per phase under `## Phases and
-  elements`, never a Lazuli pack.
+  elements`, never a Lazuli pack. Strategies link to the patterns whose phase they carry out (`link_design_patterns.py --strategies`, two
+  models agreeing; written to the strategy's `## Related Patterns` only, 2026-12-15). Design-pattern links only a third model
+  accepted were pruned (audit 14/19 correct); a settling model's link is not written.
 - **Claims about a learner characteristic link into its `learner-variables/` page and back**
   (`scripts/link_learner_variables.py`, `--new` in every batch): learning-design-spec's learner
   dimensions reach the research only through those pages. The model names the role (predictor,
@@ -522,8 +524,13 @@ cannot answer today, so the tool falls back to keywords, markers or regexes ther
     any re-run. **Done 2026-12-15:** 76 mined patterns written (`write_mined_patterns.py`) and 873 designs linked
     (`link_design_patterns.py`). The pre-registered re-test on fresh queries (`eval/search/graph-relinked/`)
     **confirmed the kind filter** (exemplars +0.50 nDCG@10, recommendations +0.10, routed by one model call that was
-    99% right) and **again found no gain from graph expansion**, even with the links in place and used. Proposed: route
-    and filter by kind in `mcp_server.py` search; keep graph expansion out of ranking. Not applied.
+    99% right) and **again found no gain from graph expansion**, even with the links in place and used. **Applied
+    2026-12-15 (maintainer):** `mcp_server.py` search takes `intent` (recommend / evidence / explain / exemplar / any)
+    or `kinds`, and by default routes the question with `route_intent`'s rules (234 of the study's 240 queries;
+    topic phrases stay unfiltered) and says which intent it used. Graph expansion stays out of ranking. **Closed 2026-12-15:** a third pre-registered test on 60 fresh evidence
+    questions (`eval/search/graph-evidence/`) found G2-route − S −0.001 [−0.012, +0.009]; by its fixed rule graph expansion
+    is dropped from the search roadmap. Do not re-run it. The
+    embedding half lives in Lazuli, not here.
 
 ---
 
@@ -1323,7 +1330,8 @@ without knowing how to read the index files. It has six read-only tools. `search
 in the shape deep-research clients expect, and ids are `<kind>/<slug>`. `resolve` handles current
 and retired slugs, and returns every kind a slug lives in. `backlinks` comes from the reverse index
 and carries each claim citation's `[±~][SMW]` marker. `why` is `check_research.why()` with its
-output captured, so the tool and the command cannot disagree. `situations` answers a learner and
+output captured, so the tool and the command cannot disagree. `search` keeps only the kinds a question asks
+for (`intent`, or rules when the caller gives none; `eval_search.py` checks the routing). `situations` answers a learner and
 context analysis: given tags from `evidence-dimensions.json` (`novice`, `online-self-paced`,
 `procedure`, ...) or words, it returns the rows of every page's `## Fitting the design to a
 situation` table that speak to them, each with its basis, from `situation-index.json`

@@ -122,8 +122,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 
 - [Ciclo Dial´ectico-Adaptativo: a five-phase iterative teaching-learning cycle (thesis, antithesis, synthesis, reflection, adaptation)](../designs/ciclo-dialectico-adaptativo-odychess.md)
 - [Conceptual change instructional approach for countering naïve science conceptions](../designs/conceptual-change-approach-beetle.md)
-- [ChatGPT as a model of a student (tutee) for practising Socratic dialogue in teacher training](../designs/chatgpt-student-model-socratic-training.md)
-- [Custom Socratic physics tutor built as a Google Gemini Gem](../designs/gemini-gem-socratic-physics-tutor.md)
 - [Design refinements to reduce time burden of Socratic AI study tools](../strategies/socratic-ai-time-burden-reduction-strategy.md)
 
 ## Key Sources

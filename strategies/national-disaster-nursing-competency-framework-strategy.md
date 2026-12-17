@@ -50,6 +50,9 @@ The article recommends a package of policy and educational actions to strengthen
 - [Immersive virtual reality disaster training improved emergency nurses' preparedness and self-efficacy with short-term retention](../claims/immersive-vr-training-improved-preparedness-self-efficacy.md) [+W]
 - [Simulated education and training improved nursing students' disaster evacuation knowledge, skills, and preparedness across all subcategories](../claims/simulated-education-improved-evacuation-competencies.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 
 - Formative Assessment

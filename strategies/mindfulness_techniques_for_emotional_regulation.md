@@ -92,6 +92,9 @@ Mindfulness training functions as a self-regulation support: by strengthening at
 4. Prompt application at the point of need — before assessments, after conflict, during transitions — so the skill transfers to genuine emotional situations ([Application](../elements/application.md))
 5. Debrief with brief reflection or [check-ins](../principles/check-ins.md): what did you notice, when did you use it, what changed?
 
+## Related Patterns
+- [Stress Inoculation Training](../patterns/stress-inoculation-training.md): carries out Skill acquisition and rehearsal
+
 ## Related Strategies
 
 - [Check-ins](../principles/check-ins.md) — brief emotional-state monitoring that pairs naturally with mindfulness practice and supplies the noticing data

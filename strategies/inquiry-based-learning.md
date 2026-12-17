@@ -58,6 +58,9 @@ Inquiry can produce strong conceptual learning, but only when it is scaffolded �
 5. Have learners construct and defend explanations, comparing cases to support abstraction [Multiple contrasting cases support abstraction.](../claims/comparing-contrasting-cases-improves-learning.md) [+M]
 6. Consolidate with instructor-led synthesis that names the canonical concepts and corrects residual misconceptions — the phase most often omitted and most needed by novices
 
+## Related Patterns
+- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Problem-Based Learning](problem-based-learning.md) — inquiry organized around authentic professional problems

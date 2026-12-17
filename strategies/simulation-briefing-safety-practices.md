@@ -44,6 +44,9 @@ The article describes concrete facilitator practices for establishing safety: po
 - [Students perceive virtual simulation as creating equitable, low-pressure, psychologically safe environments that enable autonomy and confidence](../claims/virtual-simulation-low-pressure-psychological-safety.md) [+W]
 - [Facilitators consider positive feedback crucial for learning and deliberately foster positive aspects of simulation performance](../claims/facilitators-foster-positive-feedback.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Prebrief
+
 ## Related Strategies
 
 - [Establish psychological safety through shared ground rules, confidentiality, respect, and a mistakes-as-learning philosophy during simulation-based learning](psychological-safety-ground-rules-sbl.md)

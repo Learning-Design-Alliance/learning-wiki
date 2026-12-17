@@ -134,7 +134,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Six-month three-phase university service learning programme with supervised group service and reflection](../designs/six-month-three-phase-sl-programme.md)
 - [Pair service learning with structured reflection and multi-method pre-post evaluation](../designs/structured-reflection-multimodal-evaluation-service-learning.md)
 - [Wikipedia writing assignments as a service-learning form of Open Educational Practice (Renewable Assignment)](../designs/wikipedia-assignment-service-learning-oep.md)
-- [Combining challenge-based learning, community-engaged learning, COIL, and cross-university collaboration in one course design](../designs/cbl-cel-coil-cuc-integrated-course-pattern.md)
 - [Service-learning project on digital music competences in secondary music education](../designs/sl-music-ict-secondary-school-project.md)
 - [Curriculum-embedded Service-Learning sequence for nutrition education: diagnostic phase, supervised school interventions, and community feedback with reflection](../designs/sl-nutrition-education-course-embedded-sequence.md)
 

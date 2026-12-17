@@ -43,6 +43,9 @@ Reciprocal teaching is the process of teaching cognitive strategies to increase 
 
 - [Reciprocal teaching shows a very high effect size of ES = 0.74 on student learning](../claims/reciprocal-teaching-high-effect-size.md) [+M]
 
+## Related Patterns
+- [Fostering Communities of Learning (FCL)](../patterns/fostering-communities-of-learning-fcl.md): carries out Research with reciprocal teaching
+
 ## Related Strategies
 
 - [Reciprocal Teaching](reciprocal_teaching.md)

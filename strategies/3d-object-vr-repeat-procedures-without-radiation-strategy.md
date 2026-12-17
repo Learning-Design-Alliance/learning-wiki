@@ -41,6 +41,9 @@ For procedures involving radiation exposure or limited instructor availability, 
 - [All 22 user-experience questionnaire items showed significantly higher ratings for the 3D object-based VR group than the 360° video group](../claims/3dovr-dr-all-22-items-significantly-higher.md) [+W]
 - [In a randomized controlled trial, dental hygiene students using the 3D object-based VR tool (3DOVR-DR) rated overall user experience significantly higher than students using a 360° VR video](../claims/3dovr-dr-higher-user-experience-than-360-video-rct.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use risk-free high-fidelity VR simulation to complement physical training for hazardous clinical procedures](risk-free-vr-pretraining-for-hazardous-procedures.md)

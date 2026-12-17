@@ -56,6 +56,9 @@ Anticipating obstacles is most effective when it is tied to specific response pl
 4. Surface misconceptions and false assumptions by testing the plan against a contrasting case or peer critique — [Cognitive Conflict](../elements/cognitive-conflict.md) or [Case Studies](../elements/case-studies.md) expose obstacles learners did not anticipate.
 5. Revisit the obstacle plan at [Check-Ins](../elements/check-in.md) during execution; revise plans for obstacles that materialized differently than expected, and log unanticipated ones for future planning.
 
+## Related Patterns
+- [Self-Regulated Learning](../patterns/self-regulated-learning.md): carries out plan
+
 ## Related Strategies
 
 - **Goal Setting** — obstacle identification presupposes a specified goal; the two form a single planning cycle

@@ -58,6 +58,9 @@ Writing models function as worked examples for a domain where the "procedure" is
 4. Move into guided drafting — a partially completed model text learners extend, then independent writing — following a worked-example-to-problem sequence [Example-problem sequences reduce cognitive load.](../claims/worked-example-problem-sequences.md) [+M].
 5. Return to the models during revision as reference points for self- and peer-evaluation.
 
+## Related Patterns
+- [Teaching-Learning Cycle (Model–Joint Construction–Independent Construction)](../patterns/teaching-learning-cycle.md): carries out Model and deconstruct
+
 ## Related Strategies
 
 - Use of contrasting good and weak texts pairs naturally with erroneous-example analysis [Erroneous examples build conceptual knowledge.](../claims/erroneous-examples-build-conceptual-knowledge.md) [+M]

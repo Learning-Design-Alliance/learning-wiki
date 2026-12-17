@@ -47,6 +47,9 @@ The article's discussion sets out how teachers should enact TPS in EFL speaking 
 - [Experimental-group gain in speaking performance was markedly higher than the control-group gain, with fluency showing the most substantial improvement](../claims/tps-gain-score-fluency-most-improved.md) [+W]
 - [Think-Pair-Share instruction produces significantly higher eleventh-grade EFL speaking performance than conventional teacher-centered instruction in this study context](../claims/tps-improves-efl-speaking-performance-sman5-palu.md) [+W]
 
+## Related Patterns
+- [Think-Pair-Share](../patterns/think-pair-share.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Turn-and-Talk](turn-and-talk.md)

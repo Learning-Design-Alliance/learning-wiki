@@ -39,6 +39,9 @@ The article describes implementing Building Decision Skills inside an elective c
 - ethical responsibility
 - social responsibility
 
+## Related Patterns
+- [Service-Learning](../patterns/service-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Professional development and schoolwide seminars supporting the ethics curriculum](bds-professional-development-seminars.md)

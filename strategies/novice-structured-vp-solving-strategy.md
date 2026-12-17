@@ -45,6 +45,9 @@ Based on the trial's null transfer results and higher time cost of construction,
 - [Constructing virtual patient cases yields no better skills transfer than solving VP cases in novice medical students](../claims/vp-construction-no-superior-transfer-rime.md) [+W]
 - [Minimal guidance is less effective for novices than explicit instruction](../claims/minimal-guidance-less-effective-for-novices.md) [+S]
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out Choose guidance level
+
 ## Related Strategies
 
 - [Explicitly guide students to use contrasting cases as grounded feedback by prompting intuitive predictions](guide-contrasting-case-use-predictions.md)

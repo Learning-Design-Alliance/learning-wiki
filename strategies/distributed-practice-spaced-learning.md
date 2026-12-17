@@ -56,6 +56,9 @@ Distributed practice is one of the most robust findings in learning science, wit
 4. Provide [Feedback](../elements/provide-feedback.md) promptly in each session so errors are corrected before they consolidate.
 5. Teach learners about the spacing effect so they can schedule their own study effectively.
 
+## Related Patterns
+- [Spaced Learning](../patterns/spaced-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Retrieval Practice](retrieval-practice-activities.md) — the mechanism that makes each spaced session effortful and effective; spacing without retrieval is far weaker

@@ -42,6 +42,9 @@ The article's outlook recommends integrating the virtual learning environment in
 - [The article argues SJTs offer more efficient implementation and evaluation than simulated conversations and can complement, but not replace, them](../claims/sjt-more-efficient-than-simulated-conversations.md) [+W]
 - [Expert interviews and cognitive pretests indicate generally very good acceptance of the voLeA video-based SJT](../claims/volea-sjt-good-acceptance-pretests.md) [+W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

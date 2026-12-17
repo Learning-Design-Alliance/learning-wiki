@@ -53,6 +53,9 @@ The article recommends popularizing the online and offline blended BOPPPS teachi
 - [Subgroup analyses show some blended BOPPPS effects are not significant for specific specialties and platforms](../claims/blended-boppps-subgroup-null-results.md) [~W]
 - [Differences among the six novel teaching strategies are minor, and in pairwise meta-analysis only BOPPPS and SBL significantly beat LBL on all three outcomes](../claims/minor-differences-among-novel-strategies-pairwise.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Assess blended e-learning outcomes with both achievement tests and self-assessment](assess-both-achievement-test-and-self-assessment.md)

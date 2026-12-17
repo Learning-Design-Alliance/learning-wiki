@@ -41,6 +41,9 @@ The article recommends that teachers of agricultural science effectively employ 
 - [Students taught agricultural science with the demonstration method achieved significantly higher post-test scores than students taught with the conventional lecture method](../claims/demonstration-method-higher-achievement-than-lecture.md) [+W]
 - [The demonstration method produced a larger mean gain in achievement scores than the conventional lecture method](../claims/demonstration-method-larger-mean-gain.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 
 - [Recruit ICT-trained teachers and outline computer-based demonstration approaches for the agricultural science curriculum](ict-teacher-recruitment-and-cbd-curriculum-strategy.md)

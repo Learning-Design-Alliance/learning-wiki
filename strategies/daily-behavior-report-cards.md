@@ -62,6 +62,9 @@ DBRCs operationalize [Behaviorism](../theories/behaviorism.md): they make behavi
 6. Graph daily points with the student so progress is visible.
 7. Fade frequency (daily → every other day → weekly) once the criterion is met for 2–3 consecutive weeks; return to daily ratings if behavior regresses.
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Progress Monitoring
+
 ## Related Strategies
 - [Check-Ins](../principles/check-ins.md) — the daily one-to-one exchange that gives the card its feedback function
 - [Positive Reinforcement Systems](../strategies/positive-reinforcement-systems.md) — the contingent consequence structure the card feeds

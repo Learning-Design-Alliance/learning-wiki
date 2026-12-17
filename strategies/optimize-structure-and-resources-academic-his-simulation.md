@@ -47,6 +47,9 @@ Based on student feedback from both groups, the authors recommend reallocating c
 - [NSTIS use did not significantly improve case workshop scores compared with printed materials](../claims/nstis-no-workshop-score-improvement.md) [-M]
 - [Qualitative feedback indicated NSTIS students acquired HIS operational skills and experienced clinical immersion rather than role immersion](../claims/nstis-qualitative-his-skills-and-clinical-immersion.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Knowledge preparation
+
 ## Related Strategies
 
 - [Integrate AISP platforms into medical curricula as complements to traditional teaching with expanded case variety](aisp-curricular-integration-strategy.md)

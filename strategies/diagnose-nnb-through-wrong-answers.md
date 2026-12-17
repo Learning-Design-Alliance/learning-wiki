@@ -45,6 +45,9 @@ Because the natural number bias is visible in students' answers during classroom
 - [Students appear to move through intermediary concepts (Mixed and Low classes) rather than transitioning directly from NNB to correct conceptions](../claims/intermediary-concepts-rational-number-development.md) [+W]
 - [Direct development from natural number-biased to mathematically correct rational number size concepts was almost nonexistent over the 1-year period](../claims/nnb-to-correct-transition-almost-nonexistent.md) [+W]
 
+## Related Patterns
+- [Develop Understanding](../patterns/develop-understanding.md): carries out Explain and refute
+
 ## Related Strategies
 - 
 

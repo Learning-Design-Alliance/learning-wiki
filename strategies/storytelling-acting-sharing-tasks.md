@@ -48,6 +48,9 @@ Based on the study, the article's most highly recommended extensive reading task
 - [All 24 students expressed positive attitudes towards specific aspects of RSA in completing extensive reading tasks](../claims/rsa-positive-student-perceptions.md) [+W]
 - [Students highly valued the sharing stage for practicing listening, speaking, and writing skills](../claims/rsa-sharing-practice-skills.md) [+W]
 
+## Related Patterns
+- [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): carries out Retell and check
+
 ## Related Strategies
 
 - [Allocate scores for extensive reading as motivation rather than penalty](scores-as-extensive-reading-incentive.md)

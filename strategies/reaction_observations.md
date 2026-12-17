@@ -56,6 +56,9 @@ Structured observation tasks give young learners concrete experiences on which l
 5. Facilitate a [Class Discussion](../elements/class-discussion.md) in which learners explain the reaction in their own words, connecting observation to a simple causal account.
 6. Consolidate through [Application](../elements/application.md) — e.g., predicting what will happen with a new liquid pair — and [Practice](../elements/practice.md) with a fresh example.
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Prediction-observation-explanation](prediction-observation-explanation.md) — a formalized version of the predict-then-observe cycle used here

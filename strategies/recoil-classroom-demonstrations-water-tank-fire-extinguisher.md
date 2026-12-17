@@ -47,6 +47,9 @@ The article recommends two simple classroom experiments to explain recoil throug
 - [17% of students think some delay exists between the motion of the piston and container in recoil](../claims/students-believe-recoil-delay-piston-container.md) [+W]
 - [Approximately 40% of students incorrectly answer that a large box enclosing a recoiling gas container would itself recoil](../claims/students-box-recoil-misconception-40-percent.md) [+W]
 
+## Related Patterns
+- [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): carries out Introduce the concept
+
 ## Related Strategies
 
 - [Introduce additional recoil systems (sprinkler, swing, DC motor, atomic recoil) as deep thought-provoking exercises after the core explanation](recoil-extension-systems-thought-provoking-exercises.md)

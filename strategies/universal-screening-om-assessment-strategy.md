@@ -37,6 +37,9 @@ The article recommends that a state education department adopt a universal scree
 - accurate identification of O&M instructional needs
 - documented progress in O&M skills
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Use external instruments rather than teacher judgment to measure learning strategies for differentiation decisions](external-instruments-measure-learning-strategies.md)

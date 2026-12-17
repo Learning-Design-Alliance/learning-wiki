@@ -42,6 +42,9 @@ Because knowledge and skills declined significantly within about two years of co
 - [At evaluation, neonatal resuscitation skills scores were lower than routine newborn care skills scores](../claims/resuscitation-skills-retained-less-than-routine-care.md) [+W]
 - [Healthcare workers who used newborn care skills routinely (nurse aides, midwives) retained skills better than those who did not (doctors, nurses)](../claims/routine-skill-use-associated-with-better-retention.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Use regular refresher training to counter significant decline in BLS knowledge and skills at 3 months](regular-refresher-training-for-bls-decline.md)

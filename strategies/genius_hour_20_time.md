@@ -61,6 +61,9 @@ Genius Hour operationalizes [Autonomy](../principles/autonomy.md), one of the th
 5. Require a public share-out to an authentic audience ([Authentic Audiences & Purposes](../principles/authentic-audiences-purposes.md)).
 6. Close with structured reflection connecting the process to transferable inquiry skills ([Articulation](../elements/articulation.md)).
 
+## Related Patterns
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): carries out the whole pattern
+
 ## Related Strategies
 - [Academic Choice (Planning, Working, Reflecting)](academic-choice-planning-working-reflecting.md) — the same autonomy-with-structure cycle in a responsive-classroom framing
 - Project-based learning — Genius Hour is essentially PBL with learner-selected topics

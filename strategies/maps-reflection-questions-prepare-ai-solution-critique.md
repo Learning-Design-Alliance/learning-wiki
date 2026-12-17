@@ -44,6 +44,9 @@ Before evaluating an AI solution, students critique an AI output to a related pr
 
 - [MAPS-guided critique preparation led students to identify more expert-aligned weaknesses in an AI solution than independent problem-solving preparation](../claims/maps-guided-critique-supports-expert-aligned-evaluation-of-ai-solutions.md) [+W]
 
+## Related Patterns
+- [Structured AI Prompting Cycle](../patterns/structured-ai-prompting-cycle.md): carries out Evaluate
+
 ## Related Strategies
 
 - [Design PjBL projects so students must evaluate, critique, and improve AI-generated outputs rather than prohibiting AI use](design-projects-for-evaluating-ai-outputs.md)

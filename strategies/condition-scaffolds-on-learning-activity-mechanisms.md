@@ -49,6 +49,9 @@ The article recommends adapting instruction by first identifying the learning ac
 - [Hypothesized ATI effects of individualized explanations based on typical mistakes were not supported; exploratory benefits emerged for high-resource vocational-school students](../claims/individualized-explanations-ati-hypotheses-not-supported.md) [~W]
 - [Scaffolds yielded minimal effects for advanced-placement school students](../claims/minimal-scaffold-effects-aps-students.md) [~W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Diagnose needs
+
 ## Related Strategies
 
 - [Leveraging Strengths to Address Learning Differences](leveraging_strengths_to_address_learning_differences.md)

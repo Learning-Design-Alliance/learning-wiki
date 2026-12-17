@@ -36,6 +36,9 @@ For higher ability students, teachers may guide the modeling construction to val
 ### Target Learning Goals
 - self-directed learning, collaborative learning, and refined scientific investigation skills
 
+## Related Patterns
+- [Modeling Cycle](../patterns/modeling-cycle.md): carries out Model construction
+
 ## Related Strategies
 
 - [Teach the five steps of scientific investigation through personally motivating video analysis and modeling projects](video-analysis-modeling-sport-science-strategy.md)

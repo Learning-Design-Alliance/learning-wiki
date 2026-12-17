@@ -74,6 +74,9 @@ Mastery learning operationalizes the assumption that most learners can master mo
 4. Reassess with a parallel instrument; learners who reach criterion move on, others cycle again.
 5. Use mastery data to trigger [Adaptive Mastery Learning](../elements/adaptive-mastery-learning.md) pathways where platform support exists.
 
+## Related Patterns
+- [Mastery Learning](../patterns/mastery-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Competency-Based Learning](competency-based-learning.md) — the broader institutional model; mastery learning is its instructional engine

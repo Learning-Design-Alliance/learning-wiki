@@ -57,6 +57,9 @@ Video modeling draws on observational learning research: learners extract a symb
 4. Segment the video into short clips; prompt learners to predict or summarize before each segment plays.
 5. Follow viewing immediately with [Practice](../elements/practice.md) and feedback; fade modeling as competence grows ([Fading](../elements/fading.md)).
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 
 - [Think-Aloud Modeling](think-aloud-modeling.md) — the narration method that makes video modeling more than silent observation

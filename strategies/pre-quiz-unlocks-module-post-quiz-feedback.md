@@ -42,6 +42,9 @@ Before class, students complete a short ungraded quiz that gates access to the w
 
 - [Flipped classroom approaches are associated with improved learning outcomes and critical thinking in health professions and higher education students](../claims/flipped-classroom-improves-critical-thinking-health-professions.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Pre-assessment, Post-assessment
+
 ## Related Strategies
 
 - [Return graded post-class assignments with extensive narrative feedback to build foundational knowledge and critical thinking](post-class-assignments-narrative-feedback.md)

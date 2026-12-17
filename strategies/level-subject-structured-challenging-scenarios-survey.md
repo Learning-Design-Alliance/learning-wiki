@@ -45,6 +45,9 @@ The article's 24-item survey organizes challenging scenarios along two axes: thr
 - [Males report significantly higher overall median comfort than females (overall median 3.0 vs 2.7, p = 0.025)](../claims/males-higher-overall-comfort-median.md) [+W]
 - [A higher proportion of males than females report being completely comfortable in 4, 8, and 12 or more of the 24 scenarios (p < 0.05)](../claims/males-more-likely-completely-comfortable-many-scenarios.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Pre-assessment
+
 ## Related Strategies
 - 
 

@@ -42,6 +42,9 @@ The authors recommend that SDL "is most likely to succeed when introduced intent
 - [Adult learners expect AI to enhance autonomy through choices, flexible learning spaces, metacognitive awareness, and structured self-assessment](../claims/ai-enhances-adult-learner-autonomy.md) [+W]
 - [SDL modality and teacher role do not significantly moderate SDL effectiveness](../claims/sdl-modality-teacher-role-no-significant-moderation.md) [~W]
 
+## Related Patterns
+- [Self-Directed Learning](../patterns/self-directed-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Label interventions as SDL only when learners have genuine autonomy in resource selection and self-assessment](label-sdl-only-with-genuine-learner-autonomy.md)

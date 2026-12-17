@@ -44,6 +44,9 @@ The article's training recipe pairs each simulated encounter with immediate non-
 - [The SPEED trial is designed to test whether standardized-patient training of healthcare workers increases AYA retention in HIV care, with 80% power to detect a 15% difference between control and intervention periods](../claims/speed-trial-sp-training-retention-hypothesis.md) [+W]
 - [CHW trainees value realistic standardized patient scenarios as a key benefit of simulation-based MI training](../claims/chws-value-realistic-sp-scenarios-in-mi-simulation-training.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Combine immediate standardized-patient feedback, video review, and self-feedback diary entries as the core of OSCE remediation](video-remediation-with-sp-feedback-and-self-feedback-diary.md)

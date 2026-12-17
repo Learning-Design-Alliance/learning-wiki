@@ -40,6 +40,9 @@ The article recommends that LOs intended for pairs include facilities that keep 
 
 - [Individual and collaborative study modes of learning objects produced no significant pre-post gain differences in three of four learning units](../claims/lo-modes-no-significant-difference-three-of-four-units.md) [~W]
 
+## Related Patterns
+- [Collaborative Learning](../patterns/collaborative-learning.md): carries out Joint-reasoning task
+
 ## Related Strategies
 
 - [Group-Based Flipped Classroom](group-based_flipped_classroom.md)

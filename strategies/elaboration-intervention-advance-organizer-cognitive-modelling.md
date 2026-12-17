@@ -43,6 +43,9 @@ The elaboration intervention consisted of an advance organizer designed as "a st
 - [The elaboration intervention is necessary for far transfer: only the group with instructional support outperformed control on the complex transfer task](../claims/elaboration-intervention-necessary-far-transfer.md) [+W]
 - [Mindfulness correlates with far transfer performance but not near transfer performance](../claims/mindfulness-correlates-far-transfer-only.md) [+W]
 
+## Related Patterns
+- [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): carries out Model with reasons
+
 ## Related Strategies
 - 
 

@@ -49,6 +49,9 @@ The article recommends that instructors implement measures to foster positive, e
 - [First-year physics majors respond more positively than non-majors in the same courses on all internal beliefs, with the largest gaps in identity and interest and the smallest in self-efficacy](../claims/majors-more-positive-than-nonmajors-first-year-beliefs.md) [+M]
 - [Case account: absence of mentor praise and encouragement preceded a high-achieving woman physics graduate leaving physics for another field](../claims/pollock-lack-of-recognition-case.md) [+W]
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - [Address self-efficacy, social belonging, and growth mindset, help students interpret performance accurately, and provide recognition for effort](support-women-stem-persistence-motivation-recognition.md)

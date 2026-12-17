@@ -58,6 +58,9 @@ Peer editing works because evaluating someone else's text forces learners to app
 4. Require authors to summarize received feedback and state a revision plan before revising ([Articulation](../elements/articulation.md)).
 5. Collect the revised draft with a cover note explaining how peer feedback was used; assess the revision, not just the product ([Assessment](../elements/assessment.md)).
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Peer Tutoring](peer-tutoring.md) — same reciprocal structure applied to skill practice rather than drafts

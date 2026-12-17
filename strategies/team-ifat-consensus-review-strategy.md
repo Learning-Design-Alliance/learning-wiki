@@ -47,6 +47,9 @@ The article's implementable recipe: students first complete a multiple-choice te
 - [Prior discipline studies of IF-AT cards show mixed learning outcomes: significant advantages in nursing, physics and human resources, but equivalent scores in athletic training and pharmacy](../claims/ifat-prior-discipline-evidence-mixed.md) [~W]
 - [Students reported uniformly positive reactions to using IF-AT scratch-off cards in group review](../claims/ifat-student-comments-positive.md) [+W]
 
+## Related Patterns
+- [Team Based Learning](../patterns/team-based-learning.md): carries out Team readiness test
+
 ## Related Strategies
 
 - [Two Stage Quizzes](two-stage-quizzes.md)

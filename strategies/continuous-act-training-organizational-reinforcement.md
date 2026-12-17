@@ -41,6 +41,9 @@ A future-directions recommendation for sport organizations: extend ACT beyond an
 
 - [Objective performance gains from ACT training were no longer present at 3-month follow-up](../claims/act-objective-performance-gains-not-maintained-3-months.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Deliver ACT as four weekly 30-45 minute group sessions with experiential exercises, homework and weekly phone feedback](act-four-session-group-training-ice-hockey.md)

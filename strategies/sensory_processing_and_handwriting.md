@@ -57,6 +57,9 @@ Multisensory input supports early letter knowledge: children who trace and explo
 4. Transition immediately to pencil-and-paper formation with visual supports (arrows, baseline cues)
 5. Provide corrective [Feedback](../elements/provide-feedback.md) on formation and distribute practice across days [Spaced repetition improves retention.](../claims/spaced-practice-improves-retention.md) [+S]
 
+## Related Patterns
+- [Direct Instruction](../patterns/direct-instruction.md): carries out State goal and model
+
 ## Related Strategies
 
 - [Multisensory phonics instruction](multisensory-phonics-instruction.md) — the same haptic-tracing logic applied to letter–sound learning

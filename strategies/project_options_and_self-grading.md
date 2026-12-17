@@ -59,6 +59,9 @@ Choice supports autonomy, which is a core driver of intrinsic motivation [Autono
 5. On submission, students grade their own work against the criteria and write a reflective justification citing specific evidence from their project.
 6. Teacher grades independently, then reconciles discrepancies through [feedback](../elements/provide-feedback.md) or a brief conference; treat large gaps as teaching moments about evaluative judgment.
 
+## Related Patterns
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): carries out Frame and choose
+
 ## Related Strategies
 
 - Academic Choice (planning, working, reflecting) — shares the autonomy-plus-reflection structure; this strategy applies it to summative projects

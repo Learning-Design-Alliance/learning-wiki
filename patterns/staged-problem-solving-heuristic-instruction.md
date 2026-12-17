@@ -95,7 +95,7 @@ This pattern is scoped to teaching a general process across a series of lessons,
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
 1. **Demonstrate the stages** (model): [Modeling](../elements/modeling.md). Teacher solves an example aloud, naming each stage of the heuristic as it is used.
 2. **Understand the problem** (comprehend): [Problem Presentation](../elements/problem-presentation.md). Pose a non-routine problem and have students restate the givens, unknowns, and conditions in their own words.
-3. **Devise a plan** (plan): an element the wiki does not have yet (heuristic-selection). Students choose and sequence strategies (diagram, analogy to solved problems, sub-goals) before computing.
+3. **Devise a plan** (plan): [Strategy Selection](../elements/strategy-selection.md). Students choose and sequence strategies (diagram, analogy to solved problems, sub-goals) before computing.
 4. **Carry out the plan** (execute): [Guided Practice](../elements/guided-practice.md). Students execute the plan step by step with support that fades as competence grows.
 5. **Look back** (check): [Self-Assessment](../elements/self-assessment.md). Students verify the result against the problem's conditions and reflect on the strategy for reuse.
 

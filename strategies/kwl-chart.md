@@ -111,6 +111,9 @@ KWL charts function as a lightweight [Advance Organizers](../elements/advance-or
 4. After the lesson, students complete the **L** column, ideally cross-referencing each entry against a W question and noting unanswered questions ([Application](../elements/application.md)).
 5. Use the completed chart as a formative assessment: gaps between W and L reveal what needs reteaching.
 
+## Related Patterns
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): carries out Elicit questions
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — the K column is a structured instance of this broader strategy

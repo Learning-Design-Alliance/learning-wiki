@@ -50,6 +50,9 @@ The article proposes short and potent exercise regimens as an alternative to lon
 - [Acute moderate aerobic exercise speeds children's reaction times without improving accuracy, with greater speed gains on choice than simple reaction time tasks](../claims/acute-exercise-speeds-reaction-time-not-accuracy.md) [+W]
 - [Duration and intensity of PA bouts may moderate attention effects, consistent with an inverted-U hypothesis](../claims/pa-duration-intensity-inverted-u-attention.md) [~W]
 
+## Related Patterns
+- [Physically Active Lessons](../patterns/physically-active-lessons.md): carries out Energizer break
+
 ## Related Strategies
 
 - [Exercise for Cognitive Enhancement](exercise_for_cognitive_enhancement.md)

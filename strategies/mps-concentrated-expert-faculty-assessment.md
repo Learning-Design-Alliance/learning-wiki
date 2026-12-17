@@ -45,6 +45,9 @@ The article states that "by using a concentrated group of expert faculty, the MP
 - [Human inter-rater agreement for FRISCO essay scoring was reliable, with mean kappa 0.78–0.84 and percentage of agreement above 75% in all six dimensions](../claims/frisco-rater-agreement-reliable.md) [+W]
 - [In Study 2, inter-rater agreement for rating creative problem solving ideas was good to excellent across indicators](../claims/cps-idea-ratings-good-excellent-interrater-agreement.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove (assess to standard): Performance-Based Assessment
+
 ## Related Strategies
 
 - [Integrate formal self-evaluation curriculum with timely supervisory feedback to develop accurate resident self-assessment](self-evaluation-curriculum-timely-feedback.md)

@@ -50,6 +50,9 @@ The article's concrete recommendations (Table 2): providing independent EVT trai
 - [EVT team members experience simulation training as a valuable introduction to the angio suite, equipment, team roles and communication](../claims/evt-simulation-valued-introduction.md) [+W]
 - [Organisational factors, including insufficient allocated time and incomplete teams, hindered effective EVT simulation training](../claims/organisational-barriers-evt-simulation.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Enact scenario
+
 ## Related Strategies
 - 
 

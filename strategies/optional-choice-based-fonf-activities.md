@@ -43,6 +43,9 @@ Because gaps between what learners want to communicate and what they can communi
 - [Twelve of fifteen targeted forms appeared more frequently in productions of students who completed pre-tasks, but frequency differences were slight and non-significant](../claims/targeted-form-frequency-slight-nonsignificant-differences.md) [~W]
 - [The virtual resource center was underexploited: under half of students visited it, mostly briefly, though users found it increasingly useful](../claims/vrc-underexploited-by-students.md) [~W]
 
+## Related Patterns
+- [Layered Curriculum (Choice-Based Tiered Activity Progression)](../patterns/layered-curriculum.md): carries out Build choice menus
+
 ## Related Strategies
 
 - [Learning Menus](learning-menus.md)

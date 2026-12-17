@@ -43,6 +43,9 @@ The article's implications for practice state that AI tutoring designers should 
 - [Longer AI tutor responses are independently associated with lower understanding in the confused student's next interaction](../claims/long-responses-lower-next-turn-understanding.md) [+W]
 - [Affective language in AI tutor responses shows no significant association with next-turn understanding or re-confusion](../claims/affective-language-no-immediate-effect.md) [-W]
 
+## Related Patterns
+- [AI Tutoring](../patterns/ai-tutoring.md): carries out Configure the tutor
+
 ## Related Strategies
 
 - [Adapt tutor responses to detected learner affect: leading hints for frustration, engaging hooks for boredom, and timed intervention for confusion](affect-sensitive-autotutor-responses.md)

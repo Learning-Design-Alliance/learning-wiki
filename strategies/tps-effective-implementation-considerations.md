@@ -39,6 +39,9 @@ The article sets out considerations for implementing the Think–Pair–Share st
 ### Target Learning Goals
 - active participation, collaboration, deeper thinking and discussion, and creative thinking
 
+## Related Patterns
+- [Think-Pair-Share](../patterns/think-pair-share.md): carries out the whole pattern
+
 ## Related Strategies
 
 - Pjbl Tps Five Stage Course Model

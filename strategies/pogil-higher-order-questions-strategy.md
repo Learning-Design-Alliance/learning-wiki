@@ -49,6 +49,9 @@ The article recommends that lecturers improve students' higher-order thinking sk
 - [POGIL instruction produces significantly higher posttest problem solving skills than traditional lecture among preservice elementary teachers](../claims/pogil-raises-posttest-problem-solving-preservice-elementary-teachers.md) [+W]
 - [POGIL and traditional-lecture groups showed no significant pretest differences in critical thinking or problem solving skills](../claims/pogil-study-pretest-equivalence-cts-pss.md) [+W]
 
+## Related Patterns
+- [Guided-Inquiry Tutorial Cycle](../patterns/guided-inquiry-tutorial-cycle.md): carries out Group tutorial
+
 ## Related Strategies
 
 - [Combine HOCS clicker questions with other critical-thinking techniques rather than relying on them alone](combine-hocs-clickers-with-critical-thinking-techniques.md)

@@ -57,6 +57,9 @@ Student models make abstract quality criteria concrete: learners judge their own
 4. Debrief as a class to consolidate the criteria into shared language.
 5. Require learners to apply the same criteria to their own draft and revise ([Assessment for Learning](../principles/assessment-for-learning.md)).
 
+## Related Patterns
+- [Exemplar-Based Criteria Co-Construction](../patterns/exemplar-based-criteria-co-construction.md): carries out Exemplar examination
+
 ## Related Strategies
 - [Worked Examples](worked-examples-first.md) — the expert-produced counterpart; student models trade expert polish for attainability and evaluative-judgment practice
 - [Peer Review](../elements/peer-review.md) — critiquing student models rehearses the same evaluative skills peer review requires

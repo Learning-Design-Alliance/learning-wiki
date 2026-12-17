@@ -40,6 +40,9 @@ Trainees work in pairs, taking turns operating and observing; the observing part
 
 - [Students can learn as much by observing peers learn a task as by performing it themselves (vicarious learning)](../claims/vicarious-learning-observing-peers-claim.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Individual assessment during pair work: rotating roles, separate predictions and explanations, and independently-demonstrated ratings per outcome](individual-assessment-during-pair-work-robotics.md)

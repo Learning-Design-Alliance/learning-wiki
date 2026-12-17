@@ -38,6 +38,9 @@ The article recommends that for students who experience simulation training as s
 - confidence in facing clinical problems
 - benefiting from simulation-based training
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Schedule SBML sessions with ample, non-limiting practice time and offer additional sessions for learners who need them](schedule-sbml-sessions-ample-time-strategy.md)

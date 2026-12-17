@@ -41,9 +41,6 @@ The authors argue that nutrition and lifestyle-management teaching should promot
 ### Claims
 - [Ebm Obesity Session Positive Perception](../claims/ebm-obesity-session-positive-perception.md) [+M]
 
-## Patterns Used
-- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): running its single collaborative session as an EBM inquiry cycle: the obesity clinical scenario serves as the authentic trigger, students formulate the question, search and interpret/appraise a recent EBM article, and apply the findings to justify personalized lifestyle-management recommendations
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **EBM article resource** (prepare): no wiki element named. Work from a relevant, recently published EBM article as the resource for the active session.

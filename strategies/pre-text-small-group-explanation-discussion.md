@@ -50,6 +50,9 @@ Confront small groups with a description of natural phenomena and ask them to pr
 - [Providing explanations during a small-group discussion yields better recall of subsequently studied text one month later than only listening to the discussion](../claims/explaining-during-discussion-improves-delayed-recall.md) [+W]
 - [Analyzing a problem before reading facilitates subsequent recall of a relevant text for both novices and experts](../claims/problem-analysis-facilitates-text-recall.md) [+W]
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out Run the problem phase
+
 ## Related Strategies
 
 - [Use small-group discussion of a phenomenon-describing problem before text study to bridge prior knowledge and new information](small-group-problem-discussion-before-text.md)

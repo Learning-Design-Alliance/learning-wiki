@@ -59,6 +59,9 @@ Learning contracts operationalize learner autonomy, and autonomy is a reliable l
 5. Establish checkpoints: schedule periodic [check-ins](../principles/check-ins.md) for progress monitoring and contract amendment.
 6. Evaluate: learner self-assesses against the agreed evidence first; instructor evaluates and provides [assessment](../elements/assessment.md) feedback, closing the loop for the next contract cycle.
 
+## Related Patterns
+- [Self-Directed Learning](../patterns/self-directed-learning.md): carries out Agree a written plan
+
 ## Related Strategies
 
 - [Independent Study](../elements/independent-study.md) — the most common context in which full learning contracts are used

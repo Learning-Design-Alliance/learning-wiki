@@ -41,6 +41,9 @@ The chapter closes with "ten recommendations for teachers about how to effective
 - [In a controlled evaluation with 268 ninth-grade students, embedding elaborated feedback in the ACED system did not impair assessment quality and produced significantly greater learning than a control group](../claims/aced-feedback-unimpaired-assessment-greater-learning.md) [+W]
 - [Regular classroom formative assessment can raise student achievement by 0.4–0.7 standard deviations, per studies the chapter cites](../claims/formative-assessment-raises-achievement-04-07-sd.md) [+W]
 
+## Related Patterns
+- [Formative Assessment](../patterns/formative-assessment.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use open-ended reflection questions as self-assessment in place of end-of-unit tests](open-ended-reflection-maker-self-assessment.md)

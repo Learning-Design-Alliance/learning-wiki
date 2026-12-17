@@ -59,6 +59,9 @@ Difficult dialogues work because productive discomfort — not comfort — drive
 5. Facilitate rather than adjudicate: probe reasoning, reframe attacks as issues, invite the least-heard perspectives, and name productive moments of discomfort
 6. Close with individual reflection or writing so learners consolidate what changed in their thinking ([Class Discussion](../elements/class-discussion.md) → reflection)
 
+## Related Patterns
+- [Dialogic Deliberation of Authentic Controversial Issues](../patterns/dialogic-deliberation-of-authentic-controversial-issues.md): carries out Deliberate
+
 ## Related Strategies
 
 - [Active Listening](../strategies/active-listening.md) — the micro-skill that keeps dialogue from becoming serial monologue

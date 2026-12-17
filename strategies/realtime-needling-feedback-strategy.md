@@ -42,6 +42,9 @@ The article describes a specific implementable feedback strategy within VR needl
 
 - [Feedback content matters: feedback on the procedural skill was superior to feedback on results, and light/buzzer feedback outperformed voice or no feedback](../claims/usra-feedback-content-matters.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use ANN-based adaptive feedback to provide scalable, process-oriented real-time feedback at scale in higher education](scalable-ann-feedback-strategy.md)

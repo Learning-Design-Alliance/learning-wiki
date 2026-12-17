@@ -41,9 +41,6 @@ The inquiry-creative learning model integrates inquiry learning with scientific 
 ### Claims
 - 
 
-## Patterns Used
-- [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): The five-stage model runs the inquiry cycle's phases in this setting—problem finding anchors an authentic problem, learners formulate hypotheses, design and conduct creative experiments to gather evidence, and solve problems toward conclusions—with creativity pedagogy layered onto each stage rather than replacing the inquiry sequence
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Problem finding** (Identify): no wiki element named. Identify and find authentic problems in an authentic environment.

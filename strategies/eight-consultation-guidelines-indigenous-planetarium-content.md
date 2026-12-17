@@ -42,6 +42,9 @@ The paper sets out eight guidelines for planetaria that want to include Indigeno
 
 - [Uncritically centering Greek and Arabic constellations in planetariums disconnects audiences from their local night sky](../claims/eurocentric-constellations-disconnect-audiences.md) [+W]
 
+## Related Patterns
+- [Shared power: previously excluded students, families, and communities co-create and shape educational systems, policies, and practices](../patterns/shared-power-co-creation-of-educational-systems.md): carries out Grant decision standing
+
 ## Related Strategies
 
 - [Hire and train Indigenous educators and deliver programs in the relevant Indigenous language](hire-indigenous-educators-deliver-in-language.md)

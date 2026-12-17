@@ -58,6 +58,9 @@ Identity mapping converts tacit cultural assumptions into articulable knowledge,
 4. Connect to practice: identify one recurring interaction pattern (e.g., with a particular student or family) and analyze it through the lens of your map, using [Coaching](../elements/coaching.md) or peer discussion to test the interpretation.
 5. Revisit and revise the map periodically; treat it as a living document tied to ongoing [Class Discussion](../elements/class-discussion.md) or professional learning community cycles.
 
+## Related Patterns
+- [Assumption Surfacing and Revision](../patterns/assumption-surfacing-and-revision.md): carries out Surface beliefs
+
 ## Related Strategies
 
 - [Activating Background Knowledge](activate_background_knowledge.md) — the same activation logic applied to the educator's own prior experience before interpreting learners

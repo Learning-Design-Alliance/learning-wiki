@@ -39,6 +39,9 @@ The materials include an optional AI-usage prompt template telling the model "Pl
 ### Affordances
 - [Asp Knowledge Marker Framework](../designs/asp-knowledge-marker-framework.md)
 
+## Related Patterns
+- [AI Tutoring](../patterns/ai-tutoring.md): carries out Configure the tutor
+
 ## Related Strategies
 
 - [Replace complete AI-generated solutions with active-learning scaffolding when students request help during programming practice](active-scaffolding-instead-of-llm-complete-solutions.md)

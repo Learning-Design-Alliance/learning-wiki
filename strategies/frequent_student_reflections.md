@@ -57,6 +57,9 @@ Frequent reflection builds the self-monitoring component of self-regulated learn
 5. Require an action: each reflection ends with one concrete next step (re-study, ask a question, revise work).
 6. Periodically return earlier reflections so learners see their own growth over time.
 
+## Related Patterns
+- [Self-Regulated Learning](../patterns/self-regulated-learning.md): carries out Prompt at natural pauses
+
 ## Related Strategies
 
 - [Activities for Student Self-Reflection](activities_for_student_self-reflection.md) — the broader family of self-reflection activities this strategy draws on

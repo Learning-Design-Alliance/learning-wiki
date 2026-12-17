@@ -42,9 +42,6 @@ The article describes a faculty development curriculum structure combining multi
 ### Claims
 - 
 
-## Patterns Used
-- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): sequencing the faculty development program so clinical teachers first learn teaching principles in lectures, then observe role models in outstanding teaching cases, then rehearse via scenario writing and amendment with videotaped feedback, and finally are summatively assessed in an OSTE
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Theory lectures** (instruct): [Direct instruction](../elements/direct-instruction.md). Learn teaching theories and general rules through lectures.

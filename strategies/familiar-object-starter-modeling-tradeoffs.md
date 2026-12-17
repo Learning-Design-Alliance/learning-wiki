@@ -43,6 +43,9 @@ Before introducing CCD content, students inspect familiar airplane models (die c
 - [The CCD modeling activity met its primary content and process goals as evaluated by formative assessment and post-activity evaluation forms](../claims/ccd-modeling-activity-goals-met.md) [+W]
 - [Facilitation challenges in team-based design activities include dominant members, reluctant contributors, late arrivals, and uneven background knowledge](../claims/team-facilitation-challenges-design-activities.md) [~W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Bridge-in
+
 ## Related Strategies
 
 - [Use open-ended non-routine problems as lesson starters](open-problems-as-lesson-starters.md)

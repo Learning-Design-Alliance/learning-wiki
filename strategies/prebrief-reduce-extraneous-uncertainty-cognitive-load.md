@@ -44,6 +44,9 @@ A session-design strategy for healthcare simulation: because uncertainty is inhe
 - [Uncertainty in simulation was seen to increase cognitive load but was not always viewed as aversive, offering an opportunity to learn](../claims/uncertainty-cognitive-load-and-learning-opportunity.md) [+W]
 - [Students' simulation anxiety coalesced around three themes: anticipation of the unknown, simulation as real, and being observed](../claims/three-themes-anxiety-realism-meaning-simulation.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Prebrief
+
 ## Related Strategies
 
 - [Protocolize the prebriefing with a fiction contract, a preplanned written briefing script, and a case-design checklist](protocolized-prebriefing-fiction-contract.md)

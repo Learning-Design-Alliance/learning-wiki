@@ -42,6 +42,9 @@ Based on the study's findings, the authors recommend adjusting MI training desig
 - [Compatible adherence to MI rises after initial training phases but drops by the consolidation phase](../claims/mi-compatible-adherence-fluctuates.md) [+W]
 - [Compatible MI competence rose from pre-test to post-test, with a non-significant ANOVA result but a significant Friedman-test result, in one single-group pre-post study](../claims/mi-compatible-competence-mixed-tests.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Integrate mastery learning principles into fixed-sequence simulation courses so trainees master earlier modules before progressing](integrate-mastery-learning-into-sim-course.md)

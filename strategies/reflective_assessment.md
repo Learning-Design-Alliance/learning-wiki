@@ -59,6 +59,9 @@ Reflective assessment works because self-monitoring and self-evaluation are them
 5. Grade the trajectory: base summative grades on the most recent evidence of learning, and report progress separately from achievement where the reporting system allows
 6. Periodically have students write a meta-reflection on their strategies across tasks, feeding forward into goal-setting for the next unit
 
+## Related Patterns
+- [Portfolio Assessment Cycle](../patterns/portfolio-assessment-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Activating_prior_knowledge](activating-prior-knowledge.md) — baseline diagnostics give reflective comparison a starting point

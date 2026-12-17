@@ -42,6 +42,9 @@ Because available virtual and augmented reality applications lack pedagogical or
 - [Implementing a VR simulation curriculum requires extensive upfront resource investment, including equipment costs, cocreation time, and ongoing software maintenance](../claims/vr-curriculum-resource-investment-barriers.md) [~W]
 - [Implementing the blended course strained a small team that lacked blended-learning competencies and faced a larger-than-expected workload](../claims/blended-implementation-competency-and-workload-challenges.md) [~W]
 
+## Related Patterns
+- [Time-Bounded Collaborative Project Sprint (Hackathon Format)](../patterns/time-bounded-collaborative-project-sprint.md): carries out Team formation
+
 ## Related Strategies
 
 - [Develop more realistic, clinically relevant VR software and naked eye 3D technology to improve simulated teaching efficiency](vr-anesthesia-future-development-strategy.md)

@@ -58,6 +58,9 @@ JiTT operationalizes formative assessment: pre-class responses give the instruct
 5. Run in-class activities ([Application of Knowledge](../elements/application-of-knowledge.md), peer instruction, or [Case Studies](../elements/case-studies.md)) built directly on the revealed difficulties.
 6. Close the loop: explicitly tell learners how their responses shaped the session, sustaining the preparation norm.
 
+## Related Patterns
+- [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): carries out the whole pattern
+
 ## Related Strategies
 
 - Peer Instruction — a natural in-class companion; warm-up responses seed clicker questions and peer debate

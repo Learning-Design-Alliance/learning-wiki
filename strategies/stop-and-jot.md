@@ -77,6 +77,9 @@ Stop and Jot converts passive listening into intermittent [Active Learning](../p
 4. Give adequate silent writing time; resist filling the silence.
 5. Follow up: have learners share jots with a partner, select responses to discuss, or scan digital jots to decide whether to reteach ([Practice](../elements/practice.md) and [Assessment](../elements/assessment.md)).
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Embedded prompt
+
 ## Related Strategies
 
 - [Think-Pair-Share](../patterns/think-pair-share.md) — same pause structure with oral instead of written processing

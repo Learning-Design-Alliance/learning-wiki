@@ -45,6 +45,9 @@ After initial in-person Helping Babies Breathe training, provide healthcare work
 - [On post hoc item-level analysis at 6 months, the VR group outperformed the control group on three OSCE B ventilation steps, while video versus control differences were not significant](../claims/ehbb-post-hoc-osce-b-item-differences-vr-control.md) [+W]
 - [Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skills decayed within 4–6 months without maintenance](../claims/hbb-simulation-reduced-mortality-skill-decay.md) [+M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Combine HBB training with daily skill checks, pre-birth preparation, self-evaluation checklists, and weekly review meetings to sustain neonatal resuscitation competency](hbb-qic-multi-faceted-implementation-strategy.md)

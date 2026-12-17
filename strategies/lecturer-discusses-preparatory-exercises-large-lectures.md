@@ -46,6 +46,9 @@ Because discussing student-generated solutions with hundreds of students is not 
 - [Students' participation in preparatory exercises positively predicted their final exam grade in every intervention year (β = 0.16–0.31; R² = 0.03–0.16)](../claims/participation-preparatory-exercises-predicts-exam-grade.md) [+W]
 - [The PS-I intervention significantly increased the percentage of students passing the linear algebra final exam in all four cohorts (Cohen's d = 0.21–0.42)](../claims/ps-i-preparatory-exercises-increase-pass-rates-linear-algebra.md) [+W]
 
+## Related Patterns
+- [Develop Understanding](../patterns/develop-understanding.md): carries out Explain and refute
+
 ## Related Strategies
 
 - [Invented Strategies Before Instruction](invented-strategies-before-instruction.md)

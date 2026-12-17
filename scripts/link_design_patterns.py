@@ -184,26 +184,27 @@ def members_hint() -> dict:
     return hint
 
 
-def add_patterns_used(path: Path, bullets: list) -> bool:
+def add_patterns_used(path: Path, bullets: list, heading: str = "## Patterns Used",
+                      before=("## Sequence", "## Related Designs", "## Examples", "## Key Sources")) -> bool:
     text = path.read_text(encoding="utf-8")
-    have = set(re.findall(r"\]\(\.\./patterns/([^)#\s]+)\.md", text.split("## Patterns Used", 1)[1].split("\n## ")[0])) \
-        if "## Patterns Used" in text else set()
+    have = set(re.findall(r"\]\(\.\./patterns/([^)#\s]+)\.md", text.split(heading, 1)[1].split("\n## ")[0])) \
+        if heading in text else set()
     new = [(pid, b) for pid, b in bullets if pid not in have]
     if not new:
         return False
     lines = text.split("\n")
-    if "## Patterns Used" in text:
-        i = lines.index("## Patterns Used") + 1
+    if heading in text:
+        i = lines.index(heading) + 1
         while i < len(lines) and lines[i].startswith("- "):
             i += 1
         lines[i:i] = [b for _, b in new]
     else:
         at = None
-        for head in ("## Sequence", "## Related Designs", "## Examples", "## Key Sources"):
+        for head in before:
             if head in lines:
                 at = lines.index(head)
                 break
-        block = ["## Patterns Used"] + [b for _, b in new] + [""]
+        block = [heading] + [b for _, b in new] + [""]
         if at is None:
             lines += [""] + block
         else:
@@ -314,6 +315,100 @@ def run(paths: list, dry: bool, workers: int):
                       "patterns_linked": len(by_pattern), "designs_changed": changed, "cost_usd": round(cost, 3)}))
 
 
+STRATEGY_DECISIONS = ROOT / "eval" / "strategy-patterns" / "decisions.ndjson"
+
+PROPOSE_S = """A learning-design wiki keeps PATTERNS (reusable instructional designs, general across subjects, each a sequence of
+phases) and STRATEGIES (concrete teaching activity recipes). A strategy CARRIES OUT a pattern when it is a recipe for
+running that whole pattern, or for one of its phases. Sharing a topic or a goal is not carrying it out.
+
+STRATEGY:
+{strategy}
+
+CANDIDATE PATTERNS:
+{patterns}
+
+Which candidate patterns does this strategy carry out? Usually none or one.
+Reply with JSON only: {{"carries_out": [{{"pattern": "<id>", "as": "<'the whole pattern' or the phase's name>"}}]}}"""
+
+CONFIRM_S = """A learning-design wiki links a STRATEGY (a concrete teaching activity recipe) to the PATTERNS it carries out: the
+whole pattern, or one of its phases. Sharing a topic or a goal is not enough. Another reviewer proposed the links
+below. Judge each independently.
+
+STRATEGY:
+{strategy}
+
+PROPOSED:
+{proposed}
+
+Reply with JSON only: {{"verdicts": [{{"pattern": "<id>", "ok": true | false}}]}}"""
+
+
+def run_strategies(paths: list, dry: bool, workers: int):
+    """Link strategies to the patterns they carry out (2026-12-15), where two models agree. Written to the
+    strategy's `## Related Patterns` only: the pattern side is the reverse index, since a pattern's
+    `## Examples` lists designs."""
+    pats = pattern_records()
+    pids = [p["id"] for p in pats]
+    pdesc = {p["id"]: p for p in pats}
+    pv = embed([f"{p['title']}. {p['desc']}" for p in pats])
+    print(f"embedding {len(paths)} strategies", flush=True)
+    svecs = dict(zip([p.stem for p in paths], embed([page_text(p, 2000) for p in paths])))
+    decided = {}
+    if STRATEGY_DECISIONS.exists():
+        for line in STRATEGY_DECISIONS.open():
+            r = json.loads(line)
+            decided[r["key"]] = r
+    STRATEGY_DECISIONS.parent.mkdir(parents=True, exist_ok=True)
+    out = STRATEGY_DECISIONS.open("a")
+
+    def one(path: Path):
+        slug = path.stem
+        cand = [pids[j] for j in nearest(svecs[slug], pv, K)]
+        key = f"{slug}|{','.join(sorted(cand))}"
+        if key in decided:
+            return decided[key], False
+        text = page_text(path)
+        ptxt = "\n".join(f"- {c}: {pdesc[c]['title']}. {pdesc[c]['desc']}"
+                         + (f" Phases: {pdesc[c]['phases']}" if pdesc[c]["phases"] else "") for c in cand)
+        a, c1 = ask(PROPOSE_S.format(strategy=text, patterns=ptxt), model=MODEL_A)
+        prop = [u for u in ((a or {}).get("carries_out") or []) if isinstance(u, dict) and u.get("pattern") in cand]
+        conf, c2 = ({}, 0.0)
+        if prop:
+            conf, c2 = ask(CONFIRM_S.format(strategy=text, proposed="\n".join(
+                f"- {u['pattern']}: {pdesc[u['pattern']]['title']}. {pdesc[u['pattern']]['desc']}"
+                + (f" Phases: {pdesc[u['pattern']]['phases']}" if pdesc[u['pattern']]['phases'] else "")
+                + f" (proposed: carries out {u.get('as')})" for u in prop)), model=MODEL_B)
+        yes = {v.get("pattern") for v in ((conf or {}).get("verdicts") or []) if isinstance(v, dict) and v.get("ok") is True}
+        return {"key": key, "strategy": slug, "candidates": cand, "proposed": prop,
+                "confirmed": [u for u in prop if u["pattern"] in yes], "cost": c1 + c2,
+                "complete": a is not None and (not prop or conf is not None)}, True
+
+    n, cost, linked, changed = 0, 0.0, 0, 0
+    with ThreadPoolExecutor(workers) as pool:
+        for rec, fresh in pool.map(one, paths):
+            n += 1
+            if fresh and rec["complete"]:
+                out.write(json.dumps(rec) + "\n")
+                out.flush()
+            cost += rec["cost"] if fresh else 0
+            if rec["confirmed"]:
+                linked += 1
+                roles = defaultdict(list)
+                for u in rec["confirmed"]:
+                    r_ = str(u.get("as") or "the whole pattern").strip().rstrip(".")
+                    if r_ not in roles[u["pattern"]]:
+                        roles[u["pattern"]].append(r_)
+                bullets = [(pid, f"- [{pdesc[pid]['title']}](../patterns/{pid}.md): carries out {', '.join(rs)}")
+                           for pid, rs in roles.items()]
+                if not dry and add_patterns_used(ROOT / "strategies" / f"{rec['strategy']}.md", bullets,
+                                                 heading="## Related Patterns",
+                                                 before=("## Related Strategies", "## Examples", "## Key Sources")):
+                    changed += 1
+            if n % 1000 == 0:
+                print(f"  {n}/{len(paths)} strategies, ${cost:.2f}", flush=True)
+    print(json.dumps({"strategies": len(paths), "linked": linked, "changed": changed, "cost_usd": round(cost, 3)}))
+
+
 def rejudge(dry: bool, workers: int):
     """Links model A proposed and model B rejected in the first --all run (2026-12-15), when B was shown each
     pattern's title and description but not its phases. B is asked again with the phases; where it still
@@ -350,7 +445,9 @@ def rejudge(dry: bool, workers: int):
             verdicts[m] = got[0] if got else None
             if m == MODEL_B and verdicts[m] is True:
                 break
-        ok = verdicts.get(MODEL_B) is True or (verdicts.get(MODEL_B) is False and verdicts.get(MODEL_C) is True)
+        # A link the third model alone settled is not written: on 2026-12-15 an audit found 14 of 19 such links
+        # right against 63 of 70 first-pass ones, and the maintainer had them pruned. C's verdict stays recorded.
+        ok = verdicts.get(MODEL_B) is True
         return {"design": d, "pattern": pid, "for": u.get("for"), "verdicts": verdicts, "linked": ok,
                 "cost": cost, "complete": all(v is not None for v in verdicts.values())}
 
@@ -387,18 +484,76 @@ def rejudge(dry: bool, workers: int):
                       "by_C": sum(1 for x in links if x["verdicts"].get(MODEL_B) is False), "cost_usd": round(cost, 3)}))
 
 
+def prune_settled(dry: bool):
+    """Remove the links the third model alone settled in the 2026-12-15 re-judge (maintainer, 2026-12-15), from
+    the design's `## Patterns Used` and the pattern's `## Examples`, and mark each record `pruned`."""
+    rows = [json.loads(l) for l in REJUDGE.open()]
+    gone = [x for x in rows if x.get("linked") and x["verdicts"].get(MODEL_B) is False]
+    n_d = n_p = 0
+    for x in gone:
+        d, pid = x["design"], x["pattern"]
+        dp, pp = ROOT / "designs" / f"{d}.md", ROOT / "patterns" / f"{pid}.md"
+        if dp.exists():
+            t = dp.read_text(encoding="utf-8")
+            lines = t.split("\n")
+            if "## Patterns Used" in lines:
+                i = lines.index("## Patterns Used") + 1
+                j = i
+                while j < len(lines) and not lines[j].startswith("## "):
+                    j += 1
+                keep = [l for l in lines[i:j] if f"](../patterns/{pid}.md)" not in l]
+                if len(keep) != j - i:
+                    n_d += 1
+                    if not any(l.startswith("- ") for l in keep):  # the section held only this link
+                        lines[i - 1:j] = []
+                    else:
+                        lines[i:j] = keep
+                    if not dry:
+                        dp.write_text("\n".join(lines))
+        if pp.exists():
+            t = pp.read_text(encoding="utf-8")
+            new = "\n".join(l for l in t.split("\n") if not (l.startswith("- [") and f"](../designs/{d}.md)" in l))
+            if new != t:
+                n_p += 1
+                if not dry:
+                    pp.write_text(new)
+    if not dry:
+        for x in rows:
+            if x in gone:
+                x["linked"], x["pruned"] = False, "2026-12-15: settled by the third model alone"
+        REJUDGE.write_text("".join(json.dumps(x) + "\n" for x in rows))
+    print(json.dumps({"settled_links": len(gone), "design_bullets_removed": n_d, "pattern_examples_removed": n_p}))
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("designs", nargs="*")
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--new", action="store_true", help="untracked design pages")
+    ap.add_argument("--strategies", action="store_true", help="link strategies (all, or --new ones) to the patterns they carry out")
+    ap.add_argument("--prune-settled", action="store_true", help="remove links the third model alone settled")
     ap.add_argument("--rejudge", action="store_true", help="re-ask B, with pattern phases, on links it rejected; a third model settles")
     ap.add_argument("--limit", type=int)
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--workers", type=int, default=16)
     a = ap.parse_args()
+    if a.prune_settled:
+        prune_settled(a.dry_run)
+        return
     if a.rejudge:
         rejudge(a.dry_run, a.workers)
+        return
+    if a.strategies:
+        if a.new:
+            out = subprocess.run(["git", "ls-files", "--others", "--exclude-standard", "strategies"], cwd=ROOT,
+                                 capture_output=True, text=True).stdout.split()
+            spaths = [ROOT / p for p in out if p.endswith(".md") and not p.endswith("index.md")]
+        else:
+            spaths = sorted(p for p in (ROOT / "strategies").glob("*.md") if p.stem != "index")
+        if a.limit:
+            spaths = spaths[:a.limit]
+        if spaths:
+            run_strategies(spaths, a.dry_run, a.workers)
         return
     if a.all:
         paths = sorted(p for p in (ROOT / "designs").glob("*.md") if p.stem != "index")

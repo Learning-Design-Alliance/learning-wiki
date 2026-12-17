@@ -47,6 +47,9 @@ In the sewing context, the anthropomorphic condition presented "a video of a hum
 - [When cognitive and sensory affordances are not facilitated, errors and task completion time increase significantly, particularly for more difficult tasks, and user perceptions become more negative](../claims/unfacilitated-affordances-increase-errors-time-negative-perceptions.md) [+M]
 - [Prior anthropomorphic-interface studies show inconsistent findings, with some favouring anthropomorphic feedback and others not, motivating the affordance-based explanation](../claims/inconsistent-anthropomorphic-interface-findings-literature.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 - 
 

@@ -45,6 +45,9 @@ The article recommends that competency-based curricula include direct observatio
 - [Inter-rater reliability of the modified OCAT for bHIT competence judgments was only fair to moderate](../claims/bhit-ocat-inter-rater-reliability-fair.md) [+W]
 - [Structured workplace‐based assessment tools are rarely used: EPAs in 7.1%, DOPS in 9.5%, and Mini‐CEX in 2.4% of curricula, while 78.6% include competency‐based learning objectives and 42.9% use logbooks](../claims/structured-assessment-tools-rarely-used-epas-dops-minicex.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 
 - [Stepwise integration of EPAs into prehospital emergency medicine training incorporating pediatric-specific EPAs, simulation-based refresher courses, and EPA-based assessment tools](stepwise-epa-integration-prehospital-training.md)

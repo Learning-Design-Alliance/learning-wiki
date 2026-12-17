@@ -40,6 +40,9 @@ The article recommends that teachers use ordinary web-page tools, HTML and JavaS
 
 - [Monte Carlo simulation applications favour statistics learning, especially among students who struggle with more classical methods (as reported by Weir et al., 2002)](../claims/monte-carlo-simulations-favour-statistics-learning.md) [+W]
 
+## Related Patterns
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): carries out Simulate
+
 ## Related Strategies
 - 
 

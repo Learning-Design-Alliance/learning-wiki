@@ -73,6 +73,9 @@ Retrieval practice produces substantially more durable learning than restudying,
 5. Have students track their own results and plan restudy accordingly, connecting self-testing to [Self-Regulated Learning](../theories/self-regulated-learning.md) cycles.
 6. Fade instructor-provided questions over time, shifting question generation to students ([Fading](../elements/fading.md)).
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Low-stakes quiz
+
 ## Related Strategies
 
 - Spaced retrieval scheduling — self-testing is most powerful when retrieval attempts are distributed over time rather than massed

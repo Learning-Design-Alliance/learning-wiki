@@ -41,6 +41,9 @@ This strategy has students repetitively practice specific clinical skills in a s
 - [An 8-week deliberate practice and simulation project increased second-semester sophomore nursing students' self-reported clinical competence and confidence by 37.26% from pretest to posttest](../claims/simulation-deliberate-practice-ccq-gain-37-percent.md) [+W]
 - [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](../claims/simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) [+M]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Use a clinical skills checklist to document achievements and set clear, achievable stepwise goals](clinical-skills-checklist-stepwise-goals-strategy.md)

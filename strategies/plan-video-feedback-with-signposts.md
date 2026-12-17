@@ -41,6 +41,9 @@ The article suggests that staff think about the generic feedback and identify 's
 
 - [A structured feedback-and-reflection cycle (pre-lesson plan review, immediate verbal comments, written feedback, take-up time, and open-ended questioning) supported the mentee's reflective development](../claims/structured-feedback-reflection-cycle-mentoring.md) [+W]
 
+## Related Patterns
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out Expert feedback
+
 ## Related Strategies
 
 - [Encourage students to post comments on video feedback to complete the feedback loop and foster dialogue.](student-comments-on-video-feedback-dialogue.md)

@@ -50,6 +50,9 @@ Based on their trial results, the authors "recommend inclusion of our vaginal su
 - [Resident satisfaction with training is significantly higher for simulation-trained residents for vaginal hysterectomy only](../claims/simulation-satisfaction-higher-vh-only.md) [+M]
 - [Junior OB/GYN residents show significant self-rated gains in understanding and confidence for both cesarean uterine suturing and cervical laceration suturing after the porcine stomach simulation course](../claims/junior-residents-confidence-gains-porcine-model.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Incorporate simulator training into cardiovascular surgery curricula with independent resident access](incorporate-simulator-training-cardiovascular-curriculum.md)

@@ -45,6 +45,9 @@ When asked in which other courses Layered Curriculum could be used, interviewed 
 - [Students performing Layered Curriculum activities encountered problems particularly in the B and A layers, mainly in organizing and accessing information](../claims/layered-curriculum-problems-b-a-layers.md) [~W]
 - [When choosing Layered Curriculum activities, students prioritized enjoyable activities and activities they believed they could do](../claims/students-choose-enjoyable-feasible-activities.md) [~W]
 
+## Related Patterns
+- [Layered Curriculum (Choice-Based Tiered Activity Progression)](../patterns/layered-curriculum.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Implement the layered curriculum with teacher-as-guide, choice-based activity lists and point-based progression](layered-curriculum-implementation-strategy.md)

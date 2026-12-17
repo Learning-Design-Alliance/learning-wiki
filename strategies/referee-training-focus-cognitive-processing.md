@@ -49,6 +49,9 @@ The article recommends that referee development and performance analysis emphasi
 - [The expertise gap in decision accuracy is largest in punishment scenarios (Cohen's d = 1.407)](../claims/punishment-scenario-expertise-accuracy-gap.md) [+M]
 - [Higher-level handball referees make more accurate rule-based decisions than lower-level referees overall (Cohen's d = 0.678)](../claims/referee-expertise-decision-accuracy-advantage.md) [+M]
 
+## Related Patterns
+- [Professional Vision Development through Video Analysis](../patterns/professional-vision-development-through-video-analysis.md): carries out Diagnose
+
 ## Related Strategies
 - 
 

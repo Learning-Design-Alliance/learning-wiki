@@ -42,6 +42,9 @@ The article recommends embedding ultrasound training into required orientation r
 - [Internal medicine residents' self-reported confidence in understanding ultrasound principles rose from pre-test to post-test after a simulation-based ultrasound training module, in one uncontrolled pre-post study](../claims/ultrasound-module-increases-confidence-principles.md) [+W]
 - [Residents' self-rated comfort identifying all seven anatomic structures rose from pre-test to post-test after the module, in one single-group pre-post study, with post-module means ranging from 3.61 (peritoneal cavity) to 4.48 (internal jugular vein)](../claims/ultrasound-module-increases-structure-identification-comfort.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback): Simulation
+
 ## Related Strategies
 
 - [Integrate the simulator into the formal oculoplastics curriculum with dedicated scheduled practice time early in residency](dedicated-scheduled-simulator-time-early-residency-strategy.md)

@@ -61,6 +61,9 @@ Simultaneous visible response converts passive listening into active responding 
 5. Act on the data: re-teach if confusion dominates, or ask a dissenter to explain their reasoning, then move to [whole-class discussion](../elements/class-discussion.md) or [check-in](../elements/check-in.md) routines for depth.
 6. Provide targeted follow-up ([Provide Feedback](../elements/provide-feedback.md)) based on the signal pattern.
 
+## Related Patterns
+- [Peer Instruction](../patterns/peer-instruction.md): carries out Pose and vote
+
 ## Related Strategies
 - [Think-Pair-Share](../patterns/think-pair-share.md) — signals can precede pair discussion; the signal commits learners before they verbalize
 - [Exit Tickets](exit-ticket.md) — a written, individualized complement when nuance matters more than speed

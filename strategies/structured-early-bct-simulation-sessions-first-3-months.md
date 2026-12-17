@@ -47,6 +47,9 @@ The trial's intervention added structured simulator-based training to convention
 - [Adverse event rates do not differ significantly between simulator and control training groups](../claims/bct-simulator-no-adverse-event-difference.md) [+W]
 - [No statistically significant difference in global overall competence between simulator and control groups](../claims/bct-simulator-no-goa-difference.md) [-W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Sequence supervised live surgical training only after adequate deliberate practice with feedback, reflective learning, and competency-benchmarked assessment](gate-live-surgery-behind-simulation-competency-strategy.md)

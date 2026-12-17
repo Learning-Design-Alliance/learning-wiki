@@ -47,9 +47,6 @@ A published curriculum of three in-person simulation cases for adult ACLS traini
 ### Claims
 - [Rcdp Acls Residents High Satisfaction](../claims/rcdp-acls-residents-high-satisfaction.md) [+M]
 
-## Patterns Used
-- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): running each of the three ACLS scenarios (pVT, unstable SVT, unstable sinus bradycardia) as a prebriefed real-time mannequin case closed by a structured debrief, per the included debriefing form
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Run the sim case** (practice): [Simulation](../elements/simulation.md). Work through an in-person ACLS scenario on a high-fidelity mannequin in the postanesthesia care unit.

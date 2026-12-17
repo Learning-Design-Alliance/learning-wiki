@@ -41,6 +41,9 @@ The article recommends that clinicians who do not routinely perform lung isolati
 - [Lung isolation insertion time increased from post-test to 2-month follow-up in one group with no comparison group](../claims/lung-isolation-insertion-time-decay-two-months.md) [+W]
 - [Despite decay, novices' lung isolation skill scores were significantly above pre-training baseline at 2 months in a single-group pre-post study](../claims/partial-skill-retention-above-baseline-two-months.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Counter skill decay with repeated training and periodic formative assessments](repeated-training-formative-assessments-skill-retention.md)

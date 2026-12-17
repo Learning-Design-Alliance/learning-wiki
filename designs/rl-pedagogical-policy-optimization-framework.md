@@ -43,9 +43,6 @@ A framework in which a reinforcement learning agent learns a decision policy tha
 - [Rl Tutor Benefits Low Pretest Students](../claims/rl-tutor-benefits-low-pretest-students.md) [+M]
 - [Integrated Gradient Policy Feature Importance](../claims/integrated-gradient-policy-feature-importance.md) [+M]
 
-## Patterns Used
-- [AI Tutoring](../patterns/ai-tutoring.md): The design's core is a software tutor policy that decides how much help to give—choosing between direct hints, guided scaffolding prompts, and passive acknowledgment based on learner state—optimized for unaided learning gains rather than assisted performance
-
 ## Related Designs
 - 
 

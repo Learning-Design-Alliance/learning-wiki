@@ -38,6 +38,9 @@ Rather than prescribing a fixed number of practice repetitions, the module let l
 ### Target Learning Goals
 - acquisition and retention of technical procedural skills
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Mastery Based Retesting](mastery-based-retesting.md)

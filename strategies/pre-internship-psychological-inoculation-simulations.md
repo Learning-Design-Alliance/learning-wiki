@@ -46,6 +46,9 @@ Because self-efficacy was the dominant mediator, the article recommends that cur
 - [P-O fit positively predicts teaching self-efficacy and perceived teacher competence](../claims/po-fit-predicts-efficacy-and-competence.md) [+W]
 - [Teaching self-efficacy positively predicts perceived teacher competence and job satisfaction](../claims/self-efficacy-predicts-competence-satisfaction.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis, Simulated rehearsal
+
 ## Related Strategies
 
 - [Phased internship mentorship: build self-efficacy before introducing complex teaching responsibilities](phased-internship-efficacy-before-competence-tasks.md)

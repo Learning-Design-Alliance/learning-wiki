@@ -44,6 +44,9 @@ The editors' strategic implication recommends that "Head Start and school progra
 - [Teachers rated PATHS intervention children as less socially withdrawn than controls at year end](../claims/paths-preschool-reduces-social-withdrawal-teacher-rated.md) [+W]
 - [A replication trial with 267 preschoolers found greater gains in social skills and stronger teacher-child and parent-teacher relationships than controls](../claims/getting-ready-replication-relationships.md) [+W]
 
+## Related Patterns
+- [Social Emotional Learning](../patterns/social-emotional-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Adjust learning environments to support withdrawn children's participation](learning-environment-adjustments-withdrawn-children.md)

@@ -48,6 +48,9 @@ The article's concluding lesson is that at-risk fourth graders can succeed with 
 - [Fraction magnitude intervention significantly outperforms business-as-usual control on fraction number line estimation each year, with a mean ES of 0.93 across five RCTs](../claims/fraction-intervention-number-line-es-093.md) [+W]
 - [Improvement in fractions magnitude understanding, but not part-whole understanding, mediates the intervention's effects on fraction outcomes](../claims/magnitude-understanding-mediation.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Targeted Small-Group Intervention
+
 ## Related Strategies
 
 - [Schools selecting Tier 2 mathematics programs should prioritize focused whole-number content and explicit, systematic instructional design](select-math-interventions-focused-explicit-systematic.md)

@@ -1,0 +1,30 @@
+{"slug": "ai-output-critique", "names": ["ai-output-critique"], "cost": 0.082621, "problems": [], "status": "written"}
+{"slug": "ai-use-agreement", "names": ["ai-role-contract", "ai-use-declaration"], "cost": 0.07760315000000001, "problems": [], "status": "written"}
+{"slug": "unaided-attempt-first", "names": ["pre-ai-effort"], "cost": 0.13706105, "problems": [], "status": "written"}
+{"slug": "process-artefact-log", "names": ["process-artefact-log"], "cost": 0.0695708, "problems": [], "status": "written"}
+{"slug": "analogy-mapping", "names": ["analogy-mapping"], "cost": 0.13395334999999997, "problems": [], "status": "written"}
+{"slug": "analogy-breakdown", "names": ["analogy-breakdown"], "cost": 0.0634892, "problems": [], "status": "written"}
+{"slug": "belief-inventory", "names": ["belief-inventory"], "cost": 0.13321605, "problems": [], "status": "written"}
+{"slug": "belief-reframing-message", "names": ["belief-reframing-message"], "cost": 0.1726542, "problems": [], "status": "written"}
+{"slug": "self-persuasion-exercise", "names": ["self-persuasion-exercise"], "cost": 0.06997255000000001, "problems": [], "status": "written"}
+{"slug": "tiered-content", "names": ["tiered-content"], "cost": 0.15515464999999998, "problems": [], "status": "written"}
+{"slug": "tiered-activities", "names": ["tiered-activities"], "cost": 0.07696135, "problems": [], "status": "written"}
+{"slug": "flexible-grouping", "names": ["flexible-grouping"], "cost": 0.2342494, "problems": [], "status": "written"}
+{"slug": "content-linked-movement", "names": ["content-linked-movement"], "cost": 0.06965295, "problems": [], "status": "written"}
+{"slug": "structured-warm-up", "names": ["creative-drama-warm-up"], "cost": 0.15445230000000001, "problems": [], "status": "written"}
+{"slug": "culminating-event", "names": ["culminating-event"], "cost": 0.058041949999999995, "problems": [], "status": "written"}
+{"slug": "team-formation", "names": ["team-formation"], "cost": 0.19737845, "problems": [], "status": "written"}
+{"slug": "language-focus-instruction", "names": ["language-of-learning focus"], "cost": 0.15329965, "problems": [], "status": "written"}
+{"slug": "field-teaching-practicum", "names": ["field-teaching-practicum"], "cost": 0.0722702, "problems": [], "status": "written"}
+{"slug": "graded-exposure", "names": ["graded-exposure"], "cost": 0.1288042, "problems": [], "status": "written"}
+{"slug": "strategy-selection", "names": ["heuristic-selection"], "cost": 0.14524755, "problems": [], "status": "written"}
+{"slug": "narrative-construction", "names": ["narrative-construction"], "cost": 0.07860995, "problems": [], "status": "written"}
+{"slug": "linked-representations", "names": ["linked-representations"], "cost": 0.30538755, "problems": ["claim coordination-of-two-representations-correless was not in the offered list; remove the link"], "status": "held"}
+{"slug": "prebriefing", "names": ["prebriefing"], "cost": 0.24508625, "problems": [], "status": "written"}
+{"slug": "project-proposal", "names": ["proposal-advising"], "cost": 0.0627324, "problems": [], "status": "written"}
+{"slug": "prototyping", "names": ["prototyping"], "cost": 0.12604055, "problems": [], "status": "written"}
+{"slug": "question-curation", "names": ["question-curation"], "cost": 0.06737684999999999, "problems": [], "status": "written"}
+{"slug": "real-time-data-capture", "names": ["real-time-data-capture"], "cost": 0.06980104999999999, "problems": [], "status": "written"}
+{"slug": "text-set-curation", "names": ["text-set-curation"], "cost": 0.1253505, "problems": [], "status": "written"}
+{"slug": "timed-rotation", "names": ["timed-rotation"], "cost": 0.05356425, "problems": [], "status": "written"}
+{"slug": "video-viewing", "names": ["video-viewing"], "cost": 0.07763510000000001, "problems": [], "status": "written"}

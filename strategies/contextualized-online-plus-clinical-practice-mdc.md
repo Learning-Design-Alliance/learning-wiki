@@ -42,6 +42,9 @@ The authors recommend that, because no dosage error is acceptable for patient sa
 - [Blended learning outperformed video-based learning in 3 of 5 MDC learning areas, with the largest advantage in infusion treatments](../claims/bl-vbl-mdc-learning-area-differences.md) [+W]
 - [Both video-based e-learning and blended learning improve paramedic students' medication dosage calculation skills from pretest to posttest](../claims/both-vbl-and-bl-improve-mdc-skills.md) [+W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use virtual simulation games as a preliminary or complementary method to face-to-face simulation and clinical practice](vsg-as-preliminary-or-complementary-simulation.md)

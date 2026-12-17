@@ -60,6 +60,9 @@ Peer teaching benefits both parties, but the larger and more reliable gains ofte
 5. Rotate roles or switch partners so both learners occupy the tutor position
 6. Debrief: instructor samples explanations publicly and corrects errors, closing the quality-control loop ([Assessment](../elements/assessment.md))
 
+## Related Patterns
+- [Peer Teaching](../patterns/peer-teaching.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Learning by Teaching](../strategies/learning-by-teaching.md) — the broader generative-learning family; peer teaching is its social instantiation

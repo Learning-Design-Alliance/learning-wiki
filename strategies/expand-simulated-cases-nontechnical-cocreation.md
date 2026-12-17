@@ -43,6 +43,9 @@ Based on the study's results and qualitative feedback, the authors recommend bro
 - [Student perception of the simulated patient cases was overwhelmingly positive, with 96.70% agreeing the cases developed clinical skills](../claims/simulated-cases-positive-perceptions.md) [+W]
 - [Learning support from simulated patient cases correlates positively with dental student confidence (r s = 0.50, p < .001)](../claims/simulated-patient-cases-confidence-correlation.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Simulated rehearsal
+
 ## Related Strategies
 
 - [Optimize teaching structure and expand case resources when integrating an academic HIS into case simulation](optimize-structure-and-resources-academic-his-simulation.md)

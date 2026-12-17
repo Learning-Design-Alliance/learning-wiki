@@ -46,6 +46,9 @@ The SE-Coach's key innovative point was that prompts should be "tailored to stud
 - [Adaptive SE-Coach scaffolding improved problem-solving performance for students in the early stage of learning Newton's Laws, at p<0.05](../claims/se-coach-adaptive-scaffolding-early-stage-learning-gains.md) [+W]
 - [Explicit tutorial interventions successfully stimulated self-explanation in the SE-Coach evaluation](../claims/se-coach-interventions-stimulate-self-explanation.md) [+W]
 
+## Related Patterns
+- [Develop Understanding](../patterns/develop-understanding.md): carries out Guide with self-explanation
+
 ## Related Strategies
 
 - [Conduct systematic ablation studies comparing levels of interface scaffolding and tailoring to identify when scaffolding approaches are effective](ablation-studies-scaffolding-levels-and-tailoring.md)

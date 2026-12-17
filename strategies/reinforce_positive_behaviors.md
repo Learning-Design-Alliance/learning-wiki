@@ -58,6 +58,9 @@ Contingent, specific praise for appropriate behavior is among the most consisten
 4. Prefer informational praise over tangible rewards for tasks with inherent interest [Extrinsic rewards can undermine intrinsic motivation under specific conditions.](https://doi.org/10.1037/0033-2909.125.6.627) [~S]; if using tokens or points, tie them to competence and progress.
 5. Fade continuous reinforcement to an intermittent schedule, then shift learners toward self-monitoring and self-reinforcement to build durable, intrinsically motivated behavior [Autonomy-supportive environments sustain intrinsic motivation.](../claims/autonomy-supports-intrinsic-motivation.md) [+M].
 
+## Related Patterns
+- [Positive Behavioral Interventions And Supports](../patterns/positive-behavioral-interventions-and-supports.md): carries out Acknowledge expected behavior
+
 ## Related Strategies
 
 - [Check-In](../elements/check-in.md) — regular one-to-one contact creates the relationship context that makes individualized reinforcement credible

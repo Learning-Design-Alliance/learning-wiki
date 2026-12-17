@@ -97,7 +97,7 @@ This pattern is scoped to a unit teaching one genre or product type with a known
 1. **Build the field** (contextualize): [Contextualization](../elements/contextualization.md). Activates and develops learners' knowledge of the social context, purpose, and content the target text operates in.
 2. **Model and deconstruct** (demonstrate): [Modeling](../elements/modeling.md). Teacher presents and analyzes mentor examples, making the genre's structure and language choices explicit.
 3. **Joint construction** (scaffold): [Guided Practice](../elements/guided-practice.md). Teacher and learners negotiate and build a new example together, with the teacher steering decisions.
-4. **Independent construction** (transfer): an element the wiki does not have yet (independent-construction). Learners produce their own examples with support faded, then compare them against the modeled criteria.
+4. **Independent construction** (transfer): [Transfer Tasks](../elements/transfer-tasks.md). Learners produce their own examples with support faded, then compare them against the modeled criteria.
 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
@@ -118,7 +118,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Concentrated Language Encounter (CLE) approach: staged lesson sequences producing target texts through scaffolding, routines, and teacher-student negotiation](../designs/cle-concentrated-language-encounter-theory.md)
 - [Genre-based teaching-learning cycle of five stages as the core instructional design of the ESP writing course](../designs/feez-five-stage-teaching-learning-cycle-esp-writing.md)
 - [The genre-based approach derived from systemic functional linguistics, operationalized as the teaching-learning cycle of modeling, joint negotiation of text, and independent construction](../designs/genre-based-approach-teaching-learning-cycle.md)
-- [Concentrated language encounter (CLE) instructional process](../designs/concentrated-language-encounter-process.md)
 
 ## Key Sources
 - Inga Glogger-Frey, Anne-Katrin Treier, Alexander Renkl. (2022). How preparation-for-learning with a worked versus an open inventing problem affect subsequent learning processes in pre-service teachers. Instructional Science. https://doi.org/10.1007/s11251-022-09577-6

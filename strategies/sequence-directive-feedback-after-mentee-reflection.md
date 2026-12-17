@@ -42,6 +42,9 @@ A facilitatory mentoring recipe in which mentees drive their own reflection and 
 - [Mentor contributions (additional perspectives, critical analysis, facilitatory style) and mentee contributions (motivation, openness, reflection) enable mentored clinical practice](../claims/mentor-mentee-contributions-enable-mcp.md) [+W]
 - [A familiar, comfortable workplace with peer support, an empathetic supportive relationship and adequate reflective time supports MCP; peer criticism and removed reflection time are barriers](../claims/workplace-environment-supports-and-barriers-mcp.md) [+W]
 
+## Related Patterns
+- [Socratic Tutoring Dialogue](../patterns/socratic-tutoring-dialogue.md): carries out Elicit reasoning
+
 ## Related Strategies
 - 
 

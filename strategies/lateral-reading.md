@@ -75,6 +75,9 @@ Lateral reading works because it shifts evaluation from judging *content* to jud
 4. **Debrief**: discuss what the lateral sources revealed, what cues were misleading, and when lateral reading is worth the time cost
 5. **Assess transfer**: present a novel source and evaluate whether learners spontaneously leave the page
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 - [A Finder's Guide to Facts](../strategies/a_finders_guide_to_facts.md) — a complementary framework for locating reliable factual sources
 - [3-Source Rule](../strategies/3-source_rule.md) — a corroboration heuristic that operationalizes lateral verification

@@ -57,6 +57,10 @@ Observing a model reduces the unguided search that overwhelms novices during ini
 3. Follow immediately with [Practice](../elements/practice.md) on a similar task, ideally with [Fading](../elements/fading.md) from full to partial models.
 4. Include [Coaching](../elements/coaching.md) and feedback as learners attempt the task themselves.
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+- [Direct Instruction](../patterns/direct-instruction.md): carries out State goal and model
+
 ## Related Strategies
 
 - [Worked Examples](worked-examples-first.md) — demonstration applied to problem solving, with written reasoning annotation

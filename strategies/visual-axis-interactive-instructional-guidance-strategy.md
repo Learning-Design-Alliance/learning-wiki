@@ -40,6 +40,9 @@ An implementable technique in which the learner's HoloLens headset video-calls a
 
 - [A two-hour AR/MR-enhanced pilot procedural training session with approximately 40 learners was completed without physical discomfort, but with no objective metrics obtained](../claims/ar-mr-pilot-session-feasibility-40-learners.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Remote Support with Augmented Reality (AR)](remote-support-with-augmented-reality-ar.md)

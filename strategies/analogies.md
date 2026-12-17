@@ -58,6 +58,9 @@ Analogies work because they activate relevant prior knowledge and let learners r
 5. [Provide guidance](../elements/provide-guidance.md) as learners apply the analogy to a new case or problem, and ask them to explain the mapping in their own words
 6. Fade the analogy once the target schema is established, so learners reason from the concept itself rather than the comparison
 
+## Related Patterns
+- [Teaching with Analogies](../patterns/teaching-with-analogies.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Advance Organizers](use-advance-organizers.md) — analogies are one of the most powerful organizer types

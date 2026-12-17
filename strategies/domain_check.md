@@ -55,6 +55,9 @@ Domain Check gives novices a concrete, low-effort procedure when they have no sc
 3. Introduce a stronger strategy to replace the check: leave the page and search for what other sources say about the site or author (lateral reading), or trace the claim to its original source.
 4. Fade the domain check: in subsequent research tasks, require the stronger strategies and treat domain as incidental context rather than a criterion.
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 - Lateral reading — the expert strategy that domain checking should develop into; leaving the page to verify the source outperforms staying on it
 - SIFT protocol — a four-step evaluation routine in which source investigation is one move among several

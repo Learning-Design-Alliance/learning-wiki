@@ -46,6 +46,9 @@ The authors recommend simulation-based TEE training for beginners acquiring psyc
 - [Resident satisfaction with TEE training did not differ significantly among the three teaching methods](../claims/no-satisfaction-difference-among-tee-teaching-methods.md) [~W]
 - [TEE knowledge and view-acquisition skills persisted at three months, with scores decreasing only slightly from post-training levels](../claims/tee-scores-persist-three-month-follow-up.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback)
+
 ## Related Strategies
 
 - [Use an echocardiography training simulator for initial skill acquisition before scanning real patients](strategy-simulator-first-echo-training.md)

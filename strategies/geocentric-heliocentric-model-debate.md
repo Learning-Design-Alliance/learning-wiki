@@ -39,6 +39,9 @@ Tras leer textos que presentan las diferentes cosmovisiones sostenidas a lo larg
 - ciclo día-noche y estaciones
 - argumentación científica
 
+## Related Patterns
+- [Structured Academic Controversy](../patterns/structured-academic-controversy.md): carries out Form pairs and prepare (assigns sides)
+
 ## Related Strategies
 - 
 

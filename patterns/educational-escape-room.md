@@ -120,8 +120,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Nuclear medicine therapy escape room: a team-based, case-puzzle capstone applying clinical reasoning, dose calculation, and safety decision-making](../designs/nuclear-medicine-therapy-escape-room-capstone.md)
 - [Sequential educational escape room structure for a digital learning unit](../designs/sequential-educational-escape-room-dlu.md)
 - [Sequential-room adventure structure: tutorial room, concept rooms in progression, and a final debriefing room](../designs/sequential-room-rpg-adventure-structure.md)
-- [MORAD ESCAPE: a five-station research-based escape room for assessing research competencies](../designs/morad-escape-research-escape-room.md)
-- [Three-station messenger-structured escape room with coordinate-reveal narrative](../designs/three-station-messenger-escape-room.md)
 
 ## Key Sources
 - Aldo Gordillo and Daniel López-Fernández. (2024). Are Educational Escape Rooms More Effective Than Traditional Lectures for Teaching Software Engineering? A Randomized Controlled Trial. IEEE Transactions on Education. https://doi.org/10.1109/TE.2024.3403913

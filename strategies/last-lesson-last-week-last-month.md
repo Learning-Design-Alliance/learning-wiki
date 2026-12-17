@@ -57,6 +57,9 @@ Retrieval practice strengthens memory more than re-exposure, and its benefits gr
 4. Reveal answers and provide brief corrective feedback, linking each item to the current lesson where possible.
 5. Periodically return to items students missed, adjusting the intervals for material that has not yet stabilized.
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Cumulative retrieval
+
 ## Related Strategies
 
 - Spaced retrieval and cumulative review — this strategy is a classroom implementation of the spacing effect

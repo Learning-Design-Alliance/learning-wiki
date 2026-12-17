@@ -46,6 +46,9 @@ The article recommends expanding the standardized curriculum into a national tra
 - [Older providers and nurses have lower odds of high knowledge, while a more appropriate rape attitude has greater odds](../claims/attitude-age-rank-knowledge-multivariable.md) [+W]
 - [Higher confidence is not associated with greater knowledge among post-rape care providers](../claims/confidence-not-associated-with-knowledge.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Provide ongoing refresher training covering PPIUD eligibility and birth-spacing importance to sustain provider knowledge and reduce bias](ongoing-refresher-training-ppiud-eligibility-birth-spacing.md)

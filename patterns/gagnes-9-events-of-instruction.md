@@ -93,6 +93,17 @@ Ask for three facts when the brief omits them: **what the learners can do on the
 
 - *How long should full explanation and guidance continue as learners gain expertise?* [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](../claims/expertise-reversal-effect.md) [~S]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Gain attention** (engage): [Gain attention](../elements/gain-attention.md). Open with a problem, case or question tied to the target.
+2. **State objectives** (orient): [State objectives](../elements/state-objectives.md). Say what the learner will be able to do and how it will be checked.
+3. **Recall prior knowledge** (activate): [Recall prior knowledge](../elements/recall-prior-knowledge.md). Ask for the relevant idea in a form the next instruction will use.
+4. **Present and guide** (instruct): no wiki element named. Explain and model the target with examples, supporting first attempts with prompts, cues or a partly worked attempt.
+5. **Elicit performance** (practise): [Practice](../elements/practice.md). Have the learner attempt representative tasks.
+6. **Provide feedback** (correct): [Provide Feedback](../elements/provide-feedback.md). Say what was right, what was not and what to do next.
+7. **Assess performance** (check): [Assess performance](../elements/assess-performance.md). Set an unaided task matched to the target, under the agreed aids.
+8. **Enhance retention and transfer** (extend): no wiki element named. Set up later retrieval, a changed problem, or use in a fuller task.
+
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-02 (maintainer's decision): claims this page cited before the 2026-10-02 rewrite, which kept only claims whose sources it had re-read. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 Claims this page cited before it was rewritten as a conditional model. They are evidence about the relationship, but none has yet been re-read against the model above; each says how far its own sources have been checked.

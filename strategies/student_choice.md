@@ -59,6 +59,10 @@ Choice supports motivation primarily by satisfying the need for autonomy, one of
 5. Build in a [Check-In](../elements/check-in.md) partway through so learners can evaluate whether their choice is working and switch if needed.
 6. Debrief the choice itself — what learners would choose differently next time — to build transferable decision-making skill.
 
+## Related Patterns
+- [Layered Curriculum (Choice-Based Tiered Activity Progression)](../patterns/layered-curriculum.md): carries out Build choice menus
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): carries out Frame and choose
+
 ## Related Strategies
 
 - [Academic Choice (Planning, Working, Reflecting)](academic-choice-planning-working-reflecting.md) — a structured cycle that wraps choice in planning and reflection routines

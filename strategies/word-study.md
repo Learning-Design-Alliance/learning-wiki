@@ -78,6 +78,9 @@ Word study operationalizes [Active Learning](../principles/active-learning.md) f
 5. **Provide feedback and reflect.** Confirm or correct sorts, prompt students to state the rule in their own words, and record it in the word study notebook.
 6. **Extend and transfer.** Assign a word hunt in authentic text and a writing sort with new, untaught words to assess whether the pattern transferred.
 
+## Related Patterns
+- [Case-Based Learning](../patterns/case-based-learning.md): carries out Compare cases
+
 ## Related Strategies
 
 - **Word Sorting** — the core activity of word study; sorting by sound, pattern, and meaning features drives the comparison work

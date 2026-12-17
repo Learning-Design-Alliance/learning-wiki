@@ -57,6 +57,9 @@ Explicit, well-structured online instruction reduces unguided search and working
 5. Diagnose common misconceptions from the checks and deliver targeted clarification (announcement, short video, or annotated exemplar)
 6. Refer students to additional resources or practice matched to diagnosed needs ([Practice](../elements/practice.md), [Coaching](../elements/coaching.md))
 
+## Related Patterns
+- [Direct Instruction](../patterns/direct-instruction.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Flipped Classroom](../principles/flipped-learning.md) — direct instruction is delivered before class, freeing live time for application

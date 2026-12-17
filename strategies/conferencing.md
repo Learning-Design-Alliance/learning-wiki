@@ -58,6 +58,9 @@ Conferencing operationalizes feedback as a dialogue rather than a transmission, 
 4. Give one or two specific, task-focused next steps, framed as actionable revision moves ([Action-Oriented Feedback](../strategies/action-oriented-feedback.md)).
 5. Close by having the learner restate the plan in their own words; log it for follow-up at the next [Check-In](../elements/check-in.md).
 
+## Related Patterns
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out Expert feedback
+
 ## Related Strategies
 - [5-Minute Writing Conferences](5-minute_writing_conferences.md) — the compressed, high-frequency variant
 - [Action-Oriented Feedback](action-oriented-feedback.md) — the feedback style conferencing should deliver

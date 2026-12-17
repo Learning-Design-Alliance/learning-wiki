@@ -46,6 +46,9 @@ The strategy embeds a learning-by-teaching activity in the medical curriculum: a
 - [Students who taught BLS gained more theoretical knowledge than controls, though both groups improved](../claims/teaching-bls-improves-student-theoretical-knowledge.md) [+W]
 - [Teaching experience increased students' self-reported confidence to apply and teach BLS](../claims/teaching-raises-student-bls-confidence.md) [+W]
 
+## Related Patterns
+- [Content-Pedagogy-Practice Integration](../patterns/content-pedagogy-practice-integration.md): carries out Teach real learners
+
 ## Related Strategies
 
 - [Integrate basic life support as a mandatory curricular activity and use multi-professional simulation in teaching-service settings](bls-mandatory-curricula-multiprofessional-simulation.md)

@@ -42,6 +42,9 @@ The article states that achieving proficiency on the simulator "should also incl
 - [Massed learners' performance declined after about four repetitions while spaced learners' performance rose toward a proficiency plateau](../claims/massed-declines-spaced-asymptotes-mastoidectomy.md) [+W]
 - [Spaced Retrieval Improves Retention](../claims/spaced-retrieval-improves-retention.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 
 - [Replace massed Halstedian-style training with spaced VR simulator-based psychomotor training for novice doctors](implement-spaced-vr-simulator-training-novice-doctors.md)

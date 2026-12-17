@@ -60,6 +60,9 @@ Case-based learning improves exam performance and higher-order reasoning compare
 5. **Close the loop** — debrief by connecting the case analysis to the underlying principles, and compare with how experts actually resolved the situation ([Think-Aloud](../elements/think-aloud.md) by the instructor or an expert commentary)
 6. **Generalize** — follow with a second, contrasting case so learners abstract the principle rather than memorizing one story [Multiple contrasting cases support abstraction.](../claims/comparing-contrasting-cases-improves-learning.md) [+S]
 
+## Related Patterns
+- [Case-Based Learning](../patterns/case-based-learning.md): carries out Elicit
+
 ## Related Strategies
 
 - [Problem-Based Learning](../patterns/case-based-learning.md) — cases as the driver of self-directed inquiry; PBL uses cases to *generate* the need for learning, while classic case discussion assumes concepts are already in play

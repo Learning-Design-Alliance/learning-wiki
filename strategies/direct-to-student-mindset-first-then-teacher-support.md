@@ -44,6 +44,9 @@ The article recommends sequencing mindset work so that a direct-to-student progr
 - [The NSLM online growth mindset intervention improved grades for lower-achieving 9th graders and increased advanced math course-taking](../claims/nslm-intervention-lower-achievers-grades.md) [+W]
 - [Mindset intervention effects are moderated by context: effects were larger where peers showed challenge-seeking norms and teachers endorsed growth mindsets](../claims/nslm-context-moderation-peer-teacher.md) [~W]
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Design peer mindset interventions that leverage adolescents' need for belonging and status, including high-status peer models](leverage-belonging-status-peer-mindset-interventions.md)

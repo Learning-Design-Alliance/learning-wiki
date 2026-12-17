@@ -40,6 +40,9 @@ The article describes a training regimen in which novice vitreoretinal surgeons 
 
 - [EyeSi simulator training improves vitreoretinal task performance scores in ophthalmology trainees](../claims/eyesi-vitreoretinal-training-improves-task-scores.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Do
+
 ## Related Strategies
 
 - [Sequence porcine-model training as the final step of a graduated simulation pathway](graduated-simulation-pathway-porcine-final-step.md)

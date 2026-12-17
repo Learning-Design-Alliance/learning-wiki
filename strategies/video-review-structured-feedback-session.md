@@ -45,6 +45,9 @@ For live surgery, the review describes feedback facilitated by review of a video
 - [Video review sessions impose substantial time costs, with review sessions lasting roughly 30–90 minutes, and monetary costs are rarely reported](../claims/video-review-time-cost-sessions.md) [~W]
 - [Feedback based on intraoperative surgical performance improves surgical performance across live and simulated procedures](../claims/intraoperative-feedback-improves-surgical-performance.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Analyzing Video Replays](analyzing_video_replays.md)

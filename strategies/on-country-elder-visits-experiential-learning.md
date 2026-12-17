@@ -39,6 +39,9 @@ A specific teaching practice at Woolyungah takes students "out of the university
 ### Affordances
 - [Foucauldian Episteme Indigenous Knowledges Framework](../theories/foucauldian-episteme-indigenous-knowledges-framework.md)
 
+## Related Patterns
+- [Context-Based Learning](../patterns/context-based-learning.md): carries out Experience
+
 ## Related Strategies
 
 - [Use direct-experience formats — simulation games, extracurricular activities, action learning, peer teaching — to pursue relational-domain objectives](experiential-formats-relational-objectives.md)

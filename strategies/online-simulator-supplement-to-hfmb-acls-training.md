@@ -47,6 +47,9 @@ The article recommends the online computer-based ACLS simulator as an adjunctive
 - [Simulator access produced no difference in students' self-assessed ACLS knowledge after the Mega Code](../claims/simulator-access-no-knowledge-self-assessment-difference.md) [~W]
 - [Most simulator-access students reported the program improved their code management ability and said they would use it again](../claims/simulator-users-positive-subjective-satisfaction.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice (rehearse with feedback): Simulation
+
 ## Related Strategies
 
 - [Deploy LLM-powered ACLS simulations as a structured, scalable adjunct to traditional resuscitation leadership training](llm-simulation-adjunct-resuscitation-leadership-training.md)

@@ -81,6 +81,9 @@ Estimation works as a form of [activation](../principles/activation.md): committ
 4. Prompt comparison: "Why was your estimate high/low? Which assumption was wrong?" — this step is where the learning consolidates.
 5. Repeat with varied contexts so learners generalize the estimation habit rather than memorizing one anchor.
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Predict-Observe-Explain](predict-observe-explain.md) — estimation applied to demonstrations and experiments

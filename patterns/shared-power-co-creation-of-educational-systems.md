@@ -114,6 +114,13 @@ Do not read participants' satisfaction as evidence that power was shared or that
 - *Does giving an excluded group a body with decision standing and a process redesigned around it sustain its participation and change what is decided, where outreach and gathering its views do not?* [In one participatory budgeting case, Latino immigrant participation lapsed under outreach with interpretation and was sustained only after the activity structure was redesigned](../claims/resolving-participation-double-bind-requires-redesigned-activity-structures.md) [+M]
 - *What keeps a co-created arrangement going after the pilot: handing facilitation over, embedding it in standing structures, or the people who championed it?* [Interviews after the Inclusive Innovation pilots identified multi-level buy-in, implementation iteration, embedding in existing systems, and demonstrating benefits as key lessons for sustaining district-community solutions](../claims/inclusive-innovation-sustainability-factors.md) [+M]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Document the double-bind** (diagnose): no wiki element named. Observe existing meetings, count attendance by group, and name where the group is present but cannot exercise the decision.
+2. **Grant decision standing** (authorize): no wiki element named. Set up a body or seats with written standing over defined decisions, budget share, and required institutional responses.
+3. **Redesign the meeting's tools** (redesign): no wiki element named. Rebuild language, agenda, pacing and ground rules around the group before the first working session.
+4. **Hand the work over** (transfer): [Fading](../elements/fading.md). Shift facilitation, data interpretation and deciding from staff to group members across the cycle, with support on request.
+
 ## Further evidence, not yet read against this model
 
 Claims the earlier page cited that are not core evidence above, each with what it is and how far it bears on this page.

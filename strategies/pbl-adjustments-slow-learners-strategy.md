@@ -44,6 +44,9 @@ The article's forward-looking recommendation for implementing problem-based lear
 - [Problem-based learning received positive acceptance from the class of highly passive learners](../claims/pbl-positive-class-acceptance.md) [+W]
 - [Problem-based learning lagged behind lecture-based learning in maintaining students' lower-order thinking skills](../claims/pbl-lags-lower-order-thinking-skills.md) [-W]
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Problem Based Learning](problem-based-learning.md)

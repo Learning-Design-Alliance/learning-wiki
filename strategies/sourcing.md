@@ -60,6 +60,9 @@ Sourcing shifts learners from reading for content to reading for *warrant* — a
 5. Require learners to justify which source they trust more *for a specific purpose* — reliability is always relative to use.
 6. Fade the routine: move from teacher-posed questions to learner-initiated sourcing on unfamiliar documents, ideally live web sources.
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 - [A Finder's Guide to Facts](a_finders_guide_to_facts.md) — a broader fact-checking framework in which sourcing is the first evaluative move
 - [3-Source Rule](../strategies/3-source_rule.md) — corroboration across independent sources complements single-source provenance checks

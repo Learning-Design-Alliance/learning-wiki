@@ -47,6 +47,9 @@ The chapter recommends the contrasting-cases methodology of perceptual learning 
 - [Analyzing contrasting cases before a lecture improved later transfer on a memory prediction task, but contrasting cases without the lecture did not](../claims/contrasting-cases-prepare-lecture-learning.md) [+M]
 - [Analyzing contrasting cases before a lecture prepared college students to learn memory concepts from it, but cases without the lecture did not](../claims/contrasting-cases-prepared-lecture-learning.md) [+M]
 
+## Related Patterns
+- [Case-Based Learning](../patterns/case-based-learning.md): carries out Compare cases
+
 ## Related Strategies
 
 - [Comparing Contrasting Cases](comparing-contrasting-cases.md)

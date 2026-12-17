@@ -105,6 +105,15 @@ No claim in the wiki tests an anchored unit against another format, so these row
 - *Does comparing analogous cases improve transfer more than studying cases one at a time?* [Comparing cases side by side improves learning and transfer by a moderate average amount, though in one algebra study it raised procedural knowledge and flexibility but not conceptual knowledge](../claims/comparing-contrasting-cases-improves-learning.md) [+M]
 - *Does moving from concrete to iconic to abstract, with explicit links, beat starting abstract or staying concrete?* [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](../claims/manipulatives-require-connection-to-concept.md) [~M]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Present the anchor** (orient): [Anchored Instruction](../elements/anchored-instruction.md). Show the shared scenario and elicit individually what learners notice and need to know.
+2. **Choose guidance level** (prepare): [Direct instruction](../elements/direct-instruction.md). Make the target concept available explicitly for novices before or alongside work in the anchor.
+3. **Guide the inquiry contingently** (support): [Scaffolded Inquiry](../elements/scaffolded-inquiry.md). Let learners work through the anchor's data and constraints while support is raised or lowered as needed.
+4. **Propose, justify and refine** (construct): [Justification & Argumentation](../elements/justification-argumentation.md). Have learners state which anchor information their solution uses and why, then return to the anchor to check it.
+5. **Connect anchor to concept** (consolidate): no wiki element named. Debrief the reasoning, name the concept, and show how it maps onto the anchor's specifics.
+6. **Reobserve in a new situation** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Probe transfer with a new-surface problem requiring the same concept, scored separately for concept use and anchor recall.
+
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-02 (maintainer's decision): claims this page cited before the 2026-10-02 rewrite, which kept only claims whose sources it had re-read. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 Claims this page cited before it was rewritten as a conditional model. They are evidence about the relationship, but none has yet been re-read against the model above; each says how far its own sources have been checked.

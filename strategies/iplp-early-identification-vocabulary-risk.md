@@ -40,6 +40,9 @@ The article recommends using the IPLP word-learning task as an early clinical sc
 
 - [Word-learning performance correlates with later vocabulary size in children with cochlear implants](../claims/word-learning-predicts-vocabulary-ci.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 - 
 

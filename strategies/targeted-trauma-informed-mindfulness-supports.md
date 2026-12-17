@@ -40,6 +40,9 @@ The brief describes intensive mindfulness supports for students facing risk fact
 - co-regulation
 - conflict de-escalation
 
+## Related Patterns
+- [Stress Inoculation Training](../patterns/stress-inoculation-training.md): carries out Skill acquisition and rehearsal
+
 ## Related Strategies
 
 - [Use pausing, body-centered awareness, and mindful listening as tools in restorative justice and conflict resolution](mindfulness-tools-restorative-justice-conflict-resolution.md)

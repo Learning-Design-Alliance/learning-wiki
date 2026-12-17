@@ -46,6 +46,9 @@ The article's implementable training recipe consists of two 60-minute sessions w
 - [Dental students report positive perceptions of Mirrosistant training, especially improved direction and distance perception](../claims/student-positive-perceptions-mirrosistant.md) [+W]
 - [3D vision increases difficulty focusing only in the first training session, with no other visual or physical side effects](../claims/3d-difficulty-focusing-first-session-only.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 - 
 

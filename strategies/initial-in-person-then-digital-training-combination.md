@@ -44,6 +44,9 @@ The article's discussion recommends that "a combination of initial in-person and
 - [Applied instrument forces during the final laparoscopic assessment show no significant differences between digitally and in-person trained novices](../claims/digital-training-equal-applied-forces-laparoscopy.md) [+W]
 - [Laparoscopic novices trained digitally complete the final assessment tasks significantly faster than in-person trained novices, with the suture-and-knot task the only individual task reaching significance](../claims/digital-training-faster-task-completion-laparoscopy.md) [+W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Implement blended learning, combining online and on-site methods, in post-pandemic dental education rather than fully online delivery](blended-learning-dental-education-strategy.md)

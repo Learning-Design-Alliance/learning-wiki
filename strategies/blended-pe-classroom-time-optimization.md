@@ -42,6 +42,9 @@ A forward-looking recommendation for educators and administrators: use blended d
 - [Blended learning produced greater effect sizes than traditional learning in set shots and half-court dribbling and shooting over 16 weeks](../claims/blended-learning-greater-basketball-skill-gains.md) [+W]
 - [Blended learning produced significantly greater effect sizes than traditional learning on seven exercise-attitude dimensions over 16 weeks](../claims/blended-learning-greater-exercise-attitude-gains.md) [+W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Promote combined online, offline, intracurricular and extracurricular teaching modes rather than fully replacing offline education](promote-combined-online-offline-teaching-modes.md)

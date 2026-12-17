@@ -44,9 +44,6 @@ In this pattern, students first study the natural world to learn how animals acc
 - [Y2 Narrowed Design Task Supported Discipline Driven Design](../claims/y2-narrowed-design-task-supported-discipline-driven-design.md) [+M]
 - [Y1 Open Ended Design Task Wide Range Outcomes](../claims/y1-open-ended-design-task-wide-range-outcomes.md) [~M]
 
-## Patterns Used
-- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): The unit runs an iterative design cycle: students launch into a biomimetic search-and-rescue robot challenge, investigate animal structure–function through curated biology resources, extract principles into a conceptual model, and build and revise a functional robot against the challenge
-
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
 1. **Design challenge** (Frame): [Problem Scenario](../elements/problem-scenario.md). Take up the challenge of designing a biomimetic search-and-rescue robot.

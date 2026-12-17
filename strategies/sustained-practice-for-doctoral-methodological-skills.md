@@ -42,6 +42,9 @@ The article recommends that doctoral programs support durable methodological cap
 - [Procedural losses were steepest for axis labeling and annotations, while conceptual losses were steepest for explanation of scales and terminology](../claims/criterion-level-decline-patterns-visualization.md) [+W]
 - [Procedural execution in data visualization declined significantly and more steeply than conceptual understanding over twelve months](../claims/procedural-visualization-execution-decays-faster.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Implement AI-supported STEM instruction through sustained, system-level integration of one to two months or more rather than isolated short interventions](sustained-system-level-ai-integration-stem.md)

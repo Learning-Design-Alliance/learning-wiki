@@ -41,6 +41,9 @@ In the summary the authors present options for how instructors can use simulatio
 - [Many students incorrectly predict that the first of two bags will on average keep more balls during a random swapping process, and sketching predictions before a simulation is recommended](../claims/balls-bags-student-prediction.md) [+W]
 - [Students commonly hold a granular-matter mental model of gases, in which molecules rub and give off heat, and extended consideration of molecular dynamics leads most students to replace it with an energy-conserving model](../claims/granular-matter-model-replaced-by-md.md) [+W]
 
+## Related Patterns
+- [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out Use, Modify
+
 ## Related Strategies
 
 - [Twenty open-ended student exercises using an interactive molecular dynamics simulation in undergraduate thermal physics](twenty-md-student-exercises-strategy.md)

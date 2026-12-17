@@ -36,6 +36,9 @@ Because clinician availability constrains feedback delivery, the article recomme
 ### Target Learning Goals
 - Recognizing mistakes, refining reasoning, and developing stronger illness scripts
 
+## Related Patterns
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): carries out Compare
+
 ## Related Strategies
 
 - [Adopt ICT-based multifaceted alternative assessment (peer, mentor, expert feedback) in writing classrooms over extended durations](adopt-ict-multifaceted-alternative-writing-assessment.md)

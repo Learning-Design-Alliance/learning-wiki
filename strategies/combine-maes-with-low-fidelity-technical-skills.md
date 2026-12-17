@@ -42,6 +42,9 @@ In the areas-of-improvement dimension of the qualitative analysis, some students
 - [Students reported that MAES© decreases the anxiety inherent in simulation, allowing them to work more relaxed](../claims/maes-reduces-simulation-anxiety.md) [+W]
 - [Students reported higher satisfaction with MAES© (M = 8.57) than with other simulation methodologies (M = 7.18)](../claims/maes-satisfaction-higher-than-other-simulation.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 - 
 

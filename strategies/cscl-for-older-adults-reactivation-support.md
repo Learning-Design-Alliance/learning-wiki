@@ -44,6 +44,9 @@ Based on the finding that older adults engaged interactively but needed to react
 - [Age groups differ in ICAP engagement distribution: younger adults engage more in active mode, older adults more in constructive and interactive modes, during collaborative concept-map learning](../claims/icap-engagement-distribution-age-differences.md) [+M]
 - [ENA reveals different utterance co-occurrence structures by age: older adults show a stronger active–interactive connection while younger adults' constructive–interactive connection is not statistically confirmed](../claims/ena-network-structure-age-differences-icap.md) [+M]
 
+## Related Patterns
+- [Collaborative Learning](../patterns/collaborative-learning.md): carries out Joint-reasoning task
+
 ## Related Strategies
 - 
 

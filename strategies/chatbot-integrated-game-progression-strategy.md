@@ -42,6 +42,9 @@ The authors recommend that future VR designs make game progression depend on cha
 - [LLM-based chatbots receive significantly higher usability ratings than predefined chatbots in a VR cultural heritage game](../claims/llm-chatbot-higher-usability-vr-heritage.md) [+M]
 - [Learning-style groups showed distinct interaction patterns with the LLM chatbot, suggesting potential for personalized VR learning](../claims/learning-style-distinct-chatbot-interaction-patterns.md) [~M]
 
+## Related Patterns
+- [Educational Escape Room](../patterns/educational-escape-room.md): carries out Puzzle chain
+
 ## Related Strategies
 
 - [Integrate math into game play and strategy rather than treating it as an add-on](integrate-math-into-game-play-not-add-on.md)

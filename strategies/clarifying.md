@@ -59,6 +59,9 @@ Clarifying functions as a comprehension-fostering, self-monitoring activity: it 
 4. **Guide problem clarification**: for math tasks, prompt learners to list known facts, the goal, and missing information before solving
 5. **Practice with fading**: move from teacher-provided clarifications to student-identified ones, with [Practice](../elements/practice.md) and [Provide Feedback](../elements/provide-feedback.md) on the accuracy of clarifying moves
 
+## Related Patterns
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): carries out Understand the problem
+
 ## Related Strategies
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — clarifying works best when learners have relevant background to connect clarified terms to
 - [Chunking](../principles/chunking.md) — breaking text or problems into units is a core clarifying move for complex material

@@ -42,6 +42,9 @@ For the first full product footprint, the article recommends starting with an it
 
 - [A two-week footprinting unit in a college energy course left every student able to independently complete process-based carbon footprint calculations, and students reported changed perspectives on energy use](../claims/footprinting-unit-independent-calculations.md) [+W]
 
+## Related Patterns
+- [Project-Based Learning](../patterns/project-based-learning.md): carries out Create the product
+
 ## Related Strategies
 
 - [Case Studies](case_studies.md)

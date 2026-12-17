@@ -68,6 +68,9 @@ Search is a problem-solving task with a hidden logic layer; without instruction,
 - Foundation for advanced research skills, including systematic review searching
 - Improved independence in inquiry and research projects
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Guided search
+
 ## Related Strategies
 
 - Search strategy instruction generally — Boolean operators are the syntax component of broader search strategy training

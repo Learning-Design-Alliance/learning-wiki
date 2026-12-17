@@ -47,6 +47,9 @@ The article recommends that health education teacher education avoid developing 
 - [Supporting domains (ethical, school health promotion, contextual, professional well-being) were rated highly relevant despite having no top-15 competencies](../claims/supporting-he-teacher-domains-relevant-not-top15.md) [+W]
 - [Experts ranked content knowledge, teaching skills, interactional competence, reflection and module design as the five most important health education teacher competencies](../claims/top-five-ranked-he-teacher-competencies.md) [+W]
 
+## Related Patterns
+- [Content-Pedagogy-Practice Integration](../patterns/content-pedagogy-practice-integration.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Sustain doctoral methodological competence through continued practice, feedback, and authentic application rather than isolated short courses](sustained-practice-for-doctoral-methodological-skills.md)

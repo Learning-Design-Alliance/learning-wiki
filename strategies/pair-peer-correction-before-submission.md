@@ -36,6 +36,9 @@ A recommended classroom procedure in which students work in pairs to correct one
 ### Target Learning Goals
 - written English accuracy and self-correction skills
 
+## Related Patterns
+- [Structured Peer Review](../patterns/structured-peer-review.md): carries out Review peers' drafts
+
 ## Related Strategies
 
 - [Cooperative Teaching](cooperative_teaching.md)

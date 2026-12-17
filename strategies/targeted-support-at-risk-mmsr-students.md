@@ -40,6 +40,9 @@ The authors recommend identifying students in the minimal motivation and metacog
 - metacognitive self-regulation
 - prevention of underachievement
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Diagnose needs
+
 ## Related Strategies
 - 
 

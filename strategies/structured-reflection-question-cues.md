@@ -43,6 +43,9 @@ The review reports structured reflection as reflection guided by question cues, 
 
 - [Reflective techniques in healthcare education are associated with learning, changed attitudes, and organisational-level impact](../claims/reflective-techniques-associated-with-learning.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Calm and Honest Reflection](calm_and_honest_reflection.md)

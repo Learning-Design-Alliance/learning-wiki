@@ -46,6 +46,9 @@ The review describes problem-based learning as “a student-centered approach in
 
 - [A combination of learning approaches can significantly improve students' STEM learning and performance](../claims/combination-approach-improves-stem-learning.md) [+W]
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use inquiry-based learning starting from children's everyday experiences](stem-inquiry-based-learning-strategy.md)

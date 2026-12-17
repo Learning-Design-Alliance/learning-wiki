@@ -41,6 +41,9 @@ The workshop used Zoom polling at the outset to gauge which interactive tools pa
 
 - [The workshop increased participants' self-reported familiarity and comfort with using interactive tools for online teaching](../claims/workshop-increased-familiarity-comfort-interactive-tools.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Pre-assessment
+
 ## Related Strategies
 - 
 

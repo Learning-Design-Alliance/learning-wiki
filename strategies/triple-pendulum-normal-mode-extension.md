@@ -41,6 +41,9 @@ An extension in which students predict the normal modes of three coupled pendula
 
 - [Constructive learning beats active and passive learning](../claims/constructive-learning-beats-active-passive.md) [+W]
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out Predict, Observe
+
 ## Related Strategies
 
 - Variable Coupling Pendulum Apparatus

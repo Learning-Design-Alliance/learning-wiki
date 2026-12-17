@@ -45,6 +45,9 @@ The article recommends designing laboratory classes so students "work in small g
 - [Most students expressed positive attitudes toward ILC tasks, integration, and laboratory procedures](../claims/ilc-positive-student-perceptions.md) [+W]
 - [Students show significant short-term knowledge gains in integrated laboratory classes covering liver function tests and adrenal function](../claims/ilc-significant-pre-posttest-gains.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 - 
 

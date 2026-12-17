@@ -59,6 +59,9 @@ Self-knowledge is the foundation of [Self-Regulated Learning](../theories/self-r
 4. **Set a goal and choose a strategy.** Students commit to a specific, short-cycle goal and select a study or learning strategy to test.
 5. **Feed forward and revisit.** Provide [Coaching](../elements/coaching.md) or feedback on the attempt, then repeat the cycle; over time, transfer ownership of monitoring from teacher to student.
 
+## Related Patterns
+- [Self-Directed Learning](../patterns/self-directed-learning.md): carries out Probe readiness
+
 ## Related Strategies
 - Goal-setting conferences — the natural next step once students can name their needs
 - Portfolio assessment — accumulates the evidence students need for accurate self-appraisal

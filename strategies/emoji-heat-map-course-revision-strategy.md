@@ -47,6 +47,9 @@ The article recommends that instructional teams use the emoji heat map to decide
 - [Instructors found the heat map better aligned with sections they believed students found interesting (4.4) than difficult (3.6)](../claims/heat-map-alignment-interesting-vs-difficult.md) [~W]
 - [Special-issue evidence: a knowledge-graph-enriched legal-writing textbook led to better learning outcomes than baselines, and aggregated emoji annotations helped teachers identify challenging text](../claims/special-issue-textbook-enhancements-outcomes.md) [+M]
 
+## Related Patterns
+- [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): carries out Just-in-time review
+
 ## Related Strategies
 - Emoji Heat Map Notabene
 

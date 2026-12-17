@@ -43,6 +43,9 @@ The paper recommends medical schools annually ask graduating students and facult
 - [Only about 7% of students self-refer to remediation programs](../claims/seven-percent-self-refer-remediation.md) [+W]
 - [Early identification with warnings and probation increased use of support services, and one-on-one remediation predicted completion of preclerkship studies](../claims/early-identification-supportive-services-completion.md) [+W]
 
+## Related Patterns
+- [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe
+
 ## Related Strategies
 
 - [Replace deficit-framed remediation language with conditioning and qualification-standard terminology](destigmatizing-remediation-language.md)

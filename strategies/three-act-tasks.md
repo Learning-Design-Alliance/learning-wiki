@@ -57,6 +57,9 @@ Three Act Tasks operationalize the sequencing insight that learners learn more f
 3. **Act 3 — Resolution and comparison.** Play the reveal video; students compare their computed answer to the actual outcome and diagnose discrepancies. Sequence student solutions from common to sophisticated and connect them to the target mathematics.
 4. **Sequel (optional).** Pose a follow-up question in the same context to consolidate and extend ([Application](../elements/application.md) of the just-built model).
 
+## Related Patterns
+- [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Estimation 180-style warm-ups](estimation-warm-ups.md) — daily low-stakes estimation routines that build the number sense Three Act Tasks draw on *(page not yet written)*

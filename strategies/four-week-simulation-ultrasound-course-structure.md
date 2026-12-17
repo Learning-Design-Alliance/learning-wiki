@@ -45,6 +45,9 @@ The article's training program delivered 20 hours over four weeks: a 1-hour week
 - [Final-year medical students' theoretical exam scores rose from 7.9 ± 2.2 to 17.1 ± 1.6 after simulation-based ultrasound training, in one uncontrolled pre-post study](../claims/simulation-ultrasound-training-improves-theory-scores.md) [+W]
 - [Every topic area of the theoretical exam improved significantly, with the largest absolute gains in basic ultrasound physics and the FAST exam](../claims/theory-topic-subscore-gains.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Learn (build knowledge), Practice (rehearse with feedback), Prove (assess to standard)
+
 ## Related Strategies
 
 - [Structured 12-hour simulator-based ultrasound training program in individual hands-on sessions over six weeks](structured-12-hour-sim-ut-program.md)

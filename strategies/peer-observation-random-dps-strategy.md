@@ -47,6 +47,9 @@ The article recommends matching the DP mode to the skill: for history-taking, wh
 - [SDTM improved long-term practical skill performance on the CMLE nine months later (d = 0.47)](../claims/sdtm-improved-long-term-cmle-practical-skills.md) [+M]
 - [SDTM showed no significant short-term advantage in operating skill scores (d = 0.39)](../claims/sdtm-no-short-term-operating-skill-advantage.md) [~M]
 
+## Related Patterns
+- [Error-Embedded Simulation (Room of Horrors)](../patterns/error-embedded-simulation.md): carries out Hunt and document
+
 ## Related Strategies
 
 - [Sequence DP training from emotion regulation and foundational skills to higher-order skills](dp-emotion-regulation-first-sequencing.md)

@@ -42,6 +42,9 @@ The study's design—three preparation sessions at fixed one-week intervals with
 - [Improvement in overall scores did not differ significantly between digital and conventional training groups](../claims/no-group-session-interaction-overall-scores.md) [+W]
 - [Overall occlusal rest seat preparation scores improved significantly across three repeated practice sessions in both training groups](../claims/overall-scores-improve-across-repeated-rest-seat-sessions.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Schedule preclinical simulation sessions in the first weeks of the semester, before clinical placement](preclinical-simulation-before-clinical-placement.md)

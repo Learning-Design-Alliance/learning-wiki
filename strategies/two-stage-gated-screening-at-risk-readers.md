@@ -43,6 +43,9 @@ The article recommends a screening approach in which an initial reading screen i
 - [Early screening benchmark status predicts later performance: most beginning-of-year at-risk students stay at risk, and meeting benchmarks by end of grade 1 is associated with much higher grade 3 MCAS odds](../claims/massachusetts-early-benchmark-status-predicts-later-mcas.md) [+W]
 - [The percentage of students who stay at risk across time periods increases across grade levels K–3](../claims/staying-at-risk-increases-with-grade-level.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Response To Intervention](response-to-intervention.md)

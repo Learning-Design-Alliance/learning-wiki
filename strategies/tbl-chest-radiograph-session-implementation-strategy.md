@@ -47,6 +47,9 @@ The article describes a specific implementable TBL session structure for radiogr
 - [TBL students attribute self-efficacy to peer discussion while lecture students attribute it to practice cases and systematic approach](../claims/tbl-peer-discussion-vs-lecture-practice-cases-self-efficacy.md) [+W]
 - [Individual readiness assurance tests (i-RATs) in pre-clinical TBL are almost universally MCQ-based, mostly closed-book, typically 5 to 30 items lasting 10 to 30 minutes](../claims/irat-mcq-closed-book-5-30-items.md) [~W]
 
+## Related Patterns
+- [Team Based Learning](../patterns/team-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Expand TBL across diagnostic imaging modalities including CT, musculoskeletal radiographs, and ultrasound](expand-tbl-across-imaging-modalities-strategy.md)

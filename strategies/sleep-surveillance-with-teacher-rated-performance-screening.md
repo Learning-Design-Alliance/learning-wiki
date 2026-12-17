@@ -48,6 +48,9 @@ The article recommends monitoring sleep and its school-performance correlates in
 - [Short sleep duration (<9 hours) at follow-up is associated with impaired academic achievement, while baseline sleep duration did not significantly predict later school performance](../claims/short-sleep-duration-academic-achievement-longitudinal.md) [+W]
 - [Persistent sleep problems (DIMS at both ages 7–9 and 11–13) are associated with higher odds of poor academic performance even after adjusting for mental health, gender, pubertal status and SES (observational; cannot show cause)](../claims/persistent-dims-poor-academic-performance.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Use school-based, nightmare-focused screening and intervention as an accessible first-line entry point for trauma-related sleep problems in students](school-based-nightmare-focused-first-line-entry.md)

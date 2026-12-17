@@ -57,6 +57,9 @@ Wise feedback works because critical feedback is ambiguous: learners — especia
 4. Provide a revision opportunity so the feedback can be acted on immediately.
 5. Repeat the framing consistently across the term so it becomes a credible pattern, not a one-off.
 
+## Related Patterns
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out Expert feedback
+
 ## Related Strategies
 
 - [Action-Oriented Feedback](action-oriented-feedback.md) — supplies the substantive, actionable critique that wise framing wraps

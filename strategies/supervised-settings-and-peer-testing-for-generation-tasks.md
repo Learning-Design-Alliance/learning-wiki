@@ -43,6 +43,9 @@ Because generative AI can produce notes and MCQs outside class, the authors prop
 - [The absence of an exam-performance difference is interpreted via distinct cognitive pathways: NT supporting organisation and rehearsal, MCQ creation demanding deeper generative processing offset by higher cognitive load for novices](../claims/cognitive-accounts-of-null-nt-mcq-difference.md) [~W]
 - [Students who began the sequence with MCQ creation showed a higher preference for the MCQ method than those who began with note-taking](../claims/mcq-first-order-increases-mcq-preference.md) [+W]
 
+## Related Patterns
+- [Scaffolded Student Question Authoring](../patterns/scaffolded-student-question-authoring.md): carries out Author questions
+
 ## Related Strategies
 
 - [Use LLMs as faculty-supervised adjuncts for automated MCQ pretesting and formative feedback](llm-faculty-supervised-mcq-pretesting-feedback.md)

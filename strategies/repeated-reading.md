@@ -95,6 +95,9 @@ Repeated reading builds fluency by strengthening the orthographic representation
 6. Follow with a brief comprehension check or discussion so speed does not displace meaning.
 7. Rotate to a new passage at a slightly higher difficulty as criteria are consistently met ([Adaptive Difficulty](../elements/adaptive-difficulty.md)).
 
+## Related Patterns
+- [Structured High-Dosage Tutoring Cycle](../patterns/structured-high-dosage-tutoring-cycle.md): carries out Familiar warm-up
+
 ## Related Strategies
 
 - Wide independent reading — the long-term complement; repeated reading builds specific word automaticity, volume of reading builds breadth

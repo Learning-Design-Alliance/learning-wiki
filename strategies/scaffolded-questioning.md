@@ -58,6 +58,9 @@ Scaffolded questioning operationalizes [Scaffolding](../principles/scaffolding.m
 4. **Respond contingently.** On errors, offer a hint, a simpler case, or a counterexample — never the answer — adjusting to the learner's current position [Contingent, responsive scaffolding improves learning outcomes.](../claims/contingent-scaffolding-improves-learning.md) [+S].
 5. **Fade the support.** As learners begin answering at the higher levels, hand over the questioning itself — asking them to justify, then to generate questions for peers ([Reciprocal Teaching](../elements/reciprocal-teaching.md)).
 
+## Related Patterns
+- [Socratic Tutoring Dialogue](../patterns/socratic-tutoring-dialogue.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — the opening questions of a scaffolded sequence serve this function

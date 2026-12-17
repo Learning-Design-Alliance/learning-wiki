@@ -43,6 +43,9 @@ To sustain a long-term commitment to youth independent of grant funding, scholar
 
 - [Mentoring interventions modestly predict positive youth outcomes, effects do not deteriorate over time, and programs are more effective when mentors take advocacy and teaching roles and youth are matched on similarity of interests.](../claims/mentoring-interventions-modest-effects-sustained-with-advocacy.md) [+W]
 
+## Related Patterns
+- [Service-Learning](../patterns/service-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Sustain district mental health initiatives by braiding grant funding into annual plans, ongoing surveys, and reimbursement streams](braided-funding-sustainability-school-mental-health.md)

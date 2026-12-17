@@ -58,6 +58,9 @@ Well-designed performance tasks sit at the intersection of [Authentic Assessment
 5. **Plan feedback cycles.** Build in at least one draft-and-revise cycle with [feedback](../elements/feedback.md) against the rubric, so the task functions as [assessment for learning](../principles/assessment-for-learning.md), not just measurement.
 6. **Pilot and calibrate scoring.** Test the task, have multiple raters score sample work, and revise the rubric where judgments diverge.
 
+## Related Patterns
+- [Authentic Assessment](../patterns/authentic-assessment.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Case-Based Learning](case-based-learning.md) — a common performance-task format built around realistic cases

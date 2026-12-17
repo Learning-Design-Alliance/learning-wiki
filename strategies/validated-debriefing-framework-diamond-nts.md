@@ -42,6 +42,9 @@ The authors recommend that the NoTSUS curriculum's debriefing be conducted with 
 
 - [Participants' NoTSUS scores improved significantly across the four simulation scenarios in each session, with the largest gain between sessions 1 and 3](../claims/notsus-improvement-across-scenarios.md) [+W]
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Use familiar debriefing frameworks (PEARLS, the Diamond, Scottish centre debrief model, Gather-Analyze-Summarize) to structure meta-debriefing conversations and role-model ideal debriefing behaviors](framework-structured-meta-debriefing-strategy.md)

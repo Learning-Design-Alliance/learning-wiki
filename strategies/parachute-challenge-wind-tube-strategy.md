@@ -36,6 +36,9 @@ Using the Tubora DIY wind tube (a fan and transparent plastic tube), groups rece
 ### Target Learning Goals
 - Aerodynamics, drag forces, flight, and the engineering design process
 
+## Related Patterns
+- [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Build a functional Yagi ground-station antenna from makeshift materials with an empirically tuned driven element](makeshift-yagi-antenna-construction.md)

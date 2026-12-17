@@ -42,6 +42,9 @@ The article recommends a triaging process in which new facilitators of complex b
 - [Facilitators reported that real delivery experience, not role-play training alone, was needed to become confident and competent](../claims/experiential-learning-facilitator-competence.md) [+W]
 - [Reflective practice, supported by individual and group supervision, helped facilitators learn from rather than be derailed by challenging cases](../claims/reflective-practice-supervision-challenging-cases.md) [+W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Supervised authentic practice
+
 ## Related Strategies
 - 
 

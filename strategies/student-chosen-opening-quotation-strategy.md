@@ -43,6 +43,9 @@ A specific implementable routine from the formative experiment: during the pedag
 - [The experimental group showed increased motivation and improved communication skills after citation-based lessons, while the control group remained virtually unchanged](../claims/citation-lessons-motivation-communication-gains.md) [+W]
 - [A series of lessons using citations raised senior students' proficiency in using quotations, with 85% of the experimental group reaching the high level versus none in the control group](../claims/citation-lessons-raise-quotation-proficiency.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Bridge-in
+
 ## Related Strategies
 
 - [Bell Ringer](bell-ringer.md)

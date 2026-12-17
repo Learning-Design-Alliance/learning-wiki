@@ -41,6 +41,9 @@ The report recommends that educators use English proficiency screener data as ea
 
 - [Low English proficiency screener scores in pre-k relate to lower academic performance but not to attendance](../claims/low-screener-scores-performance-not-attendance.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 - 
 

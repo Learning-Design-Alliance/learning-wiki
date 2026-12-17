@@ -37,6 +37,9 @@ The Fluency Formula™ Assessment System "allows teachers to assess student flue
 ### Target Learning Goals
 - oral reading fluency measured as words correct per minute
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Progress Monitoring
+
 ## Related Strategies
 
 - [Curriculum Based Measurement](curriculum-based-measurement.md)

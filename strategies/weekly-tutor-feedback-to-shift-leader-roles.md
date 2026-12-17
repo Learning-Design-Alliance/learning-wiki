@@ -43,6 +43,9 @@ The article's authors propose extending the study to test whether weekly tutor f
 - [Natasha was much more active as a leader than Logan, and her greater activity came with fewer negative codes both proportionally and in pure numbers](../claims/natasha-more-active-than-logan.md) [+W]
 - [The two tutor-labeled leaders differed in their negative-to-positive code ratios, with Natasha's maximum ratio at 1 negative code to 4 positive codes versus Logan's maximum of 1 to 2](../claims/negative-positive-code-ratio-comparison.md) [+W]
 
+## Related Patterns
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out Expert feedback
+
 ## Related Strategies
 
 - [Empowering Students as Leaders](empowering_students_as_leaders.md)

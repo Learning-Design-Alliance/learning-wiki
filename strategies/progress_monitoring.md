@@ -59,6 +59,9 @@ Progress monitoring operationalizes [Assessment for Learning](../principles/asse
 5. Apply a decision rule: e.g., 4 consecutive points below aim line triggers an instructional change, not more of the same ([Coaching](../elements/coaching.md), [Adaptive Difficulty](../elements/adaptive-difficulty.md)).
 6. After the change, continue monitoring to verify the intervention worked; fade probe frequency as growth stabilizes ([Fading](../elements/fading.md)) [Fading support promotes transfer of responsibility.](../claims/fading-support-promotes-transfer-of-responsibility.md) [+M].
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Progress Monitoring
+
 ## Related Strategies
 
 - [Formative Assessment](../patterns/formative-assessment.md) — the broader practice of eliciting and using evidence; progress monitoring is its longitudinal, quantified form

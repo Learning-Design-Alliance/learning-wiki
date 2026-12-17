@@ -62,6 +62,9 @@ Makerspaces enact constructionist claims that learning is deepest when learners 
 5. Run peer critique and public sharing of artifacts to create authentic audiences and purposes for the work.
 6. Require reflection or documentation connecting the artifact to the underlying concepts, so making does not remain purely procedural.
 
+## Related Patterns
+- [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Project-Based Learning](project-based-learning-pbl.md) — makerspaces are a common venue; PBL supplies the sustained inquiry framing that open making often lacks

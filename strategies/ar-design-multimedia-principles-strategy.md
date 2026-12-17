@@ -46,6 +46,9 @@ The review recommends designing AR physics applications in line with Mayer's cog
 - [Students who used AR in STEM had improved outcomes compared to those who received traditional instruction, per the Mystakidis et al. review](../claims/ar-stem-improved-outcomes-vs-traditional.md) [+W]
 - [Most AR applications in STEM include simulations or exploratory activities, provide mainly visual learning experiences, and can often lead to cognitive overload](../claims/ar-stem-simulations-visual-overload.md) [+W]
 
+## Related Patterns
+- [Multimedia Learning](../patterns/multimedia-learning.md): carries out Configure the candidate
+
 ## Related Strategies
 
 - [Multimedia Design](multimedia-design.md)

@@ -42,6 +42,9 @@ For instructors devoting more time to orbital dynamics, the article lists advanc
 - [KSP lets students see orbital mechanics happen in real time, experiment with complex missions independently, and learn from mistakes in a low-stakes environment](../claims/ksp-real-time-sandbox-conclusion.md) [+W]
 - [Playing in KSP's accurate orbital sandbox enables intuitive, real-time discovery of Kepler's laws with more direct control than traditional applets](../claims/ksp-sandbox-intuitive-kepler-discovery.md) [+W]
 
+## Related Patterns
+- [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): carries out Simulate
+
 ## Related Strategies
 
 - [Step through three Kepler's-law problems live in KSP during a single lecture period](ksp-kepler-lecture-demonstration-sequence.md)

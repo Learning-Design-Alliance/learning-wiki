@@ -62,6 +62,9 @@ Socratic questioning works because generating an answer forces deeper processing
 
 - [Meta-procedural requests are prominent in student discourse with a Socratic AI tutor: Next Step Guidance is the second-most common discourse move despite the tutor being designed not to direct students](../claims/meta-procedural-requests-socratic-ai-tutor.md) [~W]
 
+## Related Patterns
+- [Socratic Tutoring Dialogue](../patterns/socratic-tutoring-dialogue.md): carries out Elicit reasoning
+
 ## Related Strategies
 
 - [Think-Aloud Modeling](../strategies/think-aloud-modeling.md) — the complementary expert-side disclosure; Socratic questioning elicits learner reasoning, think-alouds model expert reasoning

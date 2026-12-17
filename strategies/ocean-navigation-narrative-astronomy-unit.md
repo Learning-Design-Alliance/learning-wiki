@@ -46,6 +46,9 @@ The first proposal teaches space and time concepts "through traditional examples
 
 - [Students learning astronomy topics fail to relate theoretical information with what they experience in the world around them](../claims/astronomy-students-fail-relate-theory-to-experience.md) [+W]
 
+## Related Patterns
+- [Narrative-Based Learning](../patterns/narrative-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Night-sky field test where students apply their circumpolar maps and stellar compass under real conditions](night-sky-field-application-strategy.md)

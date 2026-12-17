@@ -47,6 +47,9 @@ The article recommends raising awareness of PSU's potential negative impact on a
 - [All available evidence on the PSU–achievement relationship is cross-sectional, preventing causal conclusions](../claims/psu-achievement-evidence-cross-sectional-only.md) [~M]
 - [The PSU–achievement relationship is not significantly moderated by sex, region, age, year of publication, study quality, achievement indicator, PSU assessment format, or publication status](../claims/psu-achievement-link-robust-to-methodological-demographic-moderators.md) [~M]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Make students aware of the negative impact of social network addiction and identify and follow up students prone to addiction](identify-and-follow-up-students-prone-to-addiction.md)

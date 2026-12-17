@@ -42,6 +42,9 @@ Because a single blended or face-to-face session did not prevent rapid decay of 
 - [Low-dose, high-frequency ALS training yields higher overall simulation-based resuscitation performance scores at 12 months than annual full-day training](../claims/ldhf-als-higher-overall-performance-12-months.md) [+W]
 - [Defibrillation-related and CPR-related domain scores are also significantly higher after low-dose high-frequency ALS training](../claims/ldhf-als-defibrillation-cpr-domain-gains.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Use spaced repetition sessions to mitigate skill decay in high-acuity, low-occurrence procedural skills](spaced-repetition-high-acuity-skills-strategy.md)

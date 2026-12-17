@@ -41,6 +41,9 @@ The article concludes that a one-off MI training embedded in a comprehensive pro
 - [Overall BECCI-rated MI skill use showed no significant difference between trained and untrained nurses at one-year follow-up](../claims/becci-overall-no-significant-difference.md) [+W]
 - [Nurses trained in motivational interviewing improved on only 2 of 24 MI skills at one-year follow-up compared to untrained controls](../claims/mi-training-two-of-24-skills-improved-one-year.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain
+
 ## Related Strategies
 
 - [Provide simultaneous and continuous supervision and support to sustain training effectiveness](continuous-supervision-support-training-effectiveness.md)

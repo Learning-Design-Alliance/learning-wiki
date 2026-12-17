@@ -45,6 +45,9 @@ The article recommends using a 3D printing technique to create lifelike simulati
 - [All training groups improved repair times with repeated exposure to the simulator](../claims/repeated-exposure-improves-durotomy-repair-times.md) [+W]
 - [More senior trainees outperform junior residents on first attempt at simulated durotomy repair, supporting the simulator's validity](../claims/senior-surgeons-outperform-juniors-first-attempt-durotomy-simulator.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Provide user-controlled intradural pressure and variable tear locations to tailor simulation difficulty](adjustable-difficulty-user-controlled-intradural-pressure.md)

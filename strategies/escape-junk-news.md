@@ -53,6 +53,9 @@ The strategy converts expert source-evaluation into a compact, memorable schema,
 4. Compare verdicts across groups and resolve disagreements by returning to the text — disagreements create productive [cognitive disequilibrium](../claims/cognitive-disequilibrium-motivates-conceptual-change.md) [+M].
 5. Fade the checklist: students evaluate new stories without the scaffold, then justify their reasoning in writing.
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 - [A Finder's Guide to Facts](a_finders_guide_to_facts.md) — a complementary framework for fact-checking claims rather than whole stories
 - [3-Source Rule](3-source_rule.md) — a verification routine that operationalizes the Evidence and Source lenses

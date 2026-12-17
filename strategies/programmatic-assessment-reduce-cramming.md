@@ -42,6 +42,9 @@ This strategy responds to the article's finding that exam proximity, not intenti
 - [Both groups shifted from information-collection strategies toward retrieval-based strategies as the exam approached](../claims/strategy-use-shifts-toward-retrieval-near-exam.md) [+W]
 - [Formulating implementation intentions did not increase university students' use of distributed practice during a four-week course](../claims/implementation-intentions-no-increase-distributed-practice.md) [~W]
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Low-stakes quiz
+
 ## Related Strategies
 
 - [Cramming](cramming.md)

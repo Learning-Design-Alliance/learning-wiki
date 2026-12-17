@@ -37,6 +37,9 @@ This strategy designs assessments as sequences of interconnected tasks with guid
 ### Target Learning Goals
 - Higher-order thinking, authentic documentation practices, academic integrity
 
+## Related Patterns
+- [Declared-Use Process Assessment](../patterns/declared-use-process-assessment.md): carries out Documented drafting
+
 ## Related Strategies
 
 - [Ongoing Feedback](ongoing_feedback.md)

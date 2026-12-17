@@ -40,6 +40,9 @@ The article recommends structuring SEL programs according to the four CASEL impl
 
 - [SEL programs improve social emotional skills](../claims/sel-programs-improve-social-emotional-skills.md) [+M]
 
+## Related Patterns
+- [Social Emotional Learning](../patterns/social-emotional-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Design skill-training programs following the SAFE practices: sequenced, active, focused and explicit](safe-sequenced-active-focused-explicit-practices.md)

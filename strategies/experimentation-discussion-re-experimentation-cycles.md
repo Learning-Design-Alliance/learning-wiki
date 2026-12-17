@@ -43,6 +43,9 @@ The article's closing recommendation is that teachers "Encourag[e] cycles of exp
 - [Cultivating AI intuition safeguards against technological overreliance and erosion of critical thinking (theoretical argument)](../claims/ai-intuition-safeguard-against-overreliance.md) [+W]
 - [Students' overreliance on generative AI can limit development of critical thinking skills when AI replaces rather than scaffolds learner reasoning](../claims/generative-ai-overreliance-limits-critical-thinking-development.md) [+W]
 
+## Related Patterns
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Reaffirm learning-by-making through STEAM tinkering and critical AI literacy to cultivate epistemic resilience](steam-tinkering-critical-ai-literacy-strategy.md)

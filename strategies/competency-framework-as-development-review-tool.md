@@ -39,6 +39,9 @@ The article recommends that the framework be used as a developmental instrument 
 ### Affordances
 - [Hna Haemophilia Nurse Competency Framework](../products/uk-haemophilia-nurses-association-competency-framework.md)
 
+## Related Patterns
+- [Competency-Based Learning](../patterns/competency-based-learning.md): carries out Elicit a starting response
+
 ## Related Strategies
 
 - [Use competency frameworks and assessment tools to structure nurse training in biologics management](competency-framework-strategy-nurse-biologics-training.md)

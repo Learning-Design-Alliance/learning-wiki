@@ -53,6 +53,9 @@ The course strategy has each student in a large class rate two of 150 preselecte
 - [Student research in the course led to publications in journals, with participating medical students as first authors](../claims/student-research-course-publication-output.md) [+W]
 - [Journal club activities are reported to enhance critical appraisal skills and confidence among pharmacy students](../claims/journal-clubs-enhance-critical-appraisal-pharmacy-students.md) [+W]
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 
 - [Use rubric-scored feedback plus self-assessment and satisfaction checks to develop critical-appraisal skills](rubric-feedback-self-assessment-strategy.md)

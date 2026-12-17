@@ -40,6 +40,9 @@ Among the article's recommendations for taking advantage of children's evolved l
 
 - [Evolutionary theory can inform more-enlightened teaching methods yielding more enjoyable and successful learning](../claims/evolutionary-theory-informs-teaching-methods.md) [+W]
 
+## Related Patterns
+- [Physically Active Lessons](../patterns/physically-active-lessons.md): carries out the whole pattern
+
 ## Related Strategies
 - 
 

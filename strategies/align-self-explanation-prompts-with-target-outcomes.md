@@ -49,6 +49,9 @@ The article recommends that educators prompt self-explanation of content known t
 - [Self-explanation promotes transfer of general patterns but can reduce recall of details and cause overgeneralization](../claims/self-explanation-improves-transfer-reduces-detail-recall.md) [~M]
 - [Students who self-explain worked examples learn more effectively than those who do not, and the quality of self-explanations relates to explaining deep structure](../claims/self-explanation-effect-worked-examples.md) [+W]
 
+## Related Patterns
+- [Develop Understanding](../patterns/develop-understanding.md): carries out Guide with self-explanation
+
 ## Related Strategies
 
 - [Clear Structure](../principles/clear-structure.md)

@@ -43,6 +43,9 @@ The review recommends simulation to improve non-technical skills for undertaking
 
 - [In simulated ward rounds, junior surgical residents leading a SWR manage fewer integral issues and commit more adverse events than senior residents](../claims/junior-residents-simulated-swr-fewer-issues.md) [+W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Integrate hybrid simulation into clinical skills curricula to concurrently train communication and technical skills in a safe, repeatable environment](integrate-hybrid-simulation-clinical-skills-curricula.md)

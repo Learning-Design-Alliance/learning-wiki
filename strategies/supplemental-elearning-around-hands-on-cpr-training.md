@@ -42,6 +42,9 @@ Because CPR is a psychomotor skill for which hands-on clinical training is more 
 - [Blended learning CPR education does not produce a statistically significant between-group difference in CPR self-efficacy](../claims/blended-cpr-self-efficacy-null-between-group.md) [~W]
 - [Within the intervention group, knowledge, all three attitude components, and self-efficacy rose from pre-test to post-test after blended learning CPR education](../claims/blended-cpr-within-group-gains.md) [~W]
 
+## Related Patterns
+- [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Supplement practice-based training with synchronous and blended e-learning while retaining in-person clinical experiences](blended-synchronous-elearning-supplement-clinical-training.md)

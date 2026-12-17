@@ -36,6 +36,9 @@ The article recommends using readiness assurance tests, particularly the IRAT, a
 ### Target Learning Goals
 - preparation for comprehensive pharmacy calculations assessments
 
+## Related Patterns
+- [Frequent Cumulative Testing Cycle](../patterns/frequent-cumulative-testing-cycle.md): carries out Low-stakes quiz
+
 ## Related Strategies
 
 - [Incorporate practical and procedural knowledge into the Readiness Assessment Test](include-procedural-knowledge-in-rat.md)

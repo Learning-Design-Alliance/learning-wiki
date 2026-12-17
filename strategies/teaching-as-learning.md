@@ -85,6 +85,9 @@ What determines size of benefit is what the tutor actually does while teaching. 
 6. **Check accuracy afterwards.** Review the explanations against a canonical account, publicly correcting shared errors ([Feedback](../elements/feedback.md)).
 7. **Rotate the role.** Over a unit, ensure every learner teaches, since the benefit belongs to whoever is doing the explaining.
 
+## Related Patterns
+- [Peer Teaching](../patterns/peer-teaching.md): carries out the whole pattern
+
 ## Related Strategies
 - [Peer Tutoring](peer-tutoring.md) — the institutional form of this strategy, with the tutor as the intended beneficiary [Peer Tutoring Improves Achievement](../claims/peer-tutoring-improves-achievement.md) [+S]
 - [Cross-Age Tutoring](cross-age-tutoring.md) — an older learner teaches a younger one, raising accountability without raising peer exposure

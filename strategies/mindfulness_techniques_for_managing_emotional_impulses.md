@@ -57,6 +57,9 @@ Mindfulness practice targets the attentional and regulatory substrate on which a
 4. **Teach an in-the-moment protocol.** Train a portable routine (e.g., STOP) learners can deploy during frustration, not only at scheduled times.
 5. **Debrief occasionally.** Brief [Check-in](../elements/check-in.md) conversations about when the technique helped build learners' own case for using it, supporting ownership [Autonomy supports intrinsic motivation.](../claims/autonomy-supports-intrinsic-motivation.md) [+S].
 
+## Related Patterns
+- [Stress Inoculation Training](../patterns/stress-inoculation-training.md): carries out Skill acquisition and rehearsal
+
 ## Related Strategies
 
 - ['What's My Emotion?' Game Check-in](whats_my_emotion_game_check-in.md) — builds the emotion vocabulary that noticing-and-naming depends on

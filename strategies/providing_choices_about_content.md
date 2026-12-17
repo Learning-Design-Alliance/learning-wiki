@@ -58,6 +58,9 @@ Content choice supports motivation primarily through autonomy: perceived self-de
 5. Set scope boundaries with the learner: time, sources, and depth ([Check-ins](../principles/check-ins.md) at agreed milestones)
 6. Assess against the shared criteria, not the topic, and include a reflection on the quality of the choice itself ([Assessment](../elements/assessment.md))
 
+## Related Patterns
+- [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): carries out Elicit questions
+
 ## Related Strategies
 
 - Activating prior knowledge — helps learners judge which content options they are equipped to pursue

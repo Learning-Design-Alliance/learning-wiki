@@ -44,6 +44,9 @@ Based on the null learning result and reduced Attractiveness, the authors recomm
 - [Reflection prompts in an interactive AI-generated podcast significantly reduced perceived Attractiveness compared to the standard podcast condition](../claims/reflection-prompts-reduced-attractiveness-ai-podcasts.md) [-W]
 - [Reflection prompts produced no significant difference in perceived Stimulation between the interactive AI-generated podcast conditions](../claims/reflection-prompts-no-stimulation-difference-ai-podcasts.md) [~W]
 
+## Related Patterns
+- [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Embedded prompt
+
 ## Related Strategies
 
 - [Use a binary one-shot LLM evaluation of spoken reflections as a gate on podcast progress](binary-llm-reflection-gate-strategy.md)

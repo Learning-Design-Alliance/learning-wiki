@@ -36,6 +36,9 @@ The editors recommend that authors mature a paper through a sequence of lower-st
 ### Target Learning Goals
 - improving the quality and maturity of research papers through iterative peer feedback
 
+## Related Patterns
+- [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Authentic Audiences and Purposes](authentic_audiences_and_purposes.md)

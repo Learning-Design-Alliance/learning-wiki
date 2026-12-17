@@ -58,6 +58,9 @@ Expectation communication works primarily through learner self-efficacy: express
 5. Express belief explicitly and credibly — tie statements of expectation to specific evidence of the learner's progress.
 6. Use regular [Check-Ins](../principles/check-ins.md) to verify that learners are experiencing the tasks as challenging-but-achievable.
 
+## Related Patterns
+- [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner
+
 ## Related Strategies
 
 - Growth Mindset Messaging — the belief-in-malleability framing that makes positive expectations credible

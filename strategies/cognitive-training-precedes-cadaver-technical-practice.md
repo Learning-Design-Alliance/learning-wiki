@@ -38,6 +38,9 @@ The article recommends that cognitive preparation precede technical skills train
 ### Target Learning Goals
 - Effective acquisition of laparoscopic technical skills with retained trainee autonomy
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 
 - [Combine instructional video viewing with hands-on practice on a 3D-printed procedure-specific model before live performance](video-plus-3d-printed-model-training-strategy.md)

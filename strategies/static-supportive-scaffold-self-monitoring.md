@@ -41,6 +41,9 @@ For settings where adaptivity cannot be implemented, the article offers a fallba
 - [The presence of the extended checklist increased self-monitoring regardless of whether it was tailored (post hoc)](../claims/extended-checklist-presence-increased-self-monitoring.md) [+W]
 - [Tailored supportive information reduced self-monitoring and tailored procedural information reduced help-seeking, rather than increasing them (exploratory)](../claims/tailored-scaffolding-reduced-self-monitoring-help-seeking.md) [-W]
 
+## Related Patterns
+- [Self-Regulated Learning](../patterns/self-regulated-learning.md): carries out Prompt at natural pauses
+
 ## Related Strategies
 
 - [Co-design adaptive game-based learning with educators and developers from the outset; use static supportive scaffolds when adaptivity is not feasible](codesign-adaptive-gbl-from-outset-strategy.md)

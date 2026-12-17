@@ -37,6 +37,9 @@ The article warns that grouping students from different levels together can prod
 - Learning motivation
 - Learning attitude
 
+## Related Patterns
+- [Gamified Team Competition](../patterns/gamified-team-competition.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Structure beginner sport training as three parallel conditions: full combination, mental training with food monitoring, and competition participation](three-condition-diet-mental-training-comparison-strategy.md)

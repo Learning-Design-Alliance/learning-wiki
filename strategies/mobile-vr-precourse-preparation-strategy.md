@@ -44,6 +44,9 @@ The article recommends assigning health care professionals a brief mobile VR sim
 - [Precourse digital preparation alone produced low overall pass rates on HBB skills assessments](../claims/low-precourse-pass-rates-digital-prep.md) [-W]
 - [Manikin-recorded ventilation metrics were similar between groups, with head-tilt ventilations numerically higher in the VR group but not significantly](../claims/manikin-ventilation-metrics-similar.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Learn
+
 ## Related Strategies
 
 - [Deliver flipped-learning pre-simulation briefing materials (short online videos plus a theory-based briefing form) before simulation practice](flipped-pre-simulation-briefing-strategy.md)

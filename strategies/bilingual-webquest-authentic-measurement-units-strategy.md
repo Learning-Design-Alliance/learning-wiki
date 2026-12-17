@@ -45,6 +45,9 @@ The article's implementable approach: because metric length units were already k
 - [Bilingual mathematics classes may support acquisition of mathematical knowledge by building technical terms in two language structures](../claims/bilingual-math-classes-two-language-term-building.md) [+W]
 - [A bilingual PrimarWebQuest on lengths is being investigated for its contribution to mathematical and linguistic learning at primary level](../claims/bilingual-primarwebquest-lengths-learning-contribution.md) [+W]
 
+## Related Patterns
+- [WebQuest](../patterns/webquest.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Sentence Frames And Starters](sentence-frames-and-starters.md)

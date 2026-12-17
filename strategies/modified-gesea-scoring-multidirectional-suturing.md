@@ -37,6 +37,9 @@ The article recommends assessing multidirectional stitching performance with a m
 ### Target Learning Goals
 - objective assessment of laparoscopic suturing proficiency
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 
 - [Use validated global rating scales with trained, expert raters and consensus sessions when generating ground truth for surgical AI skill assessment](trained-rater-consensus-sessions-ai-ground-truth.md)

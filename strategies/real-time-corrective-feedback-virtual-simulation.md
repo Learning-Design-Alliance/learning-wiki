@@ -37,6 +37,9 @@ The platform "incorporates formative assessments by providing immediate feedback
 - anatomical structure identification
 - retention of correct procedural information
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Timely Feedback](timely-feedback.md)

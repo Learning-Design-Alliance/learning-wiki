@@ -45,6 +45,9 @@ In the Educational Implications section the authors recommend that, in the absen
 - [By the end of first grade, 45% of treatment students versus 22% of comparison students were no longer at risk for mathematics difficulties on the spring TEMI-PM](../claims/tier2-numeracy-risk-status-reduction.md) [+M]
 - [The intervention produced no significant group differences on distal problem-solving measures, as the authors predicted because problem solving was not directly taught](../claims/no-problem-solving-transfer-gains.md) [~M]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Progress Monitoring, Targeted Small-Group Intervention
+
 ## Related Strategies
 
 - [Response To Intervention](response-to-intervention.md)

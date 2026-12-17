@@ -47,6 +47,9 @@ The article recommends establishing peer teaching as "an effective tool to stimu
 - [Students rate the live CCD format best among the three formats on subjective learning outcomes](../claims/live-ccd-best-subjective-learning-outcomes.md) [+W]
 - [Subjective learning outcomes correlate moderately with objective clinical reasoning performance at post-test and delayed post-test](../claims/subjective-outcomes-correlate-with-knowledge-application.md) [~W]
 
+## Related Patterns
+- [Case-to-Authentic-Practice Progression](../patterns/case-to-authentic-practice-progression.md): carries out Case analysis
+
 ## Related Strategies
 
 - [Recruit former participants with international backgrounds as peer tutors for international students](recruit-international-background-former-participants-as-tutors.md)

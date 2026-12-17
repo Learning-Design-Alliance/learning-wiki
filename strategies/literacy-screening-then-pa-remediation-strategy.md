@@ -44,6 +44,9 @@ The article recommends that Saudi universities administer EFL literacy tests to 
 - [Posttest scores of the phonological awareness treatment group were significantly higher than the control group's, with a large effect size](../claims/pa-posttest-outperforms-exposure-large-effect.md) [+W]
 - [Adult Saudi learners held positive attitudes toward phonological awareness instruction, preferring it to their prior schooling](../claims/positive-attitudes-toward-pa-instruction.md) [+W]
 
+## Related Patterns
+- [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
+
 ## Related Strategies
 
 - [Combine translation-based contrastive analysis with phonological-awareness instruction when teaching formulaic sequences](combine-pbi-tbi-chunk-instruction.md)

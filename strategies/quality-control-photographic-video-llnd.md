@@ -36,6 +36,9 @@ The review recommends incorporating quality control measures such as standardize
 ### Target Learning Goals
 - Standardizing surgical technique assessment in LLND training
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove
+
 ## Related Strategies
 
 - [Use risk-adjusted cumulative sum (RA-CUSUM) analysis to account for case-mix heterogeneity in learning curve assessment](ra-cusum-learning-curve-assessment.md)

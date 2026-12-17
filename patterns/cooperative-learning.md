@@ -98,6 +98,15 @@ Ask for three facts when the brief omits them: **the learners' age and experienc
 - *Which structure matters: group rewards tied to each member's learning, assigned roles, or interdependence of any kind?* [In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than methods without such rewards](../claims/cooperative-learning-group-rewards-and-individual-accountability.md) [+M]
 - *Does structured peer tutoring, a paired form of cooperative work, raise achievement, and does its structure matter?* [Peer Tutoring Improves Achievement](../claims/peer-tutoring-improves-achievement.md) [+S]
 
+## Phases and elements
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
+1. **Elicit individually first** (baseline): no wiki element named. Take a short individual response on the target before grouping, as the starting observation and later comparison.
+2. **Choose a group-worthy task** (design): [Group Work](../elements/group-work.md). Pick a task with something to explain, compare or reconcile so the group is genuinely needed.
+3. **Set interdependence and accountability** (structure): no wiki element named. Make the group's recognition depend on each member's individual learning and state in advance how each member will be checked.
+4. **Support the interaction** (scaffold): [Group Roles](../elements/group-roles.md). Assign or rotate roles, give talk supports, and monitor talk with process-level feedback.
+5. **Check each member individually** (assess): no wiki element named. Use a new task aligned with the objective, under the agreed aids, to check each member.
+6. **Reobserve and reflect** (revise): [Group Processing](../elements/group-processing.md). Reobserve at the stated horizon while groups reflect briefly on how they worked, revising the configuration if results disagree.
+
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-01 (maintainer's decision): claims this page cited before the 2026-10-01 rewrite, which kept only claims whose sources it had re-read. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 Claims this page cited before it was rewritten as a conditional model. They are evidence about the relationship, but none has yet been re-read against the model above; each says how far its own sources have been checked.
@@ -253,7 +262,6 @@ This pattern is scoped to small-group work where each member's individual learni
 - [Implement active learning techniques including peer collaboration, presentations, debates, and online discussion forums in writing and research instruction](../strategies/active-learning-techniques-writing-research-strategy.md)
 - [Make student oral presentations of laboratory results the central activity](../strategies/student-oral-talks-central-activity-strategy.md)
 - [Invest in cooperative learning methods such as Think-Pair-Share and Jigsaw to promote critical and creative thinking in higher education](../strategies/invest-in-cl-tps-jigsaw-cct.md)
-- [A set of seven Cooperative Learning activities for developing EFL oral fluency](../designs/seven-cooperative-learning-activities-efl-fluency.md)
 
 ## Key Sources
 - Johnson, D. W., & Johnson, R. T. (2009). An educational psychology success story: Social interdependence theory and cooperative learning. *Educational Researcher, 38*(5), 365–379. [doi:10.3102/0013189X09339057](https://doi.org/10.3102/0013189X09339057)

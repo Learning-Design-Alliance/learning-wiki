@@ -108,6 +108,9 @@ Morphological analysis converts vocabulary learning from rote memorization of th
 4. Guide learners to analyze unfamiliar words containing the target morpheme, then verify meaning in context.
 5. Fade support: move from worked examples to independent analysis during authentic reading, consistent with [Cognitive Load Management](../principles/cognitive-load-management.md) — decomposition is a temporary scaffold, not a permanent habit.
 
+## Related Patterns
+- [Part-Based Decomposition of Complex Terms](../patterns/part-based-decomposition-of-complex-terms.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — known morphemes serve as anchors for inferring new words

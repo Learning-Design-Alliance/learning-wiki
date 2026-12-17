@@ -36,6 +36,9 @@ Beyond training, the authors propose two implementable uses: assigning simulated
 ### Target Learning Goals
 - Gauging understanding through teaching; evaluating online teaching readiness
 
+## Related Patterns
+- [Practice with Simulated People](../patterns/practice-with-simulated-people.md): carries out Baseline encounter
+
 ## Related Strategies
 
 - Educasim Simulated Section Teacher Practice Tool

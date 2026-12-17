@@ -41,6 +41,9 @@ The article prescribes concrete ethical boundaries for GAI use within LEARN-info
 ### Affordances
 - [Learn Framework Gai Assessment](../designs/learn-framework-gai-assessment.md)
 
+## Related Patterns
+- [Declared-Use Process Assessment](../patterns/declared-use-process-assessment.md): carries out Declare terms
+
 ## Related Strategies
 
 - [Institutional recommendations: shift from detection to process-oriented assessment, transparent AI-use protocols, and revised integrity policies](institutional-gai-process-assessment-recommendations.md)

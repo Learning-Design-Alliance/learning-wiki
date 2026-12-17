@@ -38,6 +38,9 @@ In the urbanization session, proposed sustainable solutions are examined critica
 - evaluating sustainability claims
 - applying physics reasoning to real-world technologies
 
+## Related Patterns
+- [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): carries out Critical appraisal
+
 ## Related Strategies
 
 - [Redesign assessments to require critical thinking, originality, interactive activities, and real-time or proctored formats](redesign-assessments-to-resist-chatgpt.md)

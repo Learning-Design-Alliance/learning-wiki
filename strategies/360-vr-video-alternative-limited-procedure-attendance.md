@@ -46,6 +46,9 @@ The article recommends adding a 360° VR video of a procedure to the curriculum 
 - [Watching the 360° VR video did not reduce students' anxiety at their first in-person attendance of a caesarean section](../claims/vr-video-no-anxiety-reduction-first-cs.md) [-W]
 - [After adjustment, students who watched the 360° VR video less often wanted to attend more caesarean sections in person](../claims/vr-video-reduced-desire-attend-more-cs.md) [-W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See
+
 ## Related Strategies
 
 - [Deploy low-cost consumer VR simulation to scale surgical training in low-resource settings](low-cost-vr-scaling-surgical-training-low-resource.md)

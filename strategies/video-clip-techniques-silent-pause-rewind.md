@@ -36,6 +36,9 @@ For video clips of recorded songs, the article prescribes three techniques: "use
 ### Target Learning Goals
 - listening comprehension, prediction, intercultural comparison, aesthetic education
 
+## Related Patterns
+- [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): carries out Guided viewing
+
 ## Related Strategies
 
 - [Two-stage song-work technique: pre-listening word work, then work during and after listening](two-stage-song-work-technique.md)

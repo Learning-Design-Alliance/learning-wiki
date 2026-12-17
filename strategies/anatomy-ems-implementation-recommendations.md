@@ -54,6 +54,9 @@ The authors provide practical recommendations for anatomy educators implementing
 - [Placement participation was elective and self-selected, attracting students more comfortable with teaching's interpersonal demands](../claims/anatomy-ems-self-selection-bias.md) [~W]
 - [Students strongly identified with the role of the veterinarian as an educator after the placement](../claims/anatomy-ems-vet-as-teacher-identity.md) [+W]
 
+## Related Patterns
+- [Content-Pedagogy-Practice Integration](../patterns/content-pedagogy-practice-integration.md): carries out Teach real learners
+
 ## Related Strategies
 
 - [Implement peer-teaching-based exam training with structured curriculum integration, realistic scenarios, defined roles, and trained tutors](pt-bet-implementation-strategy.md)

@@ -43,6 +43,9 @@ The article recommends that "PBL should therefore be used as an additional teach
 - [Male and female students taught algebra with problem-based learning show no statistically significant difference in achievement scores](../claims/pbl-no-gender-achievement-difference.md) [+W]
 - [Male and female students taught algebra with problem-based learning show no statistically significant difference in retention scores](../claims/pbl-no-gender-retention-difference.md) [+W]
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Keep mathematics teaching and evaluation gender bias-free and give boys and girls the same opportunities and challenges](gender-bias-free-mathematics-teaching.md)

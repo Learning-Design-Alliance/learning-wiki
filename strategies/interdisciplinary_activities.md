@@ -59,6 +59,9 @@ Interdisciplinary activities build integrated knowledge structures and support t
 5. Prompt explicit integration: learners compare what each disciplinary lens reveals, where the lenses conflict, and what a combined answer looks like.
 6. Conclude with an artifact or argument that requires the integrated perspective, followed by [Assessment](../elements/assessment.md) against integration-specific criteria.
 
+## Related Patterns
+- [Interdisciplinary Theme Integration](../patterns/interdisciplinary-theme-integration.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Case-Based Learning](../patterns/case-based-learning.md) — authentic cases are a natural vehicle for interdisciplinary problems

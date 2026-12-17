@@ -57,6 +57,9 @@ Concept probing operationalizes the principle that new learning is constructed f
 5. Design instruction that directly addresses the surfaced conceptions — using [Analogies](analogies.md), [Non-Examples](../elements/non-examples.md), or [Comparing Cases](../elements/comparing-cases.md) to contrast the naive and scientific models.
 6. Re-probe after instruction with an isomorphic item to verify that conceptual change occurred, not just surface agreement.
 
+## Related Patterns
+- [Develop Understanding](../patterns/develop-understanding.md): carries out Elicit prior thinking
+
 ## Related Strategies
 
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — the broader family; concept probing is the diagnostic, misconception-targeted variant

@@ -76,6 +76,9 @@ Self explanation forces the learner to actively integrate new information with p
 4. Let learners compare their explanation to an expert explanation or annotated solution, and revise.
 5. Fade the prompts as expertise develops, shifting toward learner-initiated explanation ([Fading](../elements/fading.md)).
 
+## Related Patterns
+- [Develop Understanding](../patterns/develop-understanding.md): carries out Guide with self-explanation
+
 ## Related Strategies
 
 - [Worked Examples](worked-examples-first.md) — the most common carrier; step-by-step self explanation prompts turn passive example study into active processing

@@ -41,6 +41,9 @@ The review enumerates implementable strategies by which teachers can use emotion
 
 - [Curiosity balanced against knowledge-gap overwhelm drives prolonged engagement and memory](../claims/curiosity-knowledge-gap-balance-engagement-memory.md) [+W]
 
+## Related Patterns
+- [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Bridge-in
+
 ## Related Strategies
 
 - [Keep Your Love of Teaching](keep_your_love_of_teaching.md)

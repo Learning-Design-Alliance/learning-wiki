@@ -38,6 +38,9 @@ After a series of studies, the team's solution for debriefing students who play 
 - reflection on simulation experience
 - exposure to other perspectives through group discussion
 
+## Related Patterns
+- [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
+
 ## Related Strategies
 
 - [Debriefing](debriefing.md)

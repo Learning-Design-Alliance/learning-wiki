@@ -45,6 +45,9 @@ The authors recommend that training of the psychomotor component of cardiac comp
 - [Feedback from trained humans was in some settings as effective as mechanical feedback devices for CPR quality](../claims/human-feedback-equivalent-to-mechanical-devices.md) [~W]
 - [Some accelerometer-based and AED-integrated audiovisual feedback devices improved certain CPR parameters but reduced compression depth](../claims/some-feedback-devices-reduce-compression-depth.md) [~W]
 
+## Related Patterns
+- [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice
+
 ## Related Strategies
 
 - [Recalibrate CPR training toward regular, simulation-based skills refreshers with real-time audiovisual feedback and instructor-led debriefing](simulation-feedback-cpr-training-recalibration.md)

@@ -58,6 +58,9 @@ Drawing converts verbal/numeric problem statements into a second, visual represe
 5. Solve using the diagram as the working surface, updating it as the solution proceeds.
 6. Compare the diagram to the answer for plausibility; discuss which representation worked and why.
 
+## Related Patterns
+- [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): carries out Devise a plan
+
 ## Related Strategies
 
 - [Worked examples](worked-examples-first.md) — worked examples can model the drawing step itself, showing what a good diagram looks like before learners generate their own

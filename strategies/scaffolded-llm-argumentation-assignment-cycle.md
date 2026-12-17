@@ -41,6 +41,9 @@ A repeatable classroom assignment cycle in which students first write an argumen
 ### Affordances
 - [Llm Collaborative Learning Partners Framework](../theories/five-basic-elements-of-cooperative-learning.md)
 
+## Related Patterns
+- [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Use Structured Critique Protocols](use_structured_critique_protocols.md)

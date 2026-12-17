@@ -38,6 +38,9 @@ Because accepted code does not establish understanding or authorship, the course
 - authorship verification
 - complexity justification
 
+## Related Patterns
+- [Declared-Use Process Assessment](../patterns/declared-use-process-assessment.md): carries out Confirm individual mastery (human-mediated checkpoint)
+
 ## Related Strategies
 
 - [Mini homework defenses: short oral one-on-one assessments of student solutions](mini-homework-defenses-oral-assessment.md)

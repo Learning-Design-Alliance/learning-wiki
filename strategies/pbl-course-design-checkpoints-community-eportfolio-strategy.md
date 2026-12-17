@@ -45,6 +45,9 @@ From the evaluation, the article distils effective course design incorporating P
 - [About 75% of students endorsed promoting integrated PBL, with >80% satisfaction and perceived gains in independent learning and problem-solving](../claims/integrated-pbl-student-satisfaction-feedback.md) [+W]
 - [Undergraduate dental students perceive reflection and feedback as central mechanisms for monitoring progress and refining learning strategies in PBL](../claims/pbl-reflection-feedback-monitoring-progress.md) [+W]
 
+## Related Patterns
+- [Problem-Based Learning](../patterns/problem-based-learning.md): carries out the whole pattern
+
 ## Related Strategies
 
 - [Teachers implementing TEPBLL should describe technological knowledge and learning objectives, match projects to proficiency levels, assign group roles, and provide staged progressive feedback](tepbll-teacher-facilitation-recommendations.md)

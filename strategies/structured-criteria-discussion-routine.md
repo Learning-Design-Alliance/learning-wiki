@@ -47,6 +47,9 @@ At the end of every theme the teacher led a discussion to develop a shared knowl
 - [On the biology hit list transfer task the significant time × condition interaction was driven by a decrease in the control condition, with a class effect among experimental classes](../claims/biology-hitlist-interaction-control-decrease.md) [~M]
 - [Students in the experimental classes scored significantly higher on the final history content exam than the control class](../claims/embedding-evaluation-skills-higher-history-exam.md) [+W]
 
+## Related Patterns
+- [Exemplar-Based Criteria Co-Construction](../patterns/exemplar-based-criteria-co-construction.md): carries out Criteria co-construction
+
 ## Related Strategies
 - 
 
