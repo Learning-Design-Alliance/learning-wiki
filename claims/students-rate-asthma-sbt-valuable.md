@@ -73,3 +73,4 @@ Same post-course survey. The article reports that 0.66% of participants found th
 - [Medical students rated the obesity management module positively on value, confidence, and navigability](positive-student-evaluation-obesity-module.md) — related
 - [Most students rated the cardiovascular simulation session positively, with 54% strongly agreeing and 40% agreeing it was a valuable and rewarding learning experience](students-rate-simulation-valuable-rewarding.md) — related
 - [Most students who completed the feedback survey rated the peri-simulation educational intervention as beneficial to their learning](students-rated-video-intervention-beneficial.md) — related
+- [Most South Pacific participants viewed simulation favorably as a learning modality at 6 months and two-thirds reported applying course skills in clinical practice at 6 months](south-pacific-simulation-skills-applied-clinically.md) — related

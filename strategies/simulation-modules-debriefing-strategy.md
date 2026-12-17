@@ -85,6 +85,9 @@ The authors recommend that advanced simulation-based scenarios be embedded into 
 - [Embed non-technical skills training in a longitudinal curriculum using anaesthesia simulation courses](longitudinal-nts-curriculum-anaesthesia-simulation.md)
 - [Consider incorporating simulated patient death as an explicit pedagogical element for final-year students, with structured debriefing and transparent prebriefing](simulated-death-deliberate-element-final-year.md)
 - [Integrate the mapped competencies into scenario-based simulation training with resource-casualty mismatch, time-pressured dispatch tasks, and structured debriefing](scenario-based-simulation-traffic-collision-competencies.md)
+- [Embed frequent simulation and structured feedback into paramedicine curricula regardless of delivery model](embed-frequent-simulation-feedback-curricula.md)
+- [Build deterioration-response non-technical skills through simulation-based curricula and psychologically safe clinical cultures with mentoring and non-punitive debriefing](simulation-psychological-safety-deterioration-training.md)
+- [Enhance empathy training through structured communication workshops and guided reflective activities woven into the simulation curriculum](structured-communication-workshops-empathy-training.md)
 
 ## Examples
 -

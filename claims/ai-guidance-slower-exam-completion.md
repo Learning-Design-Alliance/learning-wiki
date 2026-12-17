@@ -49,3 +49,4 @@ Secondary outcome in the same randomized trial of 44 novices: the non-AI group c
 - [Real-time AI guidance did not significantly improve the overall Cardiac US Score in novices after a short cardiac ultrasound course](ai-guidance-no-overall-cardiac-us-score-gain.md) — related
 - [VSG students took longer on some procedures at post-test, which the authors interpret as more thorough execution rather than reduced performance](vsg-longer-procedure-times-thoroughness.md) — related
 - [Time to visualize the PLAX view is longer in the XR training group than the standard group](xr-training-slower-plax-acquisition.md) — related
+- [AI guidance improved handheld ultrasound acquisition, while unsupervised device provision did not improve proficiency](handheld-ultrasound-ai-guidance-unsupervised-practice.md) — related

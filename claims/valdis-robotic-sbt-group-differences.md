@@ -66,3 +66,7 @@ Randomized controlled trial reported in the review: 40 surgical trainees with fe
 - [A VR simulator warm-up practice session improves dry lab task performance and reduces errors for both basic and complex robotic skills](vr-warmup-improves-task-performance.md) — reports the opposite
 - [A review of 50 empirical studies found virtual laboratory learning outcomes equal or better than traditional labs](virtual-labs-outcomes-equal-or-better-50-study-review.md) — related
 - [Residents trained with virtual reality perform surgery substantially faster and are less likely to cause injury than residents with conventional training, as shown in a randomized blinded study of the MIST-VR laparoscopic simulator](vr-trained-residents-faster-fewer-injuries-mist-vr.md) — related
+- [Dry lab training is associated with higher post-test technical performance than virtual reality robotic training in the pooled meta-analysis](dl-higher-posttest-technical-performance-pooled.md) — related
+- [VR training on the Da Vinci Skills Simulator improved trainees' robotic surgical skills and reduced operator workload relative to control](dvss-vr-training-improves-skills-reduces-workload.md) — related
+- [Fixed-time curricula favor dry lab over VR for technical performance, whereas proficiency-based progression shows no significant difference](fixed-time-curricula-favor-dl-over-vr.md) — related
+- [Task completion time is similar between VR- and dry lab-trained participants](vr-dl-similar-task-completion-time.md) — related

@@ -49,3 +49,5 @@ Narrative synthesis of 29 studies found attitudes "moderate to highly positive a
 - [Preventive practices for pressure injuries are often suboptimal despite positive attitudes.](pi-preventive-practices-suboptimal.md) — related
 - [Higher education, specialised experience, recent training, and seniority are associated with better knowledge, attitudes, and practices.](education-training-seniority-better-kap.md) — related
 - [Nurses' knowledge of pressure injury prevention is frequently inadequate, particularly in prevention-specific domains.](nurses-knowledge-pi-prevention-inadequate.md) — related
+- [Nursing students' attitudes towards pressure injury prevention are generally positive, with APUP scores averaging 76.4%](cl-apup-attitudes-positive-76-percent.md) — related
+- [Despite generally positive attitudes, nursing students' pressure injury knowledge, skills and competencies are inadequate and self-efficacy for managing PI is low](cl-attitude-knowledge-gap-pi-prevention.md) — related

@@ -50,3 +50,4 @@ Post-class feedback from all 102 students on a 4-point Likert scale; Table 3 sho
 - [FC-TBL students reported greater perceived gains in independent learning, teamwork, thinking, communication and problem-solving than LBL students](fc-tbl-perceived-competency-gains.md) — related
 - [More flipped classroom residents self-reported improved communication, problem-solving, information-retrieval and teamwork abilities than lecture-based residents](fc-residents-self-reported-learning-ability-gains.md) — related
 - [Supplementary questionnaire responses from the experimental group indicate perceived gains in learning experience, problem-solving, cooperation, communication, and commitment](boppps-rain-classroom-supplementary-questionnaire-perceptions.md) — related
+- [Students held positive perceptions of the exhibit-making learning experience, reporting gains in analytical and teamwork skills](positive-student-perceptions-exhibit-making.md) — related

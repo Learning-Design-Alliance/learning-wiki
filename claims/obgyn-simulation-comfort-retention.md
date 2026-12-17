@@ -66,3 +66,4 @@ Ogunyemi D, Haltigin C, Vallie S, Ferrari TM, Hayashi S. (2020). Evolution of an
 ## Related Claims
 - [OBGYN simulation increased medical students' knowledge immediately, with retention at 4 months but return to baseline by 8 months](obgyn-simulation-knowledge-gain-decay.md) — related
 - [In one uncontrolled pre-post study of medical students, confidence scores were higher three months after the SBE ophthalmology workshop than before it, while knowledge scores were lower than immediately after but higher than before the workshop](sbe-ophthalmology-three-month-retention.md) — related
+- [Confidence gains from the simulation course remained significantly above baseline at 6 months for all five procedures](ohns-simulation-confidence-sustained-6-months.md) — related

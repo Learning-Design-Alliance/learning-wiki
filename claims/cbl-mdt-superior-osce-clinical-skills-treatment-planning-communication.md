@@ -95,3 +95,4 @@ OSCE with five standardized stations, rated independently by three assessors per
 - [First-year students taught physical examination skills by second-year students showed statistically superior performance on a complete history and physical](first-year-students-statistically-superior-wasson.md) — related
 - [A whole-task hypothesis-driven physical examination with somewhat higher intrinsic cognitive load yielded better backward and forward diagnostic reasoning than a part-task OSCE](hdpe-whole-task-higher-intrinsic-load-better-diagnostic-reasoning.md) — related
 - [Five-Step Model instruction is associated with higher OSCE clinical competency across all three stations (Hedges' g = 0.75–1.46)](five-step-model-higher-osce-clinical-competency.md) — related
+- [Mastery-based instruction and a multimodal problem-oriented teaching strategy outperformed standard formats](cognitive-enrichment-pocus-formats-superior.md) — related

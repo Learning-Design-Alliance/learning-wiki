@@ -52,3 +52,4 @@ Differential analysis of the survey (t-test, table 2 prints t=−3.038, p=0.038;
 - [Nurses in tertiary hospitals scored higher on PICC care knowledge than nurses in secondary/primary hospitals](tertiary-hospital-nurses-higher-picc-knowledge.md) — related
 - [Hospital grade, job position, work experience, and teaching experience distinguish core competence levels](demographic-factors-core-competence-nurses.md) — related
 - [KAP scores vary across demographic and professional characteristics (age, experience, education, employment type, hospital grade, event experience) in unadjusted analyses](kap-demographic-subgroup-variation.md) — related
+- [Hospital grade, educational background, employment type, only-child status, marital status, family background, and childbearing status showed no significant association with narrative competence](no-association-background-factors-narrative-competence.md) — related

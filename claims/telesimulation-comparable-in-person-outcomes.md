@@ -65,3 +65,4 @@ The review's synthesis of two included studies (Ohta et al., retrospective cohor
 - [Learner confidence and comfort improved after remotely facilitated simulation without significant differences between facilitation types](remote-facilitation-confidence-improves.md) — possibly the same claim (merge candidate)
 - [Remote facilitation produced knowledge improvement with no significant difference from on-site facilitation in most comparison studies](remote-facilitation-knowledge-equivalent-to-onsite.md) — a narrower finding that bears on this claim
 - [Technical skills outcomes under remote facilitation were mixed: no overall difference from on-site, but FAST knowledge favoured in-person while FAST performance favoured telementoring](remote-facilitation-technical-skills-mixed.md) — related
+- [Tele-mentoring POCUS instruction matched in-person teaching and outperformed hands-on-free web-based training](tele-mentoring-pocus-instruction-comparable-in-person.md) — related

@@ -54,6 +54,7 @@ The authors recommend that MU reintroduce a PBL course for tutors aligned with i
 - [Use faculty development programs to provide structured training in teaching skills and support the transition from teacher to facilitator](faculty-development-teaching-style-transition-strategy.md)
 - [Implement a systematic faculty development program combining interdisciplinary team formation, structured training, peer observation, and weekly collaborative lesson preparation.](pbl-bridge-faculty-development-program.md)
 - [Lessons for establishing inter-university programmes: shared vision, research-institute involvement, and flexible cooperation](inter-university-programme-lessons.md)
+- [Transition regional simulation programmes from episodic visiting-faculty courses to low-dose, high-frequency, locally led training](low-dose-high-frequency-locally-led-simulation.md)
 
 ## Examples
 -

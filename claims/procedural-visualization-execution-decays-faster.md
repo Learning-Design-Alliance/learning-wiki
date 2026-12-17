@@ -52,3 +52,4 @@ LMM analysis of technical-execution rubric scores for the same 40-student cohort
 - [Procedural losses were steepest for axis labeling and annotations, while conceptual losses were steepest for explanation of scales and terminology](criterion-level-decline-patterns-visualization.md) — related
 - [Doctoral students' conceptual understanding of data visualization declined significantly over twelve months following structured instruction](conceptual-visualization-knowledge-declines-twelve-months.md) — related
 - [Mean age at surgery for herniorrhaphy was significantly lower in the post-training period](herniorrhaphy-age-reduction-post-training.md) — related
+- [Workload-adjusted consultation rates declined markedly across postgraduate years for both assignment types](adjusted-consultation-rates-decline-pgy1-pgy3.md) — related

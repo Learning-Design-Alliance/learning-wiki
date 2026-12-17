@@ -71,3 +71,4 @@ The review reports, citing Kelm et al., a comparison of 72 first-year internal m
 - [Health workers strongly desire regular refresher and observation-based training to improve iCCM knowledge and skills](refresher-training-demand-iccm.md) — related
 - [Additional supervised scanning raised six-month practical performance versus control, but the difference was no longer significant at 12 months](supervised-scanning-benefit-fades-12-months.md) — a narrower finding that bears on this claim
 - [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md) — related
+- [Enhanced supervision and longitudinal formats improved POCUS technical skills, autonomy, and long-term retention](pocus-training-intensity-supervision-drive-outcomes.md) — a narrower finding that bears on this claim

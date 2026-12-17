@@ -52,3 +52,4 @@ The essay's Lesson Seven argument, grounded in the first author's experience of 
 - [Gestures and bodily actions lighten cognitive load and extend mathematical ideas across group members during collaboration](gestures-material-scaffolding-collaboration.md) — related
 - [Epistemic games reveal unacknowledged disciplinary differences in interdisciplinary teams](epistemic-games-reveal-unacknowledged-disciplinary-differences-in-teams.md) — related
 - [Groups that are gender balanced, ethnically diverse, and mixed in problem-solving approaches exhibit enhanced collaboration.](diverse-group-composition-enhances-collaboration.md) — related
+- [Team communication and active participation functioned as mechanisms for collaborative problem-solving in action learning teams](team-communication-collaborative-problem-solving-action-learning.md) — related

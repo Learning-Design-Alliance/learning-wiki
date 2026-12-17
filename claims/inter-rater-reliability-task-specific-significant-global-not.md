@@ -51,3 +51,4 @@ Reliability analysis of the trial's blinded video ratings by two experienced oto
 - [Mental practice showed no statistically significant difference from textbook study on the Global Evaluation of Mastoidectomy secondary outcome](mental-practice-no-gain-global-evaluation-mastoidectomy.md) — related
 - [Interrater correlation between the two OSATS evaluators was moderate (r = 0.58) for total score](osats-interrater-moderate-total-score.md) — a broader claim this one bears on
 - [Blinded video-based scoring showed acceptable inter-rater agreement for technical and non-technical performance](inter-rater-agreement-video-performance-scoring-shoulder-dystocia.md) — a broader claim this one bears on
+- [Blinded OSATS graders showed a modest positive intergrader correlation on a random validation sample of hepaticojejunostomy videos](osats-intergrader-reliability-robotic-hj-videos.md) — related

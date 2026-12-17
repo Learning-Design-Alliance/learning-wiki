@@ -56,6 +56,7 @@ The article recommends organizing simulator training as regular, frequent practi
 - [Schedule practical skills training as mandatory, structured sessions rather than voluntary participation](mandatory-structured-scheduling-skills-training.md)
 - [Incorporate a simulation-based ultrasound module into mandatory physician orientation](ultrasound-module-in-mandatory-orientation-strategy.md)
 - [Plan Web-based course schedules generously and allow extra time for patient recruitment in shift-work hospital settings](schedule-web-course-around-shift-work.md)
+- [Integrate the holographic-CBL model as a high-fidelity simulation module and surgical rehearsal tool within urology residency curricula](holographic-cbl-simulation-module-strategy.md)
 
 ## Examples
 -

@@ -58,3 +58,5 @@ Classification of learning stage from 10-s EEG segments (84 relative-PSD feature
 - [EEG features classify which virtual classroom design a participant is experiencing significantly above scrambled-data chance levels](eeg-classifies-virtual-classroom-design-conditions.md) — related
 - [The support vector machine classifier achieved the highest recall (84%) on the test set, improving on regularized logistic regression](svm-highest-recall-test-set.md) — related
 - [EEG-derived cognitive engagement and load metrics decrease monotonically with expertise across task difficulties](eeg-cognitive-metrics-decrease-with-expertise.md) — related
+- [Machine learning classifier accuracy varied by task, with SVM (Linear) highest and LDA lowest on the clipping and grasping task](ml-algorithm-accuracy-varies-by-task.md) — related
+- [Machine learning classification of trainee skill level from automatically recorded robotic motion data achieved high accuracy](svm-classifies-skill-level.md) — related

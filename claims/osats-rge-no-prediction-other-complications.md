@@ -52,3 +52,4 @@ Secondary outcome analysis in the 192-video LAELAPS-3 cohort testing OSATS predi
 - [The predictive value of OSATS for grade B/C DGE remains consistent after excluding patients with concomitant complications that could cause DGE](osats-dge-prediction-robust-to-confounders.md) — related
 - [Specific OSATS elements — gentleness, instrument handling, tissue exposure, and the summary score — significantly predict grade B/C delayed gastric emptying](osats-elements-gentleness-instrument-tissue-predict-dge.md) — related
 - [Fistula rates remained stable over the trial regardless of technique experience, showing learning affected the process outcome but not the patient outcome](fistula-rate-stable-despite-learning.md) — related
+- [The robotic hepaticojejunostomy learning curve stabilizes at 19 procedures, with significantly lower bile leak rates and higher OSATS scores beyond the turning points](cusum-learning-curve-19-procedures-robotic-hj.md) — related

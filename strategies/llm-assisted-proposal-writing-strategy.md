@@ -51,6 +51,7 @@ The article recommends using large language models to enhance language skills, p
 - [Verify LLM outputs against primary sources, cross-check models against each other, prompt for reasoning, and start a new chat when errors persist](llm-research-verification-practices-strategy.md)
 - [ChatGPT proofread-and-edit writing routine with explained suggestions and before-and-after snapshots](chatgpt-proofread-edit-explain-writing-procedure.md)
 - [Treat AI output as raw material that students edit, critique, and build on as a learning exercise](editing-ai-output-learning-exercise.md)
+- [Mandate a critical proofreading phase and targeted verification training when juniors use AI advice](critical-proofreading-phase-ai-consultation.md)
 
 ## Examples
 -

@@ -50,3 +50,4 @@ Exploratory subgroup of the meta-analysis including two studies (Wu et al.; Zhou
 - [Video-based coaching produces significantly higher final surgical technical performance scores than control feedback methods](vbc-higher-final-performance-scores.md) — related
 - [The effect of AI-assisted surgical training differs significantly by comparator type in an exploratory subgroup test (χ² = 4.51, df = 1, P = 0.03)](comparator-type-subgroup-interaction.md) — related
 - [In exploratory between-subject analyses, embodied learning showed larger effects against passive non-embodied controls (g = 0.43) than against active non-embodied controls (g = 0.86)](control-group-characteristics-moderate-embodied-effects.md) — related
+- [The pooled positive effect of AI-assisted training on theory and knowledge assessment is unstable, depending substantially on a single trial](ai-training-knowledge-effect-unstable.md) — related

@@ -67,3 +67,4 @@ The same numerical demonstration revealed implausible high-utility ridges far fr
 ## Related Claims
 - [In a pre-guardrail deployment, students actively probed for answer-giving behavior and the baseline system sometimes complied, with boundary testing highest in the homework context](baseline-boundary-testing-homework-context.md) — related
 - [Moderated outputs, obtained by marginalizing over parameter uncertainty, give superior test predictions to most-probable outputs in nearly all cases, especially for underdetermined networks](moderated-outputs-superior-predictions.md) — related
+- [Calibration may be most useful near critical decision thresholds where examiners have difficulty discriminating performance](calibration-most-useful-near-decision-thresholds.md) — related

@@ -62,3 +62,4 @@ Student quote from iteration 2 qualitative data on peer review and online feedba
 - [Video-based self-reflection helped some medical students identify mistakes in communication and technical skills of which they were previously unaware](video-self-reflection-reveals-unnoticed-mistakes.md) — related
 - [Frequent formative assessment used throughout a course can greatly improve student learning by giving students repeated opportunities to reflect and giving instructors real-time feedback](frequent-formative-assessment-improves-learning.md) — related
 - [Peer error-spotting scoring penalizes invalid placements in the card game](peer-error-spotting-scoring-rule.md) — related
+- [Instructor and peer feedback combined with inter-team comparison fostered reflective thinking and revision of program plans](feedback-comparison-fostered-reflective-thinking.md) — related

@@ -66,3 +66,4 @@ Three rounds of EFA during item analysis on the 413-nurse survey data identified
 ## Related Claims
 - [Item discrimination screening removed eight items using a critical-ratio criterion above 3](critical-ratio-item-discrimination-screening.md) — related
 - [The Core Competency Assessment Scale for Digestive Endoscopy Nurses shows good internal consistency and test–retest reliability in a 512-nurse survey](endoscopy-nurse-scale-reliability-cronbach-retest.md) — related
+- [Item analysis improved the test's internal consistency to Cronbach's α=0.82 for the final 21-item test](hnus-biopsy-mcq-internal-consistency-alpha-082.md) — related

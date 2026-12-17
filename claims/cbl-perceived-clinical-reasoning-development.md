@@ -51,3 +51,4 @@ Theme 1 sub-theme from the focus groups; one student said “It helps in buildin
 - [Clinical reasoning facilitation employs both analytical and non-analytical thinking approaches](analytical-non-analytical-clinical-reasoning-facilitation.md) — related
 - [Preclinical medical students responded positively to case-based flipped learning with illness script worksheets, rating it effective for clinical reasoning development](preclinical-students-positive-response-flipped-clinical-reasoning.md) — a narrower finding that bears on this claim
 - [The most common positive perceptions of online CBL concerned accessibility to advanced multimedia content with interactive activities and developing analytical and critical thinking](cl-006-online-cbl-positive-perceptions.md) — related
+- [Exposure to PBL is associated with enhanced clinical reasoning, critical thinking, and problem-solving in pharmacy students](pbl-enhances-clinical-reasoning-critical-thinking-pharmacy.md) — related

@@ -73,3 +73,5 @@ Reliability analysis within the same RCT: two trained raters scored each session
 - [Checklist scores converge strongly with Global Rating Scale ratings (ρ = 0.838; ρ = 0.794 between independent raters)](checklist-grs-convergent-validity-rho.md) — related
 - [The 17-item pharmacopuncture OSCE checklist shows excellent inter-rater reliability within each rater pair (ICC = 0.972 and 0.986)](pharmacopuncture-osce-checklist-excellent-icc.md) — related
 - [Assessment instruments show excellent internal consistency and inter-rater reliability in the feasibility study](simulator-assessment-reliability-excellent.md) — related
+- [Validity evidence for pandemic-adapted assessments was strikingly limited, confined to inter-rater reliability in a minority of studies](covid19-validity-evidence-limited.md) — related
+- [The adapted SPIKES-Based Performance Evaluation Checklist showed a reliability coefficient of 0.82, with positive correlations between the SPIKES subgroups and the measurement tool](spikes-checklist-reliability-alpha-082.md) — related

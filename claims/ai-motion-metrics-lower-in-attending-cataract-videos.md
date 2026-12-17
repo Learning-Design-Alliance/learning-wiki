@@ -53,3 +53,4 @@ Cross-sectional comparison of attending and trainee cataract surgical videos usi
 - [Expert OSACSS ratings significantly differentiate attending from trainee cataract surgical videos (averages 91.3 vs 87.6)](osacss-ratings-differentiate-attending-trainee.md) — related
 - [Pipeline-generated metrics strongly correlate with metrics computed from manually labeled positions on newly collected attending videos (Pearson r = 0.988, 0.957, 0.769)](phacotrainer-metric-validation-attending-videos.md) — related
 - [Automated video metrics correlate with validated expert-based assessment tools](automated-video-metrics-correlate-with-validated-tools.md) — a broader claim this one bears on
+- [XR-derived kinematic and gaze metrics differentiate experience levels and correlate with OSCE performance, whereas total time and path length do not at participant level](xr-kinematic-gaze-metrics-differentiate-experience-levels.md) — reports the opposite

@@ -53,3 +53,4 @@ Validity evidence for consequences; the standard resulted in two false positives
 - [The contrasting groups method yields a 91% pass/fail cutoff, which the authors judged too low and raised to the expert average of 96%](contrasting-groups-cutoff-91-raised-to-expert-average-96.md) — related
 - [Contrasting groups' standard setting establishes a pass-or-fail score of 19 points, with 19% false positives among novices and 5% false negatives among experienced students](vr-contrasting-groups-pass-score-19.md) — related
 - [Contrasting-groups pass/fail standards were established for both simulator tests with overlapping-score consequences of one misclassified participant each](contrasting-groups-pass-fail-standards-colonoscopy.md) — related
+- [Contrasting-groups standard setting established a pass/fail cut-score of 18/21, with pass rates of 100% for experienced clinicians, 63% for course participants, and 13.6% for novices](hnus-biopsy-mcq-cut-score-18-of-21.md) — related

@@ -49,3 +49,4 @@ Prospective randomized controlled trial of 44 novices (21 AI-enhanced, 23 non-AI
 - [Novices trained with real-time AI guidance completed the cardiac ultrasound proficiency exam more slowly than non-AI peers](ai-guidance-slower-exam-completion.md) — related
 - [Tutored residents obtain higher-quality echocardiographic images and more interpretable cardiac findings, with no significant difference for lung ultrasound](tutoring-improves-echocardiography-image-quality-not-lung.md) — related
 - [Fellow image quality matched technicians for PLAX and A5C views but was significantly worse for the A3C view](fellow-image-quality-a3c-worse.md) — related
+- [AI guidance improved handheld ultrasound acquisition, while unsupervised device provision did not improve proficiency](handheld-ultrasound-ai-guidance-unsupervised-practice.md) — related

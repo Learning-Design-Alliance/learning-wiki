@@ -73,3 +73,4 @@ Null finding on the path-length measure from the same observational intergroup a
 - [Expert surgeons' instrument tip total travel distance was significantly shorter than novices' (343,794 vs 575,721 pixels)](experts-shorter-total-travel-distance.md) — related
 - [Median vascular pedicle dissection time is significantly shorter for surgeons in higher CAT score tertiles in laparoscopic colorectal resections](vpdt-shorter-higher-cat-tertile.md) — a narrower finding that bears on this claim
 - [Simulation speeds task completion, with time-to-task-completion 3.95 times faster under simulation](simulation-speeds-task-completion-neurosurgery.md) — related
+- [Objective kinematic measures differentiated expert from novice performance across robotic surgical tasks](kinematic-parameters-differentiate-novice-expert.md) — reports the opposite

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-17
 evidence_strength: mixed
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: artaud-macari-elise-2026
     resource: "https://doi.org/10.1186/s12909-026-10046-8"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Artaud-Macari Elise 2026: the intervention came bundled with another change (theory-based classes) (read from the study by two models, 2026-12-17)
 
 ## Subclaims

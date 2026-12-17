@@ -55,3 +55,4 @@ Same repeated-measures follow-up of course completers, using the identical surve
 - [Clinicians' knowledge scores rose from baseline to 6–10 month follow-up after completing the online HDS curriculum, in one uncontrolled pre-post study](hds-e-curriculum-sustained-knowledge-gains.md) — related
 - [BRCS resilience improved gradually up to 6 months after the simulation programme](sp-simulation-resilience-gradual-improvement-6-months.md) — related
 - [Effects of computer-tailored interventions peak at 4-12 months post baseline and decline significantly after intervention completion](tailored-effects-peak-4-12-months-then-decline.md) — reports the opposite
+- [In one single-group pre-post study, self-rated confidence in all five taught procedures rose significantly from before to immediately after a one-day regional OHNS simulation course](simulation-course-immediate-confidence-gains-ohns.md) — related

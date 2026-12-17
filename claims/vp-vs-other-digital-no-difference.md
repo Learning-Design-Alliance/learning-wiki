@@ -84,3 +84,4 @@ Narrative synthesis of the few trials comparing virtual patients with other digi
 - [Comparisons between different forms of offline digital education show mixed, inconclusive knowledge effects, with some large single-study advantages](offline-versus-offline-mixed-inconclusive.md) — related
 - [Participants who experienced both modalities rated live standardized patients (3.55) and virtual patients (3.50) equally effective, with no significant difference between the two](vp-sp-equal-rated-effectiveness-cme.md) — related
 - [Knowledge/retention outcomes favored AI-enhanced virtual patients in all studies measuring them (3/3), though based on few studies](ai-vp-knowledge-retention-favor-ai.md) — reports the opposite
+- [Structured education with hands-on practice outperformed no training and theory-only instruction](hands-on-pocus-practice-beats-theory-only.md) — related

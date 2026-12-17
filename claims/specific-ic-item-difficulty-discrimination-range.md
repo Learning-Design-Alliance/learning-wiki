@@ -50,3 +50,4 @@ Item-level analysis of the 13-step checklist in the pilot sample showed basic ob
 - [A majority of ChatGPT-generated MCQs met 'good quality' criteria for balanced difficulty and discrimination](chatgpt-mcq-good-quality-proportion.md) — related
 - [CTT item selection dropped five low-discrimination items, retaining 20 items of moderate difficulty](glat-item-selection-discrimination.md) — related
 - [Faculty-generated SBMCQs showed superior discrimination indices and distractor effectiveness compared with ChatGPT-generated SBMCQs](faculty-sbmcqs-superior-discrimination.md) — related
+- [Item analysis classified 18 of the initial 23 items (78%) as having acceptable difficulty and good discrimination](hnus-biopsy-mcq-item-difficulty-discrimination-classification.md) — related

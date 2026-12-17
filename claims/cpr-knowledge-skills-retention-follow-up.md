@@ -63,3 +63,4 @@ Discussion of follow-up evidence across included studies. The shortest follow-up
 - [Overall knowledge scores rose from baseline to 3 and 12 months after refresher training sessions, in a single-group pre-post study, reaching minimum competency at 3 and 12 months](highflow-refresher-training-incremental-gains.md) — related
 - [Participants judged pharmacology teaching insufficient, recommending it be taught for more than one semester](nqn-pharmacology-insufficient-content.md) — related
 - [Knowledge scores declined over six months but stayed above the 14.0 passing standard at every hospital](hbb-qi-knowledge-decay-above-standard.md) — related
+- [Technical skills showed a slight, non-significant decline at 12 months, tracing a classic learning curve](cl-slight-nonsignificant-skill-decline-12-months.md) — related

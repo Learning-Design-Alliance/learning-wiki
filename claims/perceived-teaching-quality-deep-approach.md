@@ -80,3 +80,4 @@ Review synthesis across multiple cited studies covering perceived clarity of goa
 - [Standard instructor evaluation procedures reward dutiful rather than quality teaching and discourage faculty from working on standards and recruitment](evaluation-procedures-discourage-quality-teaching.md) — related
 - [Using student evaluations and pass rates as primary indicators of instructor quality tempts teachers to lower standards, and cited studies find negative associations between course evaluations and downstream performance.](student-evaluations-lower-standards-downstream-performance.md) — related
 - [Perceived evaluation fairness correlates with teaching-promotion relevance and with competency integration](evaluation-fairness-correlates.md) — related
+- [Focus group participants reported deep rather than rote learning and conceptual clarity after building the models](fgd-deep-learning-clarity-concepts.md) — related

@@ -49,3 +49,4 @@ Chi-square/Fisher's exact comparison of 45 junior (CA1–2) and 18 senior (CA3) 
 - [Self-perceived familiarity with the DAA content did not predict DAA adherence in simulated OOOR airway management](familiarity-does-not-predict-daa-performance.md) — related
 - [Seniority showed no main effect on intubation time, but seniority interacted with device: attending physicians were faster than medical students with direct laryngoscopy and Glidescope](seniority-device-interaction-intubation-time.md) — related
 - [Attending physicians achieved higher first-pass intubation success rates than medical students, postgraduate trainees and residents in simulated difficult airway scenarios](seniority-predicts-simulated-intubation-success-rate.md) — reports the opposite
+- [AI assistance closed the junior–expert gap in hemodynamic regulation, anesthetic pharmacology, and crisis management but not in airway management](ai-gap-closure-varies-by-anesthesia-domain.md) — related

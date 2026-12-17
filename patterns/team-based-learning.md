@@ -15,7 +15,7 @@ grain_size: unit, course
 # Team Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 135 claims (91 for, 40 mixed, 4 against) · 72 studies (26 causal, 18 quant-synthesis, 9 review, 8 design, 7 associational, 3 theoretical, 1 qualitative), `q1`–`q4` · 22 of 72 report an effect size · 125 claims rest on one study
+> **Evidence** · 137 claims (92 for, 41 mixed, 4 against) · 73 studies (26 causal, 18 quant-synthesis, 10 review, 8 design, 7 associational, 3 theoretical, 1 qualitative), `q1`–`q4` · 22 of 73 report an effect size · 127 claims rest on one study
 
 ## Description and scope
 
@@ -150,6 +150,8 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Team-based learning produced significantly higher test scores than lecture-based learning on a test taken one week after class (ITT2)](../claims/tbl-itt2-retention-advantage-over-lbl.md) [+W] — attached 2026-12-13 from Zeng Rui et al. (2017), which proposed "Promote team-based learning in diagnostics courses as an effective method that improves short-term retention and student engagement"; tests this page's relationship.
 - [Within the TBL group, both terminal test scores were significantly higher than the individual baseline readiness test score](../claims/tbl-terminal-tests-exceed-irat-baseline.md) [+W] — attached 2026-12-13 from Zeng Rui et al. (2017), which proposed "Promote team-based learning in diagnostics courses as an effective method that improves short-term retention and student engagement".
 - [Students evaluated the TBL teaching model positively in a post-class feedback survey](../claims/tbl-positive-student-feedback.md) [+W] — attached 2026-12-13 from Zeng Rui et al. (2017), which proposed "Promote team-based learning in diagnostics courses as an effective method that improves short-term retention and student engagement".
+- [Studies comparing TBL with traditional lectures consistently reported better learning outcomes and knowledge retention in Iranian medical universities, with three exceptions](../claims/tbl-iran-better-learning-outcomes-vs-lecture.md) [+W] — attached 2026-12-17 from Firouzabadi Maryam et al. (2026), which proposed "Adapt TBL implementation to learner characteristics, instructional duration, and assessment methods, using it as a complementary rather than replacement approach".
+- [TBL shows mixed results against other active learning methods: no difference versus standardized patients, better short-term gains than seminars, but task-based learning outperformed TBL on clinical evaluation](../claims/tbl-iran-mixed-vs-other-active-methods.md) [~W] — attached 2026-12-17 from Firouzabadi Maryam et al. (2026), which proposed "Adapt TBL implementation to learner characteristics, instructional duration, and assessment methods, using it as a complementary rather than replacement approach".
 
 ## Illustrative design instance and observation record
 

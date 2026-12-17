@@ -48,3 +48,4 @@ Skills-checklist comparison from end of training to two-month follow-up, by cadr
 - [About 70% of providers met counseling standards and 86.7% met the PPIUD insertion standard at end of training, with no significant change two months later](ppiud-skills-standards-retained-two-months.md) — related
 - [Midwives were almost five times more likely than doctors to meet all 10 key counseling requirements, and complete counseling was linked to client satisfaction](midwives-counseling-requirements-exceed-doctors.md) — related
 - [Competency-based training with the Mama-U model significantly improved provider knowledge, with midwives improving more than doctors](ppiud-knowledge-gains-mama-u-training.md) — related
+- [Post-training mastery against strict thresholds varied by domain: all pilot participants met the antenatal standard while 58.3% met it for postnatal care](lrp-mastery-threshold-attainment.md) — related

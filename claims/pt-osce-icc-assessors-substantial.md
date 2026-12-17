@@ -114,3 +114,5 @@ Random effects meta-analysis of intraclass correlation coefficients between OSCE
 - [Assessment instruments show excellent internal consistency and inter-rater reliability in the feasibility study](simulator-assessment-reliability-excellent.md) — related
 - [Individual total scores from two peer-assessed OSCE stations are not reliable enough for consequential decisions about learners, regardless of agreement between examiners](two-station-osce-total-scores-insufficient-reliability.md) — related
 - [The OSCE total score correlates moderately with the post-course knowledge test (r = 0.38), supporting combined use of OSCE and MCQ](osce-total-score-correlates-with-knowledge-test.md) — related
+- [Validity evidence for pandemic-adapted assessments was strikingly limited, confined to inter-rater reliability in a minority of studies](covid19-validity-evidence-limited.md) — related
+- [Blinded dual-rater scoring of assessments showed excellent inter-rater consistency (ICC = 0.938)](dual-rater-scoring-icc-0938.md) — related

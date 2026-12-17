@@ -112,6 +112,7 @@ Spacing is one of the most robust findings in learning science: across hundreds 
 - [Schedule periodic retrieval practice of previously acquired knowledge at intervals of about two months or longer](periodic-retrieval-practice-two-month-intervals.md)
 - [Design curricula for long-term retention using spaced practice with expanding intervals, variable practice, and frequent comprehensive testing](spaced-expanding-variable-testing-curriculum.md)
 - [Provide extended multi-week concept mapping training with feedback rather than a single brief session](extended-concept-mapping-training-with-feedback.md)
+- [Combine structured Active learning with spaced reinforcement to support longer-term retention](active-learning-spaced-reinforcement-strategy.md)
 
 ## Examples
 - **Anki** (https://apps.ankiweb.net) — open-source flashcard system implementing expanding spaced repetition with per-item scheduling; widely used in medical education.

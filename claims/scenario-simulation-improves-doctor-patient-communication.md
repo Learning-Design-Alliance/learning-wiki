@@ -72,3 +72,4 @@ The review attributes this to Lin-na et al. (2023), a quasi-experimental study o
 - [The ward-based course's largest effect is on practical OSCE tasks involving patient interaction, rather than theoretical paper-case tasks](ward-based-course-largest-effect-practical-osce-tasks.md) — related
 - [Nursing interns receiving CBL combined with scenario simulation had higher post-internship clinical skills scores than those receiving conventional teaching](cbl-ss-higher-clinical-skills-nursing-interns.md) — related
 - [CBL combined with scenario simulation showed favourable short-term acceptability among intervention-group interns](cbl-ss-favourable-short-term-acceptability.md) — related
+- [Mastery-based instruction and a multimodal problem-oriented teaching strategy outperformed standard formats](cognitive-enrichment-pocus-formats-superior.md) — related

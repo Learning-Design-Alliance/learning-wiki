@@ -51,3 +51,4 @@ Repeated-measures ANOVA on DORA-II Meeting Foundations scores across four observ
 - [TIPS professional development produces immediate and continuing improvements in school teams' overall problem-solving practices](tips-pd-improves-team-problem-solving.md) — related
 - [Team members rated TIPS professional development positively on efficiency, fidelity implementation, student outcomes, and worth of time invested](tips-social-validity-positive.md) — related
 - Implementation fidelity to the SLMS model was mixed, with regular team meetings at only one of three treatment schools — related
+- [No consistent pattern links the timing of case-orientation calibration to subsequent scoring outcomes, though one-month follow-ups showed sustained improvements](calibration-timing-no-consistent-pattern.md) — related

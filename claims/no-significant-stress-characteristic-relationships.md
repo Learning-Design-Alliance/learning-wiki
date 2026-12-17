@@ -50,3 +50,4 @@ Null results from t-tests and ANOVAs across the 70-student survey; printed stati
 - [SDL readiness among nurses shows no significant correlation with age, gender, academic status, or marital status](sdl-readiness-no-demographic-correlations.md) — related
 - [Academic success shows no statistically significant association with gender, marital status, GPA, academic year, residence status, or income adequacy](demographics-null-associations-academic-success.md) — related
 - [No consistent significant differences in competency or caring scores across socio-demographic characteristics in univariate analyses](no-consistent-univariate-demographic-differences.md) — related
+- [Hospital grade, educational background, employment type, only-child status, marital status, family background, and childbearing status showed no significant association with narrative competence](no-association-background-factors-narrative-competence.md) — related

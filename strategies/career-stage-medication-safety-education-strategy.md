@@ -59,6 +59,7 @@ The article's discussion translates its five themes into design recommendations:
 - [Differentiate safety education content and teaching methods for novice versus experienced nurses](differentiate-safety-education-novice-experienced-nurses.md)
 - [Focus a resident's first root-cause analysis on a near-miss event rather than a reportable incident](first-rca-on-near-miss-strategy.md)
 - [Differentiate infection-prevention training for childcare providers by routine versus outbreak context](context-differentiated-infection-prevention-training.md)
+- [Provide nonpunitive safety error analysis training and fault-tolerant simulation scenarios for novice nurses high in avoidance of failure](nonpunitive-error-analysis-fault-tolerant-simulation.md)
 
 ## Examples
 -

@@ -72,3 +72,4 @@ CCTDI-CV subscale comparisons across the two phases for the same NAs; the articl
 - [TFC improved critical thinking disposition on the CTDI, with no significant improvement on the systematicity subscale](tfc-improves-critical-thinking-disposition.md) — related
 - [The intervention group outperformed the control group on all seven CCTDI subscales, including truth-seeking and analyticity](cctdi-seven-subscales-significant.md) — reports the opposite
 - [The DeepSeek-enhanced scenario-based MDT intervention group achieved significantly higher total CCTDI critical-thinking disposition scores than the CBL control group](deepseek-scenario-mdt-higher-cctdi-total.md) — related
+- [Combined holography-CBL training improved critical thinking dispositions significantly in analyticity, self-confidence, inquisitiveness, and cognitive maturity, but not in open-mindedness, truth-seeking, or systematicity](holography-cbl-critical-thinking-mixed.md) — related

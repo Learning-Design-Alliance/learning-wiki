@@ -56,3 +56,4 @@ Regression result from the 2055-nurse cross-sectional survey; the master/doctor 
 - [Despite 90% of South Bangka teachers holding at least a Bachelor's degree, the average Teacher Competency Test (UKG) score is only 47](south-bangka-ukg-47-despite-90-percent-bachelors.md) — related
 - [Resistance differs by academic degree and by teaching level, highest among high school (baccalaureate) teachers](resistance-degree-teaching-level-differences.md) — related
 - [Nurses' NNS knowledge scores differ significantly by age, education level, and receipt of breastfeeding education](nns-knowledge-age-education-breastfeeding-training.md) — related
+- [Teaching competence in digital solutions seems to be strongly underrepresented in healthcare education at both bachelor's‐ and master's level](digital-competence-teaching-underrepresented-healthcare-education.md) — related

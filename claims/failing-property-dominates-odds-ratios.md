@@ -48,3 +48,4 @@ Interpretation of the item classifications in Figure 7 across courses and years:
 - [Students lacking even common, simple items are more than twice as likely to fail their mathematics course](lacking-common-items-doubles-failure-risk.md) — a narrower finding that bears on this claim
 - [Specific items show stable, interpretable associations with course outcomes across years, e.g. a basic quotient-of-powers item and an advanced piecewise-function item](per-item-worked-examples-stable-across-years.md) — related
 - [Most individual precalculus items correlate positively with course performance: about 91% of item odds ratios exceed 1 in 2010](majority-items-positive-odds-ratios.md) — related
+- [Higher learning engagement and major strongly predict willingness to work at the grassroots level among blended-course medical students](engagement-major-grassroots-willingness.md) — related

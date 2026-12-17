@@ -51,6 +51,7 @@ A concrete milestone list the authors recommend for faculties moving toward long
 
 - [Adopt a staged, LMIC-sensitive pathway linking simulation-based preparation to authentic supervised bedside practice, with competency-based progression and EPAs](staged-simulation-to-bedside-pathway-lmic.md)
 - [Blend simulation with traditional apprenticeship under a competency-based milestone framework for PTED training](blended-competency-based-pted-training-pathway.md)
+- [Stratify curriculum design by empirically derived skill acquisition half-lives: short half-life skills as early milestones, intermediate as recurring objectives, prolonged as capstone competencies](half-life-informed-staged-curriculum-design.md)
 
 ## Examples
 -

@@ -49,3 +49,4 @@ The review reports, citing Matthews et al. (2020), a randomized study of 28 inte
 - [Frequent clinical practice, refresher sessions and structured longitudinal training are associated with better ultrasound skill retention](reinforcement-associated-with-retention.md) — a broader claim this one bears on
 - [Structured tutoring raises the median number of supervised POCUS examinations performed over 6 months (27 vs 0)](tutoring-increases-supervised-examination-volume.md) — related
 - [Adding a practical test with feedback after standard CPR training improves seventh grade students' practical CPR skills at 6-month follow-up compared with CPR training only](cpr-test-feedback-improves-six-month-skills.md) — related
+- [Enhanced supervision and longitudinal formats improved POCUS technical skills, autonomy, and long-term retention](pocus-training-intensity-supervision-drive-outcomes.md) — related

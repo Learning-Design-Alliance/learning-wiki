@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-17
 sources:
   - id: andria-c-schwortz-2016
     resource: "https://doi.org/10.1080/09650792.2016.1221838"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Even participants who enjoyed the conferences were reluctant to voice their opinions during or after class time; the authors speculate the pre-existing power structure contributed. [→ Andria C. Schwortz 2016](#andria-c-schwortz-2016)

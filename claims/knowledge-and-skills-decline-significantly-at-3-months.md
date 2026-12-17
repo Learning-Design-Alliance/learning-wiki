@@ -68,3 +68,5 @@ Farah T, Besbes H, Ajmi H, Zayani S, Chemli J, Chouchane S. (2026). Comparing vi
 - [Without use, half of initial skill acquisition gains are lost after approximately 6.5 months for accuracy, 13 months for speed, and 11 months for mixed performance](half-acquisition-gains-lost-months.md) — related
 - [Procedural skill performance declines significantly from immediately after simulation to 12 or more months after training](skill-decay-12-months-after-simulation.md) — a broader claim this one bears on
 - [Image acquisition skills are more vulnerable to decay than theoretical knowledge after ultrasound training](acquisition-decays-faster-than-knowledge.md) — related
+- [Overall basic life support technique scores improved significantly after simulation training and were maintained at 12 months](cl-bls-overall-technique-gain-retained-12-months.md) — related
+- [Among paramedical staff, theoretical knowledge scores rose from pretest to post-test after simulation-based BLS training and were stable at 12 months in a single-group pre-post study](cl-bls-theory-knowledge-gain-retained-12-months.md) — related

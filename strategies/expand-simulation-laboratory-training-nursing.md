@@ -57,6 +57,7 @@ The article recommends increasing laboratory practice hours and expanding simula
 - [Integrate SBLE into nursing curricula to strengthen emotional resilience and prepare students for clinical psychological demands](integrate-sble-nursing-curricula-burnout-strategy.md)
 - [Integrate clinical simulation into the nursing curriculum to build student self-confidence](integrate-simulation-nursing-curriculum-saudi.md)
 - [Embed resilience-building strategies, mentorship, and early psychological support into clinical training programs, with routine monitoring of burnout and fear of failure](embed-resilience-mentorship-monitoring-nursing-clinical-training.md)
+- [Explore cognitive load management strategies and simulation-based training frameworks to support nursing students' clinical decision-making](cognitive-load-management-and-simulation-training-strategy.md)
 
 ## Examples
 -

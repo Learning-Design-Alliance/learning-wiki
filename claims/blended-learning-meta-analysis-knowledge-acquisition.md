@@ -55,3 +55,4 @@ The article cites a meta-analysis of blended learning in health professions (Liu
 - [Virtual patients show larger advantages over passive traditional learning (lectures, reading) than over active learning](vp-passive-versus-active-comparison.md) — related
 - [Computer-assisted instruction blended learning improves knowledge outcomes over traditional learning (pooled SMD 1.13), with high heterogeneity](cai-blended-learning-knowledge-effect.md) — a narrower finding that bears on this claim
 - [Blended learning shows a large positive pooled effect on knowledge acquisition compared with no intervention in health professions education](blended-learning-large-effect-versus-no-intervention.md) — related
+- [Flipped classroom improves student learning outcomes compared with conventional teaching in health professions education](flipped-classroom-improves-outcomes-health-professions.md) — related

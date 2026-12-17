@@ -55,6 +55,7 @@ The review's clinical implications recommend that "Training programs for NIV sho
 - [During disrupted clinical education, use digital simulations and online lectures for theory, combined with targeted self-learning and enhanced instructor feedback, to complement rather than replace hands-on clinical training](digital-learning-complement-hands-on-clinical-training.md)
 - [Integrate case-based learning, supervised clinical simulations and e-learning modules aligned with WHO and CDC standards into infection control curricula](integrate-case-based-simulation-elearning-ipc-training.md)
 - [Multimodal infection-prevention training combining theory with clinical practice, delivered by qualified internal experts with employer-supported time](multimodal-nosocomial-training-strategy.md)
+- [Context-adapted post-training mentorship model built on Nepali-language support, workflow-integrated coaching and resource-adaptive problem solving](nepali-language-mentorship-model.md)
 
 ## Examples
 -

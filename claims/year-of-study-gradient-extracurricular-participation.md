@@ -53,3 +53,4 @@ Adjusted ORs by year of study from table 3 of the FAST multivariable logistic re
 - [Correct-answer percentages rise steadily across academic years on the competency-based progress test, from 22.02% in year one to 66.67% in year six](progress-test-scores-rise-academic-years.md) — related
 - [Holding a previous degree or intercalated degree strongly predicts extracurricular participation and PubMed-indexed authorship among UK medical students](previous-degree-intercalation-predict-authorship.md) — related
 - [Most surveyed medical undergraduates had not participated in clinical research or received systematic clinical trial training, but most would like to conduct clinical trials](undergraduates-lack-clinical-research-participation-high-motivation.md) — related
+- [Workload-adjusted consultation rates declined markedly across postgraduate years for both assignment types](adjusted-consultation-rates-decline-pgy1-pgy3.md) — related

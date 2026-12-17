@@ -53,3 +53,4 @@ The review reports this cohort study (Walsh et al., 2018, PeerWise) in Table 2: 
 - [Stage 4 exam score drop was significantly smaller in cohorts after PeerWise introduction than in cohorts before it](peerwise-smaller-stage4-score-drop-post-introduction.md) — related
 - [PeerWise answering benefits were significant only for students in the higher two Stage 3 ability quartiles](peerwise-benefit-limited-to-upper-ability-quartiles.md) — related
 - [The positive predictive relationship between answering PeerWise questions and exam performance is sustained across four cohorts (2015-2018)](peerwise-answering-multiyear-replication.md) — related
+- [Frequency of practice scenarios is positively associated with summative practical exam performance in paramedicine students](simulation-frequency-exam-score-correlation-paramedicine.md) — related

@@ -54,3 +54,4 @@ Meta-analysis comparing XR training to dry lab training on time to complete. The
 - [Time to visualize the PLAX view is longer in the XR training group than the standard group](xr-training-slower-plax-acquisition.md) — related
 - [Image quality scores are slightly higher in the XR training group compared to the standard group](xr-training-higher-image-quality.md) — related
 - [Fellows improved their overall scores on DVSS virtual reality exercises over the 5-day intensive dry- and wet-lab course, with steeper gains for those starting with lower scores](dvss-score-improvement-five-day-course.md) — related
+- [Task completion time is similar between VR- and dry lab-trained participants](vr-dl-similar-task-completion-time.md) — possibly the same claim (merge candidate)

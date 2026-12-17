@@ -222,3 +222,4 @@ Barrier subtheme from manager and trainee interviews; participants also cited eq
 - [Organizational constraints (resource availability, workload, time) are key barriers to implementing NIV training programs](organizational-barriers-niv-training-implementation.md) — related
 - [Lack of structured continuing education, limited opportunities to train colleagues, and absence of remuneration hinder wound care nurse specialists' professional competence development](wcns-training-skill-development-challenges.md) — related
 - [Registered nurses in a Finnish wound care specialization program report that workload and resource limitations impede their advancement as wound care nurse specialists](wcns-workload-resource-limitations-challenge.md) — related
+- [Participants reported heavy clinical workloads, supply chain deficiencies and difficulty following English-only materials when applying and sustaining new skills](lrp-sustainability-barriers-nepal.md) — related

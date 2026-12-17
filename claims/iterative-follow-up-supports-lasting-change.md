@@ -70,3 +70,4 @@ Cross-case observational finding from the Lessons Learned chapter (Lesson 4); th
 - [Giving teachers opportunities to design and run PD workshops brought resource-sharing helpful for novice, experienced, and out-of-field teachers](teacher-co-design-workshops-bring-resource-sharing.md) — related
 - [Team teaching with instructor disagreement refined the material, though some students disliked watching professors disagree](team-teaching-instructor-disagreement.md) — related
 - [PD modality (workshop only, workshop plus coaching, workshop plus other support) showed no significant impact on student achievement.](pd-modality-no-significant-achievement-effect.md) — related
+- [Instructor and peer feedback combined with inter-team comparison fostered reflective thinking and revision of program plans](feedback-comparison-fostered-reflective-thinking.md) — a narrower finding that bears on this claim

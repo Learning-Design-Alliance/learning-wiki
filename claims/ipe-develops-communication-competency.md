@@ -72,3 +72,4 @@ Same focus-group data, communication domain: a student described adapting langua
 - [Female students scored significantly higher than males on several post-test competency domains despite no pre-test gender differences](sbl-gender-differences-post-test-females-higher.md) — related
 - [Time constraints and intra-group conflicts were the major hindering factors reported in the collaborative writing activity](time-conflicts-hindered-collaborative-protocol-writing.md) — related
 - [Communication is identified as a core preparedness attribute shaping patient trust, clinical confidence, and interprofessional collaboration](communication-core-preparedness-attribute.md) — related
+- [Students identify effective communication, conflict resolution, stress management, resilience, empathy, and mutual understanding as necessary for collaborative interprofessional work](ses-needed-for-collaborative-work.md) — related

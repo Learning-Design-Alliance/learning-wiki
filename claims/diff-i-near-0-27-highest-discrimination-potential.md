@@ -49,3 +49,4 @@ From the theoretical limit relating DI to Diff-I, derived in three phases around
 - [Item discriminating value as coefficient of variation decreases monotonically as number of correct answers increases, giving a negative difficulty–discrimination relationship](item-discrimination-cv-negative-difficulty-relation.md) — related
 - [In IJSO 2013 data, 21 questions had very high DI (0.5 to 0.8) and 17 questions had reasonable DI (0.1 to 0.4)](ijso-2013-di-question-level-distribution.md) — related
 - [Test items with negative discrimination values probed conceptual understanding, so conventional item analysis would eliminate conceptually probing questions](negative-di-items-probe-conceptual-understanding.md) — related
+- [Calibration may be most useful near critical decision thresholds where examiners have difficulty discriminating performance](calibration-most-useful-near-decision-thresholds.md) — related

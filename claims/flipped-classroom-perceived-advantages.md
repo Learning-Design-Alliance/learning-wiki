@@ -71,3 +71,4 @@ Content analysis of open-ended questionnaire responses from the experimental gro
 - [Active learning is reported to increase students' self-efficacy (review-attributed)](active-learning-increases-math-self-efficacy-indonesia.md) — related
 - [Students identified group collaborative learning as the dominant contributor to flipped classroom's effect on learning effectiveness](fc-perceived-contributors-collaborative-learning.md) — related
 - [Flipped classroom designs in OT education yielded equal learning outcomes and professional reasoning skills, with positive peer interaction](flipped-classroom-ot-equal-outcomes-peer-interaction.md) — related
+- [Teachers perceive conventional PBL as insufficiently responsive to heterogeneous inclusive classrooms, with fast learners frequently dominating collaborative group activities](conventional-pbl-insufficient-inclusive-classrooms.md) — related

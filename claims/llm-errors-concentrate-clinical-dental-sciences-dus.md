@@ -52,3 +52,4 @@ Post-hoc Bonferroni analysis of error distribution across main disciplines (Tabl
 - [ChatGPT-4o and Gemini Advanced show no statistically significant overall accuracy difference on DUS questions, both exceeding 80%](chatgpt4o-gemini-advanced-no-overall-accuracy-difference-dus.md) — related
 - [Chatbot accuracy varies by content domain, with cavity preparation showing the greatest variability across models](chatbot-accuracy-varies-content-domain.md) — related
 - [All three chatbots answered integrated-medicine questions more accurately than dentistry questions in both languages](integrated-medicine-higher-accuracy-than-dentistry.md) — related
+- [LLMs answered clinical/case-based pediatric dentistry questions more accurately (93.7%) than theoretical/knowledge-based questions (86.2%)](llms-higher-accuracy-clinical-than-theoretical-questions.md) — reports the opposite

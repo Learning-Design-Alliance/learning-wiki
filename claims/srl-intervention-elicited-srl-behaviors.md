@@ -68,3 +68,4 @@ Qualitative interview theme from inductive two-cycle coding of five purposively 
 - [Student teams need structured support for assessing design limitations, feasibility studies, systematic physics-mathematics application, and metacognitive reflection](structured-support-design-limits-metacognition.md) — a narrower finding that bears on this claim
 - [Studying with chatbots was associated with more effective learning strategies, greater goal-setting awareness, engagement, self-efficacy and some SRL skill transfer](chatbots-positive-srl-process-outcomes.md) — related
 - [The intervention fostered reflective skills in students and prompted self-reflection by their teachers](sel-pe-reflection-students-teachers.md) — related
+- [PBL is reported to foster self-regulated learning and metacognitive capability, including ownership and monitoring of learning](pbl-fosters-self-regulated-learning-metacognition-pharmacy.md) — related

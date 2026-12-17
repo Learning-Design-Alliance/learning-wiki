@@ -9,6 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: weak
 newest_evidence: 2024
+source_checked: 2026-12-17
 sources:
   - id: blair-2024
     resource: "https://doi.org/10.1007/s11251-024-09661-z"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Blair 2024: no comparison group (read from the study by two models, 2026-10-25)
 
 ## Subclaims

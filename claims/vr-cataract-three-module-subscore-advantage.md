@@ -66,3 +66,4 @@ Quasi-experimental comparison of the two training groups with dual-mode assessme
 - [Game-based instruction outperformed traditional teaching on OSCE surgical-set performance](game-based-outperformed-traditional-osce-performance.md) — related
 - [The experimental group earned significantly higher grades in all four clinical skills tested in the OSCE than the control group](formative-assessment-osce-score-advantage.md) — related
 - [No included neurosurgical study directly tested whether individual simulator scores predict subsequent independently assessed operative performance](no-direct-simulator-score-predictive-evidence.md) — related
+- [Structured education with hands-on practice outperformed no training and theory-only instruction](hands-on-pocus-practice-beats-theory-only.md) — related

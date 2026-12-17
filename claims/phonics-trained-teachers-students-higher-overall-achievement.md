@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-17
 sources:
   - id: kang-2018
     resource: "https://doi.org/10.5539/elt.v11n3p40"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Experimental classes with trained teachers (mean 30.62, SD 11.31, n=104) significantly outperformed ordinary classes with untrained teachers (mean 18.74, SD 10.58, n=125) on overall English achievement, t=8.200, p=0.000. [→ Kang 2018](#kang-2018)

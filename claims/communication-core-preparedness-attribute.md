@@ -54,3 +54,4 @@ Thematic analysis of stakeholder interviews. Graduates reported that explaining 
 - [Teamwork and interprofessional communication is the most frequently represented communication competency theme in the formal curriculum, comprising 46.9% of identified quotes](teamwork-most-frequent-communication-theme.md) — related
 - [Stakeholders view application of scientific knowledge to clinical care as a core attribute of prepared dental hygiene graduates](scientific-knowledge-application-core-preparedness-attribute.md) — related
 - [Professionalism, ethics, and role identity are identified as core attributes of a prepared dental hygienist](professionalism-ethics-role-identity-preparedness.md) — related
+- [Students identify effective communication, conflict resolution, stress management, resilience, empathy, and mutual understanding as necessary for collaborative interprofessional work](ses-needed-for-collaborative-work.md) — related

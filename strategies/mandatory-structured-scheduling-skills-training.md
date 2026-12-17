@@ -49,6 +49,7 @@ The article recommends that practical skills training sessions be scheduled and 
 - [Integrate the simulator into the formal oculoplastics curriculum with dedicated scheduled practice time early in residency](dedicated-scheduled-simulator-time-early-residency-strategy.md)
 - [Integrate SBE mandatorily into neurosurgery curricula with protected time alongside clinical rotations](strategic-sbe-integration-protected-time.md)
 - [Schedule laparoscopic skills training during working hours with motivational structures such as competitions, rewards and mandatory requirements](train-during-working-hours-with-incentives-strategy.md)
+- [Integrate the holographic-CBL model as a high-fidelity simulation module and surgical rehearsal tool within urology residency curricula](holographic-cbl-simulation-module-strategy.md)
 
 ## Examples
 -

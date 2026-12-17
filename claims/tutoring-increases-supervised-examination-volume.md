@@ -56,3 +56,4 @@ Examination counts over the 6-month intervention period in the randomized trial:
 - [Intervention and control groups had equivalent clinical exposure during the 2 months before assessment](equal-clinical-exposure-between-groups.md) — related
 - [Internal Medicine residents report acquiring procedural skills through resident-directed learning with no formal mechanism to ensure acquisition or maintenance of skills](resident-directed-procedural-skill-acquisition.md) — reports the opposite
 - [Additional supervised scanning raised six-month practical performance versus control, but the difference was no longer significant at 12 months](supervised-scanning-benefit-fades-12-months.md) — related
+- [Enhanced supervision and longitudinal formats improved POCUS technical skills, autonomy, and long-term retention](pocus-training-intensity-supervision-drive-outcomes.md) — related

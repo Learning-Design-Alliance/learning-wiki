@@ -90,6 +90,7 @@ The article recommends that to sustain and extend the benefits of simulation-bas
 - [Schedule additional self-directed maintenance practice sessions so learners can frequently practice procedural skills under self-direction](lsppdm-self-directed-maintenance-strategy.md)
 - [Schedule recurring, posting-targeted IPC refresher training throughout internship rather than a single entry-level session](recurring-posting-targeted-ipc-refresher-training.md)
 - [Centralize low-volume, high-complexity procedures and build expertise networks to sustain shared retraining infrastructure](centralization-expertise-networks-skill-maintenance.md)
+- [Spaced, low-dose high-frequency refresher sessions to strengthen long-term retention of BLS skills in paramedical staff](strategy-spaced-low-dose-high-frequency-bls-refresher.md)
 
 ## Examples
 -

@@ -58,6 +58,7 @@ The article recommends providing procedural training through self-directed, asyn
 - [Use video-based 'indirect' rating as a resource-sparing alternative to on-site expert rating of procedural skills](indirect-video-rating-procedural-skills-strategy.md)
 - [Use instructional multimedia as pre-class preparation to improve classroom efficiency in psychomotor skill courses](multimedia-preclass-preparation-efficiency-strategy.md)
 - [Use observation-based interventions with expert, familiar models to support sport learning, anticipation, and rehabilitation](observation-based-intervention-sport-strategy.md)
+- [Integrate structured ultrasound training with expert supervision, structured feedback, and simulation into advanced physiotherapy education](structured-ultrasound-training-strategy.md)
 
 ## Examples
 -

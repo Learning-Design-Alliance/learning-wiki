@@ -115,3 +115,4 @@ Publication-bias assessment of the 15 included studies using a funnel plot and E
 - [Publication bias inflates the pooled SA and PA effects; bias-adjusted estimates are 0.343 (SA) and 0.406 (PA)](publication-bias-in-sa-pa-meta-analysis.md) — related
 - [Publication-bias analyses suggest the chess-player advantage is not an artifact of suppressed small studies](chess-meta-analysis-publication-bias.md) — related
 - [Publication bias is unlikely to explain the pooled touchscreen learning effect](touchscreen-meta-analysis-publication-bias-unlikely.md) — related
+- [Multiple publication‐bias analyses converge on no significant publication bias in the CR‐SJT validity evidence base](cr-sjt-no-publication-bias.md) — related

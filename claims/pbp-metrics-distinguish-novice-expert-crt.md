@@ -56,3 +56,4 @@ The article reports this validation as previously published work by the same gro
 - [Force-based parameters distinguish novices, intermediates and experts on a robotic suturing task, establishing construct validity](force-parameters-distinguish-robotic-surgery-experience-groups.md) — related
 - [The EyeSi Surgical Simulator can differentiate VRS novices from experts, providing construct validity evidence](eyesi-differentiates-novices-from-experts-vrs.md) — related
 - [Metrics-based assessment of epidural catheter placement achieves high inter-rater reliability (0.88) and discriminates experts from novices](metrics-assessment-high-irr-construct-validity.md) — related
+- [XR-derived kinematic and gaze metrics differentiate experience levels and correlate with OSCE performance, whereas total time and path length do not at participant level](xr-kinematic-gaze-metrics-differentiate-experience-levels.md) — related

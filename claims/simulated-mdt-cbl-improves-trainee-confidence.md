@@ -57,3 +57,4 @@ Educational pilot study (Mackay et al., 2024) with 11 oncology and 8 respiratory
 - [Simulation-based PBLS training increases caregiver confidence and satisfaction with training](simulation-pbls-increases-caregiver-confidence.md) — related
 - [CBE-MDT teaching improves final exam scores compared with traditional teaching in radiation oncology rotations](cbe-mdt-improves-exam-scores-radiation-oncology.md) — related
 - [The authors propose that MDT-CBL's primary pilot-phase value lies in process benefits — engagement and exposure to interdisciplinary dialogue — rather than measured knowledge gains](mdt-cbl-process-benefits-interpretation.md) — related
+- [Undergraduate oncology teaching at the University of Granada is delivered on a system-by-system basis, which the authors link to difficulties learning general principles of pathobiology](granada-oncology-teaching-system-by-system.md) — related

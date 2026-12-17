@@ -48,3 +48,4 @@ Descriptive analysis of 329 residents' LMS participation records shown in Table 
 - [Comfort with managing inpatient glycemic control increased with postgraduate year and differed by gender, while barriers scores showed no differences](igcq-comfort-increases-with-pgy-gender-difference.md) — related
 - [Univariable analysis associated correct CSV-IE answers with emergency outpatient volume, PGY-2, general medicine rotation, longer internal medicine rotation, night shifts, and moderate duty hours](univariable-factors-csv-ie-correct-answer.md) — related
 - [Logs indicating future patient-care changes differed significantly by postgraduate year, with PGY-1 residents recording the most and a dip in PGY-2 and -3](pgy-subgroup-future-care-change-logs.md) — related
+- [PGY-1 residents initiated the vast majority of real-time consultations, with help-seeking volume declining sharply across seniority](pgy1-residents-88-5-percent-of-consultations.md) — related

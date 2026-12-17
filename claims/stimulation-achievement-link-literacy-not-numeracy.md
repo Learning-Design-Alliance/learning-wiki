@@ -54,3 +54,4 @@ Supplementary models re-estimated separately for literacy and numeracy scores; t
 - [Within-family increases in household income predict concurrent gains in academic achievement from Grade 1 to Grade 5, beyond baseline performance](income-gains-predict-academic-growth-french-cohort.md) — related
 - [Growth in task orientation partially mediates the association between executive function and mathematics achievement in preschoolers](task-orientation-partially-mediates-ef-math.md) — related
 - [Motivation's effect on later mathematical performance is indirect, mediated by executive functioning and early numeracy skills](motivation-indirect-effect-mediated-by-ef-and-numeracy.md) — related
+- [Supplementary domain-specific analyses indicated sports participation was more strongly related to numeracy, whereas library and music/dance participation were more strongly related to literacy](domain-specific-eca-literacy-numeracy-links.md) — related

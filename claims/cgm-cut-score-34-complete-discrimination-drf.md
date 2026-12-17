@@ -61,3 +61,4 @@ Contrasting Groups' Method applied to the plotted total-score distributions of 1
 - [A pass–fail standard of 358 points set by the contrasting groups method misclassifies two of 20 novices and two of 20 experienced surgeons](tablt-pass-fail-358-contrasting-groups.md) — related
 - [Misclassified experts had fewer years of experience than the expert-group average, while novice misclassifications were not explained by experience](misclassification-pattern-years-of-experience.md) — related
 - [Experienced welders scored higher than novices on welding quality when using a VR welding simulator](experienced-welders-outscore-novices-vr-simulator.md) — related
+- [Contrasting-groups standard setting established a pass/fail cut-score of 18/21, with pass rates of 100% for experienced clinicians, 63% for course participants, and 13.6% for novices](hnus-biopsy-mcq-cut-score-18-of-21.md) — related

@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` 100% of student respondents rated the online pre-lab simulations as beneficial (4 or 5 on a 5-point scale) compared to physical-lab-only learning. [→ Ashadul Halder and Shibaji Banerjee 2026](#ashadul-halder-and-shibaji-banerjee-2026)

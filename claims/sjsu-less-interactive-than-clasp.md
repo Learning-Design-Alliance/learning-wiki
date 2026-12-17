@@ -40,7 +40,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · associational `r1` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` For both SJSU courses, the percentage of small-group time spent Not Interacting was much higher than in the UC Davis CLASP course. [→ Eric Matthew Hickok 2016](#eric-matthew-hickok-2016)

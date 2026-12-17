@@ -51,3 +51,4 @@ Cluster-adjusted mediation analysis (Hayes' Model 4) with 338 participants neste
 - [Care staff with senior middle school education or above report higher dementia care competence than those with primary school education](education-level-associated-dementia-competence.md) — related
 - [Attitude partially mediates the relationship between knowledge and practice in structural equation modelling](attitude-partially-mediates-knowledge-practice.md) — related
 - [Trait-based DT competencies relate to teaching behaviours indirectly and fully through skill-based competencies](trait-dt-full-mediation-through-skills.md) — related
+- [Attitudes partially mediated the awareness–confidence association, accounting for approximately 27.1% of the effect](attitudes-partially-mediate-awareness-confidence.md) — related

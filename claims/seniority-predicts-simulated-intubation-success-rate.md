@@ -54,3 +54,4 @@ Chi-square analysis of first-attempt success across 50 learners (UGY n=7, PGY n=
 - [Senior residents report greater DAA familiarity and more often retry with a different blade, but intubation success does not differ by seniority](senior-junior-daa-behavior-differences.md) — reports the opposite
 - [EM residents show no significant improvement in first pass intubation success with direct laryngoscopy across PGY levels of residency training](dl-first-pass-success-flat-across-pgy.md) — related
 - [First-pass intubation success, post-intubation hypoxia and hypotension, and handover physiological derangement do not differ significantly across physician experience groups](no-significant-difference-complication-indicators-experience.md) — reports the opposite
+- [AI assistance closed the junior–expert gap in hemodynamic regulation, anesthetic pharmacology, and crisis management but not in airway management](ai-gap-closure-varies-by-anesthesia-domain.md) — related

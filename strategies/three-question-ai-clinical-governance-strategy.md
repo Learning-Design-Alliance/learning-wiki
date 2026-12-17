@@ -51,6 +51,7 @@ The review frames institutional governance of a deployed AI tool around three qu
 - [Institutional governance should establish practical conditions supporting AI literacy, learner agency, and critical evaluation rather than relying on prohibition and detection](governance-beyond-prohibition-detection.md)
 - [Establish comprehensive institutional AI governance frameworks including task forces, roadmaps, and transparent policies](institutional-ai-governance-framework-strategy.md)
 - [Deployment-anchored continuing professional development for physician AI skills](deployment-anchored-ai-cpd-strategy.md)
+- [Structured LLM utilization guidelines with permitted and prohibited uses and logged supervision](llm-utilization-guidelines-permitted-prohibited-uses.md)
 
 ## Examples
 -

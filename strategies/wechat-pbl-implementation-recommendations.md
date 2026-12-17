@@ -60,6 +60,7 @@ The authors' recommendations for implementing WeChat-based PBL, drawn from their
 - [Allocate at least double the session time and favor oral questions and peer instruction](double-time-oral-questions-peer-instruction.md)
 - [Promote PBL in small classes with a shift from passive learner to learning master and reasonable allocation of teaching resources](pbl-small-class-implementation-strategy.md)
 - [Refine the integrated model with richer visual materials, clear team roles, and hyperlinked entry queries](mcd-pbl-improvement-suggestions.md)
+- [Refine the combined model with instructor-guided grouping, rotating roles, adjusted task difficulty, and platform training](pad-grouping-rotation-platform-guidance-refinements.md)
 
 ## Examples
 -

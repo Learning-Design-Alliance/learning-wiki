@@ -51,6 +51,7 @@ The authors' forward-looking recommendation is that machine learning will likely
 - [Prioritize predictive-validity research, benchmarking of existing tools, and integration of kinematic data and AI in surgical skill assessment](future-migs-assessment-kinematic-ai-benchmarking.md)
 - [Use gesture-level feedback as specific, actionable teaching points in surgical trainee instruction](gesture-feedback-teaching-points-strategy.md)
 - [Gather multicenter expert datasets and strengthen annotation criteria to enable AI-based skill assessment in robotic cardiac surgery](multicenter-data-strategy-skill-assessment-ai.md)
+- [Use AI-automated gesture annotation to enable real-time feedback and mastery learning in surgical training](ai-automated-gesture-annotation-realtime-feedback.md)
 
 ## Examples
 -

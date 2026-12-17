@@ -56,3 +56,4 @@ Delphi round 1 with 18 international experts rated each of seven preliminary ena
 - [Expert panel consensus (seven experts, ≥80% agreement rule) endorsed the refined EA framework structure](expert-consensus-ea-framework.md) — related
 - [A four-round Delphi process with educators and students reached consensus on goals, content priorities, and implementation strategies for the OSCE preparatory tool](delphi-consensus-osce-tool-goals.md) — related
 - [A three-round modified Delphi consensus process with neurosurgical key opinion leaders produced a prioritised list of 47 procedural skills for simulation-based learning](delphi-consensus-47-neurosurgical-procedures-sbe.md) — related
+- [Seven international experts reached consensus on test content across two Delphi rounds, yielding 23 included items](hnus-biopsy-mcq-delphi-consensus-content.md) — related

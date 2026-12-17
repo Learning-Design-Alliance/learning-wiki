@@ -68,3 +68,4 @@ The authors' Discussion summary of the item-level results: "Instructors were rel
 - [South Asian male avatars are rated higher than White male avatars on interesting, expressive, and enthusiastic items, while female lecturers show no race differences](south-asian-male-avatars-rated-higher-than-white.md) — related
 - [Male students reported higher perceived skill improvements and more favorable domain scores than female students across all journal club domains](journal-club-gender-differences-self-reported.md) — related
 - [After Benjamini-Hochberg correction, three items become non-significant, indicating stronger biases against female lecturers in perceived engagement](bh-correction-engagement-biases-robust.md) — related
+- [Trainees rated voice-based avatars more favourably than text-based chatbots, including perceived skill improvement](voice-avatars-rated-over-text-chatbots-training.md) — related

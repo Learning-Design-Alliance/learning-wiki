@@ -51,3 +51,4 @@ Post-test	617,5	−0,995	0,32	0,11"
 - [Attendance at a BLS/CPR workshop within the last 5 years predicts good knowledge among dentists (aOR = 4.91)](recent-bls-workshop-predicts-knowledge.md) — related
 - [Prior subacromial injection experience does not predict injection accuracy in either training group](prior-sai-experience-no-accuracy-effect.md) — related
 - [Prior theoretical coursework does not ensure adequate chest-compression quality: 89% of participants had prior pediatric CRA training yet pre-test technique was inadequate](prior-cra-coursework-insufficient-for-compression-quality.md) — related
+- [Previous postgraduate BLS/ALS training was associated with higher baseline compression scores but not with larger training gains](prior-bls-training-higher-baseline-not-greater-gains.md) — related

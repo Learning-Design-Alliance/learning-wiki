@@ -81,3 +81,5 @@ In the same 90-student quasi-experiment, the experimental group's total CTDI-CV 
 - [TFC improved critical thinking disposition on the CTDI, with no significant improvement on the systematicity subscale](tfc-improves-critical-thinking-disposition.md) — related
 - [All evaluated critical-thinking disposition domains and the total score were higher in the CBL-SS group and remained significant after FDR correction](cbl-ss-critical-thinking-disposition-higher.md) — related
 - [The DeepSeek-enhanced scenario-based MDT intervention group achieved significantly higher total CCTDI critical-thinking disposition scores than the CBL control group](deepseek-scenario-mdt-higher-cctdi-total.md) — related
+- [Critical thinking disposition scores were higher in the integrated 7E group than in the traditional teaching group after the 4-week internship](7e-ipe-ent-critical-thinking-higher.md) — related
+- [Combined holography-CBL training improved critical thinking dispositions significantly in analyticity, self-confidence, inquisitiveness, and cognitive maturity, but not in open-mindedness, truth-seeking, or systematicity](holography-cbl-critical-thinking-mixed.md) — related

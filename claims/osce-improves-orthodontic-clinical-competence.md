@@ -61,3 +61,4 @@ The review reports that "Fields et al. (2007) highlight its role in improving di
 - [Case-based learning combined with multidisciplinary team teaching yields superior OSCE clinical skills scores, particularly in treatment planning and doctor-patient communication, but not in physical examination.](cbl-mdt-superior-osce-clinical-skills-treatment-planning-communication.md) — related
 - [Training with standardized patients improves diagnostic accuracy, patient interaction skills, and overall clinical performance](standardized-patients-improve-diagnostic-accuracy.md) — related
 - [Open feedback with less structured training resulted in a longer than envisaged training period to reach sufficient competence](unstructured-training-longer-time-to-competence.md) — a narrower finding that bears on this claim
+- [Mastery-based instruction and a multimodal problem-oriented teaching strategy outperformed standard formats](cognitive-enrichment-pocus-formats-superior.md) — related

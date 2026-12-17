@@ -50,3 +50,4 @@ Correlational analysis across the database of classes in the introductory physic
 - [Admissions rank and faculty rating were strongly correlated with course average, first-year graduate GPA, exit exam, and oral review performance](admissions-rank-and-faculty-rating-correlated-success-metrics.md) — related
 - [Admissions metrics (SAT, high school GPA, GMAT) correlate poorly with subsequent college grades compared with college GPA](admissions-metrics-poor-predictors-of-grades.md) — related
 - [Overall GPA correlates most strongly with reliably measured individual performance (final exam .65) and less with group project (.49) and participation (.34) grades](gpa-correlates-with-individual-course-measures.md) — related
+- [Performance in the final weeks of the trimester correlates more strongly with exam outcomes than earlier-weeks performance](final-tertile-performance-exam-correlation.md) — related

@@ -94,3 +94,4 @@ Main-effect t-tests of gender on pretest and posttest scores; both non-significa
 - [No significant gender differences in reading fluency or accuracy gains during the online peer tutoring intervention](no-gender-differences-peer-tutoring-reading-gains.md) — related
 - [Female students' mean test anxiety was slightly higher than male students', though format-related anxiety did not significantly differ by gender](test-anxiety-gender-descriptive-difference.md) — related
 - [No significant interaction between teaching group and gender on either HOTS or mathematics learning motivation](kara-no-group-gender-interaction-hots-motivation.md) — related
+- [Female students significantly outperformed male students in problem-solving accuracy at both pre-test and post-test, with no gender differences in metacognitive or collaborative measures](cpssm-female-advantage-problem-solving.md) — reports the opposite

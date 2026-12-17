@@ -50,3 +50,4 @@ Within-day reliability analysis (ICC model 2-way mixed, absolute agreement) of 2
 - [Reliability is lower and variability higher once iCPR metrics are converted into guideline-based quality indices, with between-day rate-QI ICC falling to .52 and MDC reaching 101% of the mean](icpr-quality-indices-lower-reliability.md) — related
 - [Because iCPR performance is highly repeatable over a week, performance changes after training can be attributed to true skill decay rather than inconsistent performance](icpr-skill-decay-not-natural-variation.md) — related
 - [Within-day minimal detectable change is low for compression depth (6%) and rate (9%) but higher for duty cycle (15%) and residual leaning (22%)](icpr-within-day-mdc-metric-differences.md) — related
+- [RECURSION is more consistently associated with depth, reflection and meaningful performance change than FREQUENCY alone](feedback-recursion-more-consistent-change-than-frequency.md) — related

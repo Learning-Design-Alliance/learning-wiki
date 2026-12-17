@@ -89,3 +89,4 @@ Checklist-item analysis in the same pilot. The article reports Cohen's d > 1 for
 - [Fourth-year nursing students' CPR performance was moderate to weak before the intervention](nursing-students-cpr-performance-moderate-weak-baseline.md) — related
 - [No significant between-group differences in rescue knowledge, skills, or confidence between simulation-based and traditional training at post-test](no-posttest-between-group-difference-simulation-vs-traditional.md) — related
 - [Rescue skills rose significantly from pre-test to post-test among novice critical care nurses in the experimental group after OSCE-based simulation training (d = .34)](simulation-skills-gain-novice-critical-care-nurses.md) — a narrower finding that bears on this claim
+- [Chest compression technique scores improved significantly after simulation training and remained above baseline at 12 months](cl-chest-compression-skill-gain-retained-12-months.md) — a narrower finding that bears on this claim

@@ -53,6 +53,7 @@ The authors recommend that nursing managers advance narrative nursing skills thr
 - [Integrate EI into health sciences curricula through structured experiential methods such as reflective journaling, simulation, peer mentoring, and structured debriefing](ei-experiential-curriculum-integration-strategy.md)
 - [Embed simulation-based scenarios into the curriculum as structured learning modules with guided debriefings and reflective exercises](simulation-modules-debriefing-strategy.md)
 - [Expand curriculum scope, increase hands-on practice time, and optimize scheduling in response to resident feedback](ultrasound-curriculum-feedback-driven-expansion-strategy.md)
+- [Integrate narrative medicine training into nurses' standardized and continuing education, with stratified curricula based on clinical experience and training needs](stratified-nm-training-nursing-management-strategy.md)
 
 ## Examples
 -

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: weak
 newest_evidence: 2023
+source_checked: 2026-12-17
 sources:
   - id: hariyanto-2023
     resource: "https://doi.org/10.29333/iji.2023.16316a"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Industry assessment of students' simple house design planning averages 59.99, in the good category. [→ Hariyanto 2023](#hariyanto-2023)

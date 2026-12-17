@@ -36,7 +36,7 @@ sources:
 # Validity, Reliability, and Bias in Classroom Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 569 claims (318 for, 221 mixed, 30 against) · 428 studies (134 associational, 104 design, 77 causal, 54 review, 37 theoretical, 16 quant-synthesis, 6 qualitative), `q1`–`q3` · 43 of 428 report an effect size · 557 claims rest on one study
+> **Evidence** · 572 claims (321 for, 221 mixed, 30 against) · 430 studies (134 associational, 104 design, 77 causal, 55 review, 37 theoretical, 17 quant-synthesis, 6 qualitative), `q1`–`q4` · 43 of 430 report an effect size · 560 claims rest on one study
 
 ## Conditional relationship
 
@@ -413,6 +413,9 @@ Claims linked to this page that do not bear on its relationship, a step or a sit
 - [Agreement between software-generated and expert-assigned performance scores was moderate to poor, limiting the system's concurrent validity](../claims/software-expert-score-agreement-poor.md) [+W] — attached 2026-12-17 from Azher Sayed et al. (2026), which proposed "Treat automated virtual simulation scores as formative tools with expert oversight until stronger concurrent validity evidence is established".
 - [At item level, AI and human SME Angoff estimates show minimal systematic bias (mean difference 0.24) but wide limits of agreement (−17.70 to 18.18)](../claims/ai-item-level-agreement-angoff-minimal-bias.md) [~W] — attached 2026-12-17 from Wassef et al. (2027), which proposed "Configure AI standard-setting agents on historical Angoff data and blueprint descriptors rather than item content, preserving assessment security"; tests this page's relationship.
 - [Excluding the occlusal-reduction criterion reduced the between-cohort score difference to −1.04 points, and the remaining 14 criteria differed by −0.01 points](../claims/excluding-i03-eliminates-score-difference.md) [+W] — attached 2026-12-17 from Hahn Tobias et al. (2026), which proposed "Evaluate the comparability of existing scoring frameworks before applying them to digital practical examinations".
+- [Construct congruence between the CR‐SJT and the outcome measure moderates validity: more congruent outcomes yield roughly twice the pooled correlation of less congruent outcomes](../claims/cr-sjt-construct-congruence-moderator.md) [+W] — attached 2026-12-17 from MacIntosh Alexander et al. (2026), which proposed "Align downstream training evaluation with CR‐SJT constructs through deliberate, curriculum‐embedded assessment"; tests this page's relationship.
+- [Validity evidence for pandemic-adapted assessments was strikingly limited, confined to inter-rater reliability in a minority of studies](../claims/covid19-validity-evidence-limited.md) [+W] — attached 2026-12-17 from McGrath Harry et al. (2026), which proposed "Validate pandemic-adapted assessments psychometrically before permanent adoption and retain in-person assessment of physical examination skills".
+- [Physical examination and procedural skills could not be adequately assessed virtually, a fundamental validity threat identified across all included studies](../claims/covid19-physical-exam-unassessable-virtually.md) [+W] — attached 2026-12-17 from McGrath Harry et al. (2026), which proposed "Validate pandemic-adapted assessments psychometrically before permanent adoption and retain in-person assessment of physical examination skills".
 
 ## Objective and learner-valued goal
 

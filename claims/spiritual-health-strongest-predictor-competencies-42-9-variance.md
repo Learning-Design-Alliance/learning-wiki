@@ -49,3 +49,4 @@ Hierarchical multiple regression on the same 312-student survey; Model 1 entered
 - [Spiritual health is positively correlated with core competencies of nursing intern students (r = 0.687)](spiritual-health-positively-correlated-nursing-intern-core-competencies.md) — related
 - [Demographic and professional factors explain only 1.8% of variance in perceived competency, whereas internal psychological factors raise explained variance to 76.5%](psychological-factors-outperform-demographics-predicting-competency.md) — related
 - [Professional development access is the institutional factor most strongly correlated with competency integration](professional-development-strongest-integration-correlate.md) — related
+- [Platform leadership predicted novice nurses' core competence after demographic controls, and adding achievement motivation dimensions raised explained variance to 49.0%](platform-leadership-regression-predicts-core-competence.md) — related

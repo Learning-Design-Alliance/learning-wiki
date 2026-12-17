@@ -13,7 +13,7 @@ generated:
 # Metacognition
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 215 claims (143 show a difference, 41 mixed, 31 no difference) · 159 studies (81 causal, 25 associational, 17 review, 12 qualitative, 12 theoretical, 7 quant-synthesis, 5 design), `q1`–`q4` · 37 of 159 report an effect size · 213 claims rest on one study
+> **Evidence** · 219 claims (145 show a difference, 42 mixed, 32 no difference) · 161 studies (81 causal, 26 associational, 18 review, 12 qualitative, 12 theoretical, 7 quant-synthesis, 5 design), `q1`–`q4` · 37 of 161 report an effect size · 217 claims rest on one study
 
 ## Description
 Metacognition is knowing about and managing one's own cognition. It has two sides: knowledge (what a learner knows about how they learn, what they do and do not understand, and which strategies suit a task) and regulation (planning an approach, monitoring progress and comprehension, and adjusting when it is not working). It is usually measured by self-report inventories of strategy awareness, by parent and teacher rating scales, and by comparing a learner's confidence judgements with their actual performance (calibration).
@@ -270,6 +270,10 @@ It overlaps heavily with [self-regulation](self-regulation.md), of which monitor
 - [Metacognitive competencies did not moderate the effects of regulation agency and scaffolding on learning performance](../claims/no-metacognitive-moderation.md) [-W] — an instructional effect differs with it
 - [Frequent regular feedback enables better student monitoring and self-regulation of progress (Gibbs and Simpson, attributed)](../claims/frequent-regular-feedback-self-regulation.md) [+M] — measured as an outcome of the instruction studied
 - [Most college students report self-testing to monitor their learning rather than to boost learning, and this rationale is unrelated to GPA](../claims/self-testing-used-for-monitoring.md) [-M] — learners who differ on it differ in outcomes
+- [No significant post-test differences in problem-solving accuracy across self-perceived creativity levels or between metacognitive awareness categories](../claims/cpssm-no-posttest-differences-sscs-mai.md) [-M] — learners who differ on it differ in outcomes
+- [Participation in the CPSSM module was associated with modest pre-post gains in problem-solving accuracy, significant overall and largest among students with high baseline metacognitive awareness](../claims/cpssm-gains-problem-solving-accuracy.md) [+M] — an instructional effect differs with it
+- [PBL is reported to foster self-regulated learning and metacognitive capability, including ownership and monitoring of learning](../claims/pbl-fosters-self-regulated-learning-metacognition-pharmacy.md) [+M] — measured as an outcome of the instruction studied
+- [Students with high baseline metacognitive awareness reported higher self-perceived creativity than moderately aware peers, with no between-group differences in problem-solving, strategy use, group metacognition, or knowledge](../claims/cpssm-high-mai-higher-self-perceived-creativity.md) [~M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Behavior Rating Inventory of Executive Function (BRIEF)** (Gioia et al., 2000): parent and teacher questionnaires whose metacognition index covers ages 5 to 18.

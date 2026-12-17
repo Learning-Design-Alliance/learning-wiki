@@ -50,3 +50,4 @@ In the same teacher trial, the Perceived Stress Scale fell from "27.7 ± 5.5 to 
 - [A 12-week IBSR program reduces teacher emotional exhaustion more than a passive control over the same period](ibsr-reduces-teacher-emotional-exhaustion.md) — related
 - [At 3 months, trait anxiety was lower in trained participants than controls but without reaching statistical significance](trait-anxiety-controls-vs-participants-3-months-not-significant.md) — related
 - [A 14-week teacher training program reduces primary school teachers' perceived stress relative to a no-training control group](teacher-training-reduces-teacher-perceived-stress.md) — related
+- [Reductions in burnout and secondary traumatic stress and increased empathy toward patients were observed but did not reach statistical significance](burnout-sts-empathy-nonsignificant-changes-cand.md) — related

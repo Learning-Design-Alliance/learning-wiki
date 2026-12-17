@@ -81,3 +81,4 @@ Same review synthesis: problem-solving was reported in three studies; Lee et al.
 - [TBL improves nursing students' problem-solving ability in high-risk pregnancy nursing compared with instructor-centered lectures](tbl-improves-problem-solving-high-risk-pregnancy.md) — related
 - [TBL improves nursing students' self-directed learning ability in high-risk pregnancy nursing compared with lectures](tbl-improves-self-directed-learning-nursing.md) — related
 - [Three sessions of TBL did not significantly improve nursing students' communication ability relative to lectures](tbl-no-communication-effect-three-sessions.md) — reports the opposite
+- [TBL is positively associated with personal and professional skills including critical thinking, self-directed learning, study habits, communication, self-efficacy, psychological empowerment, and self-reflection](tbl-iran-personal-professional-skills-gains.md) — related

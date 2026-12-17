@@ -68,3 +68,4 @@ Simple effects tests on the same four-time-point truck racing data. The experime
 - [After the CCP intervention, children's general and prosocial cooperation strategies in role-playing games increase while mandatory strategies decrease](ccp-cooperation-strategies-shift.md) — related
 - [The CCP intervention's effect on cooperation is maintained at follow-up, with follow-up scores higher than both pre-test and post-test scores](ccp-maintenance-follow-up.md) — related
 - [The CCP intervention transfers to role-playing games: adaptive and organized cooperation rise, spontaneous cooperation falls, and intentional cooperation shows no significant interaction](ccp-transfer-role-playing-cooperation-levels.md) — related
+- [Cooperative behaviour increased significantly from Time 1 to Time 2 across all students, while the main effect of group and the age effects were non-significant.](cooperation-increased-over-school-year-both-groups.md) — related

@@ -68,3 +68,4 @@ National survey of medical and physics residents cited in the Introduction: "onl
 - [A survey suggested residency programs with an incident learning system are more effective at safety and quality education](incident-learning-systems-linked-to-better-safety-education.md) — related
 - [A structured patient safety education program was successfully completed by five medical physics residents between 2014 and 2016 with positive feedback](patient-safety-program-five-residents-completed.md) — related
 - [Radiation oncology trainees and chairs report high interest and unmet need in bioinformatics/quantitative training](astro-2017-survey-bioinformatics-training-interest.md) — related
+- [Undergraduate oncology teaching at the University of Granada is delivered on a system-by-system basis, which the authors link to difficulties learning general principles of pathobiology](granada-oncology-teaching-system-by-system.md) — related

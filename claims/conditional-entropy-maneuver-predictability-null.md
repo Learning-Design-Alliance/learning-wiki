@@ -48,3 +48,4 @@ Conditional entropy analysis of maneuver transition probability matrices for 135
 - [Transitions among gestures within maneuvers differ quantitatively between expert and novice surgeons (Hellinger distance analysis)](hellinger-distance-gesture-transitions-skill.md) — related
 - [Maneuver counts do not significantly distinguish expert from novice surgeons, but incomplete maneuvers do](maneuver-counts-not-significant-incomplete-significant.md) — related
 - [Gesture-level analysis of surgical task performance is more discriminative of skill than maneuver-level analysis](gesture-level-more-discriminative-than-maneuver-level.md) — related
+- [Markov Chain Transition Entropy of gesture sequences shows no significant differences across experience levels in simulated VATS lobectomy](sga-markov-transition-entropy-null.md) — related

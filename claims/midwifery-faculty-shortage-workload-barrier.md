@@ -74,3 +74,4 @@ Educator focus group discussion. A control-college educator reported that staff 
 - [Faculty and students report that inadequate physical facilities and restricted human resources limit clinical learning in Iranian teaching hospitals.](limited-resources-clinical-education-iran.md) — a broader claim this one bears on
 - [Barriers to soft skills integration: time constraints, systemic obstacles, learner emotional strain, and adapting to new modalities](soft-skills-curricular-barriers-medical-education.md) — related
 - [Inadequate comprehensive EmONC hospitals and limited hands-on participation constrained clinical placement learning](inadequate-clinical-placement-support-emonc.md) — related
+- [Participants reported heavy clinical workloads, supply chain deficiencies and difficulty following English-only materials when applying and sustaining new skills](lrp-sustainability-barriers-nepal.md) — related

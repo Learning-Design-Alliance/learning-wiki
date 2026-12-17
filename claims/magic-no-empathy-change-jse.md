@@ -55,3 +55,4 @@ Paired pre/post JSE comparison in the 152-participant quasi-experiment found no 
 - [Empathy scores increased significantly from pre to post after MOOC participation in health sciences undergraduates](mooc-prepost-empathy-increase.md) — related
 - [Video-based feedback on real consultations is associated with a significant group-by-time increase in residents' self-perceived empathy on the Jefferson Scale](vf-real-consultations-increases-self-perceived-empathy.md) — reports the opposite
 - [Role-playing empathy training significantly raises all three Jefferson Scale dimensions — perspective-taking, compassionate care, and standing in patient's shoes — versus control](empathy-training-raises-all-jse-dimensions.md) — related
+- [Total empathy (KCES‐R) scores fell from pre-test to post-test in one group with no comparison group after high‐fidelity simulation, with no significant difference](cl-hfs-no-empathy-change.md) — related

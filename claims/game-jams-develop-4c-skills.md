@@ -59,3 +59,4 @@ Thematic analysis (Atlas.ti, hermeneutic approach) of pre/post surveys, 40 inter
 - [STEM education is the most frequently documented educational proposal for developing future-work skills, promoting critical thinking, teamwork, and creativity](stem-education-proposal-future-skills.md) — related
 - [Four of the five targeted competencies (critical thinking, communication, collaboration, curiosity) increased significantly, while ethics did not](targeted-competencies-four-significant-ethics-null.md) — related
 - [The authors conclude that students' critical thinking skills do not affect student learning outcomes](academic-ability-no-effect-learning-outcomes.md) — reports the opposite
+- [Participation in social and academic activities was associated with higher 21st-century skill scores, though non-participants paradoxically scored higher on critical thinking](activity-participation-higher-21cs-skills-ctpps-paradox.md) — related

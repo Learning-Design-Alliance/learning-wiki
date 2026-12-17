@@ -50,3 +50,4 @@ Parallel process latent growth curve model linking mothers' and children's growt
 - [Fathers' and mothers' growth mindset also declined significantly over the two-and-a-half-year period](parent-growth-mindset-declines-longitudinally.md)
 - [Neither the initial level nor the decline of fathers' growth mindset significantly predicted children's growth mindset development](paternal-mindset-no-significant-prediction.md)
 - [Fathers' initial growth mindset predicted girls' later growth mindset but not boys', a gender-moderated path](paternal-mindset-predicts-girls-not-boys.md)
+- [Higher maternal education level was associated with a stronger growth mindset in students](maternal-education-growth-mindset.md) — related

@@ -47,6 +47,7 @@ The authors recommend extending the unconventional-context approach beyond telep
 - [Extend the game with a state-measurement operation to introduce simple quantum algorithms](measurement-operation-future-extension.md)
 - [Team projects in which students discover quantum concepts (teleportation presentation and engaging Grover-algorithm video)](team-discovery-projects-teleportation-grover.md)
 - [Extend the quantum communication teaching approach to other technical profiles and explore other delivery formats](extend-quantum-teaching-other-profiles.md)
+- [Provide teachers an operational DIF-PBL implementation guide with lesson plans, differentiated worksheets, and inclusive assessment rubrics](dif-pbl-operational-teacher-guide.md)
 
 ## Examples
 -

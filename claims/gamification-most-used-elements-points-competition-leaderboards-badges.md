@@ -9,6 +9,7 @@ generated:
   at: 2026-12-13
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-17
 sources:
   - id: ratinho-2023
     resource: "https://doi.org/10.1016/j.heliyon.2023.e19033"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Across the 40 reviewed studies, points (75%), competition (65%), leaderboards/rankings (55%) and badges (52.50%) were the most frequent game elements, with storytelling (22.50%) and levels (17.50%) less common. [→ Ratinho 2023](#ratinho-2023)

@@ -48,6 +48,7 @@ The article recommends that LGBT health be "systematically integrated into under
 ## Related Strategies
 
 - [Design LGBT competency training around intergroup contact and experiential learning rather than didactic knowledge transmission alone](intergroup-contact-experiential-lgbt-training.md)
+- [Reform CBME curricula to prioritise skills-based experiential LGBTQ+ learning, inclusive OSCE assessment, early AETCOM integration, and faculty development over attitudinal content alone](skills-based-lgbtq-cbme-curriculum-reform.md)
 
 ## Examples
 -

@@ -51,3 +51,5 @@ Between-group comparison on the Jefferson Scale of Empathy – Health Profession
 - [Humanistic care-integrated Mini-CEX teaching improves humanistic care ability across cognition, courage, and patience dimensions](mini-cex-humanistic-care-ability-gains.md) — related
 - [BOPPPS with virtual simulation improves humanistic care ability overall (d = 0.46), with gains in cognition and patience but not courage](boppps-virtual-simulation-humanistic-care.md) — related
 - [Cooperative learning in physical education increased students' emotional control and regulation (d = 0.38) and emotional empathy (d = 0.60), but not emotional recognition](cooperative-learning-increases-emotional-control-empathy.md) — related
+- [Critical thinking disposition scores were higher in the integrated 7E group than in the traditional teaching group after the 4-week internship](7e-ipe-ent-critical-thinking-higher.md) — related
+- [Nurse job esteem was higher across all five dimensions in the integrated 7E group than in the traditional teaching group](7e-ipe-ent-job-esteem-higher.md) — related

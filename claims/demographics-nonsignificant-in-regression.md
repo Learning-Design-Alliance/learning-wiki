@@ -55,3 +55,4 @@ Stepwise multiple regression in the same cross-sectional survey (n = 437), run w
 - [Surgical nurses who received humanistic nursing training reported higher PCC competence, while gender and one-child family status showed no significant difference](humanistic-training-higher-pcc-gender-null.md) — related
 - [Nurses' age, hospital level, and perceived EBN knowledge are significant related factors of EBP competency in multiple linear regression](age-hospital-level-ebn-knowledge-regression-factors.md) — related
 - [No significant statistical correlation was found between nursing students’ mean empathy scores and demographic and academic variables](no-demographic-correlation-empathy-scores.md) — related
+- [Hospital grade, educational background, employment type, only-child status, marital status, family background, and childbearing status showed no significant association with narrative competence](no-association-background-factors-narrative-competence.md) — related

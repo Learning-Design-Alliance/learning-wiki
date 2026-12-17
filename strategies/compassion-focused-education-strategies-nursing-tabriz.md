@@ -56,6 +56,7 @@ The article recommends that nursing education deliberately cultivate compassion,
 - [Implement SDM EPAs through longitudinal workplace training integrated with EBM curricula and supervisor role modeling](longitudinal-workplace-training-sdm-epas-strategy.md)
 - [Use role-playing as a teaching method for clinical-skills training of operating room nursing students and revise the curriculum to include empathy](role-playing-teaching-method-or-nursing-curriculum.md)
 - [Use role play in science teaching to develop empathy and problem-solving while conveying global citizenship](role-play-astronomy-global-citizenship-strategy.md)
+- [Enhance empathy training through structured communication workshops and guided reflective activities woven into the simulation curriculum](structured-communication-workshops-empathy-training.md)
 
 ## Examples
 -

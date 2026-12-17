@@ -71,3 +71,4 @@ Qualitative theme from interview accounts in the same study: some students found
 - [Most students did not perceive the mathematical formalism as an obstacle, instead coming to see mathematics as an interpretative language](mathematics-as-interpretive-language-quantum.md) — related
 - [Students reported the concrete, visual nature of the simulation as helpful for learning relativity](rtr-visual-nature-helpful.md) — related
 - [Viewing indicator visualizations may help students learn to understand and improve their own interaction, but risks misinterpretation and added cognitive load](indicator-displays-self-diagnosis-benefits-risks.md) — related
+- [Initial observations of three learner profiles show the student with special educational needs relied heavily on concrete materials, visual representations, and individualized scaffolding](learner-profile-numeracy-observation-differences.md) — related

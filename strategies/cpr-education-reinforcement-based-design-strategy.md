@@ -82,6 +82,7 @@ The review recommends treating CPR education as an ongoing, reinforcement-based 
 - [Adaptively time feedback to moments of declining attention or rising workload rather than delivering at fixed intervals](adaptive-timing-over-fixed-interval-feedback.md)
 - [Investigate whether empathy training spread over a period of time is more effective and sustainable than one-time training](investigate-distributed-vs-one-time-empathy-training.md)
 - [Schedule recurring, posting-targeted IPC refresher training throughout internship rather than a single entry-level session](recurring-posting-targeted-ipc-refresher-training.md)
+- [Combine structured Active learning with spaced reinforcement to support longer-term retention](active-learning-spaced-reinforcement-strategy.md)
 
 ## Examples
 -

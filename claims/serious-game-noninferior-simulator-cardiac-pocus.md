@@ -58,3 +58,5 @@ Randomized controlled non-inferiority trial with 97 analyzed medical students ra
 - [Video-didactic training is comparable to simulation-based training for teaching novices basic lung isolation skills](video-didactic-comparable-simulation-lung-isolation.md) — related
 - [A planned multi-centre, non-inferiority educational interventional study with historical controls will evaluate whether fully remote, unsupervised VR training is non-inferior to traditional tracheostomy training](vr-tracheostomy-non-inferiority-protocol-69-participants.md) — related
 - [Video demonstration teaching of paediatric abdominal examination is non-inferior to bedside tutorial teaching within a 10% margin on all assessed clinical examination domains](video-noninferior-bedside-paediatric-examination.md) — related
+- [Simulation-based POCUS training mostly produced outcomes without significant difference from traditional teaching](simulation-pocus-training-comparable-traditional.md) — related
+- [Tele-mentoring POCUS instruction matched in-person teaching and outperformed hands-on-free web-based training](tele-mentoring-pocus-instruction-comparable-in-person.md) — related

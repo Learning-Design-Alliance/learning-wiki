@@ -9,6 +9,7 @@ generated:
   at: 2026-12-17
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 recheck_by: 2029
 sources:
   - id: zhang-maojie-2026
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q3 i?` Overall Cronbach's alpha was 0.986, and the five dimension alphas ranged from 0.885 (environmental hygiene) to 0.983 (basic knowledge). [→ Zhang Maojie 2026](#zhang-maojie-2026)

@@ -67,3 +67,4 @@ Levene's homogeneity test reported in Findings: the short story experimental gro
 - [The experimental (digital book) group's effectiveness test results were higher than the control group's, which the authors read as the local wisdom digital book improving short story writing results](digital-book-effectiveness-higher-than-control.md) — related
 - [N-gain score distributions differed in normality between classes: the experimental class's N-gain was not normally distributed while the control class's was](n-gain-normality-differs-between-classes.md) — related
 - [Experimental and control groups were equivalent in short story writing before the treatment](story-mapping-groups-equivalent-pretest.md) — related
+- [Final examination scores were approximately normally distributed in both cohorts, with greater score variability under lecture-based teaching](score-distribution-normal-variability.md) — related

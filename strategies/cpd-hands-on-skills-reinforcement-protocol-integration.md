@@ -79,6 +79,7 @@ The review recommends that clinical practice should design CPD programs with "ha
 - [Promote standardized training pathways and ongoing professional development for APNs to support skill standardization](standardize-apn-training-pathways-strategy.md)
 - [Provide sufficient workplace time to address national guidelines and develop competences, treating this as a supervisor's task](supervisor-time-to-address-guidelines-strategy.md)
 - [Embed interprofessional simulation scenarios on infection control in health professionals' continuous professional development](ipsshaic-cpd-training-recommendation.md)
+- [Balance structured bad-news protocols with emotional intelligence, reflective practice and longitudinal reinforcement](balance-structure-with-empathetic-responsiveness.md)
 
 ## Examples
 -

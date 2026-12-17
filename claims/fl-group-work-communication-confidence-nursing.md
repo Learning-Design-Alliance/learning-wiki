@@ -54,3 +54,4 @@ Content analysis of the eight interviews; Table 1 reports both collaboration sub
 - [Both student groups reported that the inter-professional module fostered mutual respect and provided insight into the other profession's perspective](module-fostered-mutual-understanding.md) — related
 - [Bi-communal astronomy activity days were followed by participant-reported feelings of improved mutual understanding and empathy](columba-hypatia-reported-empathy-after-bicommunal-days.md) — related
 - [Promotive interaction and mutual support and motivation were reported in all nine groups as factors in effective collaboration](promotive-interaction-mutual-support.md) — related
+- [Students identify effective communication, conflict resolution, stress management, resilience, empathy, and mutual understanding as necessary for collaborative interprofessional work](ses-needed-for-collaborative-work.md) — related

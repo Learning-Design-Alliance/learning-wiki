@@ -57,6 +57,7 @@ The Golden Minute Campaign was a year-long QI/simulation intervention at a rural
 - [Use structured debriefing after simulation scenarios to consolidate transferable prevention actions](structured-daa-debriefing-after-simulation.md)
 - [Pair initial newborn-care coaching with complementary quality-improvement and refresher strategies to sustain resuscitation skills](complementary-strategies-sustain-resuscitation-skills.md)
 - [Localize scenario-based emergency training with local faculty, translated materials, and debriefings in the local language](localized-contextual-scenario-training-strategy.md)
+- [Transition regional simulation programmes from episodic visiting-faculty courses to low-dose, high-frequency, locally led training](low-dose-high-frequency-locally-led-simulation.md)
 
 ## Examples
 -

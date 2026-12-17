@@ -98,3 +98,4 @@ In the same duration moderator analysis, the 1–7 day group showed a small, non
 - [Duration of gameful experience significantly moderates gamification effects, with interventions lasting more than one semester showing the largest effect](gamification-duration-moderator.md) — reports the opposite
 - [Interventions lasting three months to one year showed the greatest effects, while most interventions under three months showed no significant effects](intervention-duration-three-months-to-one-year.md) — reports the opposite
 - [Shorter FMS interventions (under 6 months) show significantly higher effect sizes on overall FMS than longer interventions (6 months or more)](shorter-fms-interventions-larger-effects.md) — related
+- [Available evidence shows no consistent relationship between calibration duration and improved reliability or accuracy](calibration-duration-no-consistent-relationship.md) — related

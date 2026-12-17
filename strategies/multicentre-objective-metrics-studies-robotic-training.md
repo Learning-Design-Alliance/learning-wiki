@@ -55,6 +55,8 @@ The review's forward-looking recommendation is that evaluation of technology-enh
 - [Recommendations for oral and maxillofacial surgery residency training: simulation-based skill modules, mandatory trainee-status disclosure with patient education, and stronger undergraduate basic clinical skills training](oms-residency-simulation-transparency-undergraduate-skills-strategy.md)
 - [Prioritize adequately powered studies of clinical transfer, standardized validation frameworks, and curricular integration for VR orthopedic training](future-vr-orthopedic-research-priorities-strategy.md)
 - [Embed simulation within competency-based curricula with validated assessments and patient-level outcomes in adequately powered multicentre trials](ir-simulation-curriculum-integration-recommendation.md)
+- [Comparatively evaluate feedback delivered before, during, and after training to determine which timing optimizes robotic skills training](compare-feedback-timing-modalities-robotic-training.md)
+- [Evaluate VR and dry lab training within standardized proficiency-based curricula using predefined competency thresholds and clinically relevant transfer tasks](future-vr-dl-comparisons-proficiency-based-curricula.md)
 
 ## Examples
 -

@@ -49,3 +49,4 @@ Randomized controlled educational trial in which 46 Norwegian general practition
 - [No significant difference between groups in the mean number of treatment modalities prescribed for atopic dermatitis](no-difference-treatment-modalities.md) — related
 - [Most intervention physicians engaged with the Web-based intervention at least once, but fewer than half completed the course](low-completion-high-partial-engagement.md) — related
 - [The Web-based intervention produced no statistically significant between-group difference in the duration of topical steroid treatment, the trial's primary outcome](no-between-group-difference-steroid-duration.md) — related
+- [Student PICO questions on the DERM and FAMS rotations most commonly addressed the animal species and clinical conditions most often seen on those services](ebvm-pico-questions-mirror-rotation-case-mix.md) — related

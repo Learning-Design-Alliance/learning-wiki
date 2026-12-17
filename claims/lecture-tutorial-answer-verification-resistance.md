@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q1`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` In Spring 2013, 18 of 53 surveyed students wanted LT answers and 20 of 53 disliked the Lecture-Tutorials; instructors' explicit debriefing changes were reported to lessen resistance. [→ Sissi L. Li 2015](#sissi-l-li-2015)

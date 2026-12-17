@@ -36,6 +36,11 @@ git add eval/screening sources/manifest.ndjson && git commit   # the additions, 
 SWEEP_ONLY="ref refsplit" bash scripts/sweep/start.sh
 ```
 
+A fresh container has none of the ignored caches, so the first batch's load-bearing judge looks up
+the full text of every load-bearing claim's sources again (about 4,800 lookups, several hours, on
+2026-12-17). Later batches in the same container reuse them. A batch stopped there is finished with
+`run_scrape_batch.py --post-only` (add `--verified` once the flagged edits are read).
+
 Then triage each batch at its hold, as below. A run that does not finish carries over: the queues are
 rebuilt from committed data, so the next month's run reads what is left before its own additions.
 

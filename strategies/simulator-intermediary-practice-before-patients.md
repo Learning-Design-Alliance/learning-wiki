@@ -50,6 +50,7 @@ The article supports inserting a simulation stage between didactic training and 
 - [Structured stepwise endodontic curriculum: preclinical training, clinical observation, then supervised clinical practice](stepwise-endodontic-curriculum-preclinical-observation-practice.md)
 - [Tiered ECE implementation: virtual and case-based learning first, then simulated patient interaction, then supervised real patient contact](tiered-ece-implementation-strategy.md)
 - [Combine push-based mobile learning with simulation practice and tiered content in a push-practice-feedback loop](push-plus-simulation-hybrid-nursing-education-strategy.md)
+- [In future device-skills training curricula, explicitly pair device monitoring with patient-centered observation and add comfort and safety techniques such as positioning and swallowing-coordinated insertion](patient-centered-observation-in-device-training.md)
 
 ## Examples
 -

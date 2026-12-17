@@ -82,6 +82,8 @@ The article recommends weaving EI training into existing courses with objectives
 - [Combine personal intelligences in EI teaching: cooperative group work plus individualized tutor relations](combine-interpersonal-intrapersonal-ei-teaching.md)
 - [Embed emotional exploration in subject content and use experiential practices such as journaling, role-playing, and project-based learning](cross-disciplinary-emotional-literacy-practices.md)
 - [Embed digital intelligence competencies throughout authentic clinical learning activities rather than as a separate technical module](embed-digital-intelligence-in-authentic-clinical-activities.md)
+- [Redesign pressure injury prevention curricula around active learning, simulation and experiential training integrated with theory](strat-simulation-experiential-pi-curriculum.md)
+- [Enhance empathy training through structured communication workshops and guided reflective activities woven into the simulation curriculum](structured-communication-workshops-empathy-training.md)
 
 ## Examples
 -

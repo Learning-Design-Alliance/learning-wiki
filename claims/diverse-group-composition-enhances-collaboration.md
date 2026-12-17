@@ -55,3 +55,4 @@ Narrative review assertion in the group-formation section: "groups that are gend
 - [SSRL-directed question prompts enhanced individual participation in collaborative problem-solving, and socioemotional interaction diversity related to regulation contributions (reported findings)](ssrl-support-and-socioemotional-diversity-findings.md) — related
 - [Dialogue acts can distinguish balanced, supportive collaborative learning groups from unbalanced, unsupportive ones](dialogue-acts-distinguish-group-types.md) — related
 - [Both ISS and OSS participants reported improved interprofessional communication, collaboration and teamwork skills and new understanding of other team members' roles](iss-oss-improve-teamwork-and-role-understanding.md) — related
+- [Team communication and active participation functioned as mechanisms for collaborative problem-solving in action learning teams](team-communication-collaborative-problem-solving-action-learning.md) — related

@@ -48,6 +48,7 @@ The review recommends designing targeted training programs using simulation and 
 - [Tiered ECE implementation: virtual and case-based learning first, then simulated patient interaction, then supervised real patient contact](tiered-ece-implementation-strategy.md)
 - [Implement structured AI training programmes and nurse-led AI decision-making to enhance AI competence](structured-ai-training-nurse-led-decision-making.md)
 - [Strengthen final-year nursing preparation through competency-based, simulation-supported education focused on clinical skills, critical thinking, and ethics](competency-simulation-education-reduce-error-tendency.md)
+- [Explore cognitive load management strategies and simulation-based training frameworks to support nursing students' clinical decision-making](cognitive-load-management-and-simulation-training-strategy.md)
 
 ## Examples
 -

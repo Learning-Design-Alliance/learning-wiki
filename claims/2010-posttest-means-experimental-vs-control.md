@@ -88,3 +88,4 @@ Pedagogical experiment at the Technical University in Zvolen (2009/10) with four
 - [A meta-analysis of 76 CLE research studies found students taught with CLE models 1-3 in Thai and English achieved at much higher percentages than traditionally taught students, with printed effect sizes from d = 0.60 to d = 8.55](cle-meta-analysis-large-effects-thai-english.md) — related
 - [The storybook group's post-test descriptive statistics outperformed the control group's, with a higher mean and lower variability](storybook-group-descriptives-outperformed-control.md) — related
 - [The experimental and existing classes had similar pretest means, but the experimental-class posttest mean was higher (81 vs 72.55)](cel-badis-posttest-mean-advantage-similar-pretests.md) — related
+- [The pass rate (score ≥ 60) was significantly higher in the MOOC-based flipped classroom group than in the lecture-based group](mooc-flipped-higher-pass-rate.md) — related

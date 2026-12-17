@@ -48,3 +48,4 @@ Two questionnaire items in the two-group trial (n = 30 per group) showed no sign
 - [AI-assisted trainees rated learning engagement and responsiveness to questions significantly higher, but learning interest and satisfaction did not differ significantly](deepseek-assistant-satisfaction-engagement-higher-interest-not.md) — reports the opposite
 - [INACSL-standard-based simulation training does not significantly improve midwifery students' self-confidence compared with standard training](inacsl-simulation-no-self-confidence-gain.md) — related
 - [Residents rate DeepSeek-assisted PBL as more effective for case analysis and feedback quality than traditional PBL](deepseek-pbl-perceived-effectiveness-case-analysis.md) — related
+- [Junior physicians adopted 65% of DeepSeek-R1 suggestions and modified 35%](65-percent-adoption-of-deepseek-suggestions.md) — related

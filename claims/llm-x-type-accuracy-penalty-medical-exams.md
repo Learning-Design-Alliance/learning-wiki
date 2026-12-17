@@ -51,3 +51,4 @@ Cross-sectional benchmarking of 5 LLMs on 1644 items from 10 cohorts of the Chin
 - [All seven LLMs showed markedly lower accuracy on image-based than text-based DUS questions, with significant text-image gaps for five models but not Gemini or Claude](llms-lower-accuracy-image-based-dus-questions.md) — related
 - [After opportunity standardization, LLM error direction on multiple-response items reverses from apparent omission dominance to a commission tilt (rate ratio 1.87)](opportunity-standardization-reverses-llm-error-direction.md) — related
 - [Strict omission rates on medical multiple-response items do not differ significantly between the 5 evaluated LLMs](no-between-model-difference-strict-omission.md) — related
+- [Accuracy on DUS questions is strongly sensitive to question format, highest for standard items (89.61%), lower for K-type items (75.71%), and lowest for visual items (55.56%)](dus-llm-accuracy-by-question-format.md) — related

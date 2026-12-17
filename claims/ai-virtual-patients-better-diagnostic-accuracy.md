@@ -53,3 +53,4 @@ The editorial reports, citing a mixed-methods collection study by Qian et al. on
 - [One RCT found AI-assisted simulation inferior to standardized patient simulation for breast self-examination skills](ai-simulation-inferior-bse-skills.md) — reports the opposite
 - [AI-enhanced virtual patients show a promising overall direction of effects for clinical reasoning training, with 10 of 16 studies (63%) favoring AI](ai-vp-clinical-reasoning-overall-favor-ai.md) — related
 - [Evidence for diagnostic accuracy is variable: only 1 of 3 studies (33%) favored AI, and one crossover study found no significant difference between ChatGPT-based simulation and real-patient interaction](ai-vp-diagnostic-accuracy-variable.md) — reports the opposite
+- [Structured education with hands-on practice outperformed no training and theory-only instruction](hands-on-pocus-practice-beats-theory-only.md) — related

@@ -60,3 +60,4 @@ Narrative synthesis of the nine included reviews in the Strength of evidence sec
 - [Local interactive simulation may yield higher technology acceptance and authenticity than remote delivery (exploratory)](cl-local-int-simulation-higher-acceptance-authenticity.md) — related
 - [In a randomized CME workshop trial, pre-post changes in comfort, reluctance, and preparedness to respond and screen were similar between live-SP and mixed VP/SP groups, with preparedness to care approaching significance favoring the VP group](vp-sp-equivalent-prepost-attitude-change.md) — a narrower finding that bears on this claim
 - [AI-enhanced virtual patients show a promising overall direction of effects for clinical reasoning training, with 10 of 16 studies (63%) favoring AI](ai-vp-clinical-reasoning-overall-favor-ai.md) — related
+- [Structured education with hands-on practice outperformed no training and theory-only instruction](hands-on-pocus-practice-beats-theory-only.md) — related

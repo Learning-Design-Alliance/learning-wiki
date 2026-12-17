@@ -63,3 +63,4 @@ Leave-one-out interrater agreement analysis comparing SP scores with a reference
 - [Curriculum success rates vary by outcome rater perspective, with third-party raters (88%) detecting improvement more often than trainee self-assessment (45%)](empathy-training-success-varies-by-rater-perspective.md) — related
 - [Agreement between trained near-peer examiners in the brief OSCE is moderate to good, but falls from good to moderate after organ means are subtracted](near-peer-examiner-agreement-moderate-to-good.md) — related
 - [Agreement between software-generated and expert-assigned performance scores was moderate to poor, limiting the system's concurrent validity](software-expert-score-agreement-poor.md) — related
+- [AI ratings of empathy and microcounseling skills showed task-dependent agreement with human ratings in validation studies](ai-human-rating-agreement-task-dependent-psychotherapy.md) — related

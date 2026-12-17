@@ -49,3 +49,4 @@ In the discussion, the review reports mixed evidence on console simulators: "no 
 - [Extended reality training shows no statistically significant difference in GEARS scores compared to dry lab training](xr-vs-dry-lab-gears-no-significant-difference.md) — a narrower finding that bears on this claim
 - [RCT evidence comparing cadaveric with low-fidelity simulation is mixed: two RCTs favour cadaveric, one shows equivalence, one favours the bench model](cadaveric-vs-low-fidelity-simulation-mixed.md) — possibly the same claim (merge candidate)
 - [Training on the dV-Trainer VR simulator improves dry lab console performance compared with dry lab training alone, in a review-reported resident study](dv-trainer-training-improves-console-performance.md) — a narrower finding that bears on this claim
+- [RCTs show no significant VR versus dry lab difference in post-test technical performance, while NRCTs favor dry lab](vr-dl-technical-performance-rct-nrct-subgroups.md) — related

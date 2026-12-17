@@ -50,3 +50,4 @@ Within-group pretest–posttest comparison in the experimental group of the quas
 - [Adapted PCE and MSLQ scales show good model fit and internal consistency for measuring collective and self-efficacy in simulation contexts](adapted-pce-mslq-scales-valid-in-simulation-context.md) — related
 - [Science teacher candidates' self-rated science teaching self-efficacy did not differ significantly from pre-test to post-test in one group with no comparison group after a Quantum Learning Model seminar and model-aligned laboratory course](quantum-learning-no-self-efficacy-gain.md) — related
 - [Engineering technology teachers showed no significant self-efficacy differences across pretest, posttest, and delayed posttest](trails-ete-teacher-self-efficacy-no-significant-change.md) — related
+- [Analysis and academic motivation gains did not remain statistically significant after Bonferroni correction](cm-analysis-motivation-gains-nonsignificant-adjusted.md) — related

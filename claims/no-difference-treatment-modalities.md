@@ -47,3 +47,4 @@ Secondary endpoint analysis of the randomized controlled educational trial: inte
 ## Related Claims
 - [The Web-based intervention produced no statistically significant between-group difference in the duration of topical steroid treatment, the trial's primary outcome](no-between-group-difference-steroid-duration.md) — related
 - [General practitioners with access to a Web-based atopic dermatitis course plus email/MMS guidance referred a smaller share of patient treatments to specialists than control physicians in a randomized trial](web-cme-reduced-ad-referrals.md) — related
+- [Student PICO questions on the DERM and FAMS rotations most commonly addressed the animal species and clinical conditions most often seen on those services](ebvm-pico-questions-mirror-rotation-case-mix.md) — related

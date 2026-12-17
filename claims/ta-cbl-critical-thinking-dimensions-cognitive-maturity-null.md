@@ -74,3 +74,4 @@ Post-training comparison across the seven dimensions of the Critical Thinking Ab
 - [TFC improved critical thinking disposition on the CTDI, with no significant improvement on the systematicity subscale](tfc-improves-critical-thinking-disposition.md) — related
 - [All evaluated critical-thinking disposition domains and the total score were higher in the CBL-SS group and remained significant after FDR correction](cbl-ss-critical-thinking-disposition-higher.md) — related
 - [The intervention group outperformed the control group on all seven CCTDI subscales, including truth-seeking and analyticity](cctdi-seven-subscales-significant.md) — reports the opposite
+- [Combined holography-CBL training improved critical thinking dispositions significantly in analyticity, self-confidence, inquisitiveness, and cognitive maturity, but not in open-mindedness, truth-seeking, or systematicity](holography-cbl-critical-thinking-mixed.md) — related

@@ -56,3 +56,4 @@ TAM-based validation test (five-point Likert scale) applied to the blended works
 - Students rated the application positively on a semantic differential scale, but finding time to use it and doing exercises were scored easy with a bias toward hard — related
 - [Students positively perceived YouTube's usefulness, ease of use, and their attitude toward it for vocabulary learning](student-positive-perceptions-youtube-vocabulary.md) — related
 - [Students with general anxiety reported lower perceived usefulness, ease of use, attitude, and continuance intention toward e-learning than non-anxious students](anxiety-group-lower-tam-perceptions.md) — related
+- [Perceived benefits and positive attitudes toward digital learning were positively associated with intention to use e-learning again among blended-cohort survey respondents](blended-emt-survey-intention-elearning.md) — related

@@ -51,3 +51,4 @@ Within-group paired t tests in the same RCT (kit group n = 15, control n = 14). 
 - [Control group participants were significantly quicker than the test group on the second trial of the Pick and Place dVSS task](control-quicker-second-trial-pick-and-place.md) — related
 - [Prior PoLaRS training produced no significant difference in dVSS post-test performance compared to controls](priors-polars-training-no-dvss-posttest-difference.md) — possibly the same claim (merge candidate)
 - [On the Sea Spikes 1 dVSS task, only the test group showed a significant reduction in instrument collisions across trials](sea-spikes-collision-reduction-test-group-only.md) — related
+- [Execution time decreased from the first to the second simulator run in all three exercises, with larger relative reductions in more complex tasks, attributed to task repetition rather than music](execution-time-repetition-gain-robotic-simulator.md) — related

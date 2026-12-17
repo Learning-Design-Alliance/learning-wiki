@@ -58,3 +58,4 @@ Survey item frequencies from the cross‐sectional study of 502 Jordanian ICU nu
 - [All surveyed residents wanted more expert-made videos of specific surgical techniques in their training](residents-want-more-expert-technique-videos.md) — related
 - [All participants reported feeling inadequately competent regarding mental health conditions and dissatisfied with the mental health course](nqn-mental-health-competency-deficiency.md) — related
 - [Only 46% of respondents felt their education prepared them for career writing, and over 60% wanted a course or formal training](minority-feel-prepared-majority-want-formal-writing-training.md) — related
+- [ICU nurses in Timor‐Leste showed low palliative care knowledge, with almost none having received formal palliative care training](low-palliative-knowledge-no-training-timor-icu-nurses.md) — related

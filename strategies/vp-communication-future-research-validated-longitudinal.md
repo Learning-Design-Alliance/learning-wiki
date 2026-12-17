@@ -76,6 +76,7 @@ The review recommends that future research prioritize standardized and validated
 - [Direct future empathy-intervention research toward longitudinal designs, multidimensional measurement, cost-effectiveness, and mechanism exploration](future-empathy-research-priorities-strategy.md)
 - [Prioritize adequately powered studies of clinical transfer, standardized validation frameworks, and curricular integration for VR orthopedic training](future-vr-orthopedic-research-priorities-strategy.md)
 - [Prioritise prospective simulator-score validation studies and controlled training studies to establish predictive and translational validity](prospective-validation-and-controlled-training-studies-strategy.md)
+- [Future virtual CME efforts should add longitudinal follow-up, objective practice-change measures, and multilingual, adaptive access features](cme-longitudinal-followup-and-multilingual-access-strategy.md)
 
 ## Examples
 -

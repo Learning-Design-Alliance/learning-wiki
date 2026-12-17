@@ -67,3 +67,4 @@ Same pooled count-based analysis, Table VI row for the common global exam: AL pa
 - [Midterm-exam pass-rate differences between AL and TL sections were not statistically supported at the 95% level](cl-al-tl-midterm-differences-not-significant.md) — related
 - [A section-clustered hierarchical sensitivity analysis left the AL-over-TL pass-rate conclusion unchanged](cl-hierarchical-clustering-robustness-al-pass-rates.md) — related
 - [Students in traditional lecture STEM courses are 1.5 times more likely to fail than students in active-learning courses](lecturing-increases-stem-failure-rates.md) — related
+- [The pass rate (score ≥ 60) was significantly higher in the MOOC-based flipped classroom group than in the lecture-based group](mooc-flipped-higher-pass-rate.md) — a narrower finding that bears on this claim

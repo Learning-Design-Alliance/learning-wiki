@@ -83,3 +83,4 @@ Descriptive questionnaire results in the same pilot; Table 2 prints Q3 means of 
 - [All users who completed the virtual fire experience judged that their real-fire decision-making would have been very similar or identical](vr-fire-decisions-perceived-transfer.md) — related
 - [Participants strongly agreed that the cases enhanced thinking and learning and highly expected the course to change their professional behavior](tbl-cpd-high-acceptance-cases-enhanced-learning.md) — related
 - [Both groups rated the topic as highly meaningful in real life (situational interest-value), with no significant difference between simulation and control conditions](si-value-high-both-groups-no-difference.md) — related
+- [Realism and validity ratings correlated positively with self-reported learning and engagement within both scenarios](realism-correlations-learning-engagement-vp-scenarios.md) — related

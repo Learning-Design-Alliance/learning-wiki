@@ -54,3 +54,4 @@ The article reports, citing Zimmermann et al., an evaluation of the physical Roo
 - [Knowledge gaps within interprofessional teams produced mostly positive psychological pressure during team learning](ofst-positive-pressure-team-learning.md) — related
 - [Missing isolation precautions for a documented influenza infection were overlooked by nearly all groups in the room of horror exercise](roh-isolation-precautions-overlooked.md) — a narrower finding that bears on this claim
 - [Low- and high-fidelity simulation settings do not produce different results regarding situation awareness.](no-sa-difference-between-fidelity-settings.md) — related
+- [Junior physicians detected embedded simulated AI errors at low rates, lowest for time-effect deviations, showing automation bias](low-junior-detection-of-embedded-ai-errors.md) — a narrower finding that bears on this claim

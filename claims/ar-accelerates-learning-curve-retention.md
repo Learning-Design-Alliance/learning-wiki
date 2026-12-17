@@ -100,3 +100,4 @@ Parallel RCT (n=40 medical students) tracked across 10 ex vivo cholecystectomy s
 - [All participants improved their surgical performance over the course of the training sessions](all-attendees-improved-surgical-performance-training.md) — related
 - [The training effect on agreement with experts (MAD) was not maintained at the 2-week follow-up once the training resource was withdrawn](oracles-mad-effect-not-maintained-two-weeks.md) — related
 - [No augmented reality application for medical training has completed a full validation process, and no follow-up studies on skill retention or clinical improvement could be identified](no-ara-completed-full-validation-process.md) — reports the opposite
+- [Technical skills showed a slight, non-significant decline at 12 months, tracing a classic learning curve](cl-slight-nonsignificant-skill-decline-12-months.md) — related

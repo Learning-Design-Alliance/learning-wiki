@@ -13,7 +13,7 @@ generated:
 # Self-Efficacy Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 194 claims (125 for, 64 mixed, 5 against) · 146 studies (61 associational, 46 causal, 23 review, 7 quant-synthesis, 6 design, 2 qualitative, 1 theoretical), `q1`–`q4` · 38 of 146 report an effect size · 192 claims rest on one study
+> **Evidence** · 195 claims (125 for, 65 mixed, 5 against) · 147 studies (62 associational, 46 causal, 23 review, 7 quant-synthesis, 6 design, 2 qualitative, 1 theoretical), `q1`–`q4` · 39 of 147 report an effect size · 193 claims rest on one study
 
 ## Description
 Self-efficacy is "people's beliefs in their ability to perform a course of action required to achieve a specific task" ([Bandura, 1977](https://doi.org/10.1037/0033-295x.84.2.191)). The theory's central claim is specificity: self-efficacy is not a general trait like self-confidence or self-concept, and it is not the same as documented ability. A learner's self-efficacy for "correctly subtracting fractions" is a distinct belief from their self-efficacy for "writing a persuasive essay," even though both might contribute to a broader (and much less predictive) sense of being "good at school" ([Seifert & Sutton, 2018](https://edtechbooks.org/lidtfoundations/motivation_theories_on_learning)). Because self-efficacy beliefs are self-constructed rather than measured, they can diverge from true capability in either direction; the most functional level is at or slightly above actual capacity (Bandura, 1997).
@@ -242,6 +242,7 @@ High self-efficacy for a task produces three effects, each with an upside and a 
 - [Students drawing on multiple sources of efficacy information simultaneously (Multi-Source profile) report higher science self-efficacy and achievement than students relying mainly on mastery experiences](../claims/multi-source-profile-additive-benefit-self-efficacy.md) [+M] — attached 2026-12-14 from Jason A. Chen (2012), which proposed "Bandura's four-source model of self-efficacy formation applied to science, with implicit theory of ability as an interpretive lens".
 - [Integrated PBL-CBL-CTTM residents score highest on all four Bandura self-efficacy sources, while PBL+LBL does not differ from control](../claims/integrated-arm-highest-self-efficacy-sources.md) [~M] — attached 2026-12-17 from Zhao Jianyong et al. (2026), which proposed "Bandura's four sources of self-efficacy as an organizing framework for teaching-efficacy pathways in endocrine critical-care training".
 - [Focus groups identify five themes mapped onto Bandura's four self-efficacy sources, converging on three sources with partial divergence on verbal persuasion](../claims/focus-group-themes-self-efficacy-sources.md) [~W] — attached 2026-12-17 from Zhao Jianyong et al. (2026), which proposed "Bandura's four sources of self-efficacy as an organizing framework for teaching-efficacy pathways in endocrine critical-care training".
+- [Self‐efficacy significantly mediates the relationship between palliative care knowledge and practice among ICU nurses in Timor‐Leste, with a significant indirect effect and a non‐significant total effect](../claims/selfefficacy-mediated-knowledge-practice-indirect-effect.md) [~W] — attached 2026-12-17 from Haroen et al. (2026), which proposed "Social Cognitive Theory framing of self‐efficacy as the mechanism translating knowledge into clinical practice"; tests this page's relationship.
 
 ## The evidence by question
 
@@ -271,6 +272,7 @@ High self-efficacy for a task produces three effects, each with an upside and a 
 - [Apply the empathic design framework in teacher training to increase design efficiency and teacher self-efficacy, especially in K-12](../strategies/empathic-design-in-teacher-training-strategy.md)
 - [Support self-efficacy through positive reinforcement, peer modeling, constructive feedback, and early mastery experiences](../strategies/self-efficacy-support-strategies-clinical-skills.md)
 - [Base clinical teacher training on Bandura's four sources of self-efficacy to enhance physicians' teaching self-efficacy and their ability to detect student competencies](../strategies/teacher-training-self-efficacy-sources-strategy.md)
+- [Design palliative care interventions to target Bandura's four sources of self‐efficacy alongside knowledge building](../strategies/four-sources-selfefficacy-palliative-care-training.md)
 
 ## Key Sources
 - Bandura, A. (1977). Self-efficacy: Toward a unifying theory of behavioral change. *Psychological Review, 84*, 191–215. [doi:10.1037/0033-295x.84.2.191](https://doi.org/10.1037/0033-295x.84.2.191)

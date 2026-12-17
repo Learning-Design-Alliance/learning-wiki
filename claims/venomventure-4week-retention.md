@@ -77,3 +77,4 @@ Sign-test analysis of 66 Phase 1 follow-up respondents found pre-to-follow-up qu
 - [Environmental knowledge scores did not change significantly from post-test to the four-month retention measurement in either group](outdoor-pe-knowledge-retention-four-months.md) — related
 - [Knowledge retention four weeks post-intervention was sustained and superior for the AI-enhanced instruction group](ai-enhanced-instruction-knowledge-retention.md) — related
 - [Knowledge was significantly retained three weeks after intervention, with no significant difference in retention between the three groups](vr-video-equal-knowledge-retention-ets.md) — related
+- [Objective anatomy knowledge scores declined slightly from pre- to post-intervention in both metacognitive awareness groups](cpssm-knowledge-slight-decline.md) — related

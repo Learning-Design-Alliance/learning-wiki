@@ -66,6 +66,8 @@ The article recommends embedding structured non-technical skills training in sim
 - [Teach non-technical skills formally in surgical oncology education using structured modules, checklists, briefings, and bad-news communication training](nontechnical-skills-training-surgical-education-strategy.md)
 - [Use serious games, recorded-session review, live webinars, and video-assisted debriefing to develop non-technical skills in remote simulation-based education](elearning-nontechnical-skills-strategy.md)
 - [Incorporate a debriefing process after neurosurgical simulation, with attention to exo-virtual debrief design](debriefing-after-neurosurgical-simulation.md)
+- [Explore cognitive load management strategies and simulation-based training frameworks to support nursing students' clinical decision-making](cognitive-load-management-and-simulation-training-strategy.md)
+- [Build deterioration-response non-technical skills through simulation-based curricula and psychologically safe clinical cultures with mentoring and non-punitive debriefing](simulation-psychological-safety-deterioration-training.md)
 
 ## Examples
 -

@@ -57,3 +57,4 @@ Thematic analysis of semi-structured interviews with eight purposively selected 
 - [Students identified SBL weaknesses of insufficient resources and facilities (68%), lack of trained staff (66%), and lack of accessibility (58%)](sbl-weaknesses-resources-staff-accessibility.md) — related
 - [Midwifery faculty shortage and heavy workload hindered skills teaching, student supervision and mentoring](midwifery-faculty-shortage-workload-barrier.md) — related
 - [Registered nurses in a Finnish wound care specialization program report that workload and resource limitations impede their advancement as wound care nurse specialists](wcns-workload-resource-limitations-challenge.md) — related
+- [Participants reported heavy clinical workloads, supply chain deficiencies and difficulty following English-only materials when applying and sustaining new skills](lrp-sustainability-barriers-nepal.md) — possibly the same claim (merge candidate)

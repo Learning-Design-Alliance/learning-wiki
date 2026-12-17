@@ -95,3 +95,4 @@ Stepwise regression performed to confirm robustness of the simultaneous model in
 - [Male gender is the only significant predictor of lower overall CIA/pCIA knowledge scores in a multivariate regression](male-gender-lower-knowledge-scores.md) — related
 - [Sex has a statistically significant but trivial association with complexity level once education is accounted for](sex-negligible-complexity-effect.md) — related
 - [Endline examination scores were predicted by female gender, younger age, and higher baseline scores, and by daily-question accuracy but not group allocation or years of experience](mcme-endline-score-predictors-regression.md) — related
+- [Formative Comprehensive Integrative Puzzle performance correlated moderately with final examination scores, with no significant gender difference in CIP performance](cip-formative-correlation-final-exam.md) — related

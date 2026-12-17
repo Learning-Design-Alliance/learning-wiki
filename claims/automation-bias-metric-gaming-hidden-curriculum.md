@@ -51,3 +51,4 @@ The article's risk analysis gives examples: a procedural simulator may reward sp
 - [AI intuition emphasizes epistemic judgment rather than output optimization, distinguishing it from prompt engineering](ai-intuition-epistemic-judgment-not-prompt-engineering.md) — related
 - [Empathy scores among intensive care residents rose from pre-test to post-test after PERCS-ICU, in one uncontrolled pre-post study](empathy-training-counters-hidden-curriculum.md) — related
 - [Typical engineering assessment practices reward regurgitation and speed and designate conceptual reasoning as peripheral \"extra credit,\" in Michael's experience](engineering-assessment-rewards-regurgitation.md) — related
+- [Four of the six proposed ROBECS One modules target competencies not captured by simulator metrics and require direct observation or dedicated assessment tools](four-robotic-modules-need-direct-observation-assessment.md) — related

@@ -49,3 +49,4 @@ Subject-subgroup equivalence analysis of post-test scores in the crossover study
 - [Post-test medical knowledge performance was statistically equivalent between low-fidelity table-top and high-fidelity simulation groups in undergraduate emergency medicine education](post-test-equivalence-low-vs-high-fidelity-simulation.md) — a broader claim this one bears on
 - [Exam scores differed across the four chief-complaint topics, with chest pain scoring statistically higher than the other three](cp-topic-scores-higher-on-em-clerkship-exam.md) — related
 - [Video demonstration teaching of paediatric abdominal examination is non-inferior to bedside tutorial teaching within a 10% margin on all assessed clinical examination domains](video-noninferior-bedside-paediatric-examination.md) — related
+- [Knowledge and integrated scenario score differences fell within prespecified equivalence margins](blended-emt-knowledge-scenario-equivalence-met.md) — related

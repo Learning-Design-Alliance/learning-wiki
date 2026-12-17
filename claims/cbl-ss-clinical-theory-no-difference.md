@@ -51,3 +51,4 @@ Wilcoxon rank-sum comparison of the online 100-point theory examination in the s
 - [The two groups did not differ significantly on pre-course theory, practical or total scores before the DDH teaching intervention](no-pre-course-score-difference-ddh-groups.md) — related
 - [Within the OFC+CBL group, knowledge scores increased significantly from pre-test to post-test](ofc-cbl-within-group-knowledge-gain.md) — related
 - [Sensitivity analyses were consistent for clinical skills and critical-thinking disposition total score but not fully consistent for clinical theory or emergency competence total score](cbl-ss-sensitivity-analyses-mixed.md) — related
+- [Critical thinking disposition and self-directed learning ability are not independently associated with theory examination scores in nursing interns after covariate adjustment](ct-sdl-not-associated-theory-exam-nursing-interns.md) — related

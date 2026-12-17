@@ -74,6 +74,7 @@ The article's implications recommend that institutions "avoid positioning AI as 
 - [Draft-first hybrid feedback protocol: unassisted initial draft, guided Copilot interaction, then teacher evaluation](draft-first-copilot-feedback-protocol.md)
 - [Deploy AI-assisted systems in surgical education as a complement to, not a replacement for, expert human instruction](ai-as-complement-not-replacement-surgical-training.md)
 - [Use an AI-human collaborative workflow in which LLMs draft MCQs and human experts review, revise, and approve items before examination use](ai-human-collaborative-mcq-workflow.md)
+- [Implement automated XR performance scoring as hybrid formative feedback with limited expert review](hybrid-xr-automated-formative-feedback-pocus.md)
 
 ## Examples
 -

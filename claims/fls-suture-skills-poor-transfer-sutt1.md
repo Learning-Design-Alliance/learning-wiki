@@ -53,3 +53,4 @@ Authors' interpretation of SUTT1 and FLS retention results from the randomized t
 - [Virtual simulation platform practice does not significantly improve simulator-based laparoscopic suturing and knot-tying performance](virtual-simulation-no-gain-suturing-knot-tying.md) — related
 - [Observation condition had no effect on either transfer task (knot tying and ball drop), with Bayes evidence of equivalence across groups](no-transfer-task-group-effects.md) — related
 - [Transfer studies of laparoscopic and endoscopic simulators show positive results but are limited by small samples, lack of randomization, and unblinded raters](transfer-studies-positive-but-methodologically-limited.md) — related
+- [Task-specific augmented feedback produced greater performance gains on a complex suture-tying task than on a simple bimanual-carrying task](task-specific-augmented-feedback-complex-task-gains.md) — related

@@ -101,3 +101,4 @@ Same blinded simulated interview assessment; Table 3 reports empathy 4.02 ± 0.6
 - [Participation in the simulation based Difficult Conversations Workshop increases neonatal NPs' empathy score in a simulated clinical encounter](dc-workshop-increases-empathy-score-nicu-nps.md) — related
 - [In one uncontrolled pre-post study, empathy, respect and assertiveness scores rose from pre-test to post-test after SP simulation, but informative communication scores did not change](sp-simulation-dimension-specific-communication-gains.md) — related
 - [Patient acceptance of trainee-doctor history taking and examination reportedly increased under the new model, without statistical analysis](boppps-gyn-patient-acceptance-increase.md) — related
+- [AI-assisted platform training was followed by a substantial pre-to-post diagnostic score gain in the experimental resident group (P = 0.002, Cohen’s d=-1.44)](ai-platform-breast-ultrasound-experimental-gain.md) — related

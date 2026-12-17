@@ -73,3 +73,4 @@ Meta-analysis of 5 studies (431 participants) on mean compression depth retentio
 - [Feedback-based CPR training is associated with more accurate chest compression performance than standard instruction](feedback-based-cpr-training-improves-compression-performance.md) — a broader claim this one bears on
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](real-time-feedback-improves-cpr-quality-simulation.md) — a broader claim this one bears on
 - [CPR performance improved further over time after feedback-equipped training, with gains at both 3 and 6 months relative to baseline](cpr-performance-retained-improved-3-6-months.md) — related
+- [In one uncontrolled pre-post study, overall chest-compression performance was above baseline but below immediate post-training levels at three months](compression-skills-partial-retention-three-months.md) — related

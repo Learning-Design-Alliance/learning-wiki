@@ -63,6 +63,7 @@ The article recommends that nurse managers and innovation mentors treat post-cou
 - [Use spaced, onsite simulation practice with mobile mentoring and peer coaching to sustain clinical learning after training](spaced-onsite-simulation-with-mobile-mentoring-strategy.md)
 - [Design service-learning projects tailored to the disciplinary structure of each field of knowledge and monitor project quality on-site](sl-discipline-tailored-design-monitoring.md)
 - [Introduce PBL gradually with clear guidelines, mentorship, and institutional backing, supported by dedicated teacher training workshops and preparation time](pbl-physics-gradual-introduction-teacher-support.md)
+- [Context-adapted post-training mentorship model built on Nepali-language support, workflow-integrated coaching and resource-adaptive problem solving](nepali-language-mentorship-model.md)
 
 ## Examples
 -

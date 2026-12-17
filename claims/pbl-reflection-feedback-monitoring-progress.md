@@ -51,3 +51,4 @@ Focus group thematic analysis; participants valued evaluating their own and peer
 - [Small, discussion-based course formats are described by students as fostering psychological safety, validation, and peer connection that function as a central learning mechanism](small-discussion-formats-psychological-safety.md) — related
 - [Undergraduate dental students perceive that PBL strengthens communication and presentation skills needed for clinical practice](pbl-strengthens-communication-presentation-skills.md) — related
 - [Students perceive that grading peers and reading peer feedback improved their own PBL performance](peera-perceived-performance-benefit.md) — related
+- [PBL is reported to foster self-regulated learning and metacognitive capability, including ownership and monitoring of learning](pbl-fosters-self-regulated-learning-metacognition-pharmacy.md) — related

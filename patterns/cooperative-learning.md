@@ -30,7 +30,7 @@ sources:
 # Cooperative Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 107 claims (72 for, 34 mixed, 1 against) · 88 studies (49 causal, 19 quant-synthesis, 7 review, 6 design, 4 theoretical, 2 associational, 1 qualitative), `q1`–`q4` · 29 of 88 report an effect size · 97 claims rest on one study
+> **Evidence** · 108 claims (73 for, 34 mixed, 1 against) · 89 studies (50 causal, 19 quant-synthesis, 7 review, 6 design, 4 theoretical, 2 associational, 1 qualitative), `q1`–`q4` · 29 of 89 report an effect size · 98 claims rest on one study
 
 ## Description and scope
 
@@ -147,6 +147,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Cooperative learning produced statistically significant pre-to-post gains in overall creative writing in 6th graders, whereas traditional lecture did not](../claims/cooperative-learning-gains-creative-writing-grade6.md) [+W] — attached 2026-12-11 from Silva et al. (2024), which proposed "Use cooperative graffiti and roundtable to increase creative writing skills and self-efficacy beliefs"; tests this page's relationship.
 - [Cooperative learning significantly increased 6th graders' self-efficacy in Portuguese](../claims/cooperative-learning-raises-portuguese-self-efficacy.md) [+W] — attached 2026-12-11 from Silva et al. (2024), which proposed "Use cooperative graffiti and roundtable to increase creative writing skills and self-efficacy beliefs"; tests this page's relationship.
 - [QR-code-supported cooperative learning significantly improved cognitive achievement from pre- to post-test, with a large repeated-measures effect, in a higher-education sport-technology course](../claims/qr-cooperative-learning-cognitive-gains.md) [+W] — attached 2026-12-12 from Rakha AH (2025), which proposed "Lesson-level design pattern: five cooperative learning techniques each supported by QR code technology".
+- [A structured, tech-supported Cooperative Learning intervention produced greater improvement in observed cooperative behaviour than business-as-usual instruction (significant time × group interaction).](../claims/tech-supported-cl-increases-observed-cooperative-behaviour.md) [+W] — attached 2026-12-17 from Zagni et al. (2026), which proposed "Three Cooperative Learning lesson formats (group inquiry, group project, jigsaw) each embedding all key design principles".
 
 ## Illustrative design instance and observation record
 

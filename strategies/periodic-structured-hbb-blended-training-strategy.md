@@ -54,6 +54,7 @@ The article recommends a recurring low-dose training structure: deliver all HBB 
 - [Use staged, short-interval, high-frequency emergency training with immediate practice while knowledge is fresh to consolidate first aid knowledge and skills](staged-short-interval-emergency-training-strategy.md)
 - [Shorten CPR retraining intervals and add practice opportunities, plus promote first-aid law awareness, to improve student CPR awareness](shorten-cpr-training-interval-strategy.md)
 - [Sustain resuscitation skills with daily practice, equipment checks, supportive supervision, and periodic refresher training](hbb-ongoing-practice-and-refresher-strategy.md)
+- [Transition regional simulation programmes from episodic visiting-faculty courses to low-dose, high-frequency, locally led training](low-dose-high-frequency-locally-led-simulation.md)
 
 ## Examples
 -

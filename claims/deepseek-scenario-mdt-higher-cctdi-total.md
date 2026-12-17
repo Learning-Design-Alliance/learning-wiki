@@ -57,3 +57,4 @@ In the same RCT (n = 45 per group), critical-thinking dispositions were measured
 - [HOTS-oriented teaching improves disposition towards critical thinking subscales including truth-seeking, open-mindedness, self-confidence, and maturity](hots-teaching-improves-ct-dispositions.md) — related
 - [\"Learning, Thinking & Conveying\" training with experiential learning improves critical thinking disposition in 5 of 7 CTDI-CV dimensions but not systematicity or cognitive maturity](ltc-training-improves-ctdi-cv-critical-thinking-partially.md) — related
 - [CCTDI subscale improvements favour non-traditional methods on six of seven dispositions, with maturity not reaching significance](cctdi-subscales-favour-non-traditional-methods.md) — related
+- [Critical thinking disposition scores were higher in the integrated 7E group than in the traditional teaching group after the 4-week internship](7e-ipe-ent-critical-thinking-higher.md) — related

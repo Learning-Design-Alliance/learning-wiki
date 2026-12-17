@@ -50,6 +50,7 @@ The article recommends that perioperative care of palliative patients involve "p
 
 - [Use needs assessment, flexible modalities, and protected time to implement palliative care education for clinical nurses](needs-assessment-flexible-modalities-pc-education-strategy.md)
 - [Shift perioperative code status conversations to an anesthesiologist-led perioperative surgical home](perioperative-surgical-home-code-status-strategy.md)
+- [Extend oncology seminars with patient associations, new care actors and integrative oncology content](expand-cases-patient-associations-oncology.md)
 
 ## Examples
 -

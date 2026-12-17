@@ -55,3 +55,4 @@ The editorial reports, citing the collection's randomized controlled trial by Le
 - [Knowledge retention after virtual versus traditional learning remained similar between the immediate and two-month post-tests](virtual-learning-knowledge-retention-two-months.md) — related
 - [VR-based BLS–AED training produced knowledge and mannequin-evaluated practical skills similar to traditional training immediately after the course](bls-vr-similar-knowledge-mannequin-skills-post-course.md) — reports the opposite
 - [Medical students using the schistosomiasis VR simulation gained significantly more knowledge than lecture students on the immediate post-intervention test](simulation-higher-post-intervention-knowledge.md) — related
+- [Overall basic life support technique scores improved significantly after simulation training and were maintained at 12 months](cl-bls-overall-technique-gain-retained-12-months.md) — related

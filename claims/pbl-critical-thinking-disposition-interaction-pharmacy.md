@@ -58,3 +58,4 @@ Mixed-design ANOVA in a quasi-experimental pre-test–post-test study of 65 fina
 - [Social problem-solving scores increased significantly from pre-test to post-test across both groups over the semester](social-problem-solving-time-main-effect.md) — related
 - [A 14-week structured critical thinking course raised first-year nursing students' CTDS critical thinking disposition scores relative to a control elective group](ct-course-raises-ctds-nursing-students.md) — related
 - [PBL-CBL teaching was associated with higher critical thinking disposition scores than LBL across CCTDI-adapted questionnaire traits](pbl-cbl-higher-critical-thinking-dispositions.md) — related
+- [In a parallel-group comparison, PBL students scored significantly higher than lecture-based learners on problem-solving, self-directed learning, and critical thinking](chen-2024-pbl-outperformed-lecture-pharmacy-scores.md) — related

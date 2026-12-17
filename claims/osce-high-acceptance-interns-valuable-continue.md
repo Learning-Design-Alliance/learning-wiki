@@ -82,3 +82,4 @@ Postsession survey of the intern cohort (postsession response rate 94%, 33 of 35
 - [Formative evaluation increased intern nurses' academic satisfaction with in-class teaching, clinical teaching, and support and resources, but not with the internship program](formative-evaluation-ed-intern-satisfaction-mixed.md) — related
 - [Students viewed the OSCE as more innovative and objective than traditional assessment and supported extending it to the residency exam](students-view-osce-innovative-objective.md) — related
 - [Students overwhelmingly endorsed the format of weekly app-based grading followed by qualitative feedback in the final week](peera-weekly-grading-format-endorsement.md) — related
+- [Pilot participants universally confirmed the curriculum's relevance and acceptability, and participants (n=18) endorsed the simulation-rich approach](lrp-pilot-acceptability-completion.md) — related

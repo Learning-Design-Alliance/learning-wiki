@@ -65,3 +65,4 @@ Same postsimulation survey (110 respondents). Figure 6 reports mean perceived-im
 - [Learners wanted more simulation lessons in future (91.2% agreeing or strongly agreeing) and 78.1% reported no difficulty manipulating the simulation](learners-prefer-future-simulation-lessons-low-difficulty.md) — related
 - [Faculty rated the CCD format highly, with all faculty willing to participate again and most reporting knowledge gains above expectations](ccd-oncology-faculty-evaluation-positive.md) — related
 - [Over 90% of final-year medical students agree that the simulated patient may die if the clinical scenario evolves in that direction](final-year-students-accept-simulated-death.md) — related
+- [Most South Pacific participants viewed simulation favorably as a learning modality at 6 months and two-thirds reported applying course skills in clinical practice at 6 months](south-pacific-simulation-skills-applied-clinically.md) — related

@@ -91,3 +91,4 @@ Thematic analysis found perceived hierarchies between medical and nursing studen
 - [Lower simulation fidelity led to discovery of system-level gaps in practice in some instances](lower-fidelity-reveals-practice-gaps.md) — related
 - [Physiotherapy students report knowledge gaps in practical application of interdisciplinary approaches and in developing physiotherapy management plans for chronic conditions](physiotherapy-students-interdisciplinary-practice-knowledge-gaps.md) — related
 - [In team-based collaborative courses, one or two team leaders mediate communication with the teacher, reducing teacher overload](team-leaders-mediate-teacher-communication.md) — related
+- [Professional hierarchization, work overload, and absent pedagogical methodologies hinder the consolidation of interprofessional work](barriers-hinder-interprofessional-work.md) — related

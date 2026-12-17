@@ -96,3 +96,4 @@ Within-group before-to-after score gains in the same assessor-blinded RCT of 50 
 - [AI-simulator group showed a greater descriptive gain than controls, but the between-group difference was not statistically significant](ai-group-did-gain-not-significant.md) — related
 - [Interns in the ChatGPT-supported arm reported higher self-reported mastery and teaching satisfaction than control-arm interns](chatgpt-arm-higher-mastery-and-satisfaction.md) — related
 - [The ChatGPT-supported arm showed a larger improvement in theoretical examination score from baseline (13.60 vs 4.83 points)](chatgpt-arm-larger-theoretical-score-gain.md) — related
+- [Virtual laboratory training produced higher practical skill scores than traditional instruction, with a smaller effect size than for theoretical knowledge](virtual-lab-higher-skill-score-rct.md) — related

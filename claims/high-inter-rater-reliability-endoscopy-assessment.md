@@ -55,3 +55,4 @@ Reliability analysis prior to outcome analysis, with two trained independent obs
 - [Blinded video-based scoring showed acceptable inter-rater agreement for technical and non-technical performance](inter-rater-agreement-video-performance-scoring-shoulder-dystocia.md) — related
 - [Simulation scoring of diagnostic performance is objective with high inter-rater agreement](simulation-scoring-objectivity-icc.md) — related
 - [Procedure duration does not differ significantly between neonatologists and medical students in simulated preterm airway endoscopy](no-duration-difference-experts-students-endoscopy.md) — related
+- [Blinded dual-rater scoring of assessments showed excellent inter-rater consistency (ICC = 0.938)](dual-rater-scoring-icc-0938.md) — related

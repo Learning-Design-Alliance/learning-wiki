@@ -95,3 +95,4 @@ Descriptive synthesis of one RCT (Suebnukarn, 36 second-year dental students) us
 - [Ten observable student behaviours representative of agentic engagement can be identified in pre-clinical medical education PBL groups](ten-agentic-engagement-behaviours-medical-pbl.md) — related
 - [Pooled total across subgroups: case-based learning vs comparators MD 1.26 (-0.20, 2.72), not statistically significant (p=0.09)](cbl-pooled-md-1-26-not-significant.md) — related
 - [Teaching and management reforms significantly enhanced clinical skills (pooled SMD = 1.24, 95%CI 0.73–1.75) with very high heterogeneity](teaching-management-reforms-enhance-clinical-skills.md) — related
+- [Two further trials' skill outcomes, which could not be pooled, both favoured AI assistance](unpooled-skill-outcomes-favour-ai.md) — possibly the same claim (merge candidate)

@@ -87,3 +87,4 @@ Self-reported intent to change practice on the postmodule survey; 60 (87%) said 
 - [Most students who completed the feedback survey rated the peri-simulation educational intervention as beneficial to their learning](students-rated-video-intervention-beneficial.md) — related
 - [Students rated the ELPAS course as usable and were satisfied with all three modules](elpas-usability-satisfaction.md) — related
 - [Participants rate the AR childbirth simulator favorably on usability and educational value](positive-perception-ar-birth-simulator.md) — related
+- [Most South Pacific participants viewed simulation favorably as a learning modality at 6 months and two-thirds reported applying course skills in clinical practice at 6 months](south-pacific-simulation-skills-applied-clinically.md) — related

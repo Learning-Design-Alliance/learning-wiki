@@ -66,3 +66,4 @@ Table 2 row for Item 4 of the same clips-based assessment: accuracy on normal lu
 ## Related Claims
 - [Clips-based lung ultrasound interpretation scores rose from a mean of 54% pre-course to 74% post-course](lus-clips-interpretation-accuracy-gain.md) — a broader claim this one bears on
 - [Ten weeks after training, weekly lung ultrasound use rose from 0 to 50% of PCPs and non-use fell from 72 to 26%](pcp-lus-usage-increase-ten-weeks.md) — related
+- [The control group saw an 8.50-point increase after conventional training that was not statistically significant (P = 0.15)](conventional-training-control-gain-non-significant.md) — related

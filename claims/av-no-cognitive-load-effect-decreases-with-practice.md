@@ -66,3 +66,4 @@ Linear mixed model of 287 final-product performance ratings, with group, procedu
 ## Related Claims
 - [Auditory reaction-time measure of cognitive load did not differ between guided and unguided low-vision navigation in older adults](no-rt-cognitive-load-difference-guidance-older-adults.md) — related
 - [Dual-task (secondary-task) measures offer concurrent cognitive load assessment but are rarely used](dual-task-concurrent-load-measurement.md) — a broader claim this one bears on
+- [Relative reaction time, the cognitive load measure, declined steadily across training for the identical-model group but remained largely unchanged for the varied-model group.](identical-models-reduced-relative-reaction-time-training.md) — reports the opposite

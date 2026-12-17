@@ -55,3 +55,4 @@ ANCOVA comparison of post-rotation SRSSDL self-directed learning readiness score
 - Eighth graders taught with the Herrmann Whole Brain Teaching Method significantly outperformed conventionally taught peers on conceptual understanding of simple electric circuits — related
 - [Self-directed learning partially mediated the association between iHEC teaching model and educational performance, accounting for 51.4% of the total association](sdl-partial-mediation-ihec-performance.md) — related
 - [Students enrolled in private medical colleges report significantly higher self-directed learning readiness than public-college students](private-college-students-higher-sdl-readiness.md) — related
+- [Self-directed learning and critical thinking disposition show no independent association with comprehensive end-of-rotation instructor evaluations](sdl-ct-not-associated-instructor-evaluation.md) — related

@@ -57,3 +57,4 @@ Final examination scores in the RCT. Equivalence within a stricter ±5-percentag
 - [Learning-oriented prompting gains scaled monotonically with the designed ICAP engagement level of the instruction](prompting-gains-scale-icap-engagement.md) — related
 - [Perceived academic gains from GenAI skill development are reported more often for assignments than for examinations](assignment-gains-exceed-examination-gains.md) — related
 - [Final examination scores did not differ between traditional and integrated non-traditional physiology teaching, with the 2nd partial exam the only exception](cl-no-final-score-difference-traditional-vs-active.md) — a narrower finding that bears on this claim
+- [Knowledge and integrated scenario score differences fell within prespecified equivalence margins](blended-emt-knowledge-scenario-equivalence-met.md) — related

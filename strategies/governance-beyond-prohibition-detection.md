@@ -108,6 +108,7 @@ The article recommends that effective institutional governance extend beyond pro
 - [Shift institutional professional development toward Pedagogical AI Orchestration and require human validation filters for AI feedback](pedagogical-ai-orchestration-training-and-guardrails.md)
 - [Academic institutions should develop LLM-use guidelines, subscribe to detection tools, provide training, and favor assessment for learning](institutional-guidelines-training-llm-use.md)
 - [Three-question clinical governance cycle for deployed AI tools](three-question-ai-clinical-governance-strategy.md)
+- [Structured LLM utilization guidelines with permitted and prohibited uses and logged supervision](llm-utilization-guidelines-permitted-prohibited-uses.md)
 
 ## Examples
 -

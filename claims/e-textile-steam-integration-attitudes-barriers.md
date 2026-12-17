@@ -78,3 +78,4 @@ Same attitude questionnaire (N = 36). Participants showed low reform skepticism 
 - [Barriers to integrating physics into the pharmacy curriculum include lack of interdisciplinary collaboration, limited faculty physics expertise, and insufficient laboratory resources](physics-pharmacy-integration-barriers.md) — related
 - [Teachers cite a lack of professional development, especially infrequent or untailed training, as a major barrier to digital integration](lack-tailored-pd-barrier-digital-integration.md) — related
 - [Control-group students reported that limited instructional hours and lack of reference resources hindered their learning of textile weaving](control-students-report-limited-hours-resources.md) — related
+- [Perceived lack of model-making expertise and logistical challenges were the main hindering factors reported by students](expertise-logistics-hindering-factors.md) — related

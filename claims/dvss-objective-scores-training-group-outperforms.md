@@ -56,3 +56,4 @@ Objective dVSS scoring-system analysis (time, economy of exercise, instrument co
 - [Control group participants were significantly quicker than the test group on the second trial of the Pick and Place dVSS task](control-quicker-second-trial-pick-and-place.md) — related
 - [Prior PoLaRS training produced no significant difference in dVSS post-test performance compared to controls](priors-polars-training-no-dvss-posttest-difference.md) — reports the opposite
 - [No consensus exists on the most effective tasks and metrics for the da Vinci Skills Simulator and dV-Trainer; RoSS consensus rests on only two studies with four exercises](no-consensus-tasks-metrics-dvss-dvtrainer.md) — related
+- [VR training on the Da Vinci Skills Simulator improved trainees' robotic surgical skills and reduced operator workload relative to control](dvss-vr-training-improves-skills-reduces-workload.md) — related

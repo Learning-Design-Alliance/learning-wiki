@@ -73,3 +73,4 @@ A second randomized controlled trial on suturing tasks found "AI-based automated
 - [Augmented-reality HOST skills training yields better anastomosis skill scores than control in a review-reported randomized controlled trial](host-ar-training-improves-anastomosis-scores.md) — related
 - [The authors hypothesize that instructor feedback during VR laparoscopic training significantly improves surgical skills and self-perception compared with simulator-generated automated feedback alone](instructor-feedback-hypothesized-to-improve-vr-laparoscopic-training.md) — related
 - [Narrative synthesis: AI feedback benefits vary by outcome measure, with significant gains on some task-specific measures but not others](narrative-synthesis-mixed-task-outcomes.md) — related
+- [AI-based feedback produced significantly greater needle-handling improvement than control in robotic suturing training](ai-feedback-improves-needle-handling.md) — a narrower finding that bears on this claim

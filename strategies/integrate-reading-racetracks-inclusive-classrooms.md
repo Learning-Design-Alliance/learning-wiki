@@ -48,6 +48,7 @@ The authors recommend classroom integration because "Due to the low implementati
 
 - [Integrate tutoring into the regular school day rather than scheduling it outside instructional time](integrate-tutoring-into-regular-school-day.md)
 - [Embed new solutions into existing operations and procedures to sustain and scale them](embed-solutions-existing-operations.md)
+- [Provide teachers an operational DIF-PBL implementation guide with lesson plans, differentiated worksheets, and inclusive assessment rubrics](dif-pbl-operational-teacher-guide.md)
 
 ## Examples
 -

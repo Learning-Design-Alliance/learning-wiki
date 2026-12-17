@@ -67,3 +67,4 @@ Between-group post-test on the self-confidence sub-dimension of the SCLS in the 
 - [Screen-based simulation training raises nursing students' post-test self-efficacy in pediatric drug administration compared with verbal instruction](screen-simulation-raises-pediatric-drug-self-efficacy.md) — related
 - [Screen-based simulation produces higher post-test student satisfaction and self-confidence in learning (SCLS overall) than verbal instruction](screen-simulation-raises-satisfaction-self-confidence-scls.md) — a broader claim this one bears on
 - [Screen-based 360° contextual simulation videos yield higher posttest Student Satisfaction and Self-Confidence in Learning scores than dose-matched 2D videos](360-video-higher-scls-nursing.md) — related
+- [Post‐simulation satisfaction and self‐confidence in learning: descriptive outcomes](cl-scl-descriptive-outcomes.md) — related

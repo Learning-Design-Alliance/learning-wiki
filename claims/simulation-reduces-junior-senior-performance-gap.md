@@ -71,3 +71,4 @@ Discussion-section report of the within-group pre/post effect for junior residen
 - [Performance scores increased significantly with surgical experience, demonstrating strong construct validity](construct-validity-performance-scores-experience.md) — related
 - [Both theory-only and theory-plus-simulation training significantly improve residents' ventilatory management scores, with large effect sizes but no significant between-group difference in progression](theory-and-simulation-groups-both-improve-ventilation-scores.md) — related
 - [Senior pulmonology residents score higher than junior residents on ventilatory management knowledge at baseline](senior-residents-higher-baseline-ventilation-scores.md) — related
+- [AI assistance closed the junior–expert gap in hemodynamic regulation, anesthetic pharmacology, and crisis management but not in airway management](ai-gap-closure-varies-by-anesthesia-domain.md) — related

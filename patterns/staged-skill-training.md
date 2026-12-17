@@ -14,7 +14,7 @@ grain_size: unit
 # Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 31 claims (18 for, 13 mixed) · 17 studies (13 causal, 2 review, 1 associational, 1 design), `q2`–`q3` · 5 of 17 report an effect size · 31 claims rest on one study
+> **Evidence** · 33 claims (20 for, 13 mixed) · 18 studies (13 causal, 2 review, 2 design, 1 associational), `q2`–`q3` · 5 of 18 report an effect size · 33 claims rest on one study
 
 ## Description and scope
 
@@ -105,6 +105,8 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [INVEST yields statistically significant and clinically relevant (ES > 0.80) skill gains on four OSATS items: time and motion, use of assistants, flow of operation, and knowledge of the procedure](../claims/invest-significant-four-osats-items.md) [+M]
 - [The See One, Do One group improved significantly between T1 and T2 while the Mental Training group maintained an already high level](../claims/sodo-improved-t1-t2-mental-training-maintained.md) [~M]
 - [In one group with no comparison group, all participants crossed the procedural proficiency threshold in simulated preterm airway endoscopy within 12 assessed trials, with most crossing by the second trial](../claims/lc-cusum-proficiency-preterm-airway-endoscopy-simulation.md) [+W] — attached 2026-12-17 from Wołoszyn J et al. (2026), which proposed "Use structured simulation-based training with Peyton's four-step approach to teach neonatal flexible endoscopy before patient contact"; tests this page's relationship.
+- [Following brief simulation training with formalin-embalmed cadaver knees, 21 of 24 first-year PA students passed an objective ultrasound-guided knee arthrocentesis skills assessment, with successful participants averaging 2.25 attempts and 121.8 seconds.](../claims/cadaver-knee-arthrocentesis-skill-performance.md) [+W] — attached 2026-12-17 from Lundgreen Mason Nena et al. (2026), which proposed "Brief cadaver-based ultrasound procedural training session: orientation video, one-on-one supervised practice, and objective assessment"; tests this page's relationship.
+- [PA student self-rated confidence in performing ultrasound-guided knee arthrocentesis rose significantly from pretraining to post-training across all surveyed items in one uncontrolled pre-post study of brief cadaveric simulation training.](../claims/cadaver-training-confidence-increase.md) [+W] — attached 2026-12-17 from Lundgreen Mason Nena et al. (2026), which proposed "Brief cadaver-based ultrasound procedural training session: orientation video, one-on-one supervised practice, and objective assessment".
 
 ## Related Patterns
 - [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): also moves from expert modelling to coached practice to independence, but is organised around making expert thinking visible and fading support across tasks. This pattern is organised around a gated, checklist-scored sequence for one procedure.

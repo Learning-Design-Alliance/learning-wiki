@@ -9,6 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: weak
 newest_evidence: 2020
+source_checked: 2026-12-17
 sources:
   - id: maya-jesús-maraver-jesús-2020
     resource: "https://doi.org/10.3390/ijerph17113922"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Psychodramatic images were the technique most highly valued by teachers after TTS-EP, for dynamically exploring students' previous ideas, promoting shared construction of content and serving as an evaluation tool. [→ Maya Jesús; Maraver Jesús 2020](#maya-jesus-maraver-jesus-2020)

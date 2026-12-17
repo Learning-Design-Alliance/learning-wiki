@@ -57,3 +57,4 @@ Randomized controlled non-inferiority trial in an academic emergency department;
 - [Trainees in the study were genuine novices, averaging 11.5 prior ultrasounds and minimal ocular ultrasound experience](onsd-trainees-novice-baseline.md) — related
 - [Basic obstetric ultrasound knowledge scores rose from pre-test to post-test among medical students and junior house officers in a low-resource setting after a combined didactic and hands-on ultrasound teaching session, in one single-group pre-post study](didactic-hands-on-ultrasound-training-improves-knowledge-medical-students-jhos.md) — related
 - [Structured ultrasound training produces immediate improvements in knowledge and practical skills across healthcare learner populations](ultrasound-training-immediate-gains.md) — related
+- [Simulation-based POCUS training mostly produced outcomes without significant difference from traditional teaching](simulation-pocus-training-comparable-traditional.md) — related

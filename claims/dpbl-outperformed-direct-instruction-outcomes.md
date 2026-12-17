@@ -63,3 +63,4 @@ Quasi-experimental group pre-test and post-test comparison of 276 third-year Com
 - [Networks students taught the OSI model with the Jigsaw method showed more varied outcomes than design patterns students](jigsaw-osi-networks-varied-outcomes.md) — related
 - [Problem-based learning outperforms lecture-based learning in enhancing higher-order thinking skills of highly passive learners in a Financial Management class](pbl-outperforms-lecture-higher-order-thinking.md) — related
 - [In a comparative study, STEM-based instruction outperformed traditional teaching on communication, teamwork, problem-solving, and critical thinking](stem-instruction-outperforms-traditional-soft-skills.md) — related
+- [In a parallel-group comparison, PBL students scored significantly higher than lecture-based learners on problem-solving, self-directed learning, and critical thinking](chen-2024-pbl-outperformed-lecture-pharmacy-scores.md) — related

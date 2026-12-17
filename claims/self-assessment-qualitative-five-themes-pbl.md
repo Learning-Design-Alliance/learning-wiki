@@ -73,3 +73,4 @@ Within the improving-tutorial-performance theme, students reported gains in comm
 - [Qualitative analysis of 492 participant quotes suggests the observed behavioral changes resulted from sense-making emerging from five themes about the training experience](vr-training-sense-making-five-themes.md) — related
 - [Students perceived the peer feedback as raising awareness of appropriate tutorial behavior, but reported insufficient goal formulation, tutor-stimulated reflection, and a need for face-to-face clarification](student-perceptions-peer-feedback-awareness-limits.md) — related
 - [Physicians' self-assessment relates poorly to observed performance, motivating early monitoring training](physician-self-assessment-poor-relation.md) — related
+- [PBL is reported to foster self-regulated learning and metacognitive capability, including ownership and monitoring of learning](pbl-fosters-self-regulated-learning-metacognition-pharmacy.md) — related

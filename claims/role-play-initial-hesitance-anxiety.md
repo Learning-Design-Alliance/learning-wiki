@@ -57,3 +57,4 @@ Theme 2, sub-theme 2 finding from the qualitative interviews; a participant repo
 - [Undergraduate health students initially experience discomfort in multiprofessional IPE teams, which diminishes over the integrated internship experience](ipe-initial-discomfort-diminishes-over-integration-module.md) — possibly the same claim (merge candidate)
 - [Access to clinical supervision was identified as necessary for clinicians to build confidence and embed self-management facilitation skills after brief training](clinical-supervision-embeds-self-management-skills.md) — related
 - [Initial stress about the electronic test dissipated over time, with some students finding the computer-lab environment reduced test anxiety](electronic-test-stress-dissipates.md) — related
+- [Nursing students' initial uncertainty about action learning was reduced by structured, sequential completion of learning tasks](structured-sequential-steps-reduce-initial-uncertainty.md) — related

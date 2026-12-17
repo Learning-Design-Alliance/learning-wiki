@@ -9,6 +9,7 @@ generated:
   at: 2026-12-17
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: thillainadesan-janani-2026
     resource: "https://doi.org/10.1111/jgs.70652"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` No single program addressed all 13 competencies; the highest-coverage programs were UK General Practice (12 competencies) and ANZ Emergency Medicine (11 competencies). [→ Thillainadesan Janani 2026](#thillainadesan-janani-2026)

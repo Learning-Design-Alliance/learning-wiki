@@ -193,3 +193,4 @@ Facilitator subtheme from interviews; participants reported that case-based teac
 - [Students overwhelmingly valued industry integration, with 92% valuing authentic workforce insights and behavioral strengths rated highest (95%)](students-positive-perceptions-industry-integration.md) — related
 - [Improvements in health care professionals' knowledge and skills do not translate into improved patient outcomes or clear economic benefit](knowledge-gains-no-patient-outcome-benefit.md) — related
 - [Competent and proficient nurses report a theory–practice gap and advocate contextualized interactive teaching based on real clinical cases](competent-nurses-contextualized-interactive-teaching.md) — a narrower finding that bears on this claim
+- [Engagement with authentic community health issues supported students' perceived growth in community health nursing competencies](authentic-community-issues-competency-growth.md) — a narrower finding that bears on this claim

@@ -69,3 +69,4 @@ Included study (Levine et al., USA) reported within the review's narrative table
 - [TBL shows favorable outcomes for clinical performance, skills and learner engagement](tbl-performance-engagement-favorable.md) — possibly the same claim (merge candidate)
 - [Student satisfaction with CBL, PBL and TBL in public health education was high, reported in 21 of 22 studies (95.4%)](high-satisfaction-21-of-22-public-health-active-learning.md) — related
 - [Blended BOPPPS teaching is associated with favorable subjective outcomes including autonomous learning, teamwork, and problem-solving ability](blended-boppps-favorable-subjective-outcomes.md) — related
+- [TBL is associated with higher student satisfaction among Iranian medical sciences students, and attitudes toward TBL correlate with teamwork and academic performance](tbl-iran-higher-student-satisfaction.md) — related
