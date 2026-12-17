@@ -2370,7 +2370,9 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
   and <code>## Principles Applied</code> where the page says so (<code>scripts/sequence_designs.py --new</code>). Audited 2026-12-15: element
   links 98/100 correct, pattern links 86/100 (<code>eval/design-links-audit/</code>). A pattern mined
   from designs (<code>mine_patterns.py</code>, <code>write_mined_patterns.py</code>) names a wiki element per phase under <code>## Phases and
-  elements</code>, never a Lazuli pack.</li>
+  elements</code>, never a Lazuli pack. Strategies link to the patterns whose phase they carry out (<code>link_design_patterns.py --strategies</code>, two
+  models agreeing; written to the strategy's <code>## Related Patterns</code> only, 2026-12-15). Design-pattern links only a third model
+  accepted were pruned (audit 14/19 correct); a settling model's link is not written.</li>
 <li><strong>Claims about a learner characteristic link into its <code>learner-variables/</code> page and back</strong>
   (<code>scripts/link_learner_variables.py</code>, <code>--new</code> in every batch): learning-design-spec's learner
   dimensions reach the research only through those pages. The model names the role (predictor,
@@ -2567,8 +2569,13 @@ cannot answer today, so the tool falls back to keywords, markers or regexes ther
     any re-run. <strong>Done 2026-12-15:</strong> 76 mined patterns written (<code>write_mined_patterns.py</code>) and 873 designs linked
     (<code>link_design_patterns.py</code>). The pre-registered re-test on fresh queries (<code>eval/search/graph-relinked/</code>)
     <strong>confirmed the kind filter</strong> (exemplars +0.50 nDCG@10, recommendations +0.10, routed by one model call that was
-    99% right) and <strong>again found no gain from graph expansion</strong>, even with the links in place and used. Proposed: route
-    and filter by kind in <code>mcp_server.py</code> search; keep graph expansion out of ranking. Not applied.</li>
+    99% right) and <strong>again found no gain from graph expansion</strong>, even with the links in place and used. <strong>Applied
+    2026-12-15 (maintainer):</strong> <code>mcp_server.py</code> search takes <code>intent</code> (recommend / evidence / explain / exemplar / any)
+    or <code>kinds</code>, and by default routes the question with <code>route_intent</code>'s rules (234 of the study's 240 queries;
+    topic phrases stay unfiltered) and says which intent it used. Graph expansion stays out of ranking. <strong>Closed 2026-12-15:</strong> a third pre-registered test on 60 fresh evidence
+    questions (<code>eval/search/graph-evidence/</code>) found G2-route − S −0.001 [−0.012, +0.009]; by its fixed rule graph expansion
+    is dropped from the search roadmap. Do not re-run it. The
+    embedding half lives in Lazuli, not here.</li>
 </ol>
 <hr />
 <h2 id="research-observations-the-structured-record-beside-a-claim">Research observations — the structured record beside a claim<a class="headerlink" href="#research-observations-the-structured-record-beside-a-claim" title="Permanent link">&para;</a></h2>
@@ -3265,7 +3272,8 @@ without knowing how to read the index files. It has six read-only tools. <code>s
 in the shape deep-research clients expect, and ids are <code>&lt;kind&gt;/&lt;slug&gt;</code>. <code>resolve</code> handles current
 and retired slugs, and returns every kind a slug lives in. <code>backlinks</code> comes from the reverse index
 and carries each claim citation's <code>[±~][SMW]</code> marker. <code>why</code> is <code>check_research.why()</code> with its
-output captured, so the tool and the command cannot disagree. <code>situations</code> answers a learner and
+output captured, so the tool and the command cannot disagree. <code>search</code> keeps only the kinds a question asks
+for (<code>intent</code>, or rules when the caller gives none; <code>eval_search.py</code> checks the routing). <code>situations</code> answers a learner and
 context analysis: given tags from <code>evidence-dimensions.json</code> (<code>novice</code>, <code>online-self-paced</code>,
 <code>procedure</code>, ...) or words, it returns the rows of every page's <code>## Fitting the design to a
 situation</code> table that speak to them, each with its basis, from <code>situation-index.json</code>
