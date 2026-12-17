@@ -73,3 +73,4 @@ Pearson correlation analysis (Table 2) of the same survey: "sleep quality score 
 - [Screen time is associated with poorer sleep quality but not, after sensitivity analysis, with shorter sleep duration among university students](screen-time-sleep-quality-vs-duration.md) — related
 - [Sleep duration, exercise, and most dietary habits show no significant association with average grades among Palestinian medical students during exam periods](sleep-exercise-diet-no-significant-association-grades.md) — related
 - [During exam periods, most Palestinian medical students sleep less than 7 hours per day and few exercise](exam-period-short-sleep-low-exercise-prevalence.md) — related
+- [62.1% of university students in Lebanon surveyed reported poor sleep quality](poor-sleep-quality-62-percent-lebanese-university-students.md) — related

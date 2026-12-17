@@ -51,3 +51,4 @@ Chi-square analyses of survey responses; 86.7% (448 individuals) affirmed famili
 - [Frequency of MIH patient encounters differs significantly by dentist age group](mih-encounters-age-group-differences.md) — related
 - [Composite is the dominant restorative material for MIH, with material choice associated with diagnostic confidence and workplace](mih-restorative-material-choices.md) — related
 - [Treating MIH patients and diagnostic confidence are significantly associated with perceiving a rise in MIH prevalence](mih-prevalence-perception-associations.md) — related
+- [Awareness of MIH was nearly universal among surveyed clinicians, but detailed diagnostic knowledge showed substantial gaps](mih-high-awareness-variable-diagnostic-knowledge.md) — related

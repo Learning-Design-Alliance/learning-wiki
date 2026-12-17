@@ -48,3 +48,4 @@ Unadjusted comparison of the 0–14 composite health index across GPA categories
 - [After adjustment, students with A, B, and C GPAs each had significantly more positive health behaviors than D/F students, with a stepwise gradient across GPA categories](composite-health-index-adjusted-gpa-gradient.md) — related
 - [Health sciences students' GPA is positively correlated with their physical activity level (r = 0.279)](gpa-positively-correlated-physical-activity-health-sciences-students.md) — related
 - [Higher physical activity is strongly positively correlated with GPA while worse sleep quality is moderately negatively correlated](pa-sleep-gpa-bivariate-correlations.md) — related
+- [A very regular sleep schedule is associated with higher GPA than an irregular schedule, unadjusted and adjusted](sleep-regularity-gpa-adjusted.md) — related

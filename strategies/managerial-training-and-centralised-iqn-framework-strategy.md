@@ -47,6 +47,7 @@ The article recommends two implementable actions: structured training for health
 ## Related Strategies
 
 - [Develop structured, standardised transition pathways for IQNs including individualised plans, mentorship, CPD and competency-based recognition of prior expertise](structured-standardised-iqn-transition-pathways.md)
+- [Healthcare organizations should strengthen managerial role development, structured leadership training, and competency-based onboarding for nurse managers](strengthen-leadership-training-onboarding-nurse-managers.md)
 
 ## Examples
 -

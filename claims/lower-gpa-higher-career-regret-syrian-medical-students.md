@@ -51,3 +51,4 @@ Adjusted HC3-robust regression (n=1702) with percentile GPA entered in three cat
 - [Among Syrian medical students, higher career regret is independently associated with poorer physical and mental health-related quality of life](syrian-medical-students-regret-hrqol-association.md) — related
 - [Psychological pressure is the most frequently reported reason for career regret among higher-regret Syrian medical students](psychological-pressure-leading-reason-for-regret.md) — related
 - [Most Syrian medical students would choose medicine again, but substantial minorities report disappointment or thoughts of leaving](regret-prevalence-syrian-medical-students.md) — related
+- [Lower daily study hours are associated with lower adjusted GPA](study-hours-gpa-adjusted.md) — related

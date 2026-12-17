@@ -53,3 +53,4 @@ Descriptive dimension-level analysis of the 342-nurse survey: "'ethical care com
 - [Overall palliative care core competency among the surveyed oncology nurses is moderate (76.02 ± 23.85, 59.3% of maximum), with psychological self-adjustment the weakest dimension.](moderate-overall-competency-psa-weakest-dimension.md) — related
 - [Twelve factors are significantly associated with nurses' spiritual care competency (p < 0.01)](twelve-factors-influence-nurse-spiritual-care-competency.md) — related
 - [Critical care nurses most often identified lack of integration into routine practice, the ICU environment, and patient criticality as barriers to providing spiritual care](icu-barriers-spiritual-care-integration.md) — related
+- [Iranian ICU nurses report relatively low interprofessional collaborative competencies, highest for team cohesion attitudes and lowest for providing care that respects patients](low-ipcc-scores-iranian-icu-nurses.md) — related

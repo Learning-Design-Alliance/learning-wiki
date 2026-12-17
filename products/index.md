@@ -2,7 +2,7 @@
 
 Named products and programmes others adopt: software and platforms, curricula, assessments and instruments, datasets, and branded programmes and initiatives, each with its own frameworks and the evidence about it. A design is one setting's.
 
-**6810 entries** · 0 stable · 6810 in review · 0 drafts
+**6814 entries** · 0 stable · 6814 in review · 0 drafts
 
 ---
 
@@ -344,6 +344,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [AnveshanaAI](anveshanaai.md) - AnveshanaAI is an application-based adaptive learning platform developed by Rakesh Thakur et al.
 * [ANVIL](anvil.md) - ANVIL is an open-source generative software pipeline developed by Noviello et al.
 * [ANZCA nine-point entrustment scale](anzca-nine-point-entrustment-scale.md) - A nine-point workplace-based assessment scale developed and used by ANZCA to rate the level of supervision required by anaesthesia trainees, with parallel supervisor and trainee descriptors.
+* [AONL Nurse Manager Competencies framework](aonl-nurse-manager-competencies-framework.md) - A professional competency framework developed by the American Organization for Nursing Leadership (AONL) that organizes nurse-manager capabilities into The Science, The Art, and The Leader Within for assessment, development, and succession planning.
 * [API Can Code](api-can-code.md) - API Can Code is an interest-driven high-school data-science curriculum developed by Rotem Israel-Fishelson and collaborators that uses public APIs, EduBlocks, and CODAP for authentic data exploration and communication.
 * [APLE: the AI-Supported Problem-Based Learning Environment](aple-the-ai-supported-problem-based-learning-environment.md) - A desktop learning environment developed by Omeh et al.
 * [APLUS (Artificial Peer Learning Using SimStudent)](aplus-artificial-peer-learning-using-simstudent.md) - APLUS is an online learning-by-teaching environment developed by its researchers in which students tutor the SimStudent virtual agent to solve algebraic equations through guided problem solving.
@@ -1364,6 +1365,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Data Visualization Literacy Framework (DVL-FW)](data-visualization-literacy-framework-dvl-fw.md) - A framework developed by Bueckle et al.
 * [Database for Statistics on Higher Education (DBH) public statistics portal](database-for-statistics-on-higher-education-dbh-public-statistics-portal.md) - Norway's central public portal for aggregated administrative data on higher-education students, programs, and assessment outcomes, accompanied here by openly released code for reproducing grade-distribution analyses.
 * [DataCanvas-EDU AI Agent Skill package](datacanvas-edu-ai-agent-skill-package.md) - DataCanvas-EDU is an installable, versioned AI-agent software package developed by Bang An et al.
+* [Dataset 1: item-level responses, correctness assessments, and refusals of 4 frontier AI models on the 107th JNLEP across 3 independent runs](dataset-1-item-level-responses-correctness-assessments-and-refusals-of-4-frontier-ai-model.md) - A Harvard Dataverse dataset released by Sato Hiroyasu et al.
 * [Dataset Nutrition Label](dataset-nutrition-label.md) - The Dataset Nutrition Label is Holland et al.'s framework for dataset transparency, presenting metadata, source information, variable descriptions, summary statistics, visualizations, and bias-relevant information for dataset creators and consumers.
 * [Dataset of 103 postgraduate data-science project proposals with instructor feedback used to evaluate GPT feedback generation](dataset-of-103-postgraduate-data-science-project-proposals-with-instructor-feedback-used-t.md) - A dataset created by Wei Dai et al.
 * [Dataset of 123 authentic Arabic-language OBGYN licensure multiple-choice questions with official solutions](dataset-of-123-authentic-arabic-language-obgyn-licensure-multiple-choice-questions-with-of.md) - A dataset of 123 text-only Arabic-language multiple-choice questions from published Israeli OBGYN licensure examinations, paired with their official solutions, assembled by Cohen Adiel et al.
@@ -4507,6 +4509,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Pressey's new silent-reading test](presseys-new-silent-reading-test.md) - A silent-reading assessment devised by S.
 * [Pressure conceptual test](pressure-conceptual-test.md) - A pre-test/post-test physics assessment developed and used by Gulbin Ozkan et al.
 * [PRESTAN CPR 2000 adult simulator with PRESTAN CPR feedback app](prestan-cpr-2000-adult-simulator-with-prestan-cpr-feedback-app.md) - PRESTAN's CPR 2000 manikin and connected feedback app provide real-time visual and auditory guidance plus recorded compression and ventilation performance data for CPR training.
+* [Pretested 18-item online Mpox knowledge questionnaire with modified Bloom's cut-off scoring](pretested-18-item-online-mpox-knowledge-questionnaire-with-modified-blooms-cut-off-scoring.md) - An online 18-item self-administered questionnaire developed for assessing primary care physicians' knowledge of Mpox aetiology, transmission, symptoms, diagnosis, treatment, and vaccine availability, with scores categorized as poor, fair, or good using modified Bloom's cut-offs.
 * [Pretested knowledge-and-practice questionnaire for hypertension management competencies across PHC cadres](pretested-knowledge-and-practice-questionnaire-for-hypertension-management-competencies-ac.md) - A pretested, self-administered questionnaire developed for the study to measure hypertension-management knowledge and self-reported practice competencies among primary healthcare workers.
 * [Prevent-Teach-Reinforce for Young Children (PTR-YC)](prevent-teach-reinforce-for-young-children-ptr-yc.md) - A standardized five-step individualized positive behavior support programme developed by Glen Dunlap and colleagues for reducing serious challenging behavior and increasing social engagement among young children.
 * [Prevention and Get Fit](prevention-and-get-fit.md) - A school-based obesity-prevention programme combining universal nutrition and physical-activity activities with the targeted 12-week Get Fit intervention for students needing additional support.
@@ -4683,6 +4686,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Quality Improvement Coach Teaching Style Inventory (QICTSI) and Quality Improvement Learning Style Survey (QILSS)](quality-improvement-coach-teaching-style-inventory-qictsi-and-quality-improvement-learning.md) - Two modified Grasha–Riechmann-based Likert survey instruments developed by James H.
 * [Quality Talk (QT)](quality-talk-qt.md) - A structured small-group language-arts discussion framework developed by Quality Talk researchers that uses authentic questions, reasoning, co-constructed responses, teacher talk moves, and gradual transfer of discussion control to students.
 * [Quality Teaching for English Learners (QTEL)](quality-teaching-for-english-learners-qtel.md) - QTEL is a professional-development and instructional programme that supports educators in teaching rigorous academic content and academic English simultaneously to secondary English Learners.
+* [Quality Tracheostomy Care Checklist (QTCC)](quality-tracheostomy-care-checklist-qtcc.md) - A 67-item, five-subscale observational checklist developed by Ebtedaei-Ghalaei Nasrin et al.
 * [QualityIQ](qualityiq.md) - QualityIQ is a web-based gamified patient-simulation platform developed for practicing primary care physicians through iterative clinical cases, evidence-based feedback, scoring, and peer benchmarking.
 * [QuanTime](quantime.md) - QuanTime is a pre-packaged collection of interactive K-12 quantum-information-science activities created and managed by the National Q-12 Education Partnership for classroom use by educators without prior QIST-teaching experience.
 * [Quantitative engagement and assessment indices (NR#, E#, A#, CR#)](quantitative-engagement-and-assessment-indices-nr-e-a-cr.md) - A researcher-developed set of survey-derived indices created by Gordon P.

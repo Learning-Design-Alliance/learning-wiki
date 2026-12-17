@@ -50,3 +50,4 @@ Spearman rank correlation analysis relating post-course PTP-ML self-efficacy sco
 - [Cognitive engagement, emotional engagement, and testing perceptions did not correlate with exam scores, and cognitive engagement and testing perceptions did not moderate the testing effect](engagement-scales-no-correlation-exam-scores.md) — related
 - [Neither self-assessment, self-efficacy change, nor self-video activity was significantly associated with OSCE performance in novice ultrasound training](no-quantitative-predictors-of-osce-ultrasound.md) — related
 - [NBME exam scores correlated weakly with IUD insertion self-assessment (rho = 0.22)](nbme-iud-self-assessment-weak-correlation.md) — related
+- [MIH knowledge scores were moderately positively correlated with both diagnostic confidence and treatment confidence](mih-knowledge-correlates-diagnostic-treatment-confidence.md) — related

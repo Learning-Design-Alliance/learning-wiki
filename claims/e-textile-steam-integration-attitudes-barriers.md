@@ -79,3 +79,4 @@ Same attitude questionnaire (N = 36). Participants showed low reform skepticism 
 - [Teachers cite a lack of professional development, especially infrequent or untailed training, as a major barrier to digital integration](lack-tailored-pd-barrier-digital-integration.md) — related
 - [Control-group students reported that limited instructional hours and lack of reference resources hindered their learning of textile weaving](control-students-report-limited-hours-resources.md) — related
 - [Perceived lack of model-making expertise and logistical challenges were the main hindering factors reported by students](expertise-logistics-hindering-factors.md) — related
+- Pilot-project teacher interviews reported benefits on the learning and social performance of students who helped each other, alongside implementation barriers of low teacher confidence, lack of time, and school demands. — related

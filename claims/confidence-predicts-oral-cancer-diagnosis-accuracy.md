@@ -52,3 +52,4 @@ Cross-sectional analytical survey of 252 dentists and dental students diagnosing
 - [Treating MIH patients and diagnostic confidence are significantly associated with perceiving a rise in MIH prevalence](mih-prevalence-perception-associations.md) — related
 - [Diagnostic confidence in MIH is significantly associated with dental specialisation among German dentists](mih-diagnostic-confidence-specialisation-association.md) — related
 - [Likelihood of correct classification of ovarian cancer infiltration on videoclips increases with image quality and diagnostic confidence](image-quality-confidence-raise-classification-odds.md) — related
+- [MIH knowledge scores were moderately positively correlated with both diagnostic confidence and treatment confidence](mih-knowledge-correlates-diagnostic-treatment-confidence.md) — related

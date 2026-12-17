@@ -70,3 +70,4 @@ Multivariate linear regression on 392 nurses (F = 71.446, p < 0.001, R2 = 0.711)
 - [Healthcare setting, number of units managed and number of direct staff are significantly associated with competence in planning competence development and cooperation](background-variables-associated-planning-competence.md) — related
 - [Nurses' age, hospital level, and perceived EBN knowledge are significant related factors of EBP competency in multiple linear regression](age-hospital-level-ebn-knowledge-regression-factors.md) — related
 - [Self-confidence in learning was significantly higher among nurses with more work experience, while satisfaction did not differ by work experience](self-confidence-higher-more-work-experience-simulation.md) — related
+- [Nurse managers employed in Hospital E reported significantly higher overall leadership competency than those working in Hospital A](hospital-e-higher-competency-than-hospital-a.md) — related

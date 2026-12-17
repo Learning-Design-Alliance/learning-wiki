@@ -72,3 +72,4 @@ Mixed-methods analysis of coaches' retrospective TDF survey and teacher/coach fo
 - [Time constraints are the major barrier to implementing additional physical activity in schools](time-constraints-major-barrier-pa.md) — related
 - [Teachers identify lack of teaching time within a packed curriculum as the main barrier to delivering physically active VFTs](teachers-time-barrier-active-vfts.md) — possibly the same claim (merge candidate)
 - [Teacher role in team collaboration is the highest-impact factor for social skill development through IBL (88% relevance), with teacher preparedness and limited technology access as barriers](teacher-role-team-collaboration-highest-relevance.md) — related
+- Pilot-project teacher interviews reported benefits on the learning and social performance of students who helped each other, alongside implementation barriers of low teacher confidence, lack of time, and school demands. — related

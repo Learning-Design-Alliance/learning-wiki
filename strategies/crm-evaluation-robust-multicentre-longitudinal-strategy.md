@@ -49,6 +49,7 @@ The authors' forward-looking recommendation for CRM training research and develo
 - [Prioritize larger sample sizes, multicentre designs, and rigorous reporting in future simulation-based CRM transfer and patient-outcome research](multicentre-rigorous-crm-outcome-research-strategy.md)
 - [Future simulation research should use rigorous designs, standardized tools, and transparent reporting](strategy-rigorous-simulation-research-design.md)
 - [Embed simulation within competency-based curricula with validated assessments and patient-level outcomes in adequately powered multicentre trials](ir-simulation-curriculum-integration-recommendation.md)
+- [Future translational simulation initiatives should adopt standardised nomenclature, address routine perioperative care, and embed within quality and safety structures](ts-future-standardisation-routine-care.md)
 
 ## Examples
 -

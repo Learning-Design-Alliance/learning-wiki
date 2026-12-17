@@ -55,3 +55,4 @@ Authors' interpretation of the counterbalanced experimental manipulation, offere
 - [Adolescents with 7 hours or less total rest time show longer 3-back response times, both acutely and averaged over the week](seven-hour-rest-threshold-3back-response.md) — related
 - [Students with more than five courses per semester more frequently had daytime sleepiness](five-plus-courses-daytime-sleepiness.md) — a narrower finding that bears on this claim
 - [Two nights of 9-h recovery sleep were insufficient to return sustained attention and subjective sleepiness to baseline after a week of sleep restriction](cl-two-recovery-nights-insufficient.md) — a narrower finding that bears on this claim
+- [Sleeping fewer than five hours was associated with higher adjusted GPA than sleeping more than eight hours — an isolated contrast the authors interpret cautiously](short-sleep-gpa-isolated-contrast.md) — related

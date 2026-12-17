@@ -149982,5 +149982,13 @@
  "media-design\tgradual concrete-to-pictorial-to-symbolic progression\tnot stated": {
   "label": "gradual concrete-to-pictorial-to-symbolic progression vs no such progression",
   "treatment_is_a": true
+ },
+ "active-learning\tphysically active lessons (PAL)\tcontrol classes": {
+  "label": "physically active lessons vs control classes",
+  "treatment_is_a": true
+ },
+ "learner-difference\t1 SD above-mean HTKS-EF\tmean HTKS-EF": {
+  "label": "higher vs mean HTKS-EF",
+  "treatment_is_a": true
  }
 }

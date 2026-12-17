@@ -72,3 +72,4 @@ Evaluation-questionnaire items 5 and 6 (Kruskal-Wallis, both p=0.70) showed equa
 - [Safety attitudes (SAQ) one month after training do not differ between in situ and off-site simulation groups](iss-oss-saq-no-difference.md) — related
 - [Expert video-assessed team performance does not differ between in situ and off-site simulation groups, but teams perform better on their second simulation](iss-oss-team-performance-no-difference.md) — related
 - [Positive and negative factors in simulation (practical organisation, cases, reversed hierarchies, involvement, debriefing) were unrelated to the ISS or OSS setting](simulation-factors-unrelated-to-setting.md) — related
+- [Translational simulation initiatives report signals of improvement across organisational, team, participant, and patient outcomes, but evidence is predominantly quasi-experimental](ts-anaesthesia-outcome-signals.md) — a broader claim this one bears on

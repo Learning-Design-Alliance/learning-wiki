@@ -59,6 +59,7 @@ The review's forward-looking recommendation is that "Adequately powered, multice
 - [Strengthen CRM training evaluation through multi-level, multicentre, multispecialty and longitudinal studies with standardised measures](crm-evaluation-robust-multicentre-longitudinal-strategy.md)
 - [Prioritize adequately powered studies of clinical transfer, standardized validation frameworks, and curricular integration for VR orthopedic training](future-vr-orthopedic-research-priorities-strategy.md)
 - [Future simulation research should use rigorous designs, standardized tools, and transparent reporting](strategy-rigorous-simulation-research-design.md)
+- [Future translational simulation initiatives should adopt standardised nomenclature, address routine perioperative care, and embed within quality and safety structures](ts-future-standardisation-routine-care.md)
 
 ## Examples
 -

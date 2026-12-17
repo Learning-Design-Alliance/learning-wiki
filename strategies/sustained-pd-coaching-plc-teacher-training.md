@@ -99,6 +99,7 @@ The intervention's delivery strategy is multi-year, job-embedded teacher trainin
 - [Peer coach model for building educator capacity to deliver a center-based physical activity program](ael-peer-coach-model.md)
 - [Four-day teacher training course developing teachers' own abilities to design physically active math lessons](active-math-teacher-training-course.md)
 - [Tier 1 professional development for all content-area teachers to integrate vocabulary and comprehension practices school-wide](tier1-content-area-teacher-professional-development.md)
+- [Train classroom teachers through group-matched virtual courses plus weekly in-school monitoring before PAL and PAB delivery](erguer-teacher-training-virtual-courses.md)
 
 ## Examples
 -

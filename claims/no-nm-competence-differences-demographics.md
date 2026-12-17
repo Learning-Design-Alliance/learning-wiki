@@ -61,3 +61,4 @@ One-way ANOVA/t-test univariate analysis of the survey; the article reports "No 
 - [Competency and necessity perceptions did not differ significantly by department or daily internet use](no-department-internet-use-differences.md) — related
 - [No significant univariate relationship existed between nurses' demographic characteristics and total QR-code acceptance score](no-univariate-demographic-acceptance-relationship.md) — related
 - [Nurses aged over 35, with at least 10 working years, senior titles, head-nurse-or-above posts, male gender, monthly income of at least 10,000 CNY, high NM familiarity, and narrative nursing training experience scored higher on narrative competence](senior-experienced-male-higher-narrative-competence-china.md) — reports the opposite
+- [Nationality was significantly associated with The Science dimension and monthly income with The Art dimension, but not with overall competency](nationality-science-income-art-associations.md) — related

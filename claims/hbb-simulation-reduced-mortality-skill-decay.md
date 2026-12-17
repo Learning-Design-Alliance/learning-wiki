@@ -94,3 +94,4 @@ The review attributes to Arlington et al. the finding of skill decay 4–6 month
 - [mLearning did not significantly reduce perinatal mortality or stillbirth rates in the one patient-outcome study](mlearning-patient-outcomes-not-significant.md) — related
 - [The review did not summarize evidence on the retention phase, so maintenance of motor skills after observational learning interventions is unclear](retention-phase-evidence-gap-ol-review.md) — related
 - [Microsurgical skill retention is influenced by procedural complexity, practice frequency, and initial proficiency, with complex procedures prone to rapid deterioration without rehearsal](microsurgical-skill-retention-influenced-by-complexity-frequency-proficiency.md) — related
+- [Patient mortality after translational simulation initiatives improved in 9 of 17 studies reporting it, with no effect in 7](ts-anaesthesia-mortality-outcomes.md) — related

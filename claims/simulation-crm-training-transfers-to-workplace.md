@@ -52,3 +52,4 @@ Systematic review synthesis of four studies measuring transfer of simulation-bas
 - [Evidence on long-term retention and transfer of clinical communication skills to clinical practice remained inconsistent or lacking across included reviews](vp-communication-long-term-retention-transfer-inconsistent.md) — related
 - [Crisis resource management training improved NTS at follow-up in some studies, but other studies do not show retention](crm-training-nts-retention-mixed.md) — related
 - [Evidence is insufficient to support an effect of CRM training on clinical care outcomes or long-term impacts](crm-training-insufficient-evidence-clinical-outcomes.md) — reports the opposite
+- [Most translational simulation studies in anaesthesia do not engage a clear conceptual framework, and theory use centres on crisis resource management](ts-anaesthesia-weak-theory-engagement.md) — related

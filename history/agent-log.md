@@ -5,6 +5,44 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-17 · Monthly source refresh built; first run reads 223 new PubMed Central articles
+
+The maintainer asked how articles published since the last scan get in, then asked for a monthly refresh,
+starting with PubMed. The four universes were frozen lists (PMC and ERIC built 2026-10-31, OpenAlex
+2026-11-28, arXiv from a snapshot); the PMC and ERIC queries also stopped at 2026, so from January they would
+have missed every new year's papers. The OpenAlex universe needed 10 citations, which a new paper never has.
+
+**The tool.** `screen_sources.py --refresh <universe>` writes a dated addition,
+`eval/screening/<universe>--<date>.ndjson`, holding only sources no earlier file of the universe has, with the
+query it ran in its header. PubMed Central asks for records PubMed added since the universe's last file
+(Entrez date) with no upper year; ERIC re-runs its query to this year; OpenAlex reads this year and last with
+no citation minimum (about 18,000 works in 2025-2026 against 2,836 with ten citations, so its first refresh
+will be large). Additions are screened and recorded by name. `rebuild_queues.py` sends their passes to
+`sweep-refresh.ndjson` and split votes to `sweep-refresh-split.ndjson`; `drive.sh` reads those first, under
+month-stamped labels (`j-ref202612-1`), and `SWEEP_ONLY` restricts it to them. `scripts/sweep/refresh.sh` runs
+the three sources. A monthly scheduled task (2nd of the month, 19:32 UTC) runs it in a fresh session,
+caps the run at six batches and opens one PR for a person to merge.
+
+**First run (PubMed Central only).** 226 records added since 2026-10-31; 223 new to the universe. Both models
+passed 200, split on 11 and excluded 11. Three batches (`j-ref202612-1`, `-2`, `j-refsplit202612-1`) read
+all 211 passes: 209 ingested, 2 validation errors. They added 1,119 claims, 157 strategies, 61 designs,
+56 products and 13 research methods; 50 pages were removed by the batches' scope and research-practice steps
+and by hand. Two claims both study-validity models flagged were removed: a trial protocol's stated hypothesis
+and an unpublished pilot it mentions in passing. Two of batch 1's claims failed the load-bearing judge and
+were corrected against the article (a printed rank-biserial r of 0.824 coded `i3`; a repeated
+cross-sectional study no longer called a review); both now pass.
+
+**Found on the way, not fixed here.**
+- **632 open load-bearing failures** across the wiki, against 0 on 2026-10-20. Only two were this refresh's.
+  The design linking of 2026-12-15 put about 7,900 claims at three or more design pages, so most were judged
+  for the first time; the judge's `--top 5000 --min-designs 3` reaches them all. They need the procedure in
+  `eval/load-bearing/README.md`, as a separate pass.
+- 21 claim citations without a marker and one `i1` entry whose magnitude is printed in words
+  (`relative-age-lowers-maths-science-scores-grades-4-8`), both already on `main`.
+- A fresh container has none of the ignored caches, so the first batch's load-bearing judge spends hours
+  on about 4,800 full-text lookups (noted in the sweep README).
+- `reverse-index.json` passed GitHub's 50 MB warning (51 MB); the hard limit is 100 MB.
+
 ## 2026-12-16 · Docs deploy fixed: search index built in parts, designs moved to the long tail
 
 The maintainer asked why the site showed 54 patterns when `main` had 130. Every Deploy Docs run from 2026-12-02

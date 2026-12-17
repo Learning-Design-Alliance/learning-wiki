@@ -69,3 +69,4 @@ Mann–Whitney U comparison by appointment method in the same survey; Table 3 re
 - [Full participation in a management training programme is associated with significantly higher managerial competence scores](management-training-participation-higher-competence.md) — related
 - [Self-perceived readiness and confidence at first appointment is associated with managerial competence, with the largest effect for leadership confidence](readiness-confidence-associated-competence.md) — related
 - [Demographic characteristics (age, gender, education, institution type, tenure) show no statistically significant difference in new nurse managers' competence scores](demographics-no-competence-difference-nurse-managers.md) — related
+- [Prior leadership and management training was associated with higher overall leadership competency and higher The Art dimension scores](prior-leadership-training-higher-competency.md) — related

@@ -45,6 +45,7 @@ The authors recommend preventive and educational initiatives to optimize sleep h
 - [Combine sleep hygiene education and physical activity promotion in campus student support programs](campus-sleep-hygiene-pa-combined-strategy.md)
 - [Universities should develop programs or courses targeting healthy practices, sleep hygiene and self-efficacy to support academic achievement](university-programs-sleep-hygiene-self-efficacy.md)
 - [Universities should implement targeted institutional strategies supporting student health during exam periods, including caffeine guidance, smoking cessation, sleep hygiene, and physical activity promotion](exam-period-institutional-health-strategies.md)
+- [Advise university students to avoid caffeine close to bedtime and adopt regular sleep and study routines](sleep-hygiene-education-recommendations.md)
 
 ## Examples
 -
