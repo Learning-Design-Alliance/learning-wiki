@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../branding/lda-monogram-dawn.svg">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -47,7 +47,7 @@
     
       <link rel="stylesheet" href="../branding/lda-theme.css">
     
-    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -2246,6 +2246,9 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
   (canonical, then other curated pages, <code>tier</code> filter, re-ranked by title and alias coverage)
   above the full results, turns off Pagefind's long-page penalty, and every page has a header
   search box.</li>
+<li><strong>Long-tail claims are indexed lean</strong> (2026-12-17, <code>build_longtail.lean_index</code>): Pagefind indexes a claim's
+  title, header lines and subclaims, not its evidence entries, discussion or related claims, which stay on the
+  page. It cut the index from 347 MB to 193 MB. Size budget and the pruning order: <code>scripts/sweep/README.md</code>.</li>
 <li><strong>The long tail is published compressed</strong> (maintainer, 2026-11-03). With <code>COMPRESS_LONGTAIL=1</code> (set in
   docs.yml and pr-preview.yml) each long-tail page is a ~1.9 KB stub (title, description, a GitHub link) and its
   article is stored in gzipped JSON shards the browser renders (<code>build_longtail.py --compress</code>,
@@ -2417,7 +2420,8 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
   runbook in <code>scripts/sweep/README.md</code>). A universe stays frozen; <code>screen_sources.py --refresh</code> writes a dated
   addition (<code>eval/screening/&lt;universe&gt;--&lt;date&gt;.ndjson</code>) holding only sources no earlier file of it has, with the
   query it ran in its header. PubMed Central by date added to PubMed, ERIC by re-running to this year, OpenAlex
-  this year and last with no citation minimum. Never widen a frozen universe's query in place.</li>
+  this year and last with no citation minimum, arXiv from DataCite (export.arxiv.org's robots.txt refuses
+  automated clients) with the subject-only rescreen. Never widen a frozen universe's query in place.</li>
 <li>
 <p><strong>Topic search</strong> (<code>--pmc</code>, <code>--eric</code>, <code>--topics-file</code>) adds volume, not decisions; prefer
   named syntheses and the curated lists.</p>
