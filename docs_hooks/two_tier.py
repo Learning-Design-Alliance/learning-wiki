@@ -5,11 +5,12 @@ The scale test of 2026-10-09 (18,800 pages) found the Material site heading past
 GitHub Pages' 1 GB limit, a 20 MB lunr index, and a 3.4 MB claims listing, all
 because every page went through mkdocs with the full theme. So:
 
-- **Curated tier (mkdocs, this hook):** principles, patterns, designs, processes,
+- **Curated tier (mkdocs, this hook):** principles, patterns, processes,
   methods, learner variables, and the canonical elements and theories
   (`canonical: true`), with the home page, evidence.md and the guide.
 - **Long tail (scripts/build_longtail.py):** claims, strategies, products and
   research methods (moved 2026-10-31, at 30 KB a page they were 94 MB of a 713 MB site),
+  designs (moved 2026-12-16: 215 MB of a 1,070 MB site, over GitHub Pages' 1 GB limit),
   and every element and theory not marked canonical, rendered as light pages at the same URLs
   (`claims/<slug>/`), plus listings paged by first letter (`claims/all/a/`).
 
@@ -28,12 +29,13 @@ from pathlib import Path
 from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parent.parent
-LONGTAIL_ALWAYS = ("claims", "strategies", "products", "research-methods")
+LONGTAIL_ALWAYS = ("claims", "strategies", "products", "research-methods", "designs")
 LONGTAIL_UNLESS_CANONICAL = ("elements", "theories")
 LONGTAIL_FOLDERS = LONGTAIL_ALWAYS + LONGTAIL_UNLESS_CANONICAL
 PAGE_SIZE = 400
 LABELS = {"claims": "Claims", "strategies": "Strategies", "products": "Products and programmes",
-          "research-methods": "Research methods", "elements": "Elements", "theories": "Theories"}
+          "research-methods": "Research methods", "elements": "Elements", "theories": "Theories",
+          "designs": "Designs"}
 
 _FM = re.compile(r"\A---\n(.*?)\n---", re.S)
 _CANON = re.compile(r"^canonical:\s*true\s*$", re.M | re.I)
@@ -177,12 +179,19 @@ SEARCH_PAGE = """# Search
   const ranking = { pageLength: 0, termFrequency: 0.3 };
   const pf = await import("../pagefind/pagefind.js");
   await pf.options({ ranking });
+  // The index is built in parts (scripts/build_search_index.py); parts.json lists the ones
+  // after the first, and both the Main pages list and the full results merge every part.
+  const base = new URL("../pagefind/", window.location.href);
+  let parts = [];
+  try { parts = (await (await fetch(new URL("parts.json", base))).json()).parts || []; } catch (e) { parts = []; }
+  const merged = parts.map(p => new URL(p, base).pathname);
+  for (const path of merged) { await pf.mergeIndex(path, { ranking }); }
   const box = document.getElementById("main-pages");
   const list = document.getElementById("main-pages-list");
   const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"})[c]);
   let seq = 0;
   // The canonical pages first, then the rest of the curated tier (principles, patterns,
-  // designs, processes, methods, canonical elements and theories), above the full results.
+  // processes, methods, canonical elements and theories), above the full results.
   async function mainPages(term) {
     const n = ++seq;
     if (!term || term.trim().length < 2) { box.hidden = true; return; }
@@ -210,6 +219,7 @@ SEARCH_PAGE = """# Search
   }
   const ui = new PagefindUI({ element: "#wiki-search", showSubResults: false, showImages: false,
                               openFilters: ["kind"], ranking,
+                              mergeIndex: merged.map(bundlePath => ({ bundlePath, ranking })),
                               processTerm: t => { mainPages(t); return t; } });
   // `tier` is the Main pages list's own filter, not one for readers: hide its block.
   new MutationObserver(() => {

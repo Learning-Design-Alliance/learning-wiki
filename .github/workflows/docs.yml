@@ -97,6 +97,11 @@ jobs:
           printf '{"bytes": %s, "mb": %s, "limit_mb": 1000, "warn_mb": 850, "pagefind_bytes": %s, "pr_preview_bytes": %s, "commit": "%s", "measured_at": "%s"}\n' \
             "$bytes" "$mb" "$(sub pagefind)" "$(sub pr-preview)" "$GITHUB_SHA" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" \
             > site/site-size.json
+          # Over the limit, stop here with a reason, rather than let the deploy fail on its own terms.
+          if [ "$mb" -ge 1000 ]; then
+            echo "::error title=Site over the GitHub Pages limit::The site is ${mb} MB; GitHub Pages publishes up to 1000 MB. Move more of the site to the compressed long tail or off GitHub Pages (CLAUDE.md, The site and the generated files)."
+            exit 1
+          fi
           if [ "$mb" -gt 850 ]; then
             echo "::warning title=Site near the GitHub Pages limit::The site is ${mb} MB of 1000 MB. Plan the long tail's move off GitHub Pages (CLAUDE.md, The site and the generated files)."
           fi

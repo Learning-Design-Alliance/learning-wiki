@@ -1,0 +1,46 @@
+name: Deploy Watch
+
+# From 2026-12-02 to 2026-12-16 every Deploy Docs run on main failed and nobody saw it: pull
+# requests stayed green and the site quietly stayed on its 2026-12-01 build. The runner was killed
+# mid-build (the search index ran it out of memory), so no step inside that job could report it.
+# This runs on its own runner after each Deploy Docs run on main finishes: a failed run opens an
+# issue titled "Deploy Docs is failing", or comments on the open one, which reaches the maintainer; the
+# next successful run closes it.
+on:
+  workflow_run:
+    workflows: ["Deploy Docs"]
+    branches: [main]
+    types: [completed]
+
+permissions:
+  issues: write
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    if: github.event.workflow_run.conclusion == 'failure' || github.event.workflow_run.conclusion == 'success'
+    steps:
+      - name: Open, update or close the deploy-failing issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CONCLUSION: ${{ github.event.workflow_run.conclusion }}
+          RUN_URL: ${{ github.event.workflow_run.html_url }}
+          SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          # Found by title, so the watch works whether or not the label exists yet.
+          open=$(gh api --paginate "repos/$GITHUB_REPOSITORY/issues?state=open&per_page=100" \
+                   --jq '.[] | select(.pull_request == null and .title == "Deploy Docs is failing") | .number')
+          if [ "$CONCLUSION" = "failure" ]; then
+            body="Deploy Docs failed on ${SHA::10}: $RUN_URL. The published site stays on the last successful deploy until this is fixed."
+            n=$(echo "$open" | head -n1)
+            if [ -n "$n" ]; then
+              gh api "repos/$GITHUB_REPOSITORY/issues/$n/comments" -f body="$body" > /dev/null
+            else
+              gh api "repos/$GITHUB_REPOSITORY/issues" -f title="Deploy Docs is failing" -f body="$body" > /dev/null
+            fi
+          else
+            for n in $open; do
+              gh api "repos/$GITHUB_REPOSITORY/issues/$n/comments" -f body="Deploy Docs succeeded on ${SHA::10}: $RUN_URL." > /dev/null
+              gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/$n" -f state=closed > /dev/null
+            done
+          fi
