@@ -9,6 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-17
 sources:
   - id: joseph-t-lizier-2018
     resource: "https://doi.org/10.1155/2018/7306871"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Across all teacher interviews, coursework units used major student-driven creative projects in which students identified their own problem or dataset and applied semester tools, and these were reported very successful and popular. [→ Joseph T. Lizier 2018](#joseph-t-lizier-2018)
@@ -37,7 +38,7 @@ Joseph T. Lizier, Michael S. Harré, Melanie Mitchell, Simon DeDeo, Conor Finn, 
 
 `q2 · i?` · `qualitative · r2`
 
-Thematic analysis across the interview set found these projects shared a structure: students chose their own problem or data set, implemented a model or analysis, and assessments were staged with a proposal, presentation, and final report. The paper reports them as "very successful and popular with students" based on feedback, enrolments, and teaching awards.
+Thematic analysis across the interview set found these projects shared a structure: students chose their own problem or data set, implemented a model or analysis, and assessments were staged, "always beginning with some type of proposal or preliminary report, often including an oral presentation of results", and always ending with a final report. The paper reports them as "very successful and popular with students" based on feedback, enrolments, and teaching awards.
 
 > "The principle observation to emerge regarding approaches to assessment was that major student- driven creative projects were seen in coursework units acro ss all interviews with teachers and in the report of Porter [9]."
 

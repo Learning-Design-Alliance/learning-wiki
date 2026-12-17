@@ -9,6 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-17
 recheck_by: 2028
 sources:
   - id: smail-yasmine-2025
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Items related to tactile sensations showed more variability, with gingival detachment receiving a mean score of 3.17 ± 1.18, and 53% of senior respondents reporting neutral or negative experiences regarding detachment and suturing realism. [→ Smail Yasmine 2025](#smail-yasmine-2025)
@@ -38,7 +39,7 @@ Smail Yasmine, Codjia Frenette, Attal Jean-Pierre, Alexander. Hechenberger, Fran
 
 `q2 · i?` · `design · r2`
 
-Descriptive analysis of tactile-aspect questionnaire items among the 23 expert oral surgeons. The discussion reports "gingival detachment received a mean score of 3.17 ± 1.18" with 53% of senior respondents neutral or negative.
+Descriptive analysis of tactile-aspect questionnaire items across all 69 participants (27 undergraduates, 19 postgraduates and 23 expert oral surgeons). The discussion reports "gingival detachment received a mean score of 3.17 ± 1.18", which is the all-participant mean (the expert subgroup's is 3.22 ± 1.20 in Table 2), with 53% of senior respondents neutral or negative.
 
 > "Notably, gingival detachment received a mean score of 3.17 ± 1.18, but 53% of the senior respondents reported neutral or negative experiences regarding the realism of gingival detachment and suturing feedback, indicating that while the simulator provides a reasonably tactile experience, it does not yet fully replicate the nuanced haptic properties of human soft tissues."
 

@@ -52,7 +52,7 @@ Sex-stratified fully adjusted logistic regression for high language grades in th
 - [Sex does not moderate the baseline BMI × BMI-change effect on academic performance](sex-does-not-moderate-bmi-change-effect.md) — related
 - [Mediterranean Diet adherence alone shows no significant association with self-regulation, but helps in combination with other habits](mediterranean-diet-adherence-alone-no-significant-self-regulation-association.md) — related
 - [Children meeting more healthy lifestyle habits show higher self-regulation](more-healthy-habits-higher-self-regulation.md) — related
-- [Obesity is associated with lower maths attainment in adolescent girls but not younger girls or boys](obesity-associated-lower-maths-adolescent-girls.md) — related
+- [Obesity is associated with lower maths attainment in adolescent girls, while the evidence for preschool-aged girls and for boys is null or mixed](obesity-associated-lower-maths-adolescent-girls.md) — related
 - [Physical activity and sleep quality independently predict GPA after adjusting for age and BMI, whereas BMI does not](pa-sleep-independent-gpa-predictors-regression.md) — related
 - [High intake of lemonade, sugar-sweetened soft drinks and salty snacks is associated with decreased odds of high academic achievement, mainly in girls](unhealthy-beverage-snack-intake-associated-lower-achievement.md) — related
 - [Sex does not moderate sleep–outcome associations](sex-no-moderation-sleep.md) — reports the opposite

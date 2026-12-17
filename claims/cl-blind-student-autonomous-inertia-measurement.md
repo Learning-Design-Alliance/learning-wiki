@@ -65,5 +65,5 @@ Authors' conclusion reporting that the blind student "carried out the laboratory
 
 ## Related Claims
 - [A blind student using an audio-converting measurement device obtained a linear thermal expansion coeﬃcient for aluminum within the expected range](blind-student-audio-device-thermal-expansion-within-range.md) — related
-- [Using the adapted device, a blind student participated fully in laboratory measurement for the first time and reported satisfaction](blind-student-first-full-measurement-participation.md) — related
+- [Using the adapted device, a blind student participated fully in laboratory measurement for the first time, and the authors report that he felt much satisfaction](blind-student-first-full-measurement-participation.md) — related
 - [A blind student measured standing-wave velocities with fractional errors of 14% and 10% using the audio-based apparatus](blind-student-wave-velocity-measurements-within-expected-error.md) — related

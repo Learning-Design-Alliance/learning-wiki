@@ -38,7 +38,7 @@ Requiring all courses to use the same concept inventory "facilitates direct comp
 
 ## Claims
 
-- [Students using the ICB inquiry textbook achieved significantly higher Biology Concept Inventory gains than peers using a traditional textbook, in all six topic categories](../claims/icb-textbook-bci-gains-all-categories.md) [+W]
+- [Students using the ICB inquiry textbook achieved significantly higher overall Biology Concept Inventory gains than peers using a traditional textbook, with a greater percentage increase in all six topic categories](../claims/icb-textbook-bci-gains-all-categories.md) [+W]
 
 ## Related Strategies
 

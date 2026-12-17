@@ -45,7 +45,7 @@ The article applies Self-Determination Theory to interpret self-reactiveness in 
 
 
 ## Related Claims
-- [Get-started information from PEER gave participants a roadmap from research interest to viable DBER research question and project](get-started-information-roadmap-dber.md) — related
+- [Get-started information from PEER gave participants in a three-person case study a roadmap: for one, from research interest to a viable DBER research question and project; for another, for moving an existing project forward](get-started-information-roadmap-dber.md) — related
 - [All three case study participants gained agency in discipline-based education research during the PEER professional development program](peer-participants-gain-dber-agency.md) — related
 - [In EERs, autonomy, competence, and relatedness are each supported by specific design features per self-determination theory](eer-sdt-needs-design-features.md) — related
 - [Satisfaction of basic psychological needs is positively associated with autonomous motivation, with competence the strongest predictor](basic-needs-satisfaction-autonomous-motivation.md) — a broader claim this one bears on

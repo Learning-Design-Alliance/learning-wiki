@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Procedural memory shows no association with irregular past tense learning under any CF type
-description: Procedural memory shows no association with irregular past tense learning under any CF type
+title: Procedural memory was not a significant predictor of irregular past tense learning under any CF type
+description: Procedural memory was not a significant predictor of irregular past tense learning under any CF type
 id: procedural-memory-null-irregular-past-tense
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-09-28
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-17
 sources:
   - id: yusuke-sato-2023
     resource: "https://doi.org/10.52598/jpll/5/1/4"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# Procedural memory shows no association with irregular past tense learning under any CF type
+# Procedural memory was not a significant predictor of irregular past tense learning under any CF type
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Procedural memory (SRT) was not a significant predictor of UGJT or EIT posttest scores for irregular past tense in any CF group. [→ Yusuke Sato 2023](#yusuke-sato-2023)
@@ -37,7 +38,7 @@ Yusuke Sato. (2023). Interactions Among Declarative and Procedural Memory System
 
 `q2 · i?` · `associational · r2`
 
-Null regression finding for irregular past tense: SRT coefficients were non-significant across all three CF groups and both outcome measures. The article reports "no significant relationship was found between procedural memory and L2 development for any group," consistent with the D/P model prediction for irregular forms.
+Null regression finding for irregular past tense: SRT coefficients were non-significant across all three CF groups and both outcome measures. The article reports "no significant relationship was found between procedural memory and L2 development for any group," consistent with the D/P model prediction for irregular forms. A non-significant coefficient does not show that no association exists; equivalence was not tested.
 
 > "Regarding procedural memory, no significant relationship was found between procedural memory and L2 development for any group."
 

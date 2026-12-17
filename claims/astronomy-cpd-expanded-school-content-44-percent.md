@@ -9,6 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2020
+source_checked: 2026-12-10
 sources:
   - id: adriano-mesquita-oliveira-2020
     resource: "https://doi.org/10.48550/arXiv.2002.05444"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r?` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In response to diagnostic question 5 on professional contribution, 67% of PMG and 30% of PML participants, corresponding to 44% of all cursistas, reported the course broadened the knowledge to be developed in the school environment. [→ Adriano Mesquita Oliveira 2020](#adriano-mesquita-oliveira-2020)

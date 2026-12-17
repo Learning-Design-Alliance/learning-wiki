@@ -52,4 +52,4 @@ Based on their findings, the authors recommend that preschool teachers plan and 
 -
 
 ## Key Sources
-- Akyol, T., & Erkan, S. (2018). The effects of mosaic based approach on involvement levels of children. International Journal of Educational Methodology, 4(4), 303-309. https://doi.org/10.12973/ijem.4.4.303
+- Akyol, T., & Erkan, S. (2018). The effect of mosaic based approach on involvement levels of children. International Journal of Educational Methodology, 4(4), 303-309. https://doi.org/10.12973/ijem.4.4.303

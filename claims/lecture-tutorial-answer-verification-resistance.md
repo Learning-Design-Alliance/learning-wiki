@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Many students wanted Lecture-Tutorial answers provided, and explicit post-tutorial debriefing reduced resistance
-description: Many students wanted Lecture-Tutorial answers provided, and explicit post-tutorial debriefing reduced resistance
+title: Many students wanted Lecture-Tutorial answers provided, and instructors reported less resistance after adding explicit post-tutorial debriefing
+description: Many students wanted Lecture-Tutorial answers provided, and instructors reported less resistance after adding explicit post-tutorial debriefing
 id: lecture-tutorial-answer-verification-resistance
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Many students wanted Lecture-Tutorial answers provided, and explicit post-tutorial debriefing reduced resistance
+# Many students wanted Lecture-Tutorial answers provided, and instructors reported less resistance after adding explicit post-tutorial debriefing
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q1`
-> **Currency** · newest study 2015 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` In Spring 2013, 18 of 53 surveyed students wanted LT answers and 20 of 53 disliked the Lecture-Tutorials; instructors' explicit debriefing changes were reported to lessen resistance. [→ Sissi L. Li 2015](#sissi-l-li-2015)
+`q1 i?` A peer instructor's end-of-class summary records that in Spring 2013, 18 of 53 students wanted LT answers and 20 of 53 disliked the Lecture-Tutorials; instructors reported less resistance after their explicit debriefing changes (an instructor report, not a measured outcome). [→ Sissi L. Li 2015](#sissi-l-li-2015)
 `q1 i?` After adding explicit clicker-question debriefs and public consensus checks, instructors reported less resistance to the tutorials with almost no added lecture time. [→ Sissi L. Li 2015 (2)](#sissi-l-li-2015-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Sissi L. Li, Gabriela Serna, Jocelyn S. Read, Joshua R. Smith, Heather Chilton, 
 
 `q1 · i?` · `design · r2`
 
-Peer-instructor end-of-class summary counts from Fall 2012 and Spring 2013 field notes documenting student contention about not being able to check Lecture-Tutorial answers: "18/ 53 wanted LT answers and 20/ 53 disliked the Lecture-Tutorials."
+Peer-instructor end-of-class summary from field notes documenting student contention about not being able to check Lecture-Tutorial answers: in Fall 2012 "At least four students had written that as the major thing they disliked about the class and many more have vocalized the same", and the counts "18/ 53 wanted LT answers and 20/ 53 disliked the Lecture-Tutorials" are for Spring 2013 only.
 
 > "In the Spring 2013 semester, 18/ 53 wanted LT answers and 20/ 53 disliked the Lecture-Tutorials."
 

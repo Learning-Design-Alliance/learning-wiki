@@ -46,9 +46,9 @@ Authors' interpretation of the coded write-up data from the traditional course (
 
 
 ## Related Claims
-- [Explicit prompting in lab guides increases the likelihood that students identify discrepancies between measurement and model in a voltage-divider experiment](explicit-prompting-increases-discrepancy-identification.md) — related
-- [Explicit prompting increases the tendency of students to refine their measurement models to reconcile with measurement](explicit-prompting-increases-model-refinement.md) — related
-- [Students in the transformed course show preliminary evidence of internalizing modeling practices in later weeks without explicit prompts](preliminary-internalization-later-weeks.md) — related
+- [Students in a transformed electronics course whose lab guides explicitly prompted modeling identified the measurement-model discrepancy in a voltage-divider experiment more often than the previous year's traditional cohort](explicit-prompting-increases-discrepancy-identification.md) — related
+- [Students in a transformed electronics lab course (which made the prompt to compare model and measurement explicit, among many other changes) refined their measurement models far more often than students in the traditional course](explicit-prompting-increases-model-refinement.md) — related
+- [Authors report a preliminary, unquantified indication that students in the transformed course compare and refine models in later weeks, with internalization left for future study](preliminary-internalization-later-weeks.md) — related
 - [With explicit prompting, students universally engage in the expert-like practice of refining measurement models](universal-engagement-with-prompting.md) — reports the opposite
 - [After high-confidence errors, resolving the discrepancy with additional information produced enjoyment, while failure to resolve it produced frustration](discrepancy-resolution-drives-enjoyment-or-frustration.md) — related
 - [Concept tests prompted active peer discussion in which students eager to resolve discrepancies between their answers and the correct view](concept-tests-spur-active-peer-discussion.md) — related

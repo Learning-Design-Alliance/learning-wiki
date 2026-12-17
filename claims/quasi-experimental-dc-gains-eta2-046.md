@@ -45,5 +45,5 @@ Quasi-experimental pre/post study with 236 master's students (118 experimental, 
 ## Related Claims
 - [Communication and collaboration, content creation, and security improved more in the experimental group, while the control group excelled in information and data management and problem-solving](area-specific-competence-gains-instagram-vs-control.md) — reports the opposite
 - [Gamified virtual dance favors information literacy, digital content creation and problem resolution posttest, but not communication or digital security](gamified-dance-digital-competence-dimensions-mixed-effects.md) — related
-- [University students who created digital stories with generative-AI help rated their own collaborative problem-solving skills higher than traditionally taught students](gai-assisted-dst-improves-cps-skills.md) — related
+- [University students who created digital stories with generative-AI help rated their own collaborative problem-solving skills higher than students who created digital stories with traditional digital tools](gai-assisted-dst-improves-cps-skills.md) — related
 - [Collaborating with generative AI in a digital content contest enhanced university students’ creative problem-solving more than creating content with conventional digital tools](genai-collaboration-enhances-creative-problem-solving.md) — related

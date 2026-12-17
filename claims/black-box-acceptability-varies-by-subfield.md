@@ -47,4 +47,4 @@ Expert-opinion synthesis from the discussion session's black box problem section
 ## Related Claims
 - [Permutation importance analysis identifies which writing features drive each rubric scoring model, supporting interpretability of the deep learning black box](permutation-importance-rubric-interpretability.md) — related
 - [Outcome expectations — career-path exploration, skill development, and work-life integration — shape students' subfield choices in physics](outcome-expectations-shape-physics-subfield-choice.md) — related
-- [Decision trees achieve competitive accuracy with black-box models (LR, RF, SVM), which performed slightly better but lack interpretability](dt-competitive-with-black-box-classifiers.md) — related
+- [Decision trees achieve accuracy competitive with LR, RF and SVM, which performed slightly better but are less interpretable (RF and SVM black-box, LR partially explainable)](dt-competitive-with-black-box-classifiers.md) — related

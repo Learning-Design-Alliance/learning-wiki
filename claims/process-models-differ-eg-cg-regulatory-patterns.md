@@ -46,5 +46,5 @@ Process mining analysis of sequential patterns in the think-aloud protocols comp
 
 ## Related Claims
 - [Prompted learners’ sequential SRL structure resembled traditional SRL models, using reflection more as an ending activity than unprompted learners](prompting-reflection-ending-activity-structure.md) — a narrower finding that bears on this claim
-- [Metacognitive prompting did not significantly change the overall frequency of metacognitive SRL activities in main categories and subcategories](prompting-no-overall-srl-frequency-difference.md) — related
+- [Metacognitive prompting did not significantly change the overall frequency of metacognitive SRL activities, though prompted learners showed more domain-general metacognitive SRL activities](prompting-no-overall-srl-frequency-difference.md) — related
 - [Regulatory activities correspond positively with learning outcomes](regulatory-activities-correspond-positively-learning-outcomes.md) — related

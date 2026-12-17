@@ -40,7 +40,7 @@ The article recommends giving participants enough time (at least 3 days) to comp
 
 ## Claims
 
-- [Among participants who spent at least 3 days completing the program, computer-based stress management training significantly improved problem-solving, avoidance and suppression, and knowledge about stress management](../claims/computer-smt-coping-gains-with-sufficient-time.md) [+W]
+- [Among participants who spent at least 3 days completing the program, computer-based stress management training improved knowledge about stress management, with group × time interactions for problem-solving and avoidance and suppression significant only before the study's Bonferroni correction](../claims/computer-smt-coping-gains-with-sufficient-time.md) [+W]
 - [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](../claims/learner-paced-beats-system-paced-complex-material.md) [+W]
 - [Forced pacing eliminates positive transfer from computer aiding and leads subjects to use strategies requiring many more tests than necessary](../claims/forced-pacing-eliminates-aiding-transfer.md) [+M]
 

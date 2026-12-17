@@ -1,7 +1,7 @@
 ---
 type: claim
-title: 3D virtual-reality lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)
-description: 3D virtual-reality lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)
+title: Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)
+description: Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)
 id: kockro-3d-lecture-noninferior-rated-better
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: k-anniesmitha-2026
     resource: "https://doi.org/10.1186/s12909-026-09764-w"
@@ -20,11 +21,11 @@ sources:
     rigour: 3
 ---
 
-# 3D virtual-reality lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)
+# Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` A randomised comparison of stereoscopic 3D and 2D lectures found no significant difference in mean MCQ scores, with 3D statistically non-inferior, and students rated the 3D method better in four experiential domains. [→ K Anniesmitha 2026](#k-anniesmitha-2026)
@@ -37,7 +38,7 @@ K Anniesmitha, Rao K G Mohandas, Aithal P Ashwini, Bandekar Nikita N., Mandal Ta
 
 `q3 · i?` · `review · r3`
 
-Randomised study of 169 second-year medical students comparing 3D VR and 2D lectures on a 10-question MCQ exam on third-ventricle anatomy. Means were "5.19 (± 2.12)" vs "5.45 (± 2.16)"; the 3D group was "not significantly inferior" (p < 0.0001).
+Randomised study of 169 second-year medical students comparing a stereoscopically enhanced 3D lecture with a 2D PowerPoint lecture (the review's table files it under VR) on a 10-question MCQ exam on third-ventricle anatomy. Means were "5.19 (± 2.12)" vs "5.45 (± 2.16)"; the 3D group was "not significantly inferior" (p < 0.0001).
 
 > "The 2D group had a mean score of 5.19 (± 2.12), whereas the 3D group had a mean score of 5.45 (± 2.16). The findings of the 3D group were not significantly inferior to those of the 2D group (p < 0.0001)."
 

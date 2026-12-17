@@ -43,7 +43,7 @@ Based on their null results and Chiu (2008)'s finding that novice mapmakers are 
 
 - [Concept mapping improves learning over most comparison conditions by a moderate average amount, but not over time-matched retrieval practice](../claims/concept-mapping-improves-learning.md) [+M]
 - [Concept mapping training did not significantly increase mastery goal orientation in 5th grade students](../claims/concept-mapping-did-not-increase-mastery-goals.md) [+W]
-- [Mastery goals had no effect on reading comprehension test scores](../claims/mastery-goals-no-effect-test-scores.md) [+W]
+- [Concept-mapping training had no significant effect on reading comprehension test scores (the article's statement that mastery goals had no effect rests on the condition coefficient)](../claims/mastery-goals-no-effect-test-scores.md) [+W]
 - [The interaction of academic self-efficacy and condition did not increase mastery goal orientation](../claims/self-efficacy-condition-interaction-no-mastery-effect.md) [+W]
 - [The interaction of academic self-efficacy and condition had no effect on reading comprehension test scores](../claims/self-efficacy-condition-interaction-no-test-effect.md) [+W]
 

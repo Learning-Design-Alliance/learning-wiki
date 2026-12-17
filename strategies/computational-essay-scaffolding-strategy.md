@@ -42,7 +42,7 @@ The course supported students' computational essay projects with several scaffol
 ## Claims
 
 - [For one pair, explaining work in writing was harder than coding, and essay writing deepened their physics understanding](../claims/writing-harder-than-coding-deepened-understanding.md) [+W]
-- [Students found the openness of the computational-essay project challenging, particularly choosing a topic, but appreciated the provided scaffolds such as example essays and starter simulations](../claims/computational-essay-openness-challenging-scaffolds-appreciated.md) [+W]
+- [Students found the openness of the computational-essay project challenging, particularly choosing a topic, but appreciated the provided guidelines and scaffolds, such as starter simulations](../claims/computational-essay-openness-challenging-scaffolds-appreciated.md) [+W]
 - [Students described the computational essay as more creative and authentic to physics practice than standard assignments, valuing open-ended problems with multiple solution paths](../claims/essays-felt-creative-and-authentic.md) [+W]
 
 ## Related Strategies

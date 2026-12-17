@@ -46,7 +46,7 @@ Micro-to-micro mechanism finding from the La Virgen case study. The committed gr
 
 ## Related Claims
 - [Practice-based group-learning with familiar colleagues fostered a supportive environment and a shared base of observational competence in primary healthcare](shared-competence-base-group-learning-clinobsmunicipality.md) — a broader claim this one bears on
-- [Interventions creating close, trusting ties between community members and CHVs through clear community positioning trigger self-esteem, pride, duty and community recognition](chv-community-ties-self-esteem-duty.md) — related
+- [Where communities value volunteering and a socially desirable achievement is on offer, interventions creating close, trusting ties between community members and CHVs can trigger self-esteem, pride, duty and community recognition](chv-community-ties-self-esteem-duty.md) — related
 - [First simulation experiences with standardized patients strengthen practical self-confidence and contribute to professional identity development in novice nursing students](simulation-builds-self-confidence-and-professional-identity.md) — related
 - [Self-directed learning in postgraduate PBL develops along a trajectory from initially triggered motivation to sustained reinforcement through reflection](pbl-self-directed-learning-trajectory.md) — related
 - [Individual motivation strongly conditioned whether regional IPV interventions triggered learning mechanisms among providers](motivation-conditions-policy-mechanisms.md) — related

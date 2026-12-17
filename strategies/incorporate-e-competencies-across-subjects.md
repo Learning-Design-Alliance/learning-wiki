@@ -44,7 +44,7 @@ Based on their finding that e-competencies explain a high percentage of the vari
 
 - [Socio-emotional e-competencies correlate negatively with habitual digital behaviors in secondary students, except social e-competency (weakly positive) and emotional e-awareness (no significant correlation)](../claims/e-competencies-negative-relation-habitual-digital-behaviors.md) [+W]
 - [Emotional e-independence predicts habitual digital behaviors only in girls and older students, while emotional e-awareness predicts them only in boys](../claims/e-independence-e-awareness-differential-predictors.md) [+W]
-- [Emotional e-regulation and e-self-control of impulsiveness are the strongest SEM predictors of fewer habitual digital behaviors across genders and age groups, in cross-sectional data](../claims/e-regulation-e-self-control-strongest-predictors.md) [+W]
+- [Emotional e-regulation and e-self-control of impulsiveness are the strongest SEM predictors of fewer habitual digital behaviors, emotional e-regulation the stronger across genders and among older students and e-self-control among younger students, in cross-sectional data](../claims/e-regulation-e-self-control-strongest-predictors.md) [+W]
 - [Social e-competency is a positive statistical predictor of habitual digital behaviors, invariant across gender and age groups, in cross-sectional data](../claims/social-e-competency-positive-predictor.md) [~W]
 
 ## Related Strategies

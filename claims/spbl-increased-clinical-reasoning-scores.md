@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Third-year nursing students' clinical reasoning ability scores rose significantly and gradually across three S-PBL sessions, from pre-test to post-test in one uncontrolled pre-post study"
-description: "Third-year nursing students' clinical reasoning ability scores rose significantly and gradually across three S-PBL sessions, from pre-test to post-test in one uncontrolled pre-post study."
+title: "Third-year nursing students' clinical reasoning ability scores rose significantly over three S-PBL sessions, with no significant difference between the second and third, in one uncontrolled pre-post study"
+description: "Third-year nursing students' clinical reasoning ability scores rose significantly over three S-PBL sessions, with no significant difference between the second and third, in one uncontrolled pre-post study."
 id: spbl-increased-clinical-reasoning-scores
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-17
 sources:
   - id: hae-kyoung-son-2023
     resource: "https://doi.org/10.1186/s12909-023-04567-9"
@@ -28,15 +29,15 @@ sources:
     rigour: 1
 ---
 
-# Third-year nursing students' clinical reasoning ability scores rose significantly and gradually across three S-PBL sessions, from pre-test to post-test in one uncontrolled pre-post study
+# Third-year nursing students' clinical reasoning ability scores rose significantly over three S-PBL sessions, with no significant difference between the second and third, in one uncontrolled pre-post study
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Clinical reasoning scores differed significantly across the pre-test and three S-PBL post-tests, with post-test scores significantly higher than the pre-test score (F = 61.668, p < .001). [→ Hae Kyoung Son 2023](#hae-kyoung-son-2023)
-`q2 i?` Mean clinical reasoning scores increased gradually with repeated participation, from 29.42 at pre-test to 33.80 after the third session. [→ Hae Kyoung Son 2023 (2)](#hae-kyoung-son-2023-2)
+`q2 i?` Mean clinical reasoning scores increased gradually with repeated participation, from 29.42 at pre-test to 33.80 after the third session; the pairwise comparisons separate pre-test, post-test 1 and post-tests 2–3, but not the second from the third. [→ Hae Kyoung Son 2023 (2)](#hae-kyoung-son-2023-2)
 
 ## Evidence
 
@@ -46,7 +47,7 @@ Hae Kyoung Son (2023). Effects of simulation with problem-based learning (S-PBL)
 
 `q2 · i?` · `causal · r1`
 
-Repeated measures ANOVA in a single-group pretest–posttest study of third-year nursing students taking Maternity Nursing II; the analysis found 'significant clinical reasoning score differences as the sessions progressed' (F = 61.668, p < .001), with post-test scores significantly higher than the pre-test score.
+Repeated measures ANOVA in a single-group pretest–posttest study of third-year nursing students taking Maternity Nursing II; the analysis found 'significant clinical reasoning score differences as the sessions progressed' (F = 61.668, p < .001), with post-test scores significantly higher than the pre-test score. Table 3's pairwise comparisons give pre-test < post-test 1 < post-tests 2 and 3, with post-tests 2 and 3 not separated.
 
 > "significant clinical reasoning score differences as the sessions progressed from the pre-test to the S-PBL post-test sessions one through three (F = 61.668, p < .001), with the post-test scores significantly higher than the pre-test score"
 
@@ -56,7 +57,7 @@ Hae Kyoung Son (2023). Effects of simulation with problem-based learning (S-PBL)
 
 `q2 · i?` · `causal · r1`
 
-Descriptive repeated-measurement results from the same cohort: the mean score 'gradually increased to 32.28 (4.36)' after the first session, 33.44 (5.35) after the second, and 33.80 (5.91) after the third, from a pre-test mean of 29.42 (4.62).
+Descriptive repeated-measurement results from the same cohort: the mean score 'gradually increased to 32.28 (4.36)' after the first session, 33.44 (5.35) after the second, and 33.80 (5.91) after the third, from a pre-test mean of 29.42 (4.62). In the pairwise comparisons (Table 3) the second and third post-tests did not differ significantly from each other (a < b < c,d).
 
 > "The mean pre-test clinical reasoning ability score was 29.42 (standard deviation: 4.62), which gradually increased to 32.28 (4.36) after the first S-PBL session, 33.44 (5.35) after the second session, and 33.80 (5.91) after the third session."
 

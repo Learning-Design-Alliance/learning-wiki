@@ -9,6 +9,7 @@ generated:
   at: 2026-12-10
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-17
 sources:
   - id: xodabande-i-2022
     resource: "https://doi.org/10.3389/fpsyg.2022.893821"
@@ -32,11 +33,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2022 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The digital flashcard group outperformed both the paper flashcard group and the word-list control group on post-test NAWLT and VKT scores (p < 0.001). [→ Xodabande I 2022](#xodabande-i-2022)
-`q3 i?` The paper flashcard group outperformed the word-list control group on post-test NAWLT and VKT scores (mean differences 3.08 and 3.81, p < 0.001). [→ Xodabande I 2022 (2)](#xodabande-i-2022-2)
+`q3 i?` The paper flashcard group outperformed the word-list control group on post-test NAWLT and VKT scores (mean differences 3.08, p = 0.003, and 3.81, p = 0.040, in the Tukey table). [→ Xodabande I 2022 (2)](#xodabande-i-2022-2)
 
 ## Evidence
 
@@ -56,7 +57,7 @@ Xodabande I, Iravi Y, Mansouri B and Matinparsa H (2022). Teaching Academic Word
 
 `q3 · i?` · `causal · r2`
 
-Tukey pairwise comparisons in the same experiment showed the paper flashcard group "outperformed the control group" on both measures (NAWLT mean difference 3.08, VKT 3.81, p<0.001).
+Tukey pairwise comparisons in the same experiment showed the paper flashcard group "outperformed the control group" on both measures (Table 7, Tukey HSD: NAWLT mean difference 3.080, p = 0.003; VKT 3.813, p = 0.040; the prose below summarises both as p < 0.001, which the table does not bear out).
 
 > "Moreover, the participants in experimental group 2 that used paper flashcards for vocabulary learning outperformed the control group (mean differences: NAWLT = 3.08, VKT = 3.81, p < 0.001)."
 

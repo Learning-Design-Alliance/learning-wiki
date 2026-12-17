@@ -39,7 +39,7 @@ The theory of embodiment sees meaning and cognition as deeply rooted in physical
 ### Claims
 
 - [Owl Game Body Based Experience Needed For Solids](../claims/owl-game-body-based-experience-needed-for-solids.md) [+M]
-- [A teacher's awareness of why a learning object must be treated in accordance with variation theory and embodiment promotes a more constructive and effective way to direct children's learning](../claims/variation-embodiment-awareness-promotes-constructive-teaching-montessori.md) [+W]
+- [In one qualitative single-case study, a teacher's awareness of why a learning object must be treated in accordance with variation theory and embodiment seemed to help her direct children's learning more constructively](../claims/variation-embodiment-awareness-promotes-constructive-teaching-montessori.md) [+W]
 - [Embodied dance improvisation supports physics engagement and sense-making](../claims/embodied-dance-improvisation-supports-physics-engagement-and-sensemaking.md) [+W]
 
 ## Related Theories

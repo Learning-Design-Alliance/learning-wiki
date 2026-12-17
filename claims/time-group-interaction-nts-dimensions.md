@@ -46,7 +46,7 @@ Factorial two-way ANOVA on AS-NTS scores of 102 analysed students (intervention 
 
 ## Related Claims
 - [The lecture-based control group showed no significant change in non-technical skill performance over time, while the flipped learning group improved significantly](control-group-no-nts-change.md) — related
-- [Flipped learning integrated into simulation-based training significantly enhances medical students' non-technical skill performance on all three AS-NTS dimensions](flipped-learning-enhances-nts-performance-sbme.md) — reports the opposite
+- [Flipped learning integrated into simulation-based training improved medical students' non-technical skill performance on all three AS-NTS dimensions, but beat lecture-based training on only two of them](flipped-learning-enhances-nts-performance-sbme.md) — reports the opposite
 - [Post-test non-technical skill performance of the flipped learning group is significantly better than the lecture-based group on teamwork/leadership and team orientation, but not on planning/problem-solving](post-test-between-group-nts-differences.md) — possibly the same claim (merge candidate)
 - [The group-by-scenario interaction across all scenarios was not statistically significant for any AS-NTS dimension or for CPR correct percentage](group-by-scenario-interaction-not-significant-nts-cpr.md) — reports the opposite
 - [Between-group differences in change in non-technical skills from the first to the fifth scenario descriptively favoured video-based multisource feedback debriefing but were not statistically significant for any AS-NTS dimension](videolab-debriefing-nts-between-group-change-not-significant.md) — reports the opposite

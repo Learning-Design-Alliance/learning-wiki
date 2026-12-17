@@ -9,6 +9,7 @@ generated:
   at: 2026-12-10
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-17
 sources:
   - id: cefai-c-2022
     resource: "https://doi.org/10.3389/fpsyg.2022.925614"
@@ -24,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students who completed PROMEHS showed a significantly larger increase from pre-test to post-test in the SEL composite and its five domains than students in the control group. [→ Cefai C 2022](#cefai-c-2022)
+`q2 i?` Students in classes assigned to PROMEHS, where implementation was often partial (31% of implementing teachers completed four or fewer activities), showed a significantly larger increase from pre-test to post-test in the SEL composite and its five domains than students in the control group. [→ Cefai C 2022](#cefai-c-2022)
 
 ## Evidence
 

@@ -49,7 +49,7 @@ Item-level analysis of the 8-item pre-posttest for 123 students. The article rep
 - [Statistical Reasoning](../learner-variables/statistical-reasoning.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Tracker-based computer laboratory lessons produce large within-group learning gains on toss-up and free fall kinematics for secondary students](tracker-lessons-large-kinematics-gains.md) — a broader claim this one bears on
+- [Secondary students taught with Tracker-based computer laboratory lessons showed large within-group pre-post gains on toss-up and free fall kinematics](tracker-lessons-large-kinematics-gains.md) — a broader claim this one bears on
 - [Among 273 Secondary Three students doing the Tracker performance task, only the best class registered a significant positive pre-post change in affective perceptions of physics](tracker-pt-survey-only-best-class-significant-affective-change.md) — related
 - [Application items on higher initial velocity and lower gravitational acceleration showed near-zero and negative gains (Q7 +4%, Q8 -10%)](tracker-q7-q8-application-items-not-improved.md) — related
 - [Tracker video analysis lets students infer kinematics quantities from real video, yielding values consistent with gravitational acceleration](tracker-video-analysis-infers-kinematics-values.md) — related

@@ -45,7 +45,7 @@ Longitudinal multilevel growth curve modeling of 273 children nested in 80 class
 
 
 ## Related Claims
-- [Dosage predicted growth in WIAT-III Word Reading, intervention regular word reading, and SfV in the SfV condition only](dosage-predicts-growth-word-reading-sfv.md) — related
+- [Dosage predicted growth in intervention regular word reading and, in the SfV condition only, in SfV, and was a near-significant predictor of WIAT-III Word Reading growth](dosage-predicts-growth-word-reading-sfv.md) — related
 - [Both small-group interventions produced large gains on all reading outcomes, sustained at delayed post-test](large-reading-gains-both-phonic-interventions-cluster-rct.md) — related
 - [Linear growth best fit morphology and CC3 irregular words, while a diminishing negative quadratic best fit the other outcomes](linear-versus-diminishing-growth-patterns-outcomes.md) — related
 - [No significant differences emerged between word-reading intervention approaches, though whole word recognition showed trends toward null effects](no-significant-differences-between-word-reading-approaches.md) — a broader claim this one bears on

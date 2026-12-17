@@ -9,6 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: dávidovics-a-2025
     resource: "https://doi.org/10.1186/s12909-025-08507-7"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Dávidovics A 2025: the intervention came bundled with another change (read from the study by two models, 2026-11-05)
 
 ## Subclaims
@@ -38,7 +39,7 @@ Dávidovics A, Dávidovics K, Hillebrand P, Rendeki S, Németh T. (2025). Virtua
 
 `q2 · i?` · `causal · r1`
 
-Matched pre-post online questionnaire of eleven undergraduate medical students in a single-arm VR pilot course, analysed descriptively with no inferential testing. Means are reported as “from 3.0 to 4.5” (communication) and “from 2.9 to 3.8” (decision-making); no effect size was printed, so impact is coded i? (no magnitude reported; not a null effect).
+Matched pre-post online questionnaire of eleven undergraduate medical students in a single-arm VR pilot course, analysed descriptively with no inferential testing. Means are reported as “from 3.0 to 4.5” (communication) and “from 2.9 to 3.8” (decision-making); the raw changes are 1.5 and 0.9 points, but no standardized effect size or inferential test is reported, so impact is coded i? (no standardized magnitude; not a null effect).
 
 > "Communication confidence improved by 1.5 points (from 3.0 to 4.5), while decision-making confidence showed a moderate increase (from 2.9 to 3.8)."
 

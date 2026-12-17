@@ -40,7 +40,7 @@ Participants suggested involving standardized patients as additional assessors b
 ## Claims
 
 - [Communication competencies appear harder to assess reliably than other clinical skills, showing low inter-case and low inter-rater reliability in OSCEs](../claims/communication-osce-low-reliability-claim.md) [+W]
-- [The purpose-developed portrayal instrument showed good inter-rater reliability, with ICCs of 0.62–0.82 across assessor pairs](../claims/portrayal-instrument-good-inter-rater-reliability.md) [+W]
+- [The purpose-developed portrayal instrument showed good inter-rater reliability, with ICCs of 0.62–0.82 for one assessor pair](../claims/portrayal-instrument-good-inter-rater-reliability.md) [+W]
 
 ## Related Strategies
 

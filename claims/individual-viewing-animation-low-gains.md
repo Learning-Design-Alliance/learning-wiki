@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2020
 sources:
   - id: vereș-2020
-    resource: "https://doi.org/10.23741/RRGE120183"
-    title: "Vereș, S. & Magdaș, I. (2020). The Use of Animation Film in Forming Representations about the Planet Earth and the Solar System. Romanian Review of Geographical Education, 9(1), 38-59. https://doi.org/10.23741/RRGE120183"
+    resource: "https://doi.org/10.23741/rrge120203"
+    title: "Vereș, S. & Magdaș, I. (2020). The Use of Animation Film in Forming Representations about the Planet Earth and the Solar System. Romanian Review of Geographical Education, 9(1), 38-59. https://doi.org/10.23741/rrge120203"
     author: "Vereș, S. & Magdaș, I."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Vereș 2020
 
-Vereș, S. & Magdaș, I. (2020). The Use of Animation Film in Forming Representations about the Planet Earth and the Solar System. Romanian Review of Geographical Education, 9(1), 38-59. https://doi.org/10.23741/RRGE120183
+Vereș, S. & Magdaș, I. (2020). The Use of Animation Film in Forming Representations about the Planet Earth and the Solar System. Romanian Review of Geographical Education, 9(1), 38-59. https://doi.org/10.23741/rrge120203
 
 `q2 · i?` · `causal · r1`
 

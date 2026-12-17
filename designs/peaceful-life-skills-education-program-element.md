@@ -17,7 +17,7 @@ sources:
 # Peaceful Life Skills Education Program for preschool children
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · no studies recorded yet
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A 12-week peace-education program developed by the author and delivered to 5-year-olds one hour per week, targeting skills of "recognition of emotions, development of self-esteem, communication, empathy, respect for differences, anger control, conflict resolution, cooperation, love of nature, and peace". Sessions used pictures, stories, emotion cards, puppets, drama, games, music, arts and experiments, with narration, discussion, question-and-answer and observation methods. The author prepared the environment weekly, ensured all children participated in small and large groups, and closed each day with assessment and children's comments.

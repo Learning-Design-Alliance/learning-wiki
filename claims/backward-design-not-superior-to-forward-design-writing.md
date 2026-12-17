@@ -37,7 +37,7 @@ Hosseini, H., Chalak, A., & Biria, R. (2019). Impact of Backward Design on Impro
 
 `q2 · i?` · `causal · r2`
 
-One-way ANCOVA comparing writing post-test scores of the experimental group (M = 5.09) and control group (M = 4.99), each n = 50, controlling for pre-test scores. The Groups effect was not significant (p = .10, partial eta squared = .02); the article reports "not of statistical significance".
+One-way ANCOVA comparing writing post-test scores of the experimental group (M = 5.09) and control group (M = 4.99), each n = 50, controlling for pre-test scores. The Groups effect was not significant (p = .10, partial eta squared = .02); the article reports "not of statistical significance". The article is internally inconsistent: its abstract and discussion also state that backward design "was pedagogically and significantly superior to conventional forward models" for writing, a statement its own between-group ANCOVA does not support (the experimental group's significant pre-post gain is a within-group result).
 
 > "The p value corresponding to th e Groups row of the above table equalled .10, which is greater than the alpha level of significance (i.e., .10 > .05). This indicates that the difference between the writing post-test mean scores of the two groups of EG (M = 5.09) and CG ( M = 4.99) was not  of statistical significance."
 

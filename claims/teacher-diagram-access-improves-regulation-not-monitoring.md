@@ -50,4 +50,4 @@ Generation-paradigm study with secondary education teachers judging student comp
 ## Related Claims
 - [Teachers' monitoring accuracy does not differ significantly between the name-only condition and either diagram condition](teacher-monitoring-accuracy-null-differences-name-only-vs-diagram-conditions.md) — related
 - [Relative comprehension-based regulation accuracy is higher in the diagram-only condition than in the name-only condition (direct effect)](relative-regulation-accuracy-diagram-only-higher-than-name-only.md) — related
-- [Monitoring accuracy predicts comprehension-based regulation accuracy, and cue availability also has an indirect effect on regulation accuracy via monitoring accuracy](monitoring-accuracy-predicts-regulation-accuracy-indirect-effect.md) — related
+- [Monitoring accuracy predicts comprehension-based regulation accuracy, and one contrast in cue availability also has an indirect effect on absolute regulation accuracy via monitoring accuracy](monitoring-accuracy-predicts-regulation-accuracy-indirect-effect.md) — related

@@ -58,7 +58,7 @@ Descriptive t-tests of total factor scores in the 230-participant sample (70% fe
 - [Creativity (divergent thinking ability) is predicted by both updating and inhibition, but not by shifting ability.](updating-and-inhibition-predict-creativity.md) — related
 - [After controlling for children's level of intelligence, only shifting and inhibition make a significant contribution to creativity](shifting-inhibition-unique-creativity-contribution-children.md) — related
 - [Executive functions substantially account for the latent intelligence–creativity correlation, leaving a reduced but still positive residual of r = .34.](executive-functions-reduce-gf-creativity-correlation.md) — related
-- [The effect of crystallized intelligence on children's creativity is mediated by shifting](shifting-mediates-gc-creativity-children.md) — related
+- [In a cross-sectional model, the relationship between crystallized intelligence and children's creativity is mediated by shifting](shifting-mediates-gc-creativity-children.md) — related
 - [Embedded figures test performance differed by sex and correlated relatively highly with intelligence](embedded-figures-test-sex-difference-intelligence-correlation.md) — related
 - [Divergent thinking positively predicts GPA among medical students in a PBL curriculum (β = 0.25)](divergent-thinking-predicts-medical-student-gpa.md) — related
 - [Neither sex nor age was significantly associated with executive function scores in the 6–9-year-old sample](sex-age-not-associated-executive-functions.md) — related

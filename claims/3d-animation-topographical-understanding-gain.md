@@ -50,6 +50,6 @@ Randomised study at the Medical University of Vienna in which medical students s
 - [Teaching ophthalmic surgery with conventional surgical videos alone has led to poor understanding among medical students.](conventional-surgical-videos-poor-understanding.md) — related
 - [Students who viewed the 3D animations found the interactive multimedia teaching methods a valuable supplement to conventional surgical videos.](3d-animation-valued-as-supplement.md) — related
 - [Surgical novices training with 3D monitors on an open-console robotic simulator consistently outperform the 2D group on efficiency parameters](3d-monitors-outperform-2d-efficiency-hugo-ras.md) — related
-- [3D virtual-reality lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
+- [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
 - [3D visualisation training outperformed traditional teaching on exam outcomes and clinical practice assessment (Shao et al.)](shao-3d-imaging-outperformed-traditional.md) — related
 - [Integrating 3D visualization reconstruction with PBL improves practical surgical operation assessment scores versus lecture-based learning](3d-visualization-pbl-higher-practical-scores-pcc.md) — related

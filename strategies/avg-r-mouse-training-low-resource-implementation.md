@@ -47,7 +47,7 @@ The article recommends regular mouse-based AVG training as the practical impleme
 - [Increasing attentional demands via eye-movement control during action video game training does not enhance efficacy over regular mouse-based training](../claims/eye-tracking-avg-training-no-greater-efficacy.md) [+W]
 - [Action video game training improved reading in dyslexic children while non-action training did not, with generalization limited](../claims/action-video-game-training-improved-reading-dyslexia.md) [+W]
 - [Action video game training produces significantly larger phonemic awareness gains than waiting list, non-action serious games, and speech therapy in pre-readers at risk for dyslexia](../claims/avg-training-phonemic-awareness-gains-at-risk-prereaders.md) [+W]
-- [AVG training effects are specific to phonemic awareness, with no significant gains in phonological working memory or rapid automatized naming](../claims/avg-training-null-pwr-ran.md) [~W]
+- [AVG training effects are specific to phonemic awareness, with no significant difference between training groups in gains in phonological working memory or rapid automatized naming](../claims/avg-training-null-pwr-ran.md) [~W]
 - [Greater improvement in low-contrast magnocellular temporal processing after training predicts greater reading accuracy improvement in dyslexic children](../claims/low-contrast-flicker-improvement-predicts-reading-accuracy-gain.md) [+W]
 
 ## Related Strategies

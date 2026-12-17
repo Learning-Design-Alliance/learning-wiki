@@ -84,7 +84,7 @@ Station-level results show significant advantages for the AI-assisted group on m
 - [Baseline OSCE scores on the generative AI platform did not differ between the podcast and control groups](ai-osce-baseline-scores-equivalent-groups.md) — related
 - [CBL/FC students report more positive perceptions of clinical skill gains than LBT students in both grades](cbl-fc-positive-skill-perceptions.md) — related
 - [Medical students taught with combined CBL/FC outperform lecture-based peers on clinical case scenarios in nephrology bedside teaching](cbl-fc-superior-clinical-case-scenario-nephrology.md) — related
-- [Video-based remediation significantly improves total and subcomponent OSCE scores and self-efficacy of final-year medical students](video-remediation-improves-osce-scores-self-efficacy.md) — related
+- [Final-year medical students' total and subcomponent OSCE scores and self-efficacy rose significantly across a clerkship with video-based remediation, in an uncontrolled pre/post comparison](video-remediation-improves-osce-scores-self-efficacy.md) — related
 - [SDTM improved history-taking performance versus traditional training (d = 0.59)](sdtm-improved-history-taking-scores.md) — related
 - [Flipped classroom interns score significantly higher than traditional classroom interns in heart, lung, and abdominal physical examination OSCE stations](fc-higher-heart-lung-abdominal-osce.md) — related
 - [Third-year medical students' OSCE scores improved significantly in all assessed domains after a six-month self-directed e-learning course](e-learning-course-improved-osce-scores-all-domains.md) — related

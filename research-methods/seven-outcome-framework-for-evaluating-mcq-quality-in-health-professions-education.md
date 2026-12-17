@@ -25,7 +25,7 @@ The article identifies "seven pre-defined outcomes" for assessing MCQ quality: "
 
 - [Faculty-generated SBMCQs showed superior discrimination indices and distractor effectiveness compared with ChatGPT-generated SBMCQs](../claims/faculty-sbmcqs-superior-discrimination.md) [+W]
 - [Most LLM-generated MCQs from video transcripts met established quality criteria, with 84.05% rated clear, 86.38% containing plausible distractors, and 93.39% directly answerable](../claims/llm-mcq-video-quality-ratings-majority-clear.md) [+W]
-- [47.08% of the 242 correct MCQs met all evaluated criteria and only four items exhibited three or more flaws](../claims/mcq-flaw-cooccurrence-121-pass-all.md) [+W]
+- [121 of the 242 correct MCQs (47.08% of all 257 generated) met all evaluated criteria and only four items exhibited three or more flaws](../claims/mcq-flaw-cooccurrence-121-pass-all.md) [+W]
 - [ChatGPT 3.5 performs worse than ChatGPT 4 and Llama 2 on question clarity and distractor quality](../claims/chatgpt-35-worse-clarity-distractor-quality.md) [+W]
 - [Llama 2 generates MCQs of worse quality than humans on question clarity and distractor quality](../claims/llama-2-mcq-quality-worse-than-humans.md) [+W]
 - [Faculty-generated SBMCQs met all three ideal item-analysis criteria more often than ChatGPT-generated SBMCQs (19 vs. 9 of 40)](../claims/faculty-sbmcqs-outperform-chatgpt-ideal-criteria.md) [+W]

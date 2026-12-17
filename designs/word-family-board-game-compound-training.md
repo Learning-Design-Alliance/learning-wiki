@@ -43,7 +43,7 @@ A classroom intervention pattern in which small groups of students play 34 educa
 - Compound Spelling Training Gains Greek Early Grades [+M]
 - [Transparency Moderates Spelling Training Gains](../claims/transparency-moderates-spelling-training-gains.md) [+M]
 - [After training, experimental groups' accurate meaning definitions shifted markedly toward etymology-based responses (Etymology+)](../claims/etymology-based-definitions-increase-after-training.md) [+W]
-- [Training significantly enhanced meaning of compounds in both grades, with the largest gains of the study](../claims/compound-meaning-training-gains-both-grades.md) [+W]
+- [Experimental groups in both grades improved significantly on the meaning of compounds from pre- to post-test (no control comparison reported for meaning)](../claims/compound-meaning-training-gains-both-grades.md) [+W]
 
 ## Patterns Used
 - [Part-Based Decomposition of Complex Terms](../patterns/part-based-decomposition-of-complex-terms.md): running segmentation–synthesis–meaning phases so first and second graders decompose Greek compounds into morphemic constituents to drive spelling and meaning

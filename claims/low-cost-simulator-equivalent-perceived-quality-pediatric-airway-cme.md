@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-17
 sources:
   - id: lejus-bourdeau-corinne-2021
     resource: "https://doi.org/10.1016/j.bjane.2021.05.006"
@@ -24,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Anesthetists and emergency or ICU physicians randomized to a low-cost simulator rated the educational quality (EQS), simulation quality (SQS), and non-technical skills (ANTS) of the workshop the same as those randomized to a high-fidelity SimBaby simulator, with no difference at T0, T3, or T6. [→ Lejus-Bourdeau Corinne 2021](#lejus-bourdeau-corinne-2021)
+`q3 i?` Anesthetists and emergency or ICU physicians randomized to a low-cost simulator gave total educational quality (EQS), simulation quality (SQS) and self-rated non-technical skills (ANTS) scores that did not differ significantly from those of physicians randomized to a high-fidelity SimBaby simulator (EQS at T0, 3 and 6 months; SQS and ANTS at T0 only). Some components differed: the high-fidelity simulator was rated more realistic and, for direct participation, less comfortable, and ANTS task-management scores were higher in the low-cost group. [→ Lejus-Bourdeau Corinne 2021](#lejus-bourdeau-corinne-2021)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Lejus-Bourdeau Corinne, Pousset Florence, Magne Cécile, Bazin Olivier, Grillot 
 
 `q3 · i?` · `causal · r2`
 
-Open randomized single-center study of 128 physicians in teams of 4 to 6, randomized to HF (n = 65) or LC (n = 63) simulators for two difficult intubation scenarios. The article reports "There was no difference in T0, T3, and T6 between LC and HF groups" on the primary endpoint (T0 EQS) and secondary endpoints; equivalence was not formally tested.
+Open randomized single-center study of 128 physicians in teams of 4 to 6, randomized to HF (n = 65) or LC (n = 63) simulators for two difficult intubation scenarios. The article reports "There was no difference in T0, T3, and T6 between LC and HF groups" on the primary endpoint (T0 EQS) and secondary endpoints, which refers to total scores (SQS and ANTS were collected at T0 only). Component items did differ (Tables 3 and 4): simulator realism was rated higher for the high-fidelity simulator (p < 0.0001), participant comfort during direct participation lower (p = 0.0020), and ANTS task management higher in the low-cost group (p = 0.0195). Equivalence was not formally tested.
 
 > "There was no difference in T0, T3, and T6 between LC and HF groups for the primary and secondary endpoints."
 

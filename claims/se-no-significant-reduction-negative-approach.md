@@ -45,5 +45,5 @@ In the discussion of the randomized trial, the authors report "there were nonsig
 
 
 ## Related Claims
-- [A Sport Education season produces higher post-test sportsmanship orientation levels than traditional teaching in high school PE students](se-season-higher-posttest-sportsmanship-than-tt.md) — reports the opposite
+- [High school PE students taught a Sport Education season had higher post-test levels than traditionally taught students on four of five sportsmanship orientations, but not on negative approach](se-season-higher-posttest-sportsmanship-than-tt.md) — reports the opposite
 - [Sportsmanship orientation outcomes do not differ by gender or after-school sport participation in the SE intervention](se-sportsmanship-no-gender-afterschool-effects.md) — related

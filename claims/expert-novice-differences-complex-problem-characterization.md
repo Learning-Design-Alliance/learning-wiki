@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2013
+source_checked: 2026-12-17
 sources:
   - id: hoskinson-2013
     resource: "https://doi.org/10.1187/cbe.12-09-0149"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Novices are more likely to attribute external control to complex systems and focus on stepwise solutions, while experts acknowledge emergence and stochasticity, seek multiple solution pathways, and use more sophisticated heuristics. [→ Hoskinson 2013](#hoskinson-2013)
@@ -37,7 +38,7 @@ Hoskinson, A.-M., M. D. Caballero, and J. K. Knight. (2013). How can we improve 
 
 `q2 · i?` · `review · r2`
 
-A narrative review synthesis attributing these expert-novice differences to prior cognitive science and problem-solving literature (Chi et al. 1981; Taconis et al. 2001). The review reports that experts employ "cognitive flexibility and filtering" to reduce the solution space, and that these differences apply across physics and biology.
+A narrative review synthesis attributing these expert-novice differences to prior cognitive science and problem-solving literature (Chi et al. 1981; Taconis et al. 2001). The review reports that experts employ "cognitive flexibility and filtering" to reduce the solution space, drawing mainly on physics and general problem-solving research and proposing that biology educators apply these lessons; it reports no direct evidence that the differences hold in biology.
 
 > "Novices are more likely to attribute external control to complex systems and to focus on stepwise solutions. Experts acknowledge attributes of complex systems, such as emergence and stochasticity (Chi et al. 1981, Chi 2008). Experts also seek multiple solution pathways (Taconis et al. 2001), use more sophisticated heuristics (Nicolson et al. 2002, Fischer and Greiff 2012)."
 

@@ -48,6 +48,6 @@ Null finding from the same randomized experiment, stated in the Discussion; the 
 - [Both Direct Instruction and Modeling conditions improved reader-based text quality relative to control on the individual writing task, with large effect sizes](di-and-modeling-improve-individual-writing-quality-vs-control.md) — related
 - [Collaborative writing improved on all measures except text length in both intervention conditions](collaborative-writing-improved-all-measures-except-length.md) — possibly the same claim (merge candidate)
 - [Post-learning essays show no significant difference in text complexity or structural measures between LLM and search conditions](no-essay-text-difference-llm-search.md) — related
-- [Intervention students used more correctly spelled forms of instructed words in extended writing, with no difference in general vocabulary or writing fluency](morphological-instruction-extended-writing-transfer-limited.md) — related
+- [Intervention students used more correctly spelled forms of instructed words in extended writing, with no significant condition effect on measures of general vocabulary or writing fluency](morphological-instruction-extended-writing-transfer-limited.md) — related
 - [Collaborative and individual writing tasks showed similar patterns of intervention effects on text quality](collaborative-and-individual-tasks-similar-effects.md) — related
 - [Planning-strategy instruction did not increase text length relative to control](no-text-length-effect-first-grade.md) — reports the opposite

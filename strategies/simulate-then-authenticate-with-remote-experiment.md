@@ -43,7 +43,7 @@ The website operationalizes a learning sequence in which students first read on-
 - [The authors report the feasibility and potential of a remotely available educational website on laser interferometry for heat transfer experiments](../claims/remote-interferometry-website-feasibility.md) [+W]
 - [The authors report that simulated optical images can be compared against real experimental interferometric images to support learning](../claims/simulation-experiment-image-comparison-interferometry.md) [+W]
 - [A biology cloud lab integrated into a MOOC enabled over 300 remote students to run over 2,300 real experiments with minimal wait time](../claims/biology-cloud-lab-mooc-scale-deployment.md) [+M]
-- [In one qualitative interview study, science teachers report that AI tools let students experience risky or inaccessible phenomena and practise virtually before real lab work](../claims/ai-enables-authentic-contextualized-science-experiences.md) [+M]
+- [In one qualitative study of interviews and open-ended questionnaires, science teachers report that AI tools let students experience risky or inaccessible phenomena and practise virtually before real lab work](../claims/ai-enables-authentic-contextualized-science-experiences.md) [+M]
 
 ## Related Strategies
 

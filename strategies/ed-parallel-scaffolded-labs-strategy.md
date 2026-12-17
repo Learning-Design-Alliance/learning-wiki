@@ -37,7 +37,7 @@ The article describes how its course integrated ED into the laboratory component
 - Applying fundamental physics principles (momentum, energy, angular momentum) to authentic design challenges
 
 ### Affordances
-- [Wot4Edp Framework](../designs/wot4edp-framework.md)
+- [Wot4Edp Framework](../research-methods/wot4edp-framework.md)
 
 ## Claims
 

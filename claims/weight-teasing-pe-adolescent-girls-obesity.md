@@ -52,7 +52,7 @@ Exploratory qualitative focus group study with four obese adolescent girls (aged
 
 ## Related Claims
 
-- [Obesity is associated with lower maths attainment in adolescent girls but not younger girls or boys](obesity-associated-lower-maths-adolescent-girls.md)
+- [Obesity is associated with lower maths attainment in adolescent girls, while the evidence for preschool-aged girls and for boys is null or mixed](obesity-associated-lower-maths-adolescent-girls.md)
 - [Psychosocial factors (bullying, interpersonal skills) and executive cognitive functions may mediate the obesity–achievement association](psychosocial-executive-mediation-obesity-achievement.md)
 - [Group formation via the captain technique, soccer dominance in free play, content repetition and public anthropometric exposure generated fear, anger, sadness and disgust, especially among girls](gendered-exclusion-practices-pe.md) — related
 - [Discriminatory teacher attitudes, including sexism and fat-phobia, were identified as negative emotional triggers in participants' PE narratives](discriminatory-teacher-attitudes-pe.md) — a narrower finding that bears on this claim

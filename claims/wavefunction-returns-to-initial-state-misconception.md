@@ -8,20 +8,20 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-17
 evidence_strength: moderate
-newest_evidence: 2016
-recheck_by: 2021
+newest_evidence: 2010
+recheck_by: 2015
 sources:
   - id: guangtian-zhu-and-chandralekha-singh-2016
-    resource: "https://doi.org/10.48550/arXiv.1602.06926"
-    title: "Guangtian Zhu and Chandralekha Singh. (2016). Improving Students' Understanding of Quantum Measurement. Originally published 2008. [doi:10.48550/arXiv.1602.06926](https://doi.org/10.48550/arXiv.1602.06926)"
+    resource: "https://doi.org/10.1063/1.3515241"
+    title: "Guangtian Zhu and Chandralekha Singh. (2010). Improving Students' Understanding of Quantum Measurement. 2010 Physics Education Research Conference, AIP Conference Proceedings 1289. [doi:10.1063/1.3515241](https://doi.org/10.1063/1.3515241)"
     author: Guangtian Zhu and Chandralekha Singh
     q: 2
     i: "?"
     kind: design
     rigour: 3
   - id: guangtian-zhu-and-chandralekha-singh-2016-2
-    resource: "https://doi.org/10.48550/arXiv.1602.06926"
-    title: "Guangtian Zhu and Chandralekha Singh. (2016). Improving Students' Understanding of Quantum Measurement. Originally published 2008. [doi:10.48550/arXiv.1602.06926](https://doi.org/10.48550/arXiv.1602.06926)"
+    resource: "https://doi.org/10.1063/1.3515241"
+    title: "Guangtian Zhu and Chandralekha Singh. (2010). Improving Students' Understanding of Quantum Measurement. 2010 Physics Education Research Conference, AIP Conference Proceedings 1289. [doi:10.1063/1.3515241](https://doi.org/10.1063/1.3515241)"
     author: Guangtian Zhu and Chandralekha Singh
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2021**: baselines and conditions change
+> **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2015**: baselines and conditions change
 
 ## Subclaims
 `q2 i?` On a multiple-choice energy-measurement question given to 76 students, 36% claimed the wavefunction evolves back to the initial state a long time after the measurement, and 20% thought it would remain in the original state. [→ Guangtian Zhu and Chandralekha Singh 2016](#guangtian-zhu-and-chandralekha-singh-2016)
@@ -43,7 +43,7 @@ sources:
 
 ### Guangtian Zhu and Chandralekha Singh 2016
 
-Guangtian Zhu and Chandralekha Singh. (2016). Improving Students' Understanding of Quantum Measurement. Originally published 2008. [doi:10.48550/arXiv.1602.06926](https://doi.org/10.48550/arXiv.1602.06926)
+Guangtian Zhu and Chandralekha Singh. (2010). Improving Students' Understanding of Quantum Measurement. 2010 Physics Education Research Conference, AIP Conference Proceedings 1289. [doi:10.1063/1.3515241](https://doi.org/10.1063/1.3515241)
 
 `q2 · i?` · `design · r3`
 
@@ -53,7 +53,7 @@ Multiple-choice question Q1, given to 76 students about the state of the system 
 
 ### Guangtian Zhu and Chandralekha Singh 2016 (2)
 
-Guangtian Zhu and Chandralekha Singh. (2016). Improving Students' Understanding of Quantum Measurement. Originally published 2008. [doi:10.48550/arXiv.1602.06926](https://doi.org/10.48550/arXiv.1602.06926)
+Guangtian Zhu and Chandralekha Singh. (2010). Improving Students' Understanding of Quantum Measurement. 2010 Physics Education Research Conference, AIP Conference Proceedings 1289. [doi:10.1063/1.3515241](https://doi.org/10.1063/1.3515241)
 
 `q2 · i?` · `associational · r1`
 

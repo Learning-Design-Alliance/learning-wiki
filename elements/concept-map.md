@@ -71,7 +71,7 @@ Concept mapping supports meaningful learning by forcing learners to identify rel
 - [Merely adding an expert example concept map does not add to the value of students creating their own concept maps for this population](../claims/expert-example-alone-no-learning-gain-concept-mapping.md) [+W]
 - [Summary writing produced no significant comprehension improvement and the most disputational talk, and did not significantly differ from completing a map in learning outcomes](../claims/summary-task-weaker-outcomes-and-disputational-talk.md) [~W]
 - [High cognitive activities were positively associated with essay quality but not with concept maps](../claims/high-cognition-essay-not-concept-maps.md) [~W]
-- [Weak initial organization enables experimentation with alternative graphical organizing principles](../claims/weak-organization-enables-principle-experimentation.md) [~W]
+- [In one group of an exploratory case study, weak initial organization of a shared workspace let a student experiment with alternative graphical organizing principles](../claims/weak-organization-enables-principle-experimentation.md) [~W]
 - [Cooperative concept mapping produces better meaningful learning than individualistic concept mapping](../claims/cooperative-concept-mapping-better-than-individual.md) [~W]
 - [Concept mapping has a moderate overall positive effect on science achievement for elementary and secondary students (g = 0.776)](../claims/concept-maps-moderate-overall-science-achievement-effect.md) [+W]
 - [Concept mapping shows a large effect for low-achieving students (g = 2.019) and moderate effect for high-achieving students (g = 0.610), not significantly different](../claims/concept-maps-large-effect-low-achieving-students.md) [~W]

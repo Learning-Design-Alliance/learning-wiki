@@ -45,7 +45,7 @@ Random-effects meta-analysis of 56 studies (N=9943) comparing blended to traditi
 
 
 ## Related Claims
-- [Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD=0.73)](vp-blended-knowledge-advantage.md) — a narrower finding that bears on this claim
+- [Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD 0.73 in Kononowicz et al. 2019, 0.62 in Vallée et al. 2020)](vp-blended-knowledge-advantage.md) — a narrower finding that bears on this claim
 - [Publication bias inflates the blended learning effect estimate: trim-and-fill adjusted SMD is 0.41](publication-bias-trim-fill-adjustment.md) — related
 - [Virtual patients more effectively improve skills than traditional education (pooled SMD=0.90)](vp-traditional-skills-advantage.md) — related
 - [Flipped classrooms produce a small significant improvement in student learning over traditional classrooms in health professions education (SMD = 0.33)](flipped-classroom-small-significant-advantage-health-professions.md) — related

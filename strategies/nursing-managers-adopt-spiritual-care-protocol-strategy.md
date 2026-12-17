@@ -42,7 +42,7 @@ The authors recommend that hospital nursing leadership implement this training p
 
 ## Claims
 
-- [A 12-month spiritual care training protocol produces higher spiritual health and spiritual care competency scores in oncology nurses than routine nursing education alone](../claims/spiritual-care-training-raises-nurse-spiritual-health-competency.md) [+W]
+- [In a nonrandomized trial, oncology nurses given a 12-month spiritual care training protocol scored higher on spiritual health and spiritual care competency than nurses given routine nursing education alone](../claims/spiritual-care-training-raises-nurse-spiritual-health-competency.md) [+W]
 - [Nurses' spiritual health and spiritual care competency scores rise from before to after the training within the study group](../claims/within-group-gains-spiritual-health-competency.md) [+W]
 
 ## Related Strategies

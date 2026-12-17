@@ -47,4 +47,4 @@ Box-plot analysis (Fig. 9) of per-skill percentage fitness increases in Speciali
 
 ## Related Claims
 - [Across all score functions and aggregation types, recommended course sets have on average higher fitness than the courses students actually took](recommendations-higher-fitness-than-actual-courses.md) — related
-- [Recommended course sets satisfy significantly more soft skill targets than the courses students actually took](recommendations-satisfy-more-soft-skill-targets.md) — related
+- [In model simulations, recommended course sets are predicted to satisfy significantly more soft skill targets than the courses students actually took](recommendations-satisfy-more-soft-skill-targets.md) — related

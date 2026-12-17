@@ -41,7 +41,7 @@ A non-discipline-based common core course developed by the author in 2010 and ta
 
 ### Claims
 
-- [Extended, frequent interdisciplinary conversation surfaces tacit disciplinary assumptions about content, epistemology, and competencies that surveys or occasional discussion do not reveal.](../claims/sustained-cross-disciplinary-dialogue-surfaces-tacit-assumptions.md) [+W]
+- [In one physicist–biologist collaboration, extended, frequent conversation surfaced tacit disciplinary assumptions about content, epistemology, and competencies that, the authors conclude, surveys or occasional discussion do not reveal.](../claims/sustained-cross-disciplinary-dialogue-surfaces-tacit-assumptions.md) [+W]
 
 ## Patterns Used
 - [Interdisciplinary Theme Integration](../patterns/interdisciplinary-theme-integration.md): structuring the whole course around the rich theme 'our place in the universe', rotating through astronomy, philosophy, religion and societal perspectives on it, and having students from all faculties weigh competing theories and synthesize them into rational arguments

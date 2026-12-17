@@ -40,7 +40,7 @@ The authors recommend ongoing collaborative problem-solving partnerships among r
 ## Claims
 
 - [Research questions are rarely conceived in partnership with practitioners, which undermines research impact on educational decision making](../claims/research-questions-rarely-designed-with-practitioners.md) [+W]
-- [Relational trust and rapid-response adaptation help research-practice partnerships survive acute disruption](../claims/rpp-adaptive-practices-sustain-partnerships-during-disruption.md) [+W]
+- [Reflections from research-practice partnerships credit relational trust and rapid-response adaptation with sustaining them through acute disruption](../claims/rpp-adaptive-practices-sustain-partnerships-during-disruption.md) [+W]
 
 ## Related Strategies
 

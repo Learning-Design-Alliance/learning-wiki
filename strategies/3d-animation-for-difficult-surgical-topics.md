@@ -43,7 +43,7 @@ This strategy directs educators to teach difficult surgical topics with 3D anima
 - [Medical students taught with 3D animations plus surgical videos outperformed video-only peers in topographical understanding by 16% (p<0.0001).](../claims/3d-animation-topographical-understanding-gain.md) [+W]
 - [Students who viewed the 3D animations found the interactive multimedia teaching methods a valuable supplement to conventional surgical videos.](../claims/3d-animation-valued-as-supplement.md) [+W]
 - [Teaching ophthalmic surgery with conventional surgical videos alone has led to poor understanding among medical students.](../claims/conventional-surgical-videos-poor-understanding.md) [+W]
-- [3D virtual-reality lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](../claims/kockro-3d-lecture-noninferior-rated-better.md) [+W]
+- [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](../claims/kockro-3d-lecture-noninferior-rated-better.md) [+W]
 - [Prior studies report that higher-fidelity 3D and VR surgical simulation methods are appropriate alternatives to 2D conventional orthognathic surgical simulation](../claims/higher-fidelity-3d-vr-simulation-appropriate-alternative.md) [+W]
 
 ## Related Strategies

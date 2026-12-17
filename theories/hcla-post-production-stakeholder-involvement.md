@@ -39,7 +39,7 @@ HCLA is an approach emphasizing human factors in LA by including stakeholders in
 
 ### Claims
 
-- [Supporting user interaction and control in the indicator implementation process positively affects transparency, trust, satisfaction, and acceptance in LA](../claims/ssla-user-control-improves-transparency-trust-acceptance.md) [+W]
+- [In a qualitative user study, participants' accounts suggest that user interaction and control in the indicator implementation process can support transparency, trust, satisfaction, and acceptance in LA](../claims/ssla-user-control-improves-transparency-trust-acceptance.md) [+W]
 
 ## Related Theories
 

@@ -46,7 +46,7 @@ Process models built with the Fuzzy Miner Algorithm in Disco from coded think-al
 
 ## Related Claims
 - [Metacognitive prompting increases domain-general metacognitive SRL activities (goal specification and strategic planning) in young learners in a CBLE](prompting-increases-domain-general-metacognitive-srl.md) — related
-- [Metacognitive prompting did not significantly change the overall frequency of metacognitive SRL activities in main categories and subcategories](prompting-no-overall-srl-frequency-difference.md) — related
+- [Metacognitive prompting did not significantly change the overall frequency of metacognitive SRL activities, though prompted learners showed more domain-general metacognitive SRL activities](prompting-no-overall-srl-frequency-difference.md) — related
 - [Students' learning strategies can be detected and interpreted from activity sequences in the Betty's Brain open-ended learning environment](bettys-brain-strategy-detection-activity-sequences.md) — related
 - [Video review produces more structured reflective behavior patterns, with modality-specific video interaction sequences](video-review-structured-reflective-behavior-patterns.md) — related
 - [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — a broader claim this one bears on

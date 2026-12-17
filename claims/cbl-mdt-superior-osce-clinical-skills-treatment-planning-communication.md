@@ -76,7 +76,7 @@ OSCE with five standardized stations, rated independently by three assessors per
 - [CBL/FC students report more positive perceptions of clinical skill gains than LBT students in both grades](cbl-fc-positive-skill-perceptions.md) — related
 - [Free practice of physical examinations raises OSCE physical examination scores by about five percentage points, enough for a grade jump](physical-exam-free-practice-grade-jump.md) — related
 - [Workshop students more often recommended specialist cancer management and suggested another appointment in the OSCE](specialist-referral-and-follow-up-appointment-items.md) — related
-- [Video-based remediation significantly improves total and subcomponent OSCE scores and self-efficacy of final-year medical students](video-remediation-improves-osce-scores-self-efficacy.md) — related
+- [Final-year medical students' total and subcomponent OSCE scores and self-efficacy rose significantly across a clerkship with video-based remediation, in an uncontrolled pre/post comparison](video-remediation-improves-osce-scores-self-efficacy.md) — related
 - [A larger share of the combined-method group reported improved doctor–patient communication skills (82.69% vs 56.86%)](cbl-clinical-pathway-communication-skills-improved.md) — possibly the same claim (merge candidate)
 - [Peer role-playing simulation improves mini-CEX-rated physical examination and clinical reasoning performance in real MSK outpatient encounters](peer-roleplay-improves-msk-mini-cex-scores.md) — related
 - [Interactive learning activities yield significantly higher professional-factor scores (theoretical knowledge, critical thinking, clinical competence) than traditional learning](interactive-learning-higher-professional-factors.md) — a broader claim this one bears on

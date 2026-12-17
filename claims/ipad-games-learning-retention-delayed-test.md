@@ -12,16 +12,16 @@ newest_evidence: 2017
 sources:
   - id: najmuldeen-2017
     resource: "https://doi.org/10.5430/wje.v7n3p21"
-    title: "Najmuldeen, H. A. (2017). The Impact of Educational Games-Based iPad Applications on the Development of Social Studies Achievement and Learning Retention among Sixth Grade Students in Jeddah. World Journal of Education, 7(3). https://doi.org/10.5430/wje.v7n3p21"
-    author: Najmuldeen, H. A.
+    title: "Najmeldeen, H. A. (2017). The Impact of Educational Games-Based iPad Applications on the Development of Social Studies Achievement and Learning Retention among Sixth Grade Students in Jeddah. World Journal of Education, 7(3). https://doi.org/10.5430/wje.v7n3p21"
+    author: Najmeldeen, H. A.
     q: 2
     i: "?"
     kind: causal
     rigour: 1
   - id: najmuldeen-2017-2
     resource: "https://doi.org/10.5430/wje.v7n3p21"
-    title: "Najmuldeen, H. A. (2017). The Impact of Educational Games-Based iPad Applications on the Development of Social Studies Achievement and Learning Retention among Sixth Grade Students in Jeddah. World Journal of Education, 7(3). https://doi.org/10.5430/wje.v7n3p21"
-    author: Najmuldeen, H. A.
+    title: "Najmeldeen, H. A. (2017). The Impact of Educational Games-Based iPad Applications on the Development of Social Studies Achievement and Learning Retention among Sixth Grade Students in Jeddah. World Journal of Education, 7(3). https://doi.org/10.5430/wje.v7n3p21"
+    author: Najmeldeen, H. A.
     q: 2
     i: 3
     kind: causal
@@ -42,7 +42,7 @@ sources:
 
 ### Najmuldeen 2017
 
-Najmuldeen, H. A. (2017). The Impact of Educational Games-Based iPad Applications on the Development of Social Studies Achievement and Learning Retention among Sixth Grade Students in Jeddah. World Journal of Education, 7(3). https://doi.org/10.5430/wje.v7n3p21
+Najmeldeen, H. A. (2017). The Impact of Educational Games-Based iPad Applications on the Development of Social Studies Achievement and Learning Retention among Sixth Grade Students in Jeddah. World Journal of Education, 7(3). https://doi.org/10.5430/wje.v7n3p21
 
 `q2 · i?` · `causal · r1`
 
@@ -52,11 +52,11 @@ Delayed achievement test applied to both groups (24 each) with ANCOVA pre-contro
 
 ### Najmuldeen 2017 (2)
 
-Najmuldeen, H. A. (2017). The Impact of Educational Games-Based iPad Applications on the Development of Social Studies Achievement and Learning Retention among Sixth Grade Students in Jeddah. World Journal of Education, 7(3). https://doi.org/10.5430/wje.v7n3p21
+Najmeldeen, H. A. (2017). The Impact of Educational Games-Based iPad Applications on the Development of Social Studies Achievement and Learning Retention among Sixth Grade Students in Jeddah. World Journal of Education, 7(3). https://doi.org/10.5430/wje.v7n3p21
 
 `q2 · i3` · `causal · r1`
 
-Total-test row of the delayed-test ANOVA table (Table 8) prints F = 43.09, significance 0.001, and Eta Square 0.49 (η² = 0.49) for the between-groups difference, a large printed effect size favoring the experimental group. The delayed test was given six weeks after the post-test by the article's procedure and dated schedule (four weeks by its abstract).
+Total-test row of the delayed-test ANOVA table (Table 8) prints F = 43.09, significance 0.001, and Eta Square 0.49 (η² = 0.49) for the between-groups difference, a large printed effect size favoring the experimental group. The delayed test was given six weeks after the post-test by the article's procedure and dated schedule (four weeks by its abstract and its definition of terms; the article is inconsistent).
 
 > "Test Between Groups 249.94 1 249.94 43.09 0.001 0.49 Within Groups 227.69 46 5.06"
 

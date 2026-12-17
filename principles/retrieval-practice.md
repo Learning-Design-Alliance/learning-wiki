@@ -238,7 +238,7 @@ A within-session quiz score, delayed recall, transfer to new questions and value
 - [Test-enhanced learning generalizes across education levels, from elementary school (g = 0.328) through university/college (g = 0.486).](../claims/testing-effect-generalizes-education-levels.md) [+W]
 - [Overall posttest performance does not differ between targeted and holistic retrieval conditions](../claims/no-overall-performance-difference-between-retrieval-task-types.md) [~W]
 - [Holistic retrieval increases situational interest, with better recall performance predicting greater interest, contrary to the knowledge-deprivation hypothesis](../claims/free-recall-increases-situational-interest-performance-mediated.md) [~W]
-- [The retention benefit of spaced recall quizzes holds regardless of instructor teaching experience](../claims/spaced-recall-effective-regardless-instructor-experience.md) [+W]
+- [Retention after spaced recall quizzes showed no detectable instructor effect across six instructors of differing experience](../claims/spaced-recall-effective-regardless-instructor-experience.md) [+W]
 - [Spaced recall quizzing significantly improves overall post-test performance on fundamental mathematics, with no significant difference on the exam covering current material](../claims/spaced-recall-improves-posttest-without-harming-new-learning.md) [+W]
 - [Spaced recall quizzing improves long-term retention even when immediate feedback is not provided](../claims/testing-effect-persists-without-immediate-feedback.md) [+W]
 - [The retention benefit of spaced recall quizzes holds regardless of the hour of the day the class meets](../claims/spaced-recall-effective-regardless-class-hour.md) [+W]

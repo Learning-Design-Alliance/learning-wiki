@@ -49,6 +49,6 @@ Synthesis of health-system integration configurations. The review reports that r
 - [Identity](../learner-variables/identity.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Interventions creating close, trusting ties between community members and CHVs through clear community positioning trigger self-esteem, pride, duty and community recognition](chv-community-ties-self-esteem-duty.md) — related
+- [Where communities value volunteering and a socially desirable achievement is on offer, interventions creating close, trusting ties between community members and CHVs can trigger self-esteem, pride, duty and community recognition](chv-community-ties-self-esteem-duty.md) — related
 - [Skill-based and ongoing training with supportive supervision and locally adapted resources triggers community health volunteers' feeling of ability to perform the task](chv-training-supervision-self-efficacy.md) — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related

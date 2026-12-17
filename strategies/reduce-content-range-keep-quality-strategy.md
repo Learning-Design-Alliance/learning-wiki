@@ -41,7 +41,7 @@ Based on the external evaluation's perception findings, the article's closing re
 ## Claims
 
 - [In an independent external evaluation, special physics class students scored significantly higher on a science knowledge test than grammar school students and at least 22% higher on physics tasks than both control groups](../claims/external-evaluation-knowledge-test-advantage.md) [+W]
-- [After four years in the special physics curriculum, pupils' physics skills significantly exceed those of selected mathematicians, with scores roughly doubled relative to first grade](../claims/four-years-special-curriculum-doubled-physics-score.md) [+W]
+- [After four years in a selected special physics class, pupils scored higher on physics tests than selected mathematicians, about double the mathematicians' score on one test](../claims/four-years-special-curriculum-doubled-physics-score.md) [+W]
 - [Special physics class pupils concentrate at the top PISA science proficiency levels far more than grammar school peers, and almost all first-grade gifted pupils reach the highest levels](../claims/pisa-top-levels-special-physics-class.md) [+W]
 - [Special physics class pupils show significantly better physics problem-solving abilities than standard and special math classes in the same city](../claims/special-physics-class-better-problem-solving-nis.md) [+W]
 - [Special physics class students rate teacher-student relationships statistically significantly higher than students in other classes, and report more research, project and experimental opportunities](../claims/teacher-student-relationship-perceptions-special-class.md) [+W]

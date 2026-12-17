@@ -50,5 +50,5 @@ Linear mixed models re-run interacting with years of study and FSTT laboratory t
 ## Related Claims
 - [Students' confidence in SMT force modulation may be built on factors other than force–time modulation ability, such as body anthropometrics](confidence-may-rest-on-non-force-factors.md) — related
 - [Higher confidence is positively associated with better ability to modulate SMT force–time characteristics, especially preload, time to peak force, and 800N impulse force](confidence-positively-associated-force-modulation-ability.md) — related
-- [Time spent practising in the force-sensing table laboratory increased students' confidence but did not translate into higher competence in SMT force–time characteristics](fstt-practice-time-confidence-not-competence.md) — related
+- [Time spent practising in the force-sensing table laboratory was associated with slightly higher confidence but not with higher competence in SMT force–time characteristics](fstt-practice-time-confidence-not-competence.md) — related
 - [Upper-year chiropractic students are generally more confident than first-year students in performing SMT force–time characteristics](upper-year-students-higher-smt-confidence.md) — related

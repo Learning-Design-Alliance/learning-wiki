@@ -17,7 +17,7 @@ sources:
 # Establish and organize learning centers so preschool children can use them for about 75–90 minutes every day over eight weeks
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 This is the implementable dosage recipe the study evaluated: learning centers were "established and organized in such a way that the 35 children in the experimental group could use them for about 75–90 minutes every day for eight weeks". The daily, eight-week organization of children's use of the centers is the concrete activity the article implemented to support language and academic skills. Teachers establish the centers and organize children's use of them throughout the implementation period.

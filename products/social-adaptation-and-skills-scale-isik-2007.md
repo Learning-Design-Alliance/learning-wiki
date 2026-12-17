@@ -13,7 +13,7 @@ generated:
 # Social Adaptation and Skills Scale (Isik, 2007)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · no studies recorded yet
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A 25-item parent- or teacher-completed Likert assessment for measuring social adaptation and social maladaptation in children aged 4–11.

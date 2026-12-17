@@ -65,7 +65,7 @@ One-way ANOVA on quiz scores across the three conditions (control, summaries onl
 
 ## Related Claims
 - [Abrupt scene changes in video lectures may distract students and negate the benefits of embedded summaries](abrupt-scene-changes-negate-summary-benefits.md) — related
-- [Adding a guest lecturer to deliver video summaries negates the recall benefit of those summaries](guest-lecturer-summaries-negate-recall-benefit.md) — reports the opposite
+- [Video summaries delivered by a guest lecturer, with a change of setting, did not show the recall benefit that summaries from the usual lecturer did](guest-lecturer-summaries-negate-recall-benefit.md) — reports the opposite
 - [A course section that reviewed with Kahoot no-stakes quizzes differed significantly in high-stakes multiple-choice exam scores from a section that reviewed with a study guide and lecture, a difference the authors report as improvement without printing group means](kahoot-testing-effect-higher-exam-scores.md) — related
 - [Students reported that long recorded lectures impeded focus, and one student appreciated an instructor's choice to break lectures into shorter videos](long-recorded-lectures-impeded-focus.md) — related
 - [Practice with feedback—either correct-answer or explanatory—produces better memory than lecture, in both multiple-choice and open-ended formats](practice-feedback-memory-beats-lecture.md) — related

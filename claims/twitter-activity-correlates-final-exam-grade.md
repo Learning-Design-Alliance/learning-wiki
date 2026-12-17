@@ -67,5 +67,5 @@ Same correlational analysis of Twitter logs and grades. The article reports tota
 - [Higher-performing students engaged more with Twitter and were more favourable to extending it to other subjects](higher-performers-more-twitter-engagement.md) — related
 - [After four weeks of Twitter-mediated activities, students' self-reported academic engagement rose significantly from pretest to posttest in one group with no comparison group, especially in relations with faculty](twitter-activities-increase-academic-engagement.md) — related
 - [Twitter commenting activity and perceived question understandability correlate positively with laboratory grades](twitter-activity-correlates-laboratory-grade.md) — related
-- [Twitter activity was related to the final grade only in the first study (r=.49), with no significant relationship in the second and third studies](twitter-activity-final-grade-first-study.md) — related
+- [Questions to the tutor on Twitter correlated with the final grade only in the first study (r=.49), and no Twitter activity measure related significantly to grades in the second and third studies](twitter-activity-final-grade-first-study.md) — related
 - [Students' Twitter activity concentrated in comments on peers' tweets, indicating preference for peer interaction over tutor-directed questions](peer-commenting-dominates-twitter-activity.md) — related

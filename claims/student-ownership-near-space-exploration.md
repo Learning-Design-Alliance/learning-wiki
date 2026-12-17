@@ -47,4 +47,4 @@ Authors' experiential observation (Introduction) from the La-ACES program, offer
 ## Related Claims
 - [Student-led near-peer mentoring programs cultivate student agency and ownership of learning environments by involving students in designing equitable and accessible spaces](near-peer-programs-cultivate-student-agency-ownership.md) — a broader claim this one bears on
 - [Hands-on astronomy visits were extremely well appreciated by children and teachers and promoted early excitement of science](astronomy-outreach-appreciated-promotes-excitement.md) — related
-- [Choosing one's own investigation target creates engagement, and common pitfalls are defining signal length N and sample spacing Ts and failing to crop the data window](open-target-engagement-and-data-window-pitfalls.md) — related
+- [The authors observed that choosing one's own investigation target engaged students, and common pitfalls are defining signal length N and sample spacing Ts and failing to crop the data window](open-target-engagement-and-data-window-pitfalls.md) — related

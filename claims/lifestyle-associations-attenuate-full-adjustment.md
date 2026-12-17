@@ -46,7 +46,7 @@ Model 3 regressions (Tables 2–4) show frequency of screen use ORs of 1.09 (0.9
 
 ## Related Claims
 - [Concurrent sleep problems at age 11–13 do not increase the risk of poor academic performance after controlling for mental health problems](concurrent-dims-no-adjusted-risk.md) — a narrower finding that bears on this claim
-- [Persistent sleep problems (DIMS at both ages 7–9 and 11–13) increase the risk of poor academic performance even after adjusting for mental health, gender, pubertal status and SES](persistent-dims-poor-academic-performance.md) — reports the opposite
+- [Persistent sleep problems (DIMS at both ages 7–9 and 11–13) are associated with higher odds of poor academic performance even after adjusting for mental health, gender, pubertal status and SES (observational; cannot show cause)](persistent-dims-poor-academic-performance.md) — reports the opposite
 - [All CBCL symptom scales relate to lower grades when examined separately, but somatic, social, and aggressive problems lose significance once comorbid symptoms are controlled](comorbid-symptoms-confound-single-scale-findings.md) — related
 - [The association between delinquent behavior and poor grades attenuates after adjustment for stressful life events and lifestyle, remaining significant only for mathematics](delinquent-behavior-grades-attenuated-math-only.md) — related
 - [Age-14 time-use composition is significantly associated with Attainment 8 in both weekday and weekend analyses](timeuse-composition-attainment8-association.md) — related

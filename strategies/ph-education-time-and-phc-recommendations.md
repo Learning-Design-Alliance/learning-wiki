@@ -43,7 +43,7 @@ The authors recommend that future planetary health educational interventions "co
 - [In one single-group pre-post study with no comparison group, the number of students associating each listed disease with environmental changes and planetary health was significantly higher at post-test than at pre-test](../claims/ph-module-disease-association-knowledge-gains.md) [+W]
 - [A planetary health module significantly increased medical students' sense of interconnection with the environment and their perceived importance of physicians applying planetary health in practice](../claims/ph-module-interconnection-and-practice-perception-gains.md) [+W]
 - [Perceptions of climate change impact, concern, and topic importance showed no significant gains overall, but first-quartile students gained significantly in all domains](../claims/ph-module-null-perceptions-first-quartile-gains.md) [~W]
-- [Most medical students rated the planetary health sessions relevant or highly relevant (83%) and reported significant or extremely significant learning (66.7%)](../claims/ph-module-student-relevance-ratings.md) [+W]
+- [Most medical students in two classes at one Brazilian school rated the planetary health sessions relevant or highly relevant (83%) and reported significant or extremely significant learning (66.7%)](../claims/ph-module-student-relevance-ratings.md) [+W]
 - [Learning outcomes did not differ between the two student classes or across demographic subgroups, except that Class 2 students more specifically learned cardiovascular diseases and depression were planetary-health-related](../claims/ph-module-subgroup-analyses-class-and-demographics.md) [~W]
 
 ## Related Strategies

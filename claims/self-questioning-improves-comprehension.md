@@ -8,6 +8,7 @@ generated:
 id: self-questioning-improves-comprehension
 evidence_strength: provisional
 newest_evidence: 2016
+source_checked: 2026-12-04
 sources:
   - id: rosenshine-et-al-1996
     resource: "https://doi.org/10.3102/00346543066002181"
@@ -33,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 quant-synthesis `r?`, 1 review `r?` · `q3` · `i1` small
-> **Currency** · newest study 2016 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
 
 When learners generate and answer their own questions during reading or study, their comprehension of the material improves relative to reading alone. The mechanism is generally understood as generative processing: posing questions forces learners to identify main ideas, connect them to prior knowledge, and monitor their own understanding.
 

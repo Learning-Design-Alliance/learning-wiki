@@ -49,4 +49,4 @@ The protocol's introduction reports, citing two previous randomized studies [12,
 - [Both web-based study paths (guidelines alone and guidelines plus gamified e-learning) significantly increased adequate PPE choice among prehospital personnel](web-based-ppe-study-paths-increase-adequate-ppe-choice.md) — related
 - [The gamified e-learning module showed no statistically significant added value over guidelines alone for improving adequate PPE choice](gamified-e-learning-no-added-value-ppe-choice.md) — related
 - [Adding face-to-face Peyton's four-step teaching to a gamified e-learning module increased correct PPE doffing sequences in student paramedics](blended-peyton-higher-correct-doffing-paramedics.md) — related
-- [No between-group difference in PPE doffing time or knowledge at acquisition after gamified e-learning alone versus blended learning](no-acquisition-difference-doffing-elearning-vs-blended.md) — related
+- [No statistically significant between-group difference in PPE doffing time or knowledge at acquisition after gamified e-learning alone versus blended learning](no-acquisition-difference-doffing-elearning-vs-blended.md) — related

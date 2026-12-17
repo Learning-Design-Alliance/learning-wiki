@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2012
+source_checked: 2026-12-17
 sources:
   - id: farooq-et-al-2012
     resource: "https://doi.org/10.5539/elt.v5n11p91"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2012 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The experimental group's pre-test to post-test gain was statistically significant for Course 553 (t = 33.46, df = 25, above the table value of 3.725 at α = .001; no exact p is reported). [→ Farooq et al. 2012](#farooq-et-al-2012)
@@ -46,9 +47,9 @@ Muhammad U. Farooq, AbdulRahman Al Asmari & Choudhary Z. Javid. (2012). A Study 
 
 `q2 · i?` · `causal · r1`
 
-A quasi-experimental pre-test/post-test study of 26 MA TEFL students taught through the CMC-ELT blended model. The paired-samples t-test for Course 553 showed "the t-value of comparison wa s 33.46", exceeding the table value of 3.725, which the authors interpret as online instruction being effective.
+A quasi-experimental pre-test/post-test study of 26 MA TEFL students taught through the CMC-ELT blended model. The paired-samples t-test for Course 553 showed "the t-value of comparison was 33.46", exceeding the table value of 3.725, which the authors interpret as online instruction being effective. The Course 553 control group (n = 18) also gained significantly from pre- to post-test (t = 10.34, df = 17), so this within-group gain alone does not show that the online instruction caused it; only the between-group post-test comparison bears on that.
 
-> "It was observed that the t-value of comparison wa s 33.46 at the probability level of 0.001 and the degree of freedom was 25. And this t-value was greater than the table value which was 3.725. It shows the difference between the marks of pre-test and post-tes t was significant which means online instruction was effective."
+> "It was observed that the t-value of comparison was 33.46 at the probability level of 0.001 and the degree of freedom was 25. And this t-value was greater than the table value which was 3.725. It shows the difference between the marks of pre-test and post-test was significant which means online instruction was effective."
 
 ### Farooq et al. 2012 (2)
 

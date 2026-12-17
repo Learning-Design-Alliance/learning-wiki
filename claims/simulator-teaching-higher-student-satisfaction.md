@@ -51,5 +51,5 @@ Satisfaction was measured with a binary yes/no questionnaire at the end of each 
 - [Pork belly simulation training yields higher independent TAP block success rate than traditional training](pork-belly-sim-higher-independent-tap-success.md) — related
 - [Simulator-based teaching improved scores on all three evaluation parts: coronary anatomy, angiographic projections, and real-case interpretation](simulator-teaching-improved-all-three-test-parts.md) — related
 - [Pork belly simulation training reduces TAP block procedure time compared to traditional training](pork-belly-sim-shorter-tap-procedure-time.md) — related
-- [CBE-MDT teaching improves final exam scores compared with traditional teaching in radiation oncology rotations](cbe-mdt-improves-exam-scores-radiation-oncology.md) — related
+- [A 2024 cohort taught with CBE-MDT scored higher on final exams than a 2023 cohort taught traditionally in radiation oncology rotations](cbe-mdt-improves-exam-scores-radiation-oncology.md) — related
 - [Both training groups improve abdominal image identification but simulation group scores higher post-training](both-groups-improve-abdominal-image-identification-sim-higher.md) — related

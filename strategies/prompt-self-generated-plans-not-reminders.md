@@ -17,7 +17,7 @@ sources:
 # Prompt self-generated planning rather than simple reminders to protect student agency and avoid overreliance
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 3 studies (2 causal, 1 review), `q2`–`q3` · 1 of 3 report an effect size · 2 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 3 studies (2 causal, 1 review), `q1`–`q3` · 1 of 3 report an effect size · 2 claims rest on one study
 
 ## Description
 The article recommends that mobile interventions "prompt students to apply self-regulation strategies on their own, rather than simply reminding them to act in a certain way," and proposes adaptive assignment of agency levels, offering less support as students become more advanced. Prompting students to create their own study plans helped maintain a regular study routine, whereas simple reminders to study more often created overreliance on external prompts.

@@ -45,7 +45,7 @@ Structural equation modeling of survey data from 355 college students at Henan J
 
 
 ## Related Claims
-- [Basic psychological needs directly predict successful academic identity](bpn-direct-effect-academic-identity.md) — related
+- [Basic psychological needs have a significant direct association with successful academic identity in a cross-sectional survey](bpn-direct-effect-academic-identity.md) — related
 - [Basic psychological needs positively predict college students' academic self-efficacy](bpn-predict-academic-self-efficacy.md) — related
 - [Mindfulness mediates the effect of basic psychological needs on successful academic identity](mindfulness-mediation-bpn-identity.md) — related
 - [In bilingual Tai Chi instruction, teacher support has significant positive direct effects on basic psychological needs, learning motivation, and psychological well-being](teacher-support-direct-effects-embodied-bilingual.md) — related

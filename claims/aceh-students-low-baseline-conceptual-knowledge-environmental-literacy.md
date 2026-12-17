@@ -64,6 +64,6 @@ Preliminary field study reported in the Introduction: "only 23.2% of students ha
 
 
 ## Related Claims
-- [Senior high students taught with PBL with local wisdom oriented to SSI obtained higher posttest means in environmental literacy (83,555) and conceptual knowledge (84.555) than control students](pbl-local-wisdom-ssi-higher-posttest-means-both-outcomes.md) — related
+- [Senior high students taught with PBL with local wisdom oriented to SSI obtained higher mean scores in environmental literacy (83.5556) and conceptual knowledge (84.5556) than control students (74.0370 and 74.1111)](pbl-local-wisdom-ssi-higher-posttest-means-both-outcomes.md) — related
 - [Baseline testing found only one-tenth of senior pupils at a high level of environmental education, with almost half at a low level](baseline-low-environmental-education-senior-pupils.md) — related
 - [Problem-based learning with local wisdom oriented to socio-scientific issues significantly improves both conceptual knowledge and environmental literacy compared with traditional learning (Manova)](manova-pbl-local-wisdom-ssi-significant-multivariate-effect.md) — related

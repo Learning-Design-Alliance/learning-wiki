@@ -1,7 +1,7 @@
 ---
 type: claim
-title: CBE-MDT teaching improves final exam scores compared with traditional teaching in radiation oncology rotations
-description: CBE-MDT teaching improves final exam scores compared with traditional teaching in radiation oncology rotations
+title: A 2024 cohort taught with CBE-MDT scored higher on final exams than a 2023 cohort taught traditionally in radiation oncology rotations
+description: A 2024 cohort taught with CBE-MDT scored higher on final exams than a 2023 cohort taught traditionally in radiation oncology rotations
 id: cbe-mdt-improves-exam-scores-radiation-oncology
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: liu-min-2025
     resource: "https://doi.org/10.1007/s13187-025-02686-z"
@@ -20,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# CBE-MDT teaching improves final exam scores compared with traditional teaching in radiation oncology rotations
+# A 2024 cohort taught with CBE-MDT scored higher on final exams than a 2023 cohort taught traditionally in radiation oncology rotations
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Trainees taught with CBE-MDT achieved significantly higher final exam scores than trainees taught with traditional methods (98.3 ± 1.9 vs. 97.7 ± 1.3, P < 0.05). [→ Liu Min 2025](#liu-min-2025)
+`q2 i?` Trainees in the 2024 cohort, taught with CBE-MDT, achieved significantly higher final exam scores than the 2023 cohort taught with traditional methods, a non-randomised cohort comparison (98.3 ± 1.9 vs. 97.7 ± 1.3, P < 0.05). [→ Liu Min 2025](#liu-min-2025)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Liu Min, Dong Biao, Pang Xiaonan, Liu Bailong. (2025). Impact of Competency-Base
 
 `q2 · i?` · `causal · r1`
 
-Cohort comparison of 128 trainees (64 per group) assessed via rotation completion exams on a 100-point scale; between-group difference tested with independent t tests. The experimental group scored "98.3 ± 1.9 vs. 97.7 ± 1.3, P < 0.05".
+Non-randomised comparison of two year cohorts, 128 trainees (64 from the 2023 cohort taught traditionally, 64 from the 2024 cohort taught with CBE-MDT), with no pre-intervention assessment, so the difference cannot be attributed to the teaching model rather than the cohort; assessed via rotation completion exams on a 100-point scale; between-group difference tested with independent t tests. The experimental group scored "98.3 ± 1.9 vs. 97.7 ± 1.3, P < 0.05".
 
 > "The experimental group showed significant improvements in final exam scores (98.3 ± 1.9 vs. 97.7 ± 1.3, P < 0.05) and higher satisfaction scores (95.92 ± 2.80 vs. 87.73 ± 3.35, P < 0.001)."
 

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: nischal-binod-gautam-2026
     resource: "https://doi.org/10.48550/arXiv.2604.27110"
@@ -24,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students reported gains in scientific communication (4.36), confidence discussing quantum concepts (4.18), structuring a longer scientific report (4.18), and readiness for future research (4.09) on a five-point scale. [→ Nischal Binod Gautam 2026](#nischal-binod-gautam-2026)
+`q2 i?` Students reported gains in scientific communication (4.30), confidence discussing quantum concepts (4.20), structuring a longer scientific report (4.20), and readiness for future research (4.10) on a five-point scale, as the item tables give them (the article's text gives 4.36, 4.18, 4.18 and 4.09). [→ Nischal Binod Gautam 2026](#nischal-binod-gautam-2026)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Nischal Binod Gautam, Enrique P. Blair. (2026). Beyond Project-Based Learning: C
 
 `q2 · i?` · `design · r2`
 
-Post-course descriptive survey of ten students (six graduate, four undergraduate) in 'Quantum Mechanics for Engineers'; item-level means on five-point Likert items. Students reported gains in "scientific communication (4.36)" and confidence (4.18); no inferential statistics were reported.
+Post-course descriptive survey of ten students (six graduate, four undergraduate) in 'Quantum Mechanics for Engineers'; item-level means on five-point Likert items. Students reported gains in "scientific communication (4.36)" and confidence (4.18) in the text; the article's item tables (Tables VIII–IX), whose response counts give the means, report 4.30 and 4.20 for the same items. No inferential statistics were reported.
 
 > "Students reported that the project increased their motivation to learn quantum mechanics (4.00), made them more engaged than traditional homework assignments (4.09), and improved their confidence in discussing quantum mechanics concepts (4.18). They also reported gains in scientific communication (4.36)"
 

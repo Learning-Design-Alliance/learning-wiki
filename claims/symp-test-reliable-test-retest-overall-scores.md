@@ -46,7 +46,7 @@ Test-retest analysis in a large sample retested 3–5 weeks after first assessme
 
 
 ## Related Claims
-- [SYMP Test performance correlates moderately and significantly with mathematics achievement in every grade of primary school, for both one-digit and two-digit comparison](symp-correlates-math-achievement-all-grades.md) — related
+- [SYMP Test performance correlates moderately and significantly with mathematics achievement across primary school, for one-digit comparison in Grades 1–6 and two-digit comparison in Grades 2–6](symp-correlates-math-achievement-all-grades.md) — related
 - [Spanish Math and Reading scores show high marginal reliability and moderate-to-strong test-retest stability, lowest for fall–spring and kindergarten](spanish-reliability-marginal-test-retest.md) — related
 - [Between-term score correlations are moderate and lowest for Phonological Awareness](spanish-foundational-skills-between-term-correlations.md) — related
 - [School VA mathematics scores show only moderate stability over two years in primary school (r = .34)](va-math-school-scores-moderate-two-year-stability.md) — related

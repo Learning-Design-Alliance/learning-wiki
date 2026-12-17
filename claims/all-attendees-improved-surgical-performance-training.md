@@ -47,7 +47,7 @@ Descriptive learning-curve result from the randomized crossover training trial (
 ## Related Claims
 - [AR training accelerates learning curves, with gains retained when AR is removed](ar-accelerates-learning-curve-retention.md) — related
 - [Trainees' performance plateaus by the fifth training attempt on the dVSS simulator](dvss-learning-curve-plateau-fifth-attempt.md) — related
-- [Augmented reality and 3D-printing simulation models improve surgical skill metrics and are cost-effective for resident training](ar-3d-printing-simulation-urology-resident-training.md) — related
+- [Augmented reality training improves surgical skill metrics, and 3D-printing models offer realistic, low-cost simulation, for resident training](ar-3d-printing-simulation-urology-resident-training.md) — related
 - [Time to complete the VR chest tube simulation decreases progressively across four trials (14.7 to 5.3 minutes)](vr-simulation-learning-curve-time-decrease.md) — a narrower finding that bears on this claim
 - [A postgraduate endodontic resident showed improvement in VR simulator performance metrics (target progress and accuracy) over 10 evaluated sessions of case-specific endodontic microsurgery rehearsal](vr-haptic-learning-curve-ems-resident.md) — a narrower finding that bears on this claim
 - [Surgical novices training with 3D monitors on an open-console robotic simulator consistently outperform the 2D group on efficiency parameters](3d-monitors-outperform-2d-efficiency-hugo-ras.md) — related

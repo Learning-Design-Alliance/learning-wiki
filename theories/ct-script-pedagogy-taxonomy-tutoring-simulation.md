@@ -40,7 +40,7 @@ The article derives a two-branch taxonomy classifying prospective teachers' Scra
 
 - [Most Prospective Teachers Produce Dynamic Simulations](../claims/most-prospective-teachers-produce-dynamic-simulations.md) [+M]
 - [Inquiry Simulations More Likely In Sciences](../claims/inquiry-simulations-more-likely-in-sciences.md) [+M]
-- [Exploration simulations increased with teaching age level and were concentrated in secondary science subjects](../claims/exploration-simulations-rise-with-age-and-science.md) [+W]
+- [Exploration simulations were more common among prospective middle and high school teachers than among preschool and elementary teachers, especially in science subjects](../claims/exploration-simulations-rise-with-age-and-science.md) [+W]
 
 ## Related Theories
 

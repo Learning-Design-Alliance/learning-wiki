@@ -47,7 +47,7 @@ Same computer-based learning experiment with think-aloud process data; the artic
 ## Related Claims
 - [Metacognitive prompts increase metacognitive learning events during a computer-based learning task](metacognitive-prompts-increase-metacognitive-learning-events.md) — related
 - [Process mining shows differences in the process models of prompted and unprompted learners, demonstrating the added value of activity order](process-models-differ-eg-cg-regulatory-patterns.md) — related
-- [Metacognitive prompting did not significantly change the overall frequency of metacognitive SRL activities in main categories and subcategories](prompting-no-overall-srl-frequency-difference.md) — related
+- [Metacognitive prompting did not significantly change the overall frequency of metacognitive SRL activities, though prompted learners showed more domain-general metacognitive SRL activities](prompting-no-overall-srl-frequency-difference.md) — related
 - [Prompted learners’ sequential SRL structure resembled traditional SRL models, using reflection more as an ending activity than unprompted learners](prompting-reflection-ending-activity-structure.md) — related
 - [Metacognitive prompting increases domain-general metacognitive SRL activities (goal specification and strategic planning) in young learners in a CBLE](prompting-increases-domain-general-metacognitive-srl.md) — related
 - [Metacognitive prompting did not significantly support young learners’ recall learning performance](prompting-no-recall-performance-effect.md) — related

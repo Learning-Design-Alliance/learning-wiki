@@ -41,7 +41,7 @@ The strategy implements the AI-GFCA stages in a role-play lesson: students first
 
 ## Claims
 
-- [AI-GFCA students show better pronunciation, fluency and IELTS speaking predictor scores than AI-C students, but intonation does not differ](../claims/ai-gfca-english-speaking-skills.md) [+W]
+- [AI-GFCA students show better pronunciation, fluency and IELTS speaking predictor scores than AI-C students, but no significant difference in intonation was detected](../claims/ai-gfca-english-speaking-skills.md) [+W]
 - [AI-GFCA students produce fewer L2 errors than AI-C students, with the advantage varying by error type and task](../claims/ai-gfca-fewer-l2-errors.md) [+W]
 - [Students using the AI-GFCA learning model outperform AI-supported conventional-learning peers in role-play performance at both measured tasks](../claims/ai-gfca-improves-role-play-performance.md) [+W]
 - [AI-GFCA students report better peer interaction, collaboration, form of interaction and provision of peer feedback, but reception of peer feedback does not differ](../claims/ai-gfca-interaction-mindset.md) [+W]

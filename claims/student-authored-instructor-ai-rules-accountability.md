@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A scaffolded participatory exercise in which students wrote rules governing the instructor's own AI use produced an accountability framework the instructor found more usable than institutional guidance"
-description: "A scaffolded participatory exercise in which students wrote rules governing the instructor's own AI use produced an accountability framework the instructor found more usable than institutional guidance"
+title: A scaffolded participatory exercise in which students deliberated on and endorsed rules, proposed by an AI-generated assignment, governing the instructor's own AI use produced an accountability framework the instructor found more usable than institutional guidance
+description: A scaffolded participatory exercise in which students deliberated on and endorsed rules, proposed by an AI-generated assignment, governing the instructor's own AI use produced an accountability framework the instructor found more usable than institutional guidance
 id: student-authored-instructor-ai-rules-accountability
 status: review
 generated:
@@ -28,11 +28,11 @@ sources:
     rigour: 2
 ---
 
-# A scaffolded participatory exercise in which students wrote rules governing the instructor's own AI use produced an accountability framework the instructor found more usable than institutional guidance
+# A scaffolded participatory exercise in which students deliberated on and endorsed rules, proposed by an AI-generated assignment, governing the instructor's own AI use produced an accountability framework the instructor found more usable than institutional guidance
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q1`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Handing students the task of articulating the rules under which AI is used, even a scaffolded task, produced a concrete accountability framework, and submitting to student-endorsed rules changed how AI was discussed in the room. [→ Yusuf Pisan 2026](#yusuf-pisan-2026)
@@ -46,7 +46,7 @@ Yusuf Pisan. (2026). Teaching Intro AI When the Tools Can Do the Homework: A Cou
 
 `q1 · i?` · `design · r2`
 
-Week-2 in-class exercise (The Algorithmic Professor?; 44 of 46 students present, nine group submissions) in which groups deliberated on instructor AI use and produced a Student Bill of AI Rights. The author reports the framework's usability as his own practitioner judgment, with no causal or learning-outcome claim.
+Week-2 in-class exercise (The Algorithmic Professor?; 44 of 46 students present, nine group submissions) in which groups deliberated on instructor AI use and produced a Student Bill of AI Rights; the provisions were proposed as examples by the AI-generated exercise and deliberated on and endorsed by students, which the author says was not students spontaneously inventing the bill. The author reports the framework's usability as his own practitioner judgment, with no causal or learning-outcome claim.
 
 > "handing students the task of articulating the rules under which AI is used in their course, even a scaffolded task, produced a concrete accountability framework that I found more usable than most institutional guidance, and the act of submitting myself to rules my students endorsed changed how AI was discussed in the room."
 

@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-16
 evidence_strength: weak
-newest_evidence: 2009
+newest_evidence: 2010
 sources:
   - id: conlin-2009
     resource: "https://doi.org/10.48550/arXiv.1003.0491"
-    title: "Conlin, L., Gupta, A., & Hammer, D. (2009). Where to find the mind: Identifying the scale of cognitive dynamics. [doi:10.48550/arXiv.1003.0491](https://doi.org/10.48550/arXiv.1003.0491)"
+    title: "Conlin, L., Gupta, A., & Hammer, D. (2010). Where to find the mind: Identifying the scale of cognitive dynamics. [doi:10.48550/arXiv.1003.0491](https://doi.org/10.48550/arXiv.1003.0491)"
     author: "Conlin, L., Gupta, A., & Hammer, D."
     q: 1
     i: "?"
@@ -24,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q1`
-> **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` A society-of-mind model of individual cognition is theoretically continuous with a mind-of-society model of social cognition; the difference is a matter of the scale of the dynamics of interest. [→ Conlin 2009](#conlin-2009)
@@ -33,7 +33,7 @@ sources:
 
 ### Conlin 2009
 
-Conlin, L., Gupta, A., & Hammer, D. (2009). Where to find the mind: Identifying the scale of cognitive dynamics. [doi:10.48550/arXiv.1003.0491](https://doi.org/10.48550/arXiv.1003.0491)
+Conlin, L., Gupta, A., & Hammer, D. (2010). Where to find the mind: Identifying the scale of cognitive dynamics. [doi:10.48550/arXiv.1003.0491](https://doi.org/10.48550/arXiv.1003.0491)
 
 `q1 · i?` · `theoretical · r3`
 

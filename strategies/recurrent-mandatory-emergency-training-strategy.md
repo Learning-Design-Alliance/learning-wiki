@@ -39,7 +39,7 @@ Participants' free-text responses and the follow-up survey repeatedly recommende
 
 ## Claims
 
-- [More than 70% of participants advocated for structured, mandatory, and simulation-based pediatric training](../claims/majority-advocate-mandatory-simulation-based-pediatric-training.md) [+W]
+- [More than 70% of surveyed prehospital emergency physicians advocated mandatory, regular practical training in pediatric emergency medicine](../claims/majority-advocate-mandatory-simulation-based-pediatric-training.md) [+W]
 - [Ten months after training, most follow-up respondents reported real emergency involvement and perceived benefits from the training in emergencies and in daily routines](../claims/follow-up-perceived-benefits-emergencies-and-routines.md) [+W]
 
 ## Related Strategies

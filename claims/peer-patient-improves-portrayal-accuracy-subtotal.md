@@ -47,5 +47,5 @@ Exploratory paired analysis of the complete data set (n = 23) of blinded assesso
 ## Related Claims
 - [Targeted education in patient role portrayal is associated with significantly higher overall portrayal scores in physiotherapy students' peer simulation](peer-patient-education-improves-overall-portrayal-scores.md) — a broader claim this one bears on
 - [Quality-of-portrayal (SP skills) sub-scores rose significantly from pre-test to post-test after Peer Patient education, in one single-group pre-post study](peer-patient-improves-portrayal-quality-subtotal.md) — related
-- [The purpose-developed portrayal instrument showed good inter-rater reliability, with ICCs of 0.62–0.82 across assessor pairs](portrayal-instrument-good-inter-rater-reliability.md) — related
+- [The purpose-developed portrayal instrument showed good inter-rater reliability, with ICCs of 0.62–0.82 for one assessor pair](portrayal-instrument-good-inter-rater-reliability.md) — related
 - [Seven of ten individual portrayal items improved significantly post-program, with three items improving non-significantly](individual-portrayal-items-seven-significant-improvements.md) — a narrower finding that bears on this claim

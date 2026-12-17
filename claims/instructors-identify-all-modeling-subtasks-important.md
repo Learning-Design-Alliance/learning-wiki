@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Instructors identify every Modeling Framework subtask as an important learning outcome for upper-division optics and electronics labs
-description: Instructors identify every Modeling Framework subtask as an important learning outcome for upper-division optics and electronics labs
+title: Instructors of optics and electronics labs, mostly upper-division, identify every Modeling Framework subtask as an important learning outcome
+description: Instructors of optics and electronics labs, mostly upper-division, identify every Modeling Framework subtask as an important learning outcome
 id: instructors-identify-all-modeling-subtasks-important
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-17
 sources:
   - id: dimitri-r-dounas-frazer-2018
     resource: "https://doi.org/10.1103/physrevphyseducres.14.020118"
@@ -20,11 +21,11 @@ sources:
     rigour: "?"
 ---
 
-# Instructors identify every Modeling Framework subtask as an important learning outcome for upper-division optics and electronics labs
+# Instructors of optics and electronics labs, mostly upper-division, identify every Modeling Framework subtask as an important learning outcome
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r?` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Each of the five modeling subtasks (making measurements, constructing models, making comparisons, proposing causes, enacting revisions) was identified as important by multiple optics and electronics instructors. [→ Dimitri R. Dounas-Frazer 2018](#dimitri-r-dounas-frazer-2018)
@@ -37,7 +38,7 @@ Dimitri R. Dounas-Frazer, Laura Ríos, Benjamin Pollard, Jacob T. Stanley, and H
 
 `q2 · i?` · `qualitative · r?`
 
-Interview study of 35 lab instructors (19 optics, 16 electronics); semistructured interviews coded with an a priori scheme derived from the Modeling Framework. Results show "every subtask was identified as important by multiple optics and electronics instructors" and no instructor named zero subtasks.
+Interview study of 35 lab instructors (19 optics, 16 electronics), whose courses were mostly upper-division (79% of optics, 63% of electronics) but also lower-division, mixed-division and one graduate-level course; semistructured interviews coded with an a priori scheme derived from the Modeling Framework. Results show "every subtask was identified as important by multiple optics and electronics instructors" and no instructor named zero subtasks.
 
 > "As shown in Fig. 2, every subtask was identified as important by multiple optics and electronics instructors. Every instructor said at least one subtask was important"
 

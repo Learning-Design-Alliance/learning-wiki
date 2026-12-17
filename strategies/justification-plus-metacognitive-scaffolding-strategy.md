@@ -42,7 +42,7 @@ Because the justification task alone produced superficial engagement and did not
 
 ## Claims
 
-- [Justifications for accepting flawed suggestions were dominated by vague endorsement and heuristic reasoning, and most students rejecting the fabricated suggestion did not notice the fabrication](../claims/justifications-reveal-superficial-evaluation-gaps.md) [+W]
+- [Justifications for accepting flawed suggestions were dominated by vague endorsement and heuristic reasoning, and most students who rejected the fabricated suggestion as contradicting their hypothesis did not notice the fabrication](../claims/justifications-reveal-superficial-evaluation-gaps.md) [+W]
 - [Requiring written justification reduces acceptance of flawed AI writing suggestions (65% to 41%) without reducing acceptance of sound suggestions (81% vs. 86%)](../claims/written-justification-reduces-flawed-suggestion-acceptance.md) [+M]
 - [Friction-based interventions may widen gaps because justification helps students apply domain knowledge they already have but does not support what they lack](../claims/friction-may-widen-domain-knowledge-gaps.md) [+W]
 

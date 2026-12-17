@@ -9,6 +9,7 @@ generated:
   at: 2026-10-22
 evidence_strength: weak
 newest_evidence: 2021
+source_checked: 2026-12-17
 sources:
   - id: charlotte-dignath-marcel-v-j-veenman-2021
     resource: "https://doi.org/10.1007/s10648-020-09534-0"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
-> **Currency** · newest study 2021 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Kistner et al. found teachers' direct instructional support strongly associated with students' use of self-regulation strategies. [→ Charlotte Dignath & Marcel V. J. Veenman 2021](#charlotte-dignath-marcel-v-j-veenman-2021)
@@ -46,7 +47,7 @@ Charlotte Dignath & Marcel V. J. Veenman. (2021). The Role of Direct Strategy In
 
 `q2 · i?` · `review · r2`
 
-Observation study using the ATES instrument examining teachers' direct and indirect promotion of SRL in relation to teachers' pedagogical beliefs. The review reports that "Teachers' direct instructional support was strongly associated with students' use of self-regulation strategies"; the study lacked student achievement data.
+A review of 17 classroom-observation studies; this entry gives its account of one of them, Kistner et al. (2015), an observation study using the ATES instrument examining teachers' direct and indirect promotion of SRL in relation to teachers' pedagogical beliefs. The review reports that "Teachers' direct instructional support was strongly associated with students' use of self-regulation strategies"; the study lacked student achievement data.
 
 > "Teachers' direct instructional support was strongly associated with students' use of self-regulation strategies."
 

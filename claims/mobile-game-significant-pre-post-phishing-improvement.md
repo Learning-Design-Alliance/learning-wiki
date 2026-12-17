@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Scores for participants who played the mobile anti-phishing game rose from pre-test to post-test when identifying phishing and legitimate websites, in one uncontrolled pre-post study
-description: Scores for participants who played the mobile anti-phishing game rose from pre-test to post-test when identifying phishing and legitimate websites, in one uncontrolled pre-post study
+title: Scores for participants who played the mobile anti-phishing game rose from pre-test to post-test when identifying phishing and legitimate websites, while a randomly assigned website-reading group barely changed, in one small two-group study
+description: Scores for participants who played the mobile anti-phishing game rose from pre-test to post-test when identifying phishing and legitimate websites, while a randomly assigned website-reading group barely changed, in one small two-group study
 id: mobile-game-significant-pre-post-phishing-improvement
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2013
+source_checked: 2026-12-17
 sources:
   - id: arachchilage-2013
     resource: "https://doi.org/10.20533/iji.1742.4712.2013.0083"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# Scores for participants who played the mobile anti-phishing game rose from pre-test to post-test when identifying phishing and legitimate websites, in one uncontrolled pre-post study
+# Scores for participants who played the mobile anti-phishing game rose from pre-test to post-test when identifying phishing and legitimate websites, while a randomly assigned website-reading group barely changed, in one small two-group study
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Mobile game participants' scores rose from a pre-test mean of 55.00 to a post-test mean of 84.00, a statistically significant pre-test to post-test difference (t(19)= -7.97, p<0.005 two-tailed). [→ Arachchilage 2013](#arachchilage-2013)
@@ -37,7 +38,7 @@ Arachchilage, N. A. G., Love, S., & Maple, C. (2013). Can a Mobile Game Teach Co
 
 `q2 · i?` · `causal · r2`
 
-Paired-samples t-test in the think-aloud user study comparing pre- and post-test scores of the 20 mobile game participants; the article reports "t(19)= -7.97, p<0.005 (two-tailed)" with means 55.00 (SD 17.911) and 84.00 (SD 13.139). No effect size is printed.
+Paired-samples t-test in the think-aloud user study comparing pre- and post-test scores of the 20 mobile game participants; the article reports "t(19)= -7.97, p<0.005 (two-tailed)" with means 55.00 (SD 17.911) and 84.00 (SD 13.139). Participants were randomly assigned to two groups of 20: the mobile game, or reading the APWG public education website, whose scores went from 60.00 to 62.50 (t(19)= -0.036); the article reports the two within-group tests and no direct between-group test. No effect size is printed.
 
 > "Participants who played the mobile game, scored 56 percent in the pre-test and 84percent in the post-test of identifying phishing or legitimate websites after playing the mobile game prototype (Table 4 and 5)."
 

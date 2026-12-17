@@ -40,7 +40,7 @@ A forward-looking recommendation from the discussion: because larger Indigenous 
 
 - [A higher proportion of Indigenous residents in a school's community predicts higher physics continuation rates and a smaller male-female gender gap in continuation](../claims/indigenous-community-share-higher-physics-continuation.md) [+W]
 - [Community demographics predict the overall physics continuation rate far better than they predict the male-female gender gap in continuation](../claims/demographics-predict-scr-better-than-gender-gap.md) [~W]
-- [Racial demographics other than Indigenous identity show no significant effect on the gender gap in physics continuation, including the proportion of Black residents](../claims/racial-demographics-null-gender-gap-effect.md) [~W]
+- [Community racial demographics other than the Indigenous proportion, including the proportion of Black residents, did not significantly predict the gender gap in physics continuation](../claims/racial-demographics-null-gender-gap-effect.md) [~W]
 - [Physics has the greatest attrition of any STEM stream: 66% of male and 81% of female grade 10 science students do not continue to grade 12 physics](../claims/physics-greatest-attrition-grade-10-to-12.md) [+W]
 
 ## Related Strategies

@@ -17,7 +17,7 @@ sources:
 # Instructors should provide opportunities for students to discuss the nature of science and attempts to redefine it, using locally relevant, non-confrontational activities
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (1 for, 2 mixed, 1 against) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (1 for, 2 mixed, 1 against) · 2 studies (2 design), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 The author's closing recommendation: instructors, especially of courses for non-science majors and current or future educators, should both clearly discuss the nature of science and "provide opportunities for students to think about and discuss together the nature of science and attempts to redefine science through ID or other movements." He argues the locally relevant and intentionally non-confrontational nature of the activity lets students engage without being put on the defensive.

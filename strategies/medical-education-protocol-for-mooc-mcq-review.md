@@ -41,7 +41,7 @@ The article's approach: because the medical health education literature "has an 
 - [Half of MCQs sampled from 18 MOOCs contain at least one item-writing flaw](../claims/half-mooc-mcqs-have-item-writing-flaws.md) [+M]
 - [Item-writing flaws are reported to compromise assessment reliability and validity with inconsistent effects](../claims/item-flaws-compromise-validity.md) [~W]
 - [Several MCQ item-writing flaws are identifiable programmatically without a human evaluator](../claims/programmatic-mcq-flaw-checks.md) [~W]
-- [47.08% of the 242 correct MCQs met all evaluated criteria and only four items exhibited three or more flaws](../claims/mcq-flaw-cooccurrence-121-pass-all.md) [+M]
+- [121 of the 242 correct MCQs (47.08% of all 257 generated) met all evaluated criteria and only four items exhibited three or more flaws](../claims/mcq-flaw-cooccurrence-121-pass-all.md) [+M]
 - [Two-distractor MCQs contain fewer item-writing flaws and more frequently have all distractors functional compared with three-distractor MCQs](../claims/two-distractor-items-fewer-flaws-more-functional.md) [+M]
 
 ## Related Strategies

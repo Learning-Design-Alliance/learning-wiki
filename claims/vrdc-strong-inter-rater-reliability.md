@@ -47,7 +47,7 @@ Inter-rater reliability analysis of VRDC consensus ratings from two trained asse
 
 ## Related Claims
 - [VRDC assessments showed no significant correlation with 270-degree evaluations for decision-making or cooperation](vrdc-no-convergence-decision-making-cooperation.md) — related
-- [The purpose-developed portrayal instrument showed good inter-rater reliability, with ICCs of 0.62–0.82 across assessor pairs](portrayal-instrument-good-inter-rater-reliability.md) — related
+- [The purpose-developed portrayal instrument showed good inter-rater reliability, with ICCs of 0.62–0.82 for one assessor pair](portrayal-instrument-good-inter-rater-reliability.md) — related
 - [The developed BLS assessment shows high overall inter-rater reliability (ICC = 0.84) across professional, student and peer assessors](bls-checklist-assessment-high-overall-icc-084.md) — related
 - [OSAUS scale shows strong inter-rater reliability (ICC 0.720) for assessing ultrasound HMD competence](osaus-hmd-inter-rater-reliability-icc-0720.md) — related
 - [Assessment reliability was high: intra-rater ICCs of 0.98 and 0.79 and inter-rater ICCs of 0.92 and 0.73](osats-assessor-reliability-iccs.md) — related

@@ -49,7 +49,7 @@ Explicit instruction in evaluating online information — including lateral read
 
 ## Subclaims
 
-`q2 i?` In a district-wide field study, high school government students taught lateral reading in six 50-minute lessons grew significantly more than matched-control peers in judging the credibility of digital content. The abstract reports no effect size. [→ Wineburg et al. 2022](#wineburg-et-al-2022)
+`q2 i?` In a district-wide field study, high school government students taught lateral reading in six 1-hour lessons grew significantly more than matched-control peers in judging the credibility of digital content. The abstract reports no effect size. [→ Wineburg et al. 2022](#wineburg-et-al-2022)
 
 `q3 i?` In a small pilot in which four university course sections were randomly assigned, two 75-minute lessons on fact-checker heuristics made treatment students significantly more likely than controls to gain from pretest to a posttest given five weeks later. [→ McGrew et al. 2019](#mcgrew-et-al-2019)
 
@@ -63,7 +63,7 @@ Wineburg, S., Breakstone, J., McGrew, S., Smith, M. D., & Ortega, T. (2022). Lat
 
 `q2 · quasi-experiment, matched control design` · `i? · no effect size in abstract` · `n=499 students (271 treatment, 228 control)` · `causal · r?`
 
-The researchers gave teachers professional development, and the teachers then taught six 50-minute lessons on [lateral reading](../strategies/lateral-reading.md) inside a required high school government course in an urban district. Lateral reading means leaving an unfamiliar website to search the open web before trusting the site. Students in treatment classrooms (n = 271) were compared with matched peers in regular classrooms (n = 228), using a multilevel linear mixed model. Treatment students grew significantly more in their ability to judge the credibility of digital content. The ERIC abstract calls the design a matched control design, while the authors' project page calls it cluster-randomized; it is coded here by the abstract, the more conservative reading.
+The researchers gave teachers professional development, and the teachers then taught six 1-hour lessons across three months on [lateral reading](../strategies/lateral-reading.md) inside a required high school government course in an urban district. Lateral reading means leaving an unfamiliar website to search the open web before trusting the site. Students in treatment classrooms (n = 271) were compared with matched peers in regular classrooms (n = 228), using a multilevel linear mixed model. Treatment students grew significantly more in their ability to judge the credibility of digital content. The abstract calls the design a "matched/control design" and the analysis "cluster-randomized, repeated-measures"; it does not say that classrooms were randomly assigned, so the study is coded as a quasi-experiment, the more conservative reading.
 
 ### McGrew et al. 2019
 

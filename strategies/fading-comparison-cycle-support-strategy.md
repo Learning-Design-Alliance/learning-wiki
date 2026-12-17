@@ -43,7 +43,7 @@ The article's implementation strategy is to begin with explicit instructions and
 ## Claims
 
 - [After comparison-cycle instruction, students were far more likely to identify and correctly interpret disagreements between their data and a physical model, sustained into a sophomore lab course](../claims/comparison-cycles-model-critique.md) [+W]
-- [Repeatedly instructed and graded comparison cycles in an introductory physics lab led over half of students to keep proposing or making changes to their experimental methods even after instructions were removed](../claims/comparison-cycles-sustained-method-changes.md) [+W]
+- [After repeatedly instructed and graded comparison cycles in an introductory physics lab, over half of students kept proposing or making changes to their experimental methods once instructions were removed, against almost none in the previous year's cohort](../claims/comparison-cycles-sustained-method-changes.md) [+W]
 - [Explicit week-2 scaffolding alone did not produce large behavioural change; the gains developed over repeated cycles across the course](../claims/support-alone-insufficient-behavioural-change.md) [+W]
 
 ## Related Strategies

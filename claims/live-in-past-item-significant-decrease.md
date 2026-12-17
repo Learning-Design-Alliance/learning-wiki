@@ -66,4 +66,4 @@ Control-group Friedman and post-hoc tests on the same item showed "a significant
 ## Related Claims
 - [The stinginess item 'Many old people are stingy and hoard their money and possessions' decreased significantly in the combined sample, marginally in the intervention group, and not significantly in the control group](stingy-hoard-item-mixed-decrease.md) — related
 - [The social-contact item 'I personally would not want to spend much time with an old person' improved only marginally, with the decrease occurring between mid- and post-test](prefer-not-spend-time-item-marginal.md) — related
-- [Weekly intergenerational phone contact with older adults improved college students' attitudes toward aging on the majority of Fraboni Scale of Ageism items](weekly-intergenerational-calls-improve-attitudes-aging.md) — related
+- [College students making weekly phone calls with older adults showed better mean scores on most Fraboni Scale of Ageism items, with only three items significant or marginally significant and no advantage shown for the reminiscence intervention over a sham-call control](weekly-intergenerational-calls-improve-attitudes-aging.md) — related

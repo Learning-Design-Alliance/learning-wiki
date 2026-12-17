@@ -8,19 +8,19 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-12-12
 evidence_strength: moderate
-newest_evidence: 2003
+newest_evidence: 2008
 sources:
-  - id: nokes-and-vanlehn-2003
-    resource: "https://www.learnlab.org"
-    title: "Timothy J. Nokes, Kurt VanLehn. (2003). Bridging Principles and Examples through Analogy and Explanation. https://www.learnlab.org"
+  - id: nokes-and-vanlehn-2008
+    resource: "https://doi.org/10.22318/icls2008.3.100"
+    title: "Timothy J. Nokes, Kurt VanLehn. (2008). Bridging Principles and Examples through Analogy and Explanation. In *Proceedings of the 8th International Conference of the Learning Sciences (ICLS 2008)*, Vol. 3, 100. [doi:10.22318/icls2008.3.100](https://doi.org/10.22318/icls2008.3.100)"
     author: Timothy J. Nokes, Kurt VanLehn
     q: 3
     i: 2
     kind: causal
     rigour: 2
-  - id: nokes-and-vanlehn-2003-2
-    resource: "https://www.learnlab.org"
-    title: "Timothy J. Nokes, Kurt VanLehn. (2003). Bridging Principles and Examples through Analogy and Explanation. https://www.learnlab.org"
+  - id: nokes-and-vanlehn-2008-2
+    resource: "https://doi.org/10.22318/icls2008.3.100"
+    title: "Timothy J. Nokes, Kurt VanLehn. (2008). Bridging Principles and Examples through Analogy and Explanation. In *Proceedings of the 8th International Conference of the Learning Sciences (ICLS 2008)*, Vol. 3, 100. [doi:10.22318/icls2008.3.100](https://doi.org/10.22318/icls2008.3.100)"
     author: Timothy J. Nokes, Kurt VanLehn
     q: 3
     i: 2
@@ -32,27 +32,27 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2003 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Students prompted to self-explain or to compare and contrast worked examples showed higher multiple-choice conceptual scores than the reading condition, with Cohen's d of .45 and .48 respectively. [→ Nokes and VanLehn 2003](#nokes-and-vanlehn-2003)
-`q3 i2` High learners in the explanation condition averaged .59 (d = .45) on the multiple-choice conceptual test. [→ Nokes and VanLehn 2003 (2)](#nokes-and-vanlehn-2003-2)
+`q3 i2` Students prompted to self-explain or to compare and contrast worked examples showed higher multiple-choice conceptual scores than the reading condition, with Cohen's d of .45 and .48 respectively; these comparisons are of the upper half of learners in each condition (a median split on practice-problem scores, n = 13 per group), not of all participants. [→ Nokes and VanLehn 2008](#nokes-and-vanlehn-2008)
+`q3 i2` High learners in the explanation condition averaged .59 (d = .45) on the multiple-choice conceptual test. [→ Nokes and VanLehn 2008 (2)](#nokes-and-vanlehn-2008-2)
 
 ## Evidence
 
-### Nokes and VanLehn 2003
+### Nokes and VanLehn 2008
 
-Timothy J. Nokes, Kurt VanLehn. (2003). Bridging Principles and Examples through Analogy and Explanation. https://www.learnlab.org
+Timothy J. Nokes, Kurt VanLehn. (2008). Bridging Principles and Examples through Analogy and Explanation. In *Proceedings of the 8th International Conference of the Learning Sciences (ICLS 2008)*, Vol. 3, 100. [doi:10.22318/icls2008.3.100](https://doi.org/10.22318/icls2008.3.100)
 
 `q3 · i2` · `causal · r2`
 
-Discussion of a randomized between-subjects classroom experiment reports that both the self-explanation and analogy groups showed conceptual learning gains beyond the traditional worked example group on the multiple-choice test, with printed effect sizes d = .45 and d = .48, i.e. "Cohen's d effect size scores of .45 and .48 respectively".
+Discussion of a randomized between-subjects classroom experiment reports that both the self-explanation and analogy groups showed conceptual learning gains beyond the traditional worked example group on the multiple-choice test, with printed effect sizes d = .45 and d = .48 for the high learners (the upper half of each condition by a median split on practice-problem scores, n = 13 per condition), i.e. "Cohen's d effect size scores of .45 and .48 respectively".
 
 > "Both the self-explanation and analogy groups showed conceptual learning gains beyond the traditional worked example group on the multiple-choice test (Cohen's d effect size scores of .45 and .48 respectively)."
 
-### Nokes and VanLehn 2003 (2)
+### Nokes and VanLehn 2008 (2)
 
-Timothy J. Nokes, Kurt VanLehn. (2003). Bridging Principles and Examples through Analogy and Explanation. https://www.learnlab.org
+Timothy J. Nokes, Kurt VanLehn. (2008). Bridging Principles and Examples through Analogy and Explanation. In *Proceedings of the 8th International Conference of the Learning Sciences (ICLS 2008)*, Vol. 3, 100. [doi:10.22318/icls2008.3.100](https://doi.org/10.22318/icls2008.3.100)
 
 `q3 · i2` · `causal · r2`
 

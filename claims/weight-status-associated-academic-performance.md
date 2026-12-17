@@ -54,4 +54,4 @@ Regression analysis in the cross-sectional study; normal-weight coefficient 4.63
 - [Unfit boys with obesity and unfit overweight girls have significantly lower odds of high academic achievement than fit, normal-weight peers](unfit-obese-boys-overweight-girls-lower-odds.md) — related
 - [Chances of achieving the highest academic level rose by 165% in mathematics and 484% in Slovak language for fit normal-weight boys versus unfit boys with obesity](chance-increase-165-484-percent-fit-normal-boys.md) — related
 - [Objectively measured physical activity shows no significant association with academic achievement in children with overweight/obesity](physical-activity-no-association-academic-achievement.md) — related
-- [Obesity is associated with lower maths attainment in adolescent girls but not younger girls or boys](obesity-associated-lower-maths-adolescent-girls.md) — a narrower finding that bears on this claim
+- [Obesity is associated with lower maths attainment in adolescent girls, while the evidence for preschool-aged girls and for boys is null or mixed](obesity-associated-lower-maths-adolescent-girls.md) — a narrower finding that bears on this claim

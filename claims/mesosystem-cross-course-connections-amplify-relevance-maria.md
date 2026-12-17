@@ -68,7 +68,7 @@ In the paramecium resistive-force activity, Maria reasoned from osmosis that the
 - [Domain Context](../learner-variables/domain-context.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [A life-science student with initially high physics anxiety can come to report using physics to reason through everyday phenomena, contrasting the common deterioration of relevance beliefs](contrasting-case-student-finds-physics-relevant-in-daily-life.md) — related
+- [In one case study, a life-science student who began with high physics anxiety later reported using physics to reason through everyday phenomena, in contrast to the common deterioration of relevance beliefs](contrasting-case-student-finds-physics-relevant-in-daily-life.md) — related
 - [Course design and participatory structures can impact a student's sense of relevance with lasting effects after the course](course-design-participatory-structures-impact-relevance-nicole.md) — related
 - [Disciplinary identity shapes the nature of students' real-world physics connections, with concurrent life-science coursework enabling cross-disciplinary connections](disciplinary-identity-shapes-physics-connections.md) — possibly the same claim (merge candidate)
 - [Life-science students rarely think of or talk about physics in everyday life yet make a variety of connections to the real world](life-science-students-rarely-think-physics-but-connect.md) — related

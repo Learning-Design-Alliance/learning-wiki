@@ -42,7 +42,7 @@ The article recommends that children whose behavioral problems prompt referral f
 ## Claims
 
 - [Preschool First Step was implemented with high fidelity and was feasible and socially acceptable for children at risk for ASD and their teachers and parents](../claims/first-step-fidelity-feasibility-asd-risk.md) [+W]
-- [Parents of children at risk for ASD reported significantly greater reductions in autism symptoms and gains in empathy after First Step, with medium-to-large but non-significant effects on communication and cooperation](../claims/first-step-parent-reported-asd-outcomes.md) [+W]
+- [Parents of children at risk for ASD reported significantly greater reductions in autism symptoms and gains in empathy after First Step, with medium but non-significant effects on communication and cooperation](../claims/first-step-parent-reported-asd-outcomes.md) [+W]
 - [Preschool First Step reduced teacher-reported ASD symptoms and problem behaviors in children at risk for ASD, with Hedges' g from -0.65 to -1.12](../claims/first-step-reduces-teacher-reported-asd-symptoms.md) [+W]
 - [In a responder analysis, 38% of intervention versus 7% of control children recovered or improved on parent-reported autism symptoms, a non-significant difference](../claims/first-step-responder-analysis-asd-risk.md) [+W]
 

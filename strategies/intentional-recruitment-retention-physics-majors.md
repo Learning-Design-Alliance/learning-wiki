@@ -44,7 +44,7 @@ The article recommends that increasing physics majors, especially women, "would 
 ## Claims
 
 - [Physics and computer science have the lowest representation of women among the majors studied, with about 20% women in physics](../claims/physics-lowest-women-representation.md) [+W]
-- [Female faculty mentors, role models, and supportive peers provided reassurance and comfort that helped a woman physics major persist](../claims/female-mentorship-supports-persistence-women-physics.md) [+W]
+- [A woman physics major described a female faculty mentor and a female TA as sources of support, and said a friend as lab partner would have kept her in a lab course she dropped](../claims/female-mentorship-supports-persistence-women-physics.md) [+W]
 - [Perceived condescension from male professors activated stereotype threat for a woman physics major, reducing her sense of belonging and discouraging her from asking questions](../claims/condescension-stereotype-threat-disengagement.md) [+W]
 
 ## Related Strategies

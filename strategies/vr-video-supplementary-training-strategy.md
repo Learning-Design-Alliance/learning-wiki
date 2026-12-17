@@ -44,7 +44,7 @@ The article's own resolution is that virtual reality is "viable as a learning to
 
 - [Participant reception of VR-modified video was polarized: 2D viewers reported higher average enjoyment, knowledge gained, and engagement, while exactly half of 3D viewers preferred VR to traditional lecture](../claims/polarized-reception-vr-vs-2d-video.md) [~W]
 - [Oral placement therapists viewing unmodified 2D lecture video scored higher on a knowledge test than those viewing modified stereoscopic 3D VR video (92.00% vs 77.80% average)](../claims/vr-video-lower-knowledge-test-than-2d-lecture.md) [-W]
-- [3D virtual-reality lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](../claims/kockro-3d-lecture-noninferior-rated-better.md) [+W]
+- [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](../claims/kockro-3d-lecture-noninferior-rated-better.md) [+W]
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](../claims/immersion-cost-benefit-transfer-motivation.md) [+W]
 - [A randomized controlled trial found VR and conventional 2D approaches both improved orthognathic diagnosis and treatment planning understanding with no significant difference between groups](../claims/vr-versus-conventional-orthognathic-planning-no-difference.md) [+W]
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](../claims/immersion-principle-no-vr-benefit.md) [-W]

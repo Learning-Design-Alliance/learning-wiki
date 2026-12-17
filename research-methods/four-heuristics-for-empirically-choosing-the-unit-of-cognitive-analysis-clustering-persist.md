@@ -30,4 +30,4 @@ The article proposes four heuristics for grounding the choice of cognitive unit 
 -
 
 ## Key Sources
-- Conlin, L., Gupta, A., & Hammer, D. (2009). Where to find the mind: Identifying the scale of cognitive dynamics. https://scholar.google.com/scholar?q=Where+to+find+the+mind+Identifying+the+scale+of+cognitive+dynamics. [doi:10.48550/arxiv.1003.0491](https://doi.org/10.48550/arxiv.1003.0491)
+- Conlin, L., Gupta, A., & Hammer, D. (2010). Where to find the mind: Identifying the scale of cognitive dynamics. https://scholar.google.com/scholar?q=Where+to+find+the+mind+Identifying+the+scale+of+cognitive+dynamics. [doi:10.48550/arxiv.1003.0491](https://doi.org/10.48550/arxiv.1003.0491)

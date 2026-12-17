@@ -22,7 +22,7 @@ sources:
 # Self-Regulated Learning
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 347 claims (172 for, 160 mixed, 15 against) · 261 studies (81 causal, 77 associational, 34 review, 24 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 62 of 261 report an effect size · 326 claims rest on one study
+> **Evidence** · 347 claims (172 for, 160 mixed, 15 against) · 261 studies (81 causal, 77 associational, 34 review, 24 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 63 of 261 report an effect size · 326 claims rest on one study
 
 ## Description
 Self-Regulated Learning (SRL) explains learning as a cyclical process in which learners set goals, choose strategies, monitor progress, and reflect on outcomes in order to improve later performance. Rather than treating learning as passive reception, SRL emphasizes that effective learners actively manage attention, effort, strategy use, and feedback across time.

@@ -39,10 +39,10 @@ The article recommends that healthcare providers convert conventional pre-proced
 
 ## Claims
 
-- [Simulated animated video education improved sleep quality more than conventional education in digestive endoscopy patients at post-education and one-month follow-up](../claims/animated-video-improves-sleep-quality-endoscopy.md) [+W]
+- [Digestive endoscopy patients given simulated animated video education had better sleep-quality scores than those given conventional education at post-education and one-month follow-up](../claims/animated-video-improves-sleep-quality-endoscopy.md) [+W]
 - [Simulated animated video education reduced anxiety more than conventional education in digestive endoscopy patients at post-education and one-month follow-up](../claims/animated-video-reduces-anxiety-endoscopy.md) [+W]
 - [Simulated animated video education reduced disease uncertainty more than conventional education in digestive endoscopy patients at post-education and one-month follow-up](../claims/animated-video-reduces-disease-uncertainty-endoscopy.md) [+W]
-- [Both conventional and animated video education reduced uncertainty, anxiety, and improved sleep over time, with no baseline differences on these measures](../claims/both-education-forms-improve-patient-outcomes.md) [~W]
+- [Uncertainty, anxiety and sleep-problem scores fell over time in patients given conventional or animated video education, with no baseline differences, in a retrospective cohort that cannot show the education caused the decreases](../claims/both-education-forms-improve-patient-outcomes.md) [~W]
 - [The pipeline feasibly produces coherent, synchronized educational videos from textbook queries, integrating retrieval, image generation, animation, and speech](../claims/feasible-synchronized-video-generation-from-textbook-queries.md) [+W]
 
 ## Related Strategies

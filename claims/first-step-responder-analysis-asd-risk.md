@@ -69,7 +69,7 @@ Teacher-report responder analysis in the same subsample using the Reliable Chang
 - [Learning Disabilities and Developmental Differences](../learner-variables/learning-disabilities.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Parents of children at risk for ASD reported significantly greater reductions in autism symptoms and gains in empathy after First Step, with medium-to-large but non-significant effects on communication and cooperation](first-step-parent-reported-asd-outcomes.md) — related
+- [Parents of children at risk for ASD reported significantly greater reductions in autism symptoms and gains in empathy after First Step, with medium but non-significant effects on communication and cooperation](first-step-parent-reported-asd-outcomes.md) — related
 - [Preschool First Step reduced teacher-reported ASD symptoms and problem behaviors in children at risk for ASD, with Hedges' g from -0.65 to -1.12](first-step-reduces-teacher-reported-asd-symptoms.md) — related
 - [Parent-reported outcomes for the PFS ADHD-risk subsample improved in the medium range for both home-setting symptoms and social functioning](pfs-medium-parent-reported-effects-home-setting.md) — related
 - [Parents of children at risk of ASD reported significantly greater reductions in autism symptoms and improved empathy after First Step, with non-significant medium effects on communication and cooperation](first-step-parent-reported-outcomes-asd-risk.md) — related

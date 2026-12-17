@@ -26,7 +26,7 @@ A secure, governed UK database linking medical students' and postgraduate traine
 
 ### Claims
 - [Gender differences appear in progression outcomes and workplace-based assessments, including ARCP outcomes, milestone ratings, feedback language and granted autonomy, with direction varying by specialty and rater](../claims/gender-progression-workplace-assessment-gaps.md) [+W]
-- [Lower socioeconomic background, older age, graduate-entry and non-professional parental background are associated with lower MRCS pass rates and more non-satisfactory ARCP outcomes](../claims/socioeconomic-age-background-attainment-gaps.md) [+W]
+- [Lower socioeconomic background, older age, graduate-entry and non-professional parental background are associated with lower MRCS pass rates, and lower socioeconomic background and older age with more non-satisfactory ARCP outcomes](../claims/socioeconomic-age-background-attainment-gaps.md) [+W]
 - [Evidence on gender gaps in surgical examination pass rates is mixed, with lower female MRCS pass rates in some UK studies but no differences in several other examinations](../claims/gender-exam-pass-rate-gaps-mixed.md) [+W]
 - [Female trainees report fewer operative cases and less operative experience than male trainees in several surgical specialties](../claims/gender-surgical-case-volume-gaps.md) [+W]
 - [After adjusting for sociodemographic covariates and medical school clustering, odds of passing MRCP Part 1 at first sitting are greater for men and graduate-entry candidates and lower with increasing age, for minority ethnic candidates and for gateway-year candidates](../claims/mrcp-part1-model1-adjusted-odds.md) [+W]

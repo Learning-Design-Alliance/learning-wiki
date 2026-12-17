@@ -8,11 +8,12 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-21
 evidence_strength: weak
-newest_evidence: 2024
+newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: bayu-setiaji-2024
-    resource: "https://doi.org/10.1186/s42779-022-00134-7"
-    title: "Bayu Setiaji, Pramudya Wahyu Pradana, Febrina Siska Widyaningtyas, Purwoko Haryadi Santoso, Yusman Wiyatmo, Heru Kuswanto. (2024). The Physics of Gudeg: Learning the Mechanics and Thermal Properties Using Collaborative Project based Activities for the High School Physics. https://doi.org/10.1186/s42779-022-00134-7"
+    resource: "https://doi.org/10.48550/arXiv.2604.03326"
+    title: "Bayu Setiaji, Pramudya Wahyu Pradana, Febrina Siska Widyaningtyas, Purwoko Haryadi Santoso, Yusman Wiyatmo, Heru Kuswanto. (2026). The Physics of Gudeg: Learning the Mechanics and Thermal Properties Using Collaborative Project based Activities for the High School Physics. arXiv. [doi:10.48550/arXiv.2604.03326](https://doi.org/10.48550/arXiv.2604.03326). Published version: *Physics Education, 61*(3), 035030 (2026), [doi:10.1088/1361-6552/ae5eec](https://doi.org/10.1088/1361-6552/ae5eec)"
     author: Bayu Setiaji, Pramudya Wahyu Pradana, Febrina Siska Widyaningtyas, Purwoko Haryadi Santoso, Yusman Wiyatmo, Heru Kuswanto
     q: 1
     i: "?"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The article acknowledges that no empirical data currently measures the model's effect on intended learning outcomes or long-term retention, and identifies obtaining such data as a direction for future research. [→ Bayu Setiaji 2024](#bayu-setiaji-2024)
@@ -33,7 +34,7 @@ sources:
 
 ### Bayu Setiaji 2024
 
-Bayu Setiaji, Pramudya Wahyu Pradana, Febrina Siska Widyaningtyas, Purwoko Haryadi Santoso, Yusman Wiyatmo, Heru Kuswanto. (2024). The Physics of Gudeg: Learning the Mechanics and Thermal Properties Using Collaborative Project based Activities for the High School Physics. https://doi.org/10.1186/s42779-022-00134-7
+Bayu Setiaji, Pramudya Wahyu Pradana, Febrina Siska Widyaningtyas, Purwoko Haryadi Santoso, Yusman Wiyatmo, Heru Kuswanto. (2026). The Physics of Gudeg: Learning the Mechanics and Thermal Properties Using Collaborative Project based Activities for the High School Physics. arXiv. [doi:10.48550/arXiv.2604.03326](https://doi.org/10.48550/arXiv.2604.03326). Published version: *Physics Education, 61*(3), 035030 (2026), [doi:10.1088/1361-6552/ae5eec](https://doi.org/10.1088/1361-6552/ae5eec)
 
 `q1 · i?` · `design · r1`
 

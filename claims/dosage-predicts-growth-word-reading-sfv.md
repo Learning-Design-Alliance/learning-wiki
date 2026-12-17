@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Dosage predicted growth in WIAT-III Word Reading, intervention regular word reading, and SfV in the SfV condition only
-description: Dosage predicted growth in WIAT-III Word Reading, intervention regular word reading, and SfV in the SfV condition only
+title: Dosage predicted growth in intervention regular word reading and, in the SfV condition only, in SfV, and was a near-significant predictor of WIAT-III Word Reading growth
+description: Dosage predicted growth in intervention regular word reading and, in the SfV condition only, in SfV, and was a near-significant predictor of WIAT-III Word Reading growth
 id: dosage-predicts-growth-word-reading-sfv
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: dunn-2025
     resource: "https://doi.org/10.1177/00222194241297058"
@@ -28,11 +29,11 @@ sources:
     rigour: 2
 ---
 
-# Dosage predicted growth in WIAT-III Word Reading, intervention regular word reading, and SfV in the SfV condition only
+# Dosage predicted growth in intervention regular word reading and, in the SfV condition only, in SfV, and was a near-significant predictor of WIAT-III Word Reading growth
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2`–`r3` · `q3`
-> **Currency** · newest study 2025 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Dosage was a near-significant predictor of WIAT-III Word Reading growth (p = .054) and a significant predictor of intervention regular word reading (p = .023) across both interventions. [→ Dunn 2025](#dunn-2025)
@@ -56,7 +57,7 @@ Dunn, K., Georgiou, G. K., Savage, R., & Parrila, R. (2025). Efficacy of Small-G
 
 `q3 · i?` · `causal · r2`
 
-The same models showed "Dosage also predicted the growth of SfV in the SfV-taught condition only (p = .04"), with both 95% CIs above zero; dosage was nonsignificant for all other outcomes.
+The same models showed "Dosage also predicted the growth of SfV in the SfV-taught condition only (p = .04"), with both 95% CIs above zero. Apart from this result, the significant effect on intervention regular word reading (p = .023) and the near-significant one on WIAT-III Word Reading (p = .054), dosage "was a nonsignificant predictor of all other effects in all other outcome measures."
 
 > "Dosage also predicted the growth of SfV in the SfV-taught condition only (p = .04, here with 95% both CIs above zero)."
 

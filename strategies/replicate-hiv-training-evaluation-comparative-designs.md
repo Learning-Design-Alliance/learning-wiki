@@ -38,7 +38,7 @@ The article recommends that replicas of this study be conducted once similar tra
 
 ## Claims
 
-- [Bachelor of Nursing students who completed an HIV and AIDS education programme at a selected KwaZulu-Natal university perceived knowledge gains across HIV topics, with prevention strategies highest (88.4%) and palliative care lowest (54.1%)](../claims/hiv-aids-programme-perceived-knowledge-gains.md) [+M]
+- [Bachelor of Nursing students receiving an HIV and AIDS education programme at a selected KwaZulu-Natal university perceived knowledge gains across HIV topics, with prevention strategies highest (88.4%) and palliative care lowest (54.1%)](../claims/hiv-aids-programme-perceived-knowledge-gains.md) [+M]
 
 ## Related Strategies
 

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-17
 sources:
   - id: fabros-2023
     resource: "https://doi.org/10.29333/iji.2023.16128a"
@@ -32,11 +33,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
-> **Currency** · newest study 2023 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Scheffe post hoc tests showed the pretested graphic-organizer group (T1) scored significantly higher than the pretested control group (C1) on the posttest. [→ Fabros 2023](#fabros-2023)
-`q2 i?` Scheffe post hoc tests showed the non-pretested control group (C1) scored significantly lower than the non-pretested treatment group (T2), and T2 scored significantly higher than C2. [→ Fabros 2023 (2)](#fabros-2023-2)
+`q2 i?` Scheffe post hoc tests showed the pretested control group (C1) scored significantly lower than the non-pretested treatment group (T2) (p = 0.000), and T2 scored significantly higher than the non-pretested control group (C2) (p = 0.006). [→ Fabros 2023 (2)](#fabros-2023-2)
 
 ## Evidence
 
@@ -56,7 +57,7 @@ Fabros, B. G., & Ibañez, E. D. (2023). Effectiveness of utilizing graphic organ
 
 `q2 · i?` · `causal · r2`
 
-Scheffe post hoc comparisons involving the non-pretested groups found "C1 and T2 is significant (p = 0.000 which is  p < 0.05), and T2 and C2 was significant (p = 0.006 which is  p < 0.05)."
+Scheffe post hoc comparisons involving the non-pretested treatment group (T2) found "C1 and T2 is significant (p = 0.000 which is  p < 0.05), and T2 and C2 was significant (p = 0.006 which is  p < 0.05)."
 
 > "C1 and T2 is significant (p = 0.000 which is  p < 0.05), and T2 and C2 was significant (p = 0.006 which is  p < 0.05)."
 

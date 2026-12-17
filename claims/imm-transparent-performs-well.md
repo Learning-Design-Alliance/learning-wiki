@@ -48,4 +48,4 @@ The IMM was constructed based on attentional anchors found in a prior qualitativ
 ## Related Claims
 - [Students' horizontal or vertical gaze patterns on the graph area of single histograms are indicative of their task-specific strategies for estimating the mean](gaze-patterns-indicate-histogram-strategies.md) — related
 - [The machine learning algorithm and the interpretable mathematical model identified the same task-solving strategies from students' gaze data](mla-imm-identify-same-strategies.md) — related
-- [Decision trees achieve competitive accuracy with black-box models (LR, RF, SVM), which performed slightly better but lack interpretability](dt-competitive-with-black-box-classifiers.md) — related
+- [Decision trees achieve accuracy competitive with LR, RF and SVM, which performed slightly better but are less interpretable (RF and SVM black-box, LR partially explainable)](dt-competitive-with-black-box-classifiers.md) — related

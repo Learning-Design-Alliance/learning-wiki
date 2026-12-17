@@ -9,6 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-17
 sources:
   - id: marschalek-julian-2021
     resource: "https://doi.org/10.1007/s00404-021-06159-8"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In the practice-based group, OSATS scores and cup-application accuracy remained comparable from first to second post-training test, whereas in the theory-based group they deteriorated significantly over time. [→ Marschalek Julian 2021](#marschalek-julian-2021)
@@ -46,7 +47,7 @@ Marschalek Julian, Kuessel Lorenz, Stammler-Safar Maria, Kiss Herbert, Ott Johan
 
 `q3 · i?` · `causal · r2`
 
-RCT comparing first and second post-training tests 4–8 weeks apart in 62 randomized maternity staff. Table 2 prints significant deterioration p-values for the theory group (e.g., specific score p 0.016) versus stable practice-group scores (p 0.703, 0.403).
+RCT comparing first and second post-training tests 4–8 weeks apart in 62 randomized maternity staff. Table 2's first-versus-second post-training p-values show significant deterioration in the theory group (distance to flexion point p 0.004, global score p 0.001, specific score p 0.001) and none in the practice group (p 0.197, 0.403, 0.703).
 
 > "In the practice-based training group, global and specific OSATS scores, as well as distance of cup application to the flexion point remained comparable over time (Table 2). In contrast, in the theory-based practice group, global and specific OSATS scores, as well as distance of cup application to the flexion all deteriorated significantly over time (Table 2)."
 

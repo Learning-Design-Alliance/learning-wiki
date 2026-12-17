@@ -49,7 +49,7 @@ Authors' interpretation (type e) of the quasi-experimental results, offered as a
 - [Time and Continuity](../learner-variables/time-and-continuity.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [Adding a guest lecturer to deliver video summaries negates the recall benefit of those summaries](guest-lecturer-summaries-negate-recall-benefit.md) — related
+- [Video summaries delivered by a guest lecturer, with a change of setting, did not show the recall benefit that summaries from the usual lecturer did](guest-lecturer-summaries-negate-recall-benefit.md) — related
 - [Lecturer-generated summaries spliced into online video lectures improve student recall of lecture content on quizzes](lecturer-generated-summaries-improve-video-recall.md) — related
 - [Students perceive lecturer-generated summaries in video lectures as helpful for review, note-taking, and maintaining attention](student-perceptions-of-video-summaries-positive.md) — related
 - [Computer-based distractions (phone calls, texts, emails, notifications) do not significantly impair comprehension of lecture videos at 1x or 2x speed](on-screen-distractions-no-comprehension-cost.md) — related

@@ -54,4 +54,4 @@ A first-grade intervention for at-risk students targeting "the conceptual and pr
 -
 
 ## Key Sources
-- Bailey, D. H., Fuchs, L. S., Gilbert, J. K., Geary, D. C., & Fuchs, D. F. (2018). Prevention: Necessary but Insufficient? A Two-Year Follow-Up of Effective First-Grade Mathematics Intervention. Child Development. https://doi.org/10.1111/cdev.13175
+- Bailey, D. H., Fuchs, L. S., Gilbert, J. K., Geary, D. C., & Fuchs, D. (2020). Prevention: Necessary but insufficient? A 2-year follow-up of an effective first-grade mathematics intervention. Child Development, 91(2), 382–400. https://doi.org/10.1111/cdev.13175

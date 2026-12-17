@@ -48,7 +48,7 @@ Descriptive process report from the intervention-delivery section of the randomi
 ## Related Claims
 - [An adaptive COVID-19 simulation intervention increased heart rate variability (reduced physiologic stress) in emergency physicians during clinical shifts immediately following the intervention](adaptive-simulation-reduced-physiologic-stress-hrv.md) — related
 - [Post-intervention self-reported state anxiety (STAI) did not significantly differ between the simulation-intervention and control groups](stai-no-difference-post-simulation.md) — related
-- [Iterative refinement across ten academic cycles improved scenario fidelity, debriefing structure, and CR alignment](iterative-refinement-ten-academic-cycles.md) — related
+- [Iterative refinement across ten academic cycles targeted scenario fidelity, debriefing structure, and CR alignment, without an evaluation of outcomes](iterative-refinement-ten-academic-cycles.md) — related
 - [Moderator engagement evolved from structured, formal guidance toward informal, personalized, and more complex dialogue over the cycles](moderator-engagement-progression-informal-complex.md) — related
 - [Bennett et al.'s qualitative study found university instructors' design process is top-down, breadth-first, iterative, responsive, and reflective](university-instructor-design-process-characteristics.md) — related
 - [No COVID-19 cases were reported among participants in the month after the simulation activity](no-covid-cases-after-simulation.md) — related

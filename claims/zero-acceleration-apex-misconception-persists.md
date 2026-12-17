@@ -45,7 +45,7 @@ Item-level pre-posttest analysis in the discussion section. The article reports 
 
 
 ## Related Claims
-- [Tracker-based computer laboratory lessons produce large within-group learning gains on toss-up and free fall kinematics for secondary students](tracker-lessons-large-kinematics-gains.md) — a broader claim this one bears on
+- [Secondary students taught with Tracker-based computer laboratory lessons showed large within-group pre-post gains on toss-up and free fall kinematics](tracker-lessons-large-kinematics-gains.md) — a broader claim this one bears on
 - [Application items on higher initial velocity and lower gravitational acceleration showed near-zero and negative gains (Q7 +4%, Q8 -10%)](tracker-q7-q8-application-items-not-improved.md) — related
 - [Probeware affords measurement of acceleration at the cart's highest point after an upward push, permitting the fallacy that acceleration is zero there to be addressed](probeware-turning-point-acceleration-affordance.md) — related
 - [The zero-velocity/zero-acceleration misconception at maximum height was virtually absent in this sample](absence-zero-velocity-acceleration-misconception.md) — reports the opposite

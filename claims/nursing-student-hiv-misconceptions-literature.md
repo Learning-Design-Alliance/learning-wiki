@@ -59,7 +59,7 @@ The article reports this figure from studies it cites (Dharmalingam et al. 2015;
 
 
 ## Related Claims
-- [Bachelor of Nursing students who completed an HIV and AIDS education programme at a selected KwaZulu-Natal university perceived knowledge gains across HIV topics, with prevention strategies highest (88.4%) and palliative care lowest (54.1%)](hiv-aids-programme-perceived-knowledge-gains.md) — related
+- [Bachelor of Nursing students receiving an HIV and AIDS education programme at a selected KwaZulu-Natal university perceived knowledge gains across HIV topics, with prevention strategies highest (88.4%) and palliative care lowest (54.1%)](hiv-aids-programme-perceived-knowledge-gains.md) — related
 - [The dietetics curriculum in Indonesian schools provides inadequate opportunities for students to learn about and interact with PLHIV, with HIV taught only within other courses](dietetic-curriculum-inadequate-hiv-opportunities-indonesia.md) — related
 - [Lecturers bar dietetic students from caring for HIV-positive patients during clerkship, citing danger and fear of contagion](lecturers-bar-students-from-plhiv-clerkship.md) — related
 - [Lecturers' restrictive teaching practices risk transmitting stigma to students and doing harm to stigma-reduction efforts](lecturer-practices-transmit-stigma-intergenerational.md) — related

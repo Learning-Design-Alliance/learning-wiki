@@ -49,7 +49,7 @@ Second mediation model controlling for prior knowledge (operational sense assess
 
 ## Related Claims
 - [The basketball context yields higher-level verbal reasoning than the color mixing context, mediating better fraction outcomes](basketball-context-better-verbal-reasoning-fractions.md) — related
-- [Providing empirical feedback in the digital fraction environment shows no effect on strategies or fraction understanding](no-empirical-feedback-effect-fraction-inquiry.md) — related
+- [Providing empirical feedback in the digital fraction environment showed no significant effect on strategies or fraction understanding](no-empirical-feedback-effect-fraction-inquiry.md) — related
 - [Prompting mandatory use of digital fraction-bar tools improves fifth graders' fraction understanding indirectly via higher-level visual and verbal strategies](mandatory-digital-tool-prompts-fraction-conceptual-change.md) — related
 - [Academic vocabulary, verbal reasoning, nonverbal reasoning, and working memory directly predict sixth-grade geometric and fraction skills](advanced-linguistic-direct-effects-geometry-fractions.md) — related
 - [Verbal reasoning quality predicts fraction conceptual knowledge, whereas visual representation quality alone does not](verbal-reasoning-predicts-fraction-knowledge.md) — related

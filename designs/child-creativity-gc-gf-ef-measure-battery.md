@@ -40,7 +40,7 @@ The study administered a battery measuring creativity, crystallized (Gc) and flu
 
 - [Creativity, crystallized intelligence, fluid intelligence and executive functions are all correlated in children aged 8 to 13](../claims/cognitive-variables-creativity-correlations-children.md) [+W]
 - [After controlling for children's level of intelligence, only shifting and inhibition make a significant contribution to creativity](../claims/shifting-inhibition-unique-creativity-contribution-children.md) [+W]
-- [The effect of crystallized intelligence on children's creativity is mediated by shifting](../claims/shifting-mediates-gc-creativity-children.md) [+W]
+- [In a cross-sectional model, the relationship between crystallized intelligence and children's creativity is mediated by shifting](../claims/shifting-mediates-gc-creativity-children.md) [+W]
 - [In children, shifting is a more powerful predictor of creativity than fluid and crystallized intelligence](../claims/shifting-stronger-creativity-predictor-than-intelligence.md) [+W]
 - [Updating ability strongly predicts fluid intelligence, while shifting and inhibition do not significantly predict it.](../claims/updating-predicts-fluid-intelligence-not-shifting-inhibition.md) [+W]
 - [Updating ability, together with openness, explains a substantial part of the shared variance between fluid intelligence and creativity.](../claims/updating-explains-intelligence-creativity-shared-variance.md) [+W]

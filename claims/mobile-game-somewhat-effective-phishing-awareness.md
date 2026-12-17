@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-05
 sources:
   - id: arachchilage-2016
     resource: "https://doi.org/10.48550/arXiv.1610.09511"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r?` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The mixed-method evaluation of the deployed mobile game prototype found it somewhat effective in enhancing users' phishing awareness. [→ Arachchilage 2016](#arachchilage-2016)
@@ -46,7 +47,7 @@ Second study evaluating the game design framework through the prototype deployed
 
 ## Related Claims
 - [The mobile game was more effective than traditional online learning at teaching computer users to identify fraudulent websites](mobile-game-more-effective-than-website-learning.md) — related
-- [Scores for participants who played the mobile anti-phishing game rose from pre-test to post-test when identifying phishing and legitimate websites, in one uncontrolled pre-post study](mobile-game-significant-pre-post-phishing-improvement.md) — a narrower finding that bears on this claim
+- [Scores for participants who played the mobile anti-phishing game rose from pre-test to post-test when identifying phishing and legitimate websites, while a randomly assigned website-reading group barely changed, in one small two-group study](mobile-game-significant-pre-post-phishing-improvement.md) — a narrower finding that bears on this claim
 - [Playing the mobile phishing-identification game significantly improved participants' phishing avoidance behaviour from pre-test to post-test](mobile-phishing-game-improves-avoidance-behaviour.md) — a narrower finding that bears on this claim
 - [After game training, all participants based legitimacy judgements on the URL, whereas pre-test participants used incorrect strategies such as judging professional design](url-inspection-strategy-shift-after-game.md) — a narrower finding that bears on this claim
 - [In the evaluation study the game condition showed the greatest improvement in total correctness, by 29%, with N=20 in all conditions](game-condition-greatest-improvement-29-percent.md) — related

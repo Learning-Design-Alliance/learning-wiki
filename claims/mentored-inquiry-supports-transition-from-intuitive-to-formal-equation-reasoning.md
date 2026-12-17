@@ -52,7 +52,7 @@ This is a single-case ethnography; every finding here describes one student's tr
 
 - [Guidance during inquiry learning improves post-inquiry learning outcomes (d = 0.50)](guidance-improves-inquiry-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - (none yet linked)
-- [A demonstration-plus-guided-inquiry-plus-computational-model sequence helped most students predict increasing gravitational-wave frequency, but only about half predicted increasing amplitude](guided-inquiry-computational-model-overcomes-amplitude-misconception.md) — related
+- [After a demonstration and guided-inquiry worksheet most students predicted increasing gravitational-wave frequency but only about half predicted increasing amplitude, a misconception the authors report a computational model and class discussion then addressed](guided-inquiry-computational-model-overcomes-amplitude-misconception.md) — related
 - [Repeating one short lesson six times with small groups gave the mentee repeated opportunities to review and modify her classroom management strategies and build confidence](repeated-short-lessons-scaffold-mentee-behaviour-management.md) — related
 - [A structured feedback-and-reflection cycle (pre-lesson plan review, immediate verbal comments, written feedback, take-up time, and open-ended questioning) supported the mentee's reflective development](structured-feedback-reflection-cycle-mentoring.md) — related
 - [Embodied dance improvisation supports physics engagement and sense-making](embodied-dance-improvisation-supports-physics-engagement-and-sensemaking.md) — related
@@ -65,7 +65,7 @@ This is a single-case ethnography; every finding here describes one student's tr
 - [Online concept-mapping behaviour may play a critical role in transforming verbal-discourse knowledge into deep-level co-construction; Type 3's lowest behavioural knowledge construction accompanied its lowest performance](online-behaviour-transforms-discourse-knowledge.md) — related
 - [Linguistic-level discourse analysis of students restating animation descriptions in their own words documents collaborative behavior and informs task redesign](karlsson-linguistic-discourse-analysis-restating.md) — related
 - [Textual evidence for interpretive claims appeared in whole-class discussion but students struggled to reason about why evidence supported claims](evidence-in-discussion-but-reasoning-struggle.md) — related
-- [Skill develops through engaging in the target activity itself, not through mechanistic drill of isolated components](skill-develops-through-engagement-not-drill.md) — related
+- [Skill develops through engaging in the target activity itself; drill of isolated components serves only to perfect what is already in place](skill-develops-through-engagement-not-drill.md) — related
 - [In a pilot with 29 introductory radiation physics students, students reported that the pinch-and-spread gesture helped them feel wavelength and amplitude, with amplitude receiving the highest mean rating of 4.59](ar-pinch-gesture-students-feel-wavelength-amplitude-pilot.md) — related
 - [In the pilot, 93% of students found controlling the wave in the air natural and 86% reported feeling more engaged and focused than in regular learning](ar-gesture-control-felt-natural-and-increased-engagement-pilot.md) — related
 - [Sequenced explicit instruction then guided independent learning: students benefit from explicit instruction early and guided independence as fluency develops](sequenced-explicit-then-independent-learning.md) — related

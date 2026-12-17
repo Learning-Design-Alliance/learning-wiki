@@ -43,7 +43,7 @@ The article evaluates a curriculum intervention by combining a concept inventory
 - [ICB students outperformed peers in upper-level physiology the following year, with no significant differences in the other four upper-level courses](../claims/icb-longitudinal-physiology-outperformance.md) [+W]
 - [ICB students scored in the top quintile of 15 years of historical MCAT content posttest performance, indicating no sacrifice in content knowledge](../claims/icb-mcat-top-quintile-content-knowledge.md) [+W]
 - [Taking only a single semester of the ICB curriculum did not harm student performance relative to peers](../claims/icb-single-semester-no-harm.md) [+W]
-- [Students using the ICB inquiry textbook achieved significantly higher Biology Concept Inventory gains than peers using a traditional textbook, in all six topic categories](../claims/icb-textbook-bci-gains-all-categories.md) [+W]
+- [Students using the ICB inquiry textbook achieved significantly higher overall Biology Concept Inventory gains than peers using a traditional textbook, with a greater percentage increase in all six topic categories](../claims/icb-textbook-bci-gains-all-categories.md) [+W]
 - [Within the ICB course, students in the bottom quartile of online textbook use scored significantly lower on course exams than top-quartile users](../claims/icb-textbook-use-dosage-exam-correlation.md) [+W]
 
 ## Related Strategies

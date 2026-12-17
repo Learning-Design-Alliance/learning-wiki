@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Semantic abilities indirectly predict word decoding efficiency in children with dyslexia via phonological awareness and rapid naming
-description: Semantic abilities indirectly predict word decoding efficiency in children with dyslexia via phonological awareness and rapid naming
+title: "Semantic abilities are indirectly associated with word decoding efficiency in children with dyslexia: the total indirect effect is significant, and the path through phonological awareness is, while the printed interval for the path through rapid naming includes zero"
+description: "Semantic abilities are indirectly associated with word decoding efficiency in children with dyslexia: the total indirect effect is significant, and the path through phonological awareness is, while the printed interval for the path through rapid naming includes zero"
 id: semantics-indirect-word-decoding-dyslexia
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-10-17
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-17
 sources:
   - id: van-rijthoven-r-2018
     resource: "https://doi.org/10.1002/dys.1597"
@@ -20,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Semantic abilities indirectly predict word decoding efficiency in children with dyslexia via phonological awareness and rapid naming
+# Semantic abilities are indirectly associated with word decoding efficiency in children with dyslexia: the total indirect effect is significant, and the path through phonological awareness is, while the printed interval for the path through rapid naming includes zero
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In children with dyslexia, semantics was indirectly related to word decoding efficiency through phonological awareness and rapid naming, with a significant total indirect effect. [→ van Rijthoven R 2018](#van-rijthoven-r-2018)
+`q2 i?` In children with dyslexia, semantics was indirectly related to word decoding efficiency with a significant total indirect effect; the indirect path through phonological awareness had a confidence interval excluding zero, but the printed interval for the path through rapid naming [−0.3197, 0.0560] includes zero. A cross-sectional mediation model cannot show cause. [→ van Rijthoven R 2018](#van-rijthoven-r-2018)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ van Rijthoven R, Kleemans T, Segers E, Verhoeven L. (2018). Beyond the phonologi
 
 `q2 · i?` · `associational · r2`
 
-Regression-based mediation analysis (Hayes PROCESS, 5,000 bootstrap cycles) with word decoding as dependent variable in 55 Dutch children with dyslexia, covariates verbal working memory, perceptual organization, and age. The "total indirect effect of semantics was significant"; model R2 = 0.691.
+Regression-based mediation analysis (Hayes PROCESS, 5,000 bootstrap cycles) with word decoding as dependent variable in 55 Dutch children with dyslexia, covariates verbal working memory, perceptual organization, and age. The "total indirect effect of semantics was significant"; model R2 = 0.691. The authors describe indirect effects via both PA and RAN, but the printed 95% CI for the RAN path includes zero, so only the PA path is statistically established as printed.
 
 > "Indirect effects of semantics were found via PA (ab = 0.1712, SE = 0.0615, 95% CI [0.0478, 0.2945]) and RAN (ab = −0.1879, SE = 0.0657, 95% CI [ −0.3197, 0.0560]). The total indirect effect of semantics was significant (0.0421, SE = 0.0173, 95% CI [0.0162, 0.0856])."
 

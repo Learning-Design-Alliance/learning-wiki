@@ -96,7 +96,7 @@ Parallel RCT (n=40 medical students) tracked across 10 ex vivo cholecystectomy s
 - [AR-assisted training improves GOALS Global scores in novice laparoscopic learners](ar-training-improves-goals-global-laparoscopic.md) — related
 - [Simulation-based training can significantly shorten learning curves for technical skills compared to traditional clinical training alone](simulation-shortens-learning-curves.md) — related
 - [Exposure to AI-assisted training did not impair students' independent radiographic interpretation when AI support was removed](ai-training-did-not-impair-independent-interpretation.md) — related
-- [Augmented reality and 3D-printing simulation models improve surgical skill metrics and are cost-effective for resident training](ar-3d-printing-simulation-urology-resident-training.md) — a broader claim this one bears on
+- [Augmented reality training improves surgical skill metrics, and 3D-printing models offer realistic, low-cost simulation, for resident training](ar-3d-printing-simulation-urology-resident-training.md) — a broader claim this one bears on
 - [All participants improved their surgical performance over the course of the training sessions](all-attendees-improved-surgical-performance-training.md) — related
 - [The training effect on agreement with experts (MAD) was not maintained at the 2-week follow-up once the training resource was withdrawn](oracles-mad-effect-not-maintained-two-weeks.md) — related
 - [No augmented reality application for medical training has completed a full validation process, and no follow-up studies on skill retention or clinical improvement could be identified](no-ara-completed-full-validation-process.md) — reports the opposite

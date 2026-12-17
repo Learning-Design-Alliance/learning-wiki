@@ -53,4 +53,4 @@ Quasi-experimental group comparison on reasoning; experimental n = 138, control 
 - [Problem solving strategy is more effective than the scientific approach for students' mathematical creativity](problem-solving-strategy-more-effective-creativity.md) — related
 - [Problem solving strategy is more effective than the scientific approach for students' ability to solve mathematical problems](problem-solving-strategy-more-effective-problem-solving.md) — related
 - Tenth-grade mathematics students taught with a problem-solving approach significantly outperformed students taught by expository strategy on a post-test — related
-- [Regression analysis indicates a significant positive effect of the scientific approach on problem-solving ability](regression-positive-effect-scientific-approach-problem-solving.md) — related
+- [In a one-group study, scientific-approach scores significantly and positively predicted problem-solving ability in a regression, an association that cannot show the approach caused the improvement](regression-positive-effect-scientific-approach-problem-solving.md) — related

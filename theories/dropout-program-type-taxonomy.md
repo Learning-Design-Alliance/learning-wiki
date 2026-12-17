@@ -43,7 +43,7 @@ The review organizes the dropout intervention literature into a set of program t
 
 - [Dropout Program Type Effectiveness](../claims/dropout-program-type-effectiveness.md) [+M]
 - [Dropout prevention and intervention programs increase the odds of school completion, with an average odds ratio of 1.63](../claims/dropout-programs-or-163-completion.md) [+M]
-- [Implementation quality, shorter program duration, and community-based delivery are associated with lower dropout among treated students](../claims/implementation-duration-community-moderators.md) [+M]
+- [In an interim 2011 meta-regression, implementation quality, shorter program duration and community-based delivery were associated with larger dropout-program effects; the final review confirmed only implementation quality](../claims/implementation-duration-community-moderators.md) [+M]
 - [Unpublished status and higher method quality are associated with smaller estimated effects of dropout programs](../claims/method-variables-smaller-dropout-effects.md) [+M]
 
 ## Related Theories

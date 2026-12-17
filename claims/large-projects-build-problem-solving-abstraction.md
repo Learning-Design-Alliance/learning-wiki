@@ -52,4 +52,4 @@ Interview findings from Results I on the novice-to-journeyman transition. The an
 ## Related Claims
 - [Scaffolding must be balanced: too little led to confusion and overload, while too much reduced opportunities for critical thinking](scaffolding-balance-confusion-versus-critical-thinking.md) — related
 - [Interdisciplinary studio collaboration deepened students' disciplinary skills while exposing them to cross-disciplinary skills](interdisciplinary-collab-deepens-disciplinary-and-cross-disciplinary-skills.md) — related
-- [Project-based computational courses from the third semester onward, including their social group-work elements, drove students' initial transition from novice to journeyman computational competence](project-based-courses-drive-first-pcl-transition.md) — related
+- [Students' retrospective accounts associate their initial transition from novice to journeyman computational competence with project-based computational courses from the third semester onward, especially their social group-work elements](project-based-courses-drive-first-pcl-transition.md) — related

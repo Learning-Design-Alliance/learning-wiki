@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Interviewed students reported learning the most in the student-defined project lab, and 75% would assign it over the other remote lab types"
-description: "Interviewed students reported learning the most in the student-defined project lab, and 75% would assign it over the other remote lab types"
+title: "Interviewed students reported learning the most in the student-defined project lab; 75% would assign the project lab and the other 25% a mix of the project and virtual-experiment labs"
+description: "Interviewed students reported learning the most in the student-defined project lab; 75% would assign the project lab and the other 25% a mix of the project and virtual-experiment labs"
 id: claim-project-lab-learned-most-interviews
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2020
+source_checked: 2026-12-17
 sources:
   - id: saumya-shivam-and-kasey-wagoner-2020
     resource: "https://doi.org/10.48550/arXiv.2008.04499"
@@ -36,11 +37,11 @@ sources:
     rigour: 2
 ---
 
-# Interviewed students reported learning the most in the student-defined project lab, and 75% would assign it over the other remote lab types
+# Interviewed students reported learning the most in the student-defined project lab; 75% would assign the project lab and the other 25% a mix of the project and virtual-experiment labs
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · qualitative `r2` · `q1`
-> **Currency** · newest study 2020 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-17 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` All but one interviewed student said they learned the most in the project lab, attributing this to understanding every detail and being involved in every step. [→ Saumya Shivam and Kasey Wagoner 2020](#saumya-shivam-and-kasey-wagoner-2020)

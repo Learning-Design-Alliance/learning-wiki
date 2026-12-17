@@ -48,4 +48,4 @@ Observational analysis of 252 live deliveries with non-vigorous neonates (of 319
 ## Related Claims
 - [Adequate stimulation in live deliveries was high at baseline and did not change significantly with training](live-delivery-stimulation-high-baseline-no-change.md) — related
 - [Stimulation, suction, proper PPV rate, and time to completion of key neonatal resuscitation tasks did not show a statistically significant change from weeks 4 to 8 in one uncontrolled pre-post study during simulation training](no-change-stimulation-suction-ppv-rate-timing-simulation.md) — related
-- [In one uncontrolled pre-post study, during eight months of in-situ simulation training, nurses' proper neck extension, PPV with chest rise, and heart rate assessment in simulated neonatal resuscitations rose significantly from week 4 to week 8](pronto-training-improves-simulated-nr-skills.md) — related
+- [In one uncontrolled study comparing week 4 with week 8 of in-situ simulation training, nurses' proper neck extension, PPV with chest rise, and heart rate assessment in simulated neonatal resuscitations rose significantly](pronto-training-improves-simulated-nr-skills.md) — related

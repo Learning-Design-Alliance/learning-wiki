@@ -47,6 +47,6 @@ Post-assessment (N = 18) administered to UNLV introductory-physics undergraduate
 ## Related Claims
 - [High school participants' coding confidence rose with the curriculum, with 67% reporting intermediate-level confidence after Notebooks 2 and 3 versus 33% beginner-level confidence after Notebook 1](gw-explorer-coding-confidence-gains-high-school.md) — related
 - [After an after-school GW Explorer workshop, 89% of post-survey high school respondents correctly identified gravitational waves as spacetime perturbations and 78% reported increased interest in astrophysics](gw-explorer-high-school-post-survey-gains.md) — related
-- [Students in both pilots singled out interactive real-time waveform plotting and parameter exploration as the components most responsible for building understanding and computational comfort](gw-explorer-visualization-driven-learning.md) — related
+- [Students in both pilots singled out interactive real-time plotting as the component most responsible for building understanding and computational comfort, with undergraduates also naming parameter exploration](gw-explorer-visualization-driven-learning.md) — related
 - [Pre-survey baselines show high astronomy familiarity but low prior exposure to gravitational waves and neutron stars in both cohorts](gw-explorer-pre-survey-baselines.md) — related
 - [A research topic at the forefront of active neutron-star research can be tractable for an undergraduate student](frontier-research-tractable-undergrad-level.md) — related

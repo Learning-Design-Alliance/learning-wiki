@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-10-24
 evidence_strength: moderate
-newest_evidence: 2018
+newest_evidence: 2019
 sources:
-  - id: amy-bennett-2018
+  - id: amy-bennett-2019
     resource: "https://doi.org/10.1037/edu0000318"
-    title: "Amy Bennett, Matthew Inglis and Camilla Gilmore. (2018). The Cost of Multiple Representations: Learning Number Symbols with Abstract and Concrete Representations. https://doi.org/10.1037/edu0000318"
+    title: "Amy Bennett, Matthew Inglis and Camilla Gilmore. (2019). The Cost of Multiple Representations: Learning Number Symbols with Abstract and Concrete Representations. Journal of Educational Psychology, 111(5), 847-860. https://doi.org/10.1037/edu0000318"
     author: Amy Bennett, Matthew Inglis and Camilla Gilmore
     q: 3
     i: "?"
@@ -24,16 +24,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Across three experiments, children learning from multiple concrete representations performed worse on symbolic comparison than those learning from a single consistent representation. [→ Amy Bennett 2018](#amy-bennett-2018)
+`q3 i?` Across three experiments, children learning from multiple concrete representations performed worse on symbolic comparison than those learning from a single consistent representation. [→ Amy Bennett 2019](#amy-bennett-2019)
 
 ## Evidence
 
-### Amy Bennett 2018
+### Amy Bennett 2019
 
-Amy Bennett, Matthew Inglis and Camilla Gilmore. (2018). The Cost of Multiple Representations: Learning Number Symbols with Abstract and Concrete Representations. https://doi.org/10.1037/edu0000318
+Amy Bennett, Matthew Inglis and Camilla Gilmore. (2019). The Cost of Multiple Representations: Learning Number Symbols with Abstract and Concrete Representations. Journal of Educational Psychology, 111(5), 847-860. https://doi.org/10.1037/edu0000318
 
 `q3 · i?` · `causal · r2`
 

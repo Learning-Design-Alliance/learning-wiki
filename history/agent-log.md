@@ -5,6 +5,53 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-17 (later) · Known errors fixed; arXiv joins the monthly refresh; a size budget for the site
+
+The maintainer asked to fix the wiki's known errors, then for a clearer plan for the OpenAlex articles with
+arXiv in the monthly refresh and pruning to stay under GitHub Pages' 1 GB.
+
+**Load-bearing failures: 691 open items on 632 claims, now 1.** The 2026-12-15 design linking made about
+7,900 claims load-bearing and most were judged for the first time. Twelve agents read every item against its
+source (the article where cached or fetchable, else Crossref and the abstract) under the runbook in
+`eval/load-bearing/README.md`: 515 fixed, 69 fixed and then dismissed, 106 dismissed as the judge's error or
+the wrong text (175 dismissals in `reviewed.ndjson`), 195 claims retitled with slugs kept. A re-judge of the
+edited claims left 54; a second round took them to 1, which needs the article
+(`pair-c-scaffolding-shows-mixed-evidence-for-emergent-phenomena-instruction`: the page reports p = .059-.095,
+the abstract says "significantly improves"; every copy refused automated access). What was wrong, most often:
+years and author lists from OpenAlex instead of Crossref, figures and words not in the source, causal wording
+on associations, `i` codes without a printed effect size (and printed ones coded `i?`), titles stretched past
+the finding, and DOIs belonging to another paper.
+
+**Wrong DOIs, wiki-wide.** The triage found 17 DOIs pointing at another work (an ACM template placeholder,
+a food-science paper for a physics one, companion papers swapped). A further pass replaced them on 88 pages,
+each replacement checked in Crossref or DataCite on title, first author and year, then worked the citation
+checks: DOI collisions 18 to 0, invented titles to 6 formatting-only variants, split citation conflicts 22 to 6.
+2,158 link texts on other pages that repeated a changed claim title were updated.
+
+**Other counts taken to zero:** 21 unmarked claim citations (claim links filed under Related Designs or Related
+Strategies, now with markers and real titles); `i` codes without a printed statistic; 11 cross-folder
+collisions (6 recorded as different objects, 5 folded across kinds: BIOME, e-GAL, ORaClES, WoT4EDP,
+rapid-cycle deliberate practice); two pages whose author name carried a control character.
+
+**arXiv in the monthly refresh.** export.arxiv.org's robots.txt refuses automated clients, so the refresh
+reads DataCite, which registers every arXiv paper with its categories, abstract and creation date, through the
+snapshot's filter and the subject-only rescreen. First run: 148 new since 2026-09-16, 77 passed. OpenAlex's
+refresh now splits a year past 10,000 results into months; its first run found 1,703 new papers naming a
+synthesis or a trial, 1,301 passed. Both queues wait for the monthly run.
+
+**Size budget** (`scripts/sweep/README.md`). A long-tail claim's evidence, discussion and related claims are
+kept out of Pagefind's index: a full build measured 728 MB (876 MB on 2026-12-16) with the index at 193 MB
+(347 MB). Search matches a claim on its title, header lines and subclaims. Tier B pruning
+(`scripts/prune_tier_b.py`) is built and piloted, not run: claims on one study coded q2 or below that no
+design-side page cites (20,700 after exemptions), judged by two models on whether a designer could act on
+them; the pilot removed 65 of 299. Above 950 MB after both, the long tail has to move hosts.
+
+**Left for a person:** the PAIR-C article; slugs that now contradict their retitled claims (listed in the
+retitles files of this session); evidence headings that keep an old year so their anchors hold; three
+claims whose only work has no DOI (Yurt 2022; the EEF Menzies report, as EEF is not on the evaluation-
+organisation list; Dejonckheere's IEJEE version); two works with two live DOIs (Raaijmakers 2003,
+Turaev 2026); 79 "fill" citation conflicts for `standardize_citations.py`.
+
 ## 2026-12-17 · Monthly source refresh built; first run reads 223 new PubMed Central articles
 
 The maintainer asked how articles published since the last scan get in, then asked for a monthly refresh,

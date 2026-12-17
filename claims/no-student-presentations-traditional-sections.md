@@ -48,6 +48,6 @@ Comparison of RIOT interaction categories between the SJSU lab and recitation ob
 - [Collaboration](../learner-variables/collaboration.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Compared to UC Davis CLASP, both SJSU courses showed much higher Not Interacting time in small-group mode, and SJSU students never shared ideas or presented, leading the author to conclude neither course could fairly be classified as interactive](sjsu-less-interactive-than-clasp.md) — related
+- [Compared to UC Davis CLASP, both SJSU courses showed much higher Not Interacting time in small-group mode, and SJSU students were never given the opportunity to share ideas, never presented lab findings and rarely presented to each other, leading the author to conclude neither course could fairly be classified as interactive](sjsu-less-interactive-than-clasp.md) — related
 - [Instructor observing of students is a major distinguishing factor between traditional lab/recitation settings and the reformed CLASP curriculum](observing-distinguishes-traditional-from-clasp.md) — related
 - [Peer support and classroom participation are not statistically significant predictors of outcomes under the personalized learning mode](pal-peer-support-classroom-participation-null.md) — related

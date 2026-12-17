@@ -47,7 +47,7 @@ Secondary-outcome comparison (Table 4) in the RCT; the authors attribute the gap
 ## Related Claims
 - [Both simulator-based and traditional training significantly improved residents' routine mid-trimester fetal ultrasound performance in a randomized controlled trial](sbme-and-traditional-training-both-improve-obstetric-ultrasound-scores.md) — related
 - [Simulation-based training transferred to real clinical settings: the simulator group improved on assessments with pregnant volunteers from 53.5 ± 8.8 to 74.1 ± 12.0](sbme-transfers-to-real-clinical-obstetric-ultrasound-performance.md) — related
-- [Simulator assessment scores correlate strongly and positively with real-patient assessment scores, supporting simulators as competency assessment alternatives](simulator-assessment-scores-correlate-with-real-patient-performance.md) — related
+- [Obstetric ultrasound residents' simulator assessment scores correlated strongly and positively with their scores on assessments with pregnant volunteers](simulator-assessment-scores-correlate-with-real-patient-performance.md) — related
 - [Simulator-based training was more effective than traditional training at improving obstetric ultrasound performance, with large ANCOVA effect sizes](simulator-training-outperforms-traditional-training-obstetric-ultrasound.md) — related
 - [Experts and residents support early objective simulation-based assessment in years 2-3 as a safeguard and learning accelerator](early-simulation-assessment-years-2-3-support.md) — related
 - [Self-reported comfort in evaluating a pregnant patient with shortness of breath increased significantly in both workshop groups](comfort-evaluating-increased-both-groups.md) — related

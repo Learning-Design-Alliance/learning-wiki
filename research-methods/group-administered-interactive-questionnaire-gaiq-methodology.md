@@ -29,4 +29,4 @@ The GAIQ is a data-collection methodology the authors developed as a variation o
 -
 
 ## Key Sources
-- Shih-Yin Lin, Charles Henderson, William Mamudi, Chandralekha Singh, and Edit Yerushalmi. (2013). Teaching assistants' beliefs regarding example solutions in introductory physics. https://doi.org/10.1103/PhysRevSTPER.9.020115
+- Shih-Yin Lin, Charles Henderson, William Mamudi, Chandralekha Singh, and Edit Yerushalmi. (2013). Teaching assistants' beliefs regarding example solutions in introductory physics. https://doi.org/10.1103/PhysRevSTPER.9.010120

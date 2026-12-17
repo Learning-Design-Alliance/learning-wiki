@@ -40,7 +40,7 @@ The article's design strategy for early writing instruction is that "Children's 
 ## Claims
 
 - [PASSI significantly improved kindergarteners' invented spelling of words relative to a regular-curriculum control group](../claims/passi-improves-invented-spelling-words.md) [+W]
-- [PASSI produced large significant gains in kindergarteners' knowledge of letters](../claims/passi-improves-knowledge-of-letters.md) [+W]
+- [PASSI produced significant gains in kindergarteners' knowledge of letters, with an effect size the authors call moderate](../claims/passi-improves-knowledge-of-letters.md) [+W]
 - [PASSI significantly improved kindergarteners' orthographic awareness, with growth also explained by pre-test letter knowledge and visual-motor integration](../claims/passi-improves-orthographic-awareness.md) [+W]
 - [PASSI showed no significant effect on invented spelling of numbers, drawing, or visual-motor integration, confirming its domain specificity](../claims/passi-null-effects-numbers-drawing-vmi.md) [+W]
 

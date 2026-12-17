@@ -17,7 +17,7 @@ sources:
 # Cadaver-based ETI testing and training protocol with blinded video review
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 unmarked) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 This element is the study's training-and-assessment protocol: fourth-year medical students were stratified by prior ETI experience (<10, 10–24, 25+ attempts), randomized 1:1 to a 30-minute instructor-led session on an unembalmed cadaver or a Laerdal airway management trainer, then tested on a separate unembalmed cadaver using direct laryngoscopy. Two intervention-blinded reviewers assessed video recordings of time to successful ETI and POGO, with reviewer correlation coefficients of 0.99 and 0.98 and no systematic bias on a Bland-Altman plot.
@@ -47,8 +47,7 @@ This element is the study's training-and-assessment protocol: fourth-year medica
 3. **Blinded video review** (evaluate): [Assess performance](../elements/assess-performance.md). Have the recorded intubation performance scored by two intervention-blinded reviewers for time to successful ETI and POGO.
 
 ## Related Designs
-- [Cadaver Vs Manikin Similar Time To Eti](../claims/cadaver-vs-manikin-similar-time-to-eti.md)
-
+- [Manikin and cadaver training models produced similar time to successful endotracheal intubation in fourth-year medical students tested on a cadaver](../claims/cadaver-vs-manikin-similar-time-to-eti.md) [~M]
 ## Examples
 -
 

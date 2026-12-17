@@ -66,7 +66,7 @@ Effect-size calculation for the between-group reading post-test difference repor
 ## Related Claims
 - [Experimental-group reading comprehension scores increased significantly from pretest to post-test following DM instruction](dm-instruction-pretest-posttest-gain.md) — related
 - [Saudi EFL learners' recognition of discourse markers correlates strongly and positively with their reading comprehension](dm-knowledge-correlates-reading-comprehension.md) — related
-- [Explicit discourse-markers instruction improves EFL learners' ability to produce cohesive and coherent text on discourse cloze tests](dm-instruction-improves-cohesive-writing.md) — related
+- [Explicit discourse-markers instruction improved EFL learners' scores on discourse cloze tests requiring them to choose discourse markers](dm-instruction-improves-cohesive-writing.md) — related
 - [The two groups were equivalent on reading comprehension and DM knowledge before the intervention](dm-study-pretest-equivalence.md) — related
 - [Post-test cloze means were 15.01 (control) versus 18.75 (experimental) after DM instruction](dm-posttest-means-15-01-vs-18-75.md) — related
 - [Scenario-based reading and writing education does not yield a differential improvement in VET students' reading comprehension relative to regular instruction](scenario-based-reading-writing-no-reading-effect.md) — related

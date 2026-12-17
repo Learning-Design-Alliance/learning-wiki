@@ -45,7 +45,7 @@ The article recommends that teachers provide broad opportunities for children to
 
 - [Children's Active and Very Active learning activity categories rose, while the Quite Active category fell, from before to after scientific approach-based learning in one uncontrolled pre-post study](../claims/learning-activity-increased-scientific-approach.md) [+W]
 - [Problem-solving category distribution shifted upward after treatment, especially from Started to Develop to Developed as Expected](../claims/problem-solving-category-shift-after-treatment.md) [+W]
-- [Regression analysis indicates a significant positive effect of the scientific approach on problem-solving ability](../claims/regression-positive-effect-scientific-approach-problem-solving.md) [+W]
+- [In a one-group study, scientific-approach scores significantly and positively predicted problem-solving ability in a regression, an association that cannot show the approach caused the improvement](../claims/regression-positive-effect-scientific-approach-problem-solving.md) [+W]
 - [Scientific approach-based learning is followed by higher problem-solving scores in children aged 5-6 (one-group pretest-posttest)](../claims/scientific-approach-increases-problem-solving-early-childhood.md) [+W]
 
 ## Related Strategies

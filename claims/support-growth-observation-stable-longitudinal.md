@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Supportive competence grew continuously through Workshop 4 while basic observation ability remained stable across sequential AV workshops
-description: Supportive competence grew continuously through Workshop 4 while basic observation ability remained stable across sequential AV workshops
+title: Supportive competence increased significantly from Workshop 2 to Workshop 4, while basic observation ability showed no significant change between those workshops
+description: Supportive competence increased significantly from Workshop 2 to Workshop 4, while basic observation ability showed no significant change between those workshops
 id: support-growth-observation-stable-longitudinal
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: zhang-beibei-et-al-2026
     resource: "https://doi.org/10.1371/journal.pone.0358951"
@@ -23,20 +24,20 @@ sources:
     title: "Zhang Beibei et al. (2026). A sequential integrating virtual simulation and authentic video for preschool teacher candidates' observational skills training: A design-based intervention study. PLoS One. https://doi.org/10.1371/journal.pone.0358951"
     author: Zhang Beibei et al
     q: 2
-    i: "?"
+    i: 0
     kind: design
     rigour: 2
 ---
 
-# Supportive competence grew continuously through Workshop 4 while basic observation ability remained stable across sequential AV workshops
+# Supportive competence increased significantly from Workshop 2 to Workshop 4, while basic observation ability showed no significant change between those workshops
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q2` · `i2` medium
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 1 study (2 entries) · design `r2` · `q2` · `i0`–`i2`
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i2` Support dimension scores increased significantly from Workshop 2 to Workshop 4. [→ Zhang Beibei et al 2026](#zhang-beibei-et-al-2026)
-`q2 i?` Observation dimension scores showed no significant change between Workshops 2 and 4. [→ Zhang Beibei et al 2026 (2)](#zhang-beibei-et-al-2026-2)
+`q2 i0` Observation dimension scores showed no significant change between Workshops 2 and 4 (Cohen's d = 0.182). [→ Zhang Beibei et al 2026 (2)](#zhang-beibei-et-al-2026-2)
 
 ## Evidence
 
@@ -46,7 +47,7 @@ Zhang Beibei et al. (2026). A sequential integrating virtual simulation and auth
 
 `q2 · i2` · `design · r2`
 
-Longitudinal paired comparison of 8 groups' support scores across AV workshops; Wilcoxon check consistent (z = −2.226, p = 0.026). The authors read this as a shift toward an educational-practice mindset of how to support children.
+Longitudinal paired comparison of 8 groups' support scores between Workshops 2 and 4 (Workshop 3 assignments assessed mainly analysis, so it is not compared); Wilcoxon check consistent (z = −2.226, p = 0.026). The authors read this as a shift toward an educational-practice mindset of how to support children.
 
 > "the score after the second workshop was 24.88 ± 0.99, which significantly increased to 25.81 ± 0.53 after the fourth workshop (t = −3.230, p = 0.014 < 0.05, Cohen's d = [−1.142]"
 
@@ -54,9 +55,9 @@ Longitudinal paired comparison of 8 groups' support scores across AV workshops; 
 
 Zhang Beibei et al. (2026). A sequential integrating virtual simulation and authentic video for preschool teacher candidates' observational skills training: A design-based intervention study. PLoS One. https://doi.org/10.1371/journal.pone.0358951
 
-`q2 · i? · only t, z and p printed; no effect size` · `design · r2`
+`q2 · i0 · Cohen's d = 0.182, negligible` · `design · r2`
 
-Longitudinal paired comparison of observation dimension scores between Workshops 2 and 4 (themes were similar); Wilcoxon check also non-significant (z = −0.425, p = 0.671). The authors attribute stability to early consolidation of these skills.
+Longitudinal paired comparison of observation dimension scores between Workshops 2 and 4 (themes were similar); Table reports Cohen's d = 0.182 (95% CI −0.524 to 0.874); Wilcoxon check also non-significant (z = −0.425, p = 0.671). The authors attribute stability to early consolidation of these skills.
 
 > "the score after the fourth workshop was 35.19 ± 0.80, with no significant difference between the two (t = 0.513, p = 0.623 > 0.05)"
 

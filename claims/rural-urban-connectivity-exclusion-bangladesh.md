@@ -9,6 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: avijit-roy-2026
     resource: "https://doi.org/10.48550/arxiv.2608.12278"
@@ -24,11 +25,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 <!-- title before 2026-10-15: Individual internet penetration in rural Bangladesh stands at 36.5% versus 71.4% in urban areas, rendering cloud-dependent AI tools functionally inaccessible to rural learners -->
 
 ## Subclaims
-`q2 i?` Rural individual internet penetration (36.5%) is less than half the urban rate (71.4%), and only 9.2% of households own a computer, excluding rural learners from cloud-based AI tools. [→ Avijit Roy 2026](#avijit-roy-2026)
+`q2 i?` Rural individual internet penetration (36.5%) is about half the urban rate (71.4%), and only 9.2% of Bangladeshi households nationally own a computer; the authors argue that inadequate connectivity, device access and data budgets exclude rural learners from cloud-based AI tools. [→ Avijit Roy 2026](#avijit-roy-2026)
 
 ## Evidence
 
@@ -38,7 +39,7 @@ Avijit Roy, Proma Roy. (2026). Structural Silence: When AI Infrastructure Fails 
 
 `q2 · i?` · `theoretical · r2`
 
-Synthesis of the Bangladesh Bureau of Statistics ICT Access and Use Survey FY2024–25 and contemporaneous reporting. The article adds that only 9.2% of households own a computer and mobile data duty rose from 3% in FY2016 to 23% in 2024, raising rural data costs.
+Synthesis of the Bangladesh Bureau of Statistics ICT Access and Use Survey FY2024–25 and contemporaneous reporting. The article adds that only 9.2% of households nationally own a computer and mobile data duty rose from 3% in FY2016 to 23% in 2024, raising rural data costs.
 
 > "individual internet penetration in rural Bangladesh stands at 36.5%, compared to 71.4% in urban areas"
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The retention benefit of spaced recall quizzes holds regardless of instructor teaching experience
-description: The retention benefit of spaced recall quizzes holds regardless of instructor teaching experience
+title: Retention after spaced recall quizzes showed no detectable instructor effect across six instructors of differing experience
+description: Retention after spaced recall quizzes showed no detectable instructor effect across six instructors of differing experience
 id: spaced-recall-effective-regardless-instructor-experience
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-17
 sources:
   - id: lindquist-2024
     resource: "https://doi.org/10.1007/s11251-024-09680-w"
@@ -20,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# The retention benefit of spaced recall quizzes holds regardless of instructor teaching experience
+# Retention after spaced recall quizzes showed no detectable instructor effect across six instructors of differing experience
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` A two-way ANOVA found no evidence that instructor experience level (spanning 5 to 20 years) affected student retention performance, while the treatment effect remained significant. [→ Lindquist 2024](#lindquist-2024)
+`q3 i?` A two-way ANOVA found no detectable main effect of instructor (p = 0.302) on student retention across six instructors (spanning 5 to 20 years of experience), while the treatment effect remained significant; no instructor-by-treatment interaction was reported. [→ Lindquist 2024](#lindquist-2024)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Lindquist, D. S., Sparrow, B. E., & Lindquist, J. M. (2024). Spaced recall reduc
 
 `q3 · i?` · `causal · r2`
 
-Two-way ANOVA (treatment/control by instructor) on retention index in the USMAPS experiment; Table 4 reports instructor effect p = 0.302 and C vs. T p = 0.022. No effect size is printed.
+Two-way ANOVA (treatment/control by instructor) on retention index in the USMAPS experiment; Table 4 reports instructor effect p = 0.302 and C vs. T p = 0.022. The test is of the instructor main effect, not of an instructor-by-treatment interaction, so it shows no detectable overall instructor effect among six instructors rather than establishing that the treatment benefit is the same for every level of experience; the authors' "for any instructor" goes beyond that test. No effect size is printed.
 
 > "We conducted a two-way ANOVA and confirmed that there is almost no evidence to suggest that student performance was affected by the instructor's level of teaching experience (see Table 4). This result is powerful because it shows that spaced recall in the form of recall quizzes can be effective for any instructor no matter the years of teaching experience."
 

@@ -12,8 +12,8 @@ newest_evidence: 2012
 sources:
   - id: goodman-2012
     resource: "https://doi.org/10.48550/arXiv.1201.1285"
-    title: "Goodman, A., Fay, J., Muench, A., Pepe, A., Udomprasere, P., & Wong, C. (2012). WorldWide Telescope in Research and Education. ASP Conference Series. [doi:10.48550/arXiv.1201.1285](https://doi.org/10.48550/arXiv.1201.1285)"
-    author: "Goodman, A., Fay, J., Muench, A., Pepe, A., Udomprasere, P., & Wong, C."
+    title: "Goodman, A., Fay, J., Muench, A., Pepe, A., Udomprasert, P. S., & Wong, C. (2012). WorldWide Telescope in Research and Education. ASP Conference Series. [doi:10.48550/arXiv.1201.1285](https://doi.org/10.48550/arXiv.1201.1285)"
+    author: "Goodman, A., Fay, J., Muench, A., Pepe, A., Udomprasert, P. S., & Wong, C."
     q: 2
     i: "?"
     kind: causal
@@ -33,7 +33,7 @@ sources:
 
 ### Goodman 2012
 
-Goodman, A., Fay, J., Muench, A., Pepe, A., Udomprasere, P., & Wong, C. (2012). WorldWide Telescope in Research and Education. ASP Conference Series. [doi:10.48550/arXiv.1201.1285](https://doi.org/10.48550/arXiv.1201.1285)
+Goodman, A., Fay, J., Muench, A., Pepe, A., Udomprasert, P. S., & Wong, C. (2012). WorldWide Telescope in Research and Education. ASP Conference Series. [doi:10.48550/arXiv.1201.1285](https://doi.org/10.48550/arXiv.1201.1285)
 
 `q2 · i?` · `causal · r1`
 

@@ -84,7 +84,7 @@ IMMS responses of the experimental group (15 students), analysed per Keller's fo
 
 ## Related Claims
 - [No statistically significant difference between the experimental and control groups in final assessment scores after the podcasting intervention](podcasting-no-achievement-difference-greek-secondary-esl.md) — related
-- [EFL higher education students who created and listened to mobile podcasts outperformed a control group on listening comprehension after a six-week treatment](podcast-listening-comprehension-gain-saudi-efl.md) — related
+- [EFL higher education students who created and listened to mobile podcasts outperformed a control group on a listening-comprehension and vocabulary proficiency test after a six-week treatment](podcast-listening-comprehension-gain-saudi-efl.md) — related
 - [Learning styles responded differently to the podcasts: kinesthetic types were a minority attracted by portability while auditory learners were best activated by narrative podcasts](learning-styles-respond-differently-podcasts-greek-secondary.md) — related
 - [The podcast group significantly outperformed the control group on the listening comprehension post-test](podcast-group-outperformed-control-listening-posttest.md) — related
 - [The two groups did not differ significantly in listening ability at pretest, supporting group homogeneity](pretest-homogeneity-listening-groups.md) — related

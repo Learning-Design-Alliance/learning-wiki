@@ -45,7 +45,7 @@ Complex samples GLM analysis of the cluster randomized trial (124 children, clas
 ## Related Claims
 - [An 11-week teacher-delivered phonological awareness intervention significantly improves kindergarten children's phoneme segmentation, letter knowledge, reading, and invented spelling](teacher-delivered-phoneme-awareness-kindergarten-improves-early-literacy.md) — a broader claim this one bears on
 - [Guided invented spelling training helps at-risk kindergartners learn to read more words than phoneme segmentation or storybook reading training](invented-spelling-training-more-words-read-than-comparison-conditions.md) — related
-- [PASSI produced large significant gains in kindergarteners' knowledge of letters](passi-improves-knowledge-of-letters.md) — related
+- [PASSI produced significant gains in kindergarteners' knowledge of letters, with an effect size the authors call moderate](passi-improves-knowledge-of-letters.md) — related
 - [PASSI significantly improved kindergarteners' orthographic awareness, with growth also explained by pre-test letter knowledge and visual-motor integration](passi-improves-orthographic-awareness.md) — related
 - [PASSI showed no significant effect on invented spelling of numbers, drawing, or visual-motor integration, confirming its domain specificity](passi-null-effects-numbers-drawing-vmi.md) — related
 - [Invented spelling instruction also improves kindergarteners' conventional spelling](invented-spelling-intervention-improves-conventional-spelling.md) — related

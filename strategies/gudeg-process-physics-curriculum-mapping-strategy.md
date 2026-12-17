@@ -52,4 +52,4 @@ The article first thematizes the traditional process via qualitative interviews 
 -
 
 ## Key Sources
-- Bayu Setiaji, Pramudya Wahyu Pradana, Febrina Siska Widyaningtyas, Purwoko Haryadi Santoso, Yusman Wiyatmo, Heru Kuswanto. (2024). The Physics of Gudeg: Learning the Mechanics and Thermal Properties Using Collaborative Project based Activities for the High School Physics. https://doi.org/10.1186/s42779-022-00134-7
+- Bayu Setiaji, Pramudya Wahyu Pradana, Febrina Siska Widyaningtyas, Purwoko Haryadi Santoso, Yusman Wiyatmo, Heru Kuswanto. (2026). The Physics of Gudeg: Learning the Mechanics and Thermal Properties Using Collaborative Project based Activities for the High School Physics. arXiv. [doi:10.48550/arXiv.2604.03326](https://doi.org/10.48550/arXiv.2604.03326)

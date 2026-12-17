@@ -29,7 +29,7 @@ A high-fidelity in-situ simulation and video-guided debriefing programme develop
 
 ### Claims
 - [After simulation-based nurse mentoring in Bihar, composite scores of history questions asked and management steps completed rose from first to last simulated preeclampsia/eclampsia cases in one group with no comparison group](../claims/simulation-mentoring-improved-pe-e-composite-scores.md) [+M]
-- [In one uncontrolled pre-post study, during eight months of in-situ simulation training, nurses' proper neck extension, PPV with chest rise, and heart rate assessment in simulated neonatal resuscitations rose significantly from week 4 to week 8](../claims/pronto-training-improves-simulated-nr-skills.md) [+M]
+- [In one uncontrolled study comparing week 4 with week 8 of in-situ simulation training, nurses' proper neck extension, PPV with chest rise, and heart rate assessment in simulated neonatal resuscitations rose significantly](../claims/pronto-training-improves-simulated-nr-skills.md) [+M]
 - [In live deliveries requiring resuscitation, nurses' identification of non-vigorous neonates, use of suction, and use of PPV improved significantly over the training period](../claims/pronto-training-improves-live-delivery-resuscitation-skills.md) [+M]
 - [PRONTO simulation training reduced hospital cesarean delivery incidence by about 21% cumulatively over 12 months in intervention hospitals relative to controls](../claims/pronto-reduced-cesarean-delivery-incidence.md) [+M]
 - [PRONTO was associated with a 40% reduction in hospital-based neonatal mortality at 8 months postintervention, but not at 4 or 12 months](../claims/pronto-neonatal-mortality-reduction-8-months-only.md) [~M]

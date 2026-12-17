@@ -10,6 +10,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-17
 sources:
   - id: chandralekha-singh-2016
     resource: "https://doi.org/10.48550/arXiv.1602.07677"
@@ -23,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · `q2` quasi-experiment
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 
@@ -41,7 +42,7 @@ Chandralekha Singh. (2016). Categorization of problems to assess and improve pro
 
 Histogram analysis (Fig. 1) comparing the average performance of 21 graduate students at the end of a TA training course with 7 physics faculty and 180 introductory students categorizing the same 25 problems from their own point of view. The article reports graduate students showed "a higher level of expertise in introductory mechanics" than introductory students, and were more likely to group the questions based on physical principles, while remaining below faculty.
 
-> "Although this categorization by the graduate students is not on par 8 with the categorization by physics faculty, the graduate student s displayed a higher level of expertise in introductory mechanics than the introductory stude nts"
+> "Although this categorization by the graduate students is not on par with the categorization by physics faculty, the graduate students displayed a higher level of expertise in introductory mechanics than the introductory students"
 
 <!-- merged 2026-11-17 from grad-students-expert-like-self-pov-categorization: that page's entry for this study, which differed from the one above, kept verbatim.
 ### Chandralekha Singh 2016

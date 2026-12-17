@@ -56,7 +56,7 @@ Arslantas, S. & Kurnaz, A. (2017). The effect of using self -monitoring strategi
 
 `q1 · i?` · `causal · r1`
 
-In student interviews, "A majority of students interviewed (N =7) expressed there was no change in their behaviors" from checklists and rubrics, and a majority (N=7) said self-evaluations were already available in workbooks but they could not perceive any benefits.
+In a four-question fixed-format questionnaire, which the authors also call interviews, given to 10 students from each of the two experimental groups, "A majority of students interviewed (N =7) expressed there was no change in their behaviors" from checklists and rubrics, and a majority (N=7) said self-evaluations were already available in workbooks but they could not perceive any benefits.
 
 > "A majority of students interviewed (N =7) expressed there was no change in their behaviors."
 

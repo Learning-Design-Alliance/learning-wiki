@@ -66,4 +66,4 @@ Section 1.1 states diffusion was also geographic: "La diffusione del progetto no
 
 ## Related Claims
 - [Lab2Go was launched by Sapienza University of Roma and the INFN with the goal of spreading laboratory practice among high-school students and teachers, in response to laboratory practice being neglected at high school](lab2go-launch-goal-spread-laboratory-practice.md) — related
-- [During the COVID-19 emergency Lab2Go created Lab2Go@home, promoting experiments with poor materials or low-cost tools such as smartphone apps and Arduino, and continued these activities after the emergency because of school interest](lab2go-home-covid-low-cost-experiments.md) — related
+- [During the COVID-19 emergency Lab2Go created Lab2Go@home, promoting experiments with poor materials or low-cost tools such as smartphone apps and Arduino, and, because of school interest, its coordinators decided to continue these activities after the emergency](lab2go-home-covid-low-cost-experiments.md) — related

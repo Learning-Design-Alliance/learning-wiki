@@ -68,4 +68,4 @@ On designing their own procedures, tool/material-choice agency, and learning con
 - [In Statistics for Business, digital tools enabled uninvigilated assessment, flexible pacing, and a personalised mastery approach with AI-provided immediate feedback](stats-business-digital-mastery-shift.md) — related
 - [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Not all students in connectivist courses could autonomously direct their own learning, and some felt disconnected and demotivated](connectivist-courses-student-agency-problems.md) — related
-- [Interviewed students reported learning the most in the student-defined project lab, and 75% would assign it over the other remote lab types](claim-project-lab-learned-most-interviews.md) — related
+- [Interviewed students reported learning the most in the student-defined project lab; 75% would assign the project lab and the other 25% a mix of the project and virtual-experiment labs](claim-project-lab-learned-most-interviews.md) — related

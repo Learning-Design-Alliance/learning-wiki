@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Physics graduate students in experimental research groups broadly agree on the purpose of the lab notebook as a record of experimental progress that supports sense-making, future planning, publication, and communication
-description: Physics graduate students in experimental research groups broadly agree on the purpose of the lab notebook as a record of experimental progress that supports sense-making, future planning, publication, and communication
+title: Thirteen interviewed physics graduate students in table-top experimental research groups at one university broadly agreed on the purpose of the lab notebook as a record of experimental progress that supports sense-making, future planning, publication, and communication
+description: Thirteen interviewed physics graduate students in table-top experimental research groups at one university broadly agreed on the purpose of the lab notebook as a record of experimental progress that supports sense-making, future planning, publication, and communication
 id: notebook-purpose-researcher-consensus
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2017
+source_checked: 2026-12-17
 sources:
   - id: jacob-t-stanley-and-h-j-lewandowski-2017
     resource: "https://doi.org/10.1119/1.5001933"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# Physics graduate students in experimental research groups broadly agree on the purpose of the lab notebook as a record of experimental progress that supports sense-making, future planning, publication, and communication
+# Thirteen interviewed physics graduate students in table-top experimental research groups at one university broadly agreed on the purpose of the lab notebook as a record of experimental progress that supports sense-making, future planning, publication, and communication
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Interviewed physics graduate student researchers generally agreed the notebook serves to record what was done, help make sense of the experiment, develop future ideas, corroborate publications, and communicate progress to others. [→ Jacob T. Stanley and H. J. Lewandowski 2017](#jacob-t-stanley-and-h-j-lewandowski-2017)

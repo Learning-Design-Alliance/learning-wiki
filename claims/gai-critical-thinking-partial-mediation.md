@@ -51,7 +51,7 @@ Mediation effect Model 4 testing found creative thinking significantly predicted
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Among pre-service teachers using generative AI, creative thinking is significantly positively associated with problem-solving ability](gai-creative-thinking-predicts-problem-solving.md) — related
+- [Among pre-service teachers in a study of generative-AI-assisted teaching, creative thinking is significantly positively associated with problem-solving ability](gai-creative-thinking-predicts-problem-solving.md) — related
 - [The positive effect of creative thinking on critical thinking is stronger at higher levels of metacognitive thinking](gai-metacognition-simple-slopes.md) — related
 - [Metacognitive thinking positively moderates the effect of creative thinking on critical thinking among pre-service teachers using GAI](gai-metacognitive-moderation-creative-critical.md) — related
 - [Critical thinking mediates the relationship between MAS and creative thinking, with a significant indirect effect and a non-significant direct effect](mas-critical-thinking-mediation-creativity.md) — related

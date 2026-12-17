@@ -44,7 +44,7 @@ The article describes a specific instructional sequence for caregiver emergency-
 
 - [Overall PBLS performance scores of caregivers of children with Rett syndrome were higher after simulation-based PBLS training in one uncontrolled pre-post study](../claims/simulation-pbls-improves-rett-caregiver-performance.md) [+W]
 - [Simulation-based PBLS training significantly improves specific life-support skills including airway opening, rescue breathing, and chest compression quality](../claims/simulation-pbls-improves-specific-pbls-steps.md) [+W]
-- [Simulation-based PBLS training increases caregiver confidence and satisfaction with training](../claims/simulation-pbls-increases-caregiver-confidence.md) [+W]
+- [After simulation-based PBLS training, caregivers report high confidence and satisfaction with the training (measured only after training)](../claims/simulation-pbls-increases-caregiver-confidence.md) [+W]
 - [The proportion of successful attempts on key PBLS actions rose significantly from pre-test to post-test after training, in one uncontrolled pre-post study](../claims/simulation-pbls-increases-successful-attempts.md) [+W]
 - [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](../claims/three-phase-debriefing-reflection-feedback.md) [+W]
 - [A competency-based multiactor emergency preparedness training curriculum improved cognitive knowledge, self-assessed skill, and scenario performance after video debriefing](../claims/competency-based-multiactor-ept-improved-performance.md) [+W]

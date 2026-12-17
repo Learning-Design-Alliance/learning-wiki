@@ -48,5 +48,5 @@ Mann-Whitney U comparison of artifact quality for 18 group artifacts assessed by
 - [MIRACLE significantly improves fifth-graders' Planning and Monitoring SSRL abilities relative to a general GPT assistant in a 120-minute collaborative project](miracle-improves-planning-monitoring-ssrl.md) — related
 - [MIRACLE improves fifth-graders' Reflection abilities, with a marginal rather than significant Time × Group interaction](miracle-improves-reflection-marginal-interaction.md) — related
 - [Artifact-grounded agent responses are rated significantly higher than transcript-only responses on groundedness, analytical depth, helpfulness, relevance, and overall quality](artifact-grounded-responses-rated-higher.md) — related
-- [University students who created digital stories with generative-AI help rated their own collaborative problem-solving skills higher than traditionally taught students](gai-assisted-dst-improves-cps-skills.md) — related
+- [University students who created digital stories with generative-AI help rated their own collaborative problem-solving skills higher than students who created digital stories with traditional digital tools](gai-assisted-dst-improves-cps-skills.md) — related
 - [MIRACLE shows no significant quantitative effect on Emotion Regulation after the 120-minute intervention](miracle-no-emotion-regulation-gains.md) — related

@@ -47,4 +47,4 @@ Self-reported referral frequency from the larger trained-physician group (27 res
 ## Related Claims
 - [A one-day dementia training program was followed by significantly higher physician self-rated confidence in dementia care skills at 6 months, with the largest gains in caregiver education and community referrals](dementia-training-confidence-gains-six-months.md) — related
 - [At one year post-training, region G physicians reported changed screening procedures (87%), designated dementia care coordinators (46%), and recent Project C.A.R.E. referrals (93%)](one-year-practice-pattern-changes.md) — related
-- [Physician-initiated referrals to community dementia services rose from almost none before the project to approximately 160 over two years post-training](physician-community-referrals-increased.md) — related
+- [Physician-initiated referrals to community dementia services rose from almost none before the project to more than 160 over about two years post-training (approximately 60 in two regions and over 100 in a third)](physician-community-referrals-increased.md) — related

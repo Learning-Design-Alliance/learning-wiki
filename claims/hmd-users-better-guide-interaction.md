@@ -46,5 +46,5 @@ Survey responses summarised by participating environment (Figure 7): 30 HMD, 8 D
 
 ## Related Claims
 - [Overall satisfaction with the virtual tour did not differ significantly by participation medium (HMD, Desktop mode, or YouTube)](no-satisfaction-difference-by-medium.md) — related
-- [3D virtual-reality lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
+- [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
 - [Participants in a VRChat virtual ALMA Observatory tour very positively accepted the lecture and guided tour, and 40 respondents reported increased interest in astronomy](vrchat-alma-tour-positive-acceptance.md) — related

@@ -48,11 +48,11 @@ Fisher's z comparison of correlation coefficients across grades in the correlati
 - [Number Sense](../learner-variables/number-sense.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [SYMP Test performance correlates moderately and significantly with mathematics achievement in every grade of primary school, for both one-digit and two-digit comparison](symp-correlates-math-achievement-all-grades.md) — related
+- [SYMP Test performance correlates moderately and significantly with mathematics achievement across primary school, for one-digit comparison in Grades 1–6 and two-digit comparison in Grades 2–6](symp-correlates-math-achievement-all-grades.md) — related
 - [Both symbolic and nonsymbolic magnitude processing correlate with subtraction accuracy, but subtraction speed is associated only with symbolic tasks](symbolic-nonsymbolic-accuracy-speed-dissociation.md) — related
 - [Children's symbolic magnitude comparison performance improves significantly across all primary school grades](symp-performance-improves-across-grades.md) — related
 - [Symbolic number comparison accuracy is the only number sense measure with a significant partial correlation with math](symbolic-comparison-partial-correlation-math.md) — related
 - [The SYMP Test shows convergent validity with a computerized version of the task and discriminant validity against spelling achievement](symp-convergent-discriminant-validity.md) — related
 - [Typically achieving children outperform children with mathematical learning difficulties on the SYMP one-digit subtest in Grades 1–5 and the two-digit subtest in Grades 2–5, but not in Grade 6](symp-mld-lower-except-grade-6.md) — related
 - [Non-symbolic comparison acuity improves with age in typically achieving children but remains stable in children with mathematical difficulties, while estimation and addition acuity improve in both groups](ans-comparison-trajectory-diverges-md-ta.md) — related
-- [Symbolic number comparison performance is robustly and significantly correlated with children's concurrent and future mathematics achievement](symbolic-comparison-robustly-correlated-math-achievement.md) — related
+- [Symbolic number comparison performance is robustly and significantly correlated with children's concurrent and future mathematics achievement, most consistently for overall reaction time](symbolic-comparison-robustly-correlated-math-achievement.md) — related

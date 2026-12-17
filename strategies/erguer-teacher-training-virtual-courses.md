@@ -17,7 +17,7 @@ sources:
 # Train classroom teachers through group-matched virtual courses plus weekly in-school monitoring before PAL and PAB delivery
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Classroom teachers complete distance-learning courses on the Municipal Education Secretariat's virtual learning environment, as part of the institutional teacher training program, with training matched to each group's intervention. The courses are "divided into seven modules" covering introductions to active classes or breaks, differences between teaching in motion and learning in motion, structure and planning, the ERGUER activity repertoire, implementation limitations and possibilities, and good practices, with weekly meetings and intern support throughout the school year.

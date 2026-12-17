@@ -47,4 +47,4 @@ Classroom demonstration example: the SIZR model tracks susceptible, infected, zo
 ## Related Claims
 - [Glowscript's dynamic plotting gives students immediate visual feedback while a simulation runs](glowscript-dynamic-plotting-immediate-feedback.md) — related
 - [Biology students have been motivated to implement computer models outside the course, especially in senior research projects](glowscript-motivates-models-outside-class.md) — related
-- [Interdisciplinary course reform benefits when problems are selected for biological authenticity, meaning solving the physics problem yields deeper understanding of why a biological system behaves as it does.](biological-authenticity-criterion-interdisciplinary-problems.md) — a broader claim this one bears on
+- [In one interdisciplinary course reform, the designers adopted biological authenticity as a problem-selection criterion: a physics problem is valuable when solving it gives a deeper understanding of why a biological system behaves as it does (an author case study, not a test of benefits).](biological-authenticity-criterion-interdisciplinary-problems.md) — a broader claim this one bears on

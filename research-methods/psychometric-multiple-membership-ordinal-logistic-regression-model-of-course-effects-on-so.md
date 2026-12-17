@@ -23,7 +23,7 @@ The framework builds on a model in which each course has an effect on each soft 
 
 ### Claims
 
-- [Recommended course sets satisfy significantly more soft skill targets than the courses students actually took](../claims/recommendations-satisfy-more-soft-skill-targets.md) [+W]
+- [In model simulations, recommended course sets are predicted to satisfy significantly more soft skill targets than the courses students actually took](../claims/recommendations-satisfy-more-soft-skill-targets.md) [+W]
 
 ## Related Research Methods
 -

@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-03
 evidence_strength: moderate
-newest_evidence: 2017
+newest_evidence: 2018
 sources:
   - id: langberg-2017
     resource: "http://dx.doi.org/10.1037/ccp0000265"
-    title: "Langberg, J. M., Dvorsky, M. R., Molitor, S. J., Bourchtein, E., Eddy, L. D., Smith, Z. R., Oddo, L. E., & Eadeh, H.-M. (2017). Overcoming the Research-to-Practice Gap: A Randomized Trial With Two Brief Homework and Organization Interventions for Students With ADHD as Implemented by School Mental Health Providers. Journal of Consulting and Clinical Psychology. Advance online publication. http://dx.doi.org/10.1037/ccp0000265"
+    title: "Langberg, J. M., Dvorsky, M. R., Molitor, S. J., Bourchtein, E., Eddy, L. D., Smith, Z. R., Oddo, L. E., & Eadeh, H.-M. (2018). Overcoming the Research-to-Practice Gap: A Randomized Trial With Two Brief Homework and Organization Interventions for Students With ADHD as Implemented by School Mental Health Providers. Journal of Consulting and Clinical Psychology, 86(1), 39–55. (Advance online publication 2017.) http://dx.doi.org/10.1037/ccp0000265"
     author: "Langberg, J. M., Dvorsky, M. R., Molitor, S. J., Bourchtein, E., Eddy, L. D., Smith, Z. R., Oddo, L. E., & Eadeh, H.-M."
     q: 3
     i: "?"
@@ -24,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Students with ADHD receiving HOPS or CHIEF improved significantly more than waitlist controls on parent-rated homework problems and organizational skills, with large effect sizes. [→ Langberg 2017](#langberg-2017)
@@ -33,11 +33,11 @@ sources:
 
 ### Langberg 2017
 
-Langberg, J. M., Dvorsky, M. R., Molitor, S. J., Bourchtein, E., Eddy, L. D., Smith, Z. R., Oddo, L. E., & Eadeh, H.-M. (2017). Overcoming the Research-to-Practice Gap: A Randomized Trial With Two Brief Homework and Organization Interventions for Students With ADHD as Implemented by School Mental Health Providers. Journal of Consulting and Clinical Psychology. Advance online publication. http://dx.doi.org/10.1037/ccp0000265
+Langberg, J. M., Dvorsky, M. R., Molitor, S. J., Bourchtein, E., Eddy, L. D., Smith, Z. R., Oddo, L. E., & Eadeh, H.-M. (2018). Overcoming the Research-to-Practice Gap: A Randomized Trial With Two Brief Homework and Organization Interventions for Students With ADHD as Implemented by School Mental Health Providers. Journal of Consulting and Clinical Psychology, 86(1), 39–55. (Advance online publication 2017.) http://dx.doi.org/10.1037/ccp0000265
 
 `q3 · i?` · `causal · r2`
 
-ANCOVAs comparing HOPS (N = 111), CHIEF (N = 111), and waitlist (N = 52) on posttreatment outcomes controlling for pretreatment scores, with FDR-corrected post hoc contrasts. The article reports "parent HPC homework completion factor, F = 29.19, p <.001" and parent HPQ total F = 30.30; the abstract states effect sizes were large.
+ANCOVAs comparing HOPS (N = 111), CHIEF (N = 111), and waitlist (N = 52) on posttreatment outcomes (the abstract reports 280 students randomized; these group sizes total 274) controlling for pretreatment scores, with FDR-corrected post hoc contrasts. The article reports "parent HPC homework completion factor, F = 29.19, p <.001" and parent HPQ total F = 30.30; the abstract states effect sizes were large.
 
 > "Significant effects at posttreatment, controlling for pretreatment score, were found for both organization and homework outcomes including: for parent HPC homework completion factor, F /H1100529.19, p /H11021.001 and homework materials management factor, F /H1100517.21, p /H11021.001; parent HPQ total score, F /H1100530.30, p /H11021.001;"
 

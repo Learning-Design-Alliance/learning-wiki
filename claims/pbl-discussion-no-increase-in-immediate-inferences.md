@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Problem-based discussion prior to studying a text does not increase the number of inferences during immediate free recall
-description: Problem-based discussion prior to studying a text does not increase the number of inferences during immediate free recall
+title: Problem-based discussion prior to studying a text did not significantly increase the number of inferences during immediate free recall
+description: Problem-based discussion prior to studying a text did not significantly increase the number of inferences during immediate free recall
 id: pbl-discussion-no-increase-in-immediate-inferences
 aliases: [pbl-discussion-no-increase-in-inferences]
 status: review
@@ -10,6 +10,7 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2001
+source_checked: 2026-12-17
 sources:
   - id: ws-de-grave-2001
     resource: "https://link.springer.com/journal/11251"
@@ -29,16 +30,16 @@ sources:
     rigour: 2
 ---
 
-# Problem-based discussion prior to studying a text does not increase the number of inferences during immediate free recall
+# Problem-based discussion prior to studying a text did not significantly increase the number of inferences during immediate free recall
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2001 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2001 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · W.S. de Grave 2001: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
 
-`q3 i?` Inferences during free recall did not differ between the relevant-problem group (mean 9.56) and the control group (mean 11.19) when recall was tested immediately after study. [→ W.S. de Grave 2001](#ws-de-grave-2001)
+`q3 i?` Inferences during free recall did not differ significantly between the relevant-problem group (mean 9.56) and the control group (mean 11.19; F(1,46) = 0.914, equivalence not tested) when recall was tested immediately after study. [→ W.S. de Grave 2001](#ws-de-grave-2001)
 
 `q3 i?` ANOVA yielded no significant difference between the relevant-problem group (mean 9.56, SD 6.19) and the control group (mean 11.19, SD 5.45) in the number of inferences during recall. [→ De Grave 2001](#de-grave-2001)
 

@@ -39,7 +39,7 @@ The authors integrated Python data analysis into an existing first-semester labo
 
 ## Claims
 
-- [Students in a first-semester physics lab course reached near-mastery of introductory Python data-analysis skills in the Implement category during the introductory Jupyter Notebook sessions](../claims/jn-intro-sessions-high-implement-scores.md) [+W]
+- [High rubric scores in the introductory Jupyter Notebook sessions of a first-semester physics lab course indicated an early grasp of Python data-analysis essentials, particularly Implement skills](../claims/jn-intro-sessions-high-implement-scores.md) [+W]
 - [Students held generally positive views about integrating computation into the physics laboratory course and maintained them throughout the intervention](../claims/positive-student-attitudes-computation-integration.md) [+W]
 - [Optional Python and Jupyter Notebook use rose from 83% of groups in the first lab experiment to complete adoption in the second, with skill progression from LAB1 to LAB2](../claims/python-adoption-lab1-to-lab2.md) [+W]
 - [Python data-analysis skills acquired in the first semester were largely retained after a three-month interruption, though retention varied across groups](../claims/python-skill-retention-three-month-break.md) [+W]

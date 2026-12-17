@@ -26,7 +26,7 @@ PASSI is a teacher-trained and supervised embedded-explicit intervention framewo
 
 ### Claims
 - [PASSI significantly improved kindergarteners' invented spelling of words relative to a regular-curriculum control group](../claims/passi-improves-invented-spelling-words.md) [+M]
-- [PASSI produced large significant gains in kindergarteners' knowledge of letters](../claims/passi-improves-knowledge-of-letters.md) [+M]
+- [PASSI produced significant gains in kindergarteners' knowledge of letters, with an effect size the authors call moderate](../claims/passi-improves-knowledge-of-letters.md) [+M]
 - [PASSI significantly improved kindergarteners' orthographic awareness, with growth also explained by pre-test letter knowledge and visual-motor integration](../claims/passi-improves-orthographic-awareness.md) [+M]
 - [PASSI showed no significant effect on invented spelling of numbers, drawing, or visual-motor integration, confirming its domain specificity](../claims/passi-null-effects-numbers-drawing-vmi.md) [+M]
 - [Only the 30-week PASSI intervention closed the baseline notational-knowledge gap between bilingual and monolingual preschoolers; gaps persisted after normal teaching (d = 1.21) and the 12-week dosage (d = 0.55)](../claims/passi-30-week-closed-notational-gap.md) [+M]

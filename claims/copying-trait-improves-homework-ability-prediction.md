@@ -9,12 +9,13 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-17
 recheck_by: 2018
 sources:
   - id: emre-gönülateş-and-gerd-kortemeyer-2015
-    resource: "https://doi.org/10.1103/physrevstper.10.010118"
-    title: "Emre Gönülateş and Gerd Kortemeyer. (2015). A New Item Response Theory Model for Open-Ended Online Homework with Multiple Allowed Attempts. [doi:10.1103/physrevstper.10.010118](https://doi.org/10.1103/physrevstper.10.010118)"
-    author: Emre Gönülateş and Gerd Kortemeyer
+    resource: "https://doi.org/10.48550/arXiv.1503.06287"
+    title: "Gönülateş, E., & Kortemeyer, G. (2015). A New Item Response Theory Model for Open-Ended Online Homework with Multiple Allowed Attempts. arXiv:1503.06287. [doi:10.48550/arXiv.1503.06287](https://doi.org/10.48550/arXiv.1503.06287)"
+    author: "Gönülateş, E., & Kortemeyer, G."
     q: 2
     i: "?"
     kind: associational
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2018**: tool and model accuracy changes quickly
+> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2018**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` In a reduced 2P3TL model with the guessing trait suppressed, absorbing copying into a learner trait makes homework-derived ability a better predictor of exam-derived ability than even the 2PL analysis of the final homework attempt. [→ Emre Gönülateş and Gerd Kortemeyer 2015](#emre-gonulates-and-gerd-kortemeyer-2015)
@@ -34,7 +35,7 @@ sources:
 
 ### Emre Gönülateş and Gerd Kortemeyer 2015
 
-Emre Gönülateş and Gerd Kortemeyer. (2015). A New Item Response Theory Model for Open-Ended Online Homework with Multiple Allowed Attempts. [doi:10.1103/physrevstper.10.010118](https://doi.org/10.1103/physrevstper.10.010118)
+Gönülateş, E., & Kortemeyer, G. (2015). A New Item Response Theory Model for Open-Ended Online Homework with Multiple Allowed Attempts. arXiv:1503.06287. [doi:10.48550/arXiv.1503.06287](https://doi.org/10.48550/arXiv.1503.06287)
 
 `q2 · i?` · `associational · r1`
 

@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-10
 evidence_strength: weak
-newest_evidence: 2007
+newest_evidence: 2009
 sources:
-  - id: brian-c-thomas-2007
-    resource: "https://doi.org/10.48550/arXiv.0710.2631"
-    title: "Brian C. Thomas. (2007). An In-Class Discussion Activity on the Nature of Science and Intelligent Design. Evolution: Education and Outreach. [doi:10.48550/arXiv.0710.2631](https://doi.org/10.48550/arXiv.0710.2631)"
+  - id: brian-c-thomas-2009
+    resource: "https://doi.org/10.1119/1.3072458"
+    title: "Brian C. Thomas. (2009). An In-Class Discussion Activity on the Nature of Science and Intelligent Design. The Physics Teacher, 47, 106-109. [doi:10.1119/1.3072458](https://doi.org/10.1119/1.3072458) (arXiv preprint 2007: [doi:10.48550/arXiv.0710.2631](https://doi.org/10.48550/arXiv.0710.2631))"
     author: Brian C. Thomas
     q: 2
     i: "?"
@@ -24,16 +24,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In Part 1 of the activity, about six students suggested the "natural" part of the standards' definition of science was too limiting or inappropriate, and one proposed removing the word entirely. [→ Brian C. Thomas 2007](#brian-c-thomas-2007)
+`q2 i?` In Part 1 of the activity, about six students suggested the "natural" part of the standards' definition of science was too limiting or inappropriate, and one proposed removing the word entirely. [→ Brian C. Thomas 2009](#brian-c-thomas-2009)
 
 ## Evidence
 
-### Brian C. Thomas 2007
+### Brian C. Thomas 2009
 
-Brian C. Thomas. (2007). An In-Class Discussion Activity on the Nature of Science and Intelligent Design. Evolution: Education and Outreach. [doi:10.48550/arXiv.0710.2631](https://doi.org/10.48550/arXiv.0710.2631)
+Brian C. Thomas. (2009). An In-Class Discussion Activity on the Nature of Science and Intelligent Design. The Physics Teacher, 47, 106-109. [doi:10.1119/1.3072458](https://doi.org/10.1119/1.3072458) (arXiv preprint 2007: [doi:10.48550/arXiv.0710.2631](https://doi.org/10.48550/arXiv.0710.2631))
 
 `q2 · i?` · `design · r2`
 

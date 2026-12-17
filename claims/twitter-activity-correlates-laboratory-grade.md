@@ -68,5 +68,5 @@ Secondary research question analysis in the same case study, relating laboratory
 - [Higher-performing students engaged more with Twitter and were more favourable to extending it to other subjects](higher-performers-more-twitter-engagement.md) — related
 - [Change in internet self-efficacy correlates negatively with laboratory performance in the Twitter-supported course](self-efficacy-change-negative-lab-correlation.md) — related
 - [Students' Twitter commenting activity correlates positively with final exam grades in a structured four-week course intervention](twitter-activity-correlates-final-exam-grade.md) — related
-- [Twitter activity was related to the final grade only in the first study (r=.49), with no significant relationship in the second and third studies](twitter-activity-final-grade-first-study.md) — related
+- [Questions to the tutor on Twitter correlated with the final grade only in the first study (r=.49), and no Twitter activity measure related significantly to grades in the second and third studies](twitter-activity-final-grade-first-study.md) — related
 - [In all three case studies, students who participated in the Twitter activities received higher laboratory and final grades than students who did not participate](twitter-participants-higher-lab-grades.md) — related

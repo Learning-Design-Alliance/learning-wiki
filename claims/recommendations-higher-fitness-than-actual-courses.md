@@ -48,4 +48,4 @@ Numerical optimisation results summarised in Table 7 from genetic algorithm runs
 ## Related Claims
 - [Brute-force search over all possible course sets is computationally infeasible for specialisations with large course catalogues](brute-force-course-set-search-infeasible.md) — related
 - [Fitness increases vary across the 10 soft skills, with some skills showing small negative increases under compensatory aggregation](fitness-increases-vary-across-soft-skills.md) — related
-- [Recommended course sets satisfy significantly more soft skill targets than the courses students actually took](recommendations-satisfy-more-soft-skill-targets.md) — related
+- [In model simulations, recommended course sets are predicted to satisfy significantly more soft skill targets than the courses students actually took](recommendations-satisfy-more-soft-skill-targets.md) — related

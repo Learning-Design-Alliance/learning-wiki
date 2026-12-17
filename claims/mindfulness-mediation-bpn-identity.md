@@ -67,7 +67,7 @@ The direct path from mindfulness to successful academic identity was also signif
 - [Identity](../learner-variables/identity.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Basic psychological needs directly predict successful academic identity](bpn-direct-effect-academic-identity.md) — related
+- [Basic psychological needs have a significant direct association with successful academic identity in a cross-sectional survey](bpn-direct-effect-academic-identity.md) — related
 - [Basic psychological needs positively predict college students' academic self-efficacy](bpn-predict-academic-self-efficacy.md) — related
 - [Basic psychological needs positively predict college students' mindfulness](bpn-predict-mindfulness-chinese-college.md) — related
 - [Academic self-efficacy does not significantly mediate or directly predict successful academic identity in this model](self-efficacy-no-mediation-academic-identity.md) — related

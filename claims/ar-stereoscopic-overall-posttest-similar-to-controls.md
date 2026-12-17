@@ -51,5 +51,5 @@ Double-center randomized controlled trial in which 58 undergraduates studied low
 - [MRT-low students scored significantly worse than MRT-high students only in the monoscopic 3D desktop condition](mrt-low-worse-than-mrt-high-in-monoscopic-only.md) — related
 - [Students with higher Mental Rotation Test scores performed equally well in all three intervention conditions](mrt-high-equal-across-conditions.md) — related
 - [Interactive 3D stereoscopic video produced higher post-test scores on anatomical relationships and clinical reasoning than 2D video (Bernard et al.)](bernard-3d-stereoscopy-relationships-reasoning.md) — related
-- [3D virtual-reality lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
+- [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
 - [AR and 2D methods boosted knowledge similarly, but the 3D AR method drew greater satisfaction and student preference (Lopez et al.)](lopez-ar-similar-knowledge-higher-satisfaction.md) — related

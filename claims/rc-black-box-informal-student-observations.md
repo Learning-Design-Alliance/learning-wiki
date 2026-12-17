@@ -12,7 +12,7 @@ newest_evidence: 2026
 sources:
   - id: kazumasa-kushida-2026
     resource: "https://doi.org/10.48550/arXiv.2609.08792"
-    title: "Kazumasa Kushida. (2026). From data to structure: Construction, breakdown, and reconstruction of an empirical representation in a black-box RC circuit. [doi:10.48550/arXiv.2609.08792](https://doi.org/10.48550/arXiv.2609.08792)"
+    title: "Kazumasa Kushida. (2026). From data to structure: Construction, breakdown, and reconstruction of an empirical representation in a black-box RC circuit. arXiv preprint, version 1 (version 2 is retitled \"Modeling capacitor voltage in an RC circuit from data: Construction, breakdown, and revision of an empirical model\" and omits the student observations quoted here). [doi:10.48550/arXiv.2609.08792](https://doi.org/10.48550/arXiv.2609.08792)"
     author: Kazumasa Kushida
     q: 1
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Kazumasa Kushida 2026
 
-Kazumasa Kushida. (2026). From data to structure: Construction, breakdown, and reconstruction of an empirical representation in a black-box RC circuit. [doi:10.48550/arXiv.2609.08792](https://doi.org/10.48550/arXiv.2609.08792)
+Kazumasa Kushida. (2026). From data to structure: Construction, breakdown, and reconstruction of an empirical representation in a black-box RC circuit. arXiv preprint, version 1 (version 2 is retitled "Modeling capacitor voltage in an RC circuit from data: Construction, breakdown, and revision of an empirical model" and omits the student observations quoted here). [doi:10.48550/arXiv.2609.08792](https://doi.org/10.48550/arXiv.2609.08792)
 
 `q1 · i?` · `design · r1`
 

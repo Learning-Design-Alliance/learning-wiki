@@ -8,12 +8,12 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-17
 evidence_strength: weak
-newest_evidence: 2016
-recheck_by: 2021
+newest_evidence: 2017
+recheck_by: 2022
 sources:
-  - id: sandra-leone-2016
+  - id: sandra-leone-2017
     resource: "https://doi.org/10.22323/1.282.0319"
-    title: "Sandra Leone. (2016). The Masterclass of particle physics and scientific careers from the point of view of male and female students. 38th International Conference on High Energy Physics. [doi:10.22323/1.282.0319](https://doi.org/10.22323/1.282.0319)"
+    title: "Sandra Leone. (2017). The Masterclass of particle physics and scientific careers from the point of view of male and female students. 38th International Conference on High Energy Physics. [doi:10.22323/1.282.0319](https://doi.org/10.22323/1.282.0319)"
     author: Sandra Leone
     q: 2
     i: "?"
@@ -25,16 +25,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2021**: baselines and conditions change
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2022**: baselines and conditions change
 
 ## Subclaims
-`q2 i?` Among yes-responders, about 40% of male students versus about 20% of female students select having a talent for science as a motivation. [→ Sandra Leone 2016](#sandra-leone-2016)
+`q2 i?` Among yes-responders, about 40% of male students versus about 20% of female students select having a talent for science as a motivation. [→ Sandra Leone 2017](#sandra-leone-2017)
 
 ## Evidence
 
-### Sandra Leone 2016
+### Sandra Leone 2017
 
-Sandra Leone. (2016). The Masterclass of particle physics and scientific careers from the point of view of male and female students. 38th International Conference on High Energy Physics. [doi:10.22323/1.282.0319](https://doi.org/10.22323/1.282.0319)
+Sandra Leone. (2017). The Masterclass of particle physics and scientific careers from the point of view of male and female students. 38th International Conference on High Energy Physics. [doi:10.22323/1.282.0319](https://doi.org/10.22323/1.282.0319)
 
 `q2 · i?` · `associational · r1`
 

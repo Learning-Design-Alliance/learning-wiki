@@ -47,4 +47,4 @@ Theoretical argument in the Application section of this commentary: the author a
 ## Related Claims
 - [Tabor argues teachers should collaboratively align existing curriculum and LMS with the framework during professional development](collaborative-curriculum-alignment-to-framework.md) — related
 - [Lack of online-teaching training constrains teachers' ability to apply the framework, per cited literature](teacher-online-training-gap-constrains-framework.md) — related
-- [The pandemic made professional learning about online and blended learning immediately relevant and highly sought after by teachers who had previously been difficult to persuade to prioritise it](pandemic-tpd-relevance-shift.md) — related
+- [Teacher educators observed that, during the pandemic, professional learning about online and blended learning became immediately relevant and highly sought after by teachers who had previously been difficult to persuade to prioritise it](pandemic-tpd-relevance-shift.md) — related

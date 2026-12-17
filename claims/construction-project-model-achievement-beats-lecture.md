@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Entrepreneurship Learning Model based on Construction Building Project produces significantly better vocational achievement than lecture method
-description: Entrepreneurship Learning Model based on Construction Building Project produces significantly better vocational achievement than lecture method
+title: In a two-class quasi-experiment, vocational students taught with the Entrepreneurship Learning Model based on Construction Building Project achieved significantly better than students taught by lecture
+description: In a two-class quasi-experiment, vocational students taught with the Entrepreneurship Learning Model based on Construction Building Project achieved significantly better than students taught by lecture
 id: construction-project-model-achievement-beats-lecture
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-17
 sources:
   - id: hariyanto-2023
     resource: "https://doi.org/10.29333/iji.2023.16316a"
@@ -20,11 +21,11 @@ sources:
     rigour: 1
 ---
 
-# Entrepreneurship Learning Model based on Construction Building Project produces significantly better vocational achievement than lecture method
+# In a two-class quasi-experiment, vocational students taught with the Entrepreneurship Learning Model based on Construction Building Project achieved significantly better than students taught by lecture
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Eleventh-grade vocational students taught with the Entrepreneurship Learning Model based on Construction Building Project achieved significantly better in the CPE-SA-ECC Integrated Subject than students taught with the lecture method. [→ Hariyanto 2023](#hariyanto-2023)
@@ -37,7 +38,7 @@ Hariyanto, V. L., Hidayah, R., Pratama, G. N. I. P., & Syamsudin, R. N. (2023). 
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experiment in which the Experiment Group learned the CPE-SA-ECC Integrated Subject via the model while "the Control Group was taught using conventional lecture methods in the Integrated Subject"; the t-test showed model-taught achievement "is significantly better". No effect size is printed.
+Quasi-experiment in which the Experiment Group learned the CPE-SA-ECC Integrated Subject via the model while "the Control Group was taught using conventional lecture methods in the Integrated Subject"; the t-test showed model-taught achievement "is significantly better". No effect size is printed. Each condition was one class of 30 eleventh graders at a different vocational school (the design figure marks assignment "NR : Non-Random"), so school and teacher are confounded with the model and the comparison cannot show that the model caused the difference.
 
 > "student achievement in the Integrated Subject taught using Entrepreneurship Learning Model based on Construction Building Project is significantly better than student achievement in the Integrated Subject which was taught conventionally using lecture method."
 

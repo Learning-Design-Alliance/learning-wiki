@@ -65,7 +65,7 @@ Same logistic regression analysis of competence outcomes; the article reports "t
 
 ## Related Claims
 - [Very few students could achieve the 800 N peak thrust force, and confidence dropped and became more variable at this highest target force](800n-target-lowest-competence-confidence.md) — related
-- [Time spent practising in the force-sensing table laboratory increased students' confidence but did not translate into higher competence in SMT force–time characteristics](fstt-practice-time-confidence-not-competence.md) — related
+- [Time spent practising in the force-sensing table laboratory was associated with slightly higher confidence but not with higher competence in SMT force–time characteristics](fstt-practice-time-confidence-not-competence.md) — related
 - [Taller students were more likely to achieve the 800 N peak thrust force, with height remaining significant in multivariable models](height-associated-800n-peak-force-competence.md) — related
 - [Male chiropractic students report higher confidence in performing SMT force–time characteristics than female students, especially at higher target forces](male-students-higher-smt-confidence.md) — related
 - [Upper-year chiropractic students are generally more confident than first-year students in performing SMT force–time characteristics](upper-year-students-higher-smt-confidence.md) — related

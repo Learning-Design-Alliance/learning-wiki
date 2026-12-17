@@ -45,7 +45,7 @@ Likert-scale questionnaires on satisfaction and confidence in using PPE were com
 
 
 ## Related Claims
-- [No between-group difference in PPE doffing time or knowledge at acquisition after gamified e-learning alone versus blended learning](no-acquisition-difference-doffing-elearning-vs-blended.md) — related
+- [No statistically significant between-group difference in PPE doffing time or knowledge at acquisition after gamified e-learning alone versus blended learning](no-acquisition-difference-doffing-elearning-vs-blended.md) — related
 - [Blended learning improved PPE doffing skill retention and contaminated-zone knowledge retention four to eight weeks after training](blended-peyton-better-doffing-skill-retention.md) — related
 - [Adding face-to-face Peyton's four-step teaching to a gamified e-learning module increased correct PPE doffing sequences in student paramedics](blended-peyton-higher-correct-doffing-paramedics.md) — related
 - [Blended MHFA participants rate the course higher on amount learned, usefulness and intention to recommend than eLearning MHFA participants](mhfa-blended-higher-satisfaction.md) — related

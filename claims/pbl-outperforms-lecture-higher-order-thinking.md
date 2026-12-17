@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-12-04
 evidence_strength: moderate
-newest_evidence: 2018
+newest_evidence: 2020
 sources:
-  - id: bambang-sugeng-and-ani-wilujeng-suryani-2018
+  - id: bambang-sugeng-and-ani-wilujeng-suryani-2020
     resource: "https://doi.org/10.53761/1.17.1.5"
-    title: "Bambang Sugeng and Ani Wilujeng Suryani. (2018). Enhancing the learning performance of passive learners in a Financial Management class using Problem-Based Learning. https://doi.org/10.53761/1.17.1.5"
+    title: "Bambang Sugeng and Ani Wilujeng Suryani. (2020). Enhancing the learning performance of passive learners in a Financial Management class using Problem-Based Learning. *Journal of University Teaching and Learning Practice, 17*(1). https://doi.org/10.53761/1.17.1.5"
     author: Bambang Sugeng and Ani Wilujeng Suryani
     q: 2
     i: "?"
@@ -24,20 +24,20 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In the same quasi-experimental comparison, problem-based learning outperformed lecture-based learning in enhancing students' higher-order thinking skills. [→ Bambang Sugeng and Ani Wilujeng Suryani 2018](#bambang-sugeng-and-ani-wilujeng-suryani-2018)
+`q2 i?` In the same quasi-experimental comparison, problem-based learning outperformed lecture-based learning in enhancing students' higher-order thinking skills. [→ Bambang Sugeng and Ani Wilujeng Suryani 2020](#bambang-sugeng-and-ani-wilujeng-suryani-2020)
 
 ## Evidence
 
-### Bambang Sugeng and Ani Wilujeng Suryani 2018
+### Bambang Sugeng and Ani Wilujeng Suryani 2020
 
-Bambang Sugeng and Ani Wilujeng Suryani. (2018). Enhancing the learning performance of passive learners in a Financial Management class using Problem-Based Learning. https://doi.org/10.53761/1.17.1.5
+Bambang Sugeng and Ani Wilujeng Suryani. (2020). Enhancing the learning performance of passive learners in a Financial Management class using Problem-Based Learning. *Journal of University Teaching and Learning Practice, 17*(1). https://doi.org/10.53761/1.17.1.5
 
 `q2 · i?` · `causal · r?`
 
-Quasi-experimental comparison of problem-based learning against lecture-based learning in a Financial Management class with highly passive learners; the article reports enhancement of "their higher-order thinking skills" relative to the conventional method. No effect size is printed.
+Quasi-experimental comparison of problem-based learning against lecture-based learning in a Financial Management class with highly passive learners; the article reports enhancement of "their higher-order thinking skills" relative to the conventional method. No effect size is printed: Table 3 of the full article gives independent-samples t-test means of 72.17 (PBL) against 43.33 (lecture) on higher-order thinking (sig. .000) and 54.39 against 64.31 on lower-order thinking, favouring lecture (sig. .029), on a 0–100 scale.
 
 > "The results indicate that, alongside obtaining positive acceptance from the class, problem-based learning outperforms the conventional method by enhancing both students’ self-regulated learning and their higher-order thinking skills, although it lagged behind in maintaining students’ lower-order thinking skills."
 

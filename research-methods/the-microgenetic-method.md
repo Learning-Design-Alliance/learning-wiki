@@ -30,4 +30,4 @@ The microgenetic method is a research approach for studying cognitive developmen
 
 ## Key Sources
 - Robert S. Siegler and Kevin Crowley. (1991). The Microgenetic Method: A Direct Means for Studying Cognitive Development. American Psychologist, Vol. 46, No. 6, 606-620. https://doi.org/10.1037/0003-066X.46.6.606
-- Siegler, R. S. (1995). How Does Change Occur: A Microgenetic Study of Number Conservation. Cognitive Psychology, 28, 225-273. https://doi.org/10.1006/cogp.1995.1024
+- Siegler, R. S. (1995). How Does Change Occur: A Microgenetic Study of Number Conservation. Cognitive Psychology, 28, 225-273. https://doi.org/10.1006/cogp.1995.1006

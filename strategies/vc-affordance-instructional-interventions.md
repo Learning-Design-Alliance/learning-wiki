@@ -39,7 +39,7 @@ The commentary urges instructional interventions that help learners realise VC's
 ## Claims
 
 - [Faculty in the reported study paradoxically valued virtual care for patients but were reluctant to involve learners in it](../claims/faculty-paradox-vc-valuable-patients-not-learners.md) [-W]
-- [Virtual care placements uniquely developed niche communication skills, including virtual group facilitation and virtual client communication](../claims/virtual-care-niche-communication-competencies.md) [+W]
+- [Learners and preceptors reported niche communication skills developed through virtual care placements, including virtual group facilitation and virtual client communication](../claims/virtual-care-niche-communication-competencies.md) [+W]
 
 ## Related Strategies
 

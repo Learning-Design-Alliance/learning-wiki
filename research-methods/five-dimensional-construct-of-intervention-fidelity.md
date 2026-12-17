@@ -23,7 +23,7 @@ The article frames intervention fidelity as "a multidimensional construct with f
 - **Dane and Schneider's five-dimension framework of treatment fidelity**: The article applies Dane and Schneider's framework of intervention fidelity, which identifies five dimensions: adherence, exposure, participant responsiveness, quality of delivery, and program differentiation. Adherence is "the extent to which specific program components were delivered as prescribed," while program differentiation "safeguards against diffusion of treatments." The authors use the framework to diagnose why the BELA blended learning evaluation failed to test the program adequately. (Jesse R. Pace et al. (2016))
 
 ### Claims
-- [START-Play and usual early intervention differed significantly on all fidelity variables, differentiating the interventions](../claims/start-play-differentiated-from-uei.md) [+M]
+- [START-Play and usual early intervention differed significantly in rates of START-Play key component use and quality ratings, differentiating the interventions](../claims/start-play-differentiated-from-uei.md) [+M]
 - [Some START-Play adherence measures and therapist effectiveness in engaging parents correlate positively with parent engagement; therapist experience showed no significant correlation with adherence or delivery quality](../claims/adherence-responsiveness-correlations-experience-null.md) [+W]
 - [Implementation fidelity problems, including missing audio devices and insufficient lab monitoring, compromised the blended learning intervention](../claims/blended-implementation-fidelity-compromised-outcomes.md) [+M]
 

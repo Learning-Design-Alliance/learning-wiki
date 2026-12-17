@@ -47,7 +47,7 @@ The article recommends that instructors deploy purpose-built voice AI platforms 
 - [CAiSEY's participation benefit is lagged and accrues with a second use: no same-session effect and lower participation after a first use](../claims/caisey-effect-lagged-second-use-only.md) [+W]
 - [Students took up the assigned voice-based AI preparation readily, with 92.2% to 98.9% submitting at least one conversation per assigned session](../claims/caisey-high-uptake-assigned-sessions.md) [+W]
 - [Later CAiSEY use raises students' self-reported comfort speaking up and perceived learning, but not focus or motivation](../claims/caisey-raises-comfort-and-perceived-learning.md) [+W]
-- [After a second assigned use of a voice-based AI discussion partner, students make about 31% more voluntary contributions in later class sessions](../claims/caisey-second-use-raises-voluntary-participation.md) [+W]
+- [A second assigned opportunity to use a voice-based AI discussion partner increases voluntary contributions in later class sessions, by roughly 31% of the mean for students whose qualifying use followed assignment](../claims/caisey-second-use-raises-voluntary-participation.md) [+W]
 
 ## Related Strategies
 - 

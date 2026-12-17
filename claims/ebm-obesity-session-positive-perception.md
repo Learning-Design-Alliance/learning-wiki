@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: weak
 newest_evidence: 2016
+source_checked: 2026-12-17
 sources:
   - id: pasarica-magdalena-2016
     resource: "https://doi.org/10.15766/mep_2374-8265.10426"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Learners perceived the session as active, engaging, and informative, though some preferred lectures or smaller groups. [→ Pasarica Magdalena 2016](#pasarica-magdalena-2016)
@@ -37,7 +38,7 @@ Pasarica Magdalena, Harris David M., Simms-Cendan Judith, Gorman A. Laurel. (201
 
 `q2 · i?` · `design · r2`
 
-Open-response comments from a deidentified postmodule survey of 112 second-year medical students were analyzed for comments about the session. Students "perceived it as active, engaging, making nutrition fun, better for learning, and informative." No effect size is reported.
+Open-response comments from a deidentified postmodule survey of the session's second-year medical students (112 took part in the session; the number of survey respondents is not reported) were analyzed for comments about the session. Students "perceived it as active, engaging, making nutrition fun, better for learning, and informative." No effect size is reported.
 
 > "When evaluating the session, students had mostly positive comments and gave recommendations for improvement. Students appreciated the session because they perceived it as active, engaging, making nutrition fun, better for learning, and informative."
 

@@ -39,7 +39,7 @@ The authors recorded screencasts of an instructor working through problems to te
 ## Claims
 
 - [Final project performance was on par with homework and exam grades, with students strongest on physics, model, and working code and weakest on evaluating outcomes and synthesis](../claims/final-project-rubric-performance-pattern.md) [+M]
-- [Sandwiching computational tasks between analytical work in homework problems raised computational task completion from 25-40% to 80-90% of students](../claims/sandwiching-computational-tasks-raises-completion.md) [+M]
+- [After computational tasks were sandwiched between analytical work in homework problems, 80-90% of students completed them, against completion 25-40% of the time in earlier semesters](../claims/sandwiching-computational-tasks-raises-completion.md) [+M]
 - [End-of-semester survey: most students reported the computational project let them explore new physics and roughly 90% gained confidence with Mathematica](../claims/student-survey-project-exploration-confidence.md) [+M]
 
 ## Related Strategies

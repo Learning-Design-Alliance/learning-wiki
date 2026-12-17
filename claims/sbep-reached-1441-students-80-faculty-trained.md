@@ -48,7 +48,7 @@ Descriptive implementation report of a longitudinal SBEP at a single institution
 
 ## Related Claims
 - [The SBEP produced 27 simulation scenarios integrated across all semesters with progressive CR development](sbep-27-scenarios-integrated-across-semesters.md) — related
-- [Iterative refinement across ten academic cycles improved scenario fidelity, debriefing structure, and CR alignment](iterative-refinement-ten-academic-cycles.md) — related
+- [Iterative refinement across ten academic cycles targeted scenario fidelity, debriefing structure, and CR alignment, without an evaluation of outcomes](iterative-refinement-ten-academic-cycles.md) — related
 - [Second-year physiotherapy students showed statistically significant decreases in engagement (dedication, absorption, total) and empathy (perspective taking) after simulation-based learning, unlike third- and fourth-year students](sbl-decreases-engagement-empathy-second-year-students.md) — related
 - [Third- and fourth-year physiotherapy students showed consistent significant improvements across most self-efficacy, engagement, and empathy dimensions after simulation-based learning, with effect sizes approaching medium magnitude in fourth-year students](sbl-improves-outcomes-advanced-year-students.md) — related
 - [Simulation-based learning is associated with statistically significant improvements in self-efficacy, engagement (vigor, absorption, total), and empathy (compassionate care, total) among undergraduate physiotherapy students, with small effect sizes](sbl-improves-self-efficacy-engagement-empathy-pt-students.md) — related

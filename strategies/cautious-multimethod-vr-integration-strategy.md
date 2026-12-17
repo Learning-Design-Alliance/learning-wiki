@@ -47,7 +47,7 @@ Based on findings that NIVR matched conventional training on knowledge and drill
 - [Virtual haptic drilling training achieved outcomes similar to conventional practice in less time in restorative dentistry](../claims/ir-shortens-dental-training-duration.md) [+W]
 - [VR-based anatomy teaching moderately improves learners' examination scores compared with traditional or 2D digital methods](../claims/vr-anatomy-teaching-improves-test-scores.md) [+W]
 - [VR module matched a textbook on anatomy knowledge at pre-, post- and retention testing while being rated more engaging and motivating (Stepan et al.)](../claims/stepan-vr-equal-knowledge-higher-motivation.md) [~W]
-- [3D virtual-reality lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](../claims/kockro-3d-lecture-noninferior-rated-better.md) [+W]
+- [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](../claims/kockro-3d-lecture-noninferior-rated-better.md) [+W]
 
 ## Related Strategies
 

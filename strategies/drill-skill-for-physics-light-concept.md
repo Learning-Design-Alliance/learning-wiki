@@ -41,7 +41,7 @@ Based on the finding that the drill skill model produced better achievement, the
 
 ## Claims
 
-- [Skill develops through engaging in the target activity itself, not through mechanistic drill of isolated components](../claims/skill-develops-through-engagement-not-drill.md) [-W]
+- [Skill develops through engaging in the target activity itself; drill of isolated components serves only to perfect what is already in place](../claims/skill-develops-through-engagement-not-drill.md) [-W]
 
 ## Related Strategies
 

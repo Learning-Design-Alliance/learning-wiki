@@ -46,7 +46,7 @@ Retrospective interpretive lens applied to collaboration with the local machine 
 
 ## Related Claims
 - [In the Tucson household ethnography, exchanges within households' social networks were often reciprocal and built mutual trust through shared practical activities.](household-exchange-networks-are-reciprocal-and-build-trust.md) — related
-- [Relational trust and rapid-response adaptation help research-practice partnerships survive acute disruption](rpp-adaptive-practices-sustain-partnerships-during-disruption.md) — related
+- [Reflections from research-practice partnerships credit relational trust and rapid-response adaptation with sustaining them through acute disruption](rpp-adaptive-practices-sustain-partnerships-during-disruption.md) — related
 - [Student observers report that local health worker involvement improved project participation rates and trust](local-health-workers-improved-participation-trust.md) — related
 - [Key officials describe a shift from a punitive top-down accountability approach to a collaborative, improvement-focused model that fostered trust and communication](ri-charter-shift-punitive-to-collaborative-culture.md) — related
 - [In a retrospective case report, welding phases that placed vocational students in the expert role appeared to normalise subsequent physics-heavy phases and support self-efficacy](welding-role-reversal-self-efficacy-case.md) — related

@@ -41,7 +41,7 @@ The article prescribes an activity design for developing oral skills outside cla
 
 ## Claims
 
-- [Mobile voice-based WhatsApp chat use produces greater speaking proficiency gains than traditional instruction alone in B1 ESL learners](../claims/whatsapp-voice-chat-improves-speaking-proficiency.md) [+W]
+- [B1 ESL learners using mobile voice-based WhatsApp chat showed greater speaking proficiency gains than a pre-existing group taught traditionally](../claims/whatsapp-voice-chat-improves-speaking-proficiency.md) [+W]
 
 ## Related Strategies
 - 

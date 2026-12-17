@@ -17,7 +17,7 @@ sources:
 # ERGUER/Aracaju cluster-randomized trial design: six schools, two per arm, five-year open cohort
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The ERGUER/Aracaju Project is a cluster randomized clinical trial in municipal elementary schools in Aracaju, Brazil, following first-grade students across five school years (2022–2026) with an open cohort that admits new students each year. The article states that "A total of six schools is participating in the project: two in PAL condition, two in PAB condition, and two in control condition", with classroom teachers delivering interventions twice weekly and exposure duration treated as a predictive variable.

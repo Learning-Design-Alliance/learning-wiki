@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Working memory fully mediates the effects of math anxiety and attention on children's non-verbal Numerical Operations"
-description: "Working memory fully mediates the effects of math anxiety and attention on children's non-verbal Numerical Operations"
+title: "In a cross-sectional model, working memory fully mediated the associations of math anxiety and attention with children's non-verbal Numerical Operations"
+description: "In a cross-sectional model, working memory fully mediated the associations of math anxiety and attention with children's non-verbal Numerical Operations"
 id: wm-fully-mediates-anxiety-attention-numerical-operations
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-10-17
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-17
 sources:
   - id: wu-2017
     resource: "https://doi.org/10.1016/j.cognition.2017.05.016"
@@ -20,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Working memory fully mediates the effects of math anxiety and attention on children's non-verbal Numerical Operations
+# In a cross-sectional model, working memory fully mediated the associations of math anxiety and attention with children's non-verbal Numerical Operations
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` For non-verbal NO, only WM had significant direct paths; math anxiety and attention affected NO only indirectly through WM. [→ Wu 2017](#wu-2017)
+`q3 i?` For non-verbal NO, only WM had significant direct paths; math anxiety and attention were related to NO only indirectly through WM, in cross-sectional data that cannot show the direction of causality. [→ Wu 2017](#wu-2017)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Wu, S. S., Chen, L., Battista, C., Watts, A. K. S., Willcutt, E. G., & Menon, V.
 
 `q3 · i?` · `associational · r2`
 
-SEM analysis (Full Mediation model, best fitting for NO) in 330 children; this structural model accounted for 44.1% variance in NO, and "The effects of math anxiety and attention on NO were fully mediated by WM" with bootstrapped indirect-path confidence intervals excluding zero.
+SEM analysis (Full Mediation model, best fitting for NO) in 330 children; this structural model accounted for 44.1% variance in NO, and "The effects of math anxiety and attention on NO were fully mediated by WM" with bootstrapped indirect-path confidence intervals excluding zero. The data are cross-sectional, and the authors state they "were unable to determine the direction of causality in our results", so the mediation describes model paths among correlated measures, not demonstrated effects.
 
 > "In this model, only WM had significant and direct paths to NO. The effects of math anxiety and attention on NO were fully mediated by WM (p < 0.001)."
 

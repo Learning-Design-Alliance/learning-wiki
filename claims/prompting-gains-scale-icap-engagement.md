@@ -9,6 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: strong
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: xiao-2026
     resource: "https://doi.org/10.48550/arXiv.2602.16033"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r?` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Mean immediate gains rose from 8 percentage points (Condition 1) to 39 (Condition 2), 45 (Condition 3), and 51 (Condition 4); ANOVA confirmed between-condition differences (F(3,427)=62.4, p<.001), with Conditions 2–4 each exceeding Condition 1 and Condition 4 exceeding Condition 2. [→ Xiao 2026](#xiao-2026)

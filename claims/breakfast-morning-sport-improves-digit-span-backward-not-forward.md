@@ -57,6 +57,6 @@ Repeated-measures ANOVA (Group × Time) in the same 16-week quasi-experimental s
 - [Music training improves working memory (inverse digit span) while painting improves visuo-spatial reasoning, with no group differences in verbal comprehension or self-esteem](music-training-working-memory-specific-effects.md) — related
 - [8 weeks of street-dance training significantly promotes working memory in preschool children on the backward digit span task](street-dance-training-promotes-working-memory.md) — related
 - [Memory of digits improved over time for both trained groups with no group difference or interaction](mt-memory-of-digits-time-effect.md) — related
-- [The program improved planning but not verbal fluency, partially confirming the executive-function hypothesis](active-values-improved-planning-not-fluency.md) — related
+- [At post-test the program group outscored the control group on planning but not on verbal fluency, although fluency also rose within the program group](active-values-improved-planning-not-fluency.md) — related
 - [A 4-week VWM intervention produced significantly greater verbal working memory capacity gains in students with SLD than no intervention](vwm-intervention-greater-vwm-capacity-gains-sld.md) — related
 - [A low-GI breakfast improved short-term memory in girls only on the backward digit span task, with a significant treatment × sex interaction](low-gi-breakfast-short-term-memory-girls.md) — related

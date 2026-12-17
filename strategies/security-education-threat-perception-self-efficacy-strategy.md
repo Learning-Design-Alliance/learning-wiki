@@ -45,7 +45,7 @@ The article recommends that IT security awareness, education and training progra
 ## Claims
 
 - [Threat perception, safeguard effectiveness, self-efficacy, perceived severity and perceived susceptibility positively impact threat avoidance behaviour, whereas safeguard cost negatively impacts it](../claims/framework-elements-impact-avoidance-behaviour.md) [+M]
-- [Scores for participants who played the mobile anti-phishing game rose from pre-test to post-test when identifying phishing and legitimate websites, in one uncontrolled pre-post study](../claims/mobile-game-significant-pre-post-phishing-improvement.md) [+M]
+- [Scores for participants who played the mobile anti-phishing game rose from pre-test to post-test when identifying phishing and legitimate websites, while a randomly assigned website-reading group barely changed, in one small two-group study](../claims/mobile-game-significant-pre-post-phishing-improvement.md) [+M]
 - [In a structural equation model, self-efficacy for procedural knowledge positively predicts intended use of retrieval practice, while perceived cost negatively predicts reported use](../claims/self-efficacy-predicts-intent-cost-predicts-usage.md) [+M]
 
 ## Related Strategies

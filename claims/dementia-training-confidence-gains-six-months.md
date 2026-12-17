@@ -47,5 +47,5 @@ Pre/post cohort self-report among 29 physicians (Table 2, 1-month pre vs 6-month
 ## Related Claims
 - [At one year post-training, region G physicians reported changed screening procedures (87%), designated dementia care coordinators (46%), and recent Project C.A.R.E. referrals (93%)](one-year-practice-pattern-changes.md) — related
 - [Most trained physicians (74%) reported making a community resource referral at least monthly in the 6 months after training](monthly-referral-frequency-post-training.md) — related
-- [Physician-initiated referrals to community dementia services rose from almost none before the project to approximately 160 over two years post-training](physician-community-referrals-increased.md) — related
+- [Physician-initiated referrals to community dementia services rose from almost none before the project to more than 160 over about two years post-training (approximately 60 in two regions and over 100 in a third)](physician-community-referrals-increased.md) — related
 - [Self-rated knowledge, skills, and confidence improved across all domains and were sustained at 3 months](pr-training-self-rated-gains-sustained-3-months.md) — related

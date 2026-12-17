@@ -44,7 +44,7 @@ The article recommends AI-simulated audiences as a substitute for infeasible rea
 
 ## Claims
 
-- [In one qualitative interview study, science teachers report that AI tools let students experience risky or inaccessible phenomena and practise virtually before real lab work](../claims/ai-enables-authentic-contextualized-science-experiences.md) [+W]
+- [In one qualitative study of interviews and open-ended questionnaires, science teachers report that AI tools let students experience risky or inaccessible phenomena and practise virtually before real lab work](../claims/ai-enables-authentic-contextualized-science-experiences.md) [+W]
 
 ## Related Strategies
 

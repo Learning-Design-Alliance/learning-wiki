@@ -30,4 +30,4 @@ Akyol et al.'s 10-week preschool programme for five-year-old children integrates
 -
 
 ## Key Sources
-- Akyol, T., & Erkan, S. (2018). The effects of mosaic based approach on involvement levels of children. International Journal of Educational Methodology, 4(4), 303-309. https://doi.org/10.12973/ijem.4.4.303
+- Akyol, T., & Erkan, S. (2018). The effect of mosaic based approach on involvement levels of children. International Journal of Educational Methodology, 4(4), 303-309. https://doi.org/10.12973/ijem.4.4.303

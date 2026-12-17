@@ -8,6 +8,7 @@ generated:
 id: exercise-increases-hippocampal-volume
 evidence_strength:
 newest_evidence: 2018
+source_checked: 2026-12-05
 sources:
   - id: erickson-et-al-2011
     resource: "https://doi.org/10.1073/pnas.1015950108"
@@ -33,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r2`, 1 quant-synthesis `r?` · `q3`–`q4`
-> **Currency** · newest study 2018 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 Aerobic exercise is associated with increased volume of the hippocampus, a brain structure critical for memory formation, with potential implications for learning outcomes.
 

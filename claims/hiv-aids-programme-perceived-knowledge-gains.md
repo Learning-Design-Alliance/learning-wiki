@@ -1,13 +1,14 @@
 ---
 type: claim
-title: "Bachelor of Nursing students who completed an HIV and AIDS education programme at a selected KwaZulu-Natal university perceived knowledge gains across HIV topics, with prevention strategies highest (88.4%) and palliative care lowest (54.1%)"
-description: "Bachelor of Nursing students who completed an HIV and AIDS education programme at a selected KwaZulu-Natal university perceived knowledge gains across HIV topics, with prevention strategies highest (88.4%) and palliat..."
+title: "Bachelor of Nursing students receiving an HIV and AIDS education programme at a selected KwaZulu-Natal university perceived knowledge gains across HIV topics, with prevention strategies highest (88.4%) and palliative care lowest (54.1%)"
+description: "Bachelor of Nursing students receiving an HIV and AIDS education programme at a selected KwaZulu-Natal university perceived knowledge gains across HIV topics, with prevention strategies highest (88.4%) and palliat..."
 id: hiv-aids-programme-perceived-knowledge-gains
 status: review
 generated:
   by: "process:wiki-ingest"
   at: 2026-11-08
 evidence_strength: moderate
+source_checked: 2026-12-17
 sources:
   - id: ngcobo-2019
     title: Ngcobo 2019
@@ -23,11 +24,11 @@ sources:
     rigour: 1
 ---
 
-# Bachelor of Nursing students who completed an HIV and AIDS education programme at a selected KwaZulu-Natal university perceived knowledge gains across HIV topics, with prevention strategies highest (88.4%) and palliative care lowest (54.1%)
+# Bachelor of Nursing students receiving an HIV and AIDS education programme at a selected KwaZulu-Natal university perceived knowledge gains across HIV topics, with prevention strategies highest (88.4%) and palliative care lowest (54.1%)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 associational `r1`, 1 design `r2` · `q2`
-> **Currency** · no dated study recorded · not yet checked against its sources · not reviewed by a person
+> **Currency** · no dated study recorded · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students self-reported perceived HIV knowledge gains across topics: prevention strategies (n = 118, 88.4%), transmission (n = 116, 87.5%), diagnosis (n = 109, 81.8%), and other topics, with a mean perceived knowledge score of 74.4%. [→ Ngcobo 2019](#ngcobo-2019)
@@ -51,7 +52,7 @@ Ngcobo, S.J. & Mchunu, G.G., 2019, 'Bachelor of Nursing students' HIV and AIDS k
 
 `q2 · i?` · `associational · r1`
 
-Descriptive survey results (Table 1) show the lowest-scoring topic was 'HIV and AIDS care over time: palliative care' with 54.1% (n = 72) knowledgeable and 45.9% not knowledgeable. The highest score of 87.5% corresponds to HIV transmission. No inferential tests were reported.
+Descriptive survey results (Table 1) show the lowest-scoring topic was 'HIV and AIDS care over time: palliative care' with 54.1% (n = 72) knowledgeable and 45.9% not knowledgeable. The article's summary sentence gives 87.5% (HIV transmission) as the highest score, but Table 1 shows HIV-prevention strategies higher, at 88.4% (n = 118). No inferential tests were reported.
 
 > "Overall perceived knowledge of HIV and AIDS obtained from the programme was indicated by the highest score obtained from respondents who indicated being knowledgeable at 87.5% (n = 116) and the lowest score of 54.1% (n = 72), with the mean average score for this gain being 74.4% (n = 99)."
 

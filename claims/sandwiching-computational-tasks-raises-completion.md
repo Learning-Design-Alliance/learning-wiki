@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Sandwiching computational tasks between analytical work in homework problems raised computational task completion from 25-40% to 80-90% of students"
-description: "Sandwiching computational tasks between analytical work in homework problems raised computational task completion from 25-40% to 80-90% of students"
+title: "After computational tasks were sandwiched between analytical work in homework problems, 80-90% of students completed them, against completion 25-40% of the time in earlier semesters"
+description: "After computational tasks were sandwiched between analytical work in homework problems, 80-90% of students completed them, against completion 25-40% of the time in earlier semesters"
 id: sandwiching-computational-tasks-raises-completion
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2013
+source_checked: 2026-12-17
 sources:
   - id: marcos-d-caballero-and-steven-j-pollock-2013
     resource: "https://doi.org/10.1119/1.4837437"
@@ -20,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Sandwiching computational tasks between analytical work in homework problems raised computational task completion from 25-40% to 80-90% of students
+# After computational tasks were sandwiched between analytical work in homework problems, 80-90% of students completed them, against completion 25-40% of the time in earlier semesters
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Embedding computational tasks within analytical homework problems, rather than appending them at the end, was associated with a large increase in the proportion of students completing the computational tasks (from 25-40% in prior semesters to 80-90%). [→ Marcos D. Caballero and Steven J. Pollock 2013](#marcos-d-caballero-and-steven-j-pollock-2013)
+`q2 i?` Embedding computational tasks within analytical homework problems, rather than appending them at the end, was associated with more completion of the computational tasks: students completed them 25-40% of the time in prior semesters, while 80-90% of students now complete them. The two figures are not the same measure, and the semesters were compared without a statistical test. [→ Marcos D. Caballero and Steven J. Pollock 2013](#marcos-d-caballero-and-steven-j-pollock-2013)
 
 ## Evidence
 

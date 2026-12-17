@@ -45,7 +45,7 @@ Post-session on-site questionnaires (51 items, four domains) from the experiment
 
 
 ## Related Claims
-- [Simulation-based PBLS training increases caregiver confidence and satisfaction with training](simulation-pbls-increases-caregiver-confidence.md) — related
+- [After simulation-based PBLS training, caregivers report high confidence and satisfaction with the training (measured only after training)](simulation-pbls-increases-caregiver-confidence.md) — related
 - [Certified preceptors reported high satisfaction with the certification system, with every questionnaire item scoring above 4.7 on a 5-point scale (Cronbach's α = 0.936)](preceptor-certification-satisfaction-above-4-7.md) — related
 - [PA-PBL and control students reported comparable course satisfaction and self-evaluated competencies](pa-pbl-control-comparable-subjective-evaluations.md) — related
 - [Peer tutors and non-tutor participants in PA-PBL showed no statistically significant difference in examination performance](pa-pbl-tutor-nontutor-no-difference.md) — related

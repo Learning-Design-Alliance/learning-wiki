@@ -46,5 +46,5 @@ Descriptive between-group comparison in the pilot study: six digitally-CBL-train
 
 ## Related Claims
 - [Procedural skill (DOPS) scores of digitally-CBL-trained novices do not differ significantly from traditionally trained specialists](digital-cbl-dops-scores-comparable.md) — related
-- [Experimental-group trainees' theoretical implantology knowledge scores rose significantly from pre-course to post-course in a single-group pre-post study with no comparison group](digital-cbl-significant-pre-post-theoretical-gain.md) — related
+- [Experimental-group trainees' theoretical implantology knowledge scores rose significantly from pre-course to post-course in a within-group pre-post comparison; the only comparison group was six already-trained doctors tested after the course](digital-cbl-significant-pre-post-theoretical-gain.md) — related
 - [MDT-CBL interns scored numerically higher than traditionally taught interns on a urology knowledge test, but the difference was not statistically significant](mdt-cbl-knowledge-test-null-pilot.md) — related

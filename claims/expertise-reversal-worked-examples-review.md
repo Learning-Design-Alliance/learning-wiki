@@ -23,7 +23,7 @@ sources:
     resource: "https://doi.org/10.1126/science.1238056"
     title: "Kenneth R. Koedinger, Julie L. Booth, and David Klahr. (2013). Instructional Complexity and the Science to Constrain It. Science 342. https://doi.org/10.1126/science.1238056"
     author: Kenneth R. Koedinger, Julie L. Booth, and David Klahr
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 3
@@ -40,14 +40,14 @@ sources:
 # The review reports that worked examples benefit inexperienced learners but become redundant with increased experience, when problem solving proves superior
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 3 studies · 2 review `r2`–`r3`, 1 theoretical `r3` · `q2`
+> **Evidence** · 3 studies · 2 review `r2`–`r3`, 1 theoretical `r3` · `q1`–`q2`
 > **Currency** · newest study 2013 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 
 `q2 i?` Inexperienced trainees performed better with lower mental load ratings after studying worked examples than after solving problems, but with more experience the advantage disappeared and problem solving became superior. [→ Kalyuga 2003](#kalyuga-2003)
 
-`q2 i?` The optimal technique changes over the course of learning: worked examples favor novices, and problem-solving practice becomes more effective with developing expertise. [→ Koedinger and Julie L.; Klahr 2013](#koedinger-and-julie-l-klahr-2013)
+`q1 i?` A perspective article argues, citing prior research, that the optimal technique changes over the course of learning: worked examples favor novices, and pure problem-solving practice becomes more effective with developing expertise. [→ Koedinger and Julie L.; Klahr 2013](#koedinger-and-julie-l-klahr-2013)
 
 `q2 i?` Instructional guidance from worked examples fosters learning when no schemata are available but is ineffective or even detrimental for students who already have relevant schemata, requiring dynamic adaptation of guidance. [→ Tamara van Gog & Nikol Rummel 2010](#tamara-van-gog-nikol-rummel-2010)
 
@@ -67,9 +67,9 @@ The review attributes this to Kalyuga, Chandler, Tuovinen, and Sweller (2001), e
 
 Kenneth R. Koedinger, Julie L. Booth, and David Klahr. (2013). Instructional Complexity and the Science to Constrain It. Science 342. https://doi.org/10.1126/science.1238056
 
-`q2 · i?` · `theoretical · r3`
+`q1 · perspective article (Education Forum), not an empirical review or experiment` · `i?` · `theoretical · r3`
 
-Citing prior research, the article reports that "novice students benefit from studying many worked exam- ples in place of many problems", while pure problem-solving practice becomes more effective as students develop expertise.
+Citing prior research (its reference 17), the article reports that "novice students benefit from studying many worked exam- ples in place of many problems", while pure problem-solving practice becomes more effective as students develop expertise.
 
 > "novice students benefit from studying many worked exam- ples in place of many problems, whereas shifting to pure problem-solving practice becomes more effective as students develop expertise ( 17)"
 

@@ -45,6 +45,6 @@ Randomized controlled experiment with 183 Singapore undergraduates assigned to s
 
 
 ## Related Claims
-- [Field experiment: strategic mindset intervention benefits academically prepared students' strategy use but not lower-performing students](strategic-mindset-field-intervention-moderated-by-preparedness.md) — related
+- [Field experiment: strategic mindset intervention benefited academically prepared students' strategy use, with no significant benefit detected for average or lower-performing students](strategic-mindset-field-intervention-moderated-by-preparedness.md) — related
 - [Forming implementation intentions (if-then plans) improves goal attainment](implementation-intentions-improve-goal-attainment.md) — a broader claim this one bears on
 - [Web-based SRL training combined with a learning diary (Group TD) produced statistically significant pre-post gains in SRL knowledge, the SRL overall score and self-efficacy, but not in mathematics scores, among prospective university students in an online preparation course](web-based-srl-training-with-diary-raises-srl-knowledge-and-self-efficacy-not-math.md) — related

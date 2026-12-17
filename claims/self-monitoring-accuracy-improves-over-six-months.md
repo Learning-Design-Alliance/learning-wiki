@@ -9,6 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: hautz-wolf-e-2026
     resource: "https://doi.org/10.5334/pme.1767"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In medical students assessed by OSCE, self-reported confidence decreased in proportion to skill decline over six months, suggesting improved self-monitoring accuracy at the delayed retest. [→ Hautz Wolf E. 2026](#hautz-wolf-e-2026)
@@ -37,7 +38,7 @@ Hautz Wolf E., Marcin Thimo, Schauber Stefan K., Walter Robin, Hautz Stefanie C.
 
 `q3 · i?` · `associational · r2`
 
-A six-month retention study of 141 medical students with little prior ultrasound training (students with more than 5 hours were excluded; 68, or 48%, had none and 73, or 51%, had 1–5 hours), assessed by OSCE at two time points. The discussion reports that "self-reported confidence decreased in some proportion to their skill decline over the follow-up period," indicating improved self-monitoring accuracy at delayed retest.
+A six-month retention study of 141 medical students with little prior ultrasound training (students with more than 5 hours were excluded; 68, or 48%, had none and 73, or 51%, had 1–5 hours), assessed by OSCE after the course; 14 did not take the six-month OSCE, so 127 were assessed at both time points. The discussion reports that "self-reported confidence decreased in some proportion to their skill decline over the follow-up period," indicating improved self-monitoring accuracy at delayed retest.
 
 > "in the majority of students, self-reported confidence decreased in some proportion to their skill decline over the follow-up period, suggesting an improved self-monitoring accuracy at the delayed retest six months after the first assessment."
 

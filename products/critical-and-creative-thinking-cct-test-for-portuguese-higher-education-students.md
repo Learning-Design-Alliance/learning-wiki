@@ -31,4 +31,4 @@ An open-access paper-and-pencil assessment developed by Lopes et al. for measuri
 
 ## Key Sources
 - Silva, H., Lopes, J., Dominguez, C., & Morais, E. (2022). Lecture, cooperative learning and concept mapping: Any differences on critical and creative thinking development? International Journal of Instruction, 15(1), 765-780. https://doi.org/10.29333/iji.2022.15144a
-- Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a
+- Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group investigation. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a

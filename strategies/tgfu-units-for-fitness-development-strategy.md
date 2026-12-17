@@ -43,7 +43,7 @@ The article recommends expanding the use of the TGfU model in PE: rather than re
 
 ## Claims
 
-- [After a six-month TGfU-based PE program, pupils obtain significantly higher post-test scores than pupils in traditional sports PE on all components of physical fitness, with low effect sizes for cardiorespiratory fitness and low-limb power and medium-to-large effect sizes for the other components](../claims/tgfu-ancova-fitness-superiority.md) [+W]
+- [After a six-month TGfU-based PE program, pupils obtain significantly higher post-test scores than pupils in traditional sports PE on all components of physical fitness, with small effect sizes for cardiorespiratory fitness, low-limb power and handgrip strength and medium-to-large effect sizes for flexibility, abdominal endurance and speed](../claims/tgfu-ancova-fitness-superiority.md) [+W]
 - [Within the experimental group, all six fitness components showed significant changes from pre- to post-test, with Cohen's d values of 0.63 or higher (medium to large)](../claims/tgfu-eg-within-group-gains.md) [+W]
 - [In the control group receiving traditional PE, muscular endurance measured by the 30-s abdominal test showed no statistically significant pre-post change, while speed actually decreased significantly](../claims/cg-abdominals-null-speed-decline.md) [+W]
 - [Boys and girls in both groups developed fitness similarly, showing no significant gender differences in pre-to-post developmental slopes on any component](../claims/tgfu-fitness-gender-similar-slopes.md) [+W]

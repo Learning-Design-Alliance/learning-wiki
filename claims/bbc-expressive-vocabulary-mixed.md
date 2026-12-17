@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: weak
 newest_evidence: 2020
+source_checked: 2026-12-17
 sources:
   - id: peter-b-2020
     resource: "https://doi.org/10.12688/f1000research.18062.5"
@@ -24,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` On MBCDI-2 expressive vocabulary percentiles, CG2 and CG5 scored highest (73 and 72 at 21 months), while CG1 (1.7), CG4 (4.0), and the control child scored below the 8th percentile at 21 months. [→ Peter B 2020](#peter-b-2020)
+`q2 i?` On MBCDI-2 expressive vocabulary percentiles, CG2 and CG5 scored highest (73 and 72 at 21 months), while CG1 (1.7 at 18 months), CG4 (4.0 at 21 months) and the control child (below the 8th percentile at 21 months) scored low. [→ Peter B 2020](#peter-b-2020)
 
 ## Evidence
 

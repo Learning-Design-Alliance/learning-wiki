@@ -71,7 +71,7 @@ Self-assessment is the element in which learners judge their own work, understan
 - [Paired flashcard learners show more accurate immediate metacognitive calibration than individual learners, who overestimate by roughly 20%](../claims/paired-flashcards-improve-immediate-metacognitive-calibration.md) [+W]
 - [Learners are substantially overconfident when evaluating the quality of their self-generated examples](../claims/overconfidence-evaluating-self-generated-examples.md) [-W]
 - [Response-time effects are limited to slower responding in the JOL condition during the first two training blocks](../claims/jol-slower-early-training-response-times.md) [~W]
-- [In Experiment 2, neither self-assessment feedback plus correct answers nor plus contrasting own with correct answers improved test-phase self-assessment accuracy](../claims/exp2-feedback-correct-answers-no-gain.md) [-W]
+- [In Experiment 2, neither self-assessment feedback plus correct answers nor plus contrasting own with correct answers significantly improved test-phase self-assessment accuracy over no feedback](../claims/exp2-feedback-correct-answers-no-gain.md) [-W]
 - [Providing a rubric during self-assessment improves the absolute accuracy of high school students' self-assessments of written scientific abstracts](../claims/rubrics-improve-absolute-self-assessment-accuracy.md) [+W]
 - [Calibration accuracy improvements on French did not transfer to German and Math courses without the intervention, arguing against a maturation explanation](../claims/no-calibration-transfer-german-math.md) [+W]
 - [JOL resolution (relative accuracy) did not differ between younger and older adults](../claims/jol-resolution-no-age-difference.md) [~W]

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Near-peers tend to answer student questions directly, while faculty better stimulate students to think critically about unanswered questions and how to fill competence gaps
-description: Near-peers tend to answer student questions directly, while faculty better stimulate students to think critically about unanswered questions and how to fill competence gaps
+title: In focus groups, students reported that near-peers tended to answer their questions directly, while faculty stimulated them more to think critically about unanswered questions and how to fill competence gaps
+description: In focus groups, students reported that near-peers tended to answer their questions directly, while faculty stimulated them more to think critically about unanswered questions and how to fill competence gaps
 id: faculty-stimulate-thinking-on-competence-gaps
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: hari-roman-md-2025
     resource: "https://doi.org/10.1097/ACM.0000000000006003"
@@ -20,14 +21,14 @@ sources:
     rigour: 3
 ---
 
-# Near-peers tend to answer student questions directly, while faculty better stimulate students to think critically about unanswered questions and how to fill competence gaps
+# In focus groups, students reported that near-peers tended to answer their questions directly, while faculty stimulated them more to think critically about unanswered questions and how to fill competence gaps
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Near-peers' empathy led them to give direct answers without leading questions, whereas faculty gave students more time to find their own solutions, which students perceived as making learning more sustainable. [→ Hari Roman MD 2025](#hari-roman-md-2025)
+`q2 i?` Participants attributed near-peers' tendency to give direct answers without leading questions to their social proximity and empathy, and students thought faculty gave them more time to find their own solutions, which they perceived as making learning more sustainable. [→ Hari Roman MD 2025](#hari-roman-md-2025)
 
 ## Evidence
 

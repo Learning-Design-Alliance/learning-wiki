@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-10
 sources:
   - id: purwadi-2019
     resource: "https://doi.org/10.29333/iji.2019.12171a"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Third graders taught with the CPA strategy scored higher on both mathematical conceptual understanding and mathematical representation of fractions than control-group peers, per a significant multivariate test. [→ Purwadi 2019](#purwadi-2019)

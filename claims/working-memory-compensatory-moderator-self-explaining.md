@@ -21,7 +21,7 @@ sources:
     rigour: 2
   - id: fuchs-2015
     resource: "https://doi.org/10.1037/edu0000073"
-    title: "Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P. (2015). Supported Self-Explaining during Fraction Intervention. https://eric.ed.gov/?id=ED557580. [doi:10.1037/edu0000073](https://doi.org/10.1037/edu0000073)"
+    title: "Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P. (2016). Supported self-explaining during fraction intervention. *Journal of Educational Psychology, 108*(4), 493–508. Author manuscript (2016): https://eric.ed.gov/?id=ED557580 [doi:10.1037/edu0000073](https://doi.org/10.1037/edu0000073)"
     author: "Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P."
     q: 3
     i: "?"
@@ -29,7 +29,7 @@ sources:
     rigour: 2
   - id: fuchs-2015-2
     resource: "https://doi.org/10.1037/edu0000073"
-    title: "Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P. (2015). Supported Self-Explaining during Fraction Intervention. https://eric.ed.gov/?id=ED557580. [doi:10.1037/edu0000073](https://doi.org/10.1037/edu0000073)"
+    title: "Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P. (2016). Supported self-explaining during fraction intervention. *Journal of Educational Psychology, 108*(4), 493–508. Author manuscript (2016): https://eric.ed.gov/?id=ED557580 [doi:10.1037/edu0000073](https://doi.org/10.1037/edu0000073)"
     author: "Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P."
     q: 3
     i: "?"
@@ -41,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 
@@ -63,7 +63,7 @@ OLS path-analytic moderation (Preacher & Hayes framework) on comparison accuracy
 
 ### Fuchs 2015
 
-Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P. (2015). Supported Self-Explaining during Fraction Intervention. https://eric.ed.gov/?id=ED557580. [doi:10.1037/edu0000073](https://doi.org/10.1037/edu0000073)
+Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P. (2016). Supported self-explaining during fraction intervention. *Journal of Educational Psychology, 108*(4), 493–508. Author manuscript (2016): https://eric.ed.gov/?id=ED557580 [doi:10.1037/edu0000073](https://doi.org/10.1037/edu0000073)
 
 `q3 · i?` · `causal · r2`
 
@@ -73,7 +73,7 @@ Path-analytic moderation analyses (Preacher and Hayes framework) probing the wor
 
 ### Fuchs 2015 (2)
 
-Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P. (2015). Supported Self-Explaining during Fraction Intervention. https://eric.ed.gov/?id=ED557580. [doi:10.1037/edu0000073](https://doi.org/10.1037/edu0000073)
+Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P. (2016). Supported self-explaining during fraction intervention. *Journal of Educational Psychology, 108*(4), 493–508. Author manuscript (2016): https://eric.ed.gov/?id=ED557580 [doi:10.1037/edu0000073](https://doi.org/10.1037/edu0000073)
 
 `q3 · i?` · `causal · r2`
 

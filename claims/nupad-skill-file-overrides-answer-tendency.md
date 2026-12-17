@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q1 i?` Testing NuPaD SKILL.md as a system prompt across commercial and local GenAI interfaces showed the agent suspending direct explanation, presenting adaptive leveling, and running guided diagnostic questioning instead of summarizing. [→ Chong Qi 2026](#chong-qi-2026)
+`q1 i?` The NuPaD framework was tested by the author across commercial and local GenAI environments; in one representative simulated interaction that treated SKILL.md as a fresh system prompt, the agent suspended direct explanation, presented adaptive leveling, and ran guided diagnostic questioning instead of summarizing. [→ Chong Qi 2026](#chong-qi-2026)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Chong Qi. (2026). NuPaD: A Generative AI Framework for Fostering Deep Learning i
 
 `q1 · i?` · `design · r2`
 
-A representative simulated interaction, run by the author alongside researchers and students, treated the skill file as a fresh system prompt for an unmodified GenAI; the article reports the agent "successfully override[d] the GenAI's default tendency toward immediate, superficial answer generation". No learning outcome was measured.
+A representative simulated interaction, run by the author alongside researchers and students, treated the skill file as a fresh system prompt for an unmodified GenAI; the article reports that the agent "successfully followed the core tutoring rules" and that the file's structural constraints "successfully override the GenAI's default tendency toward immediate, superficial answer generation". The behaviour is described from that one interaction, not shown for each interface tested. No learning outcome was measured.
 
 > "This simulation confirms that the structural constraints embedded within the Markdown file successfully override the GenAI's default tendency toward immediate, superficial answer generation, forcing it into a sustained pedagogical framework."
 

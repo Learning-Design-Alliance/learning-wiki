@@ -40,7 +40,7 @@ Based on the high correlation between DM recognition and reading comprehension, 
 
 - [Explicit instruction in discourse markers improves low-proficiency Saudi EFL learners' reading comprehension relative to regular reading instruction](../claims/explicit-dm-instruction-improves-saudi-efl-reading-comprehension.md) [+W]
 - [Saudi EFL learners' recognition of discourse markers correlates strongly and positively with their reading comprehension](../claims/dm-knowledge-correlates-reading-comprehension.md) [+W]
-- [Explicit discourse-markers instruction improves EFL learners' ability to produce cohesive and coherent text on discourse cloze tests](../claims/dm-instruction-improves-cohesive-writing.md) [+W]
+- [Explicit discourse-markers instruction improved EFL learners' scores on discourse cloze tests requiring them to choose discourse markers](../claims/dm-instruction-improves-cohesive-writing.md) [+W]
 
 ## Related Strategies
 

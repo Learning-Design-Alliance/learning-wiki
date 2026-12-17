@@ -45,7 +45,7 @@ The authors' report from teaching 9th-grade students VPython within a Modeling-I
 
 
 ## Related Claims
-- [Roughly a third of 9th-grade Modeling Instruction students successfully complete an unaided VPython computational model of a baseball in motion](third-of-ninth-graders-succeed-vpython-proctored-model.md) — a narrower finding that bears on this claim
+- [Roughly a third of 9th-grade Modeling Instruction students successfully complete, without instructor aid, a scaffolded VPython computational model of a baseball in motion](third-of-ninth-graders-succeed-vpython-proctored-model.md) — a narrower finding that bears on this claim
 - [In the classroom activity, students extended the parabolic motion model with a velocity-dependent drag force to accurately predict a kicked soccer ball's trajectory](soccer-ball-drag-computational-extension.md) — a narrower finding that bears on this claim
 - [Students found debugging difficult and spent too much time relearning programming skills when computational exposure was spaced too far apart](debugging-and-spacing-challenges-computational-integration.md) — related
 - [Incorrect student VPython programs cluster into a few error patterns within three procedural areas: initial conditions, force calculation, and Newton's second law](student-program-errors-few-procedural-patterns.md) — related

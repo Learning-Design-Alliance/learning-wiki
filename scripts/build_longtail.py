@@ -122,7 +122,20 @@ def render_page(key: str) -> None:
     md = _state["md"]
     md.reset()
     title = str(meta.get("title") or slug)
-    _write(url, title, folder, md.convert(body), True, str(meta.get("type") or ""))
+    _write(url, title, folder, lean_index(md.convert(body), folder), True, str(meta.get("type") or ""))
+
+
+# A claim's search entry is its title, header lines and subclaims; its evidence entries, discussion and
+# related claims stay on the page but out of Pagefind's index (2026-12-17: on a 3,000-claim sample the
+# index fell from 3.0 KB to 1.2 KB a claim, about 180 MB across the long tail, with no page removed).
+_EVIDENCE_H2 = re.compile(r'<h2 id="evidence"')
+
+
+def lean_index(body_html: str, folder: str) -> str:
+    if folder != "claims":
+        return body_html
+    m = _EVIDENCE_H2.search(body_html)
+    return body_html if not m else body_html[:m.start()] + "<div data-pagefind-ignore>" + body_html[m.start():] + "</div>"
 
 
 class _AnyPage:

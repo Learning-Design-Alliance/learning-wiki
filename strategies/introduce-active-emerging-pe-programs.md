@@ -40,7 +40,7 @@ A forward-looking recommendation from the article's conclusions: education leade
 ## Claims
 
 - [From pre-test to post-test, the experimental group improved significantly in all physical fitness variables, afterschool physical activity and sedentary time](../claims/eg-prepost-gains-fitness-pa-sedentary.md) [+W]
-- [The hybrid TPSR–gamification program did not significantly improve intrinsic motivation, extrinsic motivation or amotivation](../claims/no-motivation-change-hybrid-tpsr-gamification.md) [-W]
+- [The hybrid TPSR–gamification program did not significantly improve intrinsic motivation or reduce amotivation, and among extrinsic-motivation subscales only identified regulation showed a significant time × group interaction](../claims/no-motivation-change-hybrid-tpsr-gamification.md) [-W]
 - [Post-test between-group comparisons showed significant differences for the experimental group in weekend afterschool physical activity, sedentary time and speed–agility](../claims/post-test-group-differences-apa-sedentary-speed-agility.md) [+W]
 - [A nine-month hybrid TPSR–gamification physical education program produced a significant Time × Group interaction on motivation, activity and fitness outcomes](../claims/time-group-interaction-hybrid-pe-outcomes.md) [+W]
 

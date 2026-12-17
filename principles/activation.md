@@ -117,7 +117,7 @@ The present evidence does not establish an optimal activation format or duration
 ## Claims
 
 - [No significant interaction between condition and pre-test knowledge on learning outcomes in either topic](../claims/no-condition-pretest-interaction-we-ps.md) [~W]
-- [Problem-based discussion prior to studying a text does not increase the number of inferences during immediate free recall](../claims/pbl-discussion-no-increase-in-immediate-inferences.md) [~W]
+- [Problem-based discussion prior to studying a text did not significantly increase the number of inferences during immediate free recall](../claims/pbl-discussion-no-increase-in-immediate-inferences.md) [~W]
 - [Prior problem-based discussion does not change the number of inaccurate propositions recalled](../claims/pbl-discussion-no-change-in-inaccurate-recall.md) [~W]
 - [PS-I effectiveness did not depend on the breadth of prior knowledge activated, but on activation of relevant prior knowledge](../claims/relevant-not-breadth-prior-knowledge-activation.md) [~W]
 - [The recall benefit of prior problem-based discussion applies to both explanatory and descriptive propositions, with no interaction between treatment and proposition type](../claims/pbl-recall-benefit-general-not-explanation-specific.md) [+W]

@@ -50,4 +50,4 @@ Second multilevel model of the sentence-combining posttest requiring correct spe
 ## Related Claims
 - [Morphological instruction increased 5th graders' generation of morphologically complex words in a sentence-combining task with misspellings allowed](morphological-instruction-sentence-combining-gains.md) — related
 - [Intervention effects on sentence combining were larger for lower-performing students, though the interaction was not significant when correct spelling was required](morphological-instruction-lower-performers-larger-gains.md) — related
-- [Intervention students used more correctly spelled forms of instructed words in extended writing, with no difference in general vocabulary or writing fluency](morphological-instruction-extended-writing-transfer-limited.md) — related
+- [Intervention students used more correctly spelled forms of instructed words in extended writing, with no significant condition effect on measures of general vocabulary or writing fluency](morphological-instruction-extended-writing-transfer-limited.md) — related

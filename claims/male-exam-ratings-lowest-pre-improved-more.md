@@ -9,6 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-17
 sources:
   - id: mcbain-lynn-2016
     resource: "https://doi.org/10.1186/s12909-016-0822-y"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Pre-programme self-ratings for male examination were lower than for female examination, and post-programme improvement was greater for male examination, bringing male ratings to similar levels as female. [→ McBain Lynn 2016](#mcbain-lynn-2016)
@@ -37,7 +38,7 @@ McBain Lynn, Pullon Susan, Garrett Sue, Hoare Kath. (2016). Genital examination 
 
 `q2 · i?` · `causal · r1`
 
-Single-group pre/post self-assessment questionnaire analysis (62 matched pairs; no comparison group, and the multimodal programme combined videos, model practice, teaching associates and supervised examinations) with Wilcoxon signed-rank tests; Table 2 shows male exam pre medians of 1–2 rising to 3–4 post (p <.0001). The article states skill, confidence and comfort regarding male examinations "were rated particularly low on the pre-teaching programme self-assessment".
+Single-group pre/post self-assessment questionnaire analysis (62 matched pairs; no comparison group, and the multimodal programme combined videos, model practice, teaching associates and supervised examinations) with Wilcoxon signed-rank tests; Table 2 shows male exam pre-programme medians of 1 (skill), 2 (confidence) and 2 (comfort) rising to post-programme medians of 3, 3 and 4 (interquartile range 3–4 for each), with a separate p < .0001 for each outcome (female exam: pre medians 2, 2 and 2, post 3, 3 and 3). The article states skill, confidence and comfort regarding male examinations "were rated particularly low on the pre-teaching programme self-assessment".
 
 > "Following the teaching programme skill, confidence and comfort had improved for both female and male exams, but improved more for male exams."
 

@@ -64,7 +64,7 @@ Cross-study synthesis of capability mechanisms in the same review. It reports th
 
 
 ## Related Claims
-- [Interventions creating close, trusting ties between community members and CHVs through clear community positioning trigger self-esteem, pride, duty and community recognition](chv-community-ties-self-esteem-duty.md) — related
+- [Where communities value volunteering and a socially desirable achievement is on offer, interventions creating close, trusting ties between community members and CHVs can trigger self-esteem, pride, duty and community recognition](chv-community-ties-self-esteem-duty.md) — related
 - [A stable and supportive social, material and political context facilitates CHV intervention success, while unsupportive contexts prevent motivation mechanisms from firing](chv-performance-contextual-moderators.md) — a broader claim this one bears on
 - [Follow-up training and regular supervision from formal health staff, with logistical support, trigger a sense of legitimacy and professional identity in CHVs](chv-role-legitimacy-health-system.md) — related
 - [Intervention designs with frequent supervision and continuous training led to better CHW performance in certain settings](frequent-supervision-continuous-training-better-chw-performance.md) — related

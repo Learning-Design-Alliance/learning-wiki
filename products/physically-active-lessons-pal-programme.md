@@ -13,7 +13,7 @@ generated:
 # Physically Active Lessons (PAL) programme
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 8 claims (6 for, 2 against) · 4 studies (2 causal, 2 qualitative), `q1`–`q2` · 0 of 4 report an effect size · 8 claims rest on one study
+> **Evidence** · 7 claims (5 for, 2 against) · 3 studies (2 qualitative, 1 causal), `q2` · 0 of 3 report an effect size · 7 claims rest on one study
 
 ## Description
 A University of Bristol-developed primary-school programme that integrates short bouts of physical activity with literacy and numeracy instruction for UK pupils.

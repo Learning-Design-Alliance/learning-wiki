@@ -9,6 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-17
 sources:
   - id: samah-zakareya-ahmad-2019
     resource: "https://doi.org/10.5539/elt.v12n12p46"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` EFL students who read computerized texts with multimedia pop-up glosses scored significantly higher on an immediate vocabulary posttest than students who read the same texts without glosses. [→ Samah Zakareya Ahmad 2019](#samah-zakareya-ahmad-2019)
@@ -37,7 +38,7 @@ Samah Zakareya Ahmad. (2019). Multimedia Glosses for Enhancing EFL Students' Voc
 
 `q3 · i?` · `causal · r1`
 
-Quasi-experimental pretest-posttest control group study of 45 first-year EFL students (experimental n=23, control n=22) over 12 weekly reading sessions. The Mann-Whitney U-test of the posttest was "statistically significant in favor of the experimental group (U=125; p<0.05)"; Table 2 reports Sig. 0.004. No effect size is printed.
+Quasi-experimental pretest-posttest control group study of 45 first-year EFL students (experimental n=23, control n=22 in the abstract and method; the article's Tables 1–3 list them the other way round, control 23 and experimental 22) over 12 weekly reading sessions. The Mann-Whitney U-test of the posttest was "statistically significant in favor of the experimental group (U=125; p<0.05)"; Table 2 reports Sig. 0.004. No effect size is printed.
 
 > "the difference between the mean scores of the two groups on the vocabulary posttest was analyzed using Mann-Whitney U-test which showed that this difference was statistically significant in favor of the experimental group (U=125; p<0.05)"
 

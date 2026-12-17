@@ -40,7 +40,7 @@ The article recommends that when students cannot access school or university lab
 
 ## Claims
 
-- [During the COVID-19 emergency Lab2Go created Lab2Go@home, promoting experiments with poor materials or low-cost tools such as smartphone apps and Arduino, and continued these activities after the emergency because of school interest](../claims/lab2go-home-covid-low-cost-experiments.md) [+W]
+- [During the COVID-19 emergency Lab2Go created Lab2Go@home, promoting experiments with poor materials or low-cost tools such as smartphone apps and Arduino, and, because of school interest, its coordinators decided to continue these activities after the emergency](../claims/lab2go-home-covid-low-cost-experiments.md) [+W]
 - [Conducting physics laboratory courses remained a problem online, with teacher workarounds including virtual labs, low-cost equipment sent to homes, and data provided for analysis](../claims/online-physics-lab-instruction-workarounds.md) [+W]
 - [A low-cost hybrid Modern Optics lab at the University of Georgia used under-$5 kits and student smartphones to run five remote core labs, with results consistently reliable especially for polarization and diffraction](../claims/uga-hybrid-optics-lab-five-dollar-kits.md) [+W]
 - [Home-based Arduino experiments with video-call support were found easier for supporting open inquiry than structured inquiry would have been, though some support types were less efficient remotely](../claims/video-call-support-open-inquiry-easier-than-cookbook.md) [+W]

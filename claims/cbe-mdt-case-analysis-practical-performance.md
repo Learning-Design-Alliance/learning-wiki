@@ -47,7 +47,7 @@ Exam subcomponent comparison from the same cohort study, reported in the Results
 
 
 ## Related Claims
-- [CBE-MDT teaching improves final exam scores compared with traditional teaching in radiation oncology rotations](cbe-mdt-improves-exam-scores-radiation-oncology.md) — related
+- [A 2024 cohort taught with CBE-MDT scored higher on final exams than a 2023 cohort taught traditionally in radiation oncology rotations](cbe-mdt-improves-exam-scores-radiation-oncology.md) — related
 - [Case-based learning combined with multidisciplinary team teaching yields superior OSCE clinical skills scores, particularly in treatment planning and doctor-patient communication, but not in physical examination.](cbl-mdt-superior-osce-clinical-skills-treatment-planning-communication.md) — related
 - [Case-based learning combined with multidisciplinary team teaching yields significantly higher theoretical examination scores than lecture-based teaching in liver cancer clinical education.](cbl-mdt-higher-theoretical-examination-scores-liver-cancer.md) — related
 - [The review reports SBME yields positive outcomes across oncology subspecialties, including communication skills, chemotherapy safety, and radiation oncology competencies](sbme-positive-outcomes-oncology-subspecialties.md) — a broader claim this one bears on

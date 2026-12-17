@@ -9,6 +9,7 @@ generated:
   at: 2026-11-25
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-17
 sources:
   - id: abdulghani-2015
     resource: "https://doi.org/10.1038/srep09556"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2015 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Overall difficulty index values improved significantly from pre- to post-training (χ²=11.61, p=0.003), with moderate-difficulty items rising from 62.5% to 76.3% and easy items falling from 36.7% to 22.5%. [→ Abdulghani 2015](#abdulghani-2015)
@@ -56,9 +57,9 @@ Abdulghani, H.M. et al. (2015). Faculty development programs improve the quality
 
 `q2 · i?` · `causal · r1`
 
-ANOVA of item analysis per course block, reported in Table 3. Each of the three courses showed a significant pre- to post-training difference in difficulty index: "respiratory (F 54.964, p 50.027)", cardiovascular F=6.253, p=0.013, renal F=7.852, p=0.006.
+ANOVA of item analysis per course block, reported in Table 3. Each of the three courses showed a significant pre- to post-training difference in difficulty index: respiratory F = 4.964, p = 0.027; cardiovascular F = 6.253, p = 0.013; renal F = 7.852, p = 0.006.
 
-> "The items analysis showed significant variation between the pre- and post-training in the P-values of respiratory (F 54.964, p 50.027), cardiovascular (F56.253, p 50.013) and renal block examinations (F 57.852, p50.006) (Table 3)."
+> "The items analysis showed significant variation between the pre- and post-training in the P-values of respiratory (F = 4.964, p = 0.027), cardiovascular (F = 6.253, p = 0.013) and renal block examinations (F = 7.852, p = 0.006) (Table 3)."
 
 ## Discussion
 

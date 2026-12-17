@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Among Tulsa students, pre-K attendance but not Head Start attendance was associated with missing less school and with being less likely to fail courses or be retained in grade through high school
-description: Among Tulsa students, pre-K attendance but not Head Start attendance was associated with missing less school and with being less likely to fail courses or be retained in grade through high school
+title: Among Tulsa students, pre-K attendance but not Head Start attendance was associated with missing less school and with being less likely to fail courses or be retained in grade through the junior year of high school
+description: Among Tulsa students, pre-K attendance but not Head Start attendance was associated with missing less school and with being less likely to fail courses or be retained in grade through the junior year of high school
 id: tulsa-prek-high-school-engagement-outcomes
 status: review
 generated:
@@ -28,11 +28,11 @@ sources:
     rigour: 2
 ---
 
-# Among Tulsa students, pre-K attendance but not Head Start attendance was associated with missing less school and with being less likely to fail courses or be retained in grade through high school
+# Among Tulsa students, pre-K attendance but not Head Start attendance was associated with missing less school and with being less likely to fail courses or be retained in grade through the junior year of high school
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students who attended Tulsa pre-K, but not Head Start, missed less school in high school. [→ Sara Amadon 2022](#sara-amadon-2022)
@@ -56,7 +56,7 @@ Sara Amadon, William T. Gormley, Amy Claessens, Katherine Magnuson, Douglas Humm
 
 `q2 · i?` · `associational · r2`
 
-Same propensity score weighted regression analysis of the Tulsa cohort's high school outcomes. In this analysis pre-K attendees "were less likely to fail courses and be retained in grade" than comparison students; no effect sizes or test statistics are printed for these associations in the available text.
+Same propensity score weighted regression analysis of the Tulsa cohort's high school outcomes, which runs through students' junior year (2018/2019). In this analysis pre-K attendees "were less likely to fail courses and be retained in grade" than comparison students; no effect sizes or test statistics are printed for these associations in the available text.
 
 > "school, were less likely to fail courses and be retained in grade, were more likely to"
 

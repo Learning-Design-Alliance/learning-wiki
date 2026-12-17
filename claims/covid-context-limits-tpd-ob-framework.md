@@ -47,7 +47,7 @@ The author's interpretive argument (type e) in the abstract: the framework is fl
 
 ## Related Claims
 - [The Philipsen et al. framework of TPD components for online and blended learning is biased toward higher education settings](philipsen-framework-higher-education-bias.md) — related
-- [The pandemic made professional learning about online and blended learning immediately relevant and highly sought after by teachers who had previously been difficult to persuade to prioritise it](pandemic-tpd-relevance-shift.md) — a narrower finding that bears on this claim
+- [Teacher educators observed that, during the pandemic, professional learning about online and blended learning became immediately relevant and highly sought after by teachers who had previously been difficult to persuade to prioritise it](pandemic-tpd-relevance-shift.md) — a narrower finding that bears on this claim
 - [The transition to OBL delivery may situate many teachers as novice learners needing to focus exclusively on context, curriculum, and students](teachers-as-novice-learners-ob-transition.md) — a narrower finding that bears on this claim
 - [The rapid shift to OBL affected teacher emotion and motivation, which are connected to teacher learning about OBL](teacher-emotion-motivation-rapid-ob-shift.md) — a narrower finding that bears on this claim
 - [Compared to pre-Covid frameworks, HeDiCom foregrounds online and blended learning design and discipline-specific professional digital literacy](hedicom-novel-content-versus-existing-frameworks.md) — related

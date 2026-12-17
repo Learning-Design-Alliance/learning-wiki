@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Taking a stand-alone introductory mechanics lab course produced no measurable difference in normalized final exam performance on lab-related questions in physics 1
-description: Taking a stand-alone introductory mechanics lab course produced no measurable difference in normalized final exam performance on lab-related questions in physics 1
+title: Students who took a stand-alone introductory mechanics lab course showed no measurable difference from non-takers in normalized final exam performance on lab-related questions in physics 1
+description: Students who took a stand-alone introductory mechanics lab course showed no measurable difference from non-takers in normalized final exam performance on lab-related questions in physics 1
 id: physics1-lab-no-exam-effect
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-17
 sources:
   - id: carl-wieman-and-ng-holmes-2015
     resource: "https://doi.org/10.1119/1.4931717"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# Taking a stand-alone introductory mechanics lab course produced no measurable difference in normalized final exam performance on lab-related questions in physics 1
+# Students who took a stand-alone introductory mechanics lab course showed no measurable difference from non-takers in normalized final exam performance on lab-related questions in physics 1
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Students who took physics lab 1 scored within uncertainty the same as non-takers on lab-related final exam questions after normalization (difference between ratios 0.001 ± .01; t(569)=0.09, p=.928). [→ Carl Wieman and N.G. Holmes 2015](#carl-wieman-and-ng-holmes-2015)
@@ -37,7 +38,7 @@ Carl Wieman and N.G. Holmes. (2015). Measuring the impact of an instructional la
 
 `q3 · i?` · `associational · r2`
 
-Comparison of final exam scores in the introductory mechanics course (physics 1) between lab takers (N=211) and non-takers (N=360), using the ratio of lab-related to non-lab-related question scores. The article reports "Difference between ratios 0.001 ± .01; t(569)=0.09, p= .928" — no effect size printed.
+Comparison of final exam scores in the introductory mechanics course (physics 1) between lab takers (N=211) and non-takers (N=360), using the ratio of lab-related to non-lab-related question scores. Students chose whether to take the lab (no random assignment), and takers and non-takers differed in background and major, so the comparison is associational. The article reports "Difference between ratios 0.001 ± .01; t(569)=0.09, p= .928" — no effect size printed.
 
 > "Difference between ratios     0.001 ± .01; t(569)=0.09, p= .928"
 

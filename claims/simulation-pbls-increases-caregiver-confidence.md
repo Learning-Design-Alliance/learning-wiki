@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Simulation-based PBLS training increases caregiver confidence and satisfaction with training
-description: Simulation-based PBLS training increases caregiver confidence and satisfaction with training
+title: After simulation-based PBLS training, caregivers report high confidence and satisfaction with the training (measured only after training)
+description: After simulation-based PBLS training, caregivers report high confidence and satisfaction with the training (measured only after training)
 id: simulation-pbls-increases-caregiver-confidence
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: kocyigit-s-2026
     resource: "https://doi.org/10.1186/s12909-026-09158-y"
@@ -28,11 +29,11 @@ sources:
     rigour: 1
 ---
 
-# Simulation-based PBLS training increases caregiver confidence and satisfaction with training
+# After simulation-based PBLS training, caregivers report high confidence and satisfaction with the training (measured only after training)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Kocyigit S 2026: no comparison group (read from the study by two models, 2026-11-05)
 
 ## Subclaims
@@ -47,7 +48,7 @@ Kocyigit S, Akgun-Dogan O, Hatirnaz Ng O, Alanay Y, Guven F. (2026). Pilot study
 
 `q2 · i?` · `causal · r1`
 
-13-item paper-based questionnaire adapted from validated international tools, using 5-point Likert-scale items across six domains, completed by the ten caregivers. Every domain mean was 4.7 or higher (4.77 to 5); the "Effectiveness of methods and strategies" item was exactly 4.7, so the article's summary that the means "exceeded 4.7" is slightly loose.
+13-item paper-based questionnaire adapted from validated international tools, using 5-point Likert-scale items across six domains, completed by the ten caregivers. Every domain mean was 4.7 or higher (4.77 to 5); the "Effectiveness of methods and strategies" item was exactly 4.7, so the article's summary that the means "exceeded 4.7" is slightly loose. The questionnaire was given only after training, with no pre-training measure or control group, so it shows high post-training ratings, not an increase.
 
 > "Table 4 shows training assessment questionnaire results, where the mean scores exceeded 4.7 out of 5."
 
@@ -57,7 +58,7 @@ Kocyigit S, Akgun-Dogan O, Hatirnaz Ng O, Alanay Y, Guven F. (2026). Pilot study
 
 `q2 · i?` · `causal · r1`
 
-Questionnaire domain on skill and confidence development in the same ten-caregiver pilot. The article reports a mean of 5 for this domain.
+Questionnaire domain on skill and confidence development in the same ten-caregiver pilot. The article reports a mean of 5 for this domain. This is caregivers' post-training self-report; with no pre-training confidence measure or control group, it does not show that confidence increased because of the training.
 
 > "They gained confidence and developed skills (mean: 5)."
 

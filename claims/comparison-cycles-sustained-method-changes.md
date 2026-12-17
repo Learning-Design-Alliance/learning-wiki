@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Repeatedly instructed and graded comparison cycles in an introductory physics lab led over half of students to keep proposing or making changes to their experimental methods even after instructions were removed
-description: Repeatedly instructed and graded comparison cycles in an introductory physics lab led over half of students to keep proposing or making changes to their experimental methods even after instructions were removed
+title: After repeatedly instructed and graded comparison cycles in an introductory physics lab, over half of students kept proposing or making changes to their experimental methods once instructions were removed, against almost none in the previous year's cohort
+description: After repeatedly instructed and graded comparison cycles in an introductory physics lab, over half of students kept proposing or making changes to their experimental methods once instructions were removed, against almost none in the previous year's cohort
 id: comparison-cycles-sustained-method-changes
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-17
 sources:
   - id: ng-holmes-2015
     resource: "https://doi.org/10.1073/pnas.1505329112"
@@ -28,11 +29,11 @@ sources:
     rigour: 2
 ---
 
-# Repeatedly instructed and graded comparison cycles in an introductory physics lab led over half of students to keep proposing or making changes to their experimental methods even after instructions were removed
+# After repeatedly instructed and graded comparison cycles in an introductory physics lab, over half of students kept proposing or making changes to their experimental methods once instructions were removed, against almost none in the previous year's cohort
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · N.G. Holmes 2015: the intervention came bundled with another change · N.G. Holmes 2015 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-17)
 
 ## Subclaims
@@ -47,7 +48,7 @@ N.G. Holmes, Carl E. Wieman, D.A. Bonn. (2015). Teaching critical thinking. Proc
 
 `q3 · i?` · `causal · r1`
 
-Cohort comparison within a calculus-based introductory physics lab course: experimental students (n ≈ 130) had been graded on iterating to improve measurements, and control students (n ≈ 130, prior year, same experiments) had not. The article reports "over half of the experimental group continued to make or propose changes" after instruction ended; no effect size is printed.
+Cohort comparison within a calculus-based introductory physics lab course: experimental students (n ≈ 130) had been graded on iterating to improve measurements, and control students (n ≈ 130, prior year, same experiments) had not. The article reports "over half of the experimental group continued to make or propose changes" after instruction ended; no effect size is printed. The two cohorts came from successive years and were not randomly assigned, so cohort differences other than the instruction cannot be ruled out.
 
 > "By the end of the course, when the instructions had been removed, over half of the experimental group continued to make or propose changes to their data or methods."
 
@@ -57,7 +58,7 @@ N.G. Holmes, Carl E. Wieman, D.A. Bonn. (2015). Teaching critical thinking. Proc
 
 `q3 · i?` · `causal · r2`
 
-Analysis of the measurement-change outcome using generalized linear mixed-effects models: a Type 3 ANOVA of the logistic regression showed condition and the condition-by-week interaction were "highly signiﬁcant in the model, but lab week alone was not signiﬁcant." Only test statistics are printed; no effect size.
+Analysis of the measurement-change outcome using generalized linear mixed-effects models: a Type 3 ANOVA of the logistic regression showed condition and the condition-by-week interaction were "highly signiﬁcant in the model, but lab week alone was not signiﬁcant." The model's coefficient estimates, standard errors, Wald z and p values are printed (Table S7), but no standardised effect size.
 
 > "The logistic regression model was statistically signiﬁcant, χ2(5) = 470.55,p < .001."
 

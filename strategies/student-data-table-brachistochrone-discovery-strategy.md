@@ -41,7 +41,7 @@ The core student activity is empirical discovery: students reshape a grooved tra
 
 ## Claims
 
-- [Students experimentally identify the cycloid path (P4) as the minimum-time descent, with times decreasing from P1 to P4 and increasing again from P5 to P8](../claims/cycloid-p4-minimum-descent-time-verified.md) [+W]
+- [In the authors' proposed freshman-lab cycloid experiment, the cycloid path (P4) gives the minimum descent time, with times decreasing from P1 to P4 and increasing again from P5 to P8](../claims/cycloid-p4-minimum-descent-time-verified.md) [+W]
 - [Non-physics-major students enjoyed the cycloid experiment](../claims/non-physics-majors-enjoyed-cycloid-experiment.md) [+W]
 
 ## Related Strategies

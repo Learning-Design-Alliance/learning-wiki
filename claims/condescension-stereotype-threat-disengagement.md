@@ -50,7 +50,7 @@ Case-study interview evidence: Paulette's account of male professors' condescens
 - [Stereotype Threat](../learner-variables/stereotype-threat.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Female faculty mentors, role models, and supportive peers provided reassurance and comfort that helped a woman physics major persist](female-mentorship-supports-persistence-women-physics.md) — related
+- [A woman physics major described a female faculty mentor and a female TA as sources of support, and said a friend as lab partner would have kept her in a lab course she dropped](female-mentorship-supports-persistence-women-physics.md) — related
 - [Being the only woman in an introductory physics lab course led one student to work alone, feel excluded, and ultimately withdraw from the course](isolation-only-woman-lab-withdrawal.md) — related
 - [Anxiety and toxic stress from stereotypes, bullying, and exclusionary practices impede learning by preoccupying the brain with worry and fear](toxic-stress-impedes-learning.md) — a broader claim this one bears on
 - [Stereotype threat in collaborative contexts can interfere with working memory and reduce meaningful contribution](stereotype-threat-undermines-collaborative-contribution.md) — a broader claim this one bears on

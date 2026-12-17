@@ -47,6 +47,6 @@ SEM path analysis of the 403-questionnaire dataset examining direct effects on l
 
 
 ## Related Claims
-- [Benevolent and moral leadership negatively predict learning burnout, whereas authoritarian leadership positively predicts it, among medical students on the SRT](paternalistic-leadership-burnout-prediction-srt.md) — related
+- [Among medical students on the SRT, perceived benevolent and moral leadership are associated with less learning burnout and authoritarian leadership with more, in a cross-sectional survey that cannot show cause](paternalistic-leadership-burnout-prediction-srt.md) — related
 - [Pearson correlations show all three leadership dimensions are significantly associated with both learning burnout and learning motivation](pearson-correlations-leadership-burnout-motivation.md) — related
 - [Learning motivation mediates the relationship between all three paternalistic leadership dimensions and learning burnout](learning-motivation-mediation-leadership-burnout.md) — related

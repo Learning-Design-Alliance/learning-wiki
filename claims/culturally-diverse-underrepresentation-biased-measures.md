@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A narrative review, citing Ford (2003), attributes the underrepresentation of culturally and linguistically diverse students in gifted education to identification measures biased toward another cultural background"
-description: "A narrative review, citing Ford (2003), attributes the underrepresentation of culturally and linguistically diverse students in gifted education to identification measures biased toward another cultural background"
+title: "An essay extending sociocultural theory to gifted education, citing Ford (2003), attributes the underrepresentation of culturally and linguistically diverse students in gifted education to identification measures biased toward another cultural background"
+description: "An essay extending sociocultural theory to gifted education, citing Ford (2003), attributes the underrepresentation of culturally and linguistically diverse students in gifted education to identification measures biased toward another cultural background"
 id: culturally-diverse-underrepresentation-biased-measures
 status: review
 generated:
@@ -15,21 +15,21 @@ sources:
     resource: "https://doi.org/10.4219/jsge-2005-391"
     title: "McGlonn-Nelson, K. (2005). Looking Outward: Exploring the Intersections of Sociocultural Theory and Gifted Education. The Journal of Secondary Gifted Education, 17(1), 48-55. https://eric.ed.gov/?id=EJ746045 [doi:10.4219/jsge-2005-391](https://doi.org/10.4219/jsge-2005-391)"
     author: McGlonn-Nelson, K.
-    q: 2
+    q: 1
     i: "?"
     kind: review
     rigour: 1
 ---
 
-# A narrative review, citing Ford (2003), attributes the underrepresentation of culturally and linguistically diverse students in gifted education to identification measures biased toward another cultural background
+# An essay extending sociocultural theory to gifted education, citing Ford (2003), attributes the underrepresentation of culturally and linguistically diverse students in gifted education to identification measures biased toward another cultural background
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r1` · `q2`
+> **Evidence** · 1 study · review `r1` · `q1`
 > **Currency** · newest study 2005 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2008**: tool and model accuracy changes quickly
 <!-- deprecated title (2026-10-05, overstated its evidence): Culturally and linguistically diverse students are underrepresented in gifted education because identification measures are culturally biased -->
 
 ## Subclaims
-`q2 i?` A narrative review, drawing on Ford (2003), calls the underrepresentation of culturally and linguistically diverse students a pressing problem and attributes it to identification measures biased toward a cultural background not the students' own. [→ McGlonn-Nelson 2005](#mcglonn-nelson-2005)
+`q1 i?` An essay extending sociocultural theory to gifted education, drawing on Ford (2003), calls the underrepresentation of culturally and linguistically diverse students a pressing problem and attributes it to identification measures biased toward a cultural background not the students' own. [→ McGlonn-Nelson 2005](#mcglonn-nelson-2005)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 McGlonn-Nelson, K. (2005). Looking Outward: Exploring the Intersections of Sociocultural Theory and Gifted Education. The Journal of Secondary Gifted Education, 17(1), 48-55. https://eric.ed.gov/?id=EJ746045 [doi:10.4219/jsge-2005-391](https://doi.org/10.4219/jsge-2005-391)
 
-`q2 · i?` · `review · r1`
+`q1 · essay (theoretical argument) · i?` · `review · r1`
 
-Narrative review attributing this to Ford (2003): giftedness is determined by society's present definition, and students' sociocultural backgrounds inform their success on identical assessment measures. The review reports gifted programs have historically failed to identify diverse students because of the measures' nature.
+A theoretical essay, which the author describes as extending sociocultural theory to gifted education, not an empirical study or systematic review. It attributes this to Ford (2003): giftedness is determined by society's present definition, and students' sociocultural backgrounds inform their success on identical assessment measures. The essay states gifted programs have historically failed to identify diverse students because of the measures' nature.
 
 > "One of the most pressing and controversial topics in the field of gifted education is the underrepresentation of culturally and linguistically diverse students in gifted education (Ford, 2003, p. 143)"
 

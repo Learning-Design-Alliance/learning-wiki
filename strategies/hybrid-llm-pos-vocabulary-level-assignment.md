@@ -38,7 +38,7 @@ Based on the complementary error patterns observed, the authors recommend combin
 
 ## Claims
 
-- [LLMs outperform a PoS-based baseline and a random baseline on word-level CEFR prediction of L2 learner writing, with the largest gains on ambiguous words](../claims/llms-beat-pos-baseline-word-level-cefr.md) [+W]
+- [LLMs outperform a PoS-based baseline and a random baseline on word-level CEFR prediction in OneStopEnglish sentences graded for L2 learners, with the largest gains on ambiguous words](../claims/llms-beat-pos-baseline-word-level-cefr.md) [+W]
 - [LLMs can identify the intended EVP meaning of polysemous words in context, with accuracy decreasing as the number of candidate meanings increases](../claims/llm-evp-sense-disambiguation-accuracy.md) [+W]
 - [Word-level CEFR distributions predicted with an LLM differentiate essay-level proficiency bands better than PoS-based predictions and yield stronger holistic-score correlations on EFCAMDAT](../claims/llm-word-features-essay-proficiency-efcamdat.md) [-W]
 

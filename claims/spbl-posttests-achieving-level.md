@@ -45,7 +45,7 @@ Benchmark interpretation in the discussion of the same single-group study: the a
 
 
 ## Related Claims
-- [Third-year nursing students' clinical reasoning ability scores rose significantly and gradually across three S-PBL sessions, from pre-test to post-test in one uncontrolled pre-post study](spbl-increased-clinical-reasoning-scores.md) — related
+- [Third-year nursing students' clinical reasoning ability scores rose significantly over three S-PBL sessions, with no significant difference between the second and third, in one uncontrolled pre-post study](spbl-increased-clinical-reasoning-scores.md) — related
 - [Rubric-assessed PBL tutorial performance improves significantly between core time 1 and core time 2 (r=0.516)](rubric-performance-improves-across-pbl-sessions.md) — related
 - [PBL-trained kidney transplantation trainees show higher clinical reasoning performance than traditionally trained trainees on structured case analyses](pbl-higher-clinical-reasoning-kidney-transplant.md) — related
 - [ChatGPT 4.0-generated ophthalmology clinical cases with MCQs achieved a mean teacher quality score of 52.33 ± 5.44 on a 60-point rubric](chatgpt-cases-mean-quality-score-52-33.md) — related

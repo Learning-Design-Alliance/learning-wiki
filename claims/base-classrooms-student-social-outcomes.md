@@ -9,10 +9,11 @@ generated:
   at: 2026-12-10
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-17
 sources:
   - id: farmer-tw-2021
     resource: "https://doi.org/10.3389/feduc.2020.587174"
-    title: "Farmer TW, Sterrett BI, Norwalk KE, Chen C-C, Dawes M, Hamm JV, Lee DL and Farmer AG (2021). Supporting the Inclusion of Socially Vulnerary Early Adolescents: Theory and Illustrations of the BASE Model. Front. Educ. 5:587174. https://doi.org/10.3389/feduc.2020.587174"
+    title: "Farmer TW, Sterrett BI, Norwalk KE, Chen C-C, Dawes M, Hamm JV, Lee DL and Farmer AG (2021). Supporting the Inclusion of Socially Vulnerable Early Adolescents: Theory and Illustrations of the BASE Model. Front. Educ. 5:587174. https://doi.org/10.3389/feduc.2020.587174"
     author: Farmer TW, Sterrett BI, Norwalk KE, Chen C-C, Dawes M, Hamm JV, Lee DL and Farmer AG
     q: 3
     i: "?"
@@ -20,7 +21,7 @@ sources:
     rigour: 2
   - id: farmer-tw-2021-2
     resource: "https://doi.org/10.3389/feduc.2020.587174"
-    title: "Farmer TW, Sterrett BI, Norwalk KE, Chen C-C, Dawes M, Hamm JV, Lee DL and Farmer AG (2021). Supporting the Inclusion of Socially Vulnerary Early Adolescents: Theory and Illustrations of the BASE Model. Front. Educ. 5:587174. https://doi.org/10.3389/feduc.2020.587174"
+    title: "Farmer TW, Sterrett BI, Norwalk KE, Chen C-C, Dawes M, Hamm JV, Lee DL and Farmer AG (2021). Supporting the Inclusion of Socially Vulnerable Early Adolescents: Theory and Illustrations of the BASE Model. Front. Educ. 5:587174. https://doi.org/10.3389/feduc.2020.587174"
     author: Farmer TW, Sterrett BI, Norwalk KE, Chen C-C, Dawes M, Hamm JV, Lee DL and Farmer AG
     q: 3
     i: "?"
@@ -28,7 +29,7 @@ sources:
     rigour: 1
   - id: farmer-tw-2021-3
     resource: "https://doi.org/10.3389/feduc.2020.587174"
-    title: "Farmer TW, Sterrett BI, Norwalk KE, Chen C-C, Dawes M, Hamm JV, Lee DL and Farmer AG (2021). Supporting the Inclusion of Socially Vulnerary Early Adolescents: Theory and Illustrations of the BASE Model. Front. Educ. 5:587174. https://doi.org/10.3389/feduc.2020.587174"
+    title: "Farmer TW, Sterrett BI, Norwalk KE, Chen C-C, Dawes M, Hamm JV, Lee DL and Farmer AG (2021). Supporting the Inclusion of Socially Vulnerable Early Adolescents: Theory and Illustrations of the BASE Model. Front. Educ. 5:587174. https://doi.org/10.3389/feduc.2020.587174"
     author: Farmer TW, Sterrett BI, Norwalk KE, Chen C-C, Dawes M, Hamm JV, Lee DL and Farmer AG
     q: 3
     i: "?"
@@ -40,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · review `r1`–`r2` · `q3`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Academically and behaviorally struggling students in BASE classrooms were more likely to perceive the peer culture as supportive of academic effort and to perceive that the classroom is supportive and that they belong. [→ Farmer TW 2021](#farmer-tw-2021)
@@ -51,7 +52,7 @@ sources:
 
 ### Farmer TW 2021
 
-Farmer TW, Sterrett BI, Norwalk KE, Chen C-C, Dawes M, Hamm JV, Lee DL and Farmer AG (2021). Supporting the Inclusion of Socially Vulnerary Early Adolescents: Theory and Illustrations of the BASE Model. Front. Educ. 5:587174. https://doi.org/10.3389/feduc.2020.587174
+Farmer TW, Sterrett BI, Norwalk KE, Chen C-C, Dawes M, Hamm JV, Lee DL and Farmer AG (2021). Supporting the Inclusion of Socially Vulnerable Early Adolescents: Theory and Illustrations of the BASE Model. Front. Educ. 5:587174. https://doi.org/10.3389/feduc.2020.587174
 
 `q3 · i?` · `review · r2`
 
@@ -61,7 +62,7 @@ In its evaluation summary the review reports that "Academically and behaviorally
 
 ### Farmer TW 2021 (2)
 
-Farmer TW, Sterrett BI, Norwalk KE, Chen C-C, Dawes M, Hamm JV, Lee DL and Farmer AG (2021). Supporting the Inclusion of Socially Vulnerary Early Adolescents: Theory and Illustrations of the BASE Model. Front. Educ. 5:587174. https://doi.org/10.3389/feduc.2020.587174
+Farmer TW, Sterrett BI, Norwalk KE, Chen C-C, Dawes M, Hamm JV, Lee DL and Farmer AG (2021). Supporting the Inclusion of Socially Vulnerable Early Adolescents: Theory and Illustrations of the BASE Model. Front. Educ. 5:587174. https://doi.org/10.3389/feduc.2020.587174
 
 `q3 · i?` · `review · r1`
 
@@ -71,7 +72,7 @@ The review reports that "Students with behavioral risks in BASE classrooms were 
 
 ### Farmer TW 2021 (3)
 
-Farmer TW, Sterrett BI, Norwalk KE, Chen C-C, Dawes M, Hamm JV, Lee DL and Farmer AG (2021). Supporting the Inclusion of Socially Vulnerary Early Adolescents: Theory and Illustrations of the BASE Model. Front. Educ. 5:587174. https://doi.org/10.3389/feduc.2020.587174
+Farmer TW, Sterrett BI, Norwalk KE, Chen C-C, Dawes M, Hamm JV, Lee DL and Farmer AG (2021). Supporting the Inclusion of Socially Vulnerable Early Adolescents: Theory and Illustrations of the BASE Model. Front. Educ. 5:587174. https://doi.org/10.3389/feduc.2020.587174
 
 `q3 · i?` · `review · r2`
 

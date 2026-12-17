@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Interviewed students split across head-to-tail, components, bisector, and general direction methods, with head-to-tail and components users each applying their method to all ten questions
-description: Interviewed students split across head-to-tail, components, bisector, and general direction methods, with head-to-tail and components users each applying their method to all ten questions
+title: Seven of eight interviewed students used head-to-tail, components, bisector or general-direction methods (the eighth used various methods), with head-to-tail and components users each applying their method to all ten questions
+description: Seven of eight interviewed students used head-to-tail, components, bisector or general-direction methods (the eighth used various methods), with head-to-tail and components users each applying their method to all ten questions
 id: interview-students-distributed-across-four-vector-methods
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Interviewed students split across head-to-tail, components, bisector, and general direction methods, with head-to-tail and components users each applying their method to all ten questions
+# Seven of eight interviewed students used head-to-tail, components, bisector or general-direction methods (the eighth used various methods), with head-to-tail and components users each applying their method to all ten questions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
 > **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students A, B and C used head-to-tail on all 10 questions, students D and E used the components method on all questions, and students F and G used bisector and general-direction-type methods respectively. [→ Jeffrey M. Hawkins 2009](#jeffrey-m-hawkins-2009)
+`q2 i?` Students A, B and C used head-to-tail on all 10 questions, students D and E used the components method on all questions, student F used the bisector method, and student G used a mix of the general-direction and bisector methods (Table 2 lists him as general direction); student H used various methods. [→ Jeffrey M. Hawkins 2009](#jeffrey-m-hawkins-2009)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Jeffrey M. Hawkins, John R. Thompson, and Michael C. Wittmann. (2009). Students�
 
 `q2 · i?` · `qualitative · r2`
 
-Interview observation of the eight students' solutions across the ten gridded and non-gridded questions, categorized by method (Table 2 lists A-C head-to-tail, D-E components, F bisector, G general direction, H various). The head-to-tail users "used the grid to more accurately redraw the vectors into a head-to-tail arrangement."
+Interview observation of the eight students' solutions across the ten gridded and non-gridded questions, categorized by method (Table 2 lists A-C head-to-tail, D-E components, F bisector, G general direction, H various; the text says G used a mix of the general-direction and bisector methods). The head-to-tail users "used the grid to more accurately redraw the vectors into a head-to-tail arrangement."
 
 > "Three students (A, B and C) used the head-to-tail method to answer all 10 questions. When the grid was added, the students all used the grid to more accurately redraw the vectors into a head-to-tail arrangement"
 

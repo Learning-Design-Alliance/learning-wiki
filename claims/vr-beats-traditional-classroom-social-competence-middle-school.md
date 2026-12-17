@@ -68,7 +68,7 @@ Post hoc comparisons in Study 2 (reported in the results as Tukey tests; the met
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Emotion regulation, utilization of social resources and objective social support showed no significant improvement under any pedagogy, and Lego did not differ significantly from other approaches, in middle school children](sce-interventions-null-domains-and-limits.md) — related
+- [Emotion regulation did not improve significantly under any pedagogy, utilization of social resources and objective social support did not improve in middle school children (Study 2) though both rose in elementary children (Study 1), and Lego did not differ significantly from other approaches in middle school children](sce-interventions-null-domains-and-limits.md) — related
 - [VR-assisted and Lego social competence education both increased rural elementary children's social competence over eight sessions (Study 1), with no significant difference between the two approaches](vr-and-lego-sce-increase-elementary-social-competence.md) — related
 - [VR-assisted SCE increased middle school children's subjective sense of social support significantly more than traditional classroom learning (Study 2)](vr-beats-traditional-classroom-subjective-social-support.md) — related
 - [Both VR and Lego social competence education increased rural elementary children's perceived social support across all three YSSQ domains (Study 1)](vr-and-lego-sce-increase-elementary-social-support.md) — related

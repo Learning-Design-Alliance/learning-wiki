@@ -80,7 +80,7 @@ Borrowing from interdisciplinary design research, Christensen and West recommend
 - [A four-phase DBR process with 25 teachers across three Swedish municipalities produced three tailored EasyVis dashboards over one year](../claims/dbr-four-phase-mlad-development-25-teachers.md) [+W]
 - [Most teachers in the Project READI design work showed change toward the envisioned approach, but gradually and at different rates](../claims/readi-teacher-change-gradual-iterative.md) [+W]
 - [Pilot data drove iterative revisions: photograph-based lessons clarified word meanings and pre-story questions were replaced with embedded inferential questions](../claims/story-friends-iterative-revision-findings.md) [~W]
-- [Iterative refinement across ten academic cycles improved scenario fidelity, debriefing structure, and CR alignment](../claims/iterative-refinement-ten-academic-cycles.md) [+W]
+- [Iterative refinement across ten academic cycles targeted scenario fidelity, debriefing structure, and CR alignment, without an evaluation of outcomes](../claims/iterative-refinement-ten-academic-cycles.md) [+W]
 
 #### Supporting
 - None yet recorded in the wiki from a DBR study's own evidence

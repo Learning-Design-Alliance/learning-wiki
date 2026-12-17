@@ -111,7 +111,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Human–GenAI collaborative interactions show promise for supporting metacognition and sociometacognition, based on an exploratory expert case study](../claims/genai-collaboration-supports-metacognition-feasibility.md) [+W]
 - [College students envisioned over 100 AI usages in project-based learning serving six purposes, from automating tedious tasks to guiding learning](../claims/envisioned-ai-usage-six-purposes-pbl.md) [~M]
 - [Transitions among higher-order collaborative behaviors were observed from pre-test to post-test after role design in human-GAI collaboration, among 58 students in 16 teams with no comparison group](../claims/role-design-facilitates-higher-order-behavior-transitions.md) [~M]
-- [University students who created digital stories with generative-AI help rated their own collaborative problem-solving skills higher than traditionally taught students](../claims/gai-assisted-dst-improves-cps-skills.md) [~M]
+- [University students who created digital stories with generative-AI help rated their own collaborative problem-solving skills higher than students who created digital stories with traditional digital tools](../claims/gai-assisted-dst-improves-cps-skills.md) [~M]
 - [All AI-generated case drafts required expert correction, with a mean of 1.65 medical errors and 2.43 logical inconsistencies per case](../claims/genai-cbl-hallucination-audit.md) [+W] — attached 2026-12-17 from Waseem J et al. (2026), which proposed "Human-in-the-loop expert verification is required when GenAI generates clinical teaching cases".
 
 ## Related Patterns

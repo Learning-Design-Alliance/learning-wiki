@@ -41,7 +41,7 @@ In the classroom session, 3–5 prepped faculty advisors with an answer key circ
 
 ## Claims
 
-- [Near-peers tend to answer student questions directly, while faculty better stimulate students to think critically about unanswered questions and how to fill competence gaps](../claims/faculty-stimulate-thinking-on-competence-gaps.md) [+W]
+- [In focus groups, students reported that near-peers tended to answer their questions directly, while faculty stimulated them more to think critically about unanswered questions and how to fill competence gaps](../claims/faculty-stimulate-thinking-on-competence-gaps.md) [+W]
 - [Trainers stimulate collaborative learning and reflection by asking questions, promoting dialog, and encouraging thinking aloud](../claims/sbl-collaborative-learning-reflection-questioning.md) [+W]
 
 ## Related Strategies

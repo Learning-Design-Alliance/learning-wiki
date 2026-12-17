@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Introductory students can extract a chirp mass of about 30 solar masses from the GW150914 waveform using simple data-analysis tools.
-description: Introductory students can extract a chirp mass of about 30 solar masses from the GW150914 waveform using simple data-analysis tools.
+title: A proposed introductory-lab activity asks students to extract the chirp mass from the GW150914 waveform with simple data-analysis tools; the author's own calculation reads it as about 30 solar masses.
+description: A proposed introductory-lab activity asks students to extract the chirp mass from the GW150914 waveform with simple data-analysis tools; the author's own calculation reads it as about 30 solar masses.
 id: gw150914-chirp-mass-student-extraction
 status: review
 generated:
@@ -9,25 +9,26 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2016
+source_checked: 2026-12-17
 sources:
   - id: lior-m-burko-2016
     resource: "https://doi.org/10.1119/1.4981036"
     title: "Lior M. Burko. (2016). Gravitational Wave Detection in the Introductory Lab. [doi:10.1119/1.4981036](https://doi.org/10.1119/1.4981036)"
     author: Lior M. Burko
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 1
 ---
 
-# Introductory students can extract a chirp mass of about 30 solar masses from the GW150914 waveform using simple data-analysis tools.
+# A proposed introductory-lab activity asks students to extract the chirp mass from the GW150914 waveform with simple data-analysis tools; the author's own calculation reads it as about 30 solar masses.
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r1` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 1 study · design `r1` · `q1`
+> **Currency** · newest study 2016 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Using scaling-relation equations and numerical differentiation, students reading the early inspiral obtain a chirp mass of about 30 solar masses. [→ Lior M. Burko 2016](#lior-m-burko-2016)
+`q1 i?` In a proposed activity (no students were studied), the author uses scaling-relation equations and numerical differentiation on the early inspiral and reads the chirp mass as about 30 solar masses. [→ Lior M. Burko 2016](#lior-m-burko-2016)
 
 ## Evidence
 
@@ -35,9 +36,9 @@ sources:
 
 Lior M. Burko. (2016). Gravitational Wave Detection in the Introductory Lab. [doi:10.1119/1.4981036](https://doi.org/10.1119/1.4981036)
 
-`q2 · i?` · `design · r1`
+`q1 · activity proposal; no study of students` · `i?` · `design · r1`
 
-Numerical analysis of the GW150914 numerical relativity waveform, shown in Fig. 3, in which the chirp mass is computed from the frequency evolution. The author reports the chirp mass is "well defined using these simple expressions only during the early part of the inspiral" and is read as about 30 solar masses.
+A proposed introductory-lab activity, with the author's own numerical analysis of the GW150914 numerical relativity waveform, shown in Fig. 3, in which the chirp mass is computed from the frequency evolution. The author reports the chirp mass is "well defined using these simple expressions only during the early part of the inspiral" and is read as about 30 solar masses.
 
 > "Notice that the chirp mass is well defined using these simple expressions only during the early part of the inspiral. We therefore read the chirp mass as about 30 solar masses."
 

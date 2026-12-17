@@ -42,7 +42,7 @@ The article recommends tailoring chiropractic SMT training to individual student
 - [Male chiropractic students report higher confidence in performing SMT force–time characteristics than female students, especially at higher target forces](../claims/male-students-higher-smt-confidence.md) [+W]
 - [Male and later-year students show higher competence in fast time-to-peak force, and males in achieving the 800 N peak thrust force, with no other strong competence associations](../claims/sex-year-competence-time-to-peak-800n.md) [+W]
 - [Very few students could achieve the 800 N peak thrust force, and confidence dropped and became more variable at this highest target force](../claims/800n-target-lowest-competence-confidence.md) [+W]
-- [Time spent practising in the force-sensing table laboratory increased students' confidence but did not translate into higher competence in SMT force–time characteristics](../claims/fstt-practice-time-confidence-not-competence.md) [+W]
+- [Time spent practising in the force-sensing table laboratory was associated with slightly higher confidence but not with higher competence in SMT force–time characteristics](../claims/fstt-practice-time-confidence-not-competence.md) [+W]
 - [Upper-year chiropractic students are generally more confident than first-year students in performing SMT force–time characteristics](../claims/upper-year-students-higher-smt-confidence.md) [+W]
 
 ## Related Strategies

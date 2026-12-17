@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-17
 sources:
   - id: hatice-yıldız-2017
     resource: "https://doi.org/10.11114/jets.v5i12.2662"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The metacognitive-strategy training increased prospective teachers’ teacher self efficacy belief as measured by the Teacher Self Efficacy Beliefs Inventory. [→ Hatice Yıldız 2017](#hatice-yldz-2017)
@@ -37,7 +38,7 @@ Hatice Yıldız, Mustafa Akdağ. (2017). The Effect of Metacognitive Strategies 
 
 `q2 · i?` · `causal · r?`
 
-Same pre-test/post-test control-group experiment (87 prospective teachers); the article reports that metacognitive strategies "increased the prospective teachers’ ... teacher self efficacy belief". No effect size or test statistic is printed, so impact is coded i? (no magnitude reported; not a null effect).
+Same pre-test/post-test control-group experiment (87 prospective teachers); the article reports that metacognitive strategies "increased the prospective teachers’ ... teacher self efficacy belief". The post-test comparison of the TES total gave t(85) = 2.14, p = .035 (experimental M = 172.6, SD = 18.1, n = 44; control M = 164.7, SD = 16.5, n = 43), and a Wilcoxon signed-rank test in the experimental group gave z = 2.27, p < .05; no effect size is printed, so impact is coded i? (no magnitude reported; not a null effect).
 
 > "The research findings indicated that metacognitive strategies increased the prospective teachers’ metacognitive awareness and teacher self efficacy belief but they did not increase students’ science teaching self efficacy belief so much as to constitute a significant difference between the pre-test."
 

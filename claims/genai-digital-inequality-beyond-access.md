@@ -9,6 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-17
 recheck_by: 2031
 sources:
   - id: moganadas-sr-2026
@@ -23,10 +24,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2031: baselines and conditions change
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2031: baselines and conditions change
 
 ## Subclaims
-`q2 i?` Differences in tool quality, paid subscriptions, connectivity, devices, language proficiency, and prior digital experience create inequality in learning opportunity, privacy exposure, and capacity for productive iterative engagement with GenAI. [→ Moganadas SR 2026](#moganadas-sr-2026)
+`q2 i?` Differences in tool quality, paid subscriptions, connectivity, devices, language proficiency, and prior digital experience may create inequality in learning opportunity, privacy exposure, and capacity for productive iterative engagement with GenAI, the article argues; it reports no data. [→ Moganadas SR 2026](#moganadas-sr-2026)
 
 ## Evidence
 
@@ -36,7 +37,7 @@ Moganadas SR, Marín-González F, Nun SH and Gan CL (2026) Generative AI as a di
 
 `q2 · i?` · `theoretical · r2`
 
-The article argues from its literature synthesis, citing established digital-inequality research, that students with advanced paid tools receive more sophisticated feedback, multimodal support, and stronger reasoning assistance while others rely on limited free versions. HEIs must therefore consider which tools students can access, under what conditions, and with what pedagogical support.
+The article argues from its literature synthesis, citing established digital-inequality research, that students with advanced paid tools may receive more sophisticated feedback, multimodal support, and stronger reasoning assistance while others rely on limited free versions, and that these differences may create inequality; it reports no data showing that they do. HEIs must therefore consider which tools students can access, under what conditions, and with what pedagogical support.
 
 > "These differences may create inequality in accessibility, learning opportunity, privacy exposure, and capacity for productive iterative engagement, as digital inequality extends beyond physical access to include differences in skills, usage, outcomes, and meaningful participation in technology-mediated practices"
 

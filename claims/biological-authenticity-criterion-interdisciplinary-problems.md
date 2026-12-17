@@ -1,64 +1,64 @@
 ---
 type: claim
-title: Interdisciplinary course reform benefits when problems are selected for biological authenticity, meaning solving the physics problem yields deeper understanding of why a biological system behaves as it does.
-description: Interdisciplinary course reform benefits when problems are selected for biological authenticity, meaning solving the physics problem yields deeper understanding of why a biological system behaves as it does.
+title: "In one interdisciplinary course reform, the designers adopted biological authenticity as a problem-selection criterion: a physics problem is valuable when solving it gives a deeper understanding of why a biological system behaves as it does (an author case study, not a test of benefits)."
+description: "In one interdisciplinary course reform, the designers adopted biological authenticity as a problem-selection criterion: a physics problem is valuable when solving it gives a deeper understanding of why a biological system behaves as it does (an author case study, not a test of benefits)."
 id: biological-authenticity-criterion-interdisciplinary-problems
 status: review
 generated:
   by: "process:wiki-ingest"
   at: 2026-11-17
 evidence_strength: weak
-newest_evidence: 2012
+newest_evidence: 2013
 sources:
-  - id: edward-f-redish-and-todd-j-cooke-2012
+  - id: edward-f-redish-and-todd-j-cooke-2013
     resource: "https://doi.org/10.1187/cbe.12-09-0147"
-    title: "Edward F. Redish and Todd J. Cooke. (2012). Learning Each Other's Ropes: Negotiating interdisciplinary authenticity. To be published in CBE-LSE. [doi:10.1187/cbe.12-09-0147](https://doi.org/10.1187/cbe.12-09-0147)"
-    author: Edward F. Redish and Todd J. Cooke
+    title: "Redish, E. F., & Cooke, T. J. (2013). Learning each other's ropes: Negotiating interdisciplinary authenticity. *CBE—Life Sciences Education, 12*(2), 175–186. [doi:10.1187/cbe.12-09-0147](https://doi.org/10.1187/cbe.12-09-0147)"
+    author: "Redish, E. F., & Cooke, T. J."
     q: 2
     i: "?"
     kind: qualitative
     rigour: 1
-  - id: edward-f-redish-and-todd-j-cooke-2012-2
+  - id: edward-f-redish-and-todd-j-cooke-2013-2
     resource: "https://doi.org/10.1187/cbe.12-09-0147"
-    title: "Edward F. Redish and Todd J. Cooke. (2012). Learning Each Other's Ropes: Negotiating interdisciplinary authenticity. To be published in CBE-LSE. [doi:10.1187/cbe.12-09-0147](https://doi.org/10.1187/cbe.12-09-0147)"
-    author: Edward F. Redish and Todd J. Cooke
+    title: "Redish, E. F., & Cooke, T. J. (2013). Learning each other's ropes: Negotiating interdisciplinary authenticity. *CBE—Life Sciences Education, 12*(2), 175–186. [doi:10.1187/cbe.12-09-0147](https://doi.org/10.1187/cbe.12-09-0147)"
+    author: "Redish, E. F., & Cooke, T. J."
     q: 2
     i: "?"
     kind: qualitative
     rigour: 1
 ---
 
-# Interdisciplinary course reform benefits when problems are selected for biological authenticity, meaning solving the physics problem yields deeper understanding of why a biological system behaves as it does.
+# In one interdisciplinary course reform, the designers adopted biological authenticity as a problem-selection criterion: a physics problem is valuable when solving it gives a deeper understanding of why a biological system behaves as it does (an author case study, not a test of benefits).
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r1` · `q2`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The authors define and adopt biological authenticity as a selection criterion: a physics problem in a biological context is valuable when solving it gives students a deeper understanding of the biological system's behavior. [→ Edward F. Redish and Todd J. Cooke 2012](#edward-f-redish-and-todd-j-cooke-2012)
-`q2 i?` In their negotiations, examples were refined to seek both physical validity and biological authenticity, and problems rejected as biologically inauthentic (e.g., the cheetah-pronghorn problem) were corrected while retaining the physics tasks. [→ Edward F. Redish and Todd J. Cooke 2012 (2)](#edward-f-redish-and-todd-j-cooke-2012-2)
+`q2 i?` The authors define and adopt biological authenticity as a selection criterion: a physics problem in a biological context is valuable when solving it gives students a deeper understanding of the biological system's behavior. [→ Edward F. Redish and Todd J. Cooke 2013](#edward-f-redish-and-todd-j-cooke-2013)
+`q2 i?` In their negotiations, examples were refined to seek both physical validity and biological authenticity, and problems rejected as biologically inauthentic (e.g., the cheetah-pronghorn problem) were corrected while retaining the physics tasks. [→ Edward F. Redish and Todd J. Cooke 2013 (2)](#edward-f-redish-and-todd-j-cooke-2013-2)
 
 ## Evidence
 
-### Edward F. Redish and Todd J. Cooke 2012
+### Edward F. Redish and Todd J. Cooke 2013
 
-Edward F. Redish and Todd J. Cooke. (2012). Learning Each Other's Ropes: Negotiating interdisciplinary authenticity. To be published in CBE-LSE. [doi:10.1187/cbe.12-09-0147](https://doi.org/10.1187/cbe.12-09-0147)
+Redish, E. F., & Cooke, T. J. (2013). Learning each other's ropes: Negotiating interdisciplinary authenticity. *CBE—Life Sciences Education, 12*(2), 175–186. [doi:10.1187/cbe.12-09-0147](https://doi.org/10.1187/cbe.12-09-0147)
 
 `q2 · i?` · `qualitative · r1`
 
 In this author case study of interdisciplinary course negotiation, the authors report arriving at the criterion of "biological authenticity", quoting that such examples give "the student a deeper understanding of why the biological system behaves the way it does".
 
-> "We came to understand that what would be of value in a physics class is biological authenticity – examples where solving a physics problem in a biological context gives the student a deeper understanding of why the biological system behaves the way it does."
+> "We came to understand that what would be of value in a physics class is biological authenticity—examples in which solving a physics problem in a biological context gives the student a deeper understanding of why the biological system behaves the way it does."
 
-### Edward F. Redish and Todd J. Cooke 2012 (2)
+### Edward F. Redish and Todd J. Cooke 2013 (2)
 
-Edward F. Redish and Todd J. Cooke. (2012). Learning Each Other's Ropes: Negotiating interdisciplinary authenticity. To be published in CBE-LSE. [doi:10.1187/cbe.12-09-0147](https://doi.org/10.1187/cbe.12-09-0147)
+Redish, E. F., & Cooke, T. J. (2013). Learning each other's ropes: Negotiating interdisciplinary authenticity. *CBE—Life Sciences Education, 12*(2), 175–186. [doi:10.1187/cbe.12-09-0147](https://doi.org/10.1187/cbe.12-09-0147)
 
 `q2 · i?` · `qualitative · r1`
 
-In the case-study example of the cheetah-pronghorn kinematics problem, the biologist "rejected this pr oblem as biologically inauthentic"; the authors report they modified the problem to retain the physics tasks but corrected the biology.
+In the case-study example of the cheetah-pronghorn kinematics problem, the biologist "rejected this problem as biologically inauthentic"; the authors report they modified the problem to retain the physics tasks but corrected the biology.
 
-> "Our biologist rejected this pr oblem as biologically inauthentic. Our physicist, while looking up correct speeds and accelerations for the pronghorn and chee tah, had assumed"
+> "Our biologist rejected this problem as biologically inauthentic. Our physicist, while looking up correct speeds and accelerations for the pronghorn and cheetah, had assumed"
 
 ## Discussion
 

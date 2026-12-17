@@ -94,7 +94,7 @@ Simulations support learning by making system dynamics explorable: learners buil
 - [Domain-specific challenges and authentic environmental prompting in the VR simulation fostered both experiential and vicarious learning of teaching](../claims/vr-authentic-prompting-fosters-experiential-vicarious-learning.md) [+W] — attached 2026-10-18 from Ke et al. (2021), which proposed "Multiuser VR-supported teaching simulation for participatory training of student instructors".
 - [Topic complexity moderates the simulation advantage: the multidimensional Baltic Sea topic showed a much larger simulation benefit than the one-dimensional ocean acidification topic](../claims/complexity-moderates-simulation-advantage.md) [+W]
 - [CVS skill is the strongest predictor of performing valid (unconfounded) experiments in simulation-based inquiry](../claims/cvs-predicts-proportion-valid-experiments.md) [~W]
-- [Simulator feedback responds authentically to student error, e.g. logs fall from the cargo when the grapple is opened incorrectly.](../claims/simulator-authentic-error-feedback-log-drops.md) [+W]
+- [Simulator feedback responds authentically to students' handling, e.g. a log falls from the cargo when a student opens the grapple while positioning another log](../claims/simulator-authentic-error-feedback-log-drops.md) [+W]
 - [The simulation advantage and interest differences hold across subgroups of age, gender, school form, and grade](../claims/no-subgroup-differences-method-comparison.md) [+M]
 - [In an open simulation game, third-order interventions effectively evoked third-order responses](../claims/open-sg-tol-interventions-elicit-tol-responses.md) [~W]
 - [Secondary school students learn more complex marine ecology content from interactive computer simulations than from hands-on experiments, with a larger advantage for the more complex multidimensional topic](../claims/simulations-beat-experiments-complex-content-knowledge.md) [+W]
@@ -182,7 +182,7 @@ Simulations support learning by making system dynamics explorable: learners buil
 - [Same-context advantage may account for the benefit of simulation-based traditional learning over e-learning](../claims/same-context-advantage-simulation-benefit.md) [~W]
 - [Simulation-based education improves medical students' biomedical science skills and shortens the learning curve](../claims/simulation-improves-biomedical-skills-learning-curve.md) [+W]
 - [Simulation-based training enhances outcomes across multiple Kirkpatrick levels in neuraxial space access education](../claims/simulation-based-training-enhances-neuraxial-outcomes.md) [+W]
-- [Virtual lab simulations improved blood typing knowledge and motivation but faced technical and language barriers](../claims/virtual-labs-improve-blood-typing-knowledge-motivation.md) [+W]
+- [Scores rose after virtual lab simulations for blood typing, with reported motivation benefits and technical and language barriers](../claims/virtual-labs-improve-blood-typing-knowledge-motivation.md) [+W]
 - [VR-based nurse-physician communication team training produced communication performance and interprofessional-attitude gains similar to live simulation](../claims/vr-noninferior-live-simulation-team-communication.md) [+W]
 - [VR training's effect on OSATS-assisted skill acquisition shows conflicting evidence](../claims/vr-osats-conflicting-evidence.md) [~W]
 - [VR simulation training improves orthopaedic trainees' technical proficiency and shortens operative times](../claims/vr-simulation-improves-ortho-technical-proficiency.md) [+W]

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-17
 recheck_by: 2030
 sources:
   - id: niyongombwa-irenee-2025
@@ -41,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · qualitative `r3` · `q2`
-> **Currency** · newest study 2025 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person · recheck by 2030: baselines and conditions change
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 3 of 3 entries) · not reviewed by a person · recheck by 2030: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Students reported organizational challenges—time constraints, curriculum structure, trainer shortages, and poor coordination—that limited simulation learning opportunities. [→ Niyongombwa Irenee 2025](#niyongombwa-irenee-2025)
@@ -76,7 +77,7 @@ Niyongombwa Irenee, Sibomana Isaie, Wallace Lorraine S., Stein David. (2025). Ex
 
 `q2 · i?` · `qualitative · r3`
 
-Interview finding from the restricted-access sub-theme; however, the article reports not all participants agreed—another student said centers are open to all for individual practice, but no one is permanently assigned to guide self-directed users and supplies are sometimes out of stock.
+Interview finding from the restricted-access sub-theme; however, the article reports not all participants agreed—another student said centers are open to all for individual practice, but no one is permanently assigned to guide self-directed users, and an administrative assistant at one center confirmed students are welcome whenever it is available but supplies are sometimes out of stock.
 
 > "“We access simulation facilities only in case of planned group sessions. If people could go even at another time, or could borrow materials to practice on independently, that would be helpful.” (Student 9)."
 

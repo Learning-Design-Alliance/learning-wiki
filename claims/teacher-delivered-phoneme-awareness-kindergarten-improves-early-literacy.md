@@ -88,7 +88,7 @@ Controlled intervention study in inner-city kindergarten classrooms with 84 trea
 - [Phonological-based instruction yields a moderate median effect size (Hedge's g = 0.62) on phonemic awareness in primary-school EFL students](pa-instruction-moderate-phonemic-awareness-efl.md) — related
 - [Teacher-led instruction significantly outperformed self-directed use of a phonics application using integrated picture cues in first-year letter-sound learning](tli-outperformed-integrated-cue-phonics-app.md) — related
 - [PASSI significantly improved kindergarteners' invented spelling of words relative to a regular-curriculum control group](passi-improves-invented-spelling-words.md) — a narrower finding that bears on this claim
-- [PASSI produced large significant gains in kindergarteners' knowledge of letters](passi-improves-knowledge-of-letters.md) — related
+- [PASSI produced significant gains in kindergarteners' knowledge of letters, with an effect size the authors call moderate](passi-improves-knowledge-of-letters.md) — related
 - [Explicit and systematic instruction in phonological awareness, letter knowledge, and phonics improves children's word-decoding skills](explicit-systematic-phonics-improves-decoding.md) — possibly the same claim (merge candidate)
 - [Tier 2 small-group teaching after 10 weeks of Tier 1 produced additional gains in phonological awareness, non-word reading and spelling](bsla-tier2-additional-benefit.md) — related
 - [Decoding training produced a significantly greater improvement in phonological awareness (sound isolation) over time](dec-training-greater-sound-isolation-improvement.md) — related

@@ -28,4 +28,4 @@ The APEX function is a four-parameter practice function, E(RT_N) = A + B e^(−a
 -
 
 ## Key Sources
-- Heathcote, A., Brown, S., & Mewhort, D. J. K. (2000). The power law repealed: The case for an exponential law of practice. Psychonomic Bulletin & Review, 7(2), 185-207. https://doi.org/10.3758/BF03200211
+- Heathcote, A., Brown, S., & Mewhort, D. J. K. (2000). The power law repealed: The case for an exponential law of practice. Psychonomic Bulletin & Review, 7(2), 185-207. https://doi.org/10.3758/BF03212979

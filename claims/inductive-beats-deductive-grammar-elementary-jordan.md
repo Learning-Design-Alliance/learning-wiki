@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Elementary students taught grammar inductively scored significantly higher on the grammar post-test than students taught deductively (T = 2.769, significant at α≤0.09). [→ Alzu'bi 2015](#alzubi-2015)
+`q2 i?` Elementary students taught grammar inductively scored significantly higher on the grammar post-test than students taught deductively (T = 2.769, two-tailed p = .009 in the article's Table 4; n = 20 per group). [→ Alzu'bi 2015](#alzubi-2015)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Mohammad Akram Alzu'bi. (2015). Effectiveness of Inductive and Deductive Methods
 
 `q2 · i?` · `causal · r2`
 
-Experiment comparing two elementary school sections (n = 20 inductive, n = 20 deductive); the article reports that sections were randomly selected and each randomly assigned to one method, with pre-tests used to check the groups were equivalent. With one section per method, method and section cannot be separated. The sections were taught for about one month with daily 45-minute periods. The inductive group's post-test mean was 36.45 versus 28.95 for the deductive group; no effect size is printed.
+Experiment comparing two elementary school sections (Tables 3 and 4 of the article analyse n = 20 inductive and n = 20 deductive, although the abstract reports one hundred students at the elementary stage); the article reports that sections were randomly selected and each randomly assigned to one method, with pre-tests used to check the groups were equivalent. With one section per method, method and section cannot be separated. The sections were taught for about one month with daily 45-minute periods. The inductive group's post-test mean was 36.45 (SD 8.900) versus 28.95 (SD 8.217) for the deductive group, t(38) = 2.769, two-tailed p = .009 in Table 4 (the text states significance at "α≤0, 09"); no effect size is printed.
 
 > "Table 4 indicates that the T value of grammar was 2.769. It is statistically significant at ( α≤0, 09). Thus, the null hypothesis which stated that there is no statistically significant difference at ( α≤0, 09) in the mean scores of grammar between the two groups was rejected."
 
@@ -56,4 +56,4 @@ Experiment comparing two elementary school sections (n = 20 inductive, n = 20 de
 - [Explicit grammar teaching outperforms implicit teaching; one review found the advantage only for complex rules, but a meta-analysis found it for simple rules too](explicit-teaching-complex-rules-only-advantage.md) — related
 - [Majorities of students believed inductive instruction more effective for simple structures and, conversely, for difficult structures](student-beliefs-inductive-effectiveness-structure-complexity.md) — related
 - [All student groups preferred explicit over implicit grammar instruction](efl-students-prefer-explicit-over-implicit-grammar-instruction.md) — related
-- [The review concludes the inductive method has proved effective for grammar teaching in most reviewed university- and school-level cases, whereas the deductive method has not](review-inductive-effective-most-cases.md) — a broader claim this one bears on
+- [The literature review of a comparative grammar-teaching study concludes the inductive method has proved effective in most reviewed university- and school-level cases, whereas the deductive method has not](review-inductive-effective-most-cases.md) — a broader claim this one bears on

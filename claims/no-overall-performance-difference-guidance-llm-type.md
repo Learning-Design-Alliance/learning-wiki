@@ -46,7 +46,7 @@ Primary outcome analysis of the Prolific randomized controlled trial (N=356): Kr
 - [Prompted, unprompted, and slide-based learning conditions yield statistically comparable multiple-choice performance](no-multiple-choice-difference-prompted-ai-learning.md) — related
 - [Prompting underspecified responses improves children's performance on both local and global coherence inference questions at all ages](prompting-improves-inference-performance.md) — reports the opposite
 - [AI support can improve task performance while weakening users' metacognitive accuracy and leaving their own reasoning unimproved](ai-performance-metacognition-dissociation.md) — related
-- [Metacognitive prompting did not significantly change the overall frequency of metacognitive SRL activities in main categories and subcategories](prompting-no-overall-srl-frequency-difference.md) — related
+- [Metacognitive prompting did not significantly change the overall frequency of metacognitive SRL activities, though prompted learners showed more domain-general metacognitive SRL activities](prompting-no-overall-srl-frequency-difference.md) — related
 - [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — reports the opposite
 - [Prompted AI-supported learning raises overall post-test scores above both slide-based and unprompted AI conditions](prompted-ai-raises-overall-post-test-score.md) — reports the opposite
 - [All models perform better on structured output tasks than on open-ended competencies, with significant per-model differences across competencies](l2-bench-structured-vs-open-ended-competencies.md) — related

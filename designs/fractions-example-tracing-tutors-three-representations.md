@@ -60,4 +60,4 @@ A set of example-tracing tutors for fractions learning created with the Cognitiv
 -
 
 ## Key Sources
-- Rau, M. A., Aleven, V., & Rummel, N. (2010). Blocked versus Interleaved Practice with Multiple Representations in an Intelligent Tutoring System for Fractions. In Proceedings of the 10th International Conference on Intelligent Tutoring Systems (ITS 2010). https://doi.org/10.1007/978-3-642-13388-6_46
+- Rau, M. A., Aleven, V., & Rummel, N. (2010). Blocked versus Interleaved Practice with Multiple Representations in an Intelligent Tutoring System for Fractions. In Proceedings of the 10th International Conference on Intelligent Tutoring Systems (ITS 2010). https://doi.org/10.1007/978-3-642-13388-6_45

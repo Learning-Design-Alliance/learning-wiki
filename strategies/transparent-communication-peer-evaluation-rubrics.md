@@ -44,7 +44,7 @@ The essay recommends that instructors "clearly explain the types, goals, benefit
 
 - [Resistance can be reduced when instructors communicate the purpose of group work, and evidence-based explanations of its importance increased student participation and perceived value.](../claims/communicating-purpose-reduces-resistance.md) [+W]
 - [Group work implementation increases average student performance compared with lecture alone in undergraduate biology classrooms.](../claims/group-work-increases-average-performance-biology.md) [+W]
-- [Peer assessment is vulnerable to implicit bias influenced by status perceptions, with women and minoritized students receiving lower evaluations despite substantive contributions.](../claims/peer-assessment-implicit-bias-status-perceptions.md) [+W]
+- [Peer assessment is vulnerable to implicit bias influenced by status perceptions: women in mixed-gender groups received lower evaluations despite substantive contributions, and peers rated white students higher than students of other racial identities.](../claims/peer-assessment-implicit-bias-status-perceptions.md) [+W]
 - [The Ringelmann effect describes declining average contribution as group size increases, with large groups of five or more often dividing work into subtasks and reducing motivation and collaboration.](../claims/ringelmann-effect-group-size-contribution-declines.md) [+W]
 
 ## Related Strategies

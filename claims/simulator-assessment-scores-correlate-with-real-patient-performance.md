@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Simulator assessment scores correlate strongly and positively with real-patient assessment scores, supporting simulators as competency assessment alternatives
-description: Simulator assessment scores correlate strongly and positively with real-patient assessment scores, supporting simulators as competency assessment alternatives
+title: Obstetric ultrasound residents' simulator assessment scores correlated strongly and positively with their scores on assessments with pregnant volunteers
+description: Obstetric ultrasound residents' simulator assessment scores correlated strongly and positively with their scores on assessments with pregnant volunteers
 id: simulator-assessment-scores-correlate-with-real-patient-performance
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 recheck_by: 2029
 sources:
   - id: zhou-jinguang-2026
@@ -21,11 +22,11 @@ sources:
     rigour: 2
 ---
 
-# Simulator assessment scores correlate strongly and positively with real-patient assessment scores, supporting simulators as competency assessment alternatives
+# Obstetric ultrasound residents' simulator assessment scores correlated strongly and positively with their scores on assessments with pregnant volunteers
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q3 i3` Pearson correlation analysis showed significant positive correlations between simulator and pregnant-volunteer assessment scores at both time points (pre-test r = 0.8385; post-test r = 0.7958). [→ Zhou Jinguang 2026](#zhou-jinguang-2026)
@@ -38,7 +39,7 @@ Zhou Jinguang, Zhao Yongfeng, Zhou Ping, Tang Xiaohong, Liu Wengang, Guo Shiyan,
 
 `q3 · i3` · `causal · r2`
 
-Secondary-outcome correlation analysis across all 22 participants in the RCT (Table 4, Fig. 5); trainees who performed well on the simulator "tended to perform well when examining real pregnant women, and vice versa".
+Secondary-outcome correlation analysis across all 22 participants in the RCT (Table 4, Fig. 5); trainees who performed well on the simulator "tended to perform well when examining real pregnant women, and vice versa". The comparison is with assessments on pregnant volunteers in a study setting, with 22 participants, not with clinical care of patients.
 
 > "Pearson correlation analysis (Fig. 5) demonstrated significant positive correlations between scores of assessment on simulator and scores of assessment on pregnant volunteers at both time points (pre-test: r = 0.8385; post-test: r = 0.7958)."
 

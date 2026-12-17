@@ -40,7 +40,7 @@ A step-by-step protocol for autonomous operation of the apparatus: "several acry
 ## Claims
 
 - [A blind engineering student autonomously measured the moment of inertia of an acrylic disk in a standard mechanics lab, obtaining a value 3.0% different from the ultrasonic-sensor calibration](../claims/cl-blind-student-autonomous-inertia-measurement.md) [+W]
-- [Using the adapted device, a blind student participated fully in laboratory measurement for the first time and reported satisfaction](../claims/blind-student-first-full-measurement-participation.md) [+W]
+- [Using the adapted device, a blind student participated fully in laboratory measurement for the first time, and the authors report that he felt much satisfaction](../claims/blind-student-first-full-measurement-participation.md) [+W]
 
 ## Related Strategies
 

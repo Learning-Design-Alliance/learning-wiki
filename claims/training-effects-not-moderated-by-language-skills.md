@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Training effects on flexibility and word problem solving do not differ between students with low and high language skills
-description: Training effects on flexibility and word problem solving do not differ between students with low and high language skills
+title: Training effects on flexibility and word problem solving did not differ significantly between students with low and high language skills
+description: Training effects on flexibility and word problem solving did not differ significantly between students with low and high language skills
 id: training-effects-not-moderated-by-language-skills
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: "?"
 ---
 
-# Training effects on flexibility and word problem solving do not differ between students with low and high language skills
+# Training effects on flexibility and word problem solving did not differ significantly between students with low and high language skills
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3`
@@ -37,7 +37,7 @@ Laura Gabler, Stefan Ufer. (2024). Training flexibility in dealing with additive
 
 `q3 · i?` · `causal · r?`
 
-Repeated measures ANOVA for the flexibility test (N = 115) found the three-way interaction non-significant; the parallel word problem analysis (Table 5) likewise reported Measurement x treatment x language with p = 0.830. No effect size is printed for these null interactions.
+Repeated measures ANOVA for the flexibility test (N = 115) found the three-way interaction non-significant (F(2, 222.00) = 1.41, p = 0.246, ηp² = 0.01; Table 3); the parallel word problem analysis (Table 5) likewise reported Measurement x treatment x language with F(2, 222) = 0.19, p = 0.830, ηp² = 0.00. These are the only effect sizes printed for the null interactions, and the i code is left at i? because no single magnitude summarises the moderation; from their sensitivity power analysis the authors conclude the benefit for learners with high and low language skills "differs at most by a small to medium effect", so a smaller difference cannot be ruled out.
 
 > "The other interaction effects, including the three-way interaction of language group, measurement time, and treatment group, were not significant, indicating that the treatment effect on students' flexibility development was not statistically different for students with low vs. high language skills (RQ2a)."
 

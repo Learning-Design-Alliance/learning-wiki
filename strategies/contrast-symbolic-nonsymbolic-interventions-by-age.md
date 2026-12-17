@@ -42,7 +42,7 @@ The review recommends that "Future studies should contrast interventions that fo
 ## Claims
 
 - [Children with developmental dyscalculia show very consistent deficits in symbolic number comparison, most robustly in global response times](../claims/dd-symbolic-comparison-deficit-consistent.md) [+W]
-- [Symbolic number comparison performance is robustly and significantly correlated with children's concurrent and future mathematics achievement](../claims/symbolic-comparison-robustly-correlated-math-achievement.md) [+W]
+- [Symbolic number comparison performance is robustly and significantly correlated with children's concurrent and future mathematics achievement, most consistently for overall reaction time](../claims/symbolic-comparison-robustly-correlated-math-achievement.md) [+W]
 - [Non-symbolic comparison deficits in dyscalculia are inconclusive, with significant differences only in studies of older children](../claims/dd-nonsymbolic-deficit-older-children-only.md) [~W]
 - [The association between non-symbolic (dot) comparison performance and mathematics achievement is inconclusive across studies](../claims/nonsymbolic-dot-comparison-math-association-mixed.md) [~W]
 

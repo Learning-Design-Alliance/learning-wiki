@@ -41,7 +41,7 @@ The strategy converts eye-tracking attention metrics collected during a VR lectu
 - [Attentive-group participants rated attention-aware LectureQuiz as significantly more accurate at revealing attention gaps than non-attentive participants, and perceived accuracy correlated negatively with section-level ADI only in the attentive group](../claims/attentive-quiz-perceived-accuracy-higher.md) [+M]
 - [LectureQuiz scores did not differ significantly between the attentive and non-attentive groups across the three weeks](../claims/lecturequiz-scores-no-group-difference.md) [-W]
 - [Exploratory evidence suggests low-attention learners in the attentive group showed a greater ADI increase from week 1 to week 3 than non-attentive counterparts, but the difference was not statistically significant](../claims/low-attention-adi-increase-not-significant.md) [+W]
-- [Learners' attention distribution index in VR lectures changed over weeks, with a significant increase from week 2 to week 3, but did not differ between attentive and non-attentive support groups](../claims/adi-changed-over-weeks-no-group-effect.md) [+W]
+- [Learners' attention distribution index in VR lectures changed over weeks, with a significant difference between week 2 and week 3 (the authors describe it as a decrease in week 3), and no significant difference between attentive and non-attentive support groups](../claims/adi-changed-over-weeks-no-group-effect.md) [+W]
 
 ## Related Strategies
 

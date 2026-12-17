@@ -39,7 +39,7 @@ Tabor recommends that researchers and districts take advantage of the COVID-19 d
 ## Claims
 
 - [Tabor argues the Own it, Learn it, Share it framework can be applied immediately to support districts' rapid pivot to online learning](../claims/framework-immediate-application-pandemic-pivot.md) [+W]
-- [The pandemic made professional learning about online and blended learning immediately relevant and highly sought after by teachers who had previously been difficult to persuade to prioritise it](../claims/pandemic-tpd-relevance-shift.md) [+W]
+- [Teacher educators observed that, during the pandemic, professional learning about online and blended learning became immediately relevant and highly sought after by teachers who had previously been difficult to persuade to prioritise it](../claims/pandemic-tpd-relevance-shift.md) [+W]
 
 ## Related Strategies
 

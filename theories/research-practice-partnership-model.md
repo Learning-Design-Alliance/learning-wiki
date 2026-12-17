@@ -37,7 +37,7 @@ The report presents the research-practice partnership (RPP) as a collaboration m
 
 ### Claims
 
-- [Relational trust and rapid-response adaptation help research-practice partnerships survive acute disruption](../claims/rpp-adaptive-practices-sustain-partnerships-during-disruption.md) [+W]
+- [Reflections from research-practice partnerships credit relational trust and rapid-response adaptation with sustaining them through acute disruption](../claims/rpp-adaptive-practices-sustain-partnerships-during-disruption.md) [+W]
 - [Data dives with disaggregated course success data surfaced equity gaps previously invisible to faculty](../claims/disaggregated-data-dives-surface-equity-gaps.md) [+W]
 - [RPP workshops on concrete equity mechanisms influenced instructor practice within one term](../claims/rpp-equity-workshops-influenced-instructor-practice.md) [+W]
 - [Launching RPP work with disaggregated student data highlighted equity issues without assigning blame](../claims/student-data-first-launch-highlighted-equity-without-blame.md) [+W]

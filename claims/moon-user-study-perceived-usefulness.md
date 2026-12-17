@@ -9,6 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2023
+source_checked: 2026-12-17
 sources:
   - id: christophe-casseau-2023
     resource: "https://doi.org/10.1109/vl-hcc57772.2023.00026"
@@ -32,11 +33,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
-> **Currency** · newest study 2023 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Christophe Casseau 2023: no comparison group · Christophe Casseau 2023 (2): no comparison group (read from the study by two models, 2026-11-20)
 
 ## Subclaims
-`q2 i?` In an anonymous survey (16 of 20 respondents), the most frequent answer on default activation was Rather useful (8), with 4 Indifferent and 4 Very useful, and none answering Bad idea. [→ Christophe Casseau 2023](#christophe-casseau-2023)
+`q2 i?` In an anonymous survey answered by 16 of the 20 students invited, the most frequent answer on default activation was Rather useful (8), with 4 Indifferent and 4 Very useful, and none answering Bad idea. [→ Christophe Casseau 2023](#christophe-casseau-2023)
 `q2 i?` The most frequent answer to whether MOON helps follow the execution order was Always (7 answers), and no participant answered Never. [→ Christophe Casseau 2023 (2)](#christophe-casseau-2023-2)
 
 ## Evidence

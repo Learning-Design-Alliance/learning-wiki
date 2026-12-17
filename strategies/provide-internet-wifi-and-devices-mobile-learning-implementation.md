@@ -64,4 +64,4 @@ Based on the technical problems students encountered and the small device count,
 -
 
 ## Key Sources
-- Kadir DEMIR, Ercan AKPINAR. (2018). The effect of mobile learning applications on students' academic achievement and attitudes toward mobile learning. Malaysian Online Journal of Educational Technology. http://dx.doi.org/10.17220/mojet.2018.04.004
+- Kadir DEMIR, Ercan AKPINAR. (2018). The effect of mobile learning applications on students' academic achievement and attitudes toward mobile learning. Malaysian Online Journal of Educational Technology. http://dx.doi.org/10.17220/mojet.2018.02.004

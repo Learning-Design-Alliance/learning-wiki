@@ -9,6 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: hou-2026
     resource: "https://doi.org/10.48550/arxiv.2609.22993"
@@ -40,12 +41,12 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2026 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Learners asked the contingent tutor to build as often as the unrestricted assistant, and far more often than the question-only tutor. [→ Hou 2026](#hou-2026)
 `q3 i?` The contingent tutor delivered a tutor-written artifact in more sessions than either baseline and wrote more code per session than the assistant. [→ Hou 2026 (2)](#hou-2026-2)
-`q3 i?` Learner turn counts under the contingent tutor matched the question-only tutor and exceeded the assistant's. [→ Hou 2026 (3)](#hou-2026-3)
+`q3 i?` Learner turn counts under the contingent tutor (16.8) were statistically indistinguishable from the question-only tutor's (14.0; RR = 1.16, p = .17; equivalence not tested) and exceeded the assistant's (5.0). [→ Hou 2026 (3)](#hou-2026-3)
 
 ## Evidence
 

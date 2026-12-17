@@ -13,7 +13,7 @@ generated:
 # Nuffield Early Language Intervention (NELI)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A structured oral-language intervention for four- to five-year-old children with relatively poor spoken language, developed at the University of York and marketed with I CAN.

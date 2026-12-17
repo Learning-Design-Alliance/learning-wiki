@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2010
 sources:
   - id: pásztor-et-al-2010
-    resource: "https://doi.org/10.15388/infedu.2010.09"
-    title: "Attila PÁSZTOR, Róbert PAP-SZIGETI, Erika LAKATOS TÖRÖK. (2010). Effects of Using Model Robots in the Education of Programming. Informatics in Education, 9(1), 133–140. https://doi.org/10.15388/infedu.2010.09"
+    resource: "https://doi.org/10.15388/infedu.2010.08"
+    title: "Attila PÁSZTOR, Róbert PAP-SZIGETI, Erika LAKATOS TÖRÖK. (2010). Effects of Using Model Robots in the Education of Programming. Informatics in Education, 9(1), 133–140. https://doi.org/10.15388/infedu.2010.08"
     author: Attila PÁSZTOR, Róbert PAP-SZIGETI, Erika LAKATOS TÖRÖK
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Pásztor et al. 2010
 
-Attila PÁSZTOR, Róbert PAP-SZIGETI, Erika LAKATOS TÖRÖK. (2010). Effects of Using Model Robots in the Education of Programming. Informatics in Education, 9(1), 133–140. https://doi.org/10.15388/infedu.2010.09
+Attila PÁSZTOR, Róbert PAP-SZIGETI, Erika LAKATOS TÖRÖK. (2010). Effects of Using Model Robots in the Education of Programming. Informatics in Education, 9(1), 133–140. https://doi.org/10.15388/infedu.2010.08
 
 `q2 · i?` · `causal · r2`
 

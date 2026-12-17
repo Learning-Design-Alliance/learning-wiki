@@ -12,7 +12,7 @@ newest_evidence: 2025
 sources:
   - id: danlami-kb-2025
     resource: "https://doi.org/10.3389/fpsyg.2025.1577912"
-    title: "Danlami KB, Zakariya YF, Balarabe B, Alotaibi SB and Alrosaa TM (2025). Improving students’ performance in geometry: an empirical evidence of the eﬀectiveness of brainstorming learning strategy. Front. Psychol. 16:15777912. https://doi.org/10.3389/fpsyg.2025.1577912"
+    title: "Danlami KB, Zakariya YF, Balarabe B, Alotaibi SB and Alrosaa TM (2025). Improving students’ performance in geometry: an empirical evidence of the eﬀectiveness of brainstorming learning strategy. Front. Psychol. 16:1577912. https://doi.org/10.3389/fpsyg.2025.1577912"
     author: Danlami KB, Zakariya YF, Balarabe B, Alotaibi SB and Alrosaa TM
     q: 2
     i: 3
@@ -20,7 +20,7 @@ sources:
     rigour: 2
   - id: danlami-kb-2025-2
     resource: "https://doi.org/10.3389/fpsyg.2025.1577912"
-    title: "Danlami KB, Zakariya YF, Balarabe B, Alotaibi SB and Alrosaa TM (2025). Improving students’ performance in geometry: an empirical evidence of the eﬀectiveness of brainstorming learning strategy. Front. Psychol. 16:15777912. https://doi.org/10.3389/fpsyg.2025.1577912"
+    title: "Danlami KB, Zakariya YF, Balarabe B, Alotaibi SB and Alrosaa TM (2025). Improving students’ performance in geometry: an empirical evidence of the eﬀectiveness of brainstorming learning strategy. Front. Psychol. 16:1577912. https://doi.org/10.3389/fpsyg.2025.1577912"
     author: Danlami KB, Zakariya YF, Balarabe B, Alotaibi SB and Alrosaa TM
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Danlami KB 2025
 
-Danlami KB, Zakariya YF, Balarabe B, Alotaibi SB and Alrosaa TM (2025). Improving students’ performance in geometry: an empirical evidence of the eﬀectiveness of brainstorming learning strategy. Front. Psychol. 16:15777912. https://doi.org/10.3389/fpsyg.2025.1577912
+Danlami KB, Zakariya YF, Balarabe B, Alotaibi SB and Alrosaa TM (2025). Improving students’ performance in geometry: an empirical evidence of the eﬀectiveness of brainstorming learning strategy. Front. Psychol. 16:1577912. https://doi.org/10.3389/fpsyg.2025.1577912
 
 `q2 · i3` · `causal · r2`
 
@@ -52,7 +52,7 @@ ANCOVA of posttest GPT scores (pretest covariate) in the pretest-posttest quasi-
 
 ### Danlami KB 2025 (2)
 
-Danlami KB, Zakariya YF, Balarabe B, Alotaibi SB and Alrosaa TM (2025). Improving students’ performance in geometry: an empirical evidence of the eﬀectiveness of brainstorming learning strategy. Front. Psychol. 16:15777912. https://doi.org/10.3389/fpsyg.2025.1577912
+Danlami KB, Zakariya YF, Balarabe B, Alotaibi SB and Alrosaa TM (2025). Improving students’ performance in geometry: an empirical evidence of the eﬀectiveness of brainstorming learning strategy. Front. Psychol. 16:1577912. https://doi.org/10.3389/fpsyg.2025.1577912
 
 `q2 · i?` · `causal · r2`
 

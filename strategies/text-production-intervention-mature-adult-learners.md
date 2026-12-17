@@ -44,7 +44,7 @@ The article recommends text production as an intervention measure for mature adu
 - [Text production significantly improves retention at all four intervals for 30–40-year-old GFL learners](../claims/text-production-benefits-30-40-year-old-learners.md) [+W]
 - [Text production improves medium-term (24-hour) retention of new GFL vocabulary](../claims/text-production-improves-medium-term-vocabulary-retention.md) [+W]
 - [Text production in text-oriented vocabulary exercises improves short-term (30-minute) retention of new GFL vocabulary](../claims/text-production-improves-short-term-vocabulary-retention.md) [+W]
-- [Text production does not significantly improve long-term retention of new GFL vocabulary after one week or three weeks](../claims/text-production-no-significant-long-term-vocabulary-retention.md) [~W]
+- [Text production's advantage in retaining new GFL vocabulary after one and three weeks is reported as non-significant, although the printed p values (.037 and .029) fall below the article's own .05 criterion](../claims/text-production-no-significant-long-term-vocabulary-retention.md) [~W]
 - [Age has no significant effect on retention performance for learners aged 20–30](../claims/no-age-effect-retention-20-30-group.md) [~W]
 - [Gender moderates the retention benefit of text production: significant for female learners at 24 hours only, not for male learners](../claims/gender-moderates-text-production-retention-benefit.md) [~W]
 

@@ -21,8 +21,8 @@ sources:
     rigour: 2
   - id: koedinger-2012
     resource: "https://doi.org/10.1111/j.1551-6709.2012.01245.x"
-    title: "Koedinger, K.R., Corbett, A.C., & Perfetti, C. (2012). The Knowledge-Learning-Instruction (KLI) Framework: Bridging the Science-Practice Chasm to Enhance Robust Student Learning. Cognitive Science, 36(5), 757-798. https://doi.org/10.1111/j.1551-6709.2012.01245.x"
-    author: "Koedinger, K.R., Corbett, A.C., & Perfetti, C."
+    title: "Koedinger, K.R., Corbett, A.T., & Perfetti, C. (2012). The Knowledge-Learning-Instruction Framework: Bridging the Science-Practice Chasm to Enhance Robust Student Learning. Cognitive Science, 36(5), 757-798. https://doi.org/10.1111/j.1551-6709.2012.01245.x"
+    author: "Koedinger, K.R., Corbett, A.T., & Perfetti, C."
     q: 3
     i: "?"
     kind: theoretical
@@ -55,7 +55,7 @@ The article reports, citing Heffernan and Koedinger (1997), a performance differ
 
 ### Koedinger 2012
 
-Koedinger, K.R., Corbett, A.C., & Perfetti, C. (2012). The Knowledge-Learning-Instruction (KLI) Framework: Bridging the Science-Practice Chasm to Enhance Robust Student Learning. Cognitive Science, 36(5), 757-798. https://doi.org/10.1111/j.1551-6709.2012.01245.x
+Koedinger, K.R., Corbett, A.T., & Perfetti, C. (2012). The Knowledge-Learning-Instruction Framework: Bridging the Science-Practice Chasm to Enhance Robust Student Learning. Cognitive Science, 36(5), 757-798. https://doi.org/10.1111/j.1551-6709.2012.01245.x
 
 `q3 · i?` · `theoretical · r3`
 

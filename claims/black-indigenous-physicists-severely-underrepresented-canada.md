@@ -50,4 +50,4 @@ Descriptive analysis of survey race/ethnicity responses; the article states thes
 
 ## Related Claims
 - [A higher proportion of Indigenous residents in a school's community predicts higher physics continuation rates and a smaller male-female gender gap in continuation](indigenous-community-share-higher-physics-continuation.md) — related
-- [Racial demographics other than Indigenous identity show no significant effect on the gender gap in physics continuation, including the proportion of Black residents](racial-demographics-null-gender-gap-effect.md) — related
+- [Community racial demographics other than the Indigenous proportion, including the proportion of Black residents, did not significantly predict the gender gap in physics continuation](racial-demographics-null-gender-gap-effect.md) — related

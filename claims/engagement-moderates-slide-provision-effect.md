@@ -66,7 +66,7 @@ The same moderation analysis found study strategies did not moderate the slide-p
 ## Related Claims
 - [Providing teacher-made PowerPoint slides before class lowers student exam performance in a within-subject comparison](slide-provision-lowers-exam-performance.md) — related
 - [Gesture instructions impaired narrative recall only for participants with average or above-average verbal memory, not those below average (Study 1)](gesture-instruction-harms-recall-high-verbal-memory.md) — related
-- [Field experiment: strategic mindset intervention benefits academically prepared students' strategy use but not lower-performing students](strategic-mindset-field-intervention-moderated-by-preparedness.md) — related
+- [Field experiment: strategic mindset intervention benefited academically prepared students' strategy use, with no significant benefit detected for average or lower-performing students](strategic-mindset-field-intervention-moderated-by-preparedness.md) — related
 - [Organisation is the only factor predicting exam scores in the slide-provided condition](organisation-predicts-y-ppt-scores.md) — related
 - [Slide provision reduces unprompted class attendance when attendance carries no grade consequence](slide-provision-reduces-unprompted-attendance.md) — related
 - [The performance deficit under slide provision appears as fewer correct answers and more blank responses](slide-provision-response-type-interaction.md) — related

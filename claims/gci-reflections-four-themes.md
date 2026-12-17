@@ -64,7 +64,7 @@ Authors' cross-source observation contrasting the quantitative preference result
 
 
 ## Related Claims
-- [Undergraduate engineering students most prefer group work combined with AI over individual AI use, with preferences differing by course](gci-group-work-ai-most-preferred.md) — related
+- [In two undergraduate engineering courses at Qatar University, group work combined with AI was the most preferred learning method overall (50%) over individual AI use (29%), with preferences differing by course](gci-group-work-ai-most-preferred.md) — related
 - [Qualitative themes: efficiency and peer influence drive AI use, while confidence and rule ambiguity shape students' perceptions of dependence](qualitative-themes-ai-writing-motivation-dependence.md) — related
 - [Teachers report concerns about infrastructure, reliability, age appropriateness, teacher competence, and student over-reliance on AI](teacher-constraints-responsible-ai-integration.md) — related
 - [Reviewed literature reports risks of overreliance, AI errors in complex tasks, and students' uncritical acceptance of AI-generated outputs](ai-math-risks-overreliance-errors-uncritical-trust.md) — related

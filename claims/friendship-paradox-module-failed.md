@@ -45,4 +45,4 @@ Single-run module report (Appendix F). The authors state that "the calculations 
 
 
 ## Related Claims
-- [Interactivity is the strongest predictor of module success in network-science outreach sessions for teenagers](interactivity-predicts-outreach-module-success.md) — related
+- [In the authors' reflective account of their network-science outreach sessions for teenagers, the most successful modules were the most interactive ones](interactivity-predicts-outreach-module-success.md) — related

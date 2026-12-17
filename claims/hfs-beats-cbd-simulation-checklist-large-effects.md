@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-17
 sources:
   - id: moliterno-nathalia-veiga-2024
     resource: "https://doi.org/10.1016/j.jped.2024.03.007"
@@ -24,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i3` The HFS group performed significantly better than the CBD group in all checklist dimensions with large effect sizes (Hedges g 1.15 to 2.20), except correct diagnosis in both scenarios and anamnesis in the second scenario. [→ Moliterno Nathalia Veiga 2024](#moliterno-nathalia-veiga-2024)
+`q2 i3` The HFS group performed significantly better than the CBD group in all checklist dimensions with large effect sizes (Hedges g 1.15 to 2.20), except correct diagnosis in the first scenario and anamnesis in the second scenario (the article's summary sentence says "both scenarios", but its detailed results say the first). [→ Moliterno Nathalia Veiga 2024](#moliterno-nathalia-veiga-2024)
 
 ## Evidence
 

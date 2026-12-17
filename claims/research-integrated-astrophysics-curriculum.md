@@ -46,6 +46,6 @@ Curriculum design description of the GPAS program (no empirical test reported): 
 
 ## Related Claims
 - [Computational physics master's students undergo two distinct competence transitions: one triggered by project-based computational courses and a second, smaller one during professional collaborative research in thesis work](two-transitions-novice-to-journeyman-computational-physics.md) — related
-- [Project-based computational courses from the third semester onward, including their social group-work elements, drove students' initial transition from novice to journeyman computational competence](project-based-courses-drive-first-pcl-transition.md) — related
+- [Students' retrospective accounts associate their initial transition from novice to journeyman computational competence with project-based computational courses from the third semester onward, especially their social group-work elements](project-based-courses-drive-first-pcl-transition.md) — related
 - [Astronomy master's training develops transferable skills that industry and finance employers value beyond disciplinary specialisation](astronomy-degree-transferable-skills.md) — related
 - [Some thesis students developed a distinct level of research competence — specialized tools, specialized applications of computation, and advanced collaboration skills — beyond what coursework provided](thesis-research-competence-specialized-skills.md) — related

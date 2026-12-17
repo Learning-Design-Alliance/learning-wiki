@@ -47,4 +47,4 @@ Per-question comparison on consecutive energy measurement questions: Test A Q6 r
 ## Related Claims
 - [Students using research-based learning tools (QuILT and concept tests) performed significantly better on quantum measurement assessments than students in traditionally taught comparison classes](quilt-concept-tests-improve-quantum-measurement-performance.md) — a broader claim this one bears on
 - [In-class concept tests resolved many student difficulties distinguishing stationary states from eigenstates of operators corresponding to other observables](concept-tests-resolve-stationary-state-difficulties.md) — related
-- [Students' average scores on quantum measurement questions rise from 26% after traditional instruction to 68% after concept tests and 91% after the measurement QuILT](quilt-concept-tests-improve-quantum-measurement-scores.md) — a broader claim this one bears on
+- [On quantum measurement questions, a traditionally taught comparison group averaged 26%, while students given concept tests averaged 68% and then 91% after the measurement QuILT](quilt-concept-tests-improve-quantum-measurement-scores.md) — a broader claim this one bears on

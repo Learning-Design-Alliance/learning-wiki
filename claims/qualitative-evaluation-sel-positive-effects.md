@@ -52,4 +52,4 @@ Qualitative evaluation with intervention-group students using semi-structured in
 - [Moral emotions, online empathy, and anger management related to social and emotional competencies and empathy but not to literacy competence](moral-emotions-online-empathy-anger-not-literacy.md) — related
 - [Co-regulation strategies were reported to create a safe, positive classroom climate and to help youth manage emotions](co-regulation-supports-climate-and-youth-emotion-regulation.md) — related
 - [A year-long Cooperative Project-Based Learning intervention significantly increased moral emotions in Primary Education students compared to a control group](cpbl-intervention-increased-moral-emotions.md) — related
-- [The SEL intervention did not significantly improve positive identity or any other developmental asset or well-being category](sel-intervention-no-positive-identity-gain.md) — related
+- [The SEL intervention did not significantly improve positive identity or any other developmental asset or well-being category except social competencies](sel-intervention-no-positive-identity-gain.md) — related

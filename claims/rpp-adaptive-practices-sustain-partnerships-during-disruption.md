@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Relational trust and rapid-response adaptation help research-practice partnerships survive acute disruption
+title: Reflections from research-practice partnerships credit relational trust and rapid-response adaptation with sustaining them through acute disruption
 id: rpp-adaptive-practices-sustain-partnerships-during-disruption
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: "?"
 ---
 
-# Relational trust and rapid-response adaptation help research-practice partnerships survive acute disruption
+# Reflections from research-practice partnerships credit relational trust and rapid-response adaptation with sustaining them through acute disruption
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r?` · `q1` · n=21 contributors across 15 think-pieces, drawing on multiple named RPPs (e.g., Boston P-3 RPP, Houston Education Research Consortium)
@@ -29,11 +29,11 @@ sources:
 When an acute disruption (e.g., a pandemic) hits, research-practice partnerships (RPPs) that had already built relational trust and embedded-researcher relationships could pivot to rapid, practically useful work — even at the cost of publishable rigor — and partners reported this strengthened rather than weakened the partnership.
 
 ## Subclaims
-`q1 i?` Practitioners and researchers across 15 independently written reflections converged on relational trust, built before the disruption, as what "sustained" their partnerships when pre-planned research agendas had to be paused or abandoned. [→ Popa et al. 2023](#popa-et-al-2023)
+`q1 i?` Several of 15 solicited, explicitly nonrepresentative think-pieces described prioritizing relationships and pre-existing trust ("existing social capital (e.g., relational trust)") as what let their partnerships adapt when pre-planned research agendas had to be paused; the article does not show that all 15 reached this conclusion. [→ Popa et al. 2023](#popa-et-al-2023)
 
-`q1 i?` Partnerships that shifted to rapid-response formats (short surveys, dashboards) to answer practitioners' immediate questions reported this strengthened the partnership's perceived quality, even though the resulting work was not intended for peer-reviewed publication. [→ Popa et al. 2023](#popa-et-al-2023)
+`q1 i?` One partnership that shifted to quick teacher and parent surveys to answer the district's immediate questions wrote that, although most of this responsive work "will not make it into a peer-reviewed journal, it has strengthened the quality of our partnership"; another produced dashboards to identify students' needs, without reporting an effect on the partnership. [→ Popa et al. 2023](#popa-et-al-2023)
 
-`q1 i?` Combining virtual meetings with in-person and asynchronous contact was reported as more effective for sustaining partnership relationships during disruption than defaulting to virtual-only communication. [→ Popa et al. 2023](#popa-et-al-2023)
+`q1 i?` One think-piece recommended that virtual meetings not be the only way partners collaborate, calling e-mail, phone calls and in-person meetings "equally effective"; no reflection compared mixed and virtual-only communication. [→ Popa et al. 2023](#popa-et-al-2023)
 
 ## Evidence
 
@@ -43,7 +43,7 @@ Popa, N., Anderson, E. R., Denner, J., McKenney, S., & Peurach, D. J. (2023). Be
 
 `q1 · qualitative synthesis of 15 practitioner/researcher think-pieces (no comparison group, no independent measurement)` · `i? · the abstract prints no effect size; the full text may` · `n=21 contributors across 15 think-pieces, drawing on multiple named RPPs (e.g., Boston P-3 RPP, Houston Education Research Consortium)` · `review · r?`
 
-This is a synthesis of independently written reflections from researchers and practitioners in established RPPs, describing how their partnerships adapted during the COVID-19 pandemic. Common threads included: pausing formal research agendas in favor of rapid surveys and dashboards that answered immediate district questions; relying on pre-existing [embedded researcher](../strategies/responsive-rpp-adaptation-during-disruption.md) relationships and trust rather than building new ones under pressure; and mixing communication channels (virtual, in-person, asynchronous) rather than defaulting to any single mode. The authors also propose "belonging" as a candidate unifying framework for why these adaptations worked, but explicitly flag this as a direction for future research rather than a tested finding.
+This is a synthesis of think-pieces solicited from 21 people working in, around or funding RPPs (mostly scholars who study RPPs; the authors say neither the reflections nor the writers are representative), describing how their partnerships adapted during the COVID-19 pandemic. Themes in several pieces included: pausing formal research agendas in favor of rapid surveys and dashboards that answered immediate district questions; and drawing on relationships and "existing social capital (e.g., relational trust)" built before the pandemic. One piece added that RPPs "will be better positioned to weather crises if a researcher is embedded in the practice organization" as a recommendation (see [responsive RPP adaptation](../strategies/responsive-rpp-adaptation-during-disruption.md)), and another recommended that virtual meetings not be the only way partners collaborate; neither compared partnerships with and without these features, and the pieces are reflections, not evidence of what made adaptation work. The authors also propose "belonging" as a candidate unifying framework for why these adaptations worked, but explicitly flag this as a direction for future research rather than a tested finding.
 
 ## Discussion
 This is the weakest-evidence claim in this ingest batch: a qualitative synthesis of self-selected practitioner reflections, with no comparison group, no independent verification, and no measurement of whether the reported "strengthened partnership quality" reflects an actual outcome change or a retrospective narrative constructed after the fact. The recommendations are plausible and consistent with prior RPP literature (Coburn, Penuel, Farrell), but this paper's own contribution is mainly a case-based illustration and a call to further study "belonging" as a construct, not new causal evidence. Treat the subclaims as reasonable practical guidance, not validated mechanisms.

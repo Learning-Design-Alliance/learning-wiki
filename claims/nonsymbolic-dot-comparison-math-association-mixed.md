@@ -48,4 +48,4 @@ Narrative review synthesis; the review's Table 1 lists both significant and nons
 - [The correlation between dot comparison performance and children's mathematics achievement is driven by incongruent, not congruent, trials](dot-comparison-math-link-driven-by-incongruent-trials.md) — a narrower finding that bears on this claim
 - [Symbolic number comparison accuracy is the only number sense measure with a significant partial correlation with math](symbolic-comparison-partial-correlation-math.md) — related
 - [Non-symbolic comparison deficits in dyscalculia are inconclusive, with significant differences only in studies of older children](dd-nonsymbolic-deficit-older-children-only.md) — related
-- [Symbolic number comparison performance is robustly and significantly correlated with children's concurrent and future mathematics achievement](symbolic-comparison-robustly-correlated-math-achievement.md) — related
+- [Symbolic number comparison performance is robustly and significantly correlated with children's concurrent and future mathematics achievement, most consistently for overall reaction time](symbolic-comparison-robustly-correlated-math-achievement.md) — related

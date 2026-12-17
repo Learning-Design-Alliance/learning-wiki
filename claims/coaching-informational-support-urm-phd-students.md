@@ -66,7 +66,7 @@ Same interview study; 17 students were coded as receiving informational support 
 ## Related Claims
 - [Coaching provided appraisal support to URM PhD students through constructive feedback, validation, and social comparison that normalized stressful experiences](coaching-appraisal-support-urm-phd-students.md) — related
 - [Career coaching provided emotional support to URM biomedical PhD students, with coaches offering a caring, listening presence and peers offering mutual encouragement](coaching-emotional-support-urm-phd-students.md) — related
-- [Diverse, noncompetitive coaching groups provided a constant community of support for URM students who lacked supportive peer networks in early graduate school](coaching-group-community-of-support.md) — related
+- [Some URM PhD students who lacked stable support early in graduate school described their diverse, noncompetitive coaching groups as a constant community of support, though not all students found the groups supportive](coaching-group-community-of-support.md) — related
 - [Coaching support was not always perceived as needed or accessible: some students relied on supportive mentors, and others could not engage due to time constraints and infrequent group meetings](coaching-support-not-always-accessible.md) — related
 - [Co-organizing outreach developed the PhD student's proposal writing, media, and social-media communication skills](outreach-personal-skill-development-phd-student.md) — related
 - [Coaches were useful where research mentors valued a different type of academic career than the student, because such PIs did not function as effective models](coach-career-type-mismatch.md) — related

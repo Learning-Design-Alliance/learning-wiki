@@ -48,4 +48,4 @@ Second control test 24 hours after learning, analyzed with an independent sample
 - [Text production significantly improves retention at all four intervals for 30–40-year-old GFL learners](text-production-benefits-30-40-year-old-learners.md) — related
 - [Text production in text-oriented vocabulary exercises improves short-term (30-minute) retention of new GFL vocabulary](text-production-improves-short-term-vocabulary-retention.md) — related
 - [Gender moderates the retention benefit of text production: significant for female learners at 24 hours only, not for male learners](gender-moderates-text-production-retention-benefit.md) — related
-- [Text production does not significantly improve long-term retention of new GFL vocabulary after one week or three weeks](text-production-no-significant-long-term-vocabulary-retention.md) — related
+- [Text production's advantage in retaining new GFL vocabulary after one and three weeks is reported as non-significant, although the printed p values (.037 and .029) fall below the article's own .05 criterion](text-production-no-significant-long-term-vocabulary-retention.md) — related

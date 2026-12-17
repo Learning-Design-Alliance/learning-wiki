@@ -59,7 +59,7 @@ Problem solving is the element in which learners identify, analyze, and respond 
 - [Problem-based learning connecting coursework and practice is associated with stronger candidate skill development and self-efficacy](../claims/problem-based-principal-preparation-self-efficacy.md) [+W]
 - [Evaluating GenAI-generated solutions produced no significant differences on midterm scores, final exam scores, course percentages, or normalized exam change relative to solving problems directly](../claims/genai-evaluation-null-summative-algorithms.md) [~W]
 - [QR faculty on several CSU campuses are incorporating active-learning and problem-solving pedagogies into redesigned entry-level math courses](../claims/active-learning-pedagogies-qr-redesign.md) [+W]
-- [VSDR helped students reflect on and adopt alternative problem-solving approaches to tasks](../claims/vsdr-alternative-problem-solving-reflection.md) [+W]
+- [VSDR helped students reflect on alternative problem-solving approaches to tasks and suggest improvements to their own](../claims/vsdr-alternative-problem-solving-reflection.md) [+W]
 - [Providing contrasting cases reduces the number of solution attempts students generate, both before and after instruction](../claims/contrasting-cases-reduce-solution-attempt-quantity.md) [-W]
 - [Older adults describe less effective problem-solving solutions, producing fewer relevant steps than younger adults](../claims/aging-fewer-relevant-steps-meps.md) [~W]
 - [Problem isomorphs with identical structure differ greatly in difficulty; Monster Change took 16 times as long to solve as the standard problem](../claims/isomorph-difficulty-rule-learning-working-memory.md) [~W]

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Grade 10 students showed significant pre-to-post gains in nearly all causal attribution, self-regulation, and achievement motivation variables after an eight-session intervention, in one uncontrolled pre-post study
-description: Grade 10 students showed significant pre-to-post gains in nearly all causal attribution, self-regulation, and achievement motivation variables after an eight-session intervention, in one uncontrolled pre-post study
+title: Grade 10 students showed significant pre-to-post changes in the intended direction on nearly all causal attribution, self-regulation, and achievement motivation variables after an eight-session intervention, in one uncontrolled pre-post study
+description: Grade 10 students showed significant pre-to-post changes in the intended direction on nearly all causal attribution, self-regulation, and achievement motivation variables after an eight-session intervention, in one uncontrolled pre-post study
 id: intervention-improves-attributions-self-regulation-motivation
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: meshesha-yeshitla-meaza-2026
     resource: "https://doi.org/10.1186/s40359-026-04357-0"
@@ -20,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# Grade 10 students showed significant pre-to-post gains in nearly all causal attribution, self-regulation, and achievement motivation variables after an eight-session intervention, in one uncontrolled pre-post study
+# Grade 10 students showed significant pre-to-post changes in the intended direction on nearly all causal attribution, self-regulation, and achievement motivation variables after an eight-session intervention, in one uncontrolled pre-post study
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i2` Participants showed significant pre-post gains across most psychological variables, with effect sizes ranging from medium to large (Cohen's d = 0.41 to 1.10), and only task intrinsic value unchanged. [→ Meshesha Yeshitla Meaza 2026](#meshesha-yeshitla-meaza-2026)
+`q2 i2` Participants showed significant pre-post changes in the intended direction across most psychological variables (effort attributions rose while ability, luck and task-difficulty attributions fell; self-regulation and most motivation components rose), with effect sizes ranging from medium to large (Cohen's d = 0.41 to 1.10), and only task intrinsic value unchanged. [→ Meshesha Yeshitla Meaza 2026](#meshesha-yeshitla-meaza-2026)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Meshesha Yeshitla Meaza, Weldmeskel Fisseha Mikre. (2026). Gender differences in
 
 `q2 · i2` · `causal · r1`
 
-Paired-samples t-tests (n = 84) in a one-group pre-test-post-test quasi-experiment showed significant gains across attribution, self-regulation, and motivation subscales; the authors note "effect sizes ranged from medium to large (Cohen's d = 0.41 to 1.10)". Only task intrinsic value showed no significant change (p = .112).
+Paired-samples t-tests (n = 84) in a one-group pre-test-post-test quasi-experiment showed significant changes across the subscales: effort attributions increased while ability, luck and task-difficulty attributions for success and failure decreased, and self-regulation and most achievement-motivation components improved; the authors note "effect sizes ranged from medium to large (Cohen's d = 0.41 to 1.10)". Only task intrinsic value showed no significant change (p = .112).
 
 > "the pattern of significance is highly consistent (17 of 18 comparisons reached statistical significance at p < 0.001), which is unlikely to occur by chance alone. Second, effect sizes ranged from medium to large (Cohen's d = 0.41 to 1.10)"
 

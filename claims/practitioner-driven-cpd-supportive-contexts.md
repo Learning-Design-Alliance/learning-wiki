@@ -9,6 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-17
 sources:
   - id: manley-k-2018
     resource: "https://doi.org/10.1016/j.nedt.2018.07.010"
@@ -24,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Effective CPD requires supportive organizations, facilitated workplace learning, and effective workplace cultures with shared values and purpose. [→ Manley K. 2018](#manley-k-2018)
+`q2 i?` Practitioner-driven CPD is effective within contexts of supportive organizations, facilitated workplace learning, and effective workplace cultures with shared values and purpose. [→ Manley K. 2018](#manley-k-2018)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Manley K., Martin A., Jackson C., Wright T. (2018). A realist synthesis of effec
 
 `q2 · i?` · `qualitative · r2`
 
-The study's conclusions, synthesized from the two-phase realist synthesis with 95 survey respondents and 39 workshop participants, present this as the study's overarching finding on conditions conducive for effective CPD.
+The study's conclusions, synthesized from a two-phase embedded case study drawing on principles of realist synthesis (literature review, online survey and stakeholder workshop) with 95 survey respondents and 39 workshop participants, present this as the study's overarching finding on conditions conducive for effective CPD.
 
 > "Practitioner driven CPD in healthcare is effective within supportive organizations, facilitated workplace learning and effective workplace cultures. Organizations and teams with shared values and purpose enable active generation of knowledge from practice and the use of different types of knowledge for service improvements."
 

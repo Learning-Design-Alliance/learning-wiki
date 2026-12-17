@@ -62,5 +62,5 @@ Null result from the same control-session analysis: "No significant changes were
 ## Related Claims
 - [Guided Imagery Improves Imagery Abilities Skiers](guided-imagery-improves-imagery-abilities-skiers.md)
 - [Slalom control-training performance showed a positive trend after the intervention, but the increase in mean performance was not statistically significant](slalom-performance-gain-not-significant.md) — related
-- [A 12-session imagery and self-efficacy intervention significantly improved alpine skiers' imagery abilities and physical self-efficacy (p ≤ 0.05)](imagery-self-efficacy-intervention-improved-pst-indicators.md) — related
+- [In seven alpine skiers with no control group, imagery abilities and physical self-efficacy rose significantly from before to after a 12-session imagery and self-efficacy intervention (p ≤ 0.05)](imagery-self-efficacy-intervention-improved-pst-indicators.md) — related
 - [The authors interpret the results as showing a notable association between imagery, physical self-efficacy, and athletic performance](imagery-self-efficacy-performance-association-interpretation.md) — related

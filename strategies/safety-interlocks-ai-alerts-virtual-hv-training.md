@@ -39,7 +39,7 @@ VLab-HV enforces safety procedurally: "Safety interlocks, implemented in C++, pr
 
 ## Claims
 
-- [Virtual lab simulations improved blood typing knowledge and motivation but faced technical and language barriers](../claims/virtual-labs-improve-blood-typing-knowledge-motivation.md) [+W]
+- [Scores rose after virtual lab simulations for blood typing, with reported motivation benefits and technical and language barriers](../claims/virtual-labs-improve-blood-typing-knowledge-motivation.md) [+W]
 
 ## Related Strategies
 

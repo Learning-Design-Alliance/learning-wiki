@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Persistent sleep problems (DIMS at both ages 7–9 and 11–13) increase the risk of poor academic performance even after adjusting for mental health, gender, pubertal status and SES
-description: Persistent sleep problems (DIMS at both ages 7–9 and 11–13) increase the risk of poor academic performance even after adjusting for mental health, gender, pubertal status and SES
+title: Persistent sleep problems (DIMS at both ages 7–9 and 11–13) are associated with higher odds of poor academic performance even after adjusting for mental health, gender, pubertal status and SES (observational; cannot show cause)
+description: Persistent sleep problems (DIMS at both ages 7–9 and 11–13) are associated with higher odds of poor academic performance even after adjusting for mental health, gender, pubertal status and SES (observational; cannot show cause)
 id: persistent-dims-poor-academic-performance
 aliases: [persistent-dims-increased-risk-poor-academic-performance]
 status: review
@@ -10,6 +10,7 @@ generated:
   at: 2026-10-16
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-17
 sources:
   - id: stormark-km-2019
     title: Stormark KM 2019
@@ -19,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# Persistent sleep problems (DIMS at both ages 7–9 and 11–13) increase the risk of poor academic performance even after adjusting for mental health, gender, pubertal status and SES
+# Persistent sleep problems (DIMS at both ages 7–9 and 11–13) are associated with higher odds of poor academic performance even after adjusting for mental health, gender, pubertal status and SES (observational; cannot show cause)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 

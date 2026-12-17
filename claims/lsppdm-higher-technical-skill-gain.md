@@ -9,6 +9,7 @@ generated:
   at: 2026-12-10
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-17
 sources:
   - id: liaqat-m-2021
     resource: "https://doi.org/10.1186/s12909-021-02846-x"
@@ -24,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In a randomized controlled trial of 60 nursing students, the mean difference in post technical skill score was significantly higher (p < 0.001) in the LSPPDM pedagogy group than in the traditional group. [→ Liaqat M 2021](#liaqat-m-2021)
+`q3 i?` In a randomized controlled trial of 60 nursing students, the mean change in technical skill score (reported as "mean difference in post technical skill score") was significantly higher (p < 0.001) in the LSPPDM pedagogy group than in the traditional group. [→ Liaqat M 2021](#liaqat-m-2021)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Liaqat M, Hussain M, Afzal M, Altaf M, Khan S, Gilani SA, Liaqat I. (2021). Effi
 
 `q3 · i?` · `causal · r2`
 
-Single-blind randomized controlled trial in which 60 third- and fourth-year nursing students were analyzed, 30 per group. An independent-sample t-test compared post technical skill scores between groups, with the pedagogy group "significantly higher (p < 0.001) compared to the traditional group".
+Single-blind randomized controlled trial in which 60 third- and fourth-year nursing students were analyzed, 30 per group. An independent-sample t-test compared the mean change in technical skill scores between groups, with the pedagogy group "significantly higher (p < 0.001) compared to the traditional group".
 
 > "Results showed that the mean difference in post technical skill score of the pedagogy group (24.3 ± 3.5) was significantly higher (p < 0.001) compared to the traditional group (16.2 ± 2.4)."
 

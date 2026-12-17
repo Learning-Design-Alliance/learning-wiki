@@ -24,7 +24,7 @@ A guided-inquiry quantum-mechanics tutorial developed by Guangtian Zhu and colle
 ### Claims
 - [Students using research-based learning tools (QuILT and concept tests) performed significantly better on quantum measurement assessments than students in traditionally taught comparison classes](../claims/quilt-concept-tests-improve-quantum-measurement-performance.md) [+M]
 - [The measurement QuILT improved student performance on questions about time development of the wavefunction after measurement beyond what concept tests alone achieved](../claims/quilt-improves-time-development-performance.md) [+M]
-- [Students' average scores on quantum measurement questions rise from 26% after traditional instruction to 68% after concept tests and 91% after the measurement QuILT](../claims/quilt-concept-tests-improve-quantum-measurement-scores.md) [+M]
+- [On quantum measurement questions, a traditionally taught comparison group averaged 26%, while students given concept tests averaged 68% and then 91% after the measurement QuILT](../claims/quilt-concept-tests-improve-quantum-measurement-scores.md) [+M]
 
 ## Related Products and Programmes
 -

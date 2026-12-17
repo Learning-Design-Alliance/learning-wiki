@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students showed a more positive response toward the DPBL teaching approach than toward direct instruction
-description: Students showed a more positive response toward the DPBL teaching approach than toward direct instruction
+title: Third-year Computer Networks students at an Indonesian university responded more positively to the DPBL teaching approach than to direct instruction
+description: Third-year Computer Networks students at an Indonesian university responded more positively to the DPBL teaching approach than to direct instruction
 id: dpbl-more-positive-student-response-than-direct-instruction
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Students showed a more positive response toward the DPBL teaching approach than toward direct instruction
+# Third-year Computer Networks students at an Indonesian university responded more positively to the DPBL teaching approach than to direct instruction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students had a positive response to the DPBL teaching approach and a low response toward the direct instruction method. [→ Winarno et al. 2017](#winarno-et-al-2017)
+`q2 i?` Third-year Computer Networks students at Dian Nuswantoro University had a positive response to the DPBL teaching approach and a low response toward the direct instruction method. [→ Winarno et al. 2017](#winarno-et-al-2017)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Winarno, S., Muthu, K. S., & Ling, L. S. (2017). Direct Problem-Based Learning (
 
 `q2 · i?` · `causal · r1`
 
-Student-response evaluation in the same quasi-experimental comparison. Table 3 reports for the effective-approach item t = -38.402, df = 271, p = .000, mean difference -2.758; no standardised effect size is printed.
+Student-response evaluation in the same quasi-experimental comparison (third-year Computer Networks students, N = 276, Dian Nuswantoro University, Indonesia), on the questionnaire's effective-approach item. Table 3 reports for the effective-approach item t = -38.402, df = 271, p = .000, mean difference -2.758; no standardised effect size is printed.
 
 > "The majority of the students had a positive response toward DPBL teaching approach. ࢞ൌ4.80(.42) students had a positive response to DPBL teaching approach. Whereas, ࢞ൌ2.04(.72) students had low response toward direct instruction method."
 

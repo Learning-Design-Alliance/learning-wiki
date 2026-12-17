@@ -48,7 +48,7 @@ In the linear mixed-effects model of 80 students' overall scores, the interactio
 - [Conventional group scored higher than digital group on the shape criterion](conventional-group-higher-shape-scores.md) — related
 - [Digital group scored higher than conventional group on width and length criteria across sessions](digital-group-higher-width-length-scores.md) — related
 - [AI-assisted training did not significantly improve undergraduate dental students' diagnostic scores for proximal caries extension compared with conventional radiology training](ai-training-no-gain-dental-caries-diagnostic-scores.md) — related
-- [3D virtual-reality lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
+- [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
 - [A randomized controlled trial found VR and conventional 2D approaches both improved orthognathic diagnosis and treatment planning understanding with no significant difference between groups](vr-versus-conventional-orthognathic-planning-no-difference.md) — related
 - [Overall occlusal rest seat preparation scores improved significantly across three repeated practice sessions in both training groups](overall-scores-improve-across-repeated-rest-seat-sessions.md) — related
 - [Session-level effect sizes for the group difference grew to a moderate level approaching Hattie's hinge point](session-level-effect-sizes-approach-hinge-point.md) — related

@@ -1,14 +1,14 @@
 {
 "counts":{
 "claim":103370,
-"design":6950,
+"design":6946,
 "element":1057,
 "learner-variable":75,
 "method":37,
 "pattern":130,
 "principle":175,
 "process":18,
-"product":6814,
+"product":6813,
 "research-method":1839,
 "strategy":19765,
 "theory":1368
@@ -52,6 +52,7 @@
 "cwk-video-discussion-followup-lesson-sequence":"product/connect-with-kids",
 "daily-assessment-driven-multisensory-tutoring-session":"product/reading-recovery",
 "digital-platform-scaffolding-formative-assessment-principle":"product/lenses",
+"e-gal-reference-implementation":"product/e-gal-reference-implementation",
 "early-risers-four-component-model":"product/early-risers",
 "eir-daily-supplemental-reading-cycle":"product/early-intervention-in-reading-eir",
 "eld-standards-webinar-series-and-pl-modules":"product/optel",
@@ -106,6 +107,7 @@
 "open-court-three-part-unit-progression":"product/open-court-reading",
 "openscied-classroom-instructional-features":"product/openscied",
 "openscied-distinctive-instructional-principles":"product/openscied",
+"oracles-online-training-resource":"product/oracles-online-training-resource",
 "pals-three-strategy-reciprocal-tutoring-routine":"product/peer-assisted-learning-strategies-pals",
 "parentcorps-three-component-model":"product/parentcorps",
 "participatory-systems-approach-face-collaborative":"product/the-collaborative",
@@ -115,6 +117,7 @@
 "portfolio-with-written-commentary-assessment":"product/national-board-certification",
 "project-cal-well-mtss-three-component-organization":"product/project-cal-well",
 "rampup-equivalence-activity-contexts":"product/rampup",
+"rapid-cycle-deliberate-practice":"pattern/rapid-cycle-deliberate-practice",
 "reading-plus-qualified-staff-supervision":"product/reading-plus",
 "reading-plus-three-part-session-structure":"product/reading-plus",
 "reading-recovery-lesson-structure-pattern":"product/reading-recovery",
@@ -164,6 +167,7 @@
 "vip-weekly-vocabulary-instruction-cycle":"product/vocabulary-improvement-program-vip",
 "vplc-scalable-professional-learning-model":"product/virtual-professional-learning-community-vplc",
 "wilson-three-block-lesson-plan-pattern":"product/wilson-reading-system",
+"wot4edp-framework":"research-method/wot4edp-framework",
 "youth-family-voice-access-equity-alignment-principles":"product/roadmap-to-the-future"
 },
 "element":{
@@ -1332,6 +1336,7 @@
 "use-taxonomy-before-starting-evaluation":"research-method/prospective-value-conflict-analysis-for-educational-evaluation"
 },
 "product":{
+"biome-near-peer-mentorship-course":"design/biome-near-peer-mentorship-course",
 "knowledge-building":"element/knowledge-building"
 },
 "research-method":{
@@ -107557,7 +107562,6 @@
 "e-bls-online-course-moodle-addie":"e-bls-online-course-moodle-addie",
 "e-content-package-iupac-nomenclature-undergraduate":"e-content-package-iupac-nomenclature-undergraduate",
 "e-emr-implementation-supports-package":"e-emr-implementation-supports-package",
-"e-gal-reference-implementation":"e-gal-reference-implementation",
 "e-gal-system-design":"e-gal-system-design",
 "e-learning-system-dual-mapping-clinical-reasoning":"e-learning-system-dual-mapping-clinical-reasoning",
 "e-teaching-materials-design-requirements-humanities":"e-teaching-materials-design-requirements-humanities",
@@ -110222,7 +110226,6 @@
 "optimisation-validation-prediction-cycle":"optimisation-validation-prediction-cycle",
 "optimisation-validation-prediction-extrapolation-sequence":"optimisation-validation-prediction-extrapolation-sequence",
 "oqtant-two-structured-activities":"oqtant-two-structured-activities",
-"oracles-online-training-resource":"oracles-online-training-resource",
 "oral-exam-stimulated-recall-case-element":"oral-exam-stimulated-recall-case-element",
 "oral-exam-three-question-mastery-structure":"oral-exam-three-question-mastery-structure",
 "orchestrate-peer-discussion-teacher-feedback-self-after-class":"orchestrate-peer-discussion-teacher-feedback-self-after-class",
@@ -110925,7 +110928,6 @@
 "randai-learning-model-six-stage-syntax":"randai-learning-model-six-stage-syntax",
 "rap-peer-tutoring-material-folder":"rap-peer-tutoring-material-folder",
 "rapid-cortical-learning-process-mfc-hub":"rapid-cortical-learning-process-mfc-hub",
-"rapid-cycle-deliberate-practice":"rapid-cycle-deliberate-practice",
 "rapid-cycle-deliberate-practice-afio-framework":"rapid-cycle-deliberate-practice-afio-framework",
 "rapid-cycle-deliberate-practice-low-cost-simulators":"rapid-cycle-deliberate-practice-low-cost-simulators",
 "rapid-skills-transfer-didactic-simulation-supervised-practice":"rapid-skills-transfer-didactic-simulation-supervised-practice",
@@ -112854,7 +112856,6 @@
 "world-knowledge-ad-task-post-test-survey":"world-knowledge-ad-task-post-test-survey",
 "world-plus-you-world-game-prototype":"world-plus-you-world-game-prototype",
 "worldview-scientific-representation-overlay-resonance-design":"worldview-scientific-representation-overlay-resonance-design",
-"wot4edp-framework":"wot4edp-framework",
 "wpp-bew-mode-theoretical-framework":"wpp-bew-mode-theoretical-framework",
 "wpp-bew-teaching-mode-bewz-modules":"wpp-bew-teaching-mode-bewz-modules",
 "writing-and-research-course-14-skills-element":"writing-and-research-course-14-skills-element",
@@ -115568,7 +115569,6 @@
 "biology-performance-test-biopet":"biology-performance-test-biopet",
 "biology-students-achievement-test-bsat":"biology-students-achievement-test-bsat",
 "biomass-prototype-assessment":"biomass-prototype-assessment",
-"biome-near-peer-mentorship-course":"biome-near-peer-mentorship-course",
 "biomedical-admissions-test-bmat":"biomedical-admissions-test-bmat",
 "biomedical-science-end-of-course-survey-comment-dataset-2500-evaluation-comments-2000-comm":"biomedical-science-end-of-course-survey-comment-dataset-2500-evaluation-comments-2000-comm",
 "biosafety-incident-response-competence-scale":"biosafety-incident-response-competence-scale",

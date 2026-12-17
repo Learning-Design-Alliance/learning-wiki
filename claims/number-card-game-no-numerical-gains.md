@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-17
 sources:
   - id: nicole-r-scalise-2022
     resource: "https://doi.org/10.3390/educsci12030190"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The number comparison game condition showed no significant posttest improvement on any numerical skill measure relative to the shape game condition. [→ Nicole R. Scalise 2022](#nicole-r-scalise-2022)
@@ -37,7 +38,7 @@ Nicole R. Scalise, Mary DePascale, Nadia Tavassolie, Claire McCown, and Geetha B
 
 `q3 · i?` · `causal · r2`
 
-Regression results (RQ1) for the randomized home intervention: the number game condition showed no significant condition effect on verbal counting, cardinality, number identification, symbolic magnitude comparison, or number line measures. No effect sizes were printed, so equivalence was not tested.
+Regression results (RQ1) for the randomized home intervention: the number game condition showed no significant condition effect on verbal counting, cardinality, number identification, symbolic magnitude comparison, or number line measures. Table 4 reports unstandardized regression coefficients (B) for condition but no standardized effect size, and no equivalence test was run.
 
 > "Children who were randomly assigned to play the number comparison game did not show significant improvement on any of the numerical skill measures."
 

@@ -46,4 +46,4 @@ Qualitative analysis of peer-instructor field notes and reflective journals acro
 
 ## Related Claims
 - [Some students hold robust expectations about learning biology that impede the implementation of even well-orchestrated reforms](sticky-expectations-impede-reform.md) — related
-- [Extended, frequent interdisciplinary conversation surfaces tacit disciplinary assumptions about content, epistemology, and competencies that surveys or occasional discussion do not reveal.](sustained-cross-disciplinary-dialogue-surfaces-tacit-assumptions.md) — related
+- [In one physicist–biologist collaboration, extended, frequent conversation surfaced tacit disciplinary assumptions about content, epistemology, and competencies that, the authors conclude, surveys or occasional discussion do not reveal.](sustained-cross-disciplinary-dialogue-surfaces-tacit-assumptions.md) — related

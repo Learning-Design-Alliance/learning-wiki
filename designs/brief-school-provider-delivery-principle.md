@@ -50,4 +50,4 @@ The article argues that evidence-based interventions can reach real-world studen
 -
 
 ## Key Sources
-- Langberg, J. M., Dvorsky, M. R., Molitor, S. J., Bourchtein, E., Eddy, L. D., Smith, Z. R., Oddo, L. E., & Eadeh, H.-M. (2017). Overcoming the Research-to-Practice Gap: A Randomized Trial With Two Brief Homework and Organization Interventions for Students With ADHD as Implemented by School Mental Health Providers. Journal of Consulting and Clinical Psychology. Advance online publication. http://dx.doi.org/10.1037/ccp0000265
+- Langberg, J. M., Dvorsky, M. R., Molitor, S. J., Bourchtein, E., Eddy, L. D., Smith, Z. R., Oddo, L. E., & Eadeh, H.-M. (2018). Overcoming the Research-to-Practice Gap: A Randomized Trial With Two Brief Homework and Organization Interventions for Students With ADHD as Implemented by School Mental Health Providers. Journal of Consulting and Clinical Psychology, 86(1), 39–55. (Advance online publication 2017.) http://dx.doi.org/10.1037/ccp0000265

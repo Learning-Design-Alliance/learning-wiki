@@ -23,7 +23,7 @@ A 29-item, four-point Likert-scale assessment developed to measure attitudes tow
 - **Fraboni Scale of Ageism as the repeated measure of attitudes toward aging**: The study measured students' attitudes toward aging with the Fraboni Scale of Ageism (as revised by Rupp et al.), administered at pre-, mid- and post-test through QuestionPro. As printed, "The FSA scale includes 29 items, and each is measured by a 4-point Likert scale (1 = strongly disagree to 4 = strongly agree)". Good psychometric properties with high internal consistency and strong validity are reported when tested in college students. (Ling Xu et al. (2023))
 
 ### Claims
-- [Weekly intergenerational phone contact with older adults improved college students' attitudes toward aging on the majority of Fraboni Scale of Ageism items](../claims/weekly-intergenerational-calls-improve-attitudes-aging.md) [+M]
+- [College students making weekly phone calls with older adults showed better mean scores on most Fraboni Scale of Ageism items, with only three items significant or marginally significant and no advantage shown for the reminiscence intervention over a sham-call control](../claims/weekly-intergenerational-calls-improve-attitudes-aging.md) [+M]
 
 ## Related Products and Programmes
 -

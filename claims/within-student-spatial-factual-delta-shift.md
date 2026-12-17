@@ -48,4 +48,4 @@ Prespecified primary analysis comparing the within-student Δ score between coho
 - [Item-level GEE analyses corroborate a significant cohort × item-type interaction favoring VR on spatial items](gee-cohort-item-type-interaction-favoring-vr.md) — related
 - [Metaverse-based interactive VR instruction is associated with higher overall anatomy test performance than a conventional 2D online lecture](metaverse-vr-higher-overall-anatomy-test-performance.md) — a broader claim this one bears on
 - [The VR advantage is pronounced for spatial–relational items, whereas factual/topographic scores are similar between cohorts](vr-selective-advantage-spatial-items.md) — related
-- [3D virtual-reality lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
+- [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related

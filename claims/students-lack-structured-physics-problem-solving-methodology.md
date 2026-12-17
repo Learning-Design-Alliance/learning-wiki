@@ -47,7 +47,7 @@ This is the article's review of published PER interview analyses, reported in it
 
 ## Related Claims
 - [Student interviews indicate the formatted plan demanded more work and time, with mixed perceptions of step helpfulness](interview-perceptions-problem-solving-plan-steps.md) — related
-- [VSDR helped students reflect on and adopt alternative problem-solving approaches to tasks](vsdr-alternative-problem-solving-reflection.md) — related
+- [VSDR helped students reflect on alternative problem-solving approaches to tasks and suggest improvements to their own](vsdr-alternative-problem-solving-reflection.md) — related
 - [Interviewed students responded positively to the EDI learning structure and the emphasis on diagrams](edi-student-interview-response.md) — related
 - [Learners' interview responses indicated schema construction linking novel problems to worked-out examples](interview-responses-indicate-schema-construction.md) — related
 - [Commonly recommended physics textbooks do not use a consistent, clear problem-solving methodology in worked examples](textbooks-lack-consistent-problem-solving-methodology.md) — related

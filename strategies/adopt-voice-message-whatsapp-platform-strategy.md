@@ -43,7 +43,7 @@ The article recommends that EFL teachers "should adopt voice message chat on Wha
 - [The researcher observed reduced speaking anxiety and free expression in the voice-message chat rooms](../claims/reduced-anxiety-voice-chat-rooms.md) [+W]
 - [Interaction on the WhatsApp groups was time- and place-independent, peaking in the evening and at night](../claims/whatsapp-interaction-time-place-independent.md) [+W]
 - [EFL learners practicing via voice messages on WhatsApp significantly outperformed text-message peers on an oral post-test](../claims/whatsapp-voice-messages-outperform-text-verbal-interaction.md) [+M]
-- [Mobile voice-based WhatsApp chat use produces greater speaking proficiency gains than traditional instruction alone in B1 ESL learners](../claims/whatsapp-voice-chat-improves-speaking-proficiency.md) [+M]
+- [B1 ESL learners using mobile voice-based WhatsApp chat showed greater speaking proficiency gains than a pre-existing group taught traditionally](../claims/whatsapp-voice-chat-improves-speaking-proficiency.md) [+M]
 
 ## Related Strategies
 

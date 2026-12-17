@@ -46,7 +46,7 @@ Multivariate logistic regression in the Part B cohort (final model N = 1125) adj
 
 ## Related Claims
 - [Univariate analyses show significant first-attempt pass-rate differences at MRCS by gender, ethnicity, age, graduate status and socioeconomic measures (all p < 0.05)](univariate-sociodemographic-associations-mrcs.md) — related
-- [Lower socioeconomic background, older age, graduate-entry and non-professional parental background are associated with lower MRCS pass rates and more non-satisfactory ARCP outcomes](socioeconomic-age-background-attainment-gaps.md) — related
+- [Lower socioeconomic background, older age, graduate-entry and non-professional parental background are associated with lower MRCS pass rates, and lower socioeconomic background and older age with more non-satisfactory ARCP outcomes](socioeconomic-age-background-attainment-gaps.md) — related
 - [Asian and Black candidates are significantly less likely than White candidates to pass MRCS Part B at the first attempt after adjustment (OR 0.49 and OR 0.41)](asian-black-candidates-less-likely-pass-mrcs-part-b.md) — related
 - [Being a non-graduate on entry to medicine independently predicts first-attempt success at both MRCS Part A (OR 1.98) and Part B (OR 1.77)](non-graduate-independent-predictor-mrcs.md) — related
 - [Being male is an independent predictor of passing MRCS Part A at the first attempt after adjusting for prior academic attainment and all sociodemographic factors (OR 2.34)](male-independent-predictor-mrcs-part-a.md) — related

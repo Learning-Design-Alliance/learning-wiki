@@ -42,7 +42,7 @@ The article recommends embedding peer simulation, in which students portray pati
 - [Targeted education in patient role portrayal is associated with significantly higher overall portrayal scores in physiotherapy students' peer simulation](../claims/peer-patient-education-improves-overall-portrayal-scores.md) [+W]
 - [Accuracy-of-portrayal sub-scores rose from pre-test to post-test after Peer Patient education, in one uncontrolled pre-post study](../claims/peer-patient-improves-portrayal-accuracy-subtotal.md) [+W]
 - [Quality-of-portrayal (SP skills) sub-scores rose significantly from pre-test to post-test after Peer Patient education, in one single-group pre-post study](../claims/peer-patient-improves-portrayal-quality-subtotal.md) [+W]
-- [The purpose-developed portrayal instrument showed good inter-rater reliability, with ICCs of 0.62–0.82 across assessor pairs](../claims/portrayal-instrument-good-inter-rater-reliability.md) [+W]
+- [The purpose-developed portrayal instrument showed good inter-rater reliability, with ICCs of 0.62–0.82 for one assessor pair](../claims/portrayal-instrument-good-inter-rater-reliability.md) [+W]
 
 ## Related Strategies
 

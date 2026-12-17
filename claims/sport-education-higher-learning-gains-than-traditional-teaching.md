@@ -45,5 +45,5 @@ Systematic review of 28 studies comparing Sport Education (SE) and Traditional T
 
 
 ## Related Claims
-- [A Sport Education season produces higher post-test sportsmanship orientation levels than traditional teaching in high school PE students](se-season-higher-posttest-sportsmanship-than-tt.md) — a narrower finding that bears on this claim
+- [High school PE students taught a Sport Education season had higher post-test levels than traditionally taught students on four of five sportsmanship orientations, but not on negative approach](se-season-higher-posttest-sportsmanship-than-tt.md) — a narrower finding that bears on this claim
 - [Motivation and autonomy were consistently higher in Sport Education seasons, while discipline-related variables showed no differences between models](se-higher-motivation-autonomy-no-discipline-differences.md) — related

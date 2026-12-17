@@ -48,7 +48,7 @@ A implementable approach in which computational tasks are introduced gradually a
 - [Computation-based activities should be integrated into laboratory tasks with appropriate scaffolding](../claims/computation-integration-lab-scaffolding.md) [+W]
 - [Most student groups voluntarily adopted Python and Jupyter Notebooks for data analysis in their first-semester lab experiments, rising from 83% to 100%](../claims/python-jn-group-adoption-first-semester.md) [+W]
 - [Optional Python and Jupyter Notebook use rose from 83% of groups in the first lab experiment to complete adoption in the second, with skill progression from LAB1 to LAB2](../claims/python-adoption-lab1-to-lab2.md) [+W]
-- [Students in a first-semester physics lab course reached near-mastery of introductory Python data-analysis skills in the Implement category during the introductory Jupyter Notebook sessions](../claims/jn-intro-sessions-high-implement-scores.md) [+W]
+- [High rubric scores in the introductory Jupyter Notebook sessions of a first-semester physics lab course indicated an early grasp of Python data-analysis essentials, particularly Implement skills](../claims/jn-intro-sessions-high-implement-scores.md) [+W]
 - [Students held generally positive views about integrating computation into the physics laboratory course and maintained them throughout the intervention](../claims/positive-student-attitudes-computation-integration.md) [+W]
 
 ## Related Strategies

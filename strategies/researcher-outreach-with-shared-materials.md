@@ -42,7 +42,7 @@ The authors advocate that networks researchers (and scientists generally) engage
 ## Claims
 
 - [A friendship-paradox module failed in practice because its verification calculations were tedious and it did not scale up](../claims/friendship-paradox-module-failed.md) [~W]
-- [Interactivity is the strongest predictor of module success in network-science outreach sessions for teenagers](../claims/interactivity-predicts-outreach-module-success.md) [+W]
+- [In the authors' reflective account of their network-science outreach sessions for teenagers, the most successful modules were the most interactive ones](../claims/interactivity-predicts-outreach-module-success.md) [+W]
 - [Outreach participants reported increased interest in networks and mathematics, per surveys and discussions](../claims/outreach-increased-student-interest.md) [+W]
 - [A travelling road-show format reached more schools than hosting events at the university](../claims/road-show-format-more-effective.md) [+W]
 - [Teenagers learn key network-science material quickly, requiring impromptu extension activities in outreach sessions](../claims/students-learn-network-material-quickly.md) [+W]

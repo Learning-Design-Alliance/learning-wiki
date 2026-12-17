@@ -60,7 +60,7 @@ Self-reported satisfaction data from the six residents who took part in high-fid
 - [Personalised video-assisted feedback does not significantly improve theoretical knowledge scores compared to structured self-debriefing](personalised-video-feedback-knowledge-not-significant.md) — related
 - [Observed group differences likely reflect the combined influence of modality, self-directed structure, feedback format, and instructor involvement, not VR technology alone](vr-acupuncture-confounded-comparison.md) — related
 - [Group reflection and debriefing after VR simulation is perceived by students as the aspect providing the most learning benefits](group-reflection-debriefing-most-learning-benefit-students.md) — related
-- [Iterative refinement across ten academic cycles improved scenario fidelity, debriefing structure, and CR alignment](iterative-refinement-ten-academic-cycles.md) — related
+- [Iterative refinement across ten academic cycles targeted scenario fidelity, debriefing structure, and CR alignment, without an evaluation of outcomes](iterative-refinement-ten-academic-cycles.md) — related
 - [Facilitator role and quality of structured debriefing are critical determinants of nursing students' satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related
 - [Students with opportunities to perform fluid resuscitation procedures were nearly four times more likely to possess appropriate knowledge and experience (authors' interpretation)](procedural-opportunity-linked-to-knowledge.md) — related
 - [Gaze-overlay review during debriefing revealed residents' failures to verify critical information, indicating projection and comprehension failures](gaze-overlay-debriefing-reveals-sa-failures.md) — related

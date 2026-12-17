@@ -9,6 +9,7 @@ generated:
   at: 2026-12-10
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-17
 sources:
   - id: melero-canas-2021
     resource: "https://doi.org/10.3390/ijerph18073476"
@@ -24,11 +25,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The experimental group improved significantly in speed–agility (p = 0.000), strength (p = 0.000), agility (p = 0.000) and cardiorespiratory fitness (p = 0.001) from pre- to post-test. [→ Melero-Canas 2021](#melero-canas-2021)
-`q2 i?` The experimental group increased afterschool physical activity on weekends (p = 0.000) and weekdays (p = 0.000) from pre- to post-test. [→ Melero-Canas 2021](#melero-canas-2021)
+`q2 i?` The experimental group increased afterschool physical activity on weekends (p = 0.000) and over the whole week (APA–week, p = 0.000) from pre- to post-test; weekday afterschool activity alone is not among the significant changes reported. [→ Melero-Canas 2021](#melero-canas-2021)
 `q2 i?` Sedentary time changed significantly in the experimental group from pre- to post-test (p = 0.000). [→ Melero-Canas 2021](#melero-canas-2021)
 
 ## Evidence

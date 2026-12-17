@@ -48,4 +48,4 @@ SEM path analysis of the 403-respondent dataset. The direct path from learning m
 - [Pearson correlations show all three leadership dimensions are significantly associated with both learning burnout and learning motivation](pearson-correlations-leadership-burnout-motivation.md) — related
 - [AI dependency mediates the relationship between academic self-efficacy and learning burnout](ai-dependency-mediates-self-efficacy-burnout.md) — related
 - [AI dependency is positively associated with learning burnout among university students](ai-dependency-positively-associated-learning-burnout.md) — related
-- [Benevolent and moral leadership negatively predict learning burnout, whereas authoritarian leadership positively predicts it, among medical students on the SRT](paternalistic-leadership-burnout-prediction-srt.md) — related
+- [Among medical students on the SRT, perceived benevolent and moral leadership are associated with less learning burnout and authoritarian leadership with more, in a cross-sectional survey that cannot show cause](paternalistic-leadership-burnout-prediction-srt.md) — related

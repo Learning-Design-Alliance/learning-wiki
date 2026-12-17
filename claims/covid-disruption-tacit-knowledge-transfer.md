@@ -49,7 +49,7 @@ Discussion of findings from focus group discussions (n = 25) in the ACoRD projec
 ## Related Claims
 - [Danmaku primarily carries tacit knowledge sharing via personal experience while the discussion board carries explicit mathematical knowledge](danmaku-tacit-versus-board-explicit-knowledge-sharing.md) — related
 - [State apprenticeship administrators leveraged technology to pivot work online, streamline processes, and expand reach and responsiveness during the pandemic](technology-pivot-expanded-apprenticeship-agency-reach.md) — related
-- [Relational trust and rapid-response adaptation help research-practice partnerships survive acute disruption](rpp-adaptive-practices-sustain-partnerships-during-disruption.md) — a broader claim this one bears on
+- [Reflections from research-practice partnerships credit relational trust and rapid-response adaptation with sustaining them through acute disruption](rpp-adaptive-practices-sustain-partnerships-during-disruption.md) — a broader claim this one bears on
 - [Attending to affect in co-design supports community formation and cross-scale transfer](attending-to-affect-in-co-design-supports-community-and-cross-scale-transfer.md) — related
 - [Sustained partnerships with PolarTREC educators allow IceCube to produce outreach materials reaching varied audiences, including during the pandemic](icercube-polartrec-partnership-outreach-outputs.md) — related
 - [The COVID-19 pandemic was the main barrier to implementing intervention content in general practices](covid-pandemic-main-barrier-implementation.md) — related

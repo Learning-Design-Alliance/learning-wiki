@@ -57,7 +57,7 @@ Summarizing is effective because it forces generative processing: learners must 
 - [Training in text structure improves college students' summaries, but summarizing has not been shown here to improve recall or writing more than rereading or other active reading](../claims/summarization-improves-learning.md) [+M]
 - [Summary-writing dyads produce more utterances overall, but most reflect mechanical dictation and copying rather than historical reasoning](../claims/summary-writing-more-utterances-more-off-analysis.md) [~W]
 - [Page readers tended to include more details in their summaries than Scroll readers (a marginal result, p = .056), while recall of main ideas did not differ significantly](../claims/page-presentation-summary-details-recall.md) [~W]
-- [Adding a guest lecturer to deliver video summaries negates the recall benefit of those summaries](../claims/guest-lecturer-summaries-negate-recall-benefit.md) [~W]
+- [Video summaries delivered by a guest lecturer, with a change of setting, did not show the recall benefit that summaries from the usual lecturer did](../claims/guest-lecturer-summaries-negate-recall-benefit.md) [~W]
 
 ## Related Elements
 - [Advance Organizers](advance-organizers.md) — the bookend: organizers structure material before learning; summaries consolidate it after

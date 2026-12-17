@@ -64,7 +64,7 @@ Comparison of timed control training sessions before and after the intervention,
 
 
 ## Related Claims
-- [A 12-session imagery and self-efficacy intervention significantly improved alpine skiers' imagery abilities and physical self-efficacy (p ≤ 0.05)](imagery-self-efficacy-intervention-improved-pst-indicators.md) — related
+- [In seven alpine skiers with no control group, imagery abilities and physical self-efficacy rose significantly from before to after a 12-session imagery and self-efficacy intervention (p ≤ 0.05)](imagery-self-efficacy-intervention-improved-pst-indicators.md) — related
 - [The authors interpret the results as showing a notable association between imagery, physical self-efficacy, and athletic performance](imagery-self-efficacy-performance-association-interpretation.md) — related
 - [Chronic subdural evacuation confidence showed only a non-significant trend after the workshop, and suboccipital craniectomy and subdural drain implantation showed borderline results](neurosave-non-significant-steps.md) — related
 - [Slalom dribbling improves equally with basketball mathematics and basketball-only PE, and not in regular PE](slalom-dribbling-improves-bm-and-bcon-equally.md) — related

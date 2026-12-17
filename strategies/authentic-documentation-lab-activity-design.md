@@ -47,7 +47,7 @@ The article recommends that lab activities explicitly incorporate student docume
 - [Lab course activities did not necessitate notebook use because of their short, scripted timescale](../claims/lab-course-design-not-necessitating-notebooks.md) [+W]
 - [Undergraduate lab courses did not adequately prepare most physics graduate students to use lab notebooks for research documentation](../claims/undergrad-lab-courses-inadequate-notebook-training.md) [+W]
 - [Open-ended lab exercises that rely on students to determine which features are of physical interest provide insight into how experimental research is conducted and build experimental skills like note-taking](../claims/open-ended-unguided-analysis-builds-experimental-skills.md) [+W]
-- [Physics graduate students in experimental research groups broadly agree on the purpose of the lab notebook as a record of experimental progress that supports sense-making, future planning, publication, and communication](../claims/notebook-purpose-researcher-consensus.md) [+W]
+- [Thirteen interviewed physics graduate students in table-top experimental research groups at one university broadly agreed on the purpose of the lab notebook as a record of experimental progress that supports sense-making, future planning, publication, and communication](../claims/notebook-purpose-researcher-consensus.md) [+W]
 
 ## Related Strategies
 

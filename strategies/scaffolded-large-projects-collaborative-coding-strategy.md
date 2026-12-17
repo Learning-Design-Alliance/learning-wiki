@@ -41,7 +41,7 @@ Based on their findings, the authors recommend that instruction assist students 
 ## Claims
 
 - [Large computational projects served as a critical forum for developing computational problem-solving skills by forcing students to focus on the most important aspects of a problem and abstract away the rest](../claims/large-projects-build-problem-solving-abstraction.md) [+W]
-- [Project-based computational courses from the third semester onward, including their social group-work elements, drove students' initial transition from novice to journeyman computational competence](../claims/project-based-courses-drive-first-pcl-transition.md) [+W]
+- [Students' retrospective accounts associate their initial transition from novice to journeyman computational competence with project-based computational courses from the third semester onward, especially their social group-work elements](../claims/project-based-courses-drive-first-pcl-transition.md) [+W]
 - [Self-directed learning through online resources, AI tools, peer interaction, and on-the-job training continually supported students' computational literacy development at both novice and journeyman levels](../claims/self-directed-learning-supports-pcl-development.md) [+W]
 
 ## Related Strategies

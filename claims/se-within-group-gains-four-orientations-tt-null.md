@@ -46,5 +46,5 @@ Within-group analysis in the same 2 x 2 MANOVA (SE n = 74) found "a significant 
 
 
 ## Related Claims
-- [A Sport Education season produces higher post-test sportsmanship orientation levels than traditional teaching in high school PE students](se-season-higher-posttest-sportsmanship-than-tt.md) — related
+- [High school PE students taught a Sport Education season had higher post-test levels than traditionally taught students on four of five sportsmanship orientations, but not on negative approach](se-season-higher-posttest-sportsmanship-than-tt.md) — related
 - [Sportsmanship orientation outcomes do not differ by gender or after-school sport participation in the SE intervention](se-sportsmanship-no-gender-afterschool-effects.md) — related

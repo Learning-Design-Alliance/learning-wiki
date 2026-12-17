@@ -28,10 +28,10 @@ Instructional building blocks — the components you compose into patterns.
 ### [Patterns](patterns/index.md) (130)
 Reusable instructional designs at the lesson or unit level.
 
-### [Designs](designs/index.md) (6950)
+### [Designs](designs/index.md) (6946)
 Designs for a particular setting, course, population or product: what a design uses the general patterns for. A pattern is general across contexts; a design is not.
 
-### [Products & Programmes](products/index.md) (6814)
+### [Products & Programmes](products/index.md) (6813)
 Named products and programmes others adopt: software and platforms, curricula, assessments and instruments, datasets, and branded programmes and initiatives, each with its own frameworks and the evidence about it. A design is one setting's.
 
 ### [Strategies](strategies/index.md) (19765)

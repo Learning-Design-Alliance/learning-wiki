@@ -9,6 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-17
 sources:
   - id: mottrie-a-2021
     resource: "https://doi.org/10.1111/bju.15311"
@@ -24,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In blinded video scoring, 12 very experienced surgeons made significantly fewer procedural errors (median 7) than 12 novice surgeons (median 27) performing a standard nerve-sparing RARP (P = 0.027). [→ Mottrie A 2021](#mottrie-a-2021)
+`q3 i?` In blinded video scoring, very experienced surgeons made significantly fewer procedural errors (median 7) than novice surgeons (median 27) (12 of each were evaluated; one very experienced surgeon was excluded for using a posterior Retzius-sparing approach, leaving 11 against 12) performing a standard nerve-sparing RARP (P = 0.027). [→ Mottrie A 2021](#mottrie-a-2021)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Mottrie A, Mazzone E, Wiklund P, Graefen M, Collins J.W., De Groote R, Dell’Og
 
 `q3 · i?` · `associational · r2`
 
-Construct validity study (Study 2): blinded reviewers (mean inter-rater reliability 0.85) scored full case-videos of RARPs by 12 very experienced surgeons (>500 RARPs) and 12 novices (<10 RARPs) using the agreed metrics; Mann–Whitney U-test compared the groups. The article reports a −72% relative difference in errors in favour of the VES group.
+Construct validity study (Study 2): blinded reviewers (mean inter-rater reliability 0.85) scored full case-videos of RARPs by 12 very experienced surgeons (>500 RARPs) and 12 novices (<10 RARPs), one very experienced surgeon then being removed from the analysis for using a posterior Retzius-sparing approach using the agreed metrics; Mann–Whitney U-test compared the groups. The article reports a −72% relative difference in errors in favour of the VES group.
 
 > "The median number of procedure errors performed was seven in the VES group and 27 in the novice group, with an absolute difference in median number of steps of −20 (95% CI −23 to −1, P = 0.027) in favour of the VES group."
 

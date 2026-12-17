@@ -17,7 +17,7 @@ sources:
 # The hybrid TGfU-SE curricular model for game-centered physical education
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 6 claims (3 for, 2 mixed, 1 unmarked) · 4 studies (3 causal, 1 quant-synthesis), `q2`–`q3` · 3 of 4 report an effect size · 2 claims rest on one study
+> **Evidence** · 6 claims (4 for, 2 mixed) · 4 studies (3 causal, 1 quant-synthesis), `q2`–`q3` · 3 of 4 report an effect size · 2 claims rest on one study
 
 ## Description
 The article presents the hybrid TGfU-SE model as a game-centered curricular model for physical education grounded in situated learning theory. Its units "contain both TGfU and SE courses, including teaching modified games of TGfU and six key features of the SE model: seasons, affiliation, formal competition, festivity, record keeping, and culminating event". TGfU contributes tactical understanding, decision-making and skill execution through modified games; the SE season contributes team affiliation and formal competition as an authentic platform for applying them.
@@ -60,8 +60,7 @@ The article presents the hybrid TGfU-SE model as a game-centered curricular mode
 4. **Culminating event** (celebration): no wiki element named. The season closes in a festive culminating event where teams perform together one last time.
 
 ## Related Designs
-- [Tgfu Se Model Fidelity Checks](../claims/tgfu-se-model-fidelity-checks.md)
-
+- [Video-based fidelity checks indicated both teachers implemented TGfU and TGfU-SE with all fit means above 0.80](../claims/tgfu-se-model-fidelity-checks.md) [+M]
 ## Examples
 -
 

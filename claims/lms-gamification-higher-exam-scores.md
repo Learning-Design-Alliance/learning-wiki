@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-17
 sources:
   - id: chen-2018
     resource: "https://doi.org/10.24059/olj.v22i3.1466"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Students who played three different gamified activities to review key concepts scored significantly higher on exams than students in the control group. [→ Chen 2018](#chen-2018)
@@ -37,7 +38,7 @@ Chen, C.-C., Huang, C., Gribbins, M., & Swan, K. (2018). Gamify online courses w
 
 `q3 · i?` · `causal · r2`
 
-Quasi-experiment with 80 graduate students randomly assigned to gamified (n = 44) or control (n = 36) conditions in an online biostatistics course. Welch's independent t-test on average exam scores (maximum 300 points) showed "the experimental group (M = 272.40, SD = 8.91, n = 44) had higher scores than the control group (M = 251.44, SD = 10.56, n = 36)".
+Experiment with 80 graduate students randomly assigned to gamified (n = 44) or control (n = 36) conditions in an online biostatistics course. Welch's independent t-test on average exam scores (maximum 300 points) showed "the experimental group (M = 272.40, SD = 8.91, n = 44) had higher scores than the control group (M = 251.44, SD = 10.56, n = 36)".
 
 > "the experimental group (M = 272.40, SD = 8.91, n = 44) had higher scores than the control group (M = 251.44, SD = 10.56, n = 36), t (68.68) = 4.73, p < .001, two-tailed"
 

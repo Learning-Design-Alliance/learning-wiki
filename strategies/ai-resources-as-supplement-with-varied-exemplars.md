@@ -42,7 +42,7 @@ Because blind peer ratings showed AI-generated resources rated on par with stude
 ## Claims
 
 - [Students rate AI-generated and student-generated learning resources as statistically equivalent in code correctness, explanation correctness and helpfulness after blind peer review](../claims/ai-resources-rated-equivalent-to-student-resources.md) [+W]
-- [Poorly grounded GenAI self-study risks fabricated content and inferior learning relative to curated resources](../claims/genai-self-study-fabrication-curated-resources.md) [~W]
+- [Poorly grounded GenAI self-study risks fabricated content, and in reviewed comparisons it did no better, and sometimes worse, than internet search, blended teaching, textbooks or video](../claims/genai-self-study-fabrication-curated-resources.md) [~W]
 
 ## Related Strategies
 

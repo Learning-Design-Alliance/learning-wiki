@@ -10,6 +10,7 @@ generated:
   at: 2026-10-26
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-17
 sources:
   - id: lea-nobbe-2024
     resource: "https://doi.org/10.1038/s41539-024-00253-7"
@@ -20,10 +21,10 @@ sources:
     kind: causal
     rigour: 2
   - id: breitwieser-2024
-    resource: "https://doi.org/10.1038/s41539-024-00289-9"
+    resource: "https://doi.org/10.1016/j.compedu.2023.104879"
     title: "Breitwieser, J., Neubauer, A. B., Schmiedek, F. & Brod, G. (2024). Realizing the potential of mobile interventions for education. npj Science of Learning, 9, 76. https://doi.org/10.1038/s41539-024-00289-9"
     author: "Breitwieser, J., Neubauer, A. B., Schmiedek, F. & Brod, G."
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
@@ -32,14 +33,14 @@ sources:
 # In two studies of children aged 10–12 and 9–13, students were more likely to study vocabulary on days they received a mobile-app study reminder than on days they did not
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i1` small
-> **Currency** · newest study 2024 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 2 studies · 2 causal `r2` · `q1`–`q3` · `i1` small
+> **Currency** · newest study 2024 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 
 `q3 i1` Within the Reminder Group, receiving a reminder on a given day increased the probability of studying vocabulary that day (OR = 1.77). [→ Lea Nobbe 2024](#lea-nobbe-2024)
 
-`q3 i?` In an intensive longitudinal micro-randomized study, 130 children aged 9–13 were more likely to use a vocabulary app on days with a reminder prompt than on days without one. [→ Breitwieser 2024](#breitwieser-2024)
+`q1 i?` A Perspective article summarising the authors' earlier intensive longitudinal study reports that 130 children aged 9–13 were more likely to use a vocabulary app on days with a reminder prompt than on days without one. [→ Breitwieser 2024](#breitwieser-2024)
 
 ## Evidence
 
@@ -57,9 +58,9 @@ Within-person encouragement design in a preregistered intervention with 85 stude
 
 Breitwieser, J., Neubauer, A. B., Schmiedek, F. & Brod, G. (2024). Realizing the potential of mobile interventions for education. npj Science of Learning, 9, 76. https://doi.org/10.1038/s41539-024-00289-9
 
-`q3 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
-Intensive longitudinal micro-randomized study in which 130 children used the PROMPT app and a vocabulary app over 36 days, answering daily experience-sampling questions with reminders randomly delivered on some days. Findings reported from Fig. 2b.
+A Perspective article arguing for mobile interventions in education, which summarises the authors' earlier PROMPT study (its ref. 39: Breitwieser, Nobbe, Biedermann & Brod, 2023, *Computers & Education, 205*, 104879, [doi:10.1016/j.compedu.2023.104879](https://doi.org/10.1016/j.compedu.2023.104879)): an intensive longitudinal study in which 130 children used the PROMPT app and a vocabulary app over 36 days, with prompts delivered on some days. Findings reported from Fig. 2b; the primary study, not this article, is the experimental evidence.
 
 > "Our results showed that children were more likelyto study with the vocabulary app on days with a prompt compared to days without prompt (Fig. 2b). These findings suggest that the prompt had a causal effect on study behavior."
 

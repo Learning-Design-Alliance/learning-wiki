@@ -8,11 +8,12 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-17
 evidence_strength: weak
-newest_evidence: 2014
+newest_evidence: 2015
+source_checked: 2026-12-17
 sources:
   - id: gray-2014
-    resource: "https://doi.org/10.48550/arXiv.1507.08262"
-    title: "Gray, C., Price, C. W., Lee, C. T., Dewald, A. H., Cline, M. A., McAnany, C. E., Columbus, L., & Mura, C. (2014). Known Structure, Unknown Function: An Inquiry-based Undergraduate Biochemistry Lab Course. Biochemistry and Molecular Biology Education (BAMBEd). [doi:10.48550/arXiv.1507.08262](https://doi.org/10.48550/arXiv.1507.08262)"
+    resource: "https://doi.org/10.1002/bmb.20873"
+    title: "Gray, C., Price, C. W., Lee, C. T., Dewald, A. H., Cline, M. A., McAnany, C. E., Columbus, L., & Mura, C. (2015). Known structure, unknown function: An inquiry-based undergraduate biochemistry laboratory course. *Biochemistry and Molecular Biology Education, 43*(4), 245–262. [doi:10.1002/bmb.20873](https://doi.org/10.1002/bmb.20873)"
     author: "Gray, C., Price, C. W., Lee, C. T., Dewald, A. H., Cline, M. A., McAnany, C. E., Columbus, L., & Mura, C."
     q: 2
     i: "?"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Implementation of the year-long inquiry-based biochemistry lab curriculum improved student performance and confidence across various assessment metrics. [→ Gray 2014](#gray-2014)
@@ -33,7 +34,7 @@ sources:
 
 ### Gray 2014
 
-Gray, C., Price, C. W., Lee, C. T., Dewald, A. H., Cline, M. A., McAnany, C. E., Columbus, L., & Mura, C. (2014). Known Structure, Unknown Function: An Inquiry-based Undergraduate Biochemistry Lab Course. Biochemistry and Molecular Biology Education (BAMBEd). [doi:10.48550/arXiv.1507.08262](https://doi.org/10.48550/arXiv.1507.08262)
+Gray, C., Price, C. W., Lee, C. T., Dewald, A. H., Cline, M. A., McAnany, C. E., Columbus, L., & Mura, C. (2015). Known structure, unknown function: An inquiry-based undergraduate biochemistry laboratory course. *Biochemistry and Molecular Biology Education, 43*(4), 245–262. [doi:10.1002/bmb.20873](https://doi.org/10.1002/bmb.20873)
 
 `q2 · i?` · `design · r2`
 

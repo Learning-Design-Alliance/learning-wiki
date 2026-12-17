@@ -9,10 +9,11 @@ generated:
   at: 2026-11-21
 evidence_strength: weak
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: jonathan-d-perry-2025
-    resource: "https://doi.org/10.1103/mj85-87vk"
-    title: "Jonathan D. Perry, Carlee Garrett, Isabella Oaks, James Hirons, Toni Sauncy, Jonan P. Donaldson, Susan White, Rachel L Ivie, and Tatiana Erukhimova. (2025). Impact of Outreach on Physics Student Development: Qualitative Results from a National Survey. arXiv. [doi:10.1103/mj85-87vk](https://doi.org/10.1103/mj85-87vk)"
+    resource: "https://doi.org/10.48550/arXiv.2506.22700"
+    title: "Jonathan D. Perry, Carlee Garrett, Isabella Oaks, James Hirons, Toni Sauncy, Jonan P. Donaldson, Susan White, Rachel L Ivie, and Tatiana Erukhimova. (2025). Impact of Outreach on Physics Student Development: Qualitative Results from a National Survey. arXiv:2506.22700. [doi:10.48550/arXiv.2506.22700](https://doi.org/10.48550/arXiv.2506.22700)"
     author: Jonathan D. Perry, Carlee Garrett, Isabella Oaks, James Hirons, Toni Sauncy, Jonan P. Donaldson, Susan White, Rachel L Ivie, and Tatiana Erukhimova
     q: 2
     i: "?"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The authors assert the outreach-to-discipline growth mindset code signals that students facilitating informal physics programs are more likely to develop a growth mindset, which they offer as a likely explanation for the direction of the association in their prior quantitative study, whose regression could not establish directionality or causation. [→ Jonathan D. Perry 2025](#jonathan-d-perry-2025)
@@ -33,7 +34,7 @@ sources:
 
 ### Jonathan D. Perry 2025
 
-Jonathan D. Perry, Carlee Garrett, Isabella Oaks, James Hirons, Toni Sauncy, Jonan P. Donaldson, Susan White, Rachel L Ivie, and Tatiana Erukhimova. (2025). Impact of Outreach on Physics Student Development: Qualitative Results from a National Survey. arXiv. [doi:10.1103/mj85-87vk](https://doi.org/10.1103/mj85-87vk)
+Jonathan D. Perry, Carlee Garrett, Isabella Oaks, James Hirons, Toni Sauncy, Jonan P. Donaldson, Susan White, Rachel L Ivie, and Tatiana Erukhimova. (2025). Impact of Outreach on Physics Student Development: Qualitative Results from a National Survey. arXiv:2506.22700. [doi:10.48550/arXiv.2506.22700](https://doi.org/10.48550/arXiv.2506.22700)
 
 `q2 · i?` · `qualitative · r3`
 

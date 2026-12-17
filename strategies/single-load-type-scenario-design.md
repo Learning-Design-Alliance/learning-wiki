@@ -41,7 +41,7 @@ The article's validation methodology creates learning tasks or scenarios in whic
 
 ## Claims
 
-- [Informed rating after CLT training validly differentiates intrinsic, extraneous, and germane cognitive load across learning scenarios](../claims/informed-rating-valid-differentiated-load.md) [+M]
+- [Informed rating after CLT training differentiated intrinsic, extraneous and germane cognitive load across learning scenarios as the designs intended, evidence that it seems to be a valid measure](../claims/informed-rating-valid-differentiated-load.md) [+M]
 - [First-version naïve rating questionnaire reliable for ICL and ECL but invalid for GCL because learners failed to differentiate germane load levels](../claims/naive-rating-v1-gcl-invalid.md) [+M]
 - [The improved naïve rating questionnaire is a useful, feasible, and reliable instrument for differentiated cognitive load measurement](../claims/naive-rating-v2-useful-reliable.md) [+M]
 - [Pilot study identified three redesigned germane-load items that discriminate high from low GCL tasks with large effect sizes](../claims/pilot-gcl-items-discriminate.md) [+M]

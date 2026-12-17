@@ -47,7 +47,7 @@ Reliability analysis in Phase I of the START-Play randomized controlled trial: 2
 
 ## Related Claims
 - [Some START-Play adherence measures and therapist effectiveness in engaging parents correlate positively with parent engagement; therapist experience showed no significant correlation with adherence or delivery quality](adherence-responsiveness-correlations-experience-null.md) — related
-- [START-Play and usual early intervention differed significantly on all fidelity variables, differentiating the interventions](start-play-differentiated-from-uei.md) — related
+- [START-Play and usual early intervention differed significantly in rates of START-Play key component use and quality ratings, differentiating the interventions](start-play-differentiated-from-uei.md) — related
 - [In Study 2, inter-rater agreement for rating creative problem solving ideas was good to excellent across indicators](cps-idea-ratings-good-excellent-interrater-agreement.md) — related
 - [The best prompt showed excellent test-retest reliability (intrarater consistency ICC = 0.89) when rerun in ChatGPT 3.5](llm-grading-excellent-intrarater-consistency.md) — related
 - [The final indicator system shows good reliability (ICC = 0.86) and content validity (S-CVI = 0.92; I-CVI 0.85–1.00)](icc-and-cvi-reliability-validity-tb-educator-indicator-system.md) — related

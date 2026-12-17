@@ -49,4 +49,4 @@ Descriptive analysis of two expert evaluators' consensus reviews of 204 MCQs fro
 - [Two-distractor MCQs contain fewer item-writing flaws and more frequently have all distractors functional compared with three-distractor MCQs](two-distractor-items-fewer-flaws-more-functional.md) — related
 - [Several MCQ item-writing flaws are identifiable programmatically without a human evaluator](programmatic-mcq-flaw-checks.md) — related
 - [Item-writing flaws are reported to compromise assessment reliability and validity with inconsistent effects](item-flaws-compromise-validity.md) — a broader claim this one bears on
-- [47.08% of the 242 correct MCQs met all evaluated criteria and only four items exhibited three or more flaws](mcq-flaw-cooccurrence-121-pass-all.md) — related
+- [121 of the 242 correct MCQs (47.08% of all 257 generated) met all evaluated criteria and only four items exhibited three or more flaws](mcq-flaw-cooccurrence-121-pass-all.md) — related

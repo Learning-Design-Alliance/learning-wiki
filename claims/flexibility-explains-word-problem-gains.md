@@ -55,4 +55,4 @@ Exploratory ANCOVA-style analysis (RQ3) adding flexibility at the respective mea
 - [The VisA instrument and think-aloud measure converge moderately and each contributes unique predictive variance for word problem solving](visa-think-aloud-moderate-overlap-unique-variance.md) — related
 - [The think-aloud measure predicts word problem solving performance, explaining 33 percent of variance](think-aloud-measure-predicts-problem-solving.md) — related
 - [A general self-report metacognition questionnaire shows no relationship with word problem solving performance and no convergence with on-line metacognitive measures in grade 5](self-report-questionnaire-no-convergence-online-metacognition.md) — related
-- [Training effects on flexibility and word problem solving do not differ between students with low and high language skills](training-effects-not-moderated-by-language-skills.md) — related
+- [Training effects on flexibility and word problem solving did not differ significantly between students with low and high language skills](training-effects-not-moderated-by-language-skills.md) — related

@@ -46,7 +46,7 @@ Authors' summary of the transformed-course coding results (N = 44), where 100% o
 
 
 ## Related Claims
-- [Explicit prompting in lab guides increases the likelihood that students identify discrepancies between measurement and model in a voltage-divider experiment](explicit-prompting-increases-discrepancy-identification.md) — related
-- [Explicit prompting increases the tendency of students to refine their measurement models to reconcile with measurement](explicit-prompting-increases-model-refinement.md) — possibly the same claim (merge candidate)
-- [Students in the transformed course show preliminary evidence of internalizing modeling practices in later weeks without explicit prompts](preliminary-internalization-later-weeks.md) — related
+- [Students in a transformed electronics course whose lab guides explicitly prompted modeling identified the measurement-model discrepancy in a voltage-divider experiment more often than the previous year's traditional cohort](explicit-prompting-increases-discrepancy-identification.md) — related
+- [Students in a transformed electronics lab course (which made the prompt to compare model and measurement explicit, among many other changes) refined their measurement models far more often than students in the traditional course](explicit-prompting-increases-model-refinement.md) — possibly the same claim (merge candidate)
+- [Authors report a preliminary, unquantified indication that students in the transformed course compare and refine models in later weeks, with internalization left for future study](preliminary-internalization-later-weeks.md) — related
 - [Without explicit prompting, students do not resolve discrepancies between model and measurement even when aware of them](students-do-not-resolve-discrepancies-unprompted.md) — reports the opposite

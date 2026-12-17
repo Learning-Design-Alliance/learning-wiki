@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A student subgroup with mostly online/combined education but low baseline skills showed poor academic performance, indicating online education does not work for all medical students
-description: A student subgroup with mostly online/combined education but low baseline skills showed poor academic performance, indicating online education does not work for all medical students
+title: A subgroup of second-year medical students with mostly online or combined education and low baseline skills showed relatively poor final-exam performance, which the authors read as online education possibly not producing better outcomes for such students
+description: A subgroup of second-year medical students with mostly online or combined education and low baseline skills showed relatively poor final-exam performance, which the authors read as online education possibly not producing better outcomes for such students
 id: online-education-not-better-for-low-baseline-cluster
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: goudarzi-houman-2026
     resource: "https://doi.org/10.1186/s12909-026-08737-3"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# A student subgroup with mostly online/combined education but low baseline skills showed poor academic performance, indicating online education does not work for all medical students
+# A subgroup of second-year medical students with mostly online or combined education and low baseline skills showed relatively poor final-exam performance, which the authors read as online education possibly not producing better outcomes for such students
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Cluster 2, in which about 80% of students had online/combined education and which had the lowest baseline entrance exam, general English skills, and medical terminology, showed the second lowest academic performance (76.8 ± 1.2). [→ Goudarzi Houman 2026](#goudarzi-houman-2026)
@@ -37,7 +38,7 @@ Goudarzi Houman, Onozawa Masahiro, Ito Yoichi M., Takahashi Makoto. (2026). Clus
 
 `q2 · i?` · `associational · r2`
 
-Descriptive cluster-profile analysis (Table 3, Cluster 2, n = 54); approximately 80% had online/combined education, with the highest online percentage across clusters (52%). The authors interpret this as a subgroup "for whom online or combined education may not result in better learning outcomes." No effect size printed.
+Descriptive cluster-profile analysis (Table 3, Cluster 2, n = 54); approximately 80% had online/combined education, with the highest online percentage across clusters (52%). In this observational single-course study, which cannot show that online education caused the poorer performance, the authors interpret this as a subgroup "for whom online or combined education may not result in better learning outcomes." No effect size printed.
 
 > "Students in this cluster had the lowest university entrance exam English scores, baseline general English skills (writing, reading, speaking, and listening), and medical terminology, and showed the second lowest academic performance after cluster 1 (final exam score; mean ± SE; 76.8 ± 1.2)."
 

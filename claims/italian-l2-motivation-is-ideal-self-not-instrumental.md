@@ -12,8 +12,8 @@ newest_evidence: 2026
 sources:
   - id: ferronato-2026
     resource: "https://doi.org/10.52598/jpll/8/2/1"
-    title: "Ferronato, M. (2026). Motivation, L2 Selves, and Experience of University Students of Italian in the United States. *Journal for the Psychology of Language Learning, 8*(2), 1–31. [doi:10.52598/jpll/8/2/1](https://doi.org/10.52598/jpll/8/2/1)"
-    author: Ferronato, M.
+    title: "Ferronato, T. (2026). Motivation, L2 Selves, and Experience of University Students of Italian in the United States. *Journal for the Psychology of Language Learning, 8*(2), 1–31. [doi:10.52598/jpll/8/2/1](https://doi.org/10.52598/jpll/8/2/1)"
+    author: Ferronato, T.
     q: 2
     i: "?"
     n: 211
@@ -34,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 associational `r?`, 1 qualitative `r?` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 Stated for Italian specifically. For many second languages — English above all — instrumental
 motivation dominates, so design advice transferred from those contexts points the wrong way here.
@@ -51,7 +51,7 @@ motivation dominates, so design advice transferred from those contexts points th
 
 ### Ferronato 2026
 
-Ferronato, M. (2026). Motivation, L2 Selves, and Experience of University Students of Italian in the United States. *Journal for the Psychology of Language Learning, 8*(2), 1–31. [doi:10.52598/jpll/8/2/1](https://doi.org/10.52598/jpll/8/2/1)
+Ferronato, T. (2026). Motivation, L2 Selves, and Experience of University Students of Italian in the United States. *Journal for the Psychology of Language Learning, 8*(2), 1–31. [doi:10.52598/jpll/8/2/1](https://doi.org/10.52598/jpll/8/2/1)
 
 `q2 · cross-sectional self-report survey analysed against an established motivational framework` · `i? · a composition of motives, not an effect size` · `n=211` · `qualitative · r?`
 

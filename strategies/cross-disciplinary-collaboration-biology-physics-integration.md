@@ -17,7 +17,7 @@ sources:
 # Integrating physics and mathematics into biology courses requires cross-disciplinary collaboration and attention to student epistemologies
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (7 for) · 2 studies (2 qualitative), `q1`–`q2` · 0 of 2 report an effect size · 7 claims rest on one study
+> **Evidence** · 7 claims (7 for) · 3 studies (2 qualitative, 1 theoretical), `q1`–`q2` · 0 of 3 report an effect size · 7 claims rest on one study
 
 ## Description
 The article recommends that efforts to integrate physics and mathematics into biology courses be supported by collaboration among biologists, physicists, and other scientists, drawing on the physics education community's "disciplinary perspective as well as the tools and analytic methods." It further recommends attending to the epistemological ideas students hold for each discipline, and warns that reforming physics courses to include more biology may encounter similar epistemological issues.
@@ -61,4 +61,4 @@ The article recommends that efforts to integrate physics and mathematics into bi
 -
 
 ## Key Sources
-- Watkins, J., Hall, K., Redish, E. F., & Cooke, T. J. (2010). Understanding How Students Use Physical Ideas in Introductory Biology Courses. University of Maryland, College Park. https://www.compadre.org/PER/. [doi:10.48550/arxiv.1009.1049](https://doi.org/10.48550/arxiv.1009.1049)
+- Watkins, J., Hall, K., Redish, E. F., & Cooke, T. J. (2010). Understanding How Students Use Physical Ideas in Introductory Biology Courses. University of Maryland, College Park. https://www.compadre.org/PER/. [doi:10.1063/1.3515237](https://doi.org/10.1063/1.3515237)

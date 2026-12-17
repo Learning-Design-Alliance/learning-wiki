@@ -48,7 +48,7 @@ Cohort-allocated controlled educational study of 36 rotating residents (18 per g
 - [SKIT shows better 3-month knowledge retention with smaller score declines from baseline](skit-better-knowledge-retention-3-month.md) — related
 - [SKIT yields higher teaching satisfaction among rotating residents](skit-higher-teaching-satisfaction.md) — related
 - [Integrated clinical pathway and case-based teaching yields higher post-training theoretical examination scores than traditional teaching in endocrinology residency](clinical-pathway-cbt-higher-theoretical-scores.md) — related
-- [CBE-MDT teaching improves final exam scores compared with traditional teaching in radiation oncology rotations](cbe-mdt-improves-exam-scores-radiation-oncology.md) — related
+- [A 2024 cohort taught with CBE-MDT scored higher on final exams than a 2023 cohort taught traditionally in radiation oncology rotations](cbe-mdt-improves-exam-scores-radiation-oncology.md) — related
 - [A specialty-specific OSCE plus WBA curriculum raised end-of-rotation OSCE total scores versus historical controls in radiation oncology postgraduates](specialty-osce-wba-curriculum-higher-osce-total.md) — related
 - [Integrated micro-skills training-CPTM improves theoretical exam scores versus traditional teaching](microskills-cptm-higher-theoretical-exam.md) — related
 - [Integrated model improves all seven Mini-CEX domains, largest gain in physical examination](microskills-cptm-minicex-all-domains.md) — related

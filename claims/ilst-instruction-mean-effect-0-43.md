@@ -64,7 +64,7 @@ Same review synthesis; the review acknowledges "the high variability in the ESs,
 
 
 ## Related Claims
-- [Students using the ICB inquiry textbook achieved significantly higher Biology Concept Inventory gains than peers using a traditional textbook, in all six topic categories](icb-textbook-bci-gains-all-categories.md) — a narrower finding that bears on this claim
+- [Students using the ICB inquiry textbook achieved significantly higher overall Biology Concept Inventory gains than peers using a traditional textbook, with a greater percentage increase in all six topic categories](icb-textbook-bci-gains-all-categories.md) — a narrower finding that bears on this claim
 - [A Graasp inquiry learning space for second-order differential equations via the simple pendulum achieved a mean Hake gain of 0.37, a medium gain close to that of traditional models](hake-gain-0-37-graasp-ils-second-order-ode.md) — related
 - [An honors section taught with integrated PER-informed lab and lecture methods achieved an FCI normalized gain of 0.5, well above the large lecture sections](honors-integrated-per-perl-fci-gain-0-5.md) — related
 - [Instructional method does not significantly moderate Gen-AI's effect on HOT, though project-based learning shows the largest subgroup effect (ES = 0.717) and lecture-based instruction a small non-significant effect (ES = 0.396)](genai-instructional-method-moderator.md) — related

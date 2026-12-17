@@ -9,6 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-17
 sources:
   - id: hurley-da-2019
     resource: "https://doi.org/10.2196/11123"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` During implementation, physiotherapists delivered SOLAS content with high fidelity (total mean 93.5%, SD 4.9%) and in a needs-supportive communication style. [→ Hurley DA 2019](#hurley-da-2019)
@@ -37,7 +38,7 @@ Hurley DA, Keogh A, Mc Ardle D, Hall AM, Richmond H, Guerin S, Magdalinski T, Ma
 
 `q2 · i?` · `design · r2`
 
-Behavior-level evaluation: audio recordings of one class per physiotherapist coded by blinded expert raters, plus physiotherapist-completed checklists. The article reports "The total mean %fidelity score (93.5%; SD 4.9%)" and the HCCQ/CCBS medians quoted here; no standardized effect size is printed.
+Behavior-level evaluation of the seven physiotherapists who went on to implementation: five audio recorded one class each, each recording coded by one blinded expert rater (three also by a second rater), plus physiotherapist-completed weekly checklists for content fidelity. The article reports "The total mean %fidelity score (93.5%; SD 4.9%)" and the HCCQ/CCBS medians quoted here; no standardized effect size is printed.
 
 > "Physiotherapists delivered SOLAS in a needs supportive manner consistent with a self-determination theory-based communication style (HCCQ: median 5.2, interquartile range 1.3, min-max 3.7-5.8; CCBS: median 6.6, interquartile range 1.0, min-max 5.6-7.0; Table 4)."
 

@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r1`, 1 review `r?` · `q2` · `i2` medium
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 Presenting the same content in more than one representational format (e.g., verbal and visual, or concrete and abstract) can support learning by giving learners complementary routes into the material. The benefit depends on the representations being relevant, well-coordinated, and manageable within working memory.
 
@@ -49,7 +49,7 @@ Presenting the same content in more than one representational format (e.g., verb
 
 Hahn, L., & Klein, P. (2025). The impact of multiple representations on students' understanding of vector field concepts: Implementation of simulations and sketching activities into lecture-based recitations in undergraduate physics. *Frontiers in Psychology, 16*, 1544764. [doi:10.3389/fpsyg.2025.1544764](https://doi.org/10.3389/fpsyg.2025.1544764)
 
-`q2 · quasi-experimental field study (within- and between-subjects, intact recitation groups)` · `i2 · medium effect, d=0.40` · `n=81` · `causal · r1`
+`q2 · quasi-experimental field study (within- and between-subjects, intact recitation groups)` · `i2 · d=0.40, which the authors call a small-sized effect` · `n=81` · `causal · r1`
 
 A within- and between-subjects field study (N = 81) embedded multi-representational learning tasks — sketching activities and interactive computer simulations paired with the existing algebraic (formula) representation of vector fields — into lecture-based recitations of a first-year university electrodynamics course, comparing an intervention group against a control group doing traditional calculation-based tasks. The intervention group scored significantly higher on a post-intervention vector field performance test (p = 0.04, d = 0.40) and showed larger normalized learning gains on items addressing conceptual understanding and representational competencies, though it also reported higher perceived cognitive load (extraneous d = 0.75, intrinsic d = 0.47, germane d = 0.48) while working through the tasks.
 

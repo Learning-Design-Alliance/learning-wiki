@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-10-22
 evidence_strength: moderate
-newest_evidence: 2019
+newest_evidence: 2020
 sources:
   - id: jacob-2019
     resource: "https://doi.org/10.1016/j.learninstruc.2020.101344"
-    title: "Jacob, L., Lachner, A., & Scheiter, K. (2019). Learning by Explaining Orally or In Written Form? Text Difficulty Matters. https://aspredicted.org/sv3zv.pdf. [doi:10.1016/j.learninstruc.2020.101344](https://doi.org/10.1016/j.learninstruc.2020.101344)"
+    title: "Jacob, L., Lachner, A., & Scheiter, K. (2020). Learning by explaining orally or in written form? Text complexity matters. *Learning and Instruction, 68*, 101344. Preregistration: https://aspredicted.org/sv3zv.pdf. [doi:10.1016/j.learninstruc.2020.101344](https://doi.org/10.1016/j.learninstruc.2020.101344)"
     author: "Jacob, L., Lachner, A., & Scheiter, K."
     q: 2
     i: "?"
@@ -24,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q2`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` A significant indirect effect via number of personal references → number of concepts emerged (a1 × d21 × b2 = .09, 95% CI [.010, .313]), with no direct effects via social presence or comprehensiveness alone. [→ Jacob 2019](#jacob-2019)
@@ -33,7 +33,7 @@ sources:
 
 ### Jacob 2019
 
-Jacob, L., Lachner, A., & Scheiter, K. (2019). Learning by Explaining Orally or In Written Form? Text Difficulty Matters. https://aspredicted.org/sv3zv.pdf. [doi:10.1016/j.learninstruc.2020.101344](https://doi.org/10.1016/j.learninstruc.2020.101344)
+Jacob, L., Lachner, A., & Scheiter, K. (2020). Learning by explaining orally or in written form? Text complexity matters. *Learning and Instruction, 68*, 101344. Preregistration: https://aspredicted.org/sv3zv.pdf. [doi:10.1016/j.learninstruc.2020.101344](https://doi.org/10.1016/j.learninstruc.2020.101344)
 
 `q2 · i?` · `causal · r3`
 

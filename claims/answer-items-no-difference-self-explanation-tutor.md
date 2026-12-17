@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Self-explanation support did not change Answer-item performance even though the explanation condition completed only half as many problems
-description: Self-explanation support did not change Answer-item performance even though the explanation condition completed only half as many problems
+title: Self-explanation support produced no significant difference in Answer-item post-test performance even though the explanation condition completed only half as many problems
+description: Self-explanation support produced no significant difference in Answer-item post-test performance even though the explanation condition completed only half as many problems
 id: answer-items-no-difference-self-explanation-tutor
 aliases: [explainers-half-problems-equal-outcomes]
 status: review
@@ -9,11 +9,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-10-16
 evidence_strength: moderate
-newest_evidence: 2008
+newest_evidence: 2009
 sources:
   - id: koedinger-2008
     resource: "https://doi.org/10.4324/9780203876428-29"
-    title: "Koedinger, K., Aleven, V., Roll, I., & Baker, R. (2008). In vivo experiments on whether supporting metacognition in intelligent tutoring systems yields robust learning. https://learnlab.org/. [doi:10.4324/9780203876428-29](https://doi.org/10.4324/9780203876428-29)"
+    title: "Koedinger, K., Aleven, V., Roll, I., & Baker, R. (2009). In vivo experiments on whether supporting metacognition in intelligent tutoring systems yields robust learning. https://learnlab.org/. [doi:10.4324/9780203876428-29](https://doi.org/10.4324/9780203876428-29)"
     author: "Koedinger, K., Aleven, V., Roll, I., & Baker, R."
     q: 3
     i: "?"
@@ -29,11 +29,11 @@ sources:
     rigour: 2
 ---
 
-# Self-explanation support did not change Answer-item performance even though the explanation condition completed only half as many problems
+# Self-explanation support produced no significant difference in Answer-item post-test performance even though the explanation condition completed only half as many problems
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r2`, 1 review `r2` · `q3`
-> **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2009 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 
@@ -47,7 +47,7 @@ sources:
 
 ### Koedinger 2008
 
-Koedinger, K., Aleven, V., Roll, I., & Baker, R. (2008). In vivo experiments on whether supporting metacognition in intelligent tutoring systems yields robust learning. https://learnlab.org/. [doi:10.4324/9780203876428-29](https://doi.org/10.4324/9780203876428-29)
+Koedinger, K., Aleven, V., Roll, I., & Baker, R. (2009). In vivo experiments on whether supporting metacognition in intelligent tutoring systems yields robust learning. https://learnlab.org/. [doi:10.4324/9780203876428-29](https://doi.org/10.4324/9780203876428-29)
 
 `q3 · i?` · `review · r2`
 
@@ -61,7 +61,7 @@ Vincent A.W.M.M. Aleven, Kenneth R. Koedinger. (2002). An effective metacognitiv
 
 `q3 · i?` · `causal · r2`
 
-Log-data comparison in Experiment 2 with both conditions at equal tutor time (511 ± 73 vs. 503 ± 63 minutes) found Explanation students completed "half the number of problems", 83 ± 24 versus 166 ± 66, a significant difference. No effect size printed.
+Experiment 2 result, with both conditions at equal tutor time (511 ± 73 vs. 503 ± 63 minutes) found Explanation students completed "half the number of problems", 83 ± 24 versus 166 ± 66, a significant difference. No effect size printed.
 
 > "Students in the Explanation group completed half the number of problems completed by their counterparts in the Problem Solving group: 83 /H11006 24 versus 166 /H11006 66 (F(1,39) /H11005 27.2, p /H11021 .0001)."
 

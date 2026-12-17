@@ -9,13 +9,14 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: fang-fang-2026
     resource: "https://doi.org/10.2196/65279"
     title: "Fang Fang, Bu Bing, Jiang Wenmin. (2026). Combining Problem-Based Learning Methods With the WeChat Platform in Teaching Ophthalmology: Randomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/65279"
     author: Fang Fang, Bu Bing, Jiang Wenmin
     q: 3
-    i: "?"
+    i: 3
     kind: causal
     rigour: 2
 ---
@@ -23,12 +24,12 @@ sources:
 # Students in the WeChat-based PBL group reported more favorable perceptions of motivation, knowledge acquisition, communication, self-learning, clinical thinking, and problem-solving than traditional-teaching students
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Fang Fang 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-05)
 
 ## Subclaims
-`q3 i?` On a questionnaire administered to all 108 students, the WeChat-based PBL group rated the course more favorably than the traditional group on learning motivation, knowledge acquisition, expressing opinions, communication skills, self-learning, clinical thinking, and problem-solving. [→ Fang Fang 2026](#fang-fang-2026)
+`q3 i3` On a questionnaire administered to all 108 students, the WeChat-based PBL group rated the course more favorably than the traditional group on learning motivation, knowledge acquisition, expressing opinions, communication skills, self-learning, clinical thinking, and problem-solving. [→ Fang Fang 2026](#fang-fang-2026)
 
 ## Evidence
 
@@ -36,9 +37,9 @@ sources:
 
 Fang Fang, Bu Bing, Jiang Wenmin. (2026). Combining Problem-Based Learning Methods With the WeChat Platform in Teaching Ophthalmology: Randomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/65279
 
-`q3 · i?` · `causal · r2`
+`q3 · i3 · self-reported perceptions; unlabelled effect sizes 1.30–2.98 in Table 4 for the outcomes listed` · `causal · r2`
 
-Questionnaire (adapted from the Course Experience Questionnaire and Study Process Questionnaire) completed by all 108 students, analyzed with the Mann-Whitney U test. The scale ran 1=strongly agree to 5=strongly disagree, so the WeChat group's lower mean 1.8333 (SD 0.5746) versus 3.5471 (SD 0.7915) indicates more favorable perception (P=.004). Table 4 also prints effect sizes (e.g., 2.5169 for motivation), but these are not standardized effect sizes in the d/r family, so impact is coded i? (no magnitude reported; not a null effect).
+Questionnaire (adapted from the Course Experience Questionnaire and Study Process Questionnaire) completed by all 108 students, analyzed with the Mann-Whitney U test. The scale ran 1=strongly agree to 5=strongly disagree, so the WeChat group's lower mean 1.8333 (SD 0.5746) versus 3.5471 (SD 0.7915) indicates more favorable perception (P=.004); Table 4 prints the traditional mean as 3.5741, so the prose and the table disagree. Table 4 also prints effect sizes without naming the measure (e.g., 2.5169 for motivation, 2.4264 for knowledge acquisition); 2.5169 equals the mean difference divided by the pooled SD, i.e. a Cohen's d, so impact is coded i3 for these self-reported perceptions.
 
 > "More students believed (rather than did not believe) that the WeChat-based PBL class enhanced their learning motivation (traditional group: mean 3.5471, SD 0.7915; WeChat group: mean 1.8333, SD 0.5746; P=.004)"
 

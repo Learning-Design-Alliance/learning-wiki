@@ -47,6 +47,6 @@ Interpretation analysis in the Results section: SHAP values are computed with lo
 
 ## Related Claims
 - [The compact One Encoder gives a more balanced, stable and less overfitted predictor than the Raw Encoder, with higher average test ROCAUC (0.882 vs 0.860)](one-encoder-outperforms-raw-encoder-balance.md) — related
-- [Decision trees achieve competitive accuracy with black-box models (LR, RF, SVM), which performed slightly better but lack interpretability](dt-competitive-with-black-box-classifiers.md) — a broader claim this one bears on
+- [Decision trees achieve accuracy competitive with LR, RF and SVM, which performed slightly better but are less interpretable (RF and SVM black-box, LR partially explainable)](dt-competitive-with-black-box-classifiers.md) — a broader claim this one bears on
 - [Which knowledge-tracing model predicts learner performance best depends on the data, with logistic regression leading on smaller datasets and very long learner histories and deep knowledge tracing on large or sequential ones](knowledge-tracing-model-choice-depends-on-dataset.md) — related
 - [TalentPredictor predicts seven talent types in secondary school students with a best test micro ROCAUC of 0.908 on a real-world dataset of 1,041 students](talentpredictor-0908-micro-rocauc-seven-talent-types.md) — a broader claim this one bears on

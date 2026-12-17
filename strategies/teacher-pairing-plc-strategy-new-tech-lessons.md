@@ -39,7 +39,7 @@ Six teachers were introduced to Tracker about three months before implementation
 
 ## Claims
 
-- [Tracker-based computer laboratory lessons produce large within-group learning gains on toss-up and free fall kinematics for secondary students](../claims/tracker-lessons-large-kinematics-gains.md) [+W]
+- [Secondary students taught with Tracker-based computer laboratory lessons showed large within-group pre-post gains on toss-up and free fall kinematics](../claims/tracker-lessons-large-kinematics-gains.md) [+W]
 - [Graph-recall and gradient-interpretation items (Q1-6) improved substantially after Tracker lessons, with gains of 16 to 33 percentage points](../claims/tracker-q1-6-positive-gains.md) [+W]
 - [Application items on higher initial velocity and lower gravitational acceleration showed near-zero and negative gains (Q7 +4%, Q8 -10%)](../claims/tracker-q7-q8-application-items-not-improved.md) [-W]
 - [The misconception that acceleration is zero at the top of toss-up motion persisted despite gains on the highest-point velocity item](../claims/zero-acceleration-apex-misconception-persists.md) [-W]

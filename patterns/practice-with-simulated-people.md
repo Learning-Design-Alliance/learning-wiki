@@ -337,7 +337,7 @@ This pattern is scoped to rehearsal of an interaction with a person who responds
 - [Simulation-based MI training significantly improves CHW trainees' confidence in applying MI skills to promote health behavior change](../claims/simulation-mi-training-increases-chw-confidence-applying-mi-skills.md) [+W]
 - [CHW trainees value structured preparation, pre-briefing, and immediate SP feedback in simulation-based MI training](../claims/chws-value-structure-preparation-and-feedback-in-mi-simulation-training.md) [+W]
 - [Clinical knowledge scores improved significantly (mean increase 6.7 points, Cohen's d = 0.76) after the VP training program](../claims/vp-training-improves-clinical-knowledge.md) [+W]
-- [Dietitians view SBE as a supportive tool that builds confidence but not a replacement for real patient contact](../claims/sbe-supportive-not-replacement-view.md) [~W]
+- [Irish dietitians interviewed view SBE as a supportive tool that can help build student confidence but not a replacement for real patient contact](../claims/sbe-supportive-not-replacement-view.md) [~W]
 - [Many of 15 interviewed Irish dietitians had used role-play and scenario-based activities without recognising them as simulation, associating SBE with high-fidelity approaches](../claims/dietitians-unrecognised-simulation-activities.md) [~W]
 - [An in-situ simulated patient environment improved knowledge and attitude scores across all professional groups](../claims/in-situ-simulated-patient-environment-improved-knowledge-attitude.md) [+W]
 - [Perceived insecurity varies across patient cases in VP training, with the suicidal-tendencies case eliciting the highest insecurity](../claims/insecurity-varies-by-patient-case-vp.md) [~W]

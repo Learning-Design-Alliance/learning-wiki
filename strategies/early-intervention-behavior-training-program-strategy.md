@@ -17,7 +17,7 @@ sources:
 # Use a structured, multi-session social problem-solving and behavior training program as early intervention for young children's behavioral problems
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 causal), `q2`–`q3` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (2 causal), `q2`–`q3` · 1 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 The article supports implementing an adapted, structured intervention program such as the IY Child Training Program in early childhood education settings to address behavioral problems and build social problem-solving skills. The program was delivered over "18 sessions" and produced significant posttest differences between participating and non-participating children, with social problem-solving gains maintained at permanence measurement.

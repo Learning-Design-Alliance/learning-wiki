@@ -1,6 +1,7 @@
 ---
 type: pattern
 id: rapid-cycle-deliberate-practice
+moved_from: [design/rapid-cycle-deliberate-practice]
 title: "Rapid-Cycle Deliberate Practice"
 description: "Run skills practice as short cycles in which learners attempt a brief scenario or task, the coach interrupts at the moment of error to give immediate directive feedback, learners rewind and repeat the segment correctly, cycles escalate in difficulty until the performance criterion is met, and a closing debrief consolidates the learning."
 canonical: true
@@ -9,6 +10,11 @@ generated:
   by: claude/unspecified
   at: 2026-12-15
 grain_size: lesson
+sources:
+  - id: da-silva-ruana-luiz-ferreira-oliveira-kumakura-ana-railka-de-souza-2026
+    resource: "https://doi.org/10.1590/0034-7167-2024-0253"
+    title: "da Silva Ruana Luiz Ferreira; Oliveira-Kumakura Ana Railka de Souza. (2026). External ventricular drainage management in pediatrics: a simulated scenario for rapid-cycle deliberate practice. Revista Brasileira de Enfermagem. https://doi.org/10.1590/0034-7167-2024-0253"
+    author: da Silva Ruana Luiz Ferreira; Oliveira-Kumakura Ana Railka de Souza
 ---
 
 # Rapid-Cycle Deliberate Practice
@@ -97,7 +103,7 @@ This pattern is scoped to a skills lesson with an observable checklist and a coa
 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [Iterative refinement across ten academic cycles improved scenario fidelity, debriefing structure, and CR alignment](../claims/iterative-refinement-ten-academic-cycles.md) [+M]
+- [Iterative refinement across ten academic cycles targeted scenario fidelity, debriefing structure, and CR alignment, without an evaluation of outcomes](../claims/iterative-refinement-ten-academic-cycles.md) [+M]
 - [The amount of instructor feedback requested does not differ between short- and long-interval training schedules during training or retention](../claims/instructor-feedback-requested-no-group-difference.md) [~M]
 - [Practice with feedback is more efficient than lecture, saving about 24% of instructional time in Study 1 and yielding 2–3 times higher learning rates in Study 2](../claims/practice-feedback-more-efficient-than-lecture.md) [~M]
 - [Only one reviewed ITS (Selfit) organizes training in periodized cycles; most systems rely on repetition without structured plans](../claims/its-training-organization-selfit-only.md) [~M]
@@ -114,7 +120,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Five-round progressive RCDP scenario structure pairing technical objectives with TeamSTEPPS team-performance objectives](../designs/ipstar-five-round-rcdp-structure.md)
 - [IP-STAR: an instructional model integrating RCDP methodology within the TeamSTEPPS framework for interprofessional simulation](../designs/ipstar-rcdp-teamstepps-model.md)
 - [Micro-credential-based comprehensive educational program for acquiring and maintaining neonatal endotracheal intubation skills](../designs/neonatal-eti-micro-credential-education-program.md)
-- [Rapid-cycle deliberate practice: short repetitive task cycles with immediate directive feedback until mastery](../designs/rapid-cycle-deliberate-practice.md)
 - [Rapid-cycle deliberate practice on low-cost maternal simulators for emergency protocol proficiency](../designs/rapid-cycle-deliberate-practice-low-cost-simulators.md)
 - [RCDP ACLS simulation program structure: standardized three-stage prebriefing, first simulation, video-based formative feedback with rerun, and structured debriefing](../designs/rcdp-acls-simulation-program-structure.md)
 - [RCDP session structure: prebrief, progressive mastery of microskills with pause-rewind cycles, and closing debrief](../designs/rcdp-session-structure-pattern.md)
@@ -140,3 +145,60 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - Blanchard E, Booker D, Peterson DT, Carter T. (2022). Rapid Cycle Deliberate Practice: Application to Adult Advanced Life Support. MedEdPORTAL. https://doi.org/10.15766/mep_2374-8265.11269
 - Fink Maximilian C., Heitzmann Nicole, Siebeck Matthias, Fischer Frank, Fischer Martin R. (2021). Learning to diagnose accurately through virtual patients: do reflection phases have an added benefit? BMC Medical Education. https://doi.org/10.1186/s12909-021-02937-9
 - Nair Akshay Gopinathan et al. (2021). Effectiveness of simulation-based training for manual small incision cataract surgery among novice surgeons: a randomized controlled trial. Scientific Reports. https://doi.org/10.1038/s41598-021-90410-4
+- da Silva Ruana Luiz Ferreira; Oliveira-Kumakura Ana Railka de Souza. (2026). External ventricular drainage management in pediatrics: a simulated scenario for rapid-cycle deliberate practice. Revista Brasileira de Enfermagem. https://doi.org/10.1590/0034-7167-2024-0253
+
+<!-- merged 2026-12-17 from designs/rapid-cycle-deliberate-practice ("Rapid-cycle deliberate practice: short repetitive task cycles with immediate directive feedback until mastery"), misfiled as a design and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
+
+# Rapid-cycle deliberate practice: short repetitive task cycles with immediate directive feedback until mastery
+
+> **Design** · [All designs](index.md)
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+
+## Description
+Rapid-cycle deliberate practice (RCDP) is a clinical simulation strategy characterized by "short, repetitive cycles of specific tasks, briefly interrupted whenever correction is needed." During pauses, "immediate directive feedback is provided," letting participants adjust practice in real time until mastery. Unlike traditional simulation, where feedback occurs only in post-event debriefing, RCDP integrates feedback into practice. The article uses RCDP as the simulation type for a pediatric EVD management scenario and reports it as promising for teaching the subject.
+
+## Design Implications
+
+### Context
+#### Requirements
+- A checklist of expected actions to verify task fulfillment and trigger interruptions with timely feedback
+- A trained facilitator experienced in clinical simulation
+#### Constraints
+- The article describes RCDP as still underutilized in nursing education and the study as a preliminary assessment needing further research
+
+### Target Learners
+- nursing students
+- nursing professionals
+
+### Learning Goals
+- technical skills for external ventricular drainage management
+- clinical judgment
+- clinical decision-making
+
+### Claims
+- [Testing a pediatric EVD simulation scenario with five nursing students needed no setup modifications, using three brief feedback pauses with repetition cycles of no more than five minutes](../claims/rcdp-scenario-testing-mastery-no-modifications.md) [+W]
+
+## Patterns Used
+- [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): running the pediatric EVD management simulation for nursing students as short repetitive task cycles with in-scenario coach interruptions, immediate directive feedback, and repetition until mastery
+
+## Sequence
+<!- - One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. - ->
+1. **Enter the EVD simulation** (engage): [Simulation](../elements/simulation.md). Enters the pediatric external ventricular drainage management scenario run as an RCDP simulation.
+2. **Short task cycles** (practice): [Drill & Practice](../elements/drill-practice.md). Performs short, repetitive cycles of specific tasks, each lasting no more than five minutes.
+3. **Coach interruption** (interrupt): [Coaching](../elements/coaching.md). Is paused by the facilitator, using the checklist of expected actions to spot when correction is needed.
+4. **Directive feedback pause** (correct): [Immediate Feedback](../elements/immediate-feedback.md). Receives immediate directive feedback during the brief pause, instead of waiting for a post-event debrief.
+5. **Repeat until mastery** (iterate): [Iterative Learning](../elements/iterative-learning.md). Adjusts practice in real time and repeats the cycles until mastery of EVD management.
+
+## Principles Applied
+- [Deliberate Practice](../principles/deliberate-practice.md)
+- [Immediate Feedback](../principles/immediate-feedback.md)
+
+## Related Designs
+- 
+
+## Examples
+-
+
+## Key Sources
+- da Silva Ruana Luiz Ferreira; Oliveira-Kumakura Ana Railka de Souza. (2026). External ventricular drainage management in pediatrics: a simulated scenario for rapid-cycle deliberate practice. Revista Brasileira de Enfermagem. https://doi.org/10.1590/0034-7167-2024-0253
+-->

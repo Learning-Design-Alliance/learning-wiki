@@ -9,6 +9,7 @@ generated:
   at: 2026-10-19
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-17
 sources:
   - id: imundo-2024
     resource: "https://doi.org/10.31234/osf.io/xaysc"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q3`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` When Individual-condition participants were instructed to retrieve out loud, Individual and Paired conditions reported similarly accurate gJOLs and iJOLs in Experiment 3. [→ Imundo 2024](#imundo-2024)
@@ -37,7 +38,7 @@ Imundo, M. N., Zung, I., Whatley, M. C., & Pan, S. C. (2024). When Two Learners 
 
 `q3 · i?` · `causal · r3`
 
-Experiment 3 (405 participants, preregistered) instructed Individual-condition participants to test themselves aloud, enforced with an audio monitor. The abstract reports that with overt retrieval required, the two conditions' global and item-level judgments were similarly accurate, supporting overt retrieval as the driver of the paired-condition calibration benefit.
+Experiment 3 (405 participants, preregistered) instructed Individual-condition participants to test themselves aloud, enforced with an audio monitor. The abstract reports that with overt retrieval required, the two conditions' global and item-level judgments were similarly accurate, which the authors read as the paired-condition benefit being "possibly driven by the facilitation of overt retrieval"; the experiment does not establish that overt retrieval is the cause.
 
 > "With this change, participants in the Individual and Paired conditions reported similarly accurate gJOLs and iJOLs."
 

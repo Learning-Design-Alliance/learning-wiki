@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Most medical students rejected competition in the gamified e-learning programme
-description: Most medical students rejected competition in the gamified e-learning programme
+title: Most surveyed students in one elective evidence-based-medicine course rejected competition in the gamified e-learning programme (31 of 42)
+description: Most surveyed students in one elective evidence-based-medicine course rejected competition in the gamified e-learning programme (31 of 42)
 id: students-rejected-competition-mc-duell
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-17
 sources:
   - id: kirsch-j-2023
     resource: "https://doi.org/10.1186/s12909-023-04258-5"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# Most medical students rejected competition in the gamified e-learning programme
+# Most surveyed students in one elective evidence-based-medicine course rejected competition in the gamified e-learning programme (31 of 42)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` 73.8% of surveyed students did not enjoy engaging themselves in competition with fellow students. [→ Kirsch J 2023](#kirsch-j-2023)

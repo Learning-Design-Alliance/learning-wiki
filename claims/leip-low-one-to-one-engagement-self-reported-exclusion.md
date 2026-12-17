@@ -60,6 +60,6 @@ Same analysis: high one-to-one engagement showed no significant difference from 
 
 
 ## Related Claims
-- [In the LEIP trial, treatment pupils who attended fewer than 10 of both group and one-to-one sessions self-reported more exclusions than controls, while high attenders and non-attenders did not differ from controls](leip-low-attendance-higher-self-reported-exclusion.md) — related
+- [In the LEIP trial, treatment pupils who attended fewer than 10 of both group and one-to-one sessions self-reported more exclusions than controls, while high attenders and non-attenders did not differ significantly from controls](leip-low-attendance-higher-self-reported-exclusion.md) — related
 - [In the LEIP trial, pupils who attended group sessions with low engagement were more likely to be excluded than controls by both young person and teacher reports, while high-engagement attenders did not differ](leip-low-group-engagement-higher-exclusion.md) — related
 - [In the LEIP trial, baseline communication skills, school bond, student-teacher relationships, and sex did not significantly moderate intervention effects on exclusion](leip-null-moderators-communication-bond-relationship-sex.md) — related

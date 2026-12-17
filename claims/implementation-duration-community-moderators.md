@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Implementation quality, shorter program duration, and community-based delivery are associated with lower dropout among treated students
-description: Implementation quality, shorter program duration, and community-based delivery are associated with lower dropout among treated students
+title: In an interim 2011 meta-regression, implementation quality, shorter program duration and community-based delivery were associated with larger dropout-program effects; the final review confirmed only implementation quality
+description: In an interim 2011 meta-regression, implementation quality, shorter program duration and community-based delivery were associated with larger dropout-program effects; the final review confirmed only implementation quality
 id: implementation-duration-community-moderators
 status: review
 generated:
@@ -9,10 +9,11 @@ generated:
   at: 2026-10-08
 evidence_strength: moderate
 newest_evidence: 2011
+source_checked: 2026-12-17
 sources:
   - id: wilson-2011
     resource: "https://doi.org/10.4073/csr.2011.8"
-    title: "Wilson, S. J., Tanner-Smith, E., & Lipsey, M. W. (2011). Dropout Prevention and Intervention Programs: Effects on School Completion and Dropout Among School-aged Children and Youth. 2011 SREE Conference. http://ies.ed.gov/ncee/wwc/reports/dropout/topic/#top [doi:10.4073/csr.2011.8](https://doi.org/10.4073/csr.2011.8)"
+    title: "Wilson, S. J., Tanner-Smith, E., & Lipsey, M. W. (2011). Dropout Prevention and Intervention Programs: Effects on School Completion and Dropout Among School-aged Children and Youth. Society for Research on Educational Effectiveness (SREE) conference abstract. https://eric.ed.gov/?id=ED519121"
     author: "Wilson, S. J., Tanner-Smith, E., & Lipsey, M. W."
     q: 3
     i: "?"
@@ -20,24 +21,24 @@ sources:
     rigour: 2
 ---
 
-# Implementation quality, shorter program duration, and community-based delivery are associated with lower dropout among treated students
+# In an interim 2011 meta-regression, implementation quality, shorter program duration and community-based delivery were associated with larger dropout-program effects; the final review confirmed only implementation quality
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Key program characteristics associated with less dropout among treated students were implementation quality, shorter duration programs, and community-based programs. [→ Wilson 2011](#wilson-2011)
+`q3 i?` In an interim meta-regression (studies coded so far), the program characteristics associated with larger intervention-versus-comparison effects on dropout were implementation quality, shorter duration programs, and community-based programs; these are moderator associations, not causal effects, and the completed Campbell review kept only implementation quality (duration was not associated, and community-only programs had smaller effects). [→ Wilson 2011](#wilson-2011)
 
 ## Evidence
 
 ### Wilson 2011
 
-Wilson, S. J., Tanner-Smith, E., & Lipsey, M. W. (2011). Dropout Prevention and Intervention Programs: Effects on School Completion and Dropout Among School-aged Children and Youth. 2011 SREE Conference. http://ies.ed.gov/ncee/wwc/reports/dropout/topic/#top [doi:10.4073/csr.2011.8](https://doi.org/10.4073/csr.2011.8)
+Wilson, S. J., Tanner-Smith, E., & Lipsey, M. W. (2011). Dropout Prevention and Intervention Programs: Effects on School Completion and Dropout Among School-aged Children and Youth. Society for Research on Educational Effectiveness (SREE) conference abstract. https://eric.ed.gov/?id=ED519121
 
 `q3 · i?` · `quant-synthesis · r2`
 
-Treatment-characteristic moderators from the random-effects meta-regression (Table 2): implementation quality (p = .03), treatment duration (p = .03), and community-based setting (p = .00) were each significantly associated with outcomes.
+Treatment-characteristic moderators from the interim random-effects meta-regression in this conference abstract (Table 2): implementation quality (p = .03), treatment duration (p = .03), and community-based setting (p = .00) were each significantly associated with intervention-versus-comparison effects. These are moderator associations across studies, not causal effects of the characteristics. The completed review (Wilson, Tanner-Smith, Lipsey, Steinka-Fry, & Morrison, 2011, *Campbell Systematic Reviews* 2011:8, [doi:10.4073/csr.2011.8](https://doi.org/10.4073/csr.2011.8)) reports in Table 3.4 that implementation quality was associated with larger effects (b = .30), program duration was not (b = .00), and programs delivered strictly in community settings had smaller effects than classroom-based and mixed-setting programs.
 
 > "Key program characteristics associated with less dropout among treated students included implementation quality, shorter duration programs, and community-based programs."
 

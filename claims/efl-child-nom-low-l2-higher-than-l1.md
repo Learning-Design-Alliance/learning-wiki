@@ -49,7 +49,7 @@ Generalized linear mixed model on oral production of 40 children in 20 dyads per
 - [Mixed dyads outperform matched dyads in meaning negotiation only in the L2 (proficiency pairing × language interaction)](pairing-language-interaction-nom-l2-only.md) — related
 - [Within-language strategy profiles differ: other-repetition prevails in the L2 while clarification requests prevail in the L1, with negative feedback least used](strategy-profiles-l2-other-repetition-l1-clarification.md) — related
 - [All meaning negotiation strategies appear in child EFL peer interaction except comprehension checks, which are absent](no-comprehension-checks-child-efl-nom.md) — related
-- [Mixed proficiency dyads negotiate for meaning more than matched proficiency dyads, irrespective of time and language](mixed-dyads-negotiate-more-than-matched.md) — related
+- [Mixed proficiency dyads negotiate for meaning more than matched proficiency dyads overall, though a pairing-by-language interaction locates the difference in L2 interaction](mixed-dyads-negotiate-more-than-matched.md) — related
 - [Strategy-specific effects: time affects self-repetitions and marginally clarification requests; proficiency pairing affects confirmation checks and negative feedback; language affects other-repetitions and negative feedback](strategy-specific-factor-effects.md) — related
 - [Non-native speaker dyads provided with subtitled videos before tasks produce a significantly higher percentage of negotiated turns in online TBLL than dyads without videos](subtitled-videos-increase-negotiation-of-meaning-online-tbll.md) — related
 - [Student L2 proficiency shapes L1 switching, with low-proficiency learners benefiting from L1 to reduce anxiety](student-proficiency-drives-l1-switching.md) — related

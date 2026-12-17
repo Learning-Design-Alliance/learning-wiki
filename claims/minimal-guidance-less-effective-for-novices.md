@@ -43,7 +43,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 1 causal `r?`, 1 quant-synthesis `r?`, 1 review `r?` · `q2`–`q4` · `i1` small
-> **Currency** · newest study 2011 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2011 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 For learners who lack relevant prior knowledge, discovery- or inquiry-style approaches with minimal instructional support produce weaker learning than approaches that provide explicit structure, modeling, and worked examples.
 
@@ -55,7 +55,7 @@ For learners who lack relevant prior knowledge, discovery- or inquiry-style appr
 
 `q2 i?` A narrative review argues that decades of empirical studies show minimally guided instruction to be less effective and less efficient than strongly guided instruction, and that the advantage of guidance recedes only once learners have enough prior knowledge to guide themselves. [→ Kirschner et al. 2006](#kirschner-et-al-2006)
 
-`q4 i1` Across 580 comparisons, outcomes favored explicit instruction over unassisted discovery, d = -0.38, 95% CI printed in the abstract as [-.44, .31] (the missing minus sign on the upper bound is almost certainly a typesetting slip). [→ Alfieri 2011](#alfieri-et-al-2011)
+`q4 i1` Across 580 comparisons, outcomes favored explicit instruction over unassisted discovery, d = -0.38, 95% CI [-.44, -.31]. [→ Alfieri 2011](#alfieri-et-al-2011)
 
 ## Evidence
 
@@ -65,7 +65,7 @@ Alfieri, L., Brooks, P. J., Aldrich, N. J., & Tenenbaum, H. R. (2011). Does disc
 
 `q4 · meta-analysis` · `i1 · small effect, d=0.38 favouring explicit instruction over unassisted discovery` · `n=164 studies` · `quant-synthesis · r?`
 
-Two random-effects meta-analyses drew on 164 studies. The first pooled 580 comparisons of unassisted discovery learning against explicit instruction, and outcomes favoured explicit instruction under most conditions (d = −0.38, negative meaning discovery did worse; the abstract prints the 95% CI as [–.44, .31], and the upper bound's missing minus sign is almost certainly a typesetting slip). The second pooled 360 comparisons of enhanced or assisted discovery against other instruction, and found that enhanced discovery came out ahead (d = 0.30, 95% CI [.23, .36]). Together these support the claim for *unguided* discovery. They also qualify it: guided forms of discovery ([feedback](../elements/feedback.md), [worked examples](../elements/demonstration.md), scaffolding, elicited explanations) were beneficial. The abstract does not break results down by learners' prior knowledge.
+Two random-effects meta-analyses drew on 164 studies. The first pooled 580 comparisons of unassisted discovery learning against explicit instruction, and outcomes favoured explicit instruction under most conditions (d = −0.38, negative meaning discovery did worse; 95% CI [–.44, –.31]). The second pooled 360 comparisons of enhanced or assisted discovery against other instruction, and found that enhanced discovery came out ahead (d = 0.30, 95% CI [.23, .36]). Together these support the claim for *unguided* discovery. They also qualify it: guided forms of discovery ([feedback](../elements/feedback.md), [worked examples](../elements/demonstration.md), scaffolding, elicited explanations) were beneficial. The abstract does not break results down by learners' prior knowledge.
 
 <!-- merged 2026-10-15 from guided-discovery-outperforms-pure-discovery: that page's entry for this study, which differed from the one above, kept verbatim.
 ### Alfieri et al. 2011
@@ -74,7 +74,7 @@ Alfieri, L., Brooks, P. J., Aldrich, N. J., & Tenenbaum, H. R. (2011). Does disc
 
 `q4 · meta-analysis` · `i1 · small effect, d=0.38 favouring explicit instruction over unassisted discovery` · `n=164 studies` · `quant-synthesis · r2`
 
-Two random-effects meta-analyses drew on 164 studies. The first pooled 580 comparisons of unassisted discovery learning against explicit instruction, and outcomes favoured explicit instruction under most conditions (d = −0.38, negative meaning discovery did worse; the abstract prints the 95% CI as [–.44, .31], and the upper bound's missing minus sign is almost certainly a typesetting slip). The second pooled 360 comparisons of enhanced or assisted discovery against other instruction, and found that enhanced discovery came out ahead (d = 0.30, 95% CI [.23, .36]). Together these support the claim for *unguided* discovery. They also qualify it: guided forms of discovery ([feedback](../elements/feedback.md), [worked examples](../elements/demonstration.md), scaffolding, elicited explanations) were beneficial. The abstract does not break results down by learners' prior knowledge.
+Two random-effects meta-analyses drew on 164 studies. The first pooled 580 comparisons of unassisted discovery learning against explicit instruction, and outcomes favoured explicit instruction under most conditions (d = −0.38, negative meaning discovery did worse; 95% CI [–.44, –.31]). The second pooled 360 comparisons of enhanced or assisted discovery against other instruction, and found that enhanced discovery came out ahead (d = 0.30, 95% CI [.23, .36]). Together these support the claim for *unguided* discovery. They also qualify it: guided forms of discovery ([feedback](../elements/feedback.md), [worked examples](../elements/demonstration.md), scaffolding, elicited explanations) were beneficial. The abstract does not break results down by learners' prior knowledge.
 
 <!- - merged 2026-10-05 from guided-inquiry-outperforms-pure-discovery: that page's entry for this study, which differed from the one above and was dropped when the pages were merged; restored verbatim.
 -->

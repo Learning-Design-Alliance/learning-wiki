@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Flipped learning integrated into simulation-based training significantly enhances medical students' non-technical skill performance on all three AS-NTS dimensions"
-description: "Flipped learning integrated into simulation-based training significantly enhances medical students' non-technical skill performance on all three AS-NTS dimensions"
+title: "Flipped learning integrated into simulation-based training improved medical students' non-technical skill performance on all three AS-NTS dimensions, but beat lecture-based training on only two of them"
+description: "Flipped learning integrated into simulation-based training improved medical students' non-technical skill performance on all three AS-NTS dimensions, but beat lecture-based training on only two of them"
 id: flipped-learning-enhances-nts-performance-sbme
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Flipped learning integrated into simulation-based training significantly enhances medical students' non-technical skill performance on all three AS-NTS dimensions
+# Flipped learning integrated into simulation-based training improved medical students' non-technical skill performance on all three AS-NTS dimensions, but beat lecture-based training on only two of them
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Third-year medical students in the flipped learning intervention group improved significantly on all three AS-NTS dimensions after the intervention. [→ Moll-Khosrawi Parisa 2021](#moll-khosrawi-parisa-2021)
+`q3 i3` Third-year medical students in the flipped learning intervention group improved significantly on all three AS-NTS dimensions after the intervention; against the lecture-based control, post-test scores were significantly better only on dimensions two and three. [→ Moll-Khosrawi Parisa 2021](#moll-khosrawi-parisa-2021)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Moll-Khosrawi Parisa, Zöllner Christian, Cencin Nadine, Schulte-Uentrop Leonie.
 
 `q3 · i3` · `causal · r2`
 
-Randomised controlled simulation trial at the University Medical Center Hamburg-Eppendorf; intervention group n = 35 rated by instructors with AS-NTS before and after flipped learning. The article reports significant pre-post gains, e.g. "dimension one: t (44) = 5.63, p < .001", with follow-up partial η² of 0.42, 0.31 and 0.36 for dimensions one to three.
+Randomised controlled simulation trial at the University Medical Center Hamburg-Eppendorf; intervention group n = 35 rated by instructors with AS-NTS before and after flipped learning. The article reports significant pre-post gains, e.g. "dimension one: t (44) = 5.63, p < .001", with follow-up partial η² of 0.42, 0.31 and 0.36 for dimensions one to three. Against the lecture-based control group, the Time × Group interaction was significant for dimensions two and three (F (1, 78) = 4.89, p = .030; F (1, 78) = 6.39, p = .014) but not for dimension one (F (1, 78) = 3.34, p = .072), and the post-test difference likewise favoured the intervention group on dimensions two and three (F (1, 78) = 5.12 and 5.20, p = .026) but not on dimension one (F (1, 78) = 2.56, p = .114).
 
 > "The AS-NTS scores of the intervention group enhanced significantly after the intervention on all dimensions (dimension one: t (44) = 5.63, p < .001; dimension two: t (44) = 4.47, p < .001; dimension three: t (44) = 4.94, p < .001)."
 

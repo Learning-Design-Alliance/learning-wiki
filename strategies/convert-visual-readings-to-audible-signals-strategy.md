@@ -39,7 +39,7 @@ The article's core intervention strategy is to keep the blind student inside the
 ## Claims
 
 - [A blind student using an audio-converting measurement device obtained a linear thermal expansion coeﬃcient for aluminum within the expected range](../claims/blind-student-audio-device-thermal-expansion-within-range.md) [+W]
-- [Using the adapted device, a blind student participated fully in laboratory measurement for the first time and reported satisfaction](../claims/blind-student-first-full-measurement-participation.md) [+W]
+- [Using the adapted device, a blind student participated fully in laboratory measurement for the first time, and the authors report that he felt much satisfaction](../claims/blind-student-first-full-measurement-participation.md) [+W]
 
 ## Related Strategies
 

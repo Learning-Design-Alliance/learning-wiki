@@ -41,7 +41,7 @@ In competency-based medical education, the gap between competencies and observab
 - Nested Pediatric Epas For Prehospital Emergency Medicine [+M]
 - [Stepwise Epa Integration Prehospital Training](../strategies/stepwise-epa-integration-prehospital-training.md) [+M]
 - [Self-perceived competence is heterogeneous across pediatric scenarios, with high confidence for seizures, anaphylaxis, and hypoglycemia but markedly lower confidence for neonatal care, pediatric polytrauma, and resuscitation](../claims/heterogeneous-self-perceived-competence-pediatric-scenarios.md) [+W]
-- [More than 70% of participants advocated for structured, mandatory, and simulation-based pediatric training](../claims/majority-advocate-mandatory-simulation-based-pediatric-training.md) [+W]
+- [More than 70% of surveyed prehospital emergency physicians advocated mandatory, regular practical training in pediatric emergency medicine](../claims/majority-advocate-mandatory-simulation-based-pediatric-training.md) [+W]
 
 ## Related Designs
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Guided written reflection yields more analytic and integrative paragraphs than free reflection in service learning
-description: Guided written reflection yields more analytic and integrative paragraphs than free reflection in service learning
+title: In one graduate service-learning course, guided written reflection contained more analytic and integrative paragraphs than free reflection
+description: In one graduate service-learning course, guided written reflection contained more analytic and integrative paragraphs than free reflection
 id: guided-reflection-yields-more-higher-order-paragraphs-than-free
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: moderate
 newest_evidence: 2014
+source_checked: 2026-12-17
 sources:
   - id: sturgill-2014
     resource: "https://doi.org/10.20343/teachlearninqu.2.1.81"
@@ -20,15 +21,15 @@ sources:
     rigour: 1
 ---
 
-# Guided written reflection yields more analytic and integrative paragraphs than free reflection in service learning
+# In one graduate service-learning course, guided written reflection contained more analytic and integrative paragraphs than free reflection
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Sturgill 2014: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q2 i?` Guided reflection generated more analytic and integrative paragraphs than free reflection; more than half of free reflections were descriptive only. [→ Sturgill 2014](#sturgill-2014)
+`q2 i?` In four sections of one graduate course, compared without experimental control, guided reflection contained more analytic and integrative paragraphs than free reflection; more than half of free reflections were descriptive only. The authors say the effects of the individual reflection characteristics cannot be separated and the results may not generalise. [→ Sturgill 2014](#sturgill-2014)
 
 ## Evidence
 
@@ -38,7 +39,7 @@ Sturgill, A., & Motley, P. (2014). Methods of Reflection about Service Learning:
 
 `q2 · i?` · `causal · r1`
 
-Comparative analysis of journal and blog paragraphs from four sections of a graduate international service-learning course, coded by two coders to consensus. Table 1 shows guided reflections were 47% analytic and 27% integrative, while free reflections were "More than half of the free reflections were descriptive only" and 11% off-topic.
+Nonexperimental comparative analysis of journal and blog paragraphs from four sections of a graduate international service-learning course, coded by two coders to consensus. The four assignments differed on several dimensions at once, and the authors write that the study "suffers from a lack of experimental control" and that "it is impossible to determine what the effects of the in di vidual characteristics of reflection are". Table 1 shows guided reflections were 47% analytic and 27% integrative, while free reflections were "More than half of the free reflections were descriptive only" and 11% off-topic.
 
 > "guided reflection generated more analytic and integrative paragraphs than free reflection did. More than half of the free reflections were descriptive only, and more than 10 percent were off-topic."
 

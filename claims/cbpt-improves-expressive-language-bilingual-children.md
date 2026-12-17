@@ -1,7 +1,7 @@
 ---
 type: claim
-title: CBPT significantly reduces expressive language disorder severity in bilingual preschool children relative to control and pseudo-control groups
-description: CBPT significantly reduces expressive language disorder severity in bilingual preschool children relative to control and pseudo-control groups
+title: CBPT reduces expressive language disorder severity in bilingual preschool children relative to a control group (a significant time × group interaction)
+description: CBPT reduces expressive language disorder severity in bilingual preschool children relative to a control group (a significant time × group interaction)
 id: cbpt-improves-expressive-language-bilingual-children
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-17
 sources:
   - id: rezaeerezvan-s-2022
     title: Rezaeerezvan S 2022
@@ -18,14 +19,14 @@ sources:
     rigour: 1
 ---
 
-# CBPT significantly reduces expressive language disorder severity in bilingual preschool children relative to control and pseudo-control groups
+# CBPT reduces expressive language disorder severity in bilingual preschool children relative to a control group (a significant time × group interaction)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Bilingual children with expressive language disorder who received CBPT showed significantly greater improvement than control and pseudo-control groups across pretest, posttest, and follow-up. [→ Rezaeerezvan S 2022](#rezaeerezvan-s-2022)
+`q3 i?` Bilingual children with expressive language disorder who received CBPT improved while the control and pseudo-control groups did not, with a significant time × group interaction across pretest, posttest, and follow-up; the reported pairwise comparison identifies a significant experimental–control difference, and no significant experimental–pseudo-control comparison is reported. [→ Rezaeerezvan S 2022](#rezaeerezvan-s-2022)
 
 ## Evidence
 

@@ -38,7 +38,7 @@ The authors close by recommending that primary EFL instructors promote task-base
 
 ## Claims
 
-- [Mixed proficiency dyads negotiate for meaning more than matched proficiency dyads, irrespective of time and language](../claims/mixed-dyads-negotiate-more-than-matched.md) [+W]
+- [Mixed proficiency dyads negotiate for meaning more than matched proficiency dyads overall, though a pairing-by-language interaction locates the difference in L2 interaction](../claims/mixed-dyads-negotiate-more-than-matched.md) [+W]
 - [All meaning negotiation strategies appear in child EFL peer interaction except comprehension checks, which are absent](../claims/no-comprehension-checks-child-efl-nom.md) [+W]
 - [Mixed dyads outperform matched dyads in meaning negotiation only in the L2 (proficiency pairing × language interaction)](../claims/pairing-language-interaction-nom-l2-only.md) [+W]
 

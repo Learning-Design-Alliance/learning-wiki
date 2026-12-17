@@ -1,7 +1,7 @@
 ---
 type: claim
-title: TBL produces significantly higher student engagement and peer/instructor interaction than lecture-based instruction
-description: TBL produces significantly higher student engagement and peer/instructor interaction than lecture-based instruction
+title: A TBL cohort rated engagement and peer/instructor interaction significantly higher than an earlier lecture-based cohort
+description: A TBL cohort rated engagement and peer/instructor interaction significantly higher than an earlier lecture-based cohort
 id: tbl-higher-engagement-peer-interaction-than-lecture
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: kehrli-kelsey-f-2026
     resource: "https://doi.org/10.1186/s12909-026-09452-9"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# TBL produces significantly higher student engagement and peer/instructor interaction than lecture-based instruction
+# A TBL cohort rated engagement and peer/instructor interaction significantly higher than an earlier lecture-based cohort
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Kehrli Kelsey F. 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-04)
 
 ## Subclaims
@@ -38,7 +39,7 @@ Kehrli Kelsey F., Conner Kelly R., Eyadiel Lauren, Sisson Caroline B., Smith Nat
 
 `q3 · i?` · `causal · r2`
 
-Post-session survey using adapted SEEQ and SSES items on a 5-point Likert scale (TBL n=78, lecture n=65). TBL mean engagement rating was 4.72 vs 4.35 for lecture; peer/instructor interaction 4.86 vs 4.18; both p < 0.001. Cronbach's alpha for satisfaction was 0.88.
+Quasi-experimental comparison of two consecutive, nonrandomized cohorts (2024 lecture, 2025 TBL), so the difference is between cohorts and is not shown to be caused by TBL. Post-session survey using adapted SEEQ and SSES items on a 5-point Likert scale (TBL n=78, lecture n=65). TBL mean engagement rating was 4.72 vs 4.35 for lecture; peer/instructor interaction 4.86 vs 4.18; both p < 0.001. Cronbach's alpha for satisfaction was 0.88.
 
 > "The largest between-group differences were observed in engagement (p < 0.001) and peer/instructor interaction (p < 0.001), favoring TBL."
 

@@ -12,8 +12,8 @@ evidence_strength: moderate
 newest_evidence: 2012
 sources:
   - id: ben-van-dusen-2011
-    resource: "https://doi.org/10.1063/1.3680073"
-    title: "Ben Van Dusen, Mike Ross, and Valerie Otero. (2011). Changing Identities and Evolving Conceptions of Inquiry through Teacher-Driven Professional Development. [doi:10.1063/1.3680073](https://doi.org/10.1063/1.3680073)"
+    resource: "https://doi.org/10.48550/arXiv.1209.1372"
+    title: "Ben Van Dusen, Mike Ross, and Valerie Otero. (2012). Changing Identities and Evolving Conceptions of Inquiry through Teacher-Driven Professional Development. Proc. 2012 National Association for Research in Science Teaching Conference. arXiv:1209.1372. [doi:10.48550/arXiv.1209.1372](https://doi.org/10.48550/arXiv.1209.1372)"
     author: Ben Van Dusen, Mike Ross, and Valerie Otero
     q: 2
     i: "?"
@@ -45,7 +45,7 @@ sources:
 
 ### Ben Van Dusen 2011
 
-Ben Van Dusen, Mike Ross, and Valerie Otero. (2011). Changing Identities and Evolving Conceptions of Inquiry through Teacher-Driven Professional Development. [doi:10.1063/1.3680073](https://doi.org/10.1063/1.3680073)
+Ben Van Dusen, Mike Ross, and Valerie Otero. (2012). Changing Identities and Evolving Conceptions of Inquiry through Teacher-Driven Professional Development. Proc. 2012 National Association for Research in Science Teaching Conference. arXiv:1209.1372. [doi:10.48550/arXiv.1209.1372](https://doi.org/10.48550/arXiv.1209.1372)
 
 `q2 · i?` · `qualitative · r2`
 

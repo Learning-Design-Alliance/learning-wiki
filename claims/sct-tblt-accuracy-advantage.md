@@ -46,4 +46,4 @@ Descriptive discourse analysis from the ninth session subsample. The article not
 
 ## Related Claims
 - [Audio-visual listening tasks produce higher oral accuracy than audio-only listening tasks for intermediate Iranian EFL learners](av-listening-tasks-higher-oral-accuracy-than-audio-only.md) — related
-- [Online corrective feedback produced larger reductions in sentence structure, grammar and vocabulary errors than conventional corrective feedback, which showed no grammar improvement](ocf-larger-error-reductions.md) — related
+- [In two intact writing classes, the class given online corrective feedback showed larger drops in sentence structure, grammar and vocabulary errors than the class given conventional corrective feedback, which showed no grammar change](ocf-larger-error-reductions.md) — related

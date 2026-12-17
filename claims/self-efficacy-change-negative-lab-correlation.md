@@ -48,4 +48,4 @@ Correlational analysis relating change in the 19-item internet self-efficacy mea
 - [Higher-performing students engaged more with Twitter and were more favourable to extending it to other subjects](higher-performers-more-twitter-engagement.md) — related
 - [Twitter commenting activity and perceived question understandability correlate positively with laboratory grades](twitter-activity-correlates-laboratory-grade.md) — related
 - [In all three case studies, students who participated in the Twitter activities received higher laboratory and final grades than students who did not participate](twitter-participants-higher-lab-grades.md) — related
-- [Twitter activity was related to the final grade only in the first study (r=.49), with no significant relationship in the second and third studies](twitter-activity-final-grade-first-study.md) — related
+- [Questions to the tutor on Twitter correlated with the final grade only in the first study (r=.49), and no Twitter activity measure related significantly to grades in the second and third studies](twitter-activity-final-grade-first-study.md) — related

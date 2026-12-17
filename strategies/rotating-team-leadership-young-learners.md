@@ -41,7 +41,7 @@ In the camp's team-based activities, leadership roles were rotated among student
 
 - [Five children aged 8-10 earned satisfactory-to-good grades across seven soft skills after a Lego simple-machines summer camp](../claims/lego-camp-soft-skill-grades-five-students.md) [+W]
 - [Students reported satisfaction with the Lego camp and showed observed improvements in motor, creative, social and communication skills](../claims/lego-camp-student-satisfaction-observed-gains.md) [+W]
-- [All interviewed interns reported that role rotation and teamwork were central benefits of the simulation-with-CBL training](../claims/role-rotation-teamwork-central-benefit-simulation-cbl.md) [+W]
+- [All interviewed interns reported developing teamwork skills as a benefit of the simulation-with-CBL training, which used role rotation](../claims/role-rotation-teamwork-central-benefit-simulation-cbl.md) [+W]
 
 ## Related Strategies
 

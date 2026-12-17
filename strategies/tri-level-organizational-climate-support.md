@@ -44,7 +44,7 @@ The article recommends building a multi-level support system to mitigate burnout
 - [Benevolent and moral leadership positively predict learning motivation, whereas authoritarian leadership negatively predicts it](../claims/leadership-dimensions-learning-motivation-srt.md) [+W]
 - [Learning motivation mediates the relationship between all three paternalistic leadership dimensions and learning burnout](../claims/learning-motivation-mediation-leadership-burnout.md) [+W]
 - [Learning motivation has a significant negative effect on learning burnout among medical students on the SRT](../claims/learning-motivation-negative-burnout-srt.md) [+W]
-- [Benevolent and moral leadership negatively predict learning burnout, whereas authoritarian leadership positively predicts it, among medical students on the SRT](../claims/paternalistic-leadership-burnout-prediction-srt.md) [+W]
+- [Among medical students on the SRT, perceived benevolent and moral leadership are associated with less learning burnout and authoritarian leadership with more, in a cross-sectional survey that cannot show cause](../claims/paternalistic-leadership-burnout-prediction-srt.md) [+W]
 - [Pearson correlations show all three leadership dimensions are significantly associated with both learning burnout and learning motivation](../claims/pearson-correlations-leadership-burnout-motivation.md) [+W]
 
 ## Related Strategies

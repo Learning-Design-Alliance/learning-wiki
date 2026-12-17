@@ -40,7 +40,7 @@ This strategy operationalizes SE in a basketball unit. The article states: "The 
 
 ## Claims
 
-- [Sport Education produced significant pre-to-post motivation gains for Kuwaiti secondary students in interest-enjoyment, perceived competence, effort/importance, and pressure/tension, while the traditional classes showed no improvement](../claims/se-motivation-gains-kuwaiti-students.md) [+M]
+- [Sport Education produced significant pre-to-post motivation gains for Kuwaiti secondary students in interest-enjoyment, perceived competence and effort/importance, and a significant pressure/tension change that the authors read as decreased tension although the reported scores rose, while the traditional class did not improve and declined significantly in effort/importance and pressure/tension](../claims/se-motivation-gains-kuwaiti-students.md) [+M]
 - [Kuwaiti and American students perceived SE positively, preferring it to traditional PE across five themes including social aspects and peer tutoring](../claims/se-student-perceptions-five-themes.md) [+W]
 - [No significant Country X Group X Time differences emerged between Kuwaiti and American SE groups in interest-enjoyment, perceived competence, or pressure/tension](../claims/se-country-comparison-null-three-dimensions.md) [~W]
 - [Country moderated the effort/importance outcome: a significant three-way interaction arose even though the Kuwaiti and American SE groups did not differ at post-test, while the control groups did (higher American scores)](../claims/se-effort-importance-country-interaction.md) [~W]

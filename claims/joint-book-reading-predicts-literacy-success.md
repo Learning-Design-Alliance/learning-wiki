@@ -8,6 +8,7 @@ generated:
 id: joint-book-reading-predicts-literacy-success
 evidence_strength: moderate
 newest_evidence: 2011
+source_checked: 2026-12-17
 sources:
   - id: bus-et-al-1995
     resource: "https://doi.org/10.3102/00346543065001001"
@@ -15,7 +16,7 @@ sources:
     author: "Bus, A. G., van IJzendoorn, M. H., & Pellegrini, A. D."
     q: 3
     i: 2
-    n: unreported in abstract
+    n: 33 samples, N = 3,410
     kind: quant-synthesis
     rigour: "?"
   - id: mol-et-al-2008
@@ -42,7 +43,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 quant-synthesis `r3` · `q3` · `i2` medium
-> **Currency** · newest study 2011 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-17 (automated, 3 of 3 entries) · not reviewed by a person
 
 The frequency and quality of adult–child shared book reading during early childhood is associated with later reading achievement, vocabulary growth, and emergent literacy skills. The claim is predictive rather than causal: the association is well established, but the unique causal contribution of shared reading itself remains contested.
 
@@ -60,9 +61,9 @@ The frequency and quality of adult–child shared book reading during early chil
 
 Bus, A. G., van IJzendoorn, M. H., & Pellegrini, A. D. (1995). Joint Book Reading Makes for Success in Learning to Read: A Meta-Analysis on Intergenerational Transmission of Literacy. *Review of Educational Research, 65*(1), 1–21. [doi:10.3102/00346543065001001](https://doi.org/10.3102/00346543065001001)
 
-`q3 · meta-analysis of correlational studies` · `i2 · medium effect, d=.59` · `n=unreported in abstract` · `quant-synthesis · r?`
+`q3 · meta-analysis of experimental, correlational, longitudinal and retrospective studies` · `i2 · medium effect, d=.59` · `n=33 samples, N = 3,410` · `quant-synthesis · r?`
 
-This quantitative meta-analysis pooled studies of how often parents read books to preschool children, and related that frequency to outcomes such as language growth, emergent literacy and reading achievement. The overall effect was d = .59, meaning book reading accounted for about 8% of the variance in outcomes, with a particular effect on acquiring the written language register. The effect did not depend on family socioeconomic status or on several methodological differences between studies. It became smaller once children were conventional readers who could read on their own. The primary studies are mostly correlational, so the pooled estimate describes an association rather than a causal effect of [reading aloud](../strategies/read-alouds.md).
+This quantitative meta-analysis pooled studies of how often parents read books to preschool children (in some studies book reading was part of a composite measure of the home literacy environment), and related it to outcomes such as language growth, emergent literacy and reading achievement. The overall effect was d = .59, meaning book reading accounted for about 8% of the variance in outcomes, with a particular effect on acquiring the written language register. The effect did not depend on family socioeconomic status or on several methodological differences between studies, including whether the design was experimental or correlational, longitudinal or retrospective. It became smaller once children were conventional readers who could read on their own. Most of the primary studies are not experiments, so the pooled estimate describes an association rather than a causal effect of [reading aloud](../strategies/read-alouds.md).
 
 ### Mol et al. 2008
 

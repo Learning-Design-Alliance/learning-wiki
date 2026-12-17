@@ -17,7 +17,7 @@ sources:
 # Have introductory astronomy students measure waveform properties directly from plots with a straight edge and axis labels, then apply standard formulae to extract source parameters
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A step-by-step laboratory procedure in which students "make direct measurements from the ﬁgures in Section III using a straight edge and the axis labels". For monochromatic signals they measure period, amplitude and initial phase and, only if masses are assumed, compute orbital separation and distance; for chirping signals they measure period and amplitude at two times to deduce the chirp mass and then the distance.
@@ -42,7 +42,7 @@ A step-by-step laboratory procedure in which students "make direct measurements 
 
 ## Claims
 
-- [Introductory students can extract a chirp mass of about 30 solar masses from the GW150914 waveform using simple data-analysis tools.](../claims/gw150914-chirp-mass-student-extraction.md) [+W]
+- [A proposed introductory-lab activity asks students to extract the chirp mass from the GW150914 waveform with simple data-analysis tools; the author's own calculation reads it as about 30 solar masses.](../claims/gw150914-chirp-mass-student-extraction.md) [+W]
 
 ## Related Strategies
 

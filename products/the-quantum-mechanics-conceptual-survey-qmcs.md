@@ -13,7 +13,7 @@ generated:
 # The Quantum Mechanics Conceptual Survey (QMCS)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 17 claims (13 for, 4 against) · 6 studies (3 design, 1 causal, 1 associational, 1 qualitative), `q2` · 0 of 6 report an effect size · 17 claims rest on one study
+> **Evidence** · 17 claims (13 for, 4 against) · 7 studies (3 design, 2 associational, 1 causal, 1 qualitative), `q2` · 0 of 7 report an effect size · 17 claims rest on one study
 
 ## Description
 A 12-question research-based multiple-choice survey developed by McKagan et al. to assess sophomore-level students’ conceptual understanding of quantum mechanics and compare instructional methods.
@@ -48,7 +48,7 @@ A 12-question research-based multiple-choice survey developed by McKagan et al. 
 -
 
 ## Key Sources
-- McKagan, S. B., Perkins, K. K., & Wieman, C. E. (2010). The Design and Validation of the Quantum Mechanics Conceptual Survey. https://arxiv.org/abs/1007.2015. [doi:10.48550/arxiv.1007.2015](https://doi.org/10.48550/arxiv.1007.2015)
+- McKagan, S. B., Perkins, K. K., & Wieman, C. E. (2010). The Design and Validation of the Quantum Mechanics Conceptual Survey. https://arxiv.org/abs/1007.2015. [doi:10.1103/physrevstper.6.020121](https://doi.org/10.1103/physrevstper.6.020121)
 - Guangtian Zhu and Chandralekha Singh. (2011). Surveying students' understanding of quantum mechanics in one spatial dimension. http://goo.gl/tSKuK
 - Singh, C. and Zhu, G. (2010). Surveying Students' Understanding of Quantum Mechanics. Department of Physics and Astronomy, University of Pittsburgh. https://www.aapt.org. [doi:10.1063/1.3515229](https://doi.org/10.1063/1.3515229)
 - S. B. McKagan, K. K. Perkins and C. E. Wieman. (2006). Reforming a large lecture modern physics course for engineering majors using a PER-based design. https://arxiv.org/abs/physics/0608239

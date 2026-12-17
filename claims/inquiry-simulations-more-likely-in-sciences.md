@@ -47,7 +47,7 @@ Chi-square analysis of the association between prospective teachers' fields of s
 
 ## Related Claims
 - [Prospective teachers can identify and script computational processes across all knowledge domains, including humanities and social sciences](ct-process-scripts-feasible-across-fields.md) — related
-- [Exploration simulations increased with teaching age level and were concentrated in secondary science subjects](exploration-simulations-rise-with-age-and-science.md) — possibly the same claim (merge candidate)
+- [Exploration simulations were more common among prospective middle and high school teachers than among preschool and elementary teachers, especially in science subjects](exploration-simulations-rise-with-age-and-science.md) — possibly the same claim (merge candidate)
 - [Most prospective teachers produced dynamic simulations rather than tutoring scripts, with 46% adding inquiry-oriented exploration](most-prospective-teachers-produce-dynamic-simulations.md) — related
 - Study orientation is significantly associated with publication type: computer science/AI-oriented work is disseminated disproportionately through conference papers — related
 - [Disciplinary background is strongly associated with ChatGPT acceptance profile membership: STEM teachers concentrate in Technology Pioneers, non-STEM teachers in Environmental Observers and Resistant Skeptics](discipline-associates-with-acceptance-profile.md) — related

@@ -49,7 +49,7 @@ Schmidt, H. G., De Volder, M. L., De Grave, W. S., Moust, J. H. C., & Patel, V. 
 
 `q3 · i?` · `causal · r2`
 
-Two-way ANOVA of Experiment 1 free-recall protocols (condition between subjects, proposition type within subjects) showed the treatment affected both descriptive propositions, F(1, 37) = 12.32, p < .01, and explanations, F(1, 37) = 47.24, p < .001, with explanations showing the larger effect; the experimental group produced "more than three times as many" explanatory propositions.
+Two-way ANOVA of Experiment 1 free-recall protocols (condition between subjects, proposition type within subjects) showed the treatment affected both descriptive propositions, F(1, 37) = 12.32, p < .01, and explanations, F(1, 37) = 47.24, p < .001, with explanations showing the larger effect; the experimental group produced more than three times as many explanatory propositions (Table 1 means 14.4 vs 4.4), while the abstract's "more than twice as many" refers to all propositions about osmosis (27.2 vs 11.8).
 
 > "However, a significant interaction effect emerged between experimental manipulation and type of propositions produced, F(1, 37) = 19.27, MSe = 5.84, p < .001."
 
@@ -59,7 +59,7 @@ Schmidt, H. G., De Volder, M. L., De Grave, W. S., Moust, J. H. C., & Patel, V. 
 
 `q3 · i?` · `causal · r2`
 
-Two-way ANOVA (condition between subjects, proposition type within subjects) in Experiment 1 (n = 39). The treatment affected both descriptive propositions, F(1, 37) = 12.32, p < .01, and explanations, F(1, 37) = 47.24, p < .001; the experimental group produced more than three times as many explanatory propositions.
+Two-way ANOVA (condition between subjects, proposition type within subjects) in Experiment 1 (n = 39). The treatment affected both descriptive propositions, F(1, 37) = 12.32, p < .01, and explanations, F(1, 37) = 47.24, p < .001; the experimental group produced more than three times as many explanatory propositions (Table 1 means 14.4 vs 4.4).
 
 > "a significant interaction effect emerged between experimental manipulation and type of propositions produced, F(1, 37) = 19.27, MSe = 5.84, p < .001."
 
@@ -72,7 +72,7 @@ Two-way ANOVA (condition between subjects, proposition type within subjects) in 
 - [The text-recall benefit of problem analysis is confined to explanatory propositions; descriptive facts are not better remembered](recall-benefit-limited-to-explanatory-propositions.md) — possibly the same claim (merge candidate)
 - [The recall benefit of prior problem-based discussion applies to both explanatory and descriptive propositions, with no interaction between treatment and proposition type](pbl-recall-benefit-general-not-explanation-specific.md) — reports the opposite
 - [Problem-based tutorial discussion of a relevant problem before studying an expository text increases the number of accurate propositions recalled from that text](pbl-discussion-prior-to-text-increases-free-recall.md) — a broader claim this one bears on
-- [Problem-based discussion prior to studying a text does not increase the number of inferences during immediate free recall](pbl-discussion-no-increase-in-immediate-inferences.md) — related
+- [Problem-based discussion prior to studying a text did not significantly increase the number of inferences during immediate free recall](pbl-discussion-no-increase-in-immediate-inferences.md) — related
 - [Small-group discussion of a problem activates relevant prior knowledge, more than doubling free recall of propositions about the underlying process](problem-analysis-activates-prior-knowledge.md) — related
 - [Analyzing a problem before reading facilitates subsequent recall of a relevant text for both novices and experts](problem-analysis-facilitates-text-recall.md) — related
 - [Explicit tutorial interventions successfully stimulated self-explanation in the SE-Coach evaluation](se-coach-interventions-stimulate-self-explanation.md) — related

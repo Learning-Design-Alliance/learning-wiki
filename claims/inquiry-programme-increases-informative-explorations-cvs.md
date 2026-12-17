@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "An inquiry-based programme increased children's observed informative explorations targeting specific variables, compared with non-randomised control classes"
-description: "An inquiry-based programme increased children's observed informative explorations targeting specific variables, compared with non-randomised control classes"
+title: "An inquiry-based programme increased children's observed informative explorations targeting specific variables, compared with two control classrooms whose allocation is not described as random"
+description: "An inquiry-based programme increased children's observed informative explorations targeting specific variables, compared with two control classrooms whose allocation is not described as random"
 id: inquiry-programme-increases-informative-explorations-cvs
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# An inquiry-based programme increased children's observed informative explorations targeting specific variables, compared with non-randomised control classes
+# An inquiry-based programme increased children's observed informative explorations targeting specific variables, compared with two control classrooms whose allocation is not described as random
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium

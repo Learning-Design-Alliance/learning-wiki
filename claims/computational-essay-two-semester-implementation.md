@@ -46,7 +46,7 @@ Implementation report from the course-design section: a voluntary fall 2018 pilo
 
 ## Related Claims
 - [In a 2018 pilot, all 17 participating introductory electricity and magnetism students successfully completed computational essays as an alternative to a presentation-based project](pilot-17-students-completed-computational-essays.md) — possibly the same claim (merge candidate)
-- [Students found the openness of the computational-essay project challenging, particularly choosing a topic, but appreciated the provided scaffolds such as example essays and starter simulations](computational-essay-openness-challenging-scaffolds-appreciated.md) — related
+- [Students found the openness of the computational-essay project challenging, particularly choosing a topic, but appreciated the provided guidelines and scaffolds, such as starter simulations](computational-essay-openness-challenging-scaffolds-appreciated.md) — related
 - [Students in a pilot computational-essay project reported that open-ended programming offered creative freedom at both a micro level (varied approaches to sub-tasks) and a macro level (choice of topics and projects)](computational-essays-creative-freedom-micro-macro.md) — related
 - [Undergraduate physics students in a computational essay project demonstrated material computational literacy practices including debugging, tinkering, and algorithmic thinking](students-demonstrate-material-computational-literacy-practices.md) — related
 - [Social computational literacy had not been explicitly emphasized in any course in the studied program](social-computational-literacy-not-explicitly-emphasized.md) — related

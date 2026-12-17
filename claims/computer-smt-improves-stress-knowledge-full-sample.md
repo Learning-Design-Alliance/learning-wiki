@@ -45,7 +45,7 @@ Cluster randomized controlled trial of 12 work units (N=263) in a manufacturing 
 
 
 ## Related Claims
-- [Among participants who spent at least 3 days completing the program, computer-based stress management training significantly improved problem-solving, avoidance and suppression, and knowledge about stress management](computer-smt-coping-gains-with-sufficient-time.md) — related
+- [Among participants who spent at least 3 days completing the program, computer-based stress management training improved knowledge about stress management, with group × time interactions for problem-solving and avoidance and suppression significant only before the study's Bonferroni correction](computer-smt-coping-gains-with-sufficient-time.md) — related
 - [Initial psychological distress level moderated intervention effects: knowledge gains appeared in the low-distress subgroup and support-seeking gains only in the high-distress subgroup](distress-level-moderates-smt-effects.md) — related
 - [Computer-based stress management training shows no statistically significant group × time interaction on psychological distress, work performance, job satisfaction, or work engagement](computer-smt-no-primary-outcome-effects.md) — related
 - [Employees with higher initial psychological distress and lower support-seeking were more likely to drop out of the computer-based stress management program](higher-distress-noncompleters-dropout.md) — related

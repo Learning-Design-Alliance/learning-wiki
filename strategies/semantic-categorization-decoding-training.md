@@ -44,7 +44,7 @@ In discussing implications, the authors point to work showing that "semantic cat
 
 - [No significant total or direct effect of semantic knowledge on word or pseudoword decoding in children with dyslexia](../claims/no-direct-semantic-effect-decoding-dyslexia.md) [~W]
 - [Semantic abilities indirectly predict pseudoword decoding efficiency in children with dyslexia via phonological awareness and rapid naming](../claims/semantics-indirect-pseudoword-decoding-dyslexia.md) [+W]
-- [Semantic abilities indirectly predict word decoding efficiency in children with dyslexia via phonological awareness and rapid naming](../claims/semantics-indirect-word-decoding-dyslexia.md) [+W]
+- [Semantic abilities are indirectly associated with word decoding efficiency in children with dyslexia: the total indirect effect is significant, and the path through phonological awareness is, while the printed interval for the path through rapid naming includes zero](../claims/semantics-indirect-word-decoding-dyslexia.md) [+W]
 
 ## Related Strategies
 

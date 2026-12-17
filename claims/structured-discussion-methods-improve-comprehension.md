@@ -34,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r1`, 1 quant-synthesis `r?` · `q2`–`q4` · `i3` large
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Structured Discussion Methods Improve Comprehension -->
 
 <!-- deprecated (2026-10-05, overstated its evidence): Structured discussion methods — such as Accountable Talk, reciprocal teaching, and structured academic controversy — organize classroom talk around explicit norms, roles, and prompts, with the aim of deepening learners' comprehension of texts and content. The claim concerns comprehension outcomes specifically, not general engagement or participation. -->

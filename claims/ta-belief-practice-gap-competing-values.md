@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2013
 sources:
   - id: shih-yin-lin-2013
-    resource: "https://doi.org/10.1103/PhysRevSTPER.9.020115"
-    title: "Shih-Yin Lin, Charles Henderson, William Mamudi, Chandralekha Singh, and Edit Yerushalmi. (2013). Teaching assistants' beliefs regarding example solutions in introductory physics. https://doi.org/10.1103/PhysRevSTPER.9.020115"
+    resource: "https://doi.org/10.1103/PhysRevSTPER.9.010120"
+    title: "Shih-Yin Lin, Charles Henderson, William Mamudi, Chandralekha Singh, and Edit Yerushalmi. (2013). Teaching assistants' beliefs regarding example solutions in introductory physics. https://doi.org/10.1103/PhysRevSTPER.9.010120"
     author: Shih-Yin Lin, Charles Henderson, William Mamudi, Chandralekha Singh, and Edit Yerushalmi
     q: 1
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Shih-Yin Lin 2013
 
-Shih-Yin Lin, Charles Henderson, William Mamudi, Chandralekha Singh, and Edit Yerushalmi. (2013). Teaching assistants' beliefs regarding example solutions in introductory physics. https://doi.org/10.1103/PhysRevSTPER.9.020115
+Shih-Yin Lin, Charles Henderson, William Mamudi, Chandralekha Singh, and Edit Yerushalmi. (2013). Teaching assistants' beliefs regarding example solutions in introductory physics. https://doi.org/10.1103/PhysRevSTPER.9.010120
 
 `q1 · i?` · `qualitative · r?`
 

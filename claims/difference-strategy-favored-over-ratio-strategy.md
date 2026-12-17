@@ -45,7 +45,7 @@ Item-level result on the Square Buildings question in the large-N multiple-choic
 
 
 ## Related Claims
-- [Interviewed students split across head-to-tail, components, bisector, and general direction methods, with head-to-tail and components users each applying their method to all ten questions](interview-students-distributed-across-four-vector-methods.md) — related
+- [Seven of eight interviewed students used head-to-tail, components, bisector or general-direction methods (the eighth used various methods), with head-to-tail and components users each applying their method to all ten questions](interview-students-distributed-across-four-vector-methods.md) — related
 - [A question combining a head-to-head arrangement with a grid prompted two students to discuss vector components and consider changing methods](head-to-head-plus-grid-cue-prompts-components-reasoning.md) — related
 - [Success at identifying ratio as the appropriate measure of an attribute varies strongly and significantly with task context](ratio-as-measure-context-dependence.md) — related
 - [Fewer than one-quarter of students rank buildings by squareness using ratio; a difference-based strategy is the most common response](squareness-difference-strategy-dominates.md) — possibly the same claim (merge candidate)

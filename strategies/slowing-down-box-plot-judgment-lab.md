@@ -43,7 +43,7 @@ In the 'Slowing Down' lab, students measure local g with the iOLab accelerometer
 - [In class surveys, 93% of students agreed the iOLab-based lab was useful to their learning and 90% indicated the iOLab was easy to use.](../claims/iolab-lab-student-survey-usefulness-ease.md) [+W]
 - [Student video analysis of vertical jumps yields a free-fall acceleration estimate close to the local value of g](../claims/video-jump-analysis-estimates-g-near-local-value.md) [+W]
 - [Tracker video analysis lets students infer kinematics quantities from real video, yielding values consistent with gravitational acceleration](../claims/tracker-video-analysis-infers-kinematics-values.md) [+W]
-- [Parabola fits of video-analysis data can yield kinematics parameters, but an incorrect assumed video frame rate produced an erroneous gravitational acceleration of g = -4.634 m/s2](../claims/parabola-fit-frame-rate-error-gravitational-acceleration.md) [~W]
+- [Parabola fits of video-analysis data can yield kinematics parameters; in one worked example a fit gave an erroneous g = -4.634 m/s2, which the author attributes, tentatively, to a misunderstood video frame rate](../claims/parabola-fit-frame-rate-error-gravitational-acceleration.md) [~W]
 
 ## Related Strategies
 

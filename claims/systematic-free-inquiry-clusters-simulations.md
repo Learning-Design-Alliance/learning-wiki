@@ -9,6 +9,7 @@ generated:
   at: 2026-10-27
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-17
 recheck_by: 2028
 sources:
   - id: jade-mai-cock-ido-roll-käser-tanja-2025
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Across both simulations and all paradigms, the larger cluster exhibited systematic inquiry behavior (strong explore-record cycles on a single variable) while the smaller cluster explored more freely. [→ Jade Mai Cock · Ido Roll · Käser Tanja 2025](#jade-mai-cock-ido-roll-kaser-tanja-2025)
@@ -38,7 +39,7 @@ Jade Mai Cock · Ido Roll · Käser Tanja. (2025). Different Topics, Similar Pat
 
 `q2 · i?` · `associational · r2`
 
-Cluster analysis (variable, relationship, and focus paradigms) of log data from 135 undergraduates using two PhET simulations found two clusters per lab, with two clusters per lab of similar sizes (e.g., 76 and 68 for Beer's Law Lab under the variable paradigm). The article reports "in both labs, students in the larger cluster demonstrated more systematic behavior".
+Cluster analysis (variable, relationship, and focus paradigms) of log data from two PhET simulations (144 Beer's Law Lab logs and 137 Capacitor Lab logs; the 135 learners with complete logs from both were used for cross-activity cluster stability) found two clusters per lab, with two clusters per lab of similar sizes (e.g., 76 and 68 for Beer's Law Lab under the variable paradigm). The article reports "in both labs, students in the larger cluster demonstrated more systematic behavior".
 
 > "in both labs, students in the larger cluster demonstrated more systematic behavior while the smaller clusters contained students who explored the simulation in a more free manner."
 

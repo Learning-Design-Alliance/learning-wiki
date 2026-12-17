@@ -41,9 +41,9 @@ The authors restructured the junior-level Electronics course around three coordi
 
 ## Claims
 
-- [Explicit prompting in lab guides increases the likelihood that students identify discrepancies between measurement and model in a voltage-divider experiment](../claims/explicit-prompting-increases-discrepancy-identification.md) [+W]
-- [Explicit prompting increases the tendency of students to refine their measurement models to reconcile with measurement](../claims/explicit-prompting-increases-model-refinement.md) [+W]
-- [Students in the transformed course show preliminary evidence of internalizing modeling practices in later weeks without explicit prompts](../claims/preliminary-internalization-later-weeks.md) [+W]
+- [Students in a transformed electronics course whose lab guides explicitly prompted modeling identified the measurement-model discrepancy in a voltage-divider experiment more often than the previous year's traditional cohort](../claims/explicit-prompting-increases-discrepancy-identification.md) [+W]
+- [Students in a transformed electronics lab course (which made the prompt to compare model and measurement explicit, among many other changes) refined their measurement models far more often than students in the traditional course](../claims/explicit-prompting-increases-model-refinement.md) [+W]
+- [Authors report a preliminary, unquantified indication that students in the transformed course compare and refine models in later weeks, with internalization left for future study](../claims/preliminary-internalization-later-weeks.md) [+W]
 - [Without explicit prompting, students do not resolve discrepancies between model and measurement even when aware of them](../claims/students-do-not-resolve-discrepancies-unprompted.md) [~W]
 - [With explicit prompting, students universally engage in the expert-like practice of refining measurement models](../claims/universal-engagement-with-prompting.md) [+W]
 

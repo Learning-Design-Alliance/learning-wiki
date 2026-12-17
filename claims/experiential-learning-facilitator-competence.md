@@ -45,6 +45,6 @@ Interview finding from the qualitative study of REDUCE facilitators. A facilitat
 
 
 ## Related Claims
-- [Dietitians view SBE as a supportive tool that builds confidence but not a replacement for real patient contact](sbe-supportive-not-replacement-view.md) — related
+- [Irish dietitians interviewed view SBE as a supportive tool that can help build student confidence but not a replacement for real patient contact](sbe-supportive-not-replacement-view.md) — related
 - [Evidence on simulated patients versus peer role play is mixed: equal competence in one randomised trial, higher skills and satisfaction for SPs in others](sp-versus-peer-role-play-mixed.md) — related
 - [Training provides a foundation for facilitator competence, but subsequent substantially self-directed learning also plays an important part in development](training-foundation-plus-self-directed-learning-facilitators.md) — related

@@ -41,7 +41,7 @@ A structured set of eight GPT-4.1-generated revision suggestions per student pro
 
 - [Written Justification Reduces Flawed Suggestion Acceptance](../claims/written-justification-reduces-flawed-suggestion-acceptance.md) [+M]
 - [GPT-4 grading feedback sounds plausible but frequently contains incorrect or misleading statements](../claims/gpt4-feedback-plausible-but-misleading.md) [+W]
-- [Justifications for accepting flawed suggestions were dominated by vague endorsement and heuristic reasoning, and most students rejecting the fabricated suggestion did not notice the fabrication](../claims/justifications-reveal-superficial-evaluation-gaps.md) [+W]
+- [Justifications for accepting flawed suggestions were dominated by vague endorsement and heuristic reasoning, and most students who rejected the fabricated suggestion as contradicting their hypothesis did not notice the fabrication](../claims/justifications-reveal-superficial-evaluation-gaps.md) [+W]
 - [GenAI feedback limitations require students to exercise evaluative judgement](../claims/genai-limitations-require-evaluative-judgement.md) [+W]
 - [AI output errors are frequent: 44.5% fabricated references in drafted research proposals and 5–13% unsafe chatbot medical answers](../claims/ai-output-error-rates-fabricated-unsafe.md) [+W]
 

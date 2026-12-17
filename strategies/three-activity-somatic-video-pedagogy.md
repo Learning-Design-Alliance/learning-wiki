@@ -41,7 +41,7 @@ A three-step somatic pedagogy recipe for using a digitized performance in class:
 
 ## Claims
 
-- [Bodily activation with gestures and poses deepened student teachers' understanding of physics concepts conveyed in a digitized dance-physics performance](../claims/bodily-activation-deepened-physics-understanding-digital-performance.md) [+W]
+- [Bodily activation with gestures and poses deepened students' and a teacher's understanding of physics concepts conveyed in a digitized dance-physics performance, in a science-teaching seminar](../claims/bodily-activation-deepened-physics-understanding-digital-performance.md) [+W]
 - [In a randomised experiment, young children who watched geography videos with whole-body movements showed no greater knowledge recall than children who watched the same videos seated](../claims/movement-videos-no-knowledge-gain-young-children.md) [-W]
 - [Young children collaboratively develop their own gestures to represent and explain challenging science concepts in a mixed-reality environment](../claims/young-children-collaborative-gestures-mr-science.md) [+W]
 - [Gestures and bodily actions lighten cognitive load and extend mathematical ideas across group members during collaboration](../claims/gestures-material-scaffolding-collaboration.md) [+W]
