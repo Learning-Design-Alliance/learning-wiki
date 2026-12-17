@@ -14,7 +14,7 @@ grain_size: unit
 # Project-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (19 for, 11 mixed) · 24 studies (9 causal, 5 qualitative, 4 review, 3 quant-synthesis, 3 design), `q1`–`q4` · 2 of 24 report an effect size · 28 claims rest on one study
+> **Evidence** · 32 claims (21 for, 11 mixed) · 26 studies (10 causal, 5 qualitative, 4 quant-synthesis, 4 review, 3 design), `q1`–`q4` · 3 of 26 report an effect size · 30 claims rest on one study
 
 ## Description and scope
 
@@ -98,6 +98,7 @@ This pattern is scoped to a unit with a tangible product and an audience. It is 
 5. **Present and evaluate** (share): [Performance-Based Assessment](../elements/performance-based-assessment.md). Students communicate results to an authentic audience and the product is assessed against public criteria.
 
 ## Further evidence, not yet read against this model
+
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Majorities of PBL students reported learning to apply functions as models, to plan research projects, and to see mathematics' applicability in their careers](../claims/student-perceptions-pbl-biotech-math.md) [+M]
 - [Problem-based learning is identified as central to the scholarly basis of teaching complex systems](../claims/pbl-central-complex-systems-teaching.md) [~M]
@@ -107,6 +108,8 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Implementation of the model is rated good by students and very good by teachers](../claims/construction-project-model-implementation-ratings.md) [+M]
 - [Simple house design planning quality is rated good by both industry and teachers](../claims/simple-house-design-planning-good-ratings.md) [~M]
 - [Knowledge types map onto project phases: managerial and domain knowledge during choice, domain and nature-of-science knowledge during execution, and new knowledge during deliverables](../claims/knowledge-types-map-to-project-phases.md) [~M]
+- [Project-based learning has a moderate positive overall effect on English language proficiency (d = 0.75)](../claims/pjbl-moderate-overall-effect-english-proficiency.md) [+M] — attached 2026-12-17 from Mujiono et al. (2023), which proposed "Four-step implementation sequence for project-based learning"; tests this page's relationship.
+- [In an A2 English course, the experimental group using authentic materials and tasks within a pedagogical project achieved a slightly higher post-test gain than the control group (0.4 vs 0.3 on a 0-5 scale)](../claims/authentic-materials-project-slightly-higher-posttest-gain.md) [+W] — attached 2026-12-17 from Castillo Losada et al. (2017), which proposed "Integrate authentic materials with authentic tasks within a pedagogical project framework rather than using materials in isolation"; tests this page's relationship.
 
 ## Related Patterns
 - [Problem-Based Learning](../patterns/problem-based-learning.md): centres on resolving a problem; a tangible product and public presentation are not its defining parts.

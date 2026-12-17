@@ -55,3 +55,5 @@ Multivariable ordinal regression in the 1101-student survey: male students had a
 - [Recent workshop attendance predicts confidence in performing CPR (aOR = 6.93), while male dentists report lower confidence (aOR = 0.59)](workshop-and-gender-predict-cpr-confidence.md) — related
 - [Multivariable regression confirms gender and university as independent predictors of knowledge score](regression-gender-university-predictors-knowledge-syria.md) — related
 - [The gender gap reverses by model choice: males lead univariately but females have higher odds of a first-class degree in the multivariate hierarchical model](gender-gap-reverses-hierarchical-model.md) — reports the opposite
+- [In exploratory adjusted analyses, male and non-Kuwaiti PCPs had higher odds of reporting adequate self-perceived knowledge and diagnostic confidence, and males higher treatment confidence](sex-nationality-odds-ipi-knowledge-confidence.md) — related
+- [The gender association with distress reverses direction after adjustment: females show higher unadjusted severe distress but lower adjusted odds](gender-distress-direction-reversal-after-adjustment.md) — related

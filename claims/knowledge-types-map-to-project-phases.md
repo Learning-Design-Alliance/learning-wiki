@@ -9,6 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-17
 sources:
   - id: lassen-2021
     resource: "https://doi.org/10.1119/perc.2021.pr.lassen"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The study concludes that managerial and domain knowledge can develop when choosing or proposing a project, domain and nature-of-science knowledge when executing it, and new knowledge when creating a final deliverable. [→ Lassen 2021](#lassen-2021)

@@ -70,3 +70,4 @@ Exploratory descriptive subgroup analysis by baseline tertiles (33rd and 67th pe
 - [Effects of AI-assisted peer teaching are largest for students with low baseline knowledge](ai-assisted-peer-teaching-largest-effect-low-baseline.md) — reports the opposite
 - [The CRI-HT gain difference between baseline subgroups is not statistically significant](aisp-cri-ht-subgroup-gain-not-significant.md) — related
 - [Overall knowledge gains did not differ significantly between SAM and control groups in either study](sam-overall-gains-not-significant.md) — related
+- [Exploratory post hoc analysis suggests larger GPT-associated retention benefits for lower-performing students](custom-gpt-lower-tier-retention-benefit.md) — reports the opposite

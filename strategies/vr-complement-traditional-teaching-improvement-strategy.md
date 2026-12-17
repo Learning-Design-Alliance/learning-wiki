@@ -62,6 +62,7 @@ The article's forward-looking recommendations combine a caution and an improveme
 - [Combine virtual simulation experimental teaching with real experiments so the two complement each other in experimental courses](combine-virtual-simulation-with-real-experiments.md)
 - [Develop and use AI-supported virtual patients that combine communication and examination skills](ai-supported-vp-development-recommendation.md)
 - [Promote combined online, offline, intracurricular and extracurricular teaching modes rather than fully replacing offline education](promote-combined-online-offline-teaching-modes.md)
+- [During disrupted clinical education, use digital simulations and online lectures for theory, combined with targeted self-learning and enhanced instructor feedback, to complement rather than replace hands-on clinical training](digital-learning-complement-hands-on-clinical-training.md)
 
 ## Examples
 -

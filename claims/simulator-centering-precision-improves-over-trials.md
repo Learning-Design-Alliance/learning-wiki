@@ -47,3 +47,4 @@ Within-group analysis of 20 third-year dental students performing eight simulato
 ## Related Claims
 - [Mean angulation deviation fell from the initial attempt to the fourth attempt while the virtual angulation guide was active, and accuracy did not progress after the guide was removed, in one uncontrolled pre-post study](angulation-improves-only-with-virtual-guide.md) — related
 - [Simulator-trained students show significantly better centering than novices on the resin model but do not reach experienced practitioners' level](simulator-group-centering-better-than-novice-not-experienced.md) — related
+- [AR-guided training reduces mean positional error of hand placement, with the largest gains in the initially most complex positions](ar-training-reduces-positional-error.md) — related

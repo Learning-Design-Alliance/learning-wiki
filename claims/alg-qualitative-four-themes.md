@@ -53,3 +53,4 @@ Inductively coded thematic analysis of the optional open-ended survey responses 
 - [Students who started ALG virtually (Class of 2024) were significantly more confident contributing in person than students who started in person (Class of 2023)](virtual-first-cohort-more-confident-in-person.md) — related
 - [Chi-square analysis finds no significant difference between virtual and in-person ALG cohorts on education, participation, or teamwork](no-significant-difference-virtual-in-person-alg-cohorts.md) — related
 - [Students in both conditions rank in-class instructor-facilitated activities as more influential to learning than at-home work, regardless of phase](in-class-activities-ranked-more-influential-both-conditions.md) — related
+- [Students completing both PBL and TBL report mixed positive and negative perceptions of each format, valuing TBL's immediate feedback and teamwork and PBL's personalized facilitation](mixed-student-perceptions-tbl-pbl.md) — related

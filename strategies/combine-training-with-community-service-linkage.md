@@ -52,6 +52,7 @@ The article's central recommendation is that "combining a targeted physician pra
 ## Related Strategies
 
 - [Train an interprofessional workforce for dementia care coordination and care transitions](interprofessional-dementia-care-coordination-training.md)
+- [Offer flexible, accessible geriatrics teaching formats (microlearning, e-learning, case-based videoconferencing) during postgraduate training](flexible-geriatrics-teaching-forms-postgraduate.md)
 
 ## Examples
 -

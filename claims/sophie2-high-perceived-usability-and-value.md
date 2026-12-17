@@ -76,3 +76,5 @@ Exit-survey Likert results from the 59 completers of the two-session self-servic
 - [Students rated the automated testing station very positively, with mean scores of 5.3/6 for instructional organisation and 5.0/6 for usability](students-rate-automated-bls-testing-positively.md) — related
 - [Participants reported the case study format and small-group interaction were effective and engaging for learning RAI concepts](case-study-format-engagement-effectiveness.md) — related
 - [SOPHIE participants reported significantly greater perceived improvement in their communication skills than controls (4.31 vs 3.83 on a 5-point scale)](sophie-higher-perceived-skill-improvement.md) — related
+- [Participants rate the AR childbirth simulator favorably on usability and educational value](positive-perception-ar-birth-simulator.md) — a narrower finding that bears on this claim
+- [Medical students report high satisfaction, perceived helpfulness and relevance for an AI-based simulated patient exercise, with mean ratings above 5 on a 1–6 scale](ai-simulated-patient-high-feasibility-ratings.md) — related

@@ -50,3 +50,4 @@ Within-subjects repeated-measures ANCOVA of the pointing task in a VR navigation
 - [VGL support speeds up pointing responses for spatial retrieval](vgl-speeds-pointing-responses.md) — related
 - [Without a global reference, participants rely on the most central local landmark as a compass substitute](central-landmark-compass-substitute.md) — related
 - [Physical guidance reduces pointing error during low-vision navigation in older adults, indicating better spatial learning with a guide](physical-guide-improves-older-adult-low-vision-spatial-learning.md) — related
+- [AR-guided training reduces mean angular error, with the largest reductions in positions requiring precise thumb–index opening](ar-training-reduces-angular-error.md) — related

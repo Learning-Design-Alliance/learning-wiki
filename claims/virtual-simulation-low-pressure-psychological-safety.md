@@ -88,3 +88,4 @@ Focus group participants described accessing high-fidelity simulation from home 
 - [Virtual patient simulations enhance nursing students' critical thinking and clinical reasoning by enabling independent high-stakes clinical judgments in safe scenarios](virtual-simulations-enhance-clinical-reasoning.md) — related
 - [Real or simulated clinical contexts enabled safe experiential learning of pharmacotherapy skills](simulated-clinical-contexts-experiential-pharmacology.md) — related
 - [Learner confidence and comfort improved after remotely facilitated simulation without significant differences between facilitation types](remote-facilitation-confidence-improves.md) — related
+- [In limited-resource clinical settings, psychological safety in simulation functions as a necessary compensatory mechanism for hierarchies and risk that inhibit learner action](psychological-safety-compensatory-mechanism-simulation.md) — related

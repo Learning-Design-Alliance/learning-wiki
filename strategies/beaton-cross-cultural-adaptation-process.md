@@ -41,6 +41,7 @@ The study adapted GRAS from Dutch to Danish following the process suggested by B
 
 - [Translate and culturally adapt an assessment instrument following the ISPOR Task Force process with originator approval](ispor-translation-cultural-adaptation-strategy.md)
 - [Five-step cross-cultural adaptation procedure: forward translation, back-translation, expert committee review, pre-test, and test-retest](five-step-questionnaire-cross-cultural-adaptation.md)
+- [Cross-cultural adaptation procedure combining two-round Delphi expert judgment, semantic pilot testing, and preliminary psychometric evaluation](delphi-semantic-pilot-cross-cultural-adaptation-strategy.md)
 
 ## Examples
 -

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-17
 sources:
   - id: laura-ríos-2019
     resource: "https://doi.org/10.1119/perc.2018.pr.rios"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In the interviews, students quickly identified discrepancies but did not propose probable causes to motivate revisions, opting for iterative revisions and measurements with intermittent comparisons before describing a cause post hoc. [→ Laura Ríos 2019](#laura-rios-2019)

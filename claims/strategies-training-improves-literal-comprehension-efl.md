@@ -51,3 +51,7 @@ Quasi-experiment with two intact grade-ten classes (N=71) in a Mojokerto vocatio
 - [Reading strategies training also improves inferential reading comprehension of elementary-proficiency EFL vocational students](strategies-training-improves-inferential-comprehension-efl.md) — related
 - [ANOVA showed a significant difference in reading comprehension posttest performance among the three strategy groups](anova-significant-posttest-difference-three-groups.md) — related
 - [Genre-based reading instruction produces significantly higher reading posttest scores than traditional instruction for Iranian female high school EFL learners](gbi-outperforms-traditional-reading-instruction-iranian-high-school.md) — related
+- [CBLT significantly improves literal reading comprehension relative to conventional instruction after controlling for pretest scores](cblt-improves-literal-comprehension.md) — related
+- [CBLT significantly improves inferential reading comprehension relative to conventional instruction after controlling for pretest scores](cblt-improves-inferential-comprehension.md) — related
+- [CBLT produces a significant multivariate effect on EFL students' combined literal, inferential, and critical reading comprehension after controlling for pretest scores](cblt-multivariate-effect-reading-comprehension.md) — related
+- [Within the CBLT group, literal and inferential comprehension improved significantly from pretest to posttest while critical comprehension did not](cblt-within-group-gains-mixed-across-levels.md) — related

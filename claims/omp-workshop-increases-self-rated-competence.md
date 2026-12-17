@@ -53,3 +53,4 @@ Pre/post survey comparison using Wilcoxon rank sum test in Stata 15.1 with signi
 - [Implementation of the OMP was hindered mainly by lack of time and workload, and facilitated by alignment with existing practice, workplace atmosphere and laminated reminder cards](omp-implementation-barriers-facilitators.md) — related
 - [DEFT condenses the one-minute preceptor from five microskills to four by merging the two feedback steps](deft-condenses-omp-five-to-four-microskills.md) — related
 - [An OMP-based preceptor education program produced no statistically significant change in preceptor nurses' clinical core competency (CCCP) or communication competence (GICC-15) scores](omp-pep-no-significant-cccp-gicc-change.md) — related
+- [Most student ultrasound tutors report pre-teaching training that was provided predominantly by experienced student tutors](ultrasound-tutor-training-mainly-by-peers.md) — related

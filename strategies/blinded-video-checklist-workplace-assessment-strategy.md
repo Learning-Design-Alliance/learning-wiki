@@ -38,7 +38,8 @@ The study video-recorded each resident's real-patient cannulation with the ultra
 - ultrasound-guided radial artery cannulation proficiency
 
 ## Related Strategies
-- 
+
+- [Prioritize targeted, stepwise training on real-time ultrasound-guided needling skills (guidance, tip confirmation, monitored injection)](stepwise-training-realtime-ultrasound-needling.md)
 
 ## Examples
 -

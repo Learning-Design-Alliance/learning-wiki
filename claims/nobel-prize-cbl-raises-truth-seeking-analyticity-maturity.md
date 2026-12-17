@@ -55,3 +55,4 @@ Inter-group unpaired t-tests on post-semester CTDI-CV subscales in the same 70-s
 - [Only the Jigsaw method improved critical thinking dispositions, overall and across truth-seeking, open-mindedness, systematicity, self-confidence, inquisitiveness and maturity of judgment; Group Investigation improved only inquisitiveness](jigsaw-improves-ct-dispositions-group-investigation-not.md) — related
 - [CCTDI subscale improvements favour non-traditional methods on six of seven dispositions, with maturity not reaching significance](cctdi-subscales-favour-non-traditional-methods.md) — related
 - [HOTS-oriented teaching improves disposition towards critical thinking subscales including truth-seeking, open-mindedness, self-confidence, and maturity](hots-teaching-improves-ct-dispositions.md) — related
+- [The intervention group outperformed the control group on all seven CCTDI subscales, including truth-seeking and analyticity](cctdi-seven-subscales-significant.md) — related

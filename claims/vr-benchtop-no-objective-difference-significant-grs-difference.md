@@ -49,3 +49,4 @@ The review reports, citing Middleton et al., a comparison of VR-trained versus b
 - [Objective metrics are used more frequently in simulated environments, while GRS and checklists are used with actual patients](context-preference-objective-simulated-subjective-patients.md) — reports the opposite
 - [Virtual reality training improves economy-of-movement and error global rating scores compared with no additional training in one RCT](vrt-improves-grantcharov-grs-domains.md) — related
 - [No longitudinal studies or RCTs demonstrate that AI-acquired skills transfer to the operating room](no-longitudinal-evidence-ai-skill-transfer-or.md) — related
+- [Emerging evidence supports transfer of VR-acquired skills to intraoperative and cadaveric performance, though it remains limited](emerging-transfer-evidence-vr-skills-clinical.md) — related

@@ -54,6 +54,7 @@ The article recommends recurrent competency-based in-service training so that ex
 - [Develop a well-planned, legally binding, long-term CBE reform strategy with cooperation among the MoH's three human resource departments](legally-binding-cbe-reform-strategy.md)
 - [Introduce systematic dementia-specific education or training for all health care staff, including support staff](systematic-dementia-specific-education-all-staff.md)
 - [Provide sufficient workplace time to address national guidelines and develop competences, treating this as a supervisor's task](supervisor-time-to-address-guidelines-strategy.md)
+- [Strengthen dementia-specific certification through scenario-based modules, workplace assessment, and continuing education](dementia-specific-certification-reform-strategy.md)
 
 ## Examples
 -

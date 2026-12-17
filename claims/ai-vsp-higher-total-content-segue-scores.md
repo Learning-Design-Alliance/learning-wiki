@@ -53,3 +53,6 @@ Between-group comparison in the RCT (n = 82 analyzed). The article reports moder
 - [Students training with AI-VSPs give more positive and fewer negative feedback comments than traditional SP students](ai-vsp-more-positive-feedback-comments.md) — related
 - [Hybrid simulation-based training yields higher post-intervention suturing skill scores than routine mannequin training (P = 0.013, Cohen's d > 0.80)](hybrid-simulation-higher-suturing-scores-than-routine-training.md) — related
 - [Most SEGUE communication skills (18/25) did not change significantly from pre-test to post-test after software-based training, and use of inducing questions declined, in one group with no comparison group](software-training-most-skills-no-improvement.md) — related
+- [Training frequency was positively associated with SEGUE score improvement (r = 0.41, P = 0.012)](vsp-training-frequency-correlates-with-score-gain.md) — related
+- [Residents' SEGUE total scores rose significantly from pre-test to post-test in one uncontrolled pre-post study after a 4-week VSP-based training program (dz = 1.70)](vsp-training-improves-resident-segue-total-scores.md) — related
+- [VSP training improved Content (task-completeness) items far more than Process (sustained-empathy) items (dz = 1.84 vs dz = 0.63)](content-process-divergence-vsp-segue.md) — related

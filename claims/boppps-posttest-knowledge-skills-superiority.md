@@ -9,6 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: khalafi-ali-2026
     resource: "https://doi.org/10.1186/s12909-026-08696-9"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` The BOPPPS group scored significantly higher than the control group on post-test pre-anesthesia care knowledge (d = 0.99, p < 0.001). [→ Khalafi Ali 2026](#khalafi-ali-2026)
@@ -59,3 +60,6 @@ Between-group independent t-test comparison in a two-group pre-test–post-test 
 - [Nursing students taught with the 7E instructional model during clinical probation earned higher theoretical knowledge, practical skills and total course scores than students taught with traditional teaching](7e-model-higher-course-grades-nursing-probation.md) — related
 - [Interactive learning students significantly outperformed traditional learning students on the post-test after adjusting for pre-test scores](interactive-posttest-outperforms-traditional.md) — related
 - [Experimental-group students scored higher on the comprehensive final examination total and its noun-interpretation section than control-group students](boppps-higher-final-exam-noun-interpretation-scores.md) — related
+- [Undergraduate occupational therapy interns taught with a multi-component BOPPPS-CBL programme scored significantly higher on post-test theoretical knowledge than interns receiving traditional lecture-based learning](boppps-cbl-higher-post-test-theoretical-knowledge-ot-interns.md) — related
+- [Undergraduate nursing students completing the EducaPlay gamified digital assessment package scored higher on an immediate post-assessment case-based learning test than students completing traditional paper-based assessment](educaplay-higher-case-based-learning-score.md) — related
+- [Nursing students taught via OFC+CBL achieved slightly higher post-test knowledge scores than a historical on-site SBL control group](ofc-cbl-slightly-higher-posttest-knowledge-than-sbl.md) — related

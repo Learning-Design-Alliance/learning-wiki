@@ -51,3 +51,4 @@ Questionnaire survey in a simulated role play within a regular communication cou
 - [Teachers rated the physical strain of wearing the OSS significantly higher than standardised patients and students did](oss-physical-strain-teachers-higher.md) — related
 - [Students perceived the GPT-based virtual patient encounters as realistic and easy to converse with](ai-virtual-patient-perceived-realistic.md) — related
 - [Expert evaluation found the virtual patient realistic and immediate ACT feedback increased therapists' awareness of intervention choices](expert-evaluation-realism-and-feedback-awareness.md) — related
+- [Simulated encounters with older adults of different ages raise students' awareness of individualized needs, including the digital divide](sp-awareness-real-world-geriatric-challenges.md) — related

@@ -61,3 +61,4 @@ Unadjusted comparisons across participant characteristics in the 931-nurse surve
 - [Previous multi-casualty experience, years in service, education level and age do not measurably affect triage accuracy or retention](background-variables-no-effect-on-triage-accuracy.md) — related
 - [Baseline knowledge differed by age and education level, but pre-to-post change scores did not significantly differ between demographic subgroups in a single-group pre-post study of an e-learning course](baseline-demographic-differences-no-subgroup-effect-differences.md) — related
 - [Confidence and task motivation differ significantly across demographic subgroups in non-parametric comparisons](confidence-motivation-differences-familiar-word-problems.md) — related
+- [Bivariate analyses link regional economic level, parental status, willingness to train, and experience to good SECD practice rates](bivariate-secd-practice-characteristics.md) — related

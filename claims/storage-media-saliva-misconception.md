@@ -50,3 +50,4 @@ Discussion of questionnaire item Q1 on storage media among the 304 respondents: 
 - [Nursing students rarely identify recommended transport media for an avulsed tooth, favoring cotton or tissue (25.3%) over milk (5.4%) or saliva (2%)](nursing-students-avulsed-tooth-storage-media-poor.md) — related
 - [Residents know avulsed-tooth storage media well but only 29.3% identify the correct 2-week splinting duration](tdi-knowledge-storage-media-strong-splinting-gap.md) — related
 - [Students' weakest knowledge areas are replantation timing and appropriate transport media for avulsed teeth](weakest-areas-replantation-and-transport-medium.md) — related
+- [Only 28.3% of surveyed emergency physicians identified cold milk as the most suitable readily available storage medium for an avulsed permanent tooth, and 34.5% reported no prior knowledge](ed-physicians-avulsion-storage-medium-gap.md) — related

@@ -28,7 +28,8 @@ A World Health Organization framework for improving student health and well-bein
 - [Including a community component is associated with significantly higher social and emotional adjustment effect sizes in whole school interventions](../claims/community-component-moderates-sel-outcomes.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [Whole School Approach to school-based mental health and wellbeing](whole-school-approach-to-school-based-mental-health-and-wellbeing.md)
 
 ## Key Sources
 - Long SJ, Littlecott H, Hawkins J, Eccles G, Fletcher A, Hewitt G, Murphy S, Moore GF. (2020). Testing the “Zero‐Sum Game” Hypothesis: An Examination of School Health Policies and Practices and Inequalities in Educational Outcomes. Journal of School Health. https://doi.org/10.1111/josh.12889

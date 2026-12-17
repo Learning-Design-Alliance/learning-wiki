@@ -51,3 +51,4 @@ Two-level path modelling of between-teacher differences in lesson-diary teaching
 - [Teachers' growth mindset is positively associated with their self-efficacy (r = .180)](teacher-growth-mindset-self-efficacy-association.md) — related
 - [Student-oriented goals do not fully mediate the linkages between personal motivation and instructional practices](student-oriented-goals-partial-not-full-mediation.md) — related
 - [Student-oriented mastery goals positively predict teachers' mastery-based teaching practices (interestingness, cognitive stimulation, individualization, collaboration)](student-oriented-mastery-goals-predict-mastery-practices.md) — related
+- [Increases in cognitive stimulation predict relative academic growth from Grade 1 to Grade 5](cognitive-stimulation-change-predicts-academic-growth.md) — related

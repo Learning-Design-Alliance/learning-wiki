@@ -18,7 +18,7 @@ sources:
 # Peer Assessment
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 25 claims (12 for, 12 mixed, 1 against) · 24 studies (9 causal, 6 associational, 3 quant-synthesis, 2 qualitative, 2 design, 1 review, 1 theoretical), `q1`–`q4` · 6 of 24 report an effect size · 21 claims rest on one study
+> **Evidence** · 27 claims (14 for, 12 mixed, 1 against) · 25 studies (9 causal, 6 associational, 3 quant-synthesis, 3 design, 2 qualitative, 1 review, 1 theoretical), `q1`–`q4` · 6 of 25 report an effect size · 23 claims rest on one study
 
 ## Description
 Peer assessment is the element in which learners evaluate the work or reasoning of peers against shared criteria. It is useful when the goal is both better feedback for the work and stronger learner judgment about quality.
@@ -66,6 +66,8 @@ Peer assessment is the element in which learners evaluate the work or reasoning 
 - [After the practice-video intervention, student rating distributions shifted significantly toward the lower end on most Lab 4 rubric items](../claims/practice-videos-shifted-peer-ratings-lower-lab4.md) [~W] — attached 2026-11-17 from Shih-Yin Lin et al. (2014), which proposed "Practice-video calibration intervention in the Fall 2013 MOOC offering".
 - [Students rated the fairness of their own marking and the benefit of peer assessment highly while reporting difficulty and moderate pressure in assessing peers' works](../claims/peer-assessment-perception-ratings-statistical-methods-course.md) [~W] — attached 2026-11-18 from Kristanto (2018), which proposed "Exelsa Moodle workshop module for technology-enhanced pre-instructional peer assessment".
 - [Anonymous peer review supports perceived competence: students perceived improved work quality, critical thinking and workplace skills, with noted difficulties](../claims/anonymous-peer-review-perceived-competence.md) [+W] — attached 2026-11-19 from Petersen et al. (2021), which proposed "Anonymous peer review assessment option on the open-source Sakai platform".
+- [App rules limiting full marks and capping repeated marks, with anonymity and averaging, were perceived by a majority of students to reduce friendship marking](../claims/peera-friendship-marking-mitigation.md) [+W] — attached 2026-12-17 from Mohammad Hirman Melissa et al. (2026), which proposed "PeerA: a mobile app for anonymous weekly peer assessment in PBL groups with anti-bias grading rules".
+- [First-year medical students accept app-based anonymous peer assessment in PBL, with over two-thirds agreeing to implementation and finding the app easy to use](../claims/peera-student-acceptance-pbl.md) [+W] — attached 2026-12-17 from Mohammad Hirman Melissa et al. (2026), which proposed "PeerA: a mobile app for anonymous weekly peer assessment in PBL groups with anti-bias grading rules".
 
 ## The evidence by question
 
@@ -87,6 +89,7 @@ Peer assessment is the element in which learners evaluate the work or reasoning 
 - Learners score peer work with a rubric and justify their ratings.
 - [Moodle Workshop module](../products/moodle-workshop-module.md): Moodle's Workshop activity, which distributes submissions for anonymous peer and teacher marking against a scheme
 - [iLAP (Interactive Learning and Assessment Platform)](../products/ilap-interactive-learning-and-assessment-platform.md): a platform for assignment submission, rubric-based peer assessment and performance monitoring
+- [Implement anonymous app-based peer assessment in PBL using mark limits, averaging and structured final-week feedback](../strategies/anonymous-app-peer-assessment-pbl-strategy.md)
 
 ## Key Sources
 - Topping, K. J. (1998). Peer assessment between students in colleges and universities. *Review of Educational Research, 68*(3), 249-276. [https://doi.org/10.3102/00346543068003249](https://doi.org/10.3102/00346543068003249)

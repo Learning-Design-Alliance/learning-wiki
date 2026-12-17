@@ -81,3 +81,4 @@ LLM-classified ChatGPT conversation logs from treated students, complemented by 
 - [Students most commonly used LLMs for understanding concepts and debugging, with debugging equally dominant at 70% usage](llm-usage-patterns-concepts-debugging.md) — related
 - [Students perceived the AI Hub as most helpful for understanding concepts and completing homework, and were more ambivalent about its effect on grades and studying](ai-hub-helpfulness-concepts-homework-grades.md) — related
 - [Debugging code was the most common use of genAI among student groups, but its efficiency meant students skipped learning to identify errors themselves](genai-debugging-most-common-use-efficiency-tradeoff.md) — related
+- [Nursing students most often use generative AI for homework assistance, knowledge expansion, and course preparation](ai-learning-tasks-nursing-survey.md) — related

@@ -53,6 +53,7 @@ The article's methodological recipe: generate a preliminary indicator pool from 
 - [Develop training content systematically from a literature review plus semistructured interviews with patients, healthcare professionals and counselling experts](needs-based-training-development-interviews-literature.md)
 - [Multi-stage instrument development combining a systematic review, Delphi expert rounds and teacher consultation](ecaq-multi-stage-item-development-strategy.md)
 - [Use a consensus-based Delphi process with piloting and expert feedback to develop and refine an instructional or appraisal instrument](delphi-consensus-instrument-development-strategy.md)
+- [Cross-cultural adaptation procedure combining two-round Delphi expert judgment, semantic pilot testing, and preliminary psychometric evaluation](delphi-semantic-pilot-cross-cultural-adaptation-strategy.md)
 
 ## Examples
 -

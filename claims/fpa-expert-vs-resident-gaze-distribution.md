@@ -49,3 +49,5 @@ Percentage of cumulative fixation time per AOI across the two sessions, shown in
 - [Both leaders spent approximately 80% of scenario time fixating on predefined relevant areas](fpa-leaders-80-percent-fixation-relevant-areas.md) — related
 - [Gaze-overlay review during debriefing revealed residents' failures to verify critical information, indicating projection and comprehension failures](gaze-overlay-debriefing-reveals-sa-failures.md) — related
 - [Experts show fewer and longer fixations than residents during ECG interpretation, indicating more targeted visual search](experts-fewer-longer-fixations-ecg.md) — related
+- [Expert regional anaesthesia practitioners show more efficient gaze behaviour, with fewer and longer fixations on key areas of interest, than novices in simulated procedures](experts-fewer-longer-fixations-regional-anaesthesia.md) — related
+- [Translation of eye tracking from simulation to clinical regional anaesthesia practice remains extremely limited, with only one study touching patient care and none collecting intra-procedural patient gaze data](eye-tracking-simulation-to-bedside-gap.md) — related

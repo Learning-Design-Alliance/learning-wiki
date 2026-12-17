@@ -75,3 +75,4 @@ Univariate meta-regression investigating sources of the moderate heterogeneity i
 - [A seven-station virtual OSCE showed Cronbach's alpha of 0.67 across stations, with no station deletion improving alpha](virtual-osce-cronbach-alpha-067.md) — related
 - [Cronbach's alpha is below 0.7 for every competency scale, which the authors attribute to the heterogeneity of SJT domains](sjt-cronbach-alpha-below-07-per-competency.md) — related
 - [First impression ratings formed a moderately internally consistent scale across MMI stations (α = 0.71), about equal to the internal consistency of MMI performance ratings (α = 0.69)](fir-internal-consistency-alpha-071.md) — related
+- [The OSCE total score correlates moderately with the post-course knowledge test (r = 0.38), supporting combined use of OSCE and MCQ](osce-total-score-correlates-with-knowledge-test.md) — related

@@ -67,3 +67,7 @@ Cross-sectional survey of EM residency program directors; barriers reported in t
 - [Barriers to integrating physics into the pharmacy curriculum include lack of interdisciplinary collaboration, limited faculty physics expertise, and insufficient laboratory resources](physics-pharmacy-integration-barriers.md) — related
 - [Availability of QISE faculty expertise varies sharply across institutions, shaping what curricula programs can offer](qise-faculty-expertise-inequity.md) — a narrower finding that bears on this claim
 - [Laboratory space, instruments, and funding were the biggest obstacles to implementing ACBL](acbl-implementation-resource-challenges.md) — related
+- [A large majority of neurocritical care fellowship programs want to increase simulation training in their curricula](ncc-programs-want-more-sbme.md) — related
+- [Organizational constraints (resource availability, workload, time) are key barriers to implementing NIV training programs](organizational-barriers-niv-training-implementation.md) — related
+- [Faculty protected time, funding, and mentorship are the leading reported barriers to expanding simulation in neurocritical care fellowships](sbme-barriers-time-funding-mentorship.md) — related
+- [Nearly all responding US neurocritical care fellowship programs use simulation-based medical education in fellow training](ncc-fellowships-mostly-use-sbme.md) — related

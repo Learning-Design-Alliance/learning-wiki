@@ -73,6 +73,9 @@ The review recommends that future research prioritize standardized and validated
 - [Design critical procedure simulation studies with larger samples, evidence-based benchmarks, and translational outcomes](design-recommendations-procedure-retention-research.md)
 - [Prioritize methodologically sound research on long-term effectiveness, other outcomes, cost-effectiveness, and untested forms of digital education for communication skills training](future-research-needs-communication-digital-education.md)
 - [Future physical examination instruction research should compare CAI with F2F across more health professions, assess both knowledge and skill retention, and attend to educational design differences](cai-pe-future-research-recommendations.md)
+- [Direct future empathy-intervention research toward longitudinal designs, multidimensional measurement, cost-effectiveness, and mechanism exploration](future-empathy-research-priorities-strategy.md)
+- [Prioritize adequately powered studies of clinical transfer, standardized validation frameworks, and curricular integration for VR orthopedic training](future-vr-orthopedic-research-priorities-strategy.md)
+- [Prioritise prospective simulator-score validation studies and controlled training studies to establish predictive and translational validity](prospective-validation-and-controlled-training-studies-strategy.md)
 
 ## Examples
 -

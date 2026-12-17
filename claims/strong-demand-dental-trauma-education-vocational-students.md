@@ -52,3 +52,6 @@ Descriptive results from the 333-student survey (Table 3): 299 students (89.8%) 
 - [Attendance at dental-injury classes shows no statistically significant difference in TDI-KNOW scores (66.51% vs 63.14%, p = 0.09)](no-significant-difference-attendance-dental-trauma-classes.md) — related
 - [Most undergraduate nursing students believe they have insufficient knowledge about dental trauma (79.8% self-report inadequate knowledge)](nursing-students-self-report-insufficient-dental-trauma-knowledge.md) — related
 - [70% of nursing students would attend an educational program on dental trauma](nursing-students-willing-attend-dental-trauma-education.md) — related
+- [Specific training in dental first aid was largely absent, and most professionals felt insufficiently trained to manage dental trauma](dental-first-aid-training-absent-primary-care.md) — related
+- [77.2% of emergency physicians were unaware of any validated standardized dental trauma documentation tool and only 2.8% reported using one](ed-physicians-unaware-documentation-tools.md) — related
+- [Most primary healthcare professionals surveyed demonstrate low knowledge of dental trauma management](low-dental-trauma-knowledge-primary-care-valencian.md) — related

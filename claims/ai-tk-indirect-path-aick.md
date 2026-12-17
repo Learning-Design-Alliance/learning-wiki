@@ -71,3 +71,4 @@ AI-TPACK-SEM path analysis (N=412) showing AI-TCK's standardized path "β = 0.79
 - [Teaching beliefs are negatively associated with AI-TCK and AI-TPK and show no significant effect on AI-TK, suggesting excessive teaching beliefs may impede AI-TPACK advancement](teaching-beliefs-negative-aick.md) — related
 - [Content knowledge is not significantly associated with self-perceived knowledge in any technology-integrated GenAI domain](content-knowledge-not-associated-genai-integration.md) — related
 - [Teachers' post-TaL technology knowledge is not significantly associated with their technology content knowledge.](tk-tck-correlation-null.md) — related
+- [Ash the Advocate made gains in TK, TPK, and TCK self-efficacy through mastery and vicarious experiences, social persuasion, and psychological states, including successful use of a field data collection app](ash-advocate-tk-tpk-tck-gains.md) — related

@@ -60,3 +60,4 @@ Subgroup analysis by ECE type in the meta-analysis. All three modalities were si
 - [Early clinical exposure in undergraduate dental education shows evidence of effectiveness in knowledge, psychomotor skills, and affective domains](ece-dental-effectiveness-cognitive-psychomotor-affective.md) — related
 - [Digital teaching of clinical skills improves medical trainees' assessment outcomes compared with other formats, with a pooled mean difference of 1.93](digital-clinical-skills-teaching-assessment-outcome-md-1-93.md) — related
 - [Children with spina bifida (with hydrocephalus) score significantly below controls in reading and mathematics meta‐analyses](spina-bifida-lower-reading-math-pooled-scores.md) — related
+- [Simulation and immersive technology interventions show a moderate, statistically significant positive effect on self-reported empathy in healthcare learners (pooled SMD = 0.43)](simulation-immersive-tech-moderate-empathy-effect.md) — related

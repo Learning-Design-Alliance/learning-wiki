@@ -50,3 +50,4 @@ Frequency analysis of checklist ratings for the 61 students across three semeste
 - [A higher proportion of students reached the excellent performance level with the feedback-equipped device than without it](feedback-device-more-excellent-level-cpr.md) — related
 - [The RFPETM group had a far larger proportion of students rated excellent (69.77%) on final scores than the TPETM group (4.62%)](rfpetm-excellent-final-score-proportion-69-77-percent.md) — related
 - [PBL students achieve significantly higher excellent-rate proportions on EBERs-ISH theoretical assessments than LBL students, with no significant differences in good or fail rates](pbl-higher-theoretical-excellent-rate-ebers-ish.md) — related
+- [Twenty of 30 integrated-arm residents reached the 'excellent' clinical-skills threshold versus one and zero in the other arms](excellent-clinical-skills-threshold-integrated-arm.md) — related

@@ -117,3 +117,4 @@ Manual error analysis found missed nuanced evidence mainly in long learning acti
 - Agent failures recur across later tasks: 81.0% of verified failures in a 500-task run are semantically related to at least one later failure — related
 - [The quality of retrieval errors changed over the year: operand errors increased while operation and operand-repetition errors nearly disappeared, and errors shifted toward the multiplication odd-even pattern](retrieval-error-quality-shift-multiplication.md) — related
 - [Hallucinations in GenAI occur with non-negligible frequency and increase with the complexity and specificity of queries](genai-hallucination-frequency-increases-with-query-complexity.md) — related
+- [Omission is the characteristic failure mode of AI-generated hospital summaries and is invisible to page-only review](omission-characteristic-error-ai-summaries.md) — related

@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Participants showed statistically significant increases in GBS self-efficacy composite scores from pretraining to posttraining to 3-month follow-up, F(2, 725) = 520.37, p < .01. [→ Cate 2015](#cate-2015)

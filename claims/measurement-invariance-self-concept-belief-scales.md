@@ -54,3 +54,4 @@ Longitudinal measurement invariance tests (configural, metric, scalar) across T1
 - [Measurement invariance of the cognitive load, adaptability, and innovation model holds across teacher subgroups](cl-measurement-invariance-teacher-subgroups.md) — related
 - [Measurement invariance of the C-Scale-I across education levels is supported by ΔCFI and ΔSRMR criteria](c-scale-i-measurement-invariance-education-level.md) — related
 - [Measurement invariance of literacy-skill latent variables held at the metric level but not the scalar level across instructional conditions](metric-invariance-held-scalar-did-not.md) — related
+- [Measurement instruments showed measurement invariance across gender, permitting multigroup SEM comparison](measurement-invariance-gender-stem-sem.md) — related

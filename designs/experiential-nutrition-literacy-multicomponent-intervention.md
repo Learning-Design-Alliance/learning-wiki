@@ -50,7 +50,9 @@ The intervention integrates four modules described in Table 1: experiential clas
 - [Experiential Learning](../principles/experiential-learning.md)
 
 ## Related Designs
+
 - [Experiential Learning Cycle](../patterns/experiential-learning-cycle.md)
+- [Curriculum-embedded Service-Learning sequence for nutrition education: diagnostic phase, supervised school interventions, and community feedback with reflection](sl-nutrition-education-course-embedded-sequence.md)
 
 ## Examples
 -

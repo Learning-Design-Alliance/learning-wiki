@@ -55,3 +55,6 @@ Pearson correlation computed on the same forty participants' posttest scores. Th
 - [Speaking proficiency scores rose significantly from pretest to posttest among Egyptian EFL university students after self-regulated strategy instruction, in a one-group pre-posttest quasi-experiment](srl-strategy-instruction-improved-speaking-proficiency-egyptian-efl.md) — related
 - [Research shows a significant negative correlation between foreign language listening anxiety and listening proficiency](listening-anxiety-negative-correlation-proficiency.md) — related
 - Foreign language classroom anxiety correlates negatively with English exam performance among Thai secondary students — related
+- [Eight weeks of emotion regulation training was associated with a multivariate group difference in adjusted speaking anxiety, academic engagement, and oral performance among Chinese undergraduate EFL learners](ert-efl-multivariate-outcome-association.md) — related
+- [Emotion regulation training was associated with higher oral performance after baseline adjustment in Chinese undergraduate EFL learners](ert-efl-oral-performance-improvement.md) — related
+- [Emotion regulation training was associated with lower speaking anxiety after baseline adjustment in Chinese undergraduate EFL learners](ert-efl-speaking-anxiety-reduction.md) — related

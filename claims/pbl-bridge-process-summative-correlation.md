@@ -52,3 +52,4 @@ Pearson correlation analysis of process-oriented and summative assessment scores
 - [Self-reported internal assessment scores show high concordance with verified academic records](self-reported-scores-concordance-transcripts-ghana.md) — related
 - [Semester grades correlate strongly with practical carving test scores (r = 0.775)](semester-grades-practical-test-correlation.md) — related
 - [Student engagement (SCEQ) correlated positively with theoretical test scores in both cohorts](sceq-correlates-theoretical-scores-both-cohorts.md) — related
+- [The OSCE total score correlates moderately with the post-course knowledge test (r = 0.38), supporting combined use of OSCE and MCQ](osce-total-score-correlates-with-knowledge-test.md) — related

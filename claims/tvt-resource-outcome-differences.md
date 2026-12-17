@@ -54,3 +54,5 @@ Register-based comparison of resource-consumption outcomes for trainee operation
 - [Mean hospital length of stay did not differ between resident-performed SILS and traditional LC groups.](resident-sils-length-of-stay-similar-traditional-lc.md) — reports the opposite
 - [Patients operated on by early-trained urologists spent significantly less time in hospital after ureterorenoscopy](early-trained-operators-shorter-postoperative-hospitalization.md) — reports the opposite
 - Postoperative complications and hospital stay do not differ between ESSQS-qualified and non-qualified surgeon groups — related
+- [Meta-analysis secondary outcomes: residents had shorter hospital stay and fewer surgical reinterventions, with no significant differences in operative duration, SSI, anastomotic leak, or postoperative ileus](meta-analysis-secondary-outcomes-los-reintervention.md) — related
+- [In the single-center cohort, resident-performed reversals had shorter operative times and hospital stays, and residents more often performed direct stoma closure](resident-reversals-shorter-operative-time-and-stay.md) — reports the opposite

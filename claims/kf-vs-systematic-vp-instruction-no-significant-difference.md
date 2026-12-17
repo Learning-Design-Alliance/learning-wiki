@@ -52,3 +52,4 @@ Intention-to-treat analysis of a quasi-randomized parallel-group trial (n = 56 a
 - [Virtual patients more effectively improve skills than traditional education (pooled SMD=0.90)](vp-traditional-skills-advantage.md) — reports the opposite
 - [VR-trained students outperformed control students in all three assessed competency modules in both assessment modes](vr-cataract-three-module-subscore-advantage.md) — reports the opposite
 - [Trial arms were a priori homogeneous on the control topic of gastrointestinal hemorrhage](trial-arm-homogeneity-control-topic.md) — related
+- [Knowledge/retention outcomes favored AI-enhanced virtual patients in all studies measuring them (3/3), though based on few studies](ai-vp-knowledge-retention-favor-ai.md) — related

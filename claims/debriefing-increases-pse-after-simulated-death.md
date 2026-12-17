@@ -9,6 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-17
 sources:
   - id: weiss-anne-2017
     resource: "https://doi.org/10.1186/s12909-017-0944-x"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students' self-rated PSE scores progressed significantly between the end of the simulated sequence and the end of the debriefing. [→ Weiss Anne 2017](#weiss-anne-2017)
@@ -48,3 +49,4 @@ PSE was measured with an adapted MSLQ eight-item Likert questionnaire before the
 - [Exposing undergraduate medical students to the unexpected death of a simulation manikin does not negatively affect their perceived self-efficacy for managing sudden-death situations](simulated-mankin-death-no-pse-harm.md) — related
 - [A specific prebriefing warning of possible manikin death makes no significant difference to students' perceived self-efficacy compared with a conventional prebriefing](death-prebriefing-no-pse-difference.md) — related
 - [Debriefing intensified the emotional impact of the death simulation and enabled participants to process their feelings](debriefing-intensifies-death-simulation-impact.md) — related
+- [Prior experimental evidence on simulated death is divided and drawn almost exclusively from novice learners, pointing to developmental stage as the critical moderator](simulated-death-evidence-divided-novice-learners.md) — related

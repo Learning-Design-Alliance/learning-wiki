@@ -58,3 +58,4 @@ Pairwise meta-analysis found "no significant difference in the average item disc
 - [ChatGPT can complete multiple-choice exams to a very high standard, across disciplines and including image- and data-based questions](chatgpt-high-performance-mcq-exams.md) — related
 - [Item parameters of homework and online-exam items differ only insignificantly between resource-usage classes, and no performance quartile benefited or was harmed by online resource use](item-parameters-and-quartiles-null-usage-effects.md) — related
 - [Mid-difficulty questions discriminate best between students, while very easy questions show attenuated discrimination](mid-difficulty-questions-discriminate-best.md) — related
+- [Both models showed suboptimal item discrimination, generating too-easy questions concentrated in the Introduction and Clinical Examination chapter](llm-mcq-suboptimal-discrimination-too-easy-items.md) — reports the opposite

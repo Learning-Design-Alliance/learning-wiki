@@ -53,3 +53,4 @@ Exploratory Mann–Whitney U subgroup analyses of demographic variables against 
 - [Firemen's triage accuracy scores rose significantly from pre-test to post-test immediately after one hour of SALT triage training, in one uncontrolled pre-post study](one-hour-salt-training-improves-firemen-triage-accuracy.md) — related
 - [Trauma card-based group training produces no significant difference in triage improvement compared with direct instruction](trauma-cards-no-difference-versus-direct-instruction.md) — related
 - [Students' previous experience with CL shows no significant association with reported positive outcomes in PE interventions](prior-cl-experience-no-association-outcomes.md) — related
+- [SEGUE score improvement did not differ significantly by PGY level, specialty, or educational background in exploratory subgroup analyses](no-subgroup-differences-segue-improvement.md) — related

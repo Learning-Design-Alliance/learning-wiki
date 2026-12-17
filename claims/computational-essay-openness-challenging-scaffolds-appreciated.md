@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students reported that the open-ended task design made it hard to choose a topic and that the project felt almost too open at the start. [→ Tor Ole B. Odden and Marcos D. Caballero 2020](#tor-ole-b-odden-and-marcos-d-caballero-2020)

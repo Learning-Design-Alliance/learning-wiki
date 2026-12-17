@@ -52,3 +52,4 @@ Best hierarchical model result. The AME shows "female students have a 7% higher 
 - [Gender differences in first-attempt pass rates run in opposite directions for written versus clinical postgraduate medical examinations](gender-pass-odds-opposite-written-clinical.md) — related
 - [Male medical students report higher confidence in anatomy knowledge than female students](male-gender-anatomy-confidence.md) — reports the opposite
 - [Multivariable regression confirms gender and university as independent predictors of knowledge score](regression-gender-university-predictors-knowledge-syria.md) — related
+- [The gender association with distress reverses direction after adjustment: females show higher unadjusted severe distress but lower adjusted odds](gender-distress-direction-reversal-after-adjustment.md) — related

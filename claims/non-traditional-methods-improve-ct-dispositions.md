@@ -69,3 +69,4 @@ Meta-analysis using random effects model (RevMan 5.2) of eight CCTDI datasets fr
 - [Mobile video online learning improved nursing staff's critical thinking more than lecture-based teaching (d = 0.38)](mvola-improves-critical-thinking.md) — a narrower finding that bears on this claim
 - [Team-based mixed reality CPR simulation increased critical thinking disposition in nurses compared with written CPR materials](mr-team-cpr-simulation-critical-thinking-increase.md) — related
 - [For CT disposition, randomized samples, online instruction, and medium-term intervention show stronger effects, and short-term intervention is non-significant](pbl-ct-disposition-moderators.md) — related
+- [At baseline the control group had significantly higher critical thinking disposition than the PBL group, while baseline social problem-solving did not differ](baseline-group-differences-pharmacy-pbl-study.md) — related

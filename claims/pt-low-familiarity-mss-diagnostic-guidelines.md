@@ -49,3 +49,4 @@ Cross-sectional survey of 337 certified Israeli PTs conducted January–August 2
 - [Israeli PTs show moderate MSS knowledge (69.6 ± 13.3/100) but low screening and treatment skills (30.7 ± 19.9/100)](pt-moderate-knowledge-low-mss-skills.md) — related
 - [PTs with prior MSS familiarity had significantly higher knowledge, skills, attitudes and beliefs, and interprofessional collaboration than those without](mss-familiarity-higher-competency.md) — related
 - [Participants were mostly novices in the targeted concept (Anscombe's Quartet) but reported some domain-specific familiarity with numerical and graphical representations](participants-novice-anscombes-quartet.md) — related
+- [Instructors and students show moderate-to-low familiarity with NbS and perceive it mainly as direct interaction with nature](nbs-familiarity-moderate-low-nature-interaction.md) — related

@@ -81,6 +81,7 @@ The article recommends weaving EI training into existing courses with objectives
 - [Integrate support practices such as tutoring, learning communities, supplemental instruction, experiential learning, and early intervention into the introductory astronomy curriculum](integrate-support-practices-into-astro101-curriculum.md)
 - [Combine personal intelligences in EI teaching: cooperative group work plus individualized tutor relations](combine-interpersonal-intrapersonal-ei-teaching.md)
 - [Embed emotional exploration in subject content and use experiential practices such as journaling, role-playing, and project-based learning](cross-disciplinary-emotional-literacy-practices.md)
+- [Embed digital intelligence competencies throughout authentic clinical learning activities rather than as a separate technical module](embed-digital-intelligence-in-authentic-clinical-activities.md)
 
 ## Examples
 -

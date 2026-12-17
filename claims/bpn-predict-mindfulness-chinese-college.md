@@ -52,3 +52,4 @@ Structural equation modeling of survey data from 355 college students at Henan J
 - [Satisfaction of basic psychological needs is positively associated with autonomous motivation, with competence the strongest predictor](basic-needs-satisfaction-autonomous-motivation.md) — related
 - [Basic psychological need satisfaction is strongly associated with learning engagement among medical undergraduates](need-satisfaction-strongly-associated-learning-engagement.md) — related
 - [Academic self-efficacy does not significantly mediate or directly predict successful academic identity in this model](self-efficacy-no-mediation-academic-identity.md) — related
+- [Basic psychological need satisfaction showed no significant direct effect on academic outcomes (β = 0.074, p = 0.054)](bpn-no-direct-effect-on-outcomes.md) — related

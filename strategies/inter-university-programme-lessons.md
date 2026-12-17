@@ -50,6 +50,7 @@ The article distils implementation lessons: "the existence of a shared scientifi
 - [Six program-building actions: gathering subject-matter experts, institutional commitment, industry relationships, laboratory resources, assessment mechanisms, and faculty cluster hires](six-actions-building-qise-programs.md)
 - [Implement large-scale team training through local ownership with ongoing central support and multi-level backing](national-local-ownership-team-training-implementation.md)
 - [Balance online delivery with maximised face-to-face engagement across a distributed multi-campus programme](online-lecture-face-to-face-campus-balance.md)
+- [Reintroduce a PBL tutor course and sustain faculty development and inter-institutional cooperation to support PBL under resource constraints](pbl-tutor-course-reintroduction-strategy.md)
 
 ## Examples
 -

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: weak
 newest_evidence: 2013
+source_checked: 2026-12-17
 sources:
   - id: hunziker-s-2013
     resource: "https://doi.org/10.1186/1471-227X-13-8"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i1` small
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i1` Across participants, overall perceived stress/overload correlated negatively with hands-on time (r=−0.18). [→ Hunziker S 2013](#hunziker-s-2013)

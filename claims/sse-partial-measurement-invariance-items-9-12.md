@@ -59,3 +59,4 @@ Multi-group measurement invariance testing across the two language groups (Table
 - [The CAPS-14 shows configural and full metric invariance, partial scalar invariance, and structural invariance across middle and high school students](caps14-measurement-invariance-grade-levels.md) — related
 - [The UDA-adapted justification scale was minimally more accessible, showing measurement invariance across gender, reading literacy, socioeconomic status and intelligence groups](uda-assessment-more-accessible-justification-scale.md) — related
 - [Measurement invariance of literacy-skill latent variables held at the metric level but not the scalar level across instructional conditions](metric-invariance-held-scalar-did-not.md) — related
+- [Measurement instruments showed measurement invariance across gender, permitting multigroup SEM comparison](measurement-invariance-gender-stem-sem.md) — related

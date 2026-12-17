@@ -57,3 +57,4 @@ In the same randomized clerkship comparison, Pt-test Section D median scores wer
 - [CBL combined with BOPPPS yields higher theoretical knowledge scores than traditional LBL in oral and maxillofacial surgery master's students](cbl-boppps-higher-theoretical-knowledge-scores.md) — related
 - [BOPPPS teaching model improves theoretical scores in Fundamentals of Nursing compared with traditional teaching](boppps-improves-theoretical-scores-fundamentals-nursing.md) — related
 - [Experimental-group students scored higher on the comprehensive final examination total and its noun-interpretation section than control-group students](boppps-higher-final-exam-noun-interpretation-scores.md) — related
+- [Nursing students taught via OFC+CBL achieved slightly higher post-test knowledge scores than a historical on-site SBL control group](ofc-cbl-slightly-higher-posttest-knowledge-than-sbl.md) — related

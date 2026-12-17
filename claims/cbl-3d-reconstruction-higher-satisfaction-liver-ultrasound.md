@@ -74,3 +74,4 @@ In this single-center RCT, 60 residents were randomized 1:1 after a pre-course t
 - [The experimental group expressed higher satisfaction than the control group across five learning outcomes, with statistically significant differences](experimental-group-higher-satisfaction-five-outcomes.md) — related
 - [DPC group rated clinical thinking, satisfaction, and other questionnaire items higher than the traditional group](dpc-higher-self-evaluation-satisfaction.md) — related
 - [CSP-CBL students rated the future value of the knowledge learned and the meeting of their learning needs significantly higher than TSP-CBL students, with no between-group difference in overall satisfaction or willingness to reuse the model](csp-cbl-higher-future-value-learning-needs-satisfaction.md) — related
+- [Integrated-arm residents report the highest satisfaction on all five items, with a consistent Exp.2 > Exp.1 > control ranking](satisfaction-ranking-integrated-arm-highest.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-17
 sources:
   - id: ma-x-2022
     resource: "https://doi.org/10.3389/fmed.2022.975229"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i3` large
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Compared with LBL, BOPPPS teaching significantly improves final knowledge examination scores with a large effect (SMD 1.56, 95% CI 1.24–1.89). [→ Ma X 2022](#ma-x-2022)
@@ -50,3 +51,5 @@ Meta-analysis of 37 included studies (2,568 BOPPPS vs 2,481 LBL students) using 
 - [BOPPPS teaching significantly improves skill scores compared with lecture-based learning in Chinese medical education (SMD 1.15)](boppps-improves-skill-scores-vs-lbl.md) — related
 - [CBL is the highest-ranked strategy for enhancing medical students' theoretical test scores, with CBL, PBL, SBL and FC each significantly outperforming LBL](cbl-highest-ranked-theoretical-test-scores-nma.md) — related
 - [BOPPPS teaching significantly improves final examination scores compared with traditional teaching in undergraduate clinical and health education](boppps-improves-final-examination-scores.md) — related
+- [CBL improves medical students' clinical skills scores more than LBL (pooled SMD 1.24, 5 RCTs)](cbl-improves-clinical-skills-smd-1-24.md) — related
+- [CBL improves medical students' theoretical knowledge scores more than LBL (pooled SMD 0.93, 10 RCTs)](cbl-improves-theoretical-knowledge-smd-0-93.md) — related

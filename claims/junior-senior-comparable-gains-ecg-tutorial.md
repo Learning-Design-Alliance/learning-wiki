@@ -48,3 +48,4 @@ Comparison of junior (N=84) and senior (N=119) students in the randomised study.
 - [Junior students retain more ECG interpretation skill gain than senior students when measured against baseline](junior-students-greater-pre-to-retention-gain.md) — reports the opposite
 - [ECG diagnostic accuracy scores rose from Test 1 to Test 2 with case vignettes in one uncontrolled pre-post study: residents (d = 0.59) more than senior (d = 0.38) or junior students (d = 0.29)](vignette-gains-increase-with-training-level.md) — related
 - [A standalone web-based ECG tutorial significantly improves medical students' ECG interpretation test scores immediately after training](web-ecg-tutorial-improves-post-test-scores.md) — related
+- [Senior pulmonology residents score higher than junior residents on ventilatory management knowledge at baseline](senior-residents-higher-baseline-ventilation-scores.md) — related

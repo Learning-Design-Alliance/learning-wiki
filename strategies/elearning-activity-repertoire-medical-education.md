@@ -52,6 +52,9 @@ The editorial enumerates the e-learning activity types available in medical educ
 - [Add interactive features — quizzes, gamified modules, and simulated clinical scenarios — to future versions of skills-training software](future-interactive-features-quizzes-gamification-scenarios.md)
 - [Design and implement VS teaching with simplified interfaces, multimodal feedback, multilingual diverse case libraries, pre-training, and controlled VR session lengths](vs-design-recommendations-strategy.md)
 - [Expand the VSP case library, stratify difficulty, and add richer interactivity and non-verbal cue capture](expand-vsp-case-library-and-nonverbal-cues.md)
+- [Offer flexible, accessible geriatrics teaching formats (microlearning, e-learning, case-based videoconferencing) during postgraduate training](flexible-geriatrics-teaching-forms-postgraduate.md)
+- [Three-phase pathway for stage-aligned AI-supported nutritional-care education: microlearning, virtual case libraries, and multimorbidity simulation](three-phase-stage-aligned-ai-education-pathway.md)
+- [Design AI-enhanced virtual patients starting from the intended reasoning outcome, matching AI role to instructional function](ai-vp-design-outcome-first-strategy.md)
 
 ## Examples
 -

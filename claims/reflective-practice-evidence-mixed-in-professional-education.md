@@ -130,3 +130,4 @@ A meta-analysis of controlled experiments testing reflective interventions inten
 - [Reflection did not affect academic writing performance and did not interact with instructional method](reflection-no-effect-academic-writing-performance.md) — reports the opposite
 - [Entering medical students already hold an adequate view of medical professionalism but still need to present a deeper level of self-reflection](entrants-hold-professionalism-view-need-deeper-reflection.md) — related
 - [Integrating structured formative assessment into peer-assisted learning produced significant group × time interactions favoring the intervention group on all primary outcomes](pal-fa-group-time-interactions-all-outcomes.md) — related
+- [Narrative synthesis: AI feedback benefits vary by outcome measure, with significant gains on some task-specific measures but not others](narrative-synthesis-mixed-task-outcomes.md) — a narrower finding that bears on this claim

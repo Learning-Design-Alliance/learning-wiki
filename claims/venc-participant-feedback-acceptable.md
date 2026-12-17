@@ -57,3 +57,5 @@ Six-month follow-up survey on a 1-to-5 Likert scale completed by participants in
 - [Students perceive the Energy Skate Park simulator as easy to use](energy-skate-park-high-perceived-usability.md) — related
 - [Positive outcome rates with specifically developed apps are similar to those of prior general m-learning surveys](specific-apps-results-similar-to-general-surveys.md) — related
 - [Students rated the platform highly usable and realistic, though only a minority gave realism the highest rating](openphys-ease-realism-ratings.md) — related
+- [First-year medical students accept app-based anonymous peer assessment in PBL, with over two-thirds agreeing to implementation and finding the app easy to use](peera-student-acceptance-pbl.md) — related
+- [Residents most valued repeatable practice convenience (82.9%) and targeted feedback (71.4%), while insufficient emotional realism was the most cited limitation (60.0%)](qualitative-themes-vsp-acceptability.md) — related

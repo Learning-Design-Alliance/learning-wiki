@@ -73,3 +73,4 @@ Meta-analysis of 28 studies comparing TBL and LBL final examination scores in me
 - [Students in a problem-based learning class showed higher academic achievement in a postgraduate research methods course than students in a lecture-based learning class](pbl-higher-achievement-research-methods-quasiexperiment.md) — related
 - [Post-class quiz scores were significantly higher in the DDBOO group than in the LBL group](ddboo-higher-post-quiz-scores.md) — related
 - [TBL and lecture-based learning showed no significant difference in immediate post-class test scores (ITT1)](tbl-itt1-no-immediate-advantage.md) — reports the opposite
+- [Final exam knowledge scores do not differ significantly between students completing PBL only and students completing PBL plus TBL in a first-year postgraduate medical renal block](tbl-pbl-comparable-exam-scores-pilot.md) — related

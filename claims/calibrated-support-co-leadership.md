@@ -136,3 +136,4 @@ Contrast finding from the same reflection analysis: when staff assumed too much 
 - [Emerged and distributed leadership appeared alongside assigned leadership, taking the forms of substitution and distribution](emerged-distributed-leadership-substitution-distribution.md) — related
 - [Collaboration between colleges and hospital staff promoted effective training and learning](school-hospital-collaboration-emonc-training.md) — related
 - [JUTLP scholarship shifted from studying students as passive objects of research toward students as active, agentic participants, partners and leaders](jutlp-shift-passive-objects-to-agentic-partners.md) — related
+- [Simulation temporarily reconfigures social and professional roles, enabling junior learners to practice explicit communication, leadership, and collaboration](simulation-social-reconfiguration-collaborative-learning.md) — related

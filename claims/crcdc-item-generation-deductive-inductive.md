@@ -72,3 +72,5 @@ Inductive item generation from conventional content analysis (Graneheim and Lund
 - [A needs-assessment process combining literature review, interviews with 360 nurses, and a two-round Delphi survey finalized 21 educational topics for C-ICU nurses](needs-assessment-finalized-21-topics.md) — related
 - [Semi-structured interviews identified nurses' palliative care learning needs that informed the design of the educational sessions](interviews-informed-session-design.md) — related
 - [Qualitative analysis of student interviews revealed 12 subcategories across specialized skill, scientific research ability, and comprehensive qualities](qualitative-student-outcomes-three-domains.md) — related
+- [Fieldwork with 20 ICU nurses yielded four conceptual categories comprising eight subcategories of CDCC](cdcc-fieldwork-four-categories-eight-subcategories.md) — related
+- [Theoretical-phase synthesis of 26 publications identified four preliminary conceptual domains of delirium-care competence](cdcc-theoretical-phase-four-domains.md) — related

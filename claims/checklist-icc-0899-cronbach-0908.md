@@ -50,3 +50,4 @@ Inferential reliability analysis in SPSS version 21.0 using absolute agreement I
 - [Three independent expert instructors reached exceptionally high inter-rater reliability when grading 1200 bash exam responses, establishing a reliable human reference standard](expert-triad-high-inter-rater-reliability-bash-grading.md) — related
 - [Inter-assessor agreement on OSCE scores is substantial, with a pooled intraclass correlation coefficient of 0.77](pt-osce-icc-assessors-substantial.md) — related
 - [The SEHS-P covitality scale showed excellent whole-scale reliability (α = 0.908) in this young neurodiverse sample](sehs-p-reliability-young-nd-children.md) — related
+- [The 17-item pharmacopuncture OSCE checklist shows excellent inter-rater reliability within each rater pair (ICC = 0.972 and 0.986)](pharmacopuncture-osce-checklist-excellent-icc.md) — related

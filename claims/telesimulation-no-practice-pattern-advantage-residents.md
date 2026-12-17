@@ -48,3 +48,4 @@ Pilot cluster randomized trial (NCT04519216) randomizing rotation blocks of pedi
 ## Related Claims
 - [Both telesimulation and videoconferencing didactics produced sustained gains in clinical lactation self-efficacy with no significant between-group difference](lactation-self-efficacy-gains-both-arms.md) — related
 - [All residents, regardless of education format, increased self-reported lactation practice patterns at 2 weeks post-education](practice-patterns-increase-two-weeks-both-arms.md) — related
+- [In the cluster-level sensitivity analysis of the primary outcome, the difference was not statistically significant (exact P = 0.333), indicating limited inferential resolution with two clusters per arm](cluster-level-sensitivity-analysis-not-significant.md) — related

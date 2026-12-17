@@ -50,3 +50,4 @@ Six multiple-choice knowledge test (60 points total) administered pre and post i
 - [Knowledge-test scores improved for emergency medical knowledge (60% to 72%) and CB-EMS knowledge (2% to 40%), while language skills stayed high (94% to 95%)](knowledge-test-gains-cb-ems.md) — related
 - [Post-test RSI distribution shifted upward relative to pre-test (median 0.28 vs 0.22), with nearly all post-test upper-quartile points above the pre-test upper whisker](rsi-post-test-distribution-shift-upward.md) — related
 - [Post-training knowledge improvement was larger in the video-enhanced group (median 1.0 vs 0.5 points) but not statistically significant](video-training-knowledge-gain-not-significant.md) — related
+- [Perceived interaction with educational content increased in the EducaPlay condition while remaining unchanged in the traditional condition](educaplay-interaction-content-increase.md) — related

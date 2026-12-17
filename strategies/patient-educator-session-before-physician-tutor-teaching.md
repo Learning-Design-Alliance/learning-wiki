@@ -49,7 +49,8 @@ The article recommends: "Course directors and curriculum planners could honour a
 - [Teaching musculoskeletal examination skills by trained patient educators produced no significant OSCE score difference compared with physician teaching](../claims/patient-educators-no-osce-difference.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Embed a brief illness-script template within existing case-based teaching rather than introducing a separate course](embed-illness-script-template-case-based-teaching.md)
 
 ## Examples
 -

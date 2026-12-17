@@ -57,3 +57,4 @@ Structural equation modeling with bootstrapping (5000 samples) in Amos, controll
 - [Executive functions partially mediate the relationship between cardiorespiratory fitness and grammar, spelling, and vocabulary grades](ef-mediate-crf-gsv-grades.md) — related
 - [Self-locomotor exploration partially mediates the relation between walking age and spatial language production](self-locomotor-exploration-mediation-spatial-language.md) — related
 - [Changes in gross motor skills accounted for approximately 25% of the intervention effect on mathematical performance](gross-motor-skills-accounts-25-percent.md) — related
+- [The cognitive-stimulation mediation pathway is domain-specific: the stimulation–achievement association held for literacy but not numeracy](stimulation-achievement-link-literacy-not-numeracy.md) — related

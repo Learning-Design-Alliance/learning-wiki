@@ -60,3 +60,9 @@ Cross-sectional online survey of 333 students from 16 programs across 7 Turkish 
 - [70% of nursing students would attend an educational program on dental trauma](nursing-students-willing-attend-dental-trauma-education.md) — related
 - [Most future schoolteachers value first-aid training and are willing to include BLS content in lessons with their students](teachers-willing-to-teach-bls.md) — related
 - [Across international surveys, avulsion-management knowledge scores are consistently lower than scores for other dental trauma](avulsion-scores-lower-than-other-trauma-internationally.md) — related
+- [Specific training in dental first aid was largely absent, and most professionals felt insufficiently trained to manage dental trauma](dental-first-aid-training-absent-primary-care.md) — related
+- [Only 28.3% of surveyed emergency physicians identified cold milk as the most suitable readily available storage medium for an avulsed permanent tooth, and 34.5% reported no prior knowledge](ed-physicians-avulsion-storage-medium-gap.md) — related
+- [Emergency physicians reported low self-perceived competence: 66.2% rated their theoretical knowledge inadequate and 46.2% reported no practical skills](ed-physicians-low-self-perceived-competence.md) — related
+- [77.2% of emergency physicians were unaware of any validated standardized dental trauma documentation tool and only 2.8% reported using one](ed-physicians-unaware-documentation-tools.md) — related
+- [Knowledge gaps were most pronounced for intrusion injuries, with 58.0% of physicians reporting no prior knowledge and only 25.9% selecting the designated approach](intrusion-injury-knowledge-gap.md) — related
+- [Conceptual dental-trauma items showed high accuracy while operative, action-based items showed markedly low accuracy](conceptual-versus-operative-knowledge-gap-dental-trauma.md) — related

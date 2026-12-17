@@ -51,6 +51,7 @@ The article's practical contributions recommend institution-level ways to integr
 - [Use multiagent virtual patient frameworks as scalable, customizable alternatives to standardized patients in clinical communication training](multiagent-vp-alternative-to-standardized-patients.md)
 - [Adapt the blended online-PBL-CBL framework to other surgical disciplines and incorporate AI-assisted learning](adapt-blended-framework-other-disciplines-ai-future.md)
 - [Deploy LLM-driven virtual patients for scalable, standardized deliberate practice of psychiatric interviews](llm-virtual-patients-scalable-deliberate-practice.md)
+- [Use DeepSeek as a supplementary intelligent tutoring tool for text-based medical education dialogues](deepseek-intelligent-tutoring-medical-education-strategy.md)
 
 ## Examples
 -

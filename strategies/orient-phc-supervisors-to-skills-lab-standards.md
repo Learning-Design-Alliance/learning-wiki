@@ -44,7 +44,8 @@ Before the ECE attachment, supervising general practitioners were deliberately a
 - [Clerkship supervisors gave students with early PHC clinical experience more opportunities to perform clinical skills than their skills-laboratory-only peers.](../claims/supervisors-give-pt-more-performance-opportunities.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Co-teach preclinical medical students with a medical social worker and a general practitioner to introduce community-oriented and interprofessional perspectives before clinical clerkship](msw-gp-coteaching-preclerkship-strategy.md)
 
 ## Examples
 -

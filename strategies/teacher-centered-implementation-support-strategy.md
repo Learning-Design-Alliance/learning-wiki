@@ -52,6 +52,7 @@ The article concludes that tool selection should be guided by classroom context,
 - [Pursue inclusive digital strategies, educator professional development, and ethical AI governance for AI in adult education](inclusive-digital-strategies-ai-adult-education-policy.md)
 - [Employ trained teachers with adequate infrastructure to integrate e-labs into science lessons](teacher-training-infrastructure-e-lab-employment-strategy.md)
 - [Equip schools with technology infrastructure and provide professional development before implementing flipped classroom instruction](flipped-classroom-technology-and-pd-recommendations.md)
+- [Implement gamified digital assessment with orientation, facilitator preparation, and experience monitoring](educaplay-implementation-recommendations.md)
 
 ## Examples
 -

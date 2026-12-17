@@ -67,3 +67,4 @@ Psychometric analysis in Study 2, in which two postgraduate raters who received 
 - [Inter-rater reliability of expert rubric scoring was excellent for AP Physics 1 (all ICC > 0.90) and generally strong but more variable for AP Physics 2](expert-rubric-scoring-reliability-icc.md) — related
 - [Implementation of the three levels of inquiry was rated very good with high inter-observer reliability](three-levels-inquiry-implementation-very-good-reliability.md) — related
 - [The problem-solving level analysis framework's indicators were rated appropriate by experts (means above 2.7) with an inter-rater consistency coefficient of 0.882](framework-indicators-expert-rated-and-interrater-consistent.md) — related
+- [Assessment of simulated endoscopy performance shows high inter-rater reliability for success classifications and time measures](high-inter-rater-reliability-endoscopy-assessment.md) — related

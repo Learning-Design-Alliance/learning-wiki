@@ -55,7 +55,8 @@ A newly developed IPE module at the University Medical Center Magdeburg spanning
 5. **Structured debriefing** (reflect): [Debrief](../elements/debrief.md). Close the scenarios with structured debriefing led by experienced instructors.
 
 ## Related Designs
-- 
+
+- [Four-module scaffolded interprofessional education curriculum (Professionalism, Cultural Competency, Team Science, Person-Centered Care)](four-module-scaffolded-ipe-curriculum.md)
 
 ## Examples
 -

@@ -62,3 +62,4 @@ Repeated measures ANOVA in a two-arm randomized controlled trial of 41 trainee t
 - [Trainees showed greater communication practice improvements than practitioners](hds-trainees-greater-communication-gains.md) — related
 - [The didactic interventions on light and color produce a positive evolution in trainee teachers' teaching self-efficacy, with large increases in the percentage of students reporting competent levels](optics-interventions-increase-teacher-self-efficacy.md) — related
 - [Immediate and specific feedback in immersive VR significantly improved EFL learners' performance compared to no such feedback](immediate-specific-feedback-immersive-vr-improves-performance.md) — related
+- [Greater training extent and receiving training were associated with better self-rated preparation, but not with self-efficacy or teaching-skills preparation](training-extent-preparation-associations.md) — related

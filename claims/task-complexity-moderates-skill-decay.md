@@ -46,3 +46,4 @@ The review attributes this to Windsor et al's novice trainee VR simulator study 
 
 ## Related Claims
 - [No precise timeframe for surgical skill decay exists; reported onset ranges from 11 weeks to 2 years depending on task and study](retention-interval-timeframe-varies.md) — related
+- [Simulation-based rehearsal, cadaveric training, and deliberate practice can mitigate skill decay and accelerate skill reacquisition, but optimal retraining intervals remain poorly defined](simulation-cadaveric-deliberate-practice-mitigate-decay.md) — related

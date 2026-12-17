@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2013
+source_checked: 2026-12-17
 sources:
   - id: roberts-greg-2013
     resource: "https://doi.org/10.1002/rrq.47"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` Over three years, students randomized to the response-based, tiered condition outperformed business-as-usual students on overall reading achievement, with an unbiased Hedges's g of 0.26. [→ Roberts Greg 2013](#roberts-greg-2013)

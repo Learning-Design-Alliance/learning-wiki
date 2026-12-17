@@ -52,3 +52,6 @@ Quasi-experimental study of 72 fifth- or sixth-year medical students (27 app, 35
 - [Nursing students trained with a mobile clinical-skills app scored higher than controls on all nine clinical skills after one month](nursing-app-higher-scores-all-nine-skills.md) — related
 - [Students' online activity score on the mobile app showed a weak but significantly positive correlation with their final examination score](online-score-weak-positive-correlation-final-exam.md) — related
 - [Mid-term self-assessment did not significantly improve final CE-assessed APP total scores compared with control](self-assessment-no-final-app-score-difference.md) — related
+- [No between-group benefit of gamified mobile-based learning on key-feature examination performance](gamified-mobile-learning-no-key-feature-examination-benefit.md) — related
+- [Gamified mobile-based learning improves puzzle-based integrative diagnostic reasoning scores compared with routine internship training](gamified-mobile-learning-puzzle-based-integrative-reasoning-gain.md) — related
+- [Gamified mobile-based learning raises learning satisfaction among medical laboratory students compared with routine internship training](gamified-mobile-learning-higher-satisfaction-medical-laboratory-students.md) — related

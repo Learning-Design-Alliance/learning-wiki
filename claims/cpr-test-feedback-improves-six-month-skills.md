@@ -70,3 +70,4 @@ Item-level analysis of the 6-month Cardiff test in the same cluster randomised t
 - [Reflection immediately after CPR training increases willingness to intervene for a stranger, but the effect is not present at 6 months](reflection-stranger-willingness-short-term-only.md) — related
 - [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md) — related
 - [Adding video-debriefing to standard HBB training improved competence retention over 6 months post-training](video-debriefing-improved-hbb-competence-retention-6-months.md) — related
+- [Additional supervised scanning raised six-month practical performance versus control, but the difference was no longer significant at 12 months](supervised-scanning-benefit-fades-12-months.md) — related

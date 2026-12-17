@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-17
 sources:
   - id: dimitri-r-dounas-frazer-2017
     resource: "https://doi.org/10.1119/perc.2017.pr.024"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Four interviewed instructors reported that engaging students in iteration was not a goal of their activities, and three of them articulated a tension between the number of activities covered and the depth of engagement. [→ Dimitri R. Dounas-Frazer 2017](#dimitri-r-dounas-frazer-2017)

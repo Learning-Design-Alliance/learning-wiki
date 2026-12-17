@@ -78,3 +78,4 @@ Randomized controlled comparison (n = 20 per group) with blinded Mini-CEX raters
 - [Skills lab training improves medical students' OSCE examination performance compared with classic bedside training alone](skills-lab-training-improves-osce-performance.md) — related
 - [Final-year medical students trained with computer-based simulation performed more correct medical approaches across five emergency cases than traditionally trained students](cb-simulation-more-correct-approaches-emergency-cases.md) — related
 - [Mean clinical examination scores were lower for the video group than the bedside group on all assessed measures except Professionalism, with wider variability](video-group-lower-mean-scores-except-professionalism.md) — related
+- [Nursing interns receiving CBL combined with scenario simulation had higher post-internship clinical skills scores than those receiving conventional teaching](cbl-ss-higher-clinical-skills-nursing-interns.md) — related

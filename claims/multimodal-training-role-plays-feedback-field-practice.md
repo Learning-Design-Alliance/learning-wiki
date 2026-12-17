@@ -58,3 +58,4 @@ Thematic analysis of six focus group discussions with the ten CBR workers at thr
 - [‘Being in the patient's shoes’ is the only learning feature particularly linked to a specific modality: role-play](being-patient-role-play-empathy.md) — related
 - [Role-play with simulated patients and feedback were the most frequently used instructional methods for communicative competencies](dach-sp-roleplay-feedback-instruction.md) — related
 - [Lay health workers particularly valued the point-of-care tool as a reference during patient interactions and as a general reminder or training refresher](lhw-point-of-care-tool-reference-reminder.md) — related
+- [A co-taught session with case-based learning and peer role-play is associated with a large immediate self-reported increase in fourth-year medical students' understanding of medical social workers' roles](cotught-session-large-immediate-self-reported-msw-role-understanding-gain.md) — related

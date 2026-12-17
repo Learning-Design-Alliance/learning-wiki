@@ -66,3 +66,4 @@ Reliability and validity analysis based on the second-round importance ratings o
 - [The DOVCS checklist showed high internal consistency and moderate inter-rater reliability for assessing virtual consultation skills](dovcs-checklist-reliability.md) — related
 - [A pharmacist-specific Chinese-language Mini-CEX with nine domains achieved acceptable inter-rater reliability (0.7) after expert Delphi validation and evaluator workshops](pharmacist-chinese-mini-cex-reliability-0-7.md) — related
 - [Session-rating measures of therapy quality have unsatisfactory inter-rater reliability, unestablished validity, and narrow content](session-rating-measures-shortcomings.md) — reports the opposite
+- [Expert Delphi assessment yields favorable aggregated Aiken's V coefficients (0.92–0.95) for the adapted instrument, but complete item-level verification was not possible](aiken-v-content-validity-adapted-sl-instrument.md) — related

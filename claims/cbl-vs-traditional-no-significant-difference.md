@@ -50,3 +50,4 @@ Subgroup of seven RCTs comparing case-based learning with traditional/lecture-ba
 - [Case-based learning yields significantly higher psychology exam scores than lecture-based teaching, with a pooled Hedges' g of 0.68 under a random effects model](cbl-psychology-exam-scores-pooled-effect.md) — reports the opposite
 - [CBL is the highest-ranked strategy for enhancing medical students' theoretical test scores, with CBL, PBL, SBL and FC each significantly outperforming LBL](cbl-highest-ranked-theoretical-test-scores-nma.md) — reports the opposite
 - [High heterogeneity (I2=93%, p<0.00001) among the studies of case-based learning effectiveness](high-heterogeneity-i2-93-cbl-studies.md) — related
+- [CBL integrated with the PGEE syllabus significantly improved theoretical scores (pooled MD = 4.60, 95%CI 3.37–5.83) with high heterogeneity](cbl-pgee-syllabus-improves-theoretical-scores.md) — reports the opposite

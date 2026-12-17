@@ -53,3 +53,4 @@ Model-selection evaluation testing problem-solving accuracy of various LLMs with
 - [Neuro-symbolic feedback frameworks improved LLM translation accuracy only when the model received specific feedback on how to fix its responses; SymPy-based feedback barely improved performance](llm-modulo-specific-feedback-improves-equation-translation.md) — related
 - [The reasoning model o3-mini/low wins most often among judge models but does not significantly outperform the non-reasoning GPT-4o models](reasoning-model-no-significant-judge-advantage.md) — related
 - Scaling test-time compute improves LLM reasoning but shows diminishing returns and steeply escalating costs — related
+- [In a two-model pilot, subject-matter experts judged Claude 3.5 Sonnet's question formulation superior to GPT-4o's](claude-preferred-over-gpt4o-pilot.md) — related

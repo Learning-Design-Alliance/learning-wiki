@@ -64,6 +64,7 @@ The article frames haptic virtual reality simulation as a training tool that "co
 
 - [Simulation-based mastery learning (SBML) framework integrating constructivist and behavioral learning theories](sbml-constructivist-behavioral-framework-probing.md)
 - [Triadic teaching model integrating experiential learning, reflective practice, and deliberate practice within competency-based medical education](cbme-experiential-reflective-deliberate-practice-model.md)
+- [Deliberate practice, cognitive load, and scaffolding frameworks informing the simulation design](deliberate-practice-cognitive-load-scaffolding-ai-simulation.md)
 
 ## Examples
 -

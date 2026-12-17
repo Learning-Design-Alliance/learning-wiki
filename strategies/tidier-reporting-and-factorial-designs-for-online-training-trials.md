@@ -54,6 +54,7 @@ The review's future-work recommendations for strengthening the online training e
 - [Prioritize rigorous RCTs with retention tests and transfer measures before expanding distance simulation programs](rigorous-rcts-for-distance-simulation-retention-transfer.md)
 - [Future mLearning research agenda: validated measures, powered trials, theoretical grounding, LMIC and allied-health coverage, cost and retention data](mlearning-future-research-agenda.md)
 - [Future DGBL research agenda: RCTs, learning-dynamics comparisons, broader outcome areas, and traditional-teaching comparisons](dgbl-future-research-agenda-strategy.md)
+- [Future trials should use factorial or multi-arm designs and control for instructor effects before widespread implementation](future-multicentre-factorial-designs-boppps-cbl-strategy.md)
 
 ## Examples
 -

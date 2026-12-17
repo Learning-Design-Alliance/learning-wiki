@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-17
 sources:
   - id: guerrero-flores-2018
     resource: "https://doi.org/10.12973/eu-jer.7.4.953"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After 11 weeks of peer tutoring, the experimental group's final grade average range (140.21) exceeded the control group's (77.05), a statistically significant difference (z = -7.491, p < .05). [→ Guerrero Flores 2018](#guerrero-flores-2018)

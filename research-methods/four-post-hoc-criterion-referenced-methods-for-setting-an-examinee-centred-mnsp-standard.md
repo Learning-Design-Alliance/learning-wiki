@@ -26,7 +26,8 @@ The paper introduces four post hoc methods for setting the MNSP standard "approp
 - [The need for an MNSP-type standard is stronger where assessed traits are clearly multi-dimensional, and less important in narrowly defined or sequentially tested OSCEs](../claims/mnsp-need-stronger-in-multidimensional-contexts.md) [+W]
 
 ## Related Research Methods
--
+
+- [Cohen-type standard-setting method](cohen-type-standard-setting-method.md)
 
 ## Key Sources
 - Homer, M and Russell, J. (2021). Conjunctive standards in OSCEs: the why and the how of number of stations passed criteria. Medical Teacher, 43 (4). pp. 448-455. https://doi.org/10.1080/0142159X.2020.1856353

@@ -51,3 +51,5 @@ Experiment 2 separated Test 1 errors of omission from errors of commission in th
 - [Omission and commission errors in n-back tasks have different correlates and may represent different processes](nback-omission-commission-different-correlates.md) — related
 - [Post-test performance on Easier-to-Guess versus Harder-to-Guess Answer items favored the Explanation condition on Harder-to-Guess items, but not significantly](guessability-post-test-null-difference.md) — related
 - [Correct-answer feedback after errors greatly improves later recall, but feedback after correct responses makes essentially no difference](feedback-essential-only-after-errors.md) — related
+- [The commission tilt holds in the balanced-opportunity answer-key stratum (rate ratio 3.00) and does not change significantly with answer-key size](commission-tilt-balanced-opportunity-stratum.md) — related
+- [After opportunity standardization, LLM error direction on multiple-response items reverses from apparent omission dominance to a commission tilt (rate ratio 1.87)](opportunity-standardization-reverses-llm-error-direction.md) — related

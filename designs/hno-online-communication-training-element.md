@@ -53,7 +53,8 @@ The intervention consists of an asynchronous preparation video on communicative 
 5. **Patient and tutor feedback** (feedback): [Provide Feedback](../elements/provide-feedback.md). The simulated patient and tutor give feedback on the consultation.
 
 ## Related Designs
-- 
+
+- [Synchronous online practicum component with unfolding case studies, virtual simulations, procedure videos, and group debriefings with role-play](blended-nursing-practicum-online-component.md)
 
 ## Examples
 -

@@ -77,3 +77,4 @@ Thematic synthesis of limitations (Table 7). The review notes Parsons & Curry (2
 - [Teachers developed conceptual awareness of generative AI's probabilistic modeling and shifted from viewing AI as a static black box](teachers-conceptual-awareness-genai-probabilistic-modeling.md) — related
 - [A systematic review found 92% of GenAI tools used for supporting learning are transparent only to AI experts, not to educators, students, or other stakeholders](92-percent-genai-learning-tools-transparent-only-to-experts.md) — related
 - [Existing LLM-based educational innovations reach at most Tier 1 transparency, with none transparent to educators and parents](llm-education-innovations-low-transparency.md) — related
+- [Nursing students' top reported generative AI barriers are information accuracy, variable output quality, and medical terminology misunderstanding](ai-barriers-accuracy-terminology-nursing.md) — a narrower finding that bears on this claim

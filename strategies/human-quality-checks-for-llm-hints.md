@@ -56,6 +56,7 @@ The article recommends human oversight of LLM hint generation: its quality check
 - [Design AI tutoring copilots with human oversight, hallucination mitigation, and privacy safeguards](cotutor-human-oversight-hallucination-mitigation-strategy.md)
 - [Use embeddings for exploratory organization and human-in-the-loop review of student solutions, with external validation before any grading use](embeddings-exploratory-human-in-the-loop-review.md)
 - [Use LLM-generated isomorphic problems as supplemental instructional content with expert oversight, targeting distractor logic and narrative depth as future improvements](llm-problem-generation-supplemental-with-oversight.md)
+- [Deploy AI-generated questions only for formative self-assessment with structured expert review before use](expert-review-before-ai-question-deployment.md)
 
 ## Examples
 -

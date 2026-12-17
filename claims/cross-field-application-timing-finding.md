@@ -9,6 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2021
+source_checked: 2026-12-17
 sources:
   - id: alan-s-cornell-and-kershree-padayachee-2021
     resource: "https://doi.org/10.17159/2520-9868/i83a06"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The analysis found that application and cross-field integration of disciplinary knowledge is explicitly emphasised and addressed only from the second year of study, and foregrounded only in the higher degrees. [→ Alan S. Cornell and Kershree Padayachee 2021](#alan-s-cornell-and-kershree-padayachee-2021)

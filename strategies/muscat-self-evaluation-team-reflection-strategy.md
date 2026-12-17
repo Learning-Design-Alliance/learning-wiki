@@ -45,6 +45,7 @@ The article recommends using the MUSCAT both individually and in teams: professi
 ## Related Strategies
 
 - [Use the shared competency list as a team to identify unmet needs, guide clinical teaching, and shape training and assessment](team-shared-competency-list-unmet-needs.md)
+- [Use total and subscale scores of the COA-CBIC for nurses' self-assessment, professional development planning, and training evaluation](coa-cbic-self-assessment-professional-development.md)
 
 ## Examples
 -

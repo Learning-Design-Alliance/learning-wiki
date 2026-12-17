@@ -47,6 +47,7 @@ The primer presents "the lens of assessment for learning", a shift from viewing 
 ## Examples
 
 - [Teach self- and peer-assessment by starting with rubrics, then glows, then scaffolded grows](../strategies/glows-grows-peer-assessment-scaffolding.md)
+- [Integrate examination content into clinical teaching and align summative assessment content with clinical rotation objectives](../strategies/align-internship-content-with-pgee-requirements.md)
 
 ## Key Sources
 - Fusco, J., DiMaria, S., Yeadon, B., Kolodner, J., & Shell, A. (2025). Assessment During Collaborative Learning. Digital Promise. https://doi.org/10.51388/20.500.12265/252

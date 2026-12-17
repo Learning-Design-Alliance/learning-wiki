@@ -52,3 +52,4 @@ Focus group finding on characteristics determining the simulation's success. Pre
 - [The advance directive relieved participants of the decision to let the patient die but also evoked uncertainty and ambivalence](advance-directive-relieves-and-burdens.md) — related
 - [Leighton's recommendation of a death-specific prebriefing to protect perceived self-efficacy is not supported: warned and unwarned students showed no significant PSE difference](death-prebriefing-no-pse-difference.md) — related
 - [Exposing undergraduate medical students to the unexpected death of a simulation manikin does not negatively affect their perceived self-efficacy for managing sudden-death situations](simulated-mankin-death-no-pse-harm.md) — related
+- [Prior experimental evidence on simulated death is divided and drawn almost exclusively from novice learners, pointing to developmental stage as the critical moderator](simulated-death-evidence-divided-novice-learners.md) — related

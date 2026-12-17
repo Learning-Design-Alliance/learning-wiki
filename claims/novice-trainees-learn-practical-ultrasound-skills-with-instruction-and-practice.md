@@ -51,3 +51,4 @@ Authors' interpretation in the Discussion of their pre-post study results, in wh
 - [Ultrasound simulation training improves cognitive and psychomotor skills, provides continuous immediate feedback, and enables standardized reproducible assessment](simulation-benefits-ultrasound-training.md) — a broader claim this one bears on
 - [Trainees' self-rated confidence in performing obstetric ultrasound examinations rose significantly from pre-test to post-test after the simulation course, in one uncontrolled pre-post study](obstetric-sim-confidence-gain.md) — related
 - [Pre/post survey shows significant knowledge gain after the bilayer lab session](bilayer-lab-significant-knowledge-gain.md) — related
+- [Structured ultrasound training produces immediate improvements in knowledge and practical skills across healthcare learner populations](ultrasound-training-immediate-gains.md) — a broader claim this one bears on

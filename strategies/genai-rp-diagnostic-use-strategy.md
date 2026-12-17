@@ -56,6 +56,8 @@ The article recommends that institutions and instructors administer the GenAI-RP
 - [Institutional expert support and one-on-one matching to help faculty adopt digital education tools](faculty-one-on-one-matching-digital-adoption-strategy.md)
 - [Administer a brief self-report cultural competence battery at baseline to tailor training and raise student self-awareness](baseline-cultural-competence-battery-tailoring-strategy.md)
 - [Use baseline questionnaires prior to educational interventions to identify problem areas for targeted CME](baseline-questionnaires-before-cme-strategy.md)
+- [Use the CEI-HAIPCPs to identify training needs, support differentiated continuing education, and evaluate competency-based training](cei-haipcps-training-needs-strategy.md)
+- [Tailor institutional AI support strategies to educators' perceived support profiles](tailored-institutional-support-strategies-ai-teaching.md)
 
 ## Examples
 -

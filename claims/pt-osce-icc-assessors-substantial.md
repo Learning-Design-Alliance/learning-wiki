@@ -108,3 +108,9 @@ Random effects meta-analysis of intraclass correlation coefficients between OSCE
 - [Two blinded independent assessors showed satisfactory agreement when scoring suturing performances](suturing-assessment-interrater-agreement.md) — related
 - [Checklists showed superior interrater reliability to global rating scales in a high-fidelity pediatric simulation assessment](checklists-superior-interrater-reliability-global-ratings.md) — related
 - [Rater agreement on the performance test was moderate (ICC 0.69) and the two raters differed significantly on Reporter and Manager elements](rater-agreement-and-rater-differences-rime-elements.md) — related
+- [Assessment of simulated endoscopy performance shows high inter-rater reliability for success classifications and time measures](high-inter-rater-reliability-endoscopy-assessment.md) — related
+- [Agreement between trained near-peer examiners in the brief OSCE is moderate to good, but falls from good to moderate after organ means are subtracted](near-peer-examiner-agreement-moderate-to-good.md) — related
+- [The 17-item pharmacopuncture OSCE checklist shows excellent inter-rater reliability within each rater pair (ICC = 0.972 and 0.986)](pharmacopuncture-osce-checklist-excellent-icc.md) — a narrower finding that bears on this claim
+- [Assessment instruments show excellent internal consistency and inter-rater reliability in the feasibility study](simulator-assessment-reliability-excellent.md) — related
+- [Individual total scores from two peer-assessed OSCE stations are not reliable enough for consequential decisions about learners, regardless of agreement between examiners](two-station-osce-total-scores-insufficient-reliability.md) — related
+- [The OSCE total score correlates moderately with the post-course knowledge test (r = 0.38), supporting combined use of OSCE and MCQ](osce-total-score-correlates-with-knowledge-test.md) — related

@@ -52,7 +52,8 @@ A three-tier instructional pattern combining online pre-class materials, in-clas
 5. **Post-class consolidation** (consolidate): no wiki element named. The platform pushes automated, personalized review to each student after class.
 
 ## Related Designs
-- 
+
+- [Progressive simulated diagnostic workflow with interpretation before manipulation](progressive-simulated-diagnostic-workflow-pattern.md)
 
 ## Examples
 -

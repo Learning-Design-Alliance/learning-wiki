@@ -102,3 +102,4 @@ In the conclusion the authors report that critical thinking disposition "did not
 - [Critical thinking gains concentrated in seeking truth, open-mindedness, confidence, curiosity, and cognitive maturity, with no significant gains in analytical skills or systematic capabilities](wfc-boppps-critical-thinking-dimensions-mixed.md) — related
 - [Nobel Prize-based teaching yielded significantly higher truth-seeking, analyticity and maturity in judgment subscale scores than controls](nobel-prize-cbl-raises-truth-seeking-analyticity-maturity.md) — related
 - [The critical thinking course improved the Metacognition, Flexibility, Systematicity, and Perseverance and Patience CTDS subscales between groups, but not Open-mindedness](ct-course-ctds-subscale-gains-between-groups.md) — related
+- [The intervention group outperformed the control group on all seven CCTDI subscales, including truth-seeking and analyticity](cctdi-seven-subscales-significant.md) — related

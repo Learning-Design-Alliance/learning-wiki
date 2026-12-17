@@ -77,3 +77,4 @@ Results section reporting non-significant DOPS findings. The Discussion attribut
 - [BOPPPS-CBL raises DOPS procedural skill scores in five of seven dimensions but not informed consent or pre-procedure preparation](boppps-cbl-dops-five-dimensions-higher.md) — related
 - [DOPS-assessed nurses score higher on the PI theoretical examination than traditionally assessed nurses](dops-higher-pi-theoretical-scores.md) — related
 - [DOPS-based assessment yields no statistically significant difference in PI skill operation scores compared with traditional assessment](dops-no-difference-pi-skill-operation-scores.md) — related
+- [Both PBL groups show significant within-group DOPS improvement across all assessed dimensions for both procedures](within-group-dops-gains-both-groups.md) — related

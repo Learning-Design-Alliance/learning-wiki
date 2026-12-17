@@ -56,3 +56,4 @@ Composite outcome analysis in the quasi-experiment: knowledge (0–15) and skill
 - [The BOPPPS-CBL effect on Section D and total Pt-test scores persists after adjusting for age, gender, and baseline academic scores](boppps-cbl-pt-test-regression-adjusted.md) — related
 - [BOPPPS-CBL students achieve significantly higher comprehensive case-analysis (Section D) scores than traditionally taught students](boppps-cbl-section-d-case-analysis-superior.md) — related
 - [BOPPPS-CBL teaching produces higher post-class chest pain test scores than lecture-based learning among resident physicians](boppps-cbl-higher-post-class-test-scores-residents.md) — related
+- [BOPPPS-CBL interns scored significantly higher on OSCE clinical skills, with change-score analysis as the primary analysis due to a significant group × pre-test interaction](boppps-cbl-higher-osce-clinical-skills-ot-interns.md) — related

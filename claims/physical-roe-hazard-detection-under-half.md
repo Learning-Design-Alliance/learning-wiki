@@ -9,6 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-17
 sources:
   - id: spielmann-v-2026
     resource: "https://doi.org/10.3205/zma001818"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` An evaluation of the physical Room of Error as a low-fidelity situational awareness simulation in 13 Swiss hospitals reported that participants detected fewer than half of the embedded hazards, while interprofessional group interactions enhanced error detection. [→ Spielmann V 2026](#spielmann-v-2026)

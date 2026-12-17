@@ -50,3 +50,4 @@ Fill-in-the-blank questionnaire on out-of-class learning time, compared with ind
 - [TCLEBL shifted extracurricular time toward pre-class preparation, with significantly less post-class review and writing time and no difference in total time](tclebl-time-reallocation-no-total-difference.md) — related
 - [FC-TCLEBL students spent more time preparing before class but less time reviewing after class than LBC students, with no difference in total time](fc-tclebl-preparation-review-time-tradeoff.md) — related
 - [Experimental participants invested more time in learning activities and showed higher voluntary practice than control participants](ai-virtual-lab-behavioral-engagement-time-investment.md) — related
+- [Undergraduate presenters invested considerably more case-preparation time than resident moderators](ccd-oncology-preparation-time-difference.md) — related

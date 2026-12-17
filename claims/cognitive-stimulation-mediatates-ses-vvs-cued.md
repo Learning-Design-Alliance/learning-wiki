@@ -70,3 +70,4 @@ ROI regressions in the same sample tested cognitive stimulation (HOME composite 
 - [SES is positively associated with recruitment of right inferior frontal gyrus and anterior insula during cued attention](ses-frontoparietal-recruitment-cued-attention.md) — related
 - [Household income-to-needs is positively associated with performance on both cued and memory-guided attention tasks](inr-associated-with-attention-performance.md) — related
 - [Household income-to-needs is strongly positively associated with cognitive stimulation in the home](inr-associated-with-cognitive-stimulation.md) — related
+- [Change in cognitive stimulation partially mediates the association between income gains and academic achievement gains, with a small indirect effect](cognitive-stimulation-partially-mediate-income-achievement.md) — related

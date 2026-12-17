@@ -73,3 +73,4 @@ Domain-level Welch t-tests with Holm adjustment in the same quasi-experimental c
 - [A virtual 4-week urology course for sub-interns significantly increased confidence and knowledge at seven-month follow-up](virtual-urology-course-sub-interns-outcomes.md) — related
 - [No difference in GAP-test competence scores between vertically integrated and non-vertically integrated curricula](no-curriculum-type-difference-gap-test.md) — related
 - [Dyad practice advantage concentrates on the RIME Manager element, with no significant differences on Reporter, Interpreter, or Educator elements](dyad-training-manager-element-advantage.md) — related
+- [Five-Step Model instruction is associated with higher OSCE clinical competency across all three stations (Hedges' g = 0.75–1.46)](five-step-model-higher-osce-clinical-competency.md) — related

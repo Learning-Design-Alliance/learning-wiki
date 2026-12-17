@@ -55,3 +55,4 @@ Consensus open-coding of free-text questionnaire responses from the 2021 OSCE co
 - [Free comments from participants indicated the 1-hour practice session was perceived as too short for hands-on practice and that face-to-face training was valued during the pandemic](postcourse-comments-course-too-short-face-to-face-valued.md) — related
 - [Students and examiners expressed high satisfaction with the Borderline grade, and the Faculty adopted OBM2 for all future clinical examinations](obm2-stakeholder-acceptability-adoption.md) — related
 - [All pedagogical strategies cited by respondents in free text could be classified within Calvani's taxonomy, supporting its validity for nursing education](calvani-taxonomy-valid-for-nursing.md) — related
+- [Almost all intervention-group students reported they would reuse the EME video resource, and free-text feedback clustered into four themes](eme-video-acceptability-feedback.md) — related

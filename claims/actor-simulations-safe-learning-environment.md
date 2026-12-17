@@ -51,3 +51,4 @@ Inductive qualitative content analysis of written responses to an open-ended sur
 - [Clinical educators propose simulated patients in scenarios informed by real patient experiences as a way to prepare students for complex, unpredictable patient encounters.](sp-scenarios-complex-unpredictable-encounters.md) — related
 - [Students report learning outcomes across patient-related, behavioural, emotional, and error-handling dimensions of communication competence](simulation-learning-outcomes-themes.md) — related
 - [Students considered real patients' feedback useful but less beneficial than supervisor or trained-actor feedback](real-patient-feedback-vs-supervisor-feedback.md) — related
+- [Students experience the AI-simulated patient as a psychologically safe environment that lets them practise challenging communication skills more freely than with real patients](ai-simulation-safe-practice-environment.md) — related

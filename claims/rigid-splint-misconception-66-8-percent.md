@@ -50,3 +50,4 @@ Results section report on splinting questions (Q4–Q6) of the 304-respondent qu
 - [Only 22.1% of Italian dentists knew the correct timing of root canal treatment after replantation](rct-timing-knowledge-low-22-1-percent.md) — related
 - [Residents know avulsed-tooth storage media well but only 29.3% identify the correct 2-week splinting duration](tdi-knowledge-storage-media-strong-splinting-gap.md) — related
 - [Chinese dental undergraduates and residents have limited knowledge of correct emergency treatment for TDIs in immature permanent teeth](dental-students-limited-tdi-emergency-knowledge.md) — related
+- [Only 9.9% of professionals felt capable of replanting an avulsed permanent tooth, and longer professional experience was associated with lower knowledge levels](low-replantation-confidence-experience-knowledge-decay.md) — related

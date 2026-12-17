@@ -62,6 +62,7 @@ The article recommends integrating wellness strategies into existing coursework 
 - [Promote healthy dietary habits and mental well-being among university students as a lever for academic success](promote-healthy-habits-mental-wellbeing-university.md)
 - [Implement wellbeing-supporting curriculum change at programme level rather than single-module level](programme-level-wellbeing-change-strategy.md)
 - [Embed a small set of classroom practices that lower cognitive load and strengthen belonging, connected to campus support services](wellbeing-classroom-practices-strategy.md)
+- [Embed a brief illness-script template within existing case-based teaching rather than introducing a separate course](embed-illness-script-template-case-based-teaching.md)
 
 ## Examples
 -

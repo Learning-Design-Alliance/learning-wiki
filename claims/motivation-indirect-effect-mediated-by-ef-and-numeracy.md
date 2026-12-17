@@ -65,3 +65,4 @@ Mediation analysis following Baron and Kenny on the same longitudinal SEM sample
 - [Executive functions act as moderators or mediators between variables such as physical fitness, motor skills, and academic performance](ef-moderate-physical-fitness-performance.md) — related
 - [Self-efficacy was related to mathematics achievement, but indirect effects of the intervention on achievement via the mediators were not significant](self-efficacy-related-to-achievement-indirect-null.md) — related
 - [Motivation partially mediates the effect of the cooperative treatment on metacognitive skills](motivation-partially-mediatates-cooperative-metacognition.md) — related
+- [The cognitive-stimulation mediation pathway is domain-specific: the stimulation–achievement association held for literacy but not numeracy](stimulation-achievement-link-literacy-not-numeracy.md) — related

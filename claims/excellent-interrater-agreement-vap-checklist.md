@@ -64,3 +64,4 @@ Reliability analysis of the two-observer scoring in the same quasi-experiment; t
 - [Blind-rated eardrum pathology sketches score significantly higher for experts than novices, with excellent interrater reliability](vr-otoscopy-pathology-sketch-expert-novice-difference.md) — related
 - [Peer and instructor assessment of high-fidelity-simulation-based clinical performance show high inter-rater reliability (ICC 0.685)](peer-instructor-icc-0685-simulation-assessment.md) — related
 - [Checklists showed superior interrater reliability to global rating scales in a high-fidelity pediatric simulation assessment](checklists-superior-interrater-reliability-global-ratings.md) — related
+- [Assessment instruments show excellent internal consistency and inter-rater reliability in the feasibility study](simulator-assessment-reliability-excellent.md) — related

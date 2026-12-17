@@ -51,3 +51,4 @@ One of the first studies on this association (1987), comparing 2028 graduates fr
 - [PBL-based medical curricula do not predispose students to a career in a specific specialty, with 7 of 11 studies showing no significant difference in career choice between PBL and non-PBL graduates](pbl-no-predisposition-career-choice.md) — related
 - [One study found significantly fewer PBL graduates working in primary care, with the authors suggesting medical school admission as a confounding factor](tolnai-fewer-pbl-primary-care.md) — reports the opposite
 - [The article states that general practice internships can positively influence students' interest in primary care careers, with teaching quality a significant factor](gp-internships-influence-primary-care-career-interest.md) — related
+- [ACC-MD graduates predominantly entered GME in primary care specialty categories, unlike their TRAD-MD peers](acc-md-graduates-predominantly-primary-care-specialties.md) — related

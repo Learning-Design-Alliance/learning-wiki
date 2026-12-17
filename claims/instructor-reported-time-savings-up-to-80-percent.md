@@ -47,3 +47,4 @@ Thematic analysis of semi-structured interviews with all seven instructors, cove
 ## Related Claims
 - [Lesson designers report LLM-generated lessons save substantial time drafting scenarios and multiple-choice questions](llm-lessons-time-saving-scenario-drafting.md) — related
 - [In a one-year PBL deployment, the AI-assisted pipeline was associated with instructor preparation time falling from an average of eight hours to two hours per instruction (an estimated 75% reduction).](ai-pipeline-75-percent-prep-time-reduction.md) — related
+- [AI-assisted question generation with expert review saved 84.4% of development time relative to lecturers' retrospective manual estimates](ai-assessment-generation-84-percent-time-savings.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: placanalda-elsa-2025
     resource: "https://doi.org/10.1111/tct.70168"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Across 66 participants, correct answers on a 12-item NIV knowledge test rose from 82.2% preintervention to 89.8% after theoretical-practical formation and 90.2% after simulation, a total improvement of 9.15%. [→ Pla‐Canalda Elsa 2025](#placanalda-elsa-2025)
@@ -60,3 +61,6 @@ Quasi-experimental longitudinal study of 66 participants (30 students, 36 profes
 - [A standardized simulation training module significantly increases telestroke knowledge of emergency teams, from 59±13% to 82±10% correct answers](simulation-training-raises-telestroke-knowledge-overall.md) — related
 - [Mean multiple-choice scores for declarative knowledge rose from 5 to 7 out of 10 after ALICE use, in one uncontrolled pre-post study (P<.01)](alice-mcq-declarative-knowledge-gain.md) — related
 - [Partial replacement of nursing-home clinical hours with simulation training yields larger knowledge gains than traditional clinical practice for first-year nursing students](simulation-partial-replacement-knowledge-gains-nursing-homes.md) — related
+- [Knowledge improvement is the most consistently reported outcome of NIV training across intervention formats](knowledge-most-consistent-niv-training-outcome.md) — a broader claim this one bears on
+- [Multimodal training programs combining theoretical instruction, simulation, hands-on training, and clinical integration are the most frequently reported NIV training approach](multimodal-training-most-reported-niv.md) — related
+- [Simulation-based and practice-oriented NIV training frequently report improvements in knowledge, self-efficacy, and perceived competence, though designs cannot attribute outcomes to specific components](simulation-niv-training-self-efficacy-competence.md) — a broader claim this one bears on

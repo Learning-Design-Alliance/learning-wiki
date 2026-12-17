@@ -24,7 +24,8 @@ The dissertation organizes automated attention assessment around four data modal
 ### Claims
 
 ## Related Research Methods
--
+
+- [Eye-tracking metric taxonomy for quantifying visual attention in procedural training](eye-tracking-metric-taxonomy-for-quantifying-visual-attention-in-procedural-training.md)
 
 ## Key Sources
 - Bühler, B. (2024). Multimodal Machine Learning for Automated Assessment of Attention-Related Processes during Learning. Dissertation, Eberhard Karls Universität Tübingen. https://arxiv.org/abs/2407.05803

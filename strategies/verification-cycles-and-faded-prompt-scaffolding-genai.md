@@ -54,6 +54,8 @@ The article recommends two implementable practices to counter students' passive,
 - [Use structured discussion, argumentation tasks, and guided reflection to bridge AI perception and computational reasoning](structured-discussion-argumentation-ai-literacy.md)
 - [Add instructor-designed prompt scaffolds, verification steps, and instructor oversight to structured AI-use implementations](instructor-scaffolds-verification-structured-ai-use.md)
 - [Support interactional cycles that integrate explanation, testing, and revision during collaborative AI system design](support-explanation-testing-revision-cycles.md)
+- [Implement AI-assisted imaging training through orientation, AI-assisted case exploration, explicit verification of AI outputs, and periodic AI-free assessments](ai-imaging-training-implementation-sequence.md)
+- [Embed teacher-guided, verification-focused AI routines into blended PBL nursing courses](teacher-guided-verification-ai-pbl-nursing.md)
 
 ## Examples
 -

@@ -58,6 +58,7 @@ The authors recommend specific refinements to improve HBOPPPS efficiency while r
 - [Implement integrated units to resolve weak connections between curriculum content through convergence-based inquiry](integrated-units-convergence-inquiry-strategy.md)
 - [Four implementation recommendations for applying BOPPPS in Chinese medical education](boppps-implementation-recommendations-chinese-medical-education.md)
 - [Extend the integrated \"W + flipped classroom\" and \"B + BOPPPS\" model to other engineering courses while continuously optimizing design and teacher skills](wfc-boppps-application-to-engineering-courses.md)
+- [Design refinements to reduce time burden of Socratic AI study tools](socratic-ai-time-burden-reduction-strategy.md)
 
 ## Examples
 -

@@ -48,6 +48,7 @@ A teacher uses knowledge of a student's household experience to create "a series
 - [Incorporate_Students_Cultural_Practices](incorporate_students_cultural_practices.md)
 - [Funds Of Knowledge Teacher Research Model](../principles/cultural-life-experiences-connections.md)
 - [Organize instruction thematically with a thematic organizer rather than presenting knowledge piecemeal](wholetheme-thematic-organizer-teaching.md)
+- [Theme-based CBLT reading lesson sequence with pre-reading, while-reading, and post-reading stages](theme-based-cblt-reading-lesson-sequence.md)
 
 ## Examples
 -

@@ -53,3 +53,4 @@ Supplementary ANN (5–3–1 network, repeated 10-fold cross-validation with 10 
 - [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — related
 - [Complex DNN architectures offer little advantage over simple linear ridge-regression baselines for trait scoring, implying nonlinearities and interactions were of minor importance](dnn-advantage-over-linear-baseline-minor.md) — related
 - [Academic self-efficacy was the strongest single psychosocial predictor of college students' academic achievement among nine constructs](self-efficacy-strongest-predictor-college-achievement.md) — related
+- [The PLS model shows out-of-sample predictive power, with lower RMSE than a naive linear-regression benchmark for all endogenous indicators](pls-model-predictive-power-plspredict.md) — related

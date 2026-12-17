@@ -50,3 +50,4 @@ GRADE quality-of-evidence assessment of the randomized trials included in the me
 - [GRADE quality of evidence is very low for knowledge and low for skills](aee-grade-quality-very-low-knowledge-low-skills.md) — related
 - [The certainty of evidence for offline digital education is low to very low, driven by high risk of bias, heterogeneity, indirectness, and imprecision](offline-education-low-certainty-evidence.md) — related
 - [Heterogeneity among CAI-vs-F2F physical examination studies is high for knowledge (I2 = 87.06%) and moderate for skills (I2 = 49.98%), suggesting context and design sensitivity](high-heterogeneity-cai-f2f-pe-studies.md) — related
+- [Certainty of evidence for AI-assisted surgical training effects is low, downgraded for risk of bias and imprecision](low-certainty-ai-surgical-training-evidence.md) — related

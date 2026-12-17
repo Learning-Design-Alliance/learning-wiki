@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2015
+source_checked: 2026-12-17
 sources:
   - id: braun-2015
     resource: "https://doi.org/10.48550/arXiv.1504.01583"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · theoretical `r2` · `q1`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Bevor die Notwendigkeit einer Anpassung wahrgenommen ist, erfolgt keine Anpassung des Weltbildes; die Irritation ist Voraussetzung für den Lernerfolg. [→ Braun 2015](#braun-2015)

@@ -56,7 +56,8 @@ BIM is a student-centered instructional model that maps PBL, TBL, and CBL onto t
 7. **Summary** (consolidate): [Case-Based Learning](../elements/case-based-learning.md). Closes the session by reinforcing the core concepts the case and problem work surfaced.
 
 ## Related Designs
-- 
+
+- [Multi-component BOPPPS-CBL educational programme for occupational therapy clinical placements](boppps-cbl-ot-clinical-programme-element.md)
 
 ## Examples
 -

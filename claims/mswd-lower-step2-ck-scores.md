@@ -49,3 +49,4 @@ Cross-sectional analysis of the Pathways II dataset (nine U.S. MD-granting schoo
 - [Step 2 CK disparities are largest at the intersection of disability and race/ethnicity, with URiM students with disabilities 17.4 points lower than White nondisabled peers](intersectional-step2-ck-disparities.md) — a narrower finding that bears on this claim
 - [URiM students scored lower on Step 2 CK than White students, while Asian students did not differ significantly](urim-step2-ck-gap.md) — related
 - [The observed Step 2 CK score differences correspond to approximately 0.5 to 1.1 standard deviations of the overall score distribution, with practical consequences for residency screening](step2-gaps-practical-significance-residency.md) — related
+- [ACC-MD graduates had a lower mean USMLE Step 2 CK score than TRAD-MD graduates (2 points)](acc-md-lower-mean-step2-ck-score.md) — related

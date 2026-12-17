@@ -68,3 +68,4 @@ Same meta-analysis, across-items sample: "A total of 49 values of alpha were tak
 - [Communication skills are less reliable than clinical skills across stations but more reliable within stations](osce-communication-skills-reliability-reversal.md) — related
 - [Generalisability coefficients for OSCEs average lower than alpha coefficients](osce-generalisability-lower-than-alpha.md) — related
 - [Correlations between different OSCE station scores are weak, with a pooled Pearson correlation of 0.27](pt-osce-station-station-correlation-weak.md) — related
+- [Individual total scores from two peer-assessed OSCE stations are not reliable enough for consequential decisions about learners, regardless of agreement between examiners](two-station-osce-total-scores-insufficient-reliability.md) — related

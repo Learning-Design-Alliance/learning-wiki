@@ -59,3 +59,4 @@ Analysis of scoring data from a pilot remote OSCE administered to 550 clinical m
 - [Implementation of the three levels of inquiry was rated very good with high inter-observer reliability](three-levels-inquiry-implementation-very-good-reliability.md) — related
 - [Generative students' response dataset shows internal consistency comparable to real students' (Cronbach's Alpha 0.6176 vs 0.559)](generative-students-dataset-internal-consistency.md) — related
 - [Reliability coefficients for standardized assessments administered remotely over Zoom were comparable to publisher-reported coefficients](online-assessment-reliability-comparable-publisher.md) — related
+- [Assessment of simulated endoscopy performance shows high inter-rater reliability for success classifications and time measures](high-inter-rater-reliability-endoscopy-assessment.md) — related

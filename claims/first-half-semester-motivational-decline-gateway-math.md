@@ -63,3 +63,4 @@ Latent change score analysis of N = 1,004 first-semester students across three m
 - [Grade eight students report lower positive motivation and higher effort cost and math anxiety than grade five students](motivation-declines-grade-five-to-grade-eight.md) — related
 - [Adolescents experiencing a 'can't but should' mismatch in classroom decision making showed the largest declines in intrinsic interest in math](cant-but-should-mismatch-intrinsic-interest-decline.md) — related
 - [PARLO had no statistically significant main effects on ninth graders' intrinsic value, utility value, expectancies for success, or long-term motivation in mathematics.](parlo-no-main-effects-motivation-subcales.md) — related
+- [Increases in intrinsic motivation and behavioral learning significantly predicted communication skills change in latent change score modeling](motivation-behavioral-learning-predict-communication-change.md) — related

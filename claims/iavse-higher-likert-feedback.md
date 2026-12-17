@@ -76,3 +76,4 @@ Questionnaire administered to all 102 students after the intervention with 100% 
 - [Students and instructors in the experimental groups reported higher satisfaction with the digital learning environment across all four subscales than control-group participants](experimental-hybrid-group-higher-digital-environment-satisfaction.md) — related
 - [Learning satisfaction is significantly higher under ChatGPT-supported personalized adaptive learning than under traditional teaching](chatgpt-pal-learning-satisfaction-gain.md) — related
 - [Students taught through traditional lecture-based instruction reported significantly higher engagement than students learning with AI assistants](traditional-lecture-students-show-higher-engagement.md) — reports the opposite
+- [Participant feedback scores do not differ significantly across experience groups and are uniformly favorable](simulator-feedback-favorable-no-group-difference.md) — related

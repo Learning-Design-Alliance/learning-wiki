@@ -61,4 +61,6 @@ Review synthesis of the 17 articles (Table 3 frequencies); the discussion adds t
 - [The top five global challenges to IVE implementation were time and effort to develop VE, technology incompatibility, lack of incentives, political regulation, and lack of processes for curricular change](ive-top-five-global-implementation-challenges.md) — related
 - [Teacher role in team collaboration is the highest-impact factor for social skill development through IBL (88% relevance), with teacher preparedness and limited technology access as barriers](teacher-role-team-collaboration-highest-relevance.md) — related
 - [Time constraints are among the most frequently cited barriers to CPD implementation](cpd-time-constraints-barrier.md) — related
+- [Barriers to GbL integration are primarily institutional while enablers are primarily individual](institutional-barriers-individual-enablers-gbl.md) — related
+- [SDL effectiveness depends on student engagement, time management, and cultural context, with observed group tensions and pacing problems](sdl-effectiveness-moderators-engagement-culture.md) — related
 

@@ -48,3 +48,5 @@ Descriptive analysis of the self-assessment question in the cross-sectional surv
 - [Attendance at dental-injury classes shows no statistically significant difference in TDI-KNOW scores (66.51% vs 63.14%, p = 0.09)](no-significant-difference-attendance-dental-trauma-classes.md) — related
 - [Health vocational students in Turkey show limited knowledge of dental trauma emergency management, with only 7.2% receiving first aid training that included dental trauma content](limited-dental-trauma-knowledge-turkish-vocational-students.md) — related
 - [Self-assessed knowledge does not correlate with objective TDI-KNOW scores overall, but correlates negatively among sixth-year students](self-assessment-not-reliable-measure-of-knowledge.md) — related
+- [Specific training in dental first aid was largely absent, and most professionals felt insufficiently trained to manage dental trauma](dental-first-aid-training-absent-primary-care.md) — related
+- [Emergency physicians reported low self-perceived competence: 66.2% rated their theoretical knowledge inadequate and 46.2% reported no practical skills](ed-physicians-low-self-perceived-competence.md) — related

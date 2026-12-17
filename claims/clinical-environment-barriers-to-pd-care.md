@@ -54,3 +54,4 @@ In the interview study, thematic analysis found the emergency department and pri
 - [Patient comments frequently cite time-management and practice-management problems reflecting the Leader role (45.3%)](leader-role-time-management-comments.md) — related
 - [GPs expressed being short of strategies for identifying and treating mental disorders and wished for training plus sufficient practice](gps-short-of-strategies-wish-training-practice.md) — related
 - [GPs attribute non-disclosure mainly to patient-related factors, while citing time, skills and service access as their own barriers, with a quantitative-qualitative contradiction on time](gp-barriers-patient-attribution-time-contradiction.md) — related
+- [High workload, inadequate staffing, and insufficient practical refresher training were the most frequently reported major barriers to ARDS care delivery](ards-implementation-barriers-workload-staffing-refresher-training.md) — related

@@ -56,6 +56,7 @@ The article recommends increasing laboratory practice hours and expanding simula
 - [Use computer-aided simulations in nursing skills laboratories and support practical training with simulation](support-nursing-practical-training-with-simulation.md)
 - [Integrate SBLE into nursing curricula to strengthen emotional resilience and prepare students for clinical psychological demands](integrate-sble-nursing-curricula-burnout-strategy.md)
 - [Integrate clinical simulation into the nursing curriculum to build student self-confidence](integrate-simulation-nursing-curriculum-saudi.md)
+- [Embed resilience-building strategies, mentorship, and early psychological support into clinical training programs, with routine monitoring of burnout and fear of failure](embed-resilience-mentorship-monitoring-nursing-clinical-training.md)
 
 ## Examples
 -

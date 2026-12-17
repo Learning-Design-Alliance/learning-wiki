@@ -84,3 +84,5 @@ Questionnaire result on electronic voting systems (clickers), whose use the auth
 
 ## Related Claims
 - [Academics reject the TD format in its current practice and favour replacing it with tutoring, while approving an exclusive cours-TD modality](td-rejected-tutorat-cours-td-approved.md) — related
+- [Students overwhelmingly endorsed the format of weekly app-based grading followed by qualitative feedback in the final week](peera-weekly-grading-format-endorsement.md) — related
+- [Students prefer a facilitator-weighted split of PBL grades, with the largest single group favouring a 50:50 share but more students overall favouring a higher facilitator weightage](peera-weightage-preference-facilitator.md) — related

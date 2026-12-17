@@ -53,3 +53,4 @@ Post-intervention symptom survey of VR-group participants only, assessing dizzin
 - [Viewing the 3D LP video is well tolerated, with cybersickness in a small minority](cybersickness-minority-3d-lp-video.md) — a narrower finding that bears on this claim
 - [A majority of students experienced side effects such as dizziness, headache or nausea while viewing the 360° VR video](360-vr-video-side-effects-nausea-dizziness.md) — reports the opposite
 - [The mixed reality device was well tolerated, with most participants reporting no symptoms](mr-device-well-tolerated-few-adverse-events.md) — a narrower finding that bears on this claim
+- [Five of 20 midwives reported mild cybersickness after VR training, resolving within 5 minutes without any participant stopping the session](virgid-mild-cybersickness-five-midwives-transient.md) — a narrower finding that bears on this claim

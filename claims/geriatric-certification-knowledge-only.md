@@ -50,3 +50,4 @@ Multivariable linear mixed-effects model for the knowledge subscale among 610 nu
 - [Nurses in southwestern China show moderately high frailty-management KAP, with attitude scoring highest and practice lowest relative to its maximum](nurses-frailty-kap-attitude-high-practice-low.md) — related
 - [Higher education, specialised experience, recent training, and seniority are associated with better knowledge, attitudes, and practices.](education-training-seniority-better-kap.md) — related
 - [Nurses' frailty-management knowledge, attitudes, and practices show weak positive correlations with one another](weak-positive-kap-correlations-frailty-nurses.md) — related
+- [In multivariable analysis, specialist status remained an independent predictor of higher knowledge scores (adjusted β = 1.11; 95% CI, 0.36–1.85), while the institution-type association was attenuated to borderline](specialist-status-independent-knowledge-predictor.md) — related

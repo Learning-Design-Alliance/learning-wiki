@@ -71,6 +71,7 @@ Because the study observed that resuscitation skills and patient safety attitude
 - [Use quantified decay benchmarks to schedule refresher training before skill proficiency declines](refresher-training-decay-benchmarks.md)
 - [Train nearly all eligible personnel and provide at least yearly refresher training to sustain behavior change](train-near-all-personnel-yearly-refreshers.md)
 - [Integrate brief patient safety e-learning modules longitudinally in the curriculum as learning boosters alongside hands-on training](elpas-longitudinal-learning-booster-strategy.md)
+- [Schedule recurring, posting-targeted IPC refresher training throughout internship rather than a single entry-level session](recurring-posting-targeted-ipc-refresher-training.md)
 
 ## Examples
 -

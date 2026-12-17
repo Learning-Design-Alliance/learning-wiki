@@ -152,3 +152,6 @@ Thematic analysis of qualitative data from 11 studies (focus groups, think-aloud
 - [Hands-on AI tasks enhanced pre-service teachers' technical skills and growing sense of confidence](hands-on-ai-tasks-build-pst-confidence.md) — a narrower finding that bears on this claim
 - [Peer and near-peer teaching positively influences peer learners, permits a deeper approach to learning, and reduces learner anxiety](near-peer-teaching-deeper-learning-reduced-anxiety.md) — related
 - [Focus group participants described VR as realistic, interactive and immersive, enabling safe practice and learning from mistakes, but noted haptics limitations and distraction for VR novices](qualitative-vr-safe-practice-haptics-limits.md) — related
+- [Students, recent graduates, and educators emphasize different aspects of preparedness, with graduates highlighting a theory–practice gap](stakeholder-groups-differ-in-preparedness-emphasis.md) — related
+- [Students most frequently report practising active listening (49%) and motivational techniques (48%) in the AI-simulated patient exercise](ai-simulation-perceived-learning-aspects.md) — related
+- [Competent and proficient nurses report a theory–practice gap and advocate contextualized interactive teaching based on real clinical cases](competent-nurses-contextualized-interactive-teaching.md) — related

@@ -45,7 +45,8 @@ The article's design framework adopts the ADDIE (Analysis, Design, Development, 
 - [Multimedia Learning](../patterns/multimedia-learning.md): applying multimedia design principles to pair anatomical explanations with interactive 3D visuals and manage cognitive load, with AI-personalized feedback pacing interaction to the learner's capacity
 
 ## Related Designs
-- 
+
+- [A-SMART–aligned backward-design framework integrating cognitive load and multimedia learning principles for AI assessment generation](asmart-backward-design-ai-assessment-framework.md)
 
 ## Examples
 -

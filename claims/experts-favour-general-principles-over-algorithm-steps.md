@@ -49,3 +49,4 @@ Results of the third-round consensus ratings: guideline-derived items Safety and
 - [International expert consensus identified nine PBLS and eight FBAOM assessment items as essential for assessing laypersons' skills](delphi-consensus-pbls-fbaom-assessment-items.md) — related
 - [No significant difference between video, animation-enriched VP, and static VP groups in adherence to the correct PBLS algorithm](no-group-difference-pbls-algorithm-adherence.md) — related
 - [At three months, the two-stage and four-stage groups differed in one individual skill (ensuring safety) but not in quality of chest compressions or rescue breaths](two-stage-four-stage-secondary-outcomes-null.md) — related
+- [Students discussed substance and sequence broadly but seldom detailed adherence to skill guidelines](substance-sequence-seldom-detailed-guidelines.md) — related

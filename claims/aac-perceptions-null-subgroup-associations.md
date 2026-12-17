@@ -108,3 +108,4 @@ Spearman correlation analysis of continuous factors in the survey. Training dura
 - [Kahoot-integrated sessions produced notably higher student engagement, with no significant differences in perceived impact across ages, genders, and social backgrounds](kahoot-engagement-demographic-invariance-almusharraf.md) — a narrower finding that bears on this claim
 - [Intervention efficacy did not differ by child sex or age, while camp residence showed mixed subgroup patterns](wlr-subgroup-sex-age-null-camp-mixed.md) — related
 - [Planned subgroup analyses found no significant difference in intervention effect by attention-control use or chronic disease status for generalized programs](subgroups-attention-control-chronic-disease-null.md) — related
+- [SEGUE score improvement did not differ significantly by PGY level, specialty, or educational background in exploratory subgroup analyses](no-subgroup-differences-segue-improvement.md) — related

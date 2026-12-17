@@ -52,6 +52,7 @@ The authors propose moving beyond generic calls for more training to specific, i
 - [Stepwise integration of EPAs into prehospital emergency medicine training incorporating pediatric-specific EPAs, simulation-based refresher courses, and EPA-based assessment tools](stepwise-epa-integration-prehospital-training.md)
 - [Incorporate standardized, simulation-based emergency response training and annual competency assessments for CT radiographers](simulation-based-scmr-emergency-training-strategy.md)
 - [Develop mandatory national airway-management training: advanced ETI courses for anesthetists and non-invasive airway courses for pediatricians](national-mandatory-airway-training-courses.md)
+- [Mandatory pre-service SECD modules, curricular integration, and certification-based competency assessment for special education teachers](mandatory-preservice-secd-module-certification-strategy.md)
 
 ## Examples
 -

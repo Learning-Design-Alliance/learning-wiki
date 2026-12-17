@@ -88,3 +88,4 @@ Resource utilization showed "no statistically significant difference", which the
 - [A BPNN-based industry–education integration model raised practical ability relative to traditional teaching in applied-university students](bpnn-integration-practical-ability-gain.md) — related
 - [Instructors rate the integrated CBL, micro-learning, and bedside teaching model more favorably in post-class self-evaluations than the lecture-based model](cbl-ml-bt-higher-instructor-self-evaluation.md) — related
 - [GPT-group students reported greater self-directed learning, enthusiasm, communication-feedback gains, and interview logical reasoning, and lower interview anxiety, than control students](gpt-group-higher-engagement-lower-anxiety.md) — related
+- [Interns in the ChatGPT-supported arm reported higher self-reported mastery and teaching satisfaction than control-arm interns](chatgpt-arm-higher-mastery-and-satisfaction.md) — related

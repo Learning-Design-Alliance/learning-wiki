@@ -60,3 +60,4 @@ Longitudinal DOPS re-assessment of 100 students at 1 month, 6 months and 1 year 
 - [Total practical skills scores decreased in both groups between the post-test and the six-month retention test](bls-practical-skills-decay-six-months.md) — related
 - [Skills decay over time: twelve level-3 studies fail to find lasting effects and reviewed studies show a predominant decrease in skills](procedural-skills-decay-after-cbe.md) — a broader claim this one bears on
 - [Procedural skill performance declines significantly from immediately after simulation to 6 months after training](skill-decay-6-months-after-simulation.md) — related
+- [Microsurgical skill retention is influenced by procedural complexity, practice frequency, and initial proficiency, with complex procedures prone to rapid deterioration without rehearsal](microsurgical-skill-retention-influenced-by-complexity-frequency-proficiency.md) — related

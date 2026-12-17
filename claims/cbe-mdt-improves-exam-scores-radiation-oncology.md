@@ -58,3 +58,4 @@ Cohort comparison of 128 trainees (64 per group) assessed via rotation completio
 - [The review reports SBME yields positive outcomes across oncology subspecialties, including communication skills, chemotherapy safety, and radiation oncology competencies](sbme-positive-outcomes-oncology-subspecialties.md) — a broader claim this one bears on
 - [PDPG trainees scored significantly higher than RE trainees on the end-of-year knowledge examination](pdpg-higher-knowledge-examination.md) — related
 - [Student satisfaction was higher after simulator-based teaching than after traditional teaching](simulator-teaching-higher-student-satisfaction.md) — related
+- [Standardized residency trainees' knowledge scores rose from 74.47 +/- 7.99 to 92.80 +/- 5.19 over a 2-week integrated hematology rotation, in one single-group pre-post study](srt-knowledge-gain-integrated-hematology-package.md) — related

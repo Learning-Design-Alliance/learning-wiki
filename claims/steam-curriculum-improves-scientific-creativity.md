@@ -9,6 +9,7 @@ generated:
   at: 2026-12-06
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-17
 sources:
   - id: tran-n-h-2021
     resource: "https://doi.org/10.3389/feduc.2021.666792"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` All participants scored significantly higher on scientific creativity after the whole STEAM-based curriculum than before (paired t = −8.29, p < 0.001 for the total sample). [→ Tran N-H 2021](#tran-n-h-2021)

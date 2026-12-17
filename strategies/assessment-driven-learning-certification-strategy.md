@@ -48,6 +48,7 @@ The article describes the certification system as a faculty development mechanis
 
 - [Sustain certification through dynamic renewal, multi-channel feedback, and a training–certification–motivation–development cycle](dynamic-certification-renewal-cycle-strategy.md)
 - [Introduce a rigid renewal system of the teaching certificate requiring natural-science exams, with retry opportunities and self-study support](rigid-teaching-certificate-renewal-science-exams.md)
+- [Mandatory pre-service SECD modules, curricular integration, and certification-based competency assessment for special education teachers](mandatory-preservice-secd-module-certification-strategy.md)
 
 ## Examples
 -

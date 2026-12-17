@@ -48,7 +48,8 @@ The chairside teaching process was divided into three stages with a consistent f
 3. **Later phase (Weeks 5–12)** (Independent practice): [Whole-task performance](../elements/whole-task-performance.md). Students carry out comprehensive examination of all oral conditions and systematic treatment planning on their own.
 
 ## Related Designs
-- 
+
+- [Progressive simulated diagnostic workflow with interpretation before manipulation](progressive-simulated-diagnostic-workflow-pattern.md)
 
 ## Examples
 -

@@ -52,3 +52,4 @@ Stratified comparison of SCL-90 indicators by year of study and gender (Table 2)
 - [Six SCL-90 factors show dose-dependent relationships with poor academic performance in female students only](scl90-dose-response-females-six-factors.md) — related
 - [SDL readiness differs significantly across academic years, with first-year students scoring highest and third-year students lowest](sdl-readiness-varies-academic-year.md) — related
 - [Female students consistently reported higher distress while male students reported higher resilience, a pattern observed across multiple countries](gender-patterns-distress-resilience-university-students.md) — related
+- [Total motivation scores are lower among more advanced academic-year groups in cross-sectional comparison](motivation-lower-advanced-academic-years.md) — related

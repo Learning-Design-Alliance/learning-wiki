@@ -52,7 +52,8 @@ A service learning elective in a Hong Kong university's General Education progra
 3. **Feedback and review** (reflect): [Review](../elements/review.md). Students close the programme with an oral presentation and a reflective essay on their service.
 
 ## Related Designs
-- 
+
+- [Curriculum-embedded Service-Learning sequence for nutrition education: diagnostic phase, supervised school interventions, and community feedback with reflection](sl-nutrition-education-course-embedded-sequence.md)
 
 ## Examples
 -

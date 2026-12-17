@@ -86,3 +86,4 @@ Test-retest reliability was assessed with a 2-week interval by randomly selectin
 - [GERQN v3.0 meets classical test theory benchmarks for reliability and test-retest stability](gerqn-single-factor-validation-statistics.md) — related
 - [The C-Scale-I shows acceptable internal consistency (α = 0.92, ω = 0.92) and two-week test-retest reliability (ICC = 0.74)](c-scale-i-reliability-icc-alpha.md) — related
 - [The C-SCCS shows high internal consistency (Cronbach's alpha .93, .92, .89) and split-half reliability of .84](c-sccs-internal-consistency-alphas-split-half.md) — related
+- [The COA-CBIC demonstrated internal consistency (α = 0.852) and test–retest reliability (r = 0.814)](coa-cbic-reliability-alpha-and-retest.md) — related

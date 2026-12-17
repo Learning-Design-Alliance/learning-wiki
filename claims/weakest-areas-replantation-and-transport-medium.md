@@ -52,3 +52,6 @@ Item-level analysis of responses to the 21 survey questions in the cross-section
 - [Nursing students rarely identify recommended transport media for an avulsed tooth, favoring cotton or tissue (25.3%) over milk (5.4%) or saliva (2%)](nursing-students-avulsed-tooth-storage-media-poor.md) — related
 - [Nursing students' knowledge of avulsion management is inadequate: only four students would reinsert an avulsed tooth](nursing-students-avulsion-management-inadequate.md) — related
 - [Most dentists identified milk and saline as storage media, but half also chose saliva, which the IADT guidelines do not recommend](storage-media-saliva-misconception.md) — related
+- [Only 28.3% of surveyed emergency physicians identified cold milk as the most suitable readily available storage medium for an avulsed permanent tooth, and 34.5% reported no prior knowledge](ed-physicians-avulsion-storage-medium-gap.md) — related
+- [Knowledge gaps were most pronounced for intrusion injuries, with 58.0% of physicians reporting no prior knowledge and only 25.9% selecting the designated approach](intrusion-injury-knowledge-gap.md) — related
+- [Only 9.9% of professionals felt capable of replanting an avulsed permanent tooth, and longer professional experience was associated with lower knowledge levels](low-replantation-confidence-experience-knowledge-decay.md) — related

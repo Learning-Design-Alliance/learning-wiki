@@ -55,6 +55,7 @@ The review recommends treating gamification as an intentional pedagogical strate
 - [Hybrid gamification design combining traditional instruction with gamified elements that emphasize individual progress and feedback over intense competition](hybrid-gamification-individual-progress-strategy.md)
 - [Five-phase design process for gamified AIER instruction](five-phase-gamified-aier-design-process.md)
 - [Vary and add game elements over time to diminish the novelty effect and maintain student interest](vary-game-elements-diminish-novelty-effect.md)
+- [Implement gamified digital assessment with orientation, facilitator preparation, and experience monitoring](educaplay-implementation-recommendations.md)
 
 ## Examples
 -

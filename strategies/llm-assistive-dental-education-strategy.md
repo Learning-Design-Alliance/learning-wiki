@@ -54,6 +54,7 @@ The article recommends integrating advanced LLMs into dentistry: in education, t
 - [Integrate AI literacy and critical appraisal skills into dental curricula alongside discipline-specific AI validation](ai-literacy-critical-appraisal-dental-curricula-strategy.md)
 - [Frame LLM use in biomedical education around low‐stakes formative tasks with expert‐guided verification and rationale requests](llm-low-stakes-formative-use-expert-verification-strategy.md)
 - [Use AI chatbots as supportive, non-autonomous supplements in dental education and practice, with expert oversight](ai-as-supplementary-non-autonomous-dental-tool.md)
+- [Use DeepSeek as a supplementary intelligent tutoring tool for text-based medical education dialogues](deepseek-intelligent-tutoring-medical-education-strategy.md)
 
 ## Examples
 -

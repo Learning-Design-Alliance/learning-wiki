@@ -62,6 +62,7 @@ Because knowledge and skills declined significantly within about two years of co
 - [Train nearly all eligible personnel and provide at least yearly refresher training to sustain behavior change](train-near-all-personnel-yearly-refreshers.md)
 - [Deliver childcare-centre health interventions as on-site educator training plus resources and ongoing support](hsds-educator-training-support-strategy.md)
 - [Use digital refresher training (VR, video or digital guide) after in-person neonatal resuscitation training to support skills retention in resource-scarce settings](digital-refresher-training-after-in-person-resuscitation-course.md)
+- [Incorporate structured reinforcement combining refresher education with clinical application into ultrasound training programs](structured-reinforcement-refresher-plus-clinical-use.md)
 
 ## Examples
 -

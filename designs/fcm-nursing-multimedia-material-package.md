@@ -48,7 +48,8 @@ The researchers built a digital teaching package in which "FCM teaching material
 3. **Watch skill demonstration videos** (demonstrate): [Demonstration](../elements/demonstration.md). Watch 5–15 minute laboratory-shot videos explaining all process steps of basic nursing skills repeatedly before practice.
 
 ## Related Designs
-- 
+
+- [On-demand lecture package on the Japanese Moodle platform with videos, handouts, assignments, and evaluations](on-demand-moodle-lecture-package.md)
 
 ## Examples
 -

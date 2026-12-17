@@ -53,3 +53,4 @@ Post-study questionnaire distributed to all 19 students after OSCE results were 
 - [Over 80% of RFPETM students gave positive evaluations of the model's teaching methods, learning experiences, and cultivation of innovative abilities](rfpetm-positive-student-evaluations-over-80-percent.md) — related
 - [The 2022 pilot of the course with 40 gifted high school students under the Hong Kong Education Bureau received favorable reviews showing engagement and enthusiasm](gifted-program-pilot-favorable-feedback-2022.md) — related
 - [More than 80% of participants gave positive responses to all assessed components of MSSITP](mssitp-high-teacher-approval-components.md) — related
+- [Participant feedback scores do not differ significantly across experience groups and are uniformly favorable](simulator-feedback-favorable-no-group-difference.md) — related

@@ -58,3 +58,4 @@ The article's risk analysis identifies institutional inequity and data governanc
 - [Patient privacy is at risk in the WeChat–PBL model and requires explicit protective measures](wechat-pbl-patient-privacy-risk.md) — related
 - [Privacy concerns, algorithmic biases, and the digital divide challenge the integration of AI in education](privacy-concerns-algorithmic-biases-and-the-digital-divide-challenge-ai-in-education.md) — related
 - [Digital inequity during online-only teaching risks widening gaps of inequality for less affluent students](digital-divide-widens-inequality-online-crisis.md) — related
+- [AI tools risk widening care-quality gaps because performance in one population does not transfer to populations under-represented in training data](ai-benefits-unevenly-distributed-population-transfer.md) — related

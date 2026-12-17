@@ -51,3 +51,4 @@ Narrative synthesis comparing observation and self-report data (theme one); the 
 - [High teacher humour use is associated with higher student test scores in observed classroom studies, though humour style and frequency were poorly specified](high-humour-classes-higher-test-scores.md) — related
 - [Affiliative humour is associated with positive classroom climate, enjoyment and willingness to participate among adolescent students](affiliative-humour-positive-classroom-outcomes.md) — related
 - [Course-related humour is positively correlated and course-unrelated humour negatively correlated with students' perceptions of instructional interestingness and intrinsic motivation](course-related-vs-unrelated-humour-interest-motivation.md) — related
+- [Negative humour styles (sarcastic, aggressive, demeaning) can undermine teacher credibility and reduce student engagement](negative-humour-undermines-credibility.md) — related

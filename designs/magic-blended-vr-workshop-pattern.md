@@ -55,7 +55,9 @@ MAGIC is a three-hour blended learning workshop combining four sequential compon
 4. **Debrief** (Reflect): [Debrief](../elements/debrief.md). A tutor facilitates a structured RC22 debrief turning the experience into principles.
 
 ## Related Designs
+
 - [Experiential Learning Cycle](../patterns/experiential-learning-cycle.md)
+- [Synchronous online practicum component with unfolding case studies, virtual simulations, procedure videos, and group debriefings with role-play](blended-nursing-practicum-online-component.md)
 
 ## Examples
 -

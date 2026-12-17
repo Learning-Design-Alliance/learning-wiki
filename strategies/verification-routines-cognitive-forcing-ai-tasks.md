@@ -52,6 +52,8 @@ The authors recommend designing learning environments that make evaluation an ex
 - [Leverage students' partial metacognitive self-awareness of overreliance through reflection prompts, acceptance-rate feedback, and required justifications](metacognitive-reflection-prompts-ai-reliance.md)
 - [Require literature citations on every substantive AI claim to build trust-but-verify habits](ai-claims-with-citations-strategy.md)
 - [Standards-by-design: embed compliance checklists and audit hooks into data and MLOps pipelines](standards-by-design-ai-pipelines.md)
+- [Implement AI-assisted imaging training through orientation, AI-assisted case exploration, explicit verification of AI outputs, and periodic AI-free assessments](ai-imaging-training-implementation-sequence.md)
+- [Embed teacher-guided, verification-focused AI routines into blended PBL nursing courses](teacher-guided-verification-ai-pbl-nursing.md)
 
 ## Examples
 -

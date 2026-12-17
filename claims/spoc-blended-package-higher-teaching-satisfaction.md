@@ -55,3 +55,4 @@ Self-report teaching satisfaction scale completed at the immediate post-interven
 - [Participants showed near-ceiling representational competence with the provided external representations before the learning unit](representational-competence-ceiling.md) — related
 - [No between-group difference in satisfaction with teachers or in demand for more SPOC&TBL training](no-satisfaction-difference-teachers-training-demand.md) — related
 - [Trainees in the blended BOPPPS–SPOC group reported high contentment with the teaching strategy](high-satisfaction-blended-boppps-spoc-training.md) — related
+- [Intervention-group students reported greater learner satisfaction than control-group students, with a large standardized difference](illness-script-higher-learner-satisfaction.md) — related

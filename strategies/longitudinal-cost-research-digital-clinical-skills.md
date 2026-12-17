@@ -52,6 +52,7 @@ The review recommends that future work assess long-term impact and economics of 
 - [Future research agenda: detailed BCT-coded systematic review, primary qualitative examination of patient experience, and economic analysis within trials](digital-asthma-research-gap-agenda.md)
 - [Prioritize methodologically sound research on long-term effectiveness, other outcomes, cost-effectiveness, and untested forms of digital education for communication skills training](future-research-needs-communication-digital-education.md)
 - [Future offline digital education research should evaluate cost-effectiveness, adverse effects, longer-term retention, and interactivity in low- and middle-income countries](offline-digital-education-future-research-agenda.md)
+- [Direct future empathy-intervention research toward longitudinal designs, multidimensional measurement, cost-effectiveness, and mechanism exploration](future-empathy-research-priorities-strategy.md)
 
 ## Examples
 -

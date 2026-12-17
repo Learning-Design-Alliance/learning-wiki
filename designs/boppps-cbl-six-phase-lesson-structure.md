@@ -62,6 +62,7 @@ The article operationalizes BOPPPS-CBL as a lesson-level sequence: bridge-in whe
 - [BOPPPS combined with flipped classroom: a six-phase closed-loop teaching pattern for clinical practice training](boppps-flipped-classroom-six-phase-pattern.md)
 - [BOPPPS-Rain Classroom blended lesson structure for clinical rotations](boppps-rain-classroom-lesson-structure-pattern.md)
 - [BOPPPS-based otolaryngology lesson design with small-group clinical case discussion](boppps-otolaryngology-lesson-design-pattern.md)
+- [Multi-component BOPPPS-CBL educational programme for occupational therapy clinical placements](boppps-cbl-ot-clinical-programme-element.md)
 
 ## Examples
 -

@@ -58,6 +58,7 @@ The article recommends that institutions use persona profiles as the basis for d
 - [Design differentiated professional development resources targeting prioritized personas rather than one-size-fits-all materials](persona-targeted-pd-design-strategy.md)
 - [Tailor feedback resources: full feedback devices for healthcare professionals, simpler tools and instructional design for lay persons](tailor-cpr-feedback-to-trainee-population.md)
 - [Adopt a Cluster-First approach: use AI to target dynamic subgroups rather than attempting one-to-one personalization](cluster-first-ai-subgroup-scalability.md)
+- [Tailor institutional AI support strategies to educators' perceived support profiles](tailored-institutional-support-strategies-ai-teaching.md)
 
 ## Examples
 -

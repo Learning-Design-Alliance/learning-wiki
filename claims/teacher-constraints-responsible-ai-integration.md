@@ -106,3 +106,5 @@ Negative-perceptions sub-theme from thematic analysis of interviews with 10 trai
 - [Adoption barriers for ChatGPT and DeepSeek are structural, institutional, and cultural rather than inherent to the tools](ai-adoption-barriers-structural-institutional-cultural.md) — related
 - [Teachers face nine challenges in AI use, led by limited reliability of AI algorithms (f = 6) and limited technical capacity of AI (f = 3)](nine-challenges-teacher-ai-use.md) — related
 - [The article identifies inconsistent, potentially inaccurate ChatGPT answers and overreliance as challenges that may hinder critical thinking and communication skills](chatgpt-inconsistent-answers-overreliance-challenges.md) — related
+- [Nursing students' top reported generative AI barriers are information accuracy, variable output quality, and medical terminology misunderstanding](ai-barriers-accuracy-terminology-nursing.md) — related
+- [Assessment across five prespecified AI-concern domains identifies no major concerns except student-reported preparation time burden](custom-gpt-concern-domains-time-burden.md) — related

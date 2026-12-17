@@ -59,6 +59,8 @@ The article recommends simulation-based training, digital tools including the IA
 - [Use innovative, flexible dementia-learning formats (short app-based modules, interactive e-learning, monthly workshops, tele-mentoring) instead of conventional formal training](flexible-dementia-learning-formats-strategy.md)
 - [Targeted educational initiatives, simulation-based learning and interdisciplinary case discussions to close rare-disease knowledge gaps in paediatric training](targeted-rare-disease-education-strategy.md)
 - [Use webinars for widespread dissemination of dental trauma guidelines to practising dentists](webinar-dissemination-iadt-guidelines-strategy.md)
+- [Prioritise structured dental traumatology education, institutional protocols, and simulation-based training in primary healthcare](dental-trauma-education-protocol-strategy.md)
+- [Combine hands-on workshops, structured ED decision-making pathways, and integration of validated documentation tools into workflows to close the dental trauma guideline-to-practice gap](hands-on-workshops-ed-pathways-documentation-integration.md)
 
 ## Examples
 -

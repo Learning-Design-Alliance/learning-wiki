@@ -59,3 +59,4 @@ The review reports this from a pre- and post-evaluation by Rolston et al. of an 
 - [Higher TEAM global ratings are associated with shorter cumulative no-flow time during mechanical CPR deployment in real-world resuscitations](team-global-rating-shorter-mcpr-no-flow-time.md) — related
 - [Higher TEAM global ratings are associated with shorter mechanical CPR deployment duration](team-rating-shorter-mcpr-deployment-duration.md) — a narrower finding that bears on this claim
 - [No included RCT evaluated patient survival, real-resuscitation performance, or cost-effectiveness of feedback-device training](no-evidence-patient-outcomes-cost-effectiveness-feedback-training.md) — related
+- [Simulation workshops combined with a perioperative care bundle improved EVD placement and reduced displacement, but simulation's independent contribution could not be determined](dasgupta-evd-bundle-multifaceted-outcomes.md) — related

@@ -49,3 +49,4 @@ Cross-case finding from interviews and document analysis across the nine states.
 - [Alder operates a continuous improvement cycle using multiple data sources documented in an Annual Data Cycle Calendar and public Annual Program Assessment Report](alder-annual-data-cycle-improvement.md) — related
 - [States used four approaches to generate political support for summer learning investment](four-approaches-garnering-summer-support.md) — related
 - [Program content focused on instruction, collegial organizations, and data use is associated with positive school outcomes](principal-program-content-instruction-collegial-data.md) — related
+- [Policy awareness and professional advocacy are identified as part of preparedness for safe, accountable practice](policy-awareness-advocacy-preparedness.md) — related

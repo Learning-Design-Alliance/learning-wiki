@@ -46,6 +46,7 @@ The article's simulation teaching used standardized patients trained for 3 hours
 - [Use instructor-led reflective debriefing and role-play with standardized patients to prepare students for the transition to clinical training](debriefing-roleplay-clinical-transition-strategy.md)
 - [Use student standardized patients with role rotation and multi-source debriefing in scenario-based skills training](ssp-role-rotation-debriefing-strategy.md)
 - [Three-phase simulation session: expectation-setting, observing an inappropriate-model video, then an appropriate-model video with discussion and communication practice](three-phase-sdm-video-simulation-strategy.md)
+- [Structured SP training following ASPE Standards of Best Practice before geriatric scenario simulations](aspe-sobp-sp-training-strategy.md)
 
 ## Examples
 -

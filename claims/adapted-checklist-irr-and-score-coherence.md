@@ -70,3 +70,6 @@ Reliability analysis within the same RCT: two trained raters scored each session
 - [Studies cited in the review found differences between on-site and remote examiner scores only when using the more subjective global rating scale](remote-versus-onsite-examiner-differences-global-rating-scale.md) — related
 - [Two blinded independent assessors showed satisfactory agreement when scoring suturing performances](suturing-assessment-interrater-agreement.md) — related
 - [Checklists showed superior interrater reliability to global rating scales in a high-fidelity pediatric simulation assessment](checklists-superior-interrater-reliability-global-ratings.md) — related
+- [Checklist scores converge strongly with Global Rating Scale ratings (ρ = 0.838; ρ = 0.794 between independent raters)](checklist-grs-convergent-validity-rho.md) — related
+- [The 17-item pharmacopuncture OSCE checklist shows excellent inter-rater reliability within each rater pair (ICC = 0.972 and 0.986)](pharmacopuncture-osce-checklist-excellent-icc.md) — related
+- [Assessment instruments show excellent internal consistency and inter-rater reliability in the feasibility study](simulator-assessment-reliability-excellent.md) — related

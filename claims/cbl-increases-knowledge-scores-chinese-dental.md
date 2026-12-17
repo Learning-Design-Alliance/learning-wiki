@@ -52,3 +52,7 @@ Meta-analysis pooling continuous knowledge-score data from 22 of the 30 included
 - [Emerging teaching methods (PBL, CBL, FC) significantly improve dental students' exam scores compared to lecture-based learning](emerging-methods-improve-dental-exam-scores.md) — related
 - [Case-based learning and combined emerging methods show non-significant pooled advantages over lecture-based learning](cbl-combined-methods-nonsignificant-dental.md) — reports the opposite
 - [CBL interventions significantly improve theoretical knowledge scores (pooled MD = 4.14)](cbl-improves-theoretical-scores.md) — related
+- [CBL improves medical students' clinical skills scores more than LBL (pooled SMD 1.24, 5 RCTs)](cbl-improves-clinical-skills-smd-1-24.md) — related
+- [CBL improves medical students' theoretical knowledge scores more than LBL (pooled SMD 0.93, 10 RCTs)](cbl-improves-theoretical-knowledge-smd-0-93.md) — related
+- [Combined CBL interventions yield larger effects than standalone CBL on theoretical knowledge (SMD 1.29 vs 0.44)](combined-cbl-larger-effect-than-standalone.md) — related
+- [CBL improves medical students' case analysis ability more than LBL (pooled SMD 1.29, 3 RCTs)](cbl-improves-case-analysis-smd-1-29.md) — related

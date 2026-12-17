@@ -54,3 +54,6 @@ Retention analysis excluding paediatric residents compared post-baseline (n=67) 
 - [Students' PVC insertion performance declines significantly in the week after mastery learning, with only 74.5% passing an unannounced retest](pvc-skill-decline-eight-days-after-mastery-learning.md) — a narrower finding that bears on this claim
 - [Half of the attachment's diagnostic-accuracy effect disappears within 12 months, with accuracy dropping to 24%](diagnostic-gain-halved-after-twelve-months.md) — related
 - [Retention at performance benchmarks is mixed: about 85% of participants maintained benchmarks at 12 months in two studies, while only 54.5% did in another](benchmark-retention-mixed-at-12-months.md) — related
+- [Cardiac and selected image acquisition skills decline within weeks to months after training](cardiac-acquisition-declines-weeks-months.md) — a narrower finding that bears on this claim
+- [Current neurosurgical recertification relies on indirect competence indicators and does not directly measure technical performance or long-term skill retention](recertification-indirect-indicators-no-retention-measurement.md) — related
+- [Both groups maintain proficiency at a retention session 7–14 days after training without refresher instruction](retention-maintained-seven-to-fourteen-days-endoscopy.md) — related

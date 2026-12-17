@@ -66,3 +66,4 @@ In a regression with sex and age together, "coeff female sex= 0.05; SE = 0.02, 9
 ## Related Claims
 - [Reversal learning performance increases with age from 10 to 22 years, with the steepest improvement between 10 and 14 years](reversal-learning-increases-age-early-adolescence.md) — related
 - [Flexible reactions to negative instrumental feedback are positively associated with reversal learning performance across ages 10 to 22](flexible-reactions-positive-association-rl.md) — related
+- [The primary-outcome difference remained similar when sex was added to the model, but the analysis could not fully separate assessment condition from sex](educaplay-sex-sensitivity-analysis.md) — related

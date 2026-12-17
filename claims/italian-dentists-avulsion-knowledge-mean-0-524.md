@@ -51,3 +51,4 @@ Anonymous Google Forms questionnaire sent to 600 dentists during the COVID-19 lo
 - [Only 22.1% of Italian dentists knew the correct timing of root canal treatment after replantation](rct-timing-knowledge-low-22-1-percent.md) — related
 - [Across international surveys, avulsion-management knowledge scores are consistently lower than scores for other dental trauma](avulsion-scores-lower-than-other-trauma-internationally.md) — related
 - [Most dentists identified milk and saline as storage media, but half also chose saliva, which the IADT guidelines do not recommend](storage-media-saliva-misconception.md) — related
+- [Conceptual dental-trauma items showed high accuracy while operative, action-based items showed markedly low accuracy](conceptual-versus-operative-knowledge-gap-dental-trauma.md) — related

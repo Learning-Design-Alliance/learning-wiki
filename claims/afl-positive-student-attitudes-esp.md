@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` 84% of subjects agreed or strongly agreed that immediate feedback helps them discover mistakes early, and 88% agreed it reduces the tension and anxiety of final exams. [→ Al-Tayib Umar 2018](#al-tayib-umar-2018)

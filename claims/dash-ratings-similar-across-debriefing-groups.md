@@ -51,3 +51,4 @@ Residents completed the DASH Student Version Short Form after each debriefing (n
 - [SMART Goal Enhanced Debriefing does not change the quality of educational actions residents execute](smart-debriefing-no-action-quality-gain.md) — related
 - [SMART Goal Enhanced Debriefing does not improve the quality of residents' learning goals](smart-debriefing-no-goal-quality-gain.md) — related
 - [SMART Goal Enhanced Debriefing does not increase the number of learning goals residents recall after simulation debriefing](smart-debriefing-no-more-learning-goals.md) — related
+- [An LLM prompted with the DASH framework produced a complete structured evaluation across all 6 DASH elements for 100% of 30 real postsimulation debriefings](llm-dash-debriefing-analysis-feasibility.md) — related

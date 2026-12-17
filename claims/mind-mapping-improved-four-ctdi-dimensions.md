@@ -64,3 +64,5 @@ Paired t-tests on the seven CTDI-CV dimensions in the same 64-student pre/post s
 - [A \"typical case discussion and scenario simulation\" teaching mode raises total critical thinking disposition scores of midwifery students relative to traditional teaching](ctdi-cv-total-higher-typical-case-scenario-mode.md) — related
 - [The critical thinking course improved the Metacognition, Flexibility, Systematicity, and Perseverance and Patience CTDS subscales between groups, but not Open-mindedness](ct-course-ctds-subscale-gains-between-groups.md) — related
 - [TFC improved critical thinking disposition on the CTDI, with no significant improvement on the systematicity subscale](tfc-improves-critical-thinking-disposition.md) — related
+- [All evaluated critical-thinking disposition domains and the total score were higher in the CBL-SS group and remained significant after FDR correction](cbl-ss-critical-thinking-disposition-higher.md) — related
+- [The intervention group outperformed the control group on all seven CCTDI subscales, including truth-seeking and analyticity](cctdi-seven-subscales-significant.md) — reports the opposite

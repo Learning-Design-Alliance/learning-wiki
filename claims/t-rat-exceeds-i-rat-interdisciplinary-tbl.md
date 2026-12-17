@@ -98,3 +98,4 @@ Within-phase-2 process measure from the 49-student study: team consensus answers
 - [Team readiness assurance test (TRAT) scores are significantly higher than individual readiness assurance test (IRAT) scores in an interprofessional TBL session](tbl-trat-scores-significantly-higher-than-irat.md) — a broader claim this one bears on
 - [Instructional style was positively correlated with team readiness assurance test (TRAT) scores after adjustment](instructional-style-positively-correlated-trat.md) — related
 - [Within the TBL group, both terminal test scores were significantly higher than the individual baseline readiness test score](tbl-terminal-tests-exceed-irat-baseline.md) — related
+- [Team readiness assurance test scores significantly exceed individual readiness assurance test scores within TBL sessions](trat-significantly-higher-than-irat.md) — a broader claim this one bears on

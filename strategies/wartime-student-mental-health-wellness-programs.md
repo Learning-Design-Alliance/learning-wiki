@@ -66,6 +66,7 @@ The article recommends that universities develop and implement activities and pr
 - [Implement support and counseling programs that raise satisfaction and motivation, and integrate engagement-promoting activities into learning experiences](support-counseling-programs-for-engagement-and-retention.md)
 - [Integrate CBI stress-coping principles into university curricula and student support services](integrate-cbi-stress-coping-university-curriculum-policy.md)
 - [Medical schools should destigmatize mental illness, promote help-seeking, and offer structured anxiety-reduction programs](medical-school-destigmatize-help-seeking-anxiety-programs.md)
+- [Multi-level, context-sensitive student support combining mental-health services, academic mentoring, and disruption contingency policies in conflict-affected medical schools](multi-level-context-sensitive-medical-student-support.md)
 
 ## Examples
 -

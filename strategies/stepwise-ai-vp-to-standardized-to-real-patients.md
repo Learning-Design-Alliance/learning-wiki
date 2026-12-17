@@ -61,6 +61,7 @@ The review proposes a progressive training pathway in which learners begin clini
 - [Use standardized-patient simulations and digital learning games to train health professionals to avoid medical jargon and communicate in plain language](simulation-games-train-plain-language-jargon-awareness.md)
 - [Sequence novice educators' challenges in increasing complexity: individual patient education first, then group education, then individual counseling and follow-ups](graduated-complexity-educator-development-sequence.md)
 - [Use virtual patients as the first rung in escalating simulations from computer-based to live SP to actual clinical encounters](escalating-simulations-vp-to-sp-to-clinical.md)
+- [Design AI-enhanced virtual patients starting from the intended reasoning outcome, matching AI role to instructional function](ai-vp-design-outcome-first-strategy.md)
 
 ## Examples
 -

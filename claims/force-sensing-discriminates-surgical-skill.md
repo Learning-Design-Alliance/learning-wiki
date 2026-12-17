@@ -79,3 +79,4 @@ The review reports a prospective cross-skill comparison of 60 participants (20 n
 - [Experts and novices do not differ in applied tissue forces or diathermy accuracy, suggesting novices operate safely but inefficiently](novise-no-force-or-accuracy-differences.md) — reports the opposite
 - [Feedback improves basic practical skills learning, with expert-adapted verbal feedback, video self-review, and real-time force feedback each showing benefits over alternatives](feedback-methods-improve-basic-practical-skills.md) — related
 - [Spring force on the robot fingers follows Hooke's law, letting students change grip force by joystick pressure](hooke-law-spring-finger-force.md) — related
+- [Narrative synthesis: AI feedback benefits vary by outcome measure, with significant gains on some task-specific measures but not others](narrative-synthesis-mixed-task-outcomes.md) — related

@@ -50,6 +50,7 @@ This implementable strategy holds that educators can introduce GenAI by weaving 
 - [Use intentional, scenario‐based curriculum design with AI literacy embedded across subjects](scenario-based-ai-literacy-curriculum-design.md)
 - [Introduce climate physics by weaving it into existing physics course topics in staged intersections](weave-climate-physics-into-course-topics.md)
 - [Embed quantum computing modules into existing statistical physics courses rather than teaching quantum computing in isolation](embed-qc-in-statistical-physics-courses-strategy.md)
+- [Embed a brief illness-script template within existing case-based teaching rather than introducing a separate course](embed-illness-script-template-case-based-teaching.md)
 
 ## Examples
 -

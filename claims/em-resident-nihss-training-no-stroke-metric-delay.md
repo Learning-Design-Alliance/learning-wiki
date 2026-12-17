@@ -51,3 +51,4 @@ Prospective observational comparison of 369 ischemic stroke patients (247 pre-in
 - [EM and neurology residents showed substantial agreement on NIHSS scores during the dual-scoring pilot](em-neurology-resident-nihss-substantial-agreement.md) — related
 - [NIHSS certification is associated with higher stroke knowledge scores among nurses and with staying current with best practices, per the review's cited evidence](nihss-certification-enhances-nursing-practice.md) — related
 - [Instructor-led online NCD training increased health professionals' knowledge, as in the Catalonian EMS stroke course](instructor-led-online-ncd-knowledge-gains.md) — related
+- [Other procedural metrics (door-to-groin time, passes, first-pass success, mTICI, recanalization) showed no significant association with increasing operator experience](mt-other-procedural-metrics-no-experience-association.md) — related

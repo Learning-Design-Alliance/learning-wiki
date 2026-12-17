@@ -66,6 +66,7 @@ The guide recommends that educators embed computational thinking into topics the
 - [Develop modular quantum sensing curricular resources that integrate into existing undergraduate quantum-related courses](modular-quantum-sensing-curricular-resources.md)
 - [Embed probabilistic, conditional language into day-to-day science teaching without changing curriculum content](probabilistic-language-embedding-strategy.md)
 - [Integrate decision training into existing subject courses by having students analyze decisions faced by historical figures](integrate-decision-training-into-existing-courses.md)
+- [Embed digital intelligence competencies throughout authentic clinical learning activities rather than as a separate technical module](embed-digital-intelligence-in-authentic-clinical-activities.md)
 
 ## Examples
 -

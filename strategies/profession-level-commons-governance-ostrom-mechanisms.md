@@ -43,6 +43,7 @@ The article recommends that HRD expand beyond organizational optimization to pro
 
 - [Foster communities of practice for AI governance instead of rigid top-down policies](communities-of-practice-for-ai-governance.md)
 - [A federal Marshall Plan for Teaching focused on seven areas: compensation, debt-free preparation, high-retention pathways, mentoring, expertise-sharing, school redesign, and accountability](marshall-plan-for-teaching-seven-areas.md)
+- [Centralize low-volume, high-complexity procedures and build expertise networks to sustain shared retraining infrastructure](centralization-expertise-networks-skill-maintenance.md)
 
 ## Examples
 -

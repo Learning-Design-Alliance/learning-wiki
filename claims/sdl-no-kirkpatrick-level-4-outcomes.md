@@ -73,3 +73,4 @@ Systematic characterization of outcome levels across all 125 included studies us
 - [E-learning for POCUS research lacks Kirkpatrick level 3 and level 4 outcomes](pocus-e-learning-kirkpatrick-level-3-4-gap.md) — related
 - [Evidence for VS effectiveness in undergraduate medical education concentrates at Kirkpatrick Level 2b (knowledge/skills), with no studies reaching practice-change or patient-outcome levels](vs-review-kirkpatrick-level-2b-dominance.md) — related
 - [No included study reached translational outcomes beyond the clinical-context level: no evidence of effects on patient or systemic outcomes](no-patient-outcome-evidence-video-surgical-education.md) — related
+- [NIV training evaluations rarely assess behavior change or patient outcomes (Kirkpatrick Levels 3 and 4)](kirkpatrick-levels-3-4-gap-niv-training.md) — a broader claim this one bears on

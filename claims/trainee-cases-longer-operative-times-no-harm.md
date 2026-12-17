@@ -62,3 +62,5 @@ Propensity-matched comparison of operative times in the national AVR cohort; the
 - [Trainee involvement increased mean operating time by approximately 10 minutes, with the difference confined to easier grade I-II cases](trainee-operating-time-10-minute-increase.md) — related
 - [Postoperative hemorrhage rates are similar for trainees and consultants after sutureless thyroid surgery](trainee-consultant-postoperative-hemorrhage-similar.md) — related
 - [Residents required equal or longer operative times than attending surgeons, significantly so for BCS with SLNB in the MSL and WGL techniques](resident-longer-operative-times-bcs.md) — related
+- [Meta-analysis found significantly lower major postoperative morbidity after resident-performed loop ileostomy reversal (OR = 0.66)](meta-analysis-resident-ileostomy-lower-major-morbidity.md) — related
+- [After propensity matching, trainee primary operator CABG cases had longer bypass and cross-clamp times but were not associated with higher in-hospital mortality, dialysis, or return to theatre](trainee-cabg-matched-outcomes-longer-times-no-worse-mortality.md) — related

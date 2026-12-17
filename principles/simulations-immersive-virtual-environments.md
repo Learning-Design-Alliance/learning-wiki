@@ -123,7 +123,7 @@ sources:
 # Simulations & Immersive Virtual Environments
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 625 claims (404 for, 196 mixed, 25 against) · 406 studies (195 causal, 82 review, 45 design, 42 quant-synthesis, 27 qualitative, 11 theoretical, 4 associational), `q1`–`q4` · 70 of 406 report an effect size · 618 claims rest on one study
+> **Evidence** · 629 claims (407 for, 197 mixed, 25 against) · 409 studies (197 causal, 82 review, 45 design, 43 quant-synthesis, 27 qualitative, 11 theoretical, 4 associational), `q1`–`q4` · 72 of 409 report an effect size · 622 claims rest on one study
 
 ## Conditional relationship
 
@@ -623,6 +623,10 @@ Read against this model on 2026-10-15 and again on 2026-10-19; the claims below 
 - [VR-trained novices scored significantly higher than standard-guide trainees in all Global Assessment categories for a simulated tibial IMN procedure](../claims/vr-higher-global-assessment-scores-phase1.md) [+W] — attached 2026-12-13 from Blumstein Gideon et al. (2020), which proposed "Use interactive VR simulation training as an active adjunct to passive technique guides when teaching surgical procedures to novices"; tests this page's relationship.
 - [VR-trained novices completed a significantly higher percentage of procedure-specific checklist steps correctly than standard-guide trainees](../claims/vr-more-checklist-steps-correct-phase1.md) [+W] — attached 2026-12-13 from Blumstein Gideon et al. (2020), which proposed "Use interactive VR simulation training as an active adjunct to passive technique guides when teaching surgical procedures to novices"; tests this page's relationship.
 - [VR-trained novices again scored significantly higher than standard-guide trainees in phase-II evaluation two weeks after training](../claims/vr-advantage-persists-phase2.md) [+W] — attached 2026-12-13 from Blumstein Gideon et al. (2020), which proposed "Use interactive VR simulation training as an active adjunct to passive technique guides when teaching surgical procedures to novices"; tests this page's relationship.
+- [PBL combined with skeletal simulation training yields higher comprehensive teaching assessment scores than conventional PBL among orthopedic interns](../claims/pbl-skeletal-simulation-higher-teaching-assessment.md) [+W] — attached 2026-12-17 from Yin Zhaoyang et al. (2026), which proposed "Combine problem-based learning with hands-on simulation training to bridge the theory-practice gap in procedure-heavy clinical disciplines"; tests this page's relationship.
+- [Simulation-based training appears to reduce the junior-senior performance gap, which persisted after theory-only training but was no longer significant after simulation](../claims/simulation-reduces-junior-senior-performance-gap.md) [+W] — attached 2026-12-17 from Artaud-Macari Elise et al. (2026), which proposed "Integrate simulation-based medical education into pulmonology and respiratory intensive care training programmes"; tests this page's relationship.
+- [Simulation was associated with significant score gains in all three respiratory modalities, whereas theory-only training left mechanical ventilation gains limited](../claims/simulation-benefits-mechanical-ventilation-skills-most.md) [+W] — attached 2026-12-17 from Artaud-Macari Elise et al. (2026), which proposed "Integrate simulation-based medical education into pulmonology and respiratory intensive care training programmes"; tests this page's relationship.
+- [Effects are consistent across intervention types: clinical simulation (SMD 0.46), VR (SMD 0.47), and AR/MR (SMD 0.44) with no statistically significant subgroup differences](../claims/empathy-effect-consistent-across-modalities.md) [~M] — attached 2026-12-17 from Mosalanejad L et al. (2026), which proposed "Prioritize pedagogical design (narrative engagement, perspective-taking, structured debriefing) over choice of specific immersive technology".
 
 ## Objective and learner-valued goal
 

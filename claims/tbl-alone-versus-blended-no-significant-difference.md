@@ -73,3 +73,4 @@ Subgroup analysis of theoretical knowledge scores by intervention method (TBL al
 - [TBL students report significantly higher classroom engagement than LBL students across all three class sessions](tbl-higher-classroom-engagement-than-lbl.md) — a narrower finding that bears on this claim
 - [Knowledge acquisition ability did not differ significantly between the PBL-CBL and LBL groups](no-difference-knowledge-acquisition-ability-icd.md) — related
 - [PBL used alone is more favorable than a mixed PBL+LBL model compared with LBL](pbl-alone-more-favorable-than-mixed-model.md) — related
+- [Combined CBL interventions yield larger effects than standalone CBL on theoretical knowledge (SMD 1.29 vs 0.44)](combined-cbl-larger-effect-than-standalone.md) — related

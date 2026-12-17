@@ -53,3 +53,4 @@ Self-confidence questionnaire responses (Table S2) collected after preclinical t
 - [Only 3.7% of respondents reported exposure to VR or AR in school learning, while cavity preparation training and video demonstration predominated](minimal-vr-ar-exposure-dental-education.md) — related
 - [Pair-trained students reported higher confidence in their performance but perceived the procedure as less challenging than solo-trained students](qcm-confidence-challenge-pair-training.md) — related
 - [Skills requiring haptic awareness and manual dexterity struggle to build student confidence without in-person practice](haptic-skills-require-in-person-practice.md) — related
+- [Procedural self-confidence showed a significant haptic status by order interaction, with the nonhaptic-first group reporting higher self-confidence after the haptic-enabled condition](self-confidence-order-interaction-haptics.md) — reports the opposite

@@ -85,3 +85,5 @@ Inductive grounded-theory coding of open-ended survey responses from CHW trainee
 - [Interviews identified AR's real-time guidance as improving accessibility and confidence, while noting visual overload and game-like distance as trade-offs](ar-interview-accessibility-confidence-tradeoffs.md) — related
 - [Students perceive video cases as more realistic and more informative about non-verbal communication, context and empathy than paper reports](video-case-perceived-nonverbal-context-advantages.md) — related
 - [Students rate role plays with standardised patients as more realistic, more motivating and more beneficial than role plays with peers](sp-role-play-rated-more-realistic-motivating.md) — related
+- [In the Concrete Experience stage, digital simulation should support students in applying clinical skills in real-time patient encounters while maintaining a person-centred approach](ds-concrete-experience-person-centred-application.md) — related
+- [SP scenarios with video reflection improve empathy and caring behaviors, but gaps persist between students' intended and observed behaviors](sp-empathy-caring-intent-observation-gap.md) — related

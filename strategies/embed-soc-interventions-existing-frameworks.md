@@ -61,6 +61,9 @@ The article recommends that interventions to strengthen students' sense of coher
 - [Integrate data science as a tool that enhances the existing physics curriculum rather than replacing it](data-science-as-enhancing-tool-not-replacement.md)
 - [Embed quantum computing modules into existing statistical physics courses rather than teaching quantum computing in isolation](embed-qc-in-statistical-physics-courses-strategy.md)
 - [Develop modular quantum sensing curricular resources that integrate into existing undergraduate quantum-related courses](modular-quantum-sensing-curricular-resources.md)
+- [Embed a brief illness-script template within existing case-based teaching rather than introducing a separate course](embed-illness-script-template-case-based-teaching.md)
+- [Embed resilience-building strategies, mentorship, and early psychological support into clinical training programs, with routine monitoring of burnout and fear of failure](embed-resilience-mentorship-monitoring-nursing-clinical-training.md)
+- [Embed emotion regulation routines into ordinary speaking lessons rather than treating them as separate counseling](ert-efl-embedded-speaking-lesson-routines.md)
 
 ## Examples
 -

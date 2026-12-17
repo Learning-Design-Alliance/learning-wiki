@@ -40,6 +40,7 @@ The article recommends analyzing routinely collected operative experience data b
 
 - [Pair VR haptic training with Entrustable Professional Activities (EPA) assessment to gauge trainee readiness for independent surgical practice](epa-assessment-for-vr-trainees.md)
 - [Promote Reference Nurses' use of the electronic record system and analyze student reflective journals for improvement areas](promote-rn-electronic-records-and-reflective-journals.md)
+- [Implement routine, risk-adjusted monitoring of trainee operative exposure alongside clinical outcomes, with a framework to flag centres below the national trainee-operator rate](risk-adjusted-monitoring-trainee-operative-exposure.md)
 
 ## Examples
 -

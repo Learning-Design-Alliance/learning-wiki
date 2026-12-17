@@ -74,3 +74,5 @@ Multiple-mediator multilevel analysis (Krull & MacKinnon procedure, N = 787) tes
 - [Teacher psychological control positively predicts academic stress while autonomy support negatively predicts it in university students](teacher-psychological-control-positively-predicts-academic-stress.md) — related
 - [At the class level, teacher‐reported autonomy support is negatively associated with students' autonomous motivation](class-level-autonomy-support-negative-autonomous-motivation.md) — related
 - [Perceived teacher autonomy support positively predicts students' basic psychological needs satisfaction in college classes](autonomy-support-predicts-bpn-satisfaction-college.md) — related
+- [Basic psychological need satisfaction is negatively associated with academic motivation in this sample, contrary to the SDT-based hypothesis](bpn-satisfaction-negatively-predicts-academic-motivation.md) — reports the opposite
+- [Academic motivation did not directly predict academic outcomes in this sample](motivation-no-direct-effect-on-outcomes.md) — related

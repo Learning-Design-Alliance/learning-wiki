@@ -48,3 +48,5 @@ Multiple regression in the 62-child sample, controlling for age, sex, and violen
 ## Related Claims
 - [Cognitive stimulation in the home marginally mediates the association between SES and VVS activation during cued attention](cognitive-stimulation-mediatates-ses-vvs-cued.md) — related
 - The zero-to-two responsive stimulation intervention shows sustained impacts on social skills and behavior problems into the preschool period despite severe disadvantage — related
+- [Within-family income gains predict increases in cognitive stimulation, indicating cognitive stimulation is malleable rather than a stable between-family difference](income-gains-predict-cognitive-stimulation-increase.md) — related
+- [Within-family increases in household income predict concurrent gains in academic achievement from Grade 1 to Grade 5, beyond baseline performance](income-gains-predict-academic-growth-french-cohort.md) — related

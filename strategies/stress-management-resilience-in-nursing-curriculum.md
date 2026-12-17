@@ -52,6 +52,7 @@ Based on the finding that stressors reduce readiness for clinical practice, the 
 - [Integrate resilience-building strategies and psychological skills into communication training](integrate-resilience-building-in-communication-training.md)
 - [Embed REE stress management content in the religious education curriculum so students acquire stress-management skills for themselves and their future students](embed-ree-stress-content-in-teacher-curriculum.md)
 - [Deploy multifaceted preventive measures — extracurricular activities, stressor reduction, social support, and community service — to reduce medical student burnout](multifaceted-burnout-prevention-medical-students.md)
+- [Embed resilience-building strategies, mentorship, and early psychological support into clinical training programs, with routine monitoring of burnout and fear of failure](embed-resilience-mentorship-monitoring-nursing-clinical-training.md)
 
 ## Examples
 -

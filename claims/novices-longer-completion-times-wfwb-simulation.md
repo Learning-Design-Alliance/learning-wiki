@@ -65,3 +65,5 @@ ANOVA of task completion times in the same 41-participant simulation study showe
 - [Experienced surgeons completed all simulation exercises significantly faster than new surgeons, with no significant completion-time differences between intermediate and experienced surgeons](comptime-expertise-differences.md) — related
 - [A virtual-reality simulator test significantly discriminates between novice and experienced colonoscopists on an aggregated score](vr-colonoscopy-test-discriminates-experience-groups.md) — related
 - [Flex requires significantly longer task times than laparoscopy and dVRK, and Masters complete tasks faster across platforms](flex-slower-masters-faster-duration.md) — related
+- [Beginner operators achieved higher first-pass success and fewer passes than intermediate-level operators, despite lower cumulative experience](mt-beginners-outperform-intermediate-on-first-pass-and-passes.md) — related
+- [Simulator GRS scores discriminate PTED experience levels, with novice scores significantly lower than intermediate and experienced groups](simulator-grs-discriminates-experience.md) — related

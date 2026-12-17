@@ -48,3 +48,4 @@ Regression and agreement analysis of the same 24 candidates' scores on both MCQ 
 ## Related Claims
 - [GenAI-assisted and educator-crafted total scores were positively correlated (r=0.49) but showed limited agreement at the individual level](genai-mcq-score-agreement-limited.md) — possibly the same claim (merge candidate)
 - [Participants scored significantly lower on human-edited GenAI-assisted MCQs than on educator-crafted MCQs, indicating GenAI-assisted items were not easier](genai-mcq-lower-total-scores.md) — related
+- [A single AI-generated Angoff estimate is not interchangeable with an individual human SME judgement (single-measure ICC = 0.391)](single-ai-estimate-not-interchangeable-individual-sme.md) — related

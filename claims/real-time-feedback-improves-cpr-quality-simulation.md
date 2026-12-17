@@ -126,3 +126,4 @@ Systematic review of 31 experimental, quasi-experimental and RCT studies publish
 - [Hand position accuracy during chest compressions was significantly higher in the VR CPR group than in the BLS group](vr-cpr-higher-hand-position-accuracy.md) — a narrower finding that bears on this claim
 - [Feedback devices became the most attended area and reduced attention to the infant chest and mask](attention-shifted-to-feedback-device.md) — related
 - [Post-test chest compression rates and depths were mostly within ERC recommended ranges, with no significant differences between group sizes](post-test-compression-quality-within-recommended-ranges.md) — related
+- [AR-guided training reduces mean positional error of hand placement, with the largest gains in the initially most complex positions](ar-training-reduces-positional-error.md) — related

@@ -59,3 +59,4 @@ First theme reported in the Results section of the Delphi study. Panelists ident
 - [Exemplary leadership, navigating complexity, and multiskilled leadership are pivotal competencies that enable PSC implementation in a school setting](three-leader-competencies-enable-school-psc.md) — related
 - [The success of FCN health education depends on communication and empathy skills, with caregiver involvement emphasised](fcn-health-education-communication-empathy.md) — related
 - [Cooperative Learning in physical education develops interpersonal skills, empathy, and leadership, occurring alongside academic gains](cl-pe-social-learning-outcomes.md) — related
+- [Communication is identified as a core preparedness attribute shaping patient trust, clinical confidence, and interprofessional collaboration](communication-core-preparedness-attribute.md) — a broader claim this one bears on

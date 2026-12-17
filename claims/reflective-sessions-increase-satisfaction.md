@@ -51,3 +51,4 @@ Satisfaction questionnaire (20-item Likert, five domains, Cronbach's α = 0.87) 
 - [International medical students receiving peer role-play and peer assessment report significantly higher course satisfaction across all measured dimensions than students in traditional collaborative group learning](peer-roleplay-higher-course-satisfaction-gynecology.md) — related
 - [INACSL-standard-based training improves perceived simulation design, especially objectives/information and guided reflection/feedback](inacsl-simulation-improves-design-perceptions.md) — related
 - [Virtual simulation stimulated higher self-reported purposefulness (active reflection) than authentic video](vs-higher-purposefulness-reflection.md) — related
+- [Intervention-group students reported greater learner satisfaction than control-group students, with a large standardized difference](illness-script-higher-learner-satisfaction.md) — related

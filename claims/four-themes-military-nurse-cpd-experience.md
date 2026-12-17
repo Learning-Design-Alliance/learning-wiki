@@ -50,3 +50,4 @@ Qualitative content analysis (manifest and latent content) of individual semi-st
 - [Qualitative interviews identify five themes: learning interest, self-directed learning, communication and humanistic care, clinical thinking, and improvement suggestions](boppps-virtual-simulation-qualitative-themes.md) — related
 - [Post-coaching interviews revealed professional growth and personal gains among program participants](field-coaching-professional-personal-gains.md) — related
 - [Trainees reported 100% overall satisfaction with the redesigned competency-based CPD programme](military-nurse-cpd-100-percent-satisfaction.md) — related
+- [RNs enroll in wound care specialization for four motivations of equal frequency: topical interest, workplace need, desire for knowledge and skills, and career advancement](wcns-specialization-motivations-four-themes.md) — related

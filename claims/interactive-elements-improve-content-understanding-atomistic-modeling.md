@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students rated that the interactive units, especially worksheets and computer exercises, helped them understand the lecture contents, and lecturer observations showed motivated group work. [→ Gregor Feldbauer und Marcel Steffen 2017](#gregor-feldbauer-und-marcel-steffen-2017)

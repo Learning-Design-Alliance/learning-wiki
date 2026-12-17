@@ -69,3 +69,4 @@ Participant quotation from Group 2 characterizing onboarding medication safety e
 - [Focus groups with nurses at four clinical-ladder stages identify five educational needs for medication safety competence](five-educational-needs-medication-safety-nurses.md) — related
 - [Nurses at all career stages lacked knowledge of root cause analysis tools for medication error prevention](nurses-lack-rca-tool-knowledge.md) — related
 - [Junior nurses hesitate to seek guidance from senior colleagues and physicians about medication procedures, creating error risk](junior-nurse-communication-hesitation-medication-errors.md) — related
+- [Work–study conflicts hinder centralized training; nurses across all levels advocate workflow-embedded mobile microlearning with self-paced scheduling](microlearning-workflow-embedded-nurse-training.md) — related

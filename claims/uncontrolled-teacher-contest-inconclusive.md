@@ -74,3 +74,4 @@ The author's own analysis of why the contest was inconclusive, listing untested 
 - [The combined method's advantage over the visual method held across ability levels, for weaker as well as abler pupils](spelling-method-advantage-across-ability-levels.md) — reports the opposite
 - [Teaching staff judge the performance and preparation of treatment and control students in the practical course as equal despite measured learning differences](staff-judgment-null-despite-learning-gain.md) — related
 - [Performance gains from personalized sequencing are not explained by completing more practice problems](sequencing-does-not-increase-problem-completion.md) — related
+- [The observed effects reflect the combined educational package, not the BOPPPS-CBL model itself, because instructor identity was confounded with group and dosage was unequal](instructor-confounding-unequal-dosage-limit-package-interpretation.md) — a narrower finding that bears on this claim

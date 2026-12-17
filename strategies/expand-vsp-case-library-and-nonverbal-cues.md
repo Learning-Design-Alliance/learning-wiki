@@ -68,6 +68,7 @@ The authors' forward-looking recommendations for strengthening VSP-based psychia
 - [Use the diverse e-learning activity repertoire (microlearning, gamification, adaptive quizzes, virtual patients) matched to learning needs](elearning-activity-repertoire-medical-education.md)
 - [Add an emergency dispatching and drill knowledge module to the virtual simulation platform in version 2.0](add-emergency-dispatch-drill-module-platform-v2.md)
 - [Evaluate AI virtual patient training platforms with randomized controlled designs and objective competence assessments](rct-objective-competence-evaluation-strategy.md)
+- [Combine VSP for daily practice with traditional SP for periodic assessment and empathy cultivation](vsp-daily-practice-sp-periodic-assessment.md)
 
 ## Examples
 -

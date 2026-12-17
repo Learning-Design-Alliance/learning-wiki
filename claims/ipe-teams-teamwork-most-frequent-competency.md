@@ -61,3 +61,4 @@ Deductive framework analysis of 88 included studies mapped inductively derived t
 - [Students perceived flipped learning group work as building communication confidence and collaborative understanding](fl-group-work-communication-confidence-nursing.md) — related
 - [Collaboration within the medical team is more explicitly represented in surgical curricula than interprofessional cooperation on healthcare sector issues](surgery-collaborator-team-emphasis-over-interprofessional.md) — related
 - [Collaborative learning in diverse PBL groups prepares students for professional work in a multicultural society](heterogeneous-pbl-prepares-for-multicultural-profession.md) — related
+- [Communication is identified as a core preparedness attribute shaping patient trust, clinical confidence, and interprofessional collaboration](communication-core-preparedness-attribute.md) — related

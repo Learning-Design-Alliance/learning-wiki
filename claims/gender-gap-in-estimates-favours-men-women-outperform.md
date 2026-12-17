@@ -54,3 +54,4 @@ Gender comparison of estimated and actual scores in the cross-sectional study of
 - [Men's overestimation of women's representation predicts lower support for gender equality initiatives](overestimation-predicts-lower-equality-support.md) — related
 - [Post-test scientific-writing knowledge differences by gender and age were not statistically significant in the gamified platform study](no-gender-age-differences-writing-knowledge-gains.md) — related
 - [Gender differences in self-assessed sustainability competences: women scored significantly higher on valuing sustainability, cultural openness, political agency and individual initiative, while men scored significantly higher on critical evaluation of information](greencomp-gender-differences-sustainability-competences.md) — related
+- [Women scored higher than men on both the OSCE and the platform predictor, with no detectable difference in prediction slope](amtes-sex-differences-osce-prediction.md) — related

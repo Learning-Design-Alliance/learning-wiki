@@ -46,6 +46,7 @@ The article recommends that future TBL programs aiming at communication skills i
 - [Extend programme duration and add targeted sessions for intrapersonal skills and stress management](extend-programme-weeks-targeted-sessions.md)
 - [Design controlled studies varying the frequency and duration of the same active-learning strategy to determine how time distribution affects learning and affect](controlled-study-varying-als-frequency-duration.md)
 - [Extend errorless memory training dosage: increase sessions from 12 to 15, lengthen sessions gradually from 30 to 45 minutes, and add revision sessions at sessions 5, 10, and 15](increase-errorless-training-dosage-revision-sessions.md)
+- [Extend the single TBL session beyond two hours to reduce time pressure and perceived competitiveness](extend-tbl-session-time-strategy.md)
 
 ## Examples
 -

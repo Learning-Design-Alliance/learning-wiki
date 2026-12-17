@@ -65,3 +65,4 @@ Quasi-experimental comparison of the two training groups with dual-mode assessme
 - [The experimental group scored significantly higher than the control group on the virtual platform's experimental (test mode) assessment](virtual-simulation-pulpotomy-higher-experimental-assessment-scores.md) — a narrower finding that bears on this claim
 - [Game-based instruction outperformed traditional teaching on OSCE surgical-set performance](game-based-outperformed-traditional-osce-performance.md) — related
 - [The experimental group earned significantly higher grades in all four clinical skills tested in the OSCE than the control group](formative-assessment-osce-score-advantage.md) — related
+- [No included neurosurgical study directly tested whether individual simulator scores predict subsequent independently assessed operative performance](no-direct-simulator-score-predictive-evidence.md) — related

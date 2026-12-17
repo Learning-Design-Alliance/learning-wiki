@@ -53,7 +53,8 @@ The article's curriculum comprises "six one-hour lessons" covering food groups, 
 - [Cultural & Life Experiences Connections](../principles/cultural-life-experiences-connections.md)
 
 ## Related Designs
-- 
+
+- [Curriculum-embedded Service-Learning sequence for nutrition education: diagnostic phase, supervised school interventions, and community feedback with reflection](sl-nutrition-education-course-embedded-sequence.md)
 
 ## Examples
 -

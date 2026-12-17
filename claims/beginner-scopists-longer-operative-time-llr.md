@@ -54,3 +54,4 @@ Retrospective comparison of 161 LLRs by a single surgeon (82 expert-assisted, 79
 - [Expert surgeons outperformed novices on all four quantitative measures of the resection task: smaller margin errors, lower carbonization, faster resection, fewer grasps](experts-outperform-novices-four-measures.md) — related
 - [Longer operational time is associated with more assistance requests during novices' first mastoidectomy](operational-time-assistance-correlation-mastoidectomy.md) — related
 - [Time to reach the virtual target did not differ between expert and beginner groups (83.50 s vs. 83.00 s; P = 0.194)](epidurosim-time-to-target-no-group-difference.md) — related
+- [Beginner operators achieved higher first-pass success and fewer passes than intermediate-level operators, despite lower cumulative experience](mt-beginners-outperform-intermediate-on-first-pass-and-passes.md) — related

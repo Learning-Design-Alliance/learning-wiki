@@ -153,3 +153,5 @@ In the randomized controlled trial of booster modalities (N = 44 family medicine
 - [Knowledge scores declined over six months but stayed above the 14.0 passing standard at every hospital](hbb-qi-knowledge-decay-above-standard.md) — a narrower finding that bears on this claim
 - [OSCE B skill scores deteriorated over six months, significantly only in high-volume hospitals, but remained above the cut-off everywhere](hbb-qi-skill-decay-above-standard.md) — a narrower finding that bears on this claim
 - [BLS–AED competency retention decreased significantly in both training groups at six months, by around 1.5 points out of 10 in knowledge and practical skills](bls-competency-retention-declines-six-months-both-groups.md) — related
+- [Microsurgical skill retention is influenced by procedural complexity, practice frequency, and initial proficiency, with complex procedures prone to rapid deterioration without rehearsal](microsurgical-skill-retention-influenced-by-complexity-frequency-proficiency.md) — related
+- [OSCE scores did not differ significantly between the two workshop dates held one month apart](no-workshop-date-osce-difference.md) — related

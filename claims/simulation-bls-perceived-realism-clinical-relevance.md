@@ -70,3 +70,4 @@ Qualitative thematic finding from focus group discussions with 40 undergraduate 
 - [Students found the real-patient ward setting highly realistic, with filming itself only a minor behavioural confounder](ward-setting-realism-video-supervision.md) — related
 - [First-year medical students rated the VR BLS module highly usable, with 96% wanting to use it more frequently](vr-bls-high-system-usability.md) — related
 - [Real or simulated clinical contexts enabled safe experiential learning of pharmacotherapy skills](simulated-clinical-contexts-experiential-pharmacology.md) — related
+- [In resource-limited settings, learners use simulation as guided rehearsal of competence under constraint, valuing orientation and readiness over high-fidelity realism](guided-rehearsal-competence-under-constraint.md) — related

@@ -47,6 +47,7 @@ The article concludes with five recommendations, summarised in Table 5, for impr
 ## Related Strategies
 
 - [Chiropractic educators require new strategies to produce graduates who understand and deliver evidence-based health care](new-strategies-evidence-based-chiropractic-graduates.md)
+- [Use accreditation standards and inclusive curriculum governance to drive integration of geriatric competencies](accreditation-governance-geriatric-competency-integration.md)
 
 ## Examples
 -

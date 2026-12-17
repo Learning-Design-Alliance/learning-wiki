@@ -52,3 +52,4 @@ Domain-level analysis of the same seven-participant simulator assessments, repor
 - [No precise timeframe for surgical skill decay exists; reported onset ranges from 11 weeks to 2 years depending on task and study](retention-interval-timeframe-varies.md) — related
 - [Random probe movements for ante/retroflexion fell from Test 1 to Test 2, while probe rotation showed a non-significant trend overall and fell in selected views, in one single-group pre-post study](tee-simulator-training-reduces-random-probe-movements.md) — related
 - [TEE knowledge and view-acquisition skills persisted at three months, with scores decreasing only slightly from post-training levels](tee-scores-persist-three-month-follow-up.md) — related
+- [Cardiac and selected image acquisition skills decline within weeks to months after training](cardiac-acquisition-declines-weeks-months.md) — related

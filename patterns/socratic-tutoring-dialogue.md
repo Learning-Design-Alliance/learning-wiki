@@ -119,10 +119,12 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Worked Examples](../patterns/worked-examples.md): gives learners a complete solution to study; this pattern withholds it until the learner produces and defends one.
 
 ## Examples
+
 - [Ciclo Dial´ectico-Adaptativo: a five-phase iterative teaching-learning cycle (thesis, antithesis, synthesis, reflection, adaptation)](../designs/ciclo-dialectico-adaptativo-odychess.md)
 - [Conceptual change instructional approach for countering naïve science conceptions](../designs/conceptual-change-approach-beetle.md)
 - [ChatGPT as a model of a student (tutee) for practising Socratic dialogue in teacher training](../designs/chatgpt-student-model-socratic-training.md)
 - [Custom Socratic physics tutor built as a Google Gemini Gem](../designs/gemini-gem-socratic-physics-tutor.md)
+- [Design refinements to reduce time burden of Socratic AI study tools](../strategies/socratic-ai-time-burden-reduction-strategy.md)
 
 ## Key Sources
 - Hou, X., Weng, Y., Yeh, C. H., Lee, D. L., Zheng, L., Li, F., Wang, W., & Liu, Y. (2026). Adaptive Scaffolding Needs Contingency: An AI Tutor That Escalates and Fades on What the Learner Does. arXiv preprint. https://arxiv.org/abs/2609.22993 [doi:10.48550/arxiv.2609.22993](https://doi.org/10.48550/arxiv.2609.22993)

@@ -27,7 +27,8 @@ A competency-classification framework developed by Massaroli and colleagues for 
 - [A four-round Delphi panel of infection-control experts in Brazil reached consensus on 4 core, 14 generic and 17 specific competencies for HCRI prevention and control](../claims/delphi-consent-hcri-competencies-brazil.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [Five-dimension competency framework for HAIPCPs](five-dimension-competency-framework-for-haipcps.md)
 
 ## Key Sources
 - Massaroli Aline, Martini Jussara Gue, Moya José Luis Medina, Pereira Milca Severino, Tipple Anaclara Ferreira Veiga, Maestri Eleine. (2019). Skills for generalist and specialist nurses working in the prevention and control of infections in Brazil. Revista Latino-Americana de Enfermagem. https://doi.org/10.1590/1518-8345.2620.3134

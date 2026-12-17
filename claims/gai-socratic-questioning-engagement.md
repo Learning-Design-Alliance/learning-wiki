@@ -52,3 +52,4 @@ The review reports, citing recent studies applying large language models to gene
 - [Students dynamically switched between Socratic Inquiry and Transactional Delegation as deadlines approached and task novelty changed (the Strategic Dance)](strategic-dance-socratic-transactional-switching.md) — related
 - [Case analysis assistance and Socratic dialogue simulation dominated GenAI usage, and dialogue-based interaction patterns were associated with better outcomes than passive use](genai-usage-patterns-dialogue-effective.md) — related
 - [The review reports, citing Dwivedi et al. (2023), that ChatGPT provides students with an engaging and dynamic approach to learning](chatgpt-enhanced-student-engagement-review.md) — a broader claim this one bears on
+- [Nurses across all levels envision a \"Socratic AI\" that questions and prompts rather than provides answers, with personalized pre-assessment and dynamic feedback loops](socratic-ai-nurse-preferences.md) — related

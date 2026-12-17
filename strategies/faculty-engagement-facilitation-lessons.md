@@ -47,6 +47,7 @@ The article distills facilitation lessons for keeping faculty engaged in transfo
 - [Implement a systematic faculty development program combining interdisciplinary team formation, structured training, peer observation, and weekly collaborative lesson preparation.](pbl-bridge-faculty-development-program.md)
 - [Lessons for establishing inter-university programmes: shared vision, research-institute involvement, and flexible cooperation](inter-university-programme-lessons.md)
 - [Provide easily modifiable instructional materials that expect and support faculty customization](provide-easily-modifiable-materials.md)
+- [Reintroduce a PBL tutor course and sustain faculty development and inter-institutional cooperation to support PBL under resource constraints](pbl-tutor-course-reintroduction-strategy.md)
 
 ## Examples
 -

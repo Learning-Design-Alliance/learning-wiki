@@ -92,3 +92,4 @@ The review's RQ2 synthesis reports that when mistakes happen, models "can provid
 - [Retrieved narrative cases enable Drama Manager narrative control when the emerging fabula matches case contexts](cases-enable-drama-manager-intervention.md) — related
 - [The authors report that their reforms improved students' understanding of object-oriented programming and their practical and innovative ability](reforms-improve-oo-understanding-reported.md) — related
 - [PBL empowers learners to conduct research, integrate theory and practice, and apply knowledge and skills to a defined problem](pbl-empowers-research-theory-practice-integration.md) — related
+- [Competent and proficient nurses report a theory–practice gap and advocate contextualized interactive teaching based on real clinical cases](competent-nurses-contextualized-interactive-teaching.md) — related

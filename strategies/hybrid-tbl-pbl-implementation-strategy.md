@@ -55,6 +55,7 @@ The authors recommend wider-scale implementation consider a hybrid approach util
 - [Adopt TBL preferentially for theoretical knowledge outcomes in medical education, applied flexibly by context](adopt-tbl-for-theoretical-outcomes-medical-education.md)
 - [Adapt TBL units for teaching clinical reasoning by focusing readiness-assessment questions and application exercises on reasoning steps and structured approaches](tbl-clinical-reasoning-adaptation-strategy.md)
 - [Adopt a hybrid teaching model and develop practice-oriented mathematics textbooks with interdisciplinary cases and computing-tool guides](hybrid-teaching-and-practice-oriented-math-textbooks.md)
+- [Extend the single TBL session beyond two hours to reduce time pressure and perceived competitiveness](extend-tbl-session-time-strategy.md)
 
 ## Examples
 -

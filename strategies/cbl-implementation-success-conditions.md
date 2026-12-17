@@ -79,6 +79,7 @@ The review enumerates crucial considerations for maximizing CBL's potential: "en
 - [Pre-class case distribution plus in-class group reporting within a flipped classroom](pre-class-case-distribution-group-reporting-strategy.md)
 - [Implementation tips for ICM instruction: preparation materials, incentives, assessment, structure, no repetition, learning groups, iterative feedback and easy-access technology](icm-implementation-tips-strategy.md)
 - [Introduce CBL after foundational lecture-based instruction, with adequate preparation of both students and faculty](cbl-introduction-after-foundational-instruction.md)
+- [Implement gamified digital assessment with orientation, facilitator preparation, and experience monitoring](educaplay-implementation-recommendations.md)
 
 ## Examples
 -

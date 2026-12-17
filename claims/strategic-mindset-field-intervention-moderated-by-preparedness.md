@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In a field RCT with 1070 secondary students, the intervention did not increase strategy use overall (p = 0.429), but a significant Condition × Prior Performance interaction (b = 0.19, p = 0.011) showed benefits only for students 1 SD above prior mean. [→ Chen 2025](#chen-2025)

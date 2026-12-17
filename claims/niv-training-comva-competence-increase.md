@@ -9,6 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: placanalda-elsa-2025
     resource: "https://doi.org/10.1111/tct.70168"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Median COM-VA scores rose from 6.82 (IQR 1.33) preintervention to 7.30 after theoretical-practical formation and 7.38 postsimulation, with the overall change statistically significant (p < 0.001). [→ Pla‐Canalda Elsa 2025](#placanalda-elsa-2025)
@@ -48,3 +49,6 @@ Nonparametric analysis (Friedman and Wilcoxon tests) of validated COM-VA questio
 - [COM-VA scores rose 0.08 points from postclass (7.30) to postsimulation (7.38), a statistically significant 1.17% change in one group with no comparison group](niv-simulation-additional-competence-gain.md) — related
 - [Nursing students' and professionals' NIV knowledge rose from 82.2% correct preintervention to 90.2% postsimulation after a combined theoretical-practical and simulation-based intervention, in one uncontrolled pre-post study](niv-training-knowledge-gain-82-to-90-percent.md) — related
 - [High-fidelity simulation significantly increases both state and trait STAI scores in sixth-year medical students](simulation-increases-state-and-trait-stai.md) — related
+- [Knowledge improvement is the most consistently reported outcome of NIV training across intervention formats](knowledge-most-consistent-niv-training-outcome.md) — related
+- [Simulation-based and practice-oriented NIV training frequently report improvements in knowledge, self-efficacy, and perceived competence, though designs cannot attribute outcomes to specific components](simulation-niv-training-self-efficacy-competence.md) — a broader claim this one bears on
+- [Multimodal training programs combining theoretical instruction, simulation, hands-on training, and clinical integration are the most frequently reported NIV training approach](multimodal-training-most-reported-niv.md) — related

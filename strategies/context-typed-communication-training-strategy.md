@@ -46,7 +46,8 @@ The authors propose that GP specialty training should move beyond generic skill 
 - [Polish GPs felt the communication training videos portrayed a consultation style that did not match how Polish patients and doctors communicate](../claims/polish-consultation-style-mismatch-videos.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Incorporate evidence-based, context-sensitive humour training into faculty development programs](faculty-development-context-sensitive-humour-training.md)
 
 ## Examples
 -

@@ -55,3 +55,4 @@ Anonymous four-item 5-point Likert evaluation administered one week after the re
 - [Simulation is underused in preclinical basic science immunology education, with fewer than 10% of surveyed US medical schools using it for that content](simulation-underused-preclinical-immunology.md) — related
 - [Clarity of learning objectives and subjectively perceived learning achievements were the aspects rated least positively, with fewer than half of students in both sub-samples agreeing their expectations had been met](learning-outcome-clarity-rated-least-positively.md) — related
 - [Most student respondents perceived that SDL sessions improved their performance of the specific skills practised](students-perceive-sdl-improves-practised-skills.md) — related
+- [Over 90% of final-year medical students agree that the simulated patient may die if the clinical scenario evolves in that direction](final-year-students-accept-simulated-death.md) — related

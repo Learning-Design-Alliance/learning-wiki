@@ -69,3 +69,4 @@ Same cross-class survey; documentation-awareness percentages of 62% versus 6% an
 - [Only trained residents reported having received prior training on perioperative DNR management, consistent with the simulation being its source](dnr-simulation-prior-training-report.md) — related
 - [Knowledge gained from the standardized-patient DNR encounter was retained by PGY-3 residents approximately one year after training](dnr-simulation-one-year-retention.md) — a broader claim this one bears on
 - [Resident classes did not differ on survey items the training did not cover, including intraoperative arrest survival and DNR prevalence, and showed uncertainty on reinstating DNR intraoperatively](dnr-simulation-null-and-uncovered-items.md) — related
+- [Policy awareness and professional advocacy are identified as part of preparedness for safe, accountable practice](policy-awareness-advocacy-preparedness.md) — related

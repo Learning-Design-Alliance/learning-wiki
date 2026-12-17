@@ -50,3 +50,4 @@ Multivariable logistic regression on 178 respondents; the article reports "AOR =
 - [Most nurses and midwives report never receiving formal in-service wound-management training](most-nurses-no-formal-wound-training.md) — related
 - [Educational qualification shows no significant association with wound-care knowledge or practice levels](qualification-no-association-wound-knowledge.md) — related
 - [Prior hypertension training (AOR = 2.6) and more than 10 years' experience (AOR = 1.8) independently predicted good knowledge among PHC workers](training-and-experience-predict-hypertension-knowledge.md) — related
+- [Pre-service sex education training is independently associated with good sex education practice among special education teachers (OR = 3.27)](pre-service-sex-education-training-associated-good-secd-practice.md) — related

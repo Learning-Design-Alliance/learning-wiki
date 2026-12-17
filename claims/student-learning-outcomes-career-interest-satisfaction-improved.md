@@ -50,3 +50,4 @@ Pre-post survey of medical students (77 pre, 55 post) using four 5-point Likert 
 - [VR simulators for inferior alveolar nerve block training improve operation success rate, trainee satisfaction, accuracy and confidence](vr-ianb-training-success-confidence.md) — related
 - [PBL raises student satisfaction and learning interest, and both correlate positively with final overall academic performance](pbl-satisfaction-interest-correlate-performance.md) — related
 - [Flipped classroom residents report higher perceived teaching effectiveness in clinical skills, learning interest, self-learning, problem-solving, and team collaboration, but not theoretical knowledge](fc-higher-perceived-effectiveness-domains.md) — related
+- [Simulation exposure improves learner-reported outcomes, including self-reported confidence, procedural knowledge, and career interest in interventional radiology](ir-simulation-learner-reported-outcomes.md) — related

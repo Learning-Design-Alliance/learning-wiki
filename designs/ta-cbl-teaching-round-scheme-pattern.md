@@ -54,7 +54,8 @@ A multi-step ward-round design in which new nurses receive three 45-minute theor
 6. **Rotating-department rounds** (practice): [Practice](../elements/practice.md). Repeats the teaching round across six rotation departments in weeks 1, 3, 5, 7, 9, and 11.
 
 ## Related Designs
-- 
+
+- [Integrated short-rotation teaching package combining ward-round teaching, mini-lectures, case-based and problem-based discussion, and a penalty-free rapid-fire competition](integrated-rotation-package-penalty-free-competition.md)
 
 ## Examples
 -

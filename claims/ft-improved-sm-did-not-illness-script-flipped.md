@@ -49,3 +49,6 @@ Dependent t-tests on the 36 students' pre- and post-DTI subscale scores. The art
 - [Diagnostic Thinking Inventory for Optometry scores improved significantly after studying for the Clinical Diagnosis Assessment](dti-o-significant-improvement-after-cda.md) — related
 - [Students rated the flipped illness script worksheet course positively overall (3.11 of 4), valuing peer learning and reasoning gains but citing time constraints](positive-learning-experience-illness-script-course.md) — related
 - [The Objectivity subscale showed no statistically significant pre–post change](six-hats-objectivity-subscale-no-significant-change.md) — related
+- [The illness script program was associated with higher adjusted post-intervention scores in the flexibility-in-thinking DTI domain](illness-script-flexibility-domain.md) — related
+- [A 12-week structured illness script-based program was associated with higher adjusted post-intervention DTI total scores than lecture-based teaching among medical clerks and interns](illness-script-program-higher-dti-total.md) — related
+- [The illness script program was associated with higher adjusted post-intervention scores in the structure-of-memory DTI domain](illness-script-structure-of-memory-domain.md) — reports the opposite

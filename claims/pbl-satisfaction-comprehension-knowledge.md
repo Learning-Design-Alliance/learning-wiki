@@ -57,3 +57,4 @@ Meta-analysis of 5 studies involving 610 students reporting satisfaction with im
 - Students reported significantly higher satisfaction with clinical educator teaching than with peer teaching despite equivalent outcome scores — related
 - [92.60% of students were satisfied with the A-SPIRE model and 96.3% believed their science communication ability improved](a-spire-high-satisfaction-self-assessed-improvement.md) — related
 - [Domain-level satisfaction differs between PBL and LBL students, with the largest gaps in skill development and supervision and feedback](domain-level-satisfaction-pbl-lbl-gaps.md) — related
+- [Students in CBL conditions report higher perceived improvement in clinical skills and knowledge acquisition than LBL students](cbl-self-evaluations-favor-cbl.md) — related

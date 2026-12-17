@@ -57,3 +57,4 @@ Latent multinomial logistic regression via the manual BCH method with profile 3 
 - [Male students reported greater persuasion and commitment to active learning than female students, with no gender difference in identification or self-regulated learning](gender-differences-in-buy-in-persuasion-commitment.md) — reports the opposite
 - [A reviewed study identified 17 user characteristics considered sources of adaptation for adaptive learning systems](seventeen-user-characteristics-adaptation-sources.md) — related
 - [Female learners scored higher than male learners on all six self-regulated learning indicators](female-higher-srl-indicators.md) — reports the opposite
+- [Years of digital tool use is associated with perceived environmental support profile membership; gender, age, and educational level are not](digital-tool-use-years-associated-support-profile-membership.md) — related

@@ -68,3 +68,4 @@ Cluster-randomized controlled trial with four classes of second-year anesthesiol
 - [Interns taught with 3D printing + PBL achieved significantly higher post-class theoretical examination scores than interns taught with traditional methods](3d-printing-pbl-higher-post-class-theoretical-scores.md) — related
 - [US residents trained with PBL combined with LBL scored significantly higher on the posttest theory examination than residents trained with LBL alone during pandemic-era online training](pbl-lbl-higher-posttest-theory-ultrasound-residents.md) — related
 - [Students in the experimental group achieved higher post-test scores than those in the control group in the 3D modeling course](experimental-group-higher-posttest-than-control.md) — related
+- [Both experimental arms exceed LBL control on theoretical scores, with no significant difference between the two experimental arms](pbl-lbl-and-integrated-raise-theory-scores.md) — related

@@ -55,6 +55,7 @@ The article recommends a pragmatic institutional model: "begin with low-stakes p
 - [Institutional adoption strategy for ABCD assessments: infrastructure, policy, faculty development, audits, and hybrid human-AI grading](abcd-assessment-institutional-adoption-strategy.md)
 - [Adopt multimodal teaching through faculty workshops, offline micro-lesson alternatives, and incremental pilot implementation](phased-implementation-multimodal-neurology-teaching.md)
 - [Prepare scale-up readiness supports: cost tools, materials, training, technical assistance, fidelity monitoring, and recruitment systems](scaleup-readiness-supports-strategy.md)
+- [Use Cohen standard setting as a lower-burden alternative or monitoring benchmark for MCQ assessments when panel-based standard setting is not feasible, with local validation before full replacement](cohen-as-lower-burden-alternative-with-local-validation.md)
 
 ## Examples
 -

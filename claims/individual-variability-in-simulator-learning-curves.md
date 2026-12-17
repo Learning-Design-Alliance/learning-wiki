@@ -53,3 +53,4 @@ Individual-progress analysis of the ten participants' session-by-session fluoros
 - Individual students' self-efficacy values did not all increase across trials, with some dropping after the first real-time assessment — a broader claim this one bears on
 - [Learning curves across repeated training sessions show no constant trend among participants](learning-curves-repeated-training-no-constant-trend.md) — related
 - [Repeated simulation training with a one-month interval accelerated the learning curve and reduced inter-individual variability](repeated-simulation-sets-accelerate-learning-curve.md) — related
+- [Simulation training in interventional radiology produces consistent within-learner pre–post improvements, with fluoroscopy time falling 50–72% and procedure time 27–53% across paired-data studies](ir-simulation-prepost-improvements.md) — related

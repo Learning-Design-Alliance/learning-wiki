@@ -28,6 +28,7 @@ A bilingual dataset of 198 text-based Chinese medical licensing examination mult
 ## Related Products and Programmes
 
 - [Curated EUNACOM question dataset of 1,062 Spanish-language medical licensure items](curated-eunacom-question-dataset-of-1062-spanish-language-medical-licensure-items.md)
+- [NMLE question dataset of 11,400 multiple-choice questions (2004–2022)](nmle-question-dataset-of-11400-multiple-choice-questions-20042022.md)
 
 ## Key Sources
 - Tang Yuxia, Chen Jian, Wang Shouju. (2026). Performance benchmarking of LLMs on Chinese national medical licensing education: Cross-lingual and question-type effects. PLoS One. https://doi.org/10.1371/journal.pone.0346518

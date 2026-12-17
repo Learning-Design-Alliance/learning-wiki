@@ -25,7 +25,8 @@ A 36-item, five-point Likert self-assessment developed by Kan to measure healthc
 - [Chinese nurses' mean infectious disease emergency response competence score is 141.75 (SD 20.09), a moderate to above-average level after COVID-19 restrictions were lifted](../claims/nurse-competence-mean-141-75-post-covid.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [CEI-HAIPCPs (Competency Evaluation Index for Healthcare-Associated Infection Prevention and Control Practitioners)](cei-haipcps-competency-evaluation-index-for-healthcare-associated-infection-prevention-and.md)
 
 ## Key Sources
 - Zhang Dandan, Chen Yong-Jun, Cui Tianxin, Zhang Jianzhong, Chen Si-Ying, Zhang Yin-Ping. (2024). Competence and Training Needs in Infectious Disease Emergency Response Among Chinese Nurses: Cross-Sectional Study. JMIR Public Health and Surveillance. https://doi.org/10.2196/62887

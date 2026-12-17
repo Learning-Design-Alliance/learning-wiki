@@ -56,3 +56,4 @@ Analysis of 2020/21 and 2021/22 district-provided screening assessment data from
 - [Risk status is largely stable within the year, but 40 percent of students at risk at beginning of year met benchmark by end of year, and students on track by middle of year were significantly more likely to meet the end-of-year benchmark](boy-risk-40-percent-recover-by-eoy.md) — related
 - [The percentage of students who stay at risk across time periods increases across grade levels K–3](staying-at-risk-increases-with-grade-level.md) — related
 - Most SPARK students who started below the PALS literacy benchmark reached benchmark by post-test, while nearly all below-benchmark controls stayed below — related
+- [Most schools improved attendance and academic benchmarks from 2021-2022 to 2022-2023](district-wide-outcome-improvements-2021-2023.md) — related

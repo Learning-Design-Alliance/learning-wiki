@@ -66,3 +66,4 @@ GRADE rating printed for the young-adult effectiveness outcome in the review's c
 ## Related Claims
 - [The method of loci shows strong evidence for a large effect on immediate serial recall compared with rehearsal in adult populations (pooled d = 0.88)](mol-large-effect-immediate-serial-recall-adults.md) — related
 - [Evidence for MoL effectiveness in older adults is rated very low certainty, with 55.6% of experiments at high and 44.4% at serious risk of bias](mol-older-adults-very-low-certainty.md) — related
+- [Certainty of evidence for AI-assisted surgical training effects is low, downgraded for risk of bias and imprecision](low-certainty-ai-surgical-training-evidence.md) — related

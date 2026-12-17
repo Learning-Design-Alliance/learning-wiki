@@ -50,3 +50,4 @@ Secondary analysis of TIMSS 2011 achievement data from Taiwan using an unconditi
 - [Mother's and father's education levels each significantly predict eighth-grade mathematics achievement in Taiwan](parent-education-predicts-math-achievement-taiwan.md) — related
 - [Home educational possessions significantly predict eighth-grade mathematics achievement in Taiwan](home-possessions-predict-math-achievement-taiwan.md) — related
 - [Roughly 45% of variance in Chinese adolescents' achievement lies between schools, supporting multilevel modeling](between-school-variance-achievement-icc-pisa-china.md) — related
+- [About 19.4% of variance in self-assessed dementia care competence lies between LTC institutions](institution-clustering-scids-icc.md) — related

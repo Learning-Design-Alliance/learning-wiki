@@ -59,3 +59,4 @@ Authors' stated limitations of the study: results reflect a specific simulated c
 - [The article reports that simulation-tested cognitive aids may not perform the same in real clinical situations, and that urban versus rural effects were not examined](simulation-to-real-world-transfer-untested-for-cognitive-aids.md) — related
 - [Long-term effects of peer-teaching during medical school remain poorly understood due to short follow-up durations](peer-teaching-long-term-effects-unknown.md) — related
 - [Knowledge retention from escape rooms versus lectures remains untested, and the study's design carries stated limitations](escape-room-retention-untested-limitations.md) — related
+- [The evidence for PBL plus skeletal simulation is preliminary: single-center, short-term, with unvalidated self-designed scales](pbl-skeletal-simulation-evidence-preliminary-limits.md) — a narrower finding that bears on this claim

@@ -55,6 +55,7 @@ Because knowledge gained in a short simulation workshop declined significantly b
 - [Organise refresher courses or simulation team training with a focus on CRM skills after an initial ABCDE simulation course](crm-focused-refresher-team-training-strategy.md)
 - [Combine refresher courses and/or tests with e-learning to prolong retention of hands-on skills](combine-refresher-courses-with-e-learning-for-retention.md)
 - [Counter skill decay with repeated training and periodic formative assessments](repeated-training-formative-assessments-skill-retention.md)
+- [Schedule recurring, posting-targeted IPC refresher training throughout internship rather than a single entry-level session](recurring-posting-targeted-ipc-refresher-training.md)
 
 ## Examples
 -

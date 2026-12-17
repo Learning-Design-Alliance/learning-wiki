@@ -47,3 +47,4 @@ Descriptive analysis of attitude-item responses (n = 190; median 4.09, Q1–Q3 3
 
 ## Related Claims
 - [Knowledge gaps emerged on breastfeeding statistics, financial benefits, and nighttime breastfeeding after age 1](knowledge-gaps-statistics-financial-nighttime.md) — related
+- [Nurses' NNS knowledge scores differ significantly by age, education level, and receipt of breastfeeding education](nns-knowledge-age-education-breastfeeding-training.md) — related

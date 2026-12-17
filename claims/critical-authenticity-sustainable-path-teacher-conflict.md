@@ -61,3 +61,4 @@ Drawing on Sedikides and Schlegel and Jongman-Sereno and Leary, the review defin
 
 ## Related Claims
 - [Identity acts as a selective filter on role expectations; conflict arises from perceived obligation rather than lack of competence](identity-selective-filter-role-expectation-internalization.md) — related
+- [Professionalism, ethics, and role identity are identified as core attributes of a prepared dental hygienist](professionalism-ethics-role-identity-preparedness.md) — related

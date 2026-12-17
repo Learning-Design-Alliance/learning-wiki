@@ -47,3 +47,4 @@ Observational before-and-after comparison of official SEI-GDF statistics for SES
 ## Related Claims
 - [In UCI/SEDET's first year under the method (2025), average processing time fell 50%, cases processed rose 31%, documents 67%, technical reports 85%, and dispatches 60%](uci-sedet-simultaneous-gains-2025.md) — related
 - [SES/CONT's time gains translated into an estimated released capacity of about 352 additional cases (+22.3%) and cleared backlog, and output shifted toward preventive work (Advisory Notices +664%)](ses-cont-released-capacity-and-preventive-shift.md) — related
+- [Monthly teaching-workload statistics compilation time descriptively decreased from about 2 hours to 0.17 hours after implementation](workload-compilation-time-descriptive-decrease.md) — related

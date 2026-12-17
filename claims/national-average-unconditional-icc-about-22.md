@@ -70,3 +70,4 @@ The parallel mixed-model analysis of the national samples for reading found the 
 - [Unconditional intraclass correlations are smaller in low-SES schools and in low-achievement schools than in the full national sample.](icc-smaller-low-ses-low-achievement-schools.md) — related
 - [Roughly 45% of variance in Chinese adolescents' achievement lies between schools, supporting multilevel modeling](between-school-variance-achievement-icc-pisa-china.md) — related
 - [Content knowledge gains, but not research skills gains, varied significantly by course section (intraclass correlation 0.21).](pathways-over-time-section-variation-content-gains.md) — related
+- [About 19.4% of variance in self-assessed dementia care competence lies between LTC institutions](institution-clustering-scids-icc.md) — related

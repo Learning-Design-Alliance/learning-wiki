@@ -25,7 +25,8 @@ OpenLabyrinth is a web-based virtual-patient authoring and delivery platform tha
 ### Claims
 
 ## Related Products and Programmes
--
+
+- [Nantong First People's Hospital Education Platform](nantong-first-peoples-hospital-education-platform.md)
 
 ## Key Sources
 - Poulton T, Ellaway RH, Round J, Jivram T, Kavia S, Hilton S. (2014). Exploring the Efficacy of Replacing Linear Paper-Based Patient Cases in Problem-Based Learning With Dynamic Web-Based Virtual Patients: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/jmir.3748

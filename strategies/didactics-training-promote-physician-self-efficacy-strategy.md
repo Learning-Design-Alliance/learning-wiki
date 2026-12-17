@@ -46,6 +46,7 @@ The authors recommend that medical faculties and university hospitals create an 
 ## Related Strategies
 
 - [Offer residents-as-teachers training as early as PGY-1, using interactive formats and supervised teaching opportunities](rat-training-early-pgy1-strategy.md)
+- [Offer flexible, accessible geriatrics teaching formats (microlearning, e-learning, case-based videoconferencing) during postgraduate training](flexible-geriatrics-teaching-forms-postgraduate.md)
 
 ## Examples
 -

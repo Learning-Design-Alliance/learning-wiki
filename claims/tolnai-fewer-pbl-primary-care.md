@@ -50,3 +50,4 @@ Retrospective cohort study comparing 342 graduates from two Canadian medical sch
 - [Three studies reported a significantly increased number of PBL graduates working in primary care compared to non-PBL graduates](pbl-increased-primary-care-three-studies.md) — reports the opposite
 - [PBL-based medical curricula do not predispose students to a career in a specific specialty, with 7 of 11 studies showing no significant difference in career choice between PBL and non-PBL graduates](pbl-no-predisposition-career-choice.md) — reports the opposite
 - [Woodward et al. found no significant difference in specialty choice but PBL graduates held a greater number of certificates in family medicine](woodward-no-difference-more-family-medicine-certificates.md) — reports the opposite
+- [ACC-MD graduates predominantly entered GME in primary care specialty categories, unlike their TRAD-MD peers](acc-md-graduates-predominantly-primary-care-specialties.md) — reports the opposite

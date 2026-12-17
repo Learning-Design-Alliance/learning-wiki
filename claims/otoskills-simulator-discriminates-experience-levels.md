@@ -70,3 +70,5 @@ In the same baseline discriminative-power analysis, GRS scores (maximum 30) incr
 - [Performance scores increased significantly with surgical experience, demonstrating strong construct validity](construct-validity-performance-scores-experience.md) — related
 - [Novices take significantly longer to complete simulated WFWB procedures than intermediate and expert providers](novices-longer-completion-times-wfwb-simulation.md) — related
 - [Novices achieve significantly lower rubric scores than intermediate and expert providers in simulated WFWB collection and transfusion](novices-lower-rubric-scores-wfwb-simulation.md) — related
+- [Simulator GRS scores discriminate PTED experience levels, with novice scores significantly lower than intermediate and experienced groups](simulator-grs-discriminates-experience.md) — related
+- [Simulator checklist scores discriminate PTED experience levels, with novice scores significantly lower than intermediate and experienced groups](simulator-checklist-discriminates-experience.md) — related

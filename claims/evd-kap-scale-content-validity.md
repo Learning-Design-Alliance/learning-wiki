@@ -50,3 +50,4 @@ Content validity evaluation by the 15 experts who participated in both Delphi ro
 - [A simulated scenario for pediatric EVD management built with RCDP achieved excellent content validity from seven expert reviewers across two assessment rounds](rcdp-evd-scenario-content-validity.md) — related
 - [The EVD KAP questionnaire lacks criterion-related validity testing and its findings may not generalize beyond the Chinese context](evd-kap-scale-validity-limitations.md) — related
 - [Expert consultation yields high content validity for the scale: item CVI 0.78–1.00 and overall scale CVI 0.91](palliative-communication-scale-cvi-091-content-validity.md) — related
+- [Simulation workshops combined with a perioperative care bundle improved EVD placement and reduced displacement, but simulation's independent contribution could not be determined](dasgupta-evd-bundle-multifaceted-outcomes.md) — related

@@ -59,6 +59,7 @@ Because retention at follow-up was variable, the article recommends that a singl
 - [Use short one-day lecture-plus-practice workshops as a continuing education strategy to build physicians' PA assessment, counseling and prescription skills](one-day-pa-prescription-workshop-strategy.md)
 - [Full-day standardisation workshops to consolidate quality-control procedures](qc0-standardisation-workshops.md)
 - [Keep learners connected with experts after continuing education ends, for example through mentorship](post-workshop-expert-connection-mentorship.md)
+- [Schedule recurring, posting-targeted IPC refresher training throughout internship rather than a single entry-level session](recurring-posting-targeted-ipc-refresher-training.md)
 
 ## Examples
 -

@@ -56,3 +56,4 @@ Final-evaluation three-station OSCE with one history-taking station; each studen
 - [Scripted peer role-play yields the most complete history taking, with TSP lowest, driven by etiology, symptom-characteristics, and accompanying-symptoms items](sprp-most-complete-history-taking.md) — related
 - [Role-play scores did not correlate with next-day patient-encounter scores when the complaint was the same](same-complaint-no-correlation-roleplay-encounter.md) — related
 - [The SP-trained cohort outperformed the roleplay cohort in the clinical communication (history-taking) OSCE domain](sp-cohort-superior-clinical-communication-osce.md) — related
+- [Some active-comparator studies did not show AI-VP superiority: overall OSCE differences were not statistically significant in one pilot RCT comparing AI chatbot with peer role-play](ai-chatbot-not-superior-peer-role-play-osce.md) — related

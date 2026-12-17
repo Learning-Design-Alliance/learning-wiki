@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: weak
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: skrisovska-t-2025
     resource: "https://doi.org/10.1371/journal.pone.0317128"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Participants and tutors most frequently observed knowledge-based mistakes and lapses under Reason's taxonomy and communication breakdown and poor team performance under Round's taxonomy during simulation sessions. [→ Skrisovska T 2025](#skrisovska-t-2025)

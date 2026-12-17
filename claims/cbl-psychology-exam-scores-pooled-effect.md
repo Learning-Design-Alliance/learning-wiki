@@ -51,3 +51,4 @@ Meta-analysis pooling 15 RCTs (1086 CBL vs 1086 lecture students) using Hedges' 
 - [Total exam scores did not differ significantly between students taught with integrated Rain Classroom/CBL and traditional lectures](rain-classroom-cbl-no-total-score-difference.md) — a narrower finding that bears on this claim
 - [Pooled total across subgroups: case-based learning vs comparators MD 1.26 (-0.20, 2.72), not statistically significant (p=0.09)](cbl-pooled-md-1-26-not-significant.md) — related
 - [No statistically significant difference in academic performance between case-based learning and traditional learning (MD 1.06, 95% CI -0.78 to 2.90)](cbl-vs-traditional-no-significant-difference.md) — reports the opposite
+- [CBL integrated with the PGEE syllabus significantly improved theoretical scores (pooled MD = 4.60, 95%CI 3.37–5.83) with high heterogeneity](cbl-pgee-syllabus-improves-theoretical-scores.md) — related

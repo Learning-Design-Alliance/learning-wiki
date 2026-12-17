@@ -58,7 +58,8 @@ A one-hour-per-case simulation program for PGY-I residents, taught by volunteer 
 - [Debriefing](../principles/debriefing.md)
 
 ## Related Designs
-- 
+
+- [Standardized acute myocardial infarction scenario script with practical-assessment rubric (File S1)](ami-scenario-script-rubric-file-s1.md)
 
 ## Examples
 -

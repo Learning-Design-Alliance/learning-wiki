@@ -49,3 +49,4 @@ Qualitative documentary analysis of 28 reflective learning journals (15 women, 1
 - [Students in emergency and ICU placements report acquiring attitudes linked to humanization of care alongside technical skills](humanization-attitudes-over-techniques.md) — related
 - [Clinical placements in emergency and ICU involve an intense emotional experience, with negative emotions before the placement and emotional ambivalence during it](intense-emotional-experience-critical-care-placement.md) — related
 - [Substantial variety in clinical practice requirements across international ICUs challenges undergraduate curricula preparing mobile health professionals](international-variety-icu-practice-challenge.md) — related
+- [First-year nursing students' placement reflections showed patient-centred care, preparation, and integration of technical, relational and contextual elements](nursing-students-reflected-integration-and-person-centred-care.md) — related

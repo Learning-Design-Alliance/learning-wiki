@@ -49,3 +49,5 @@ Repeated-measures ANOVA on longitudinal SMMS-R data from 51 medical students at 
 - [Age is positively associated with strength of motivation but negatively associated with early examination performance](age-motivation-positive-exam-negative.md) — related
 - [Strength of motivation shows no significant correlation with examination performance at any corresponding measurement point](no-correlation-motivation-exam-scores.md) — related
 - [Willingness to Sacrifice and Persistence subscales decline over training while Readiness to Start does not change significantly](willingness-sacrifice-persistence-decline-readiness-stable.md) — a narrower finding that bears on this claim
+- [Several digital reading constructs correlate with the willingness-to-sacrifice motivation subscale, but none with readiness to start](digital-reading-constructs-correlate-willingness-sacrifice.md) — related
+- [Willingness to use digital resources and performance expectations positively predict medical school motivation](willingness-performance-expectations-predict-motivation.md) — related

@@ -14,7 +14,7 @@ grain_size: unit
 # Practice with Simulated People
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 318 claims (178 for, 120 mixed, 20 against) · 181 studies (68 causal, 37 review, 26 design, 21 qualitative, 17 quant-synthesis, 8 associational, 4 theoretical), `q1`–`q4` · 35 of 181 report an effect size · 309 claims rest on one study
+> **Evidence** · 320 claims (180 for, 120 mixed, 20 against) · 182 studies (68 causal, 37 review, 26 design, 22 qualitative, 17 quant-synthesis, 8 associational, 4 theoretical), `q1`–`q4` · 35 of 182 report an effect size · 311 claims rest on one study
 
 ## Description and scope
 
@@ -246,6 +246,8 @@ Read against the model on 2026-10-19; these bear on the page but do not change a
 - [Students reported moderate-to-high transfer of simulation-learned communication skills to clinical practice at 6 months](../claims/sp-simulation-skills-transfer-clinical-practice-8-17.md) [+W] — attached 2026-12-11 from Cabañero‐Martínez et al. (2023), which proposed "Use protocolised standardised patient simulation to train communication skills in undergraduate nursing"; tests this page's relationship.
 - [In a randomized CME workshop trial, pre-post changes in comfort, reluctance, and preparedness to respond and screen were similar between live-SP and mixed VP/SP groups, with preparedness to care approaching significance favoring the VP group](../claims/vp-sp-equivalent-prepost-attitude-change.md) [~W] — attached 2026-12-13 from Triola M et al. (2006), which proposed "Include well-designed virtual patients as an efficient component of clinical skills training for practicing health care workers"; tests this page's relationship.
 - [Participants who experienced both modalities rated live standardized patients (3.55) and virtual patients (3.50) equally effective, with no significant difference between the two](../claims/vp-sp-equal-rated-effectiveness-cme.md) [~W] — attached 2026-12-13 from Triola M et al. (2006), which proposed "Include well-designed virtual patients as an efficient component of clinical skills training for practicing health care workers".
+- [Simulated encounters with older adults of different ages raise students' awareness of individualized needs, including the digital divide](../claims/sp-awareness-real-world-geriatric-challenges.md) [+W] — attached 2026-12-17 from Ma Jing et al. (2026), which proposed "Six community-based geriatric SP scenarios spanning clinic, lodge, and home settings"; tests this page's relationship.
+- [Age-simulation standardized patients are perceived as authentic and evoke familial associations that heighten empathetic engagement](../claims/sp-age-simulation-authenticity-familial-associations.md) [+W] — attached 2026-12-17 from Ma Jing et al. (2026), which proposed "Six community-based geriatric SP scenarios spanning clinic, lodge, and home settings"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 
@@ -384,6 +386,7 @@ This pattern is scoped to rehearsal of an interaction with a person who responds
 - [Standardized learner (SL) simulation debriefer training course delivered by video conference](../designs/sl-simulation-debriefer-training-course.md)
 - [SPEED standardized-patient training intervention: 2-day program of didactics, seven SP encounters, SP feedback, and group debriefing](../designs/speed-sp-training-intervention.md)
 - [Student-led peer-assisted mock OSCE (MOSCE) at the University of Ottawa](../designs/uottawa-student-led-mosce.md)
+- [AI-human collaborative closed-loop teaching model combining virtual-case practice, formative feedback, process data and mentor debriefing](../designs/ai-human-collaborative-closed-loop-teaching-model.md)
 
 ## Related Patterns
 - [Case-Based Learning](case-based-learning.md)

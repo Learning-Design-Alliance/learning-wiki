@@ -63,3 +63,4 @@ Unconditional two-level HLM models on the full PISA 2018 Chinese sample. The art
 - [About 21.5% of the variance in eighth-grade mathematics achievement in Taiwan lies between schools](icc-21-5-percent-between-schools-taiwan-math.md) — related
 - [Across Grades K-12 in nationally representative samples, the average unconditional intraclass correlation is about .22 in all schools, with reading and mathematics values generally quite similar.](national-average-unconditional-icc-about-22.md) — related
 - [Classroom nesting within schools shows no significant school-level effects on end-of-year achievement in this trial](mtp-s-no-school-level-effects.md) — related
+- [About 19.4% of variance in self-assessed dementia care competence lies between LTC institutions](institution-clustering-scids-icc.md) — related

@@ -65,3 +65,4 @@ Same repeated-measures ANOVA analysis; the Readiness to Start subscale showed no
 
 ## Related Claims
 - [Composite strength of motivation for medical school declines significantly as students progress from early Phase 1 to the end of Phase 2](smms-r-composite-declines-over-training.md) — a broader claim this one bears on
+- [Several digital reading constructs correlate with the willingness-to-sacrifice motivation subscale, but none with readiness to start](digital-reading-constructs-correlate-willingness-sacrifice.md) — related

@@ -49,3 +49,4 @@ Scoping review analysis of simulation methods across the 35 included courses; th
 - [Trauma simulation training focused more on technical than non-technical skills](trauma-simulation-technical-skills-dominant.md) — related
 - [LMIC SBE most commonly uses low-technology modalities, chiefly mannequins, scenario-based simulation, and synthetic part-task trainers](lmic-sbe-low-technology-modalities-prevalent.md) — a broader claim this one bears on
 - [Trauma simulation training focused more on hospital than pre-hospital environments](trauma-simulation-hospital-context-dominant.md) — related
+- [Simulation-based education in low-resource settings predominantly uses low-cost, low-fidelity modalities, and fidelity should not be treated as a proxy for pedagogical effectiveness](low-cost-low-fidelity-modalities-predominate.md) — reports the opposite

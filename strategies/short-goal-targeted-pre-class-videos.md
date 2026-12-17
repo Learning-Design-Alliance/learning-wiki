@@ -71,6 +71,7 @@ For the pre-class preparation topic, the article recommends that teachers produc
 - [Future flipped-classroom research should address pre-class workload, video style, and longitudinal effects](fc-future-research-workload-video-style-longitudinal.md)
 - [Remove superficially covered prerequisite content to free class time for active learning activities](remove-superficial-content-free-time-active-learning.md)
 - [Keep pre-recorded flipped-course video lessons as short as possible](limit-flipped-preview-videos-short.md)
+- [Incorporate flipped classroom pedagogy into clinical skills teaching for medical students using short interactive instructional videos](flipped-classroom-clinical-skills-teaching-strategy.md)
 
 ## Examples
 -

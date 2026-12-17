@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: weak
 newest_evidence: 2023
+source_checked: 2026-12-17
 sources:
   - id: drugova-2023
     resource: "https://doi.org/10.22363/2313-1683-2023-20-4-747-771"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In the information-skills online course, each of the five learning tasks was completed with fewer worked-out steps, so support decreased and students performed more steps independently, with the fifth task as the assessment event. [→ Drugova 2023](#drugova-2023)

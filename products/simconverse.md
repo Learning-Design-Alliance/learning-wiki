@@ -30,7 +30,8 @@ SimConverse is a web-based AI simulated-patient platform made by Dymaxion Techno
 - [The self-reported communication skills attainment increase was lower for AI-driven virtual patient simulator training than for actor-based simulation](../claims/ai-cst-attainment-gain-lower-than-ab-cst.md) [~M]
 
 ## Related Products and Programmes
--
+
+- [Nantong First People's Hospital Education Platform](nantong-first-peoples-hospital-education-platform.md)
 
 ## Key Sources
 - Baraza W., Staples G., Wells C., Barbier L., Tonga I., Singh P., Puttick M., Webster C. (2026). Artificially Intelligent Simulated Patients in Undergraduate Surgical Teaching: A Single Blinded Randomized Controlled Study. The Clinical Teacher. https://doi.org/10.1111/tct.70486

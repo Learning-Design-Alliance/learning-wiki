@@ -55,3 +55,4 @@ Regression result from the 2055-nurse cross-sectional survey; the master/doctor 
 - [Facilitators with less than a master's degree tended to show better adherence to the MB curriculum than those with a master's degree or higher](facilitator-education-adherence-mb.md) — related
 - [Despite 90% of South Bangka teachers holding at least a Bachelor's degree, the average Teacher Competency Test (UKG) score is only 47](south-bangka-ukg-47-despite-90-percent-bachelors.md) — related
 - [Resistance differs by academic degree and by teaching level, highest among high school (baccalaureate) teachers](resistance-degree-teaching-level-differences.md) — related
+- [Nurses' NNS knowledge scores differ significantly by age, education level, and receipt of breastfeeding education](nns-knowledge-age-education-breastfeeding-training.md) — related

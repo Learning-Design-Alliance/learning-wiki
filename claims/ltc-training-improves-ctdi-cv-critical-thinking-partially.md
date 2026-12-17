@@ -79,3 +79,5 @@ In the same 90-student quasi-experiment, the experimental group's total CTDI-CV 
 - [A \"typical case discussion and scenario simulation\" teaching mode raises total critical thinking disposition scores of midwifery students relative to traditional teaching](ctdi-cv-total-higher-typical-case-scenario-mode.md) — related
 - [Nobel Prize-based teaching yielded significantly higher truth-seeking, analyticity and maturity in judgment subscale scores than controls](nobel-prize-cbl-raises-truth-seeking-analyticity-maturity.md) — related
 - [TFC improved critical thinking disposition on the CTDI, with no significant improvement on the systematicity subscale](tfc-improves-critical-thinking-disposition.md) — related
+- [All evaluated critical-thinking disposition domains and the total score were higher in the CBL-SS group and remained significant after FDR correction](cbl-ss-critical-thinking-disposition-higher.md) — related
+- [The DeepSeek-enhanced scenario-based MDT intervention group achieved significantly higher total CCTDI critical-thinking disposition scores than the CBL control group](deepseek-scenario-mdt-higher-cctdi-total.md) — related

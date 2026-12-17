@@ -115,3 +115,5 @@ The review reports Dwisaptarini et al.'s RCT of minimal invasive caries removal 
 - [Haptic technology with force feedback efficiently trained hand-eye coordination and spatial reasoning in junior dental students](haptic-technology-force-feedback-dental-training.md) — reports the opposite
 - [Virtual reality improved prosthodontics training outcomes, particularly tooth preparation skills, in most reviewed studies](vr-prosthodontics-preparation-skills.md) — reports the opposite
 - [Virtual reality improved manual clinical skills in restorative dentistry training more consistently than theoretical knowledge](vr-restorative-dentistry-manual-skills.md) — reports the opposite
+- [Evidence on the added value of higher immersion and on VR superiority over conventional training is inconsistent](inconsistent-evidence-immersion-and-vr-superiority.md) — a broader claim this one bears on
+- [The Virteasy Dental plus Haply Robotics virtual simulation system differentiates expertise levels, with advanced students significantly outperforming novices on software-generated performance](vs-haptic-system-construct-validity-expertise.md) — related

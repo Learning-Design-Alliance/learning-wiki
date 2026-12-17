@@ -50,3 +50,4 @@ In the randomized trial's blinded video assessment, the catheterization domain m
 - [High-fidelity simulation and procedural simulation workshops yield similar cannulation times for VA-ECMO training](high-fidelity-vs-procedural-simulation-ecmo-cannulation-time.md) — related
 - [High-fidelity simulation training is associated with better surgical draping performance than procedural workshop training](high-fidelity-simulation-better-surgical-draping-ecmo.md) — related
 - [Trained clinical nurse specialists can perform diagnostic cardiac catheterizations safely, with high-quality images and shorter procedure times](cns-cardiac-catheterization-safe-shorter-times.md) — related
+- [ICU clinicians most often nominated safe proning, refractory hypoxemia/ECMO referral, and PEEP selection as training priorities, and preferred simulation-based training over lectures and online modules](ards-training-priorities-simulation-preferred.md) — related

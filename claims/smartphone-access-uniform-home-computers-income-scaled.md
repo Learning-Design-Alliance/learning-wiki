@@ -49,3 +49,4 @@ The review reports, citing Pew Research Center data, that "home computer availab
 - [Demographic and socioeconomic variables did not significantly predict parental resistance to educational smartphone use](demographics-do-not-predict-parental-resistance.md) — related
 - [San Diego regional data show STEM access and pay remain inequitable by race, socioeconomic status, and gender](san-diego-stem-access-inequities.md) — related
 - [Technology access problems during the COVID shift were more prevalent among minoritized students and students from lower-income households](covid-stem-tech-access-inequity.md) — related
+- [Income change patterns vary by initial income level: increases are most prevalent among lower-income households and stability among higher-income households](income-change-patterns-vary-by-initial-income.md) — related

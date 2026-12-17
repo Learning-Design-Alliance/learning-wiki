@@ -75,3 +75,4 @@ Within-group paired t-test in the intervention group (n = 35): mean CTDS rose fr
 - [CCTDI subscale improvements favour non-traditional methods on six of seven dispositions, with maturity not reaching significance](cctdi-subscales-favour-non-traditional-methods.md) — related
 - [Control group showed no statistically significant pre-test to post-test change in critical thinking disposition](control-group-no-cctdi-change.md) — related
 - [PBL-CBL teaching was associated with higher critical thinking disposition scores than LBL across CCTDI-adapted questionnaire traits](pbl-cbl-higher-critical-thinking-dispositions.md) — related
+- [A 14-week community-pharmacy PBL intervention was associated with a significantly different pattern of change in critical thinking disposition than lecture-based instruction, with a large time-by-group interaction](pbl-critical-thinking-disposition-interaction-pharmacy.md) — related

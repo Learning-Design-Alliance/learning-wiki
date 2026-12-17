@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Excluding the 'dashed study group', significant group × time interactions were found for problem-solving (F=5.029, p=0.007), avoidance and suppression (F=3.171, p=0.043), and knowledge about stress management (F=7.819, p<0.001). [→ UMANODAN Rino 2014](#umanodan-rino-2014)

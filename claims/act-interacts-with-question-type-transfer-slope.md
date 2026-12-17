@@ -67,3 +67,4 @@ Covariate results from the second mixed-effects model adding RAPM. The article i
 - [Abstraction learners significantly outperform exemplar learners on transfer exam questions but perform equivalently on retention questions in introductory biology](abstraction-learners-outperform-exemplar-on-biology-transfer-not-retention.md) — related
 - [Overall exam performance is better on retention questions than on transfer questions](retention-outperforms-transfer-overall-biology-exams.md) — related
 - [The transfer advantage of abstraction learners persists after accounting for both crystallized (ACT) and fluid (RAPM) intelligence](concept-building-transfer-effect-robust-to-act-and-rapm-covariates.md) — related
+- [The GPA–CBT association differed by CBT question type: significant interactions for Types A, M, and Q, largest for Type M](gpa-cbt-interaction-by-question-type.md) — related

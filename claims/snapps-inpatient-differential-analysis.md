@@ -87,3 +87,4 @@ Same trial, same unit of analysis. SNAPPS students "were twice likely to make th
 - [SNAPPS presentations covered more basic clinical attributes and kept more diagnoses in the differential than traditional inpatient presentations](snapps-inpatient-summary-thoroughness-ddx-breadth.md) — related
 - [SNAPPS and OMP produce no difference in medical students' expression of clinical reasoning during case presentation](snapps-omp-no-difference-clinical-reasoning-expression.md) — reports the opposite
 - [SNAPPS presentations roughly doubled expressed uncertainties, and almost all SNAPPS students sought clarification versus about 60% of controls](snapps-inpatient-uncertainty-expression.md) — related
+- [Students perform better on diagnosis and differential diagnoses than on presenting a concise clinical summary](clinical-summary-weaker-than-diagnosis-novices.md) — related

@@ -51,3 +51,4 @@ Design-corrected regression with OECD × predictor interaction terms on PISA 202
 - [Perceived school support strongly predicts cognitive engagement strategies](pss-strongly-predicts-ces.md) — related
 - [Academic motivation indirectly predicts cognitive engagement through enhanced perceived school support](am-indirect-effect-ces-via-pss.md) — related
 - [DCT and BFLPE path patterns generalize across 15 OECD countries, with high profile similarity and invariant cross-paths](dct-bflpe-cross-cultural-generalizability-primary.md) — reports the opposite
+- [University type strongly moderates the motivation→outcomes path (β = 0.943, p < .001)](university-type-moderates-motivation-outcomes.md) — related

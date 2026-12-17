@@ -76,3 +76,7 @@ The authors' interpretation of the non-significant time (P = 0.6) and image-coun
 - [Procedure time did not differ significantly between simulation and control groups](procedure-time-no-significant-difference.md) — related
 - [Dose measures and procedure time correlated negatively with the number of patients treated (accumulating operator experience)](pae-dose-negative-correlation-experience.md) — reports the opposite
 - [Prior operative experience (below vs above 130 procedures) showed no significant differential effect on improvement](experience-threshold-130-null-secondary.md) — related
+- [Ordinal clinical PTED experience correlates positively with checklist and GRS scores and negatively with duration and fluoroscopy count](experience-correlates-with-simulator-performance.md) — reports the opposite
+- [Procedural duration and fluoroscopy count differ significantly across PTED experience groups on the simulator](simulator-duration-fluoroscopy-discriminate-experience.md) — reports the opposite
+- [Alarm activation counts do not differ significantly across PTED experience groups on the simulator](simulator-alarm-counts-no-group-difference.md) — related
+- [Expert assessment of simulator fluoroscopic images shows preliminary face validity (median similarity 4 of 5)](simulator-fluoroscopic-face-validity-preliminary.md) — related

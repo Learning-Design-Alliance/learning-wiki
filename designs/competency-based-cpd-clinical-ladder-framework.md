@@ -40,7 +40,8 @@ The article frames CPD design through competency-based education combined with t
 - 
 
 ## Related Designs
-- 
+
+- [Onion Model adapted into a four-dimension competence framework for digital-intelligence nursing](onion-model-four-dimension-competence-mapping.md)
 
 ## Examples
 -

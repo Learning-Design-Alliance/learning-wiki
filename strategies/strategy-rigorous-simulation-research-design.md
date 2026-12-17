@@ -71,6 +71,7 @@ The review recommends that future research strengthen study designs through adeq
 - [Develop and adopt standardized guidelines for implementing and reporting LLM assessments in medical domains](standardized-llm-medical-reporting-guidelines.md)
 - [Strengthen empathy intervention research through multicentre trials, dimension-specific reporting, data triangulation and monitoring](empathy-research-design-recommendations.md)
 - [Strengthen CRM training evaluation through multi-level, multicentre, multispecialty and longitudinal studies with standardised measures](crm-evaluation-robust-multicentre-longitudinal-strategy.md)
+- [Embed simulation within competency-based curricula with validated assessments and patient-level outcomes in adequately powered multicentre trials](ir-simulation-curriculum-integration-recommendation.md)
 
 ## Examples
 -

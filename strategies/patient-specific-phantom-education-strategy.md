@@ -51,6 +51,7 @@ The authors recommend deploying the reusable patient-specific phantom across sev
 - [Use the reusable low-cost 3D-printed inguinal hernia model for resident training before operating-room participation](3d-hernia-model-preoperative-resident-training-strategy.md)
 - [Have students practise on the osteotomy model before their first clinical treatment and before assisting oral surgeons](practice-on-model-before-first-clinical-treatment.md)
 - [Incorporate 3D-printed temporal bone models into surgical training programs to accelerate the learning curve](3d-printed-temporal-bone-training-programs.md)
+- [Scheduled simulation- or cadaver-based rehearsal at defined intervals plus brief preoperative warm-up before infrequently performed procedures](scheduled-rehearsal-preoperative-warm-up-strategy.md)
 
 ## Examples
 -

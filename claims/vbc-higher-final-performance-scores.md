@@ -51,3 +51,4 @@ Meta-analysis of nine RCTs reporting final performance scores, with 94 VBC and 8
 - [Use of a previously validated coaching model yields significantly higher change scores but not significantly higher final performance scores](validated-coaching-model-change-scores-only.md) — related
 - [The overwhelming majority of VBC participants across the studies found VBC a useful training tool](vbc-perceived-usefulness-positive.md) — related
 - [VBC session length of over 20 minutes is likely optimal, with shorter sessions more often failing to show significant benefit](vbc-session-length-over-20-minutes.md) — related
+- [AI-assisted surgical training outperforms passive or non-AI training conditions (SMD = 0.94, 95% CI 0.30 to 1.59), an exploratory finding](ai-vs-passive-non-ai-comparators-positive.md) — related

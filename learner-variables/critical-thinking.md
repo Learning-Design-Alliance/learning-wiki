@@ -13,7 +13,7 @@ generated:
 # Critical Thinking
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 265 claims (196 show a difference, 39 mixed, 30 no difference) · 186 studies (101 causal, 27 review, 20 associational, 12 design, 9 quant-synthesis, 9 theoretical, 8 qualitative), `q1`–`q3` · 36 of 186 report an effect size · 263 claims rest on one study
+> **Evidence** · 270 claims (200 show a difference, 39 mixed, 31 no difference) · 189 studies (104 causal, 27 review, 20 associational, 12 design, 9 quant-synthesis, 9 theoretical, 8 qualitative), `q1`–`q3` · 38 of 189 report an effect size · 268 claims rest on one study
 
 ## Description
 Critical thinking is purposeful, reasoned evaluation: asking who is presenting information, in what context and on what evidence, considering several perspectives and kinds of evidence before drawing an inference, and using that to make decisions and solve problems. It combines a set of reasoning skills with a disposition to use them. It is often measured by questionnaires about attitudes toward critical thinking, as well as by reasoning tasks.
@@ -323,6 +323,11 @@ It draws on [metacognition](metacognition.md) (monitoring one's own reasoning), 
 - [The positive effect of creative thinking on critical thinking is stronger at higher levels of metacognitive thinking](../claims/gai-metacognition-simple-slopes.md) [+M] — measured as an outcome of the instruction studied
 - [AI dependency level positively moderates the relationship between critical thinking and creative thinking](../claims/ai-dependency-moderates-critical-thinking-creativity-link.md) [+W] — learners who differ on it differ in outcomes
 - [TFC improved critical thinking disposition on the CTDI, with no significant improvement on the systematicity subscale](../claims/tfc-improves-critical-thinking-disposition.md) [~M] — measured as an outcome of the instruction studied
+- [A 14-week community-pharmacy PBL intervention was associated with a significantly different pattern of change in critical thinking disposition than lecture-based instruction, with a large time-by-group interaction](../claims/pbl-critical-thinking-disposition-interaction-pharmacy.md) [+M] — measured as an outcome of the instruction studied
+- [All evaluated critical-thinking disposition domains and the total score were higher in the CBL-SS group and remained significant after FDR correction](../claims/cbl-ss-critical-thinking-disposition-higher.md) [+M] — measured as an outcome of the instruction studied
+- [Critical thinking disposition scores increased significantly from pre-test to post-test across both groups over the semester](../claims/critical-thinking-disposition-time-main-effect.md) [+M] — measured as an outcome of the instruction studied
+- [The DeepSeek-enhanced scenario-based MDT intervention group achieved significantly higher total CCTDI critical-thinking disposition scores than the CBL control group](../claims/deepseek-scenario-mdt-higher-cctdi-total.md) [+M] — measured as an outcome of the instruction studied
+- [Within-group correlations between critical-thinking disposition and emergency competence total scores were weak and non-significant in both groups](../claims/ctd-emergency-competence-weak-total-correlations.md) [-M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **California Critical Thinking Disposition Inventory** (Facione et al., 2001): learner questionnaire on attitudes and dispositions toward critical thinking.

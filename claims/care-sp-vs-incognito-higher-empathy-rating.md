@@ -49,3 +49,4 @@ External assessment via the CARE scale rated by the group-associated patient (Ta
 - [Patients rated students who trained with a simulated patient as significantly more empathetic than students who trained with a real patient](care-sp-vs-real-patient-higher-empathy-rating.md) — related
 - [Self-assessed empathy (JSPE and IRI subscales) does not differ significantly between students trained with a simulated, incognito, or real patient](no-self-assessed-empathy-difference-sp-ip-rp.md) — related
 - [Students requiring the second part of the sequential examination had lower empathy ratings (Cohen's d = 0.81)](empathy-lower-second-part-examination.md) — related
+- [SP scenarios with video reflection improve empathy and caring behaviors, but gaps persist between students' intended and observed behaviors](sp-empathy-caring-intent-observation-gap.md) — related

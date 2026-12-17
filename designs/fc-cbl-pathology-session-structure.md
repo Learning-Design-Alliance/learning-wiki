@@ -56,7 +56,8 @@ A lesson-level design in which students study preprovided materials (learning pu
 - [Flipped Learning](../principles/flipped-learning.md)
 
 ## Related Designs
-- 
+
+- [On-demand lecture package on the Japanese Moodle platform with videos, handouts, assignments, and evaluations](on-demand-moodle-lecture-package.md)
 
 ## Examples
 -

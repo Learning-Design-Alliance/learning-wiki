@@ -55,3 +55,4 @@ Cohort study of 51 first-year dental students quasi-randomized by serial number 
 - [Adding procedure-specific educational videos to live demonstration improves preclinical operative dentistry competence in second-year dental students](video-plus-live-demonstration-improves-preclinical-dental-competence.md) — reports the opposite
 - [Live lectures and videos produce similar learning outcomes in dental ergonomics, with no statistically significant difference between formats](live-lectures-videos-similar-ergonomics-outcomes.md) — related
 - [Procedural video and live demonstration produce equivalent blind-assessed Adam's Clasp fabrication scores in fourth-year dental students](procedural-video-equivalent-live-demonstration-adams-clasp.md) — related
+- [CBT knowledge scores were significantly higher in the on-demand video lectures cohort, with a small effect size (d = 0.411)](cbt-scores-higher-video-lectures-cohort.md) — related

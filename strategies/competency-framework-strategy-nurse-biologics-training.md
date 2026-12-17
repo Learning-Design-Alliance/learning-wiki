@@ -50,6 +50,7 @@ The review recommends using its six-domain competency framework to assess nurses
 - [Use the competency framework as a fluid tool for appraisal, self-assessment and identifying learning needs](competency-framework-as-development-review-tool.md)
 - [Use the framework to design competence-based education, training programs, and assessment tools for BCP](bcp-framework-training-design-strategy.md)
 - [Use validated competency frameworks to guide curricular training strategies and evaluation, and invest in further framework creation across other nursing areas](frameworks-guide-curriculum-and-evaluation-strategy.md)
+- [Use the CEI-HAIPCPs to identify training needs, support differentiated continuing education, and evaluate competency-based training](cei-haipcps-training-needs-strategy.md)
 
 ## Examples
 -

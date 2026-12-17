@@ -67,3 +67,5 @@ Self-report satisfaction questionnaire completed by the 60 intervention-group st
 - [Participants rated the educational materials favorably, with about a third reporting the information was confusing](participant-feedback-material-ratings.md) — related
 - [Intervention-group athletes rated the Perform-UP Tennis app positively on the MARS, were highly satisfied, and mostly would recommend it](perform-up-mars-quality-satisfaction.md) — related
 - [Students rated the ELPAS course as usable and were satisfied with all three modules](elpas-usability-satisfaction.md) — related
+- [First-year medical students accept app-based anonymous peer assessment in PBL, with over two-thirds agreeing to implementation and finding the app easy to use](peera-student-acceptance-pbl.md) — related
+- [Participants rate the AR childbirth simulator favorably on usability and educational value](positive-perception-ar-birth-simulator.md) — a narrower finding that bears on this claim

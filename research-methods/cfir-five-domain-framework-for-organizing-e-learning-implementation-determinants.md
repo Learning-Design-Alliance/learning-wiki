@@ -26,7 +26,8 @@ The review uses the updated Consolidated Framework for Implementation Research (
 ### Claims
 
 ## Related Research Methods
--
+
+- [Five-theme framework for characterizing NIV training programs: educational, clinical, structural, barriers and facilitators, and outcomes](five-theme-framework-for-characterizing-niv-training-programs-educational-clinical-structu.md)
 
 ## Key Sources
 - Jørgensen Louise Bidstrup, Jensen Jette Nygaard, Clausen Caroline Skovsbo, Kousgaard Marius Brostrøm, Arnold Sif Helene. (2026). Barriers and facilitators to implementing e-learning for infection management in primary care: a scoping review. BMC Primary Care. https://doi.org/10.1186/s12875-026-03385-4

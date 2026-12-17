@@ -40,7 +40,8 @@ The article recommends its model for researchers analyzing longitudinal data in 
 - [Multi Rater Latent Growth Curve Model](../research-methods/multi-rater-latent-growth-curve-model.md)
 
 ## Related Strategies
-- 
+
+- [Use longitudinal and pluralistic methodological approaches rather than single-timepoint single-method quantitative measures for developmental constructs](longitudinal-pluralistic-assessment-complex-constructs.md)
 
 ## Examples
 -

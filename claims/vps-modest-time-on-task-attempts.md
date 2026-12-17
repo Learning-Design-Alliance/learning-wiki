@@ -50,3 +50,4 @@ Descriptive software time-stamp analysis of VPS activity in the RCT (single-user
 - [Without repetition, students lost about 30% of anatomical knowledge over six months, versus about 20% with any repetition activity](knowledge-loss-30-percent-without-repetition.md) — related
 - [Undergraduate students achieved a higher mean number of correct answers in the simulator than experienced health workers](students-higher-correct-answers-than-workers.md) — related
 - [Both training approaches can be delivered in similar, roughly 45-minute sessions in a single training encounter](pit-crew-standard-similar-training-duration.md) — related
+- [Median task-completion time was 2.47 minutes for instructors and 1.07 minutes for trainees per QR-code-based recording task](short-task-completion-times-qr-attendance.md) — related

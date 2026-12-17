@@ -70,3 +70,4 @@ Item-complexity tally across the 101 combined items shows "38 items (38%) assess
 - [Classification accuracy met or exceeded benchmarks for 19 of 22 LO-assessment combinations, with three EMCS energy LOs below the acceptable range](classification-accuracy-22-lo-combinations.md) — related
 - [Misspecification of theoretical diagnostic classification models and inaccurate Q-matrices impact classification accuracy](tdcm-qmatrix-misspecification-hurts-classification.md) — related
 - [Item coverage of skills is inconsistent across content areas, with very few items assessing apply vectors or visualizations for energy and momentum](skill-content-coverage-gaps-energy-momentum.md) — related
+- [A cohort-recency diagnostic found no statistically significant training-data contamination signal on this public examination item bank](cohort-recency-no-contamination-signal.md) — related

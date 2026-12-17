@@ -81,3 +81,4 @@ CUSUM analysis of operative time showed a visual peak at Case 40 (maximum 576.7 
 - [No actual learning curve for TaTME could be extracted from the included studies because a proficiency curve has yet to be determined](tatme-learning-curve-not-extractable.md) — related
 - [OCHRA can quantify proficiency–gain curves marking a trainee's attainment of the proficiency zone, and P-GCs are surgeon- and operation-specific](ochra-proficiency-gain-curves.md) — related
 - [Learning-curve literature suggests a certain number of repetitions is required for proficiency, favouring trainees with a workplace to themselves](learning-curve-repetitions-favour-solo-workplace.md) — a broader claim this one bears on
+- [Operator experience is associated with shorter mechanical thrombectomy procedure duration during early independent practice](mt-procedure-duration-decreases-with-operator-experience.md) — a narrower finding that bears on this claim

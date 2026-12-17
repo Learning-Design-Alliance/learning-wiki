@@ -79,3 +79,4 @@ Review synthesis across multiple cited studies covering perceived clarity of goa
 - [High perceived workload and assessment perceived as not rewarding deep learning are assumed to promote surface approaches to learning](workload-and-assessment-promote-surface-approach.md) — related
 - [Standard instructor evaluation procedures reward dutiful rather than quality teaching and discourage faculty from working on standards and recruitment](evaluation-procedures-discourage-quality-teaching.md) — related
 - [Using student evaluations and pass rates as primary indicators of instructor quality tempts teachers to lower standards, and cited studies find negative associations between course evaluations and downstream performance.](student-evaluations-lower-standards-downstream-performance.md) — related
+- [Perceived evaluation fairness correlates with teaching-promotion relevance and with competency integration](evaluation-fairness-correlates.md) — related

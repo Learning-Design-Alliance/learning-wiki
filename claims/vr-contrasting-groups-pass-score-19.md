@@ -54,3 +54,4 @@ Consequences-of-testing analysis using the contrasting groups' standard-setting 
 - [The contrasting groups method yields a 91% pass/fail cutoff, which the authors judged too low and raised to the expert average of 96%](contrasting-groups-cutoff-91-raised-to-expert-average-96.md) — related
 - [A contrasting-groups pass/fail score of 71 points on the OSCE produced no false positives or false negatives](osce-tus-pass-fail-71-no-false-classifications.md) — related
 - [Contrasting-groups pass/fail standards were established for both simulator tests with overlapping-score consequences of one misclassified participant each](contrasting-groups-pass-fail-standards-colonoscopy.md) — related
+- [Most students passed the OSCE with a ceiling effect: mean checklist score 34.71 (SD 5.19), 89.9% meeting the 70% threshold, and 16 of 17 items classified as easy](pharmacopuncture-osce-ceiling-effect.md) — related

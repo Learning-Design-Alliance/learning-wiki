@@ -55,6 +55,7 @@ The article recommends that research on SR in education move beyond single-tradi
 - [Use log data to capture PjBL learning processes and student profiles](log-data-for-pjbl-learning-processes.md)
 - [Diversify Scandinavian ECEC research methods by incorporating tests and intervention-effect studies alongside the prevailing qualitative designs.](diversify-scandinavian-ecec-research-methods.md)
 - [Aggregate multiple measurement approaches into composites when assessing personal qualities](multi-method-composite-measurement-strategy.md)
+- [Use longitudinal and pluralistic methodological approaches rather than single-timepoint single-method quantitative measures for developmental constructs](longitudinal-pluralistic-assessment-complex-constructs.md)
 
 ## Examples
 -

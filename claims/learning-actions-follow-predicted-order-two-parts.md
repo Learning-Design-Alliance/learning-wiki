@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-17
 sources:
   - id: rantavuori-2016
     resource: "http://dx.doi.org/10.14786/flr.v4i3.174"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r?` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The learning actions of the expansive cycle were taken by and large in the order predicted in the theory, though with iterations such as analyzing-modeling-analyzing-modeling. [→ Rantavuori 2016](#rantavuori-2016)

@@ -47,3 +47,4 @@ Single-item self-reported confidence on a five-point Likert scale after day 1 of
 ## Related Claims
 - [Order of instruction had no effect on HW calculation proficiency after both methods had been taught](instruction-order-no-effect-post-calculation-proficiency.md) — related
 - [After one day of instruction, teaching population Punnett squares gave students a small HW calculation advantage over equation instruction, concentrated on one question, with no interaction with math anxiety](ps-instruction-mid-assessment-calculation-advantage.md) — related
+- [Procedural self-confidence showed a significant haptic status by order interaction, with the nonhaptic-first group reporting higher self-confidence after the haptic-enabled condition](self-confidence-order-interaction-haptics.md) — related

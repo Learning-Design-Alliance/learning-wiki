@@ -48,3 +48,4 @@ Hierarchical multiple regression on the same 312-student survey; Model 1 entered
 - [The religious attachment dimension of spiritual health scored lowest and showed only a weak correlation with core competencies](religious-attachment-lowest-weak-correlation-competencies.md) — related
 - [Spiritual health is positively correlated with core competencies of nursing intern students (r = 0.687)](spiritual-health-positively-correlated-nursing-intern-core-competencies.md) — related
 - [Demographic and professional factors explain only 1.8% of variance in perceived competency, whereas internal psychological factors raise explained variance to 76.5%](psychological-factors-outperform-demographics-predicting-competency.md) — related
+- [Professional development access is the institutional factor most strongly correlated with competency integration](professional-development-strongest-integration-correlate.md) — related

@@ -31,7 +31,7 @@ sources:
 # Technology should augment, not supplant, learning processes in student-centered environments
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 194 claims (125 for, 56 mixed, 13 against) · 160 studies (38 causal, 31 review, 31 theoretical, 30 qualitative, 17 design, 12 associational, 1 quant-synthesis), `q1`–`q4` · 10 of 160 report an effect size · 189 claims rest on one study
+> **Evidence** · 195 claims (126 for, 56 mixed, 13 against) · 161 studies (38 causal, 31 review, 31 qualitative, 31 theoretical, 17 design, 12 associational, 1 quant-synthesis), `q1`–`q4` · 10 of 161 report an effect size · 190 claims rest on one study
 
 ## Conditional relationship
 
@@ -288,6 +288,7 @@ Claims this page cited that the model above does not use. Each keeps its old mar
 - [Pre-service teachers who received hybrid AI and teacher feedback rated the feedback as more useful than those who received teacher feedback only](../claims/hybrid-feedback-higher-perceived-usefulness.md) [+W] — attached 2026-12-12 from Maria Navío-Inglés et al. (2025), which proposed "Combine immediate AI-generated feedback with delayed teacher feedback so each source serves a complementary function in writing instruction".
 - [Pre-service teachers valued AI-generated feedback for immediacy and improvement suggestions but reported lack of precision and technical issues as drawbacks](../claims/ai-feedback-immediacy-advantage-precision-limitation.md) [~W] — attached 2026-12-12 from Maria Navío-Inglés et al. (2025), which proposed "Combine immediate AI-generated feedback with delayed teacher feedback so each source serves a complementary function in writing instruction".
 - [Outsourcing too much thinking to AI risks bypassing the cognitive processes by which deep learning and scientific reasoning develop](../claims/ai-overreliance-bypasses-deep-learning.md) [+W] — attached 2026-12-12 from Küçükuncular A (2025), which proposed "Redefine the teacher's role as mentor and curator who provides what AI cannot and makes the final pedagogical judgment".
+- [Nurses across all levels envision a \"Socratic AI\" that questions and prompts rather than provides answers, with personalized pre-assessment and dynamic feedback loops](../claims/socratic-ai-nurse-preferences.md) [+W] — attached 2026-12-17 from Zhang Hezi et al. (2026), which proposed "AI-supported education should prompt questioning and reflection rather than replace clinical judgment, with safeguards if extended to clinical use".
 
 ## Objective and learner-valued goal
 

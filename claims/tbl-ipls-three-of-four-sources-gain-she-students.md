@@ -53,3 +53,4 @@ Paired t-tests on SOSESC-P source-level subscales for she-identifying students (
 - [Vicarious learning shows no significant self-efficacy shift for she-identifying students at the item level](vicarious-learning-no-significant-shift-she-students.md) — a narrower finding that bears on this claim
 - [The TBL readiness assessment process provides immediate feedback that may drive mastery-experience and verbal-persuasion self-efficacy gains](tbl-readiness-assessment-immediate-feedback-mastery-source.md) — related
 - [Self-competence source interventions focused on vicarious experience largely failed to improve math self-competence beliefs](vicarious-source-interventions-largely-null.md) — related
+- [Focus groups identify five themes mapped onto Bandura's four self-efficacy sources, converging on three sources with partial divergence on verbal persuasion](focus-group-themes-self-efficacy-sources.md) — related

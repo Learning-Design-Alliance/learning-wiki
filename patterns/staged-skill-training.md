@@ -14,7 +14,7 @@ grain_size: unit
 # Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (17 for, 13 mixed) · 16 studies (12 causal, 2 review, 1 associational, 1 design), `q2`–`q3` · 5 of 16 report an effect size · 30 claims rest on one study
+> **Evidence** · 31 claims (18 for, 13 mixed) · 17 studies (13 causal, 2 review, 1 associational, 1 design), `q2`–`q3` · 5 of 17 report an effect size · 31 claims rest on one study
 
 ## Description and scope
 
@@ -100,9 +100,11 @@ This pattern is scoped to hands-on procedures with observable steps that can be 
 6. **Maintain** (prevent decay): [Spaced Repetition](../elements/spaced-repetition.md). Schedule periodic refresher practice to retain proficiency.
 
 ## Further evidence, not yet read against this model
+
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [INVEST yields statistically significant and clinically relevant (ES > 0.80) skill gains on four OSATS items: time and motion, use of assistants, flow of operation, and knowledge of the procedure](../claims/invest-significant-four-osats-items.md) [+M]
 - [The See One, Do One group improved significantly between T1 and T2 while the Mental Training group maintained an already high level](../claims/sodo-improved-t1-t2-mental-training-maintained.md) [~M]
+- [In one group with no comparison group, all participants crossed the procedural proficiency threshold in simulated preterm airway endoscopy within 12 assessed trials, with most crossing by the second trial](../claims/lc-cusum-proficiency-preterm-airway-endoscopy-simulation.md) [+W] — attached 2026-12-17 from Wołoszyn J et al. (2026), which proposed "Use structured simulation-based training with Peyton's four-step approach to teach neonatal flexible endoscopy before patient contact"; tests this page's relationship.
 
 ## Related Patterns
 - [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): also moves from expert modelling to coached practice to independence, but is organised around making expert thinking visible and fading support across tasks. This pattern is organised around a gated, checklist-scored sequence for one procedure.

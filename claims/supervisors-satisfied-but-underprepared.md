@@ -48,3 +48,4 @@ Structured written survey of GP supervisors in 2021 (n=11, Table 3). "Most felt 
 ## Related Claims
 - [Voluntary external supervisors were critical to sustaining the program, requiring ethical and career incentives when economic resources are scarce](voluntary-supervisor-incentives-scarce-resources.md) — related
 - [Most interns are dissatisfied with ECG training feedback and 97.3% want more training, but supervisor feedback was not a significant independent predictor of competency](intern-dissatisfaction-ecg-training-feedback-null-predictor.md) — related
+- [Nearly three quarters of tutors did not feel adequately prepared by physician supervision and wished for more of it at the start of their role](inadequate-physician-supervision-perceived-by-tutors.md) — related

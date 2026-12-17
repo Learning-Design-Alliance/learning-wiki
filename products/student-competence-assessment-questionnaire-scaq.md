@@ -24,7 +24,8 @@ A 35-item five-point Likert self-report questionnaire developed by Liu Qiqi et a
 ### Claims
 
 ## Related Products and Programmes
--
+
+- [CEI-HAIPCPs (Competency Evaluation Index for Healthcare-Associated Infection Prevention and Control Practitioners)](cei-haipcps-competency-evaluation-index-for-healthcare-associated-infection-prevention-and.md)
 
 ## Key Sources
 - Liu Qiqi, Ma Jixuan, Wu Chuansha, Du Yang, Chen Ting, Sun Xiaojie, Zhao Qin, Liu Yunhao, Shi Yuqin, Gu Yingying, Zhou Min, Zhang Ling, Zhou Ting. (2025). The effects of single and multiple BOPPPS-integrated model sessions on public health students' competences: a two-stage study combining quasi-experimental and cross-sectional analyses. BMC Medical Education. https://doi.org/10.1186/s12909-025-07508-w

@@ -40,7 +40,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · design `r?` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` All 61 students attempting problem 1 of Extra Credit 4 used Evaluate My Work (152 total uses), engaging in multiple rounds of revision and self-correction. [→ Atharva Dange 2026](#atharva-dange-2026)

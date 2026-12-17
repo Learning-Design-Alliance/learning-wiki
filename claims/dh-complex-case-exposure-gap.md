@@ -54,3 +54,5 @@ Narrative synthesis of Pang et al. (2012), an open-ended survey-based qualitativ
 - [Dental hygiene students show significant cultural competence gaps with deaf and refugee populations, attributed to insufficient communication and cultural training](dh-students-cultural-competence-gaps-deaf-refugee.md) — related
 - [Placement experiences with limited mental health exposure represent a missed opportunity to build confidence in personality disorder care.](limited-clinical-placement-exposure-to-pd.md) — related
 - [Dental students reported that clinical routine automatization and lack of reflection opportunities produced a mechanistic approach and reduced their sense of agency.](dental-care-automatization-depersonalization-students.md) — related
+- [Stakeholders view application of scientific knowledge to clinical care as a core attribute of prepared dental hygiene graduates](scientific-knowledge-application-core-preparedness-attribute.md) — related
+- [Professionalism, ethics, and role identity are identified as core attributes of a prepared dental hygienist](professionalism-ethics-role-identity-preparedness.md) — related

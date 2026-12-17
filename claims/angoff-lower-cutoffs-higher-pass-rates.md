@@ -57,3 +57,7 @@ The review reports, from Khalid et al.'s comparison of Angoff with relative/norm
 - [Correlations between course evaluations and grade measures become non-significant when grades are corrected using modified Hofstee cut points](hofstee-cut-points-eliminate-grade-evaluation-correlation.md) — related
 - [Norm-referenced SET cut-offs label more professors unsatisfactory than criterion-referenced cut-offs, and quantitative courses draw lower SET ratings](norm-referenced-set-cutoffs-label-more-unsatisfactory.md) — related
 - [Norm-referenced methods predominated for setting cut-off scores, with criterion-referenced methods used only for OSCEs](dach-norm-referenced-cut-off-scores.md) — related
+- [Agreement between Cohen and Angoff is not uniform across assessment categories: NBME pass-rate agreement is weak (ICC 0.451) and course-final cutoff agreement moderate (ICC 0.682)](category-specific-agreement-varies.md) — related
+- [Across 44 MCQ examinations, Cohen cutoffs closely agree with Angoff cutoffs, with a small mean upward shift of +1.03 points](cohen-cutoffs-agree-angoff-overall.md) — related
+- [Cohen pass rates closely agree with Angoff pass rates overall, with a mean paired difference of -0.76 percentage points](cohen-pass-rates-agree-angoff-overall.md) — related
+- [Most examinations show small Cohen-Angoff cutoff differences: 63.6% within 2 points and all 44 within 5 points](cutoff-differences-descriptive-bands.md) — related

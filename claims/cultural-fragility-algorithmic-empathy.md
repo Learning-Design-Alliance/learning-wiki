@@ -86,3 +86,4 @@ The article's argued cross-context transfer risk, grounded in the observation th
 - [Faculty in this study displayed cognitive rather than emotional empathy toward struggling students](cognitive-not-emotional-empathy-faculty.md) — related
 - [AI systems giving definitive diagnoses without expressing appropriate uncertainty can reinforce rather than correct misconceptions](ai-definitive-diagnoses-reinforce-misconceptions.md) — related
 - [AI writing platforms frequently misflag locally appropriate Pakistani English expressions as errors](ai-flags-pakistani-english-as-errors.md) — related
+- [AI tools risk widening care-quality gaps because performance in one population does not transfer to populations under-represented in training data](ai-benefits-unevenly-distributed-population-transfer.md) — related

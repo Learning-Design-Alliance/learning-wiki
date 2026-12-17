@@ -49,3 +49,4 @@ Cross-sectional face-to-face survey of 401 Istanbul family physicians. The overa
 - [Self-perceived competency regarding DDH is higher among physicians with over 10 years of experience, specialists, and those who follow DDH patients](ddh-self-competency-experience-specialists.md) — related
 - [Family physicians' awareness of lesser-known DDH risk factors (foot deformity, first-born baby, ligamentous laxity, and others) is below 50%](ddh-risk-factor-awareness-gaps.md) — related
 - [Congresses are a main knowledge source for physicians (61.1%) but far less for nurses (15%)](congresses-knowledge-source-physicians-vs-nurses.md) — related
+- [Guideline-related knowledge and awareness scores differed significantly by professional status (p = 0.009) and institution type (p = 0.042), but not by years of experience, sex, or having a dentist in the family](knowledge-scores-vary-by-status-institution.md) — related

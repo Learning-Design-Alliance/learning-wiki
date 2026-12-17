@@ -31,6 +31,7 @@ CSEBench is a publicly released benchmark dataset of 624 expert-annotated multip
 ## Related Products and Programmes
 
 - [The Pedagogy Benchmark](the-pedagogy-benchmark.md)
+- [Opportunity-standardized bilingual medical MCQ benchmark dataset (1644 items, 10 cohorts, 16,440 planned responses)](opportunity-standardized-bilingual-medical-mcq-benchmark-dataset-1644-items-10-cohorts-164.md)
 
 ## Key Sources
 - Shangchao Min, Shaonan Wang, Xinyu Gao, Hui Wang, Zhiling Jin, and 2 more. (2026). Standardized Assessment of LLM English Proficiency. https://doi.org/10.21203/rs.3.rs-8820245/v1

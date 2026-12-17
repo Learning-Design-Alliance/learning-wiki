@@ -49,3 +49,4 @@ Structural equation modeling (maximum likelihood, AMOS) on the 380-student sampl
 - [Outcome expectations were not a significant predictor of medical students' academic achievement](outcome-expectations-not-predict-cgpa-medical-students.md) — related
 - [Motivational strategies correlate positively with medical students' CGPA](motivational-strategies-correlate-cgpa-medical-students.md) — related
 - [Outcome expectations have a stronger direct influence on technology integration intentions than self-efficacy, and interests contribute directly](outcome-expectations-stronger-than-self-efficacy-on-intentions.md) — related
+- [Academic motivation did not directly predict academic outcomes in this sample](motivation-no-direct-effect-on-outcomes.md) — related

@@ -50,3 +50,4 @@ Self-reported hours of preparation, collected via an anonymous evaluation form o
 - [Game-based preparation reduces variability in residents' clinical competency levels before classroom training](game-preparation-reduced-competency-variability.md) — related
 - [The pretraining skills advantage from serious-game preparation disappears after the 2-week classroom training](game-preparation-advantage-disappears-after-training.md) — related
 - [GPs spent an average of 43 minutes on the Hygie game over the access week, with self-reported time more than twice that of the reading group](hygie-time-spent-43-minutes-engaging.md) — related
+- [Undergraduate presenters invested considerably more case-preparation time than resident moderators](ccd-oncology-preparation-time-difference.md) — related

@@ -52,3 +52,5 @@ Kruskal–Wallis comparison of summed CHOLE-VOP checklist scores across three la
 - [The Otoskills simulator discriminates among novice, intermediate and expert surgeons at baseline in both performance scores and GRS scores](otoskills-simulator-discriminates-experience-levels.md) — related
 - [Experts rated the didactic value of the harder tasks for training novice surgeons significantly lower than novices did](eosim-experts-rate-novice-didactic-value-lower.md) — related
 - [GRS scores discriminate all three experience groups, while checklist scores fail to distinguish novices from intermediates and intermediates from experts](grs-outperforms-checklist-discriminating-expertise.md) — reports the opposite
+- [Simulator checklist scores discriminate PTED experience levels, with novice scores significantly lower than intermediate and experienced groups](simulator-checklist-discriminates-experience.md) — related
+- [Simulator GRS scores discriminate PTED experience levels, with novice scores significantly lower than intermediate and experienced groups](simulator-grs-discriminates-experience.md) — related

@@ -69,3 +69,4 @@ Covariate effects on random intercepts in the RI-CLPMs (N = 3,425). The article 
 - [Male gender relates to lower English grades but not Math or Science grades](male-gender-lower-english-grades-only.md) — related
 - [Sex did not predict math anxiety, engagement, or achievement; general anxiety positively predicted all three MA dimensions](covariate-effects-sex-general-anxiety-ma.md) — related
 - [Most posttest emotional intelligence measures significantly predicted final academic achievement, while gender, STEU and adaptability did not](posttest-ei-measures-predict-achievement-except-steu-adaptability.md) — related
+- [Female participants received higher expert-rated performance scores than male participants in the adjusted model](gender-associated-expert-rated-performance.md) — reports the opposite

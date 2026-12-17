@@ -59,3 +59,4 @@ Pre-post comparison within the 2009/10 course evaluation: 267 students completed
 - [Self-efficacy improved significantly across all 16 measured research-skill domains after the virtual workshop series, with the largest gains in statistical analysis items](virtual-rw-self-efficacy-improvement-16-domains.md) — related
 - [Both teaching formats produce highly significant self-rated gains in knowledge and skills from pre to post course](significant-within-group-gains-both-formats.md) — related
 - [Patient acceptance of trainee-doctor history taking and examination reportedly increased under the new model, without statistical analysis](boppps-gyn-patient-acceptance-increase.md) — related
+- [Postsurvey respondents reported higher history-taking self-efficacy than presurvey respondents, but group differences are not within-person changes](self-efficacy-higher-postsurvey-group-comparison.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: johnkutty-meenu-2025
     resource: "https://doi.org/10.1080/10872981.2025.2528355"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Fifteen participants (83%) from 2023 and 2024 stated the activity would change the way they practice, most often citing communication and leadership changes (53%). [→ Johnkutty Meenu 2025](#johnkutty-meenu-2025)

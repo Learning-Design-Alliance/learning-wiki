@@ -55,3 +55,4 @@ Results section of the multispecialty RCT; Table 1 lists clinical medicine with 
 - [Virtual simulation improves skills demonstration (clinical performance show-how) compared with control groups](virtual-simulation-improves-skills-demonstration.md) — related
 - [The experimental group demonstrated superior laboratory skill performance, with pronounced advantages in aseptic technique and dilution accuracy](ai-virtual-lab-skill-development-advantage.md) — related
 - [ChatGPT-assisted students score higher than controls on the orthopedics examination after a 2-week intervention](chatgpt-group-higher-orthopedics-test-score.md) — related
+- [The largest difference between teaching arms was in the laparoscopic procedural assessment, where the ChatGPT-supported arm scored 13.43 points higher](laparoscopic-procedural-assessment-largest-difference.md) — related

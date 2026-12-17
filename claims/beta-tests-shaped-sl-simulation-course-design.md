@@ -9,6 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: weak
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: rhee-jiyoung-2025
     resource: "https://doi.org/10.3946/kjme.2025.321"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Rhee Jiyoung 2025: no comparison group (read from the study by two models, 2026-11-06)
 
 ## Subclaims
@@ -53,3 +54,4 @@ Design-stage beta testing (four beta tests conducted before the training) in whi
 - [Daily feedback from simulation drills drove iterative improvement: simulation materials were modified 7 times and more than 20 amendments were made to organizational SOPs](simulation-feedback-drove-iterative-sop-improvement.md) — related
 - [Debriefing with the protocol took about 1 hour after a 30-minute simulation, within the recommended 2-to-3-times ratio](debriefing-duration-one-hour-versus-30-minute-simulation.md) — related
 - [Breakout rooms succeeded when structured, incentivized, and supported, but failed when group members did not participate](breakout-room-structure-incentive-support.md) — related
+- [Aggregated criterion- and organ-level difficulty results from a brief peer-assessed OSCE are highly concordant across three cohorts and can inform iterative review of a student-led course](aggregated-osce-results-reproducible-across-cohorts.md) — related

@@ -63,3 +63,5 @@ Human-rater validation study: five M.Sc.-level psychologists, blind to persona c
 - [The OPTION-12 scale shows good internal consistency when applied by AI in simulated consultations](option12-internal-consistency-ai-setting.md) — related
 - [Blinded expert raters showed very high agreement when evaluating the LLM-based ACLS simulation scenarios (Kendall W > 0.754)](acls-llm-sim-high-interrater-reliability.md) — related
 - [Peer evaluations show higher internal and inter-rater reliability than SETs but are hard to apply to one-to-one clinical teaching](peer-evaluation-higher-reliability-limited-clinical-fit.md) — related
+- [Automated AI scoring shows strong agreement with independent human grading across communication, history taking, clinical reasoning, and total score](ai-consultant-scoring-strong-human-agreement.md) — related
+- [A single AI-generated Angoff estimate is not interchangeable with an individual human SME judgement (single-measure ICC = 0.391)](single-ai-estimate-not-interchangeable-individual-sme.md) — related

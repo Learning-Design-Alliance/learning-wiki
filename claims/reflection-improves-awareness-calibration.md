@@ -89,3 +89,4 @@ Directional signed-discrepancy analysis in the two AI-assisted conditions: "beha
 - [Students frequently accepted misleading AI recommendations (overreliance) while rarely rejecting correct ones (underreliance)](overreliance-frequent-underreliance-rare.md) — related
 - [Physicians need awareness that AI tools can negatively influence their cognitive processes, including over-reliance on AI-generated advice](ai-tools-negative-cognitive-influence-physicians.md) — related
 - [Students' post-task self-assessment partially reflects their measured overreliance behavior](overreliance-self-assessment-partial-awareness.md) — related
+- [AI-literacy training does not fully protect physicians from automation bias when given erroneous AI suggestions](automation-bias-persists-despite-ai-literacy-training.md) — related

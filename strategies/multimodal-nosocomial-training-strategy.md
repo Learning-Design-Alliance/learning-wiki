@@ -54,6 +54,7 @@ The article recommends that prevention and control of nosocomial infections be p
 - [Institutionalise brief repeated education as annual training or competency-based assessment in high-risk units](institutionalise-repeated-education-icu-strategy.md)
 - [Blend repeated in-person education with digital reinforcement tools such as quizzes, video reviews and mobile reminders](digital-reinforcement-blended-repeated-education.md)
 - [Provide ongoing in-service training and age-tailored programs to strengthen nurses' infection-prevention knowledge](ongoing-age-tailored-nci-in-service-training-strategy.md)
+- [Design NIV training as context-adapted multimodal interventions combining theory, simulation, hands-on practice, and clinical workflow integration](context-adapted-multimodal-niv-training-strategy.md)
 
 ## Examples
 -

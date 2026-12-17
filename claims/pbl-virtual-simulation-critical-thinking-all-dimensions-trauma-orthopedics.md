@@ -75,3 +75,4 @@ Dimension-level critical thinking results in the same assessor-blinded RCT of 50
 - [Blended teaching improved every CINS dimension, with the largest between-group difference in critical thinking and reasoning](blended-teaching-improves-all-cins-dimensions.md) — related
 - [CCTDI scale scores improved more in the experimental group than in the control group across the scales reported in Table 2](cctdi-scale-gains-larger-experimental-group.md) — related
 - [Experimental-group students taught with the elective course in a hybrid learning model showed a significant increase in total CCTDI critical thinking score, from 66.2 to 84.6](cctdi-total-increase-hybrid-experimental-group.md) — related
+- [The DeepSeek-enhanced scenario-based MDT intervention group achieved significantly higher total CCTDI critical-thinking disposition scores than the CBL control group](deepseek-scenario-mdt-higher-cctdi-total.md) — related

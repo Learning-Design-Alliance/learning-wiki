@@ -74,3 +74,5 @@ Multiple regression on the same satisfaction survey data. The article reports "t
 - [Post-program perceptions of the SIREN program were significantly higher than the neutral midpoint across all 15 post-only survey items](siren-post-survey-endorsement-above-midpoint.md) — a narrower finding that bears on this claim
 - [Post-engagement problem-solving self-confidence clustered above the scale midpoint, with no responses below 5](pair-post-engagement-confidence-above-midpoint.md) — related
 - [K-12 flipped classrooms yield neutral or positive effects on student achievement compared with traditional classrooms, with no reported detrimental effect](k12-flipped-classroom-achievement-neutral-or-positive.md) — related
+- [Integrated-arm residents report the highest satisfaction on all five items, with a consistent Exp.2 > Exp.1 > control ranking](satisfaction-ranking-integrated-arm-highest.md) — related
+- [Learner satisfaction was uniformly high across all IPO domains (item means 4.92–4.99 of 5.00), with phantom fidelity the only meaningfully lower endorsement](pharmacopuncture-osce-satisfaction-ceiling.md) — related

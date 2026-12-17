@@ -53,6 +53,7 @@ Students and authors propose concrete, feasible adaptations rather than direct a
 - [Standardize delivery of a new teaching model via instructor training, standardized curriculum and shared teaching aids](standardized-delivery-instructor-training-curriculum-aids.md)
 - [Key considerations and proposed strategies for better CBL implementation in applied physiology](cbl-implementation-improvement-strategies-applied-physiology.md)
 - [Use clinically contextualised online e-learning cases to support didactic teaching in content-heavy preclinical subjects](online-cases-support-didactic-content-heavy-teaching.md)
+- [Tiered community-hospital adaptation: retain the PBL+CBL closed loop, omit 3D reconstruction content](community-hospital-cttm-omission-adaptation.md)
 
 ## Examples
 -

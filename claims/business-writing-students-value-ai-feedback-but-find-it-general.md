@@ -70,3 +70,4 @@ Trends and comments from the Job or Graduate/Professional School Application ass
 - [AI-assisted peer feedback achieved higher median TGAP scores than self-generated feedback on the Task, Gap, and Action criteria](ai-assisted-peer-feedback-higher-tgap-medians.md) — related
 - [A significantly larger proportion of AI-assisted feedback provided specific comments on strengths, areas for improvement, and gaps than self-generated feedback](ai-feedback-larger-proportion-specific-comments.md) — related
 - [ChatGPT generates more in-depth and fluent feedback that coherently summarises student performance compared to human educators](chatgpt-feedback-more-in-depth-than-human-educators.md) — reports the opposite
+- [Students value the AI-generated feedback as concrete, specific, and more plentiful than feedback from peers or ordinary education](ai-generated-feedback-valued.md) — reports the opposite

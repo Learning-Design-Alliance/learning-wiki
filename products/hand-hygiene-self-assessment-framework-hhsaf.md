@@ -27,7 +27,8 @@ A World Health Organization framework and scoring instrument that helps healthca
 - [Healthcare facilities that participated in both WHO HHSAF global surveys showed a significantly higher overall hand hygiene score in 2015 than in 2011](../claims/hhsaf-2015-score-increase-over-2011.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [Five-dimension competency framework for HAIPCPs](five-dimension-competency-framework-for-haipcps.md)
 
 ## Key Sources
 - Tartari E, Fankhauser C, Peters A, Sithole BL, Timurkaynak F, Masson-Roy S, Allegranzi B, Pires D, Pittet D. (2019). Scenario-based simulation training for the WHO hand hygiene self-assessment framework. Antimicrobial Resistance and Infection Control. https://doi.org/10.1186/s13756-019-0511-9

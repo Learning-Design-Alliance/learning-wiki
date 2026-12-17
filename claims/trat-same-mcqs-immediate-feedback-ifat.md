@@ -71,3 +71,4 @@ The review reports that facilitator-led clarification followed the t-RAT in many
 - [The TBL readiness assessment process provides immediate feedback that may drive mastery-experience and verbal-persuasion self-efficacy gains](tbl-readiness-assessment-immediate-feedback-mastery-source.md) — related
 - [Web-based immediate feedback during remote facilitation improved knowledge more than no facilitation in one included study](web-immediate-feedback-beats-no-facilitation.md) — related
 - [Eleven of the reviewed TBL programs provided immediate feedback after the tRAT via class discussion, with scratch-off sheets, audience response systems, and scanners as alternatives](tbl-immediate-feedback-methods-review.md) — related
+- [Instructors report that TBL's instant feedback from RAT scores lets them target whole-class discussion on concepts needing clarification](instructor-instant-feedback-tbl.md) — related

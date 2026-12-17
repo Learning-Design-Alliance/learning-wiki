@@ -51,3 +51,4 @@ Interpretive comparison in the Discussion of the measured model accuracies again
 - [All four LLMs showed a decline in accuracy on the Chinese-language NMLE, with GPT-4, GPT-3.5 and Bard failing to reach the 70% accuracy threshold](llm-accuracy-declines-on-chinese-nmle.md) — related
 - [All three evaluated LLMs exceeded the 60% passing threshold on the Japanese National Examination for Registered Dietitians, with GPT-4o-RAG numerically highest but not significantly more accurate than GPT-4o](gpt4o-rag-exceeds-dietitian-exam-passing-threshold.md) — related
 - [Six of seven LLMs exceeded the CNMLE passing threshold under zero-shot settings, with Chinese-corpus model Baichuan achieving the highest accuracy (86.67%)](llm-cnmle-zero-shot-accuracy-baichuan-highest.md) — related
+- [Both DeepSeek models passed the Chinese NMLE with excellent scores across all 19 examination years (2004–2022)](deepseek-passes-nmle-all-years.md) — related

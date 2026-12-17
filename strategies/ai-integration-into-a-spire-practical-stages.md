@@ -50,6 +50,7 @@ The authors propose that future iterations of the A-SPIRE model could incorporat
 - [Human-in-the-loop instructor control as a design direction for adaptive learning systems](human-in-loop-instructor-realtime-adaptive-control.md)
 - [Use ChatGPT-4.0 as an adjunct practice tool for medical applicants preparing for the AAMC SJT, with human judgment retained](chatgpt-4-adjunct-sjt-preparation-tool.md)
 - [Adapting a sanitized development episode into an evaluative exercise on AI-proposed changes](ai-co-creation-episode-as-teaching-exercise.md)
+- [Run the AI agent in parallel with traditional standard-setting panels for local validation before incorporating it into summative decision-making](parallel-ai-agent-validation-before-summative-use.md)
 
 ## Examples
 -

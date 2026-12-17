@@ -70,3 +70,4 @@ Baseline (pre-course) GSE comparisons in the same quasi-experiment, using the Ma
 ## Related Claims
 - [An RLC debriefing model produces significantly higher observed clinical reasoning, clinical judgment, and critical thinking than Norris and Bullock debriefing in interprofessional ALS simulation, from the second observation onward](rlc-debriefing-higher-reasoning-judgment-critical-thinking.md) — related
 - [Structured PEARLS debriefing is associated with higher general self-efficacy](debriefing-higher-general-self-efficacy.md) — related
+- [General self-efficacy (GSES) does not differ between teaching arms after the intervention](gses-null-between-teaching-arms.md) — related

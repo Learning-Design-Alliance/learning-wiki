@@ -9,6 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: weak
 newest_evidence: 2025
+source_checked: 2026-12-17
 sources:
   - id: gaunt-2025
     resource: "https://doi.org/10.48550/arXiv.2510.14082"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Learning to draw Feynman diagrams is framed as learning a rule set and applying it to solve puzzles, so a computer game may let users quickly and enjoyably learn the rules through play. [→ Gaunt 2025](#gaunt-2025)

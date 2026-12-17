@@ -53,3 +53,4 @@ Thematic analysis of interviews with 23 prenatal clinicians found that "particip
 - [Prenatal clinicians recommend system-wide TIC training targeting the whole workforce including leadership](tic-system-wide-training-recommendation.md) — related
 - [Students prefer working together live on exercise sheets over handouts of solutions, and perceive forums as ineffective for recitations](live-problem-solving-preferred-over-handouts.md) — related
 - [Staff interviews identified preference for face-to-face training and lack of protected time during work hours as barriers to uptake of the online modules](barriers-protected-time-face-to-face-preference.md) — related
+- [ICU clinicians most often nominated safe proning, refractory hypoxemia/ECMO referral, and PEEP selection as training priorities, and preferred simulation-based training over lectures and online modules](ards-training-priorities-simulation-preferred.md) — related

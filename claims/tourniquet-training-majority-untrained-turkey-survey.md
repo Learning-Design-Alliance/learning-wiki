@@ -53,3 +53,4 @@ Cross-sectional online survey of 300 orthopedic physicians across hospital types
 - [Prior experience of tourniquet-related complications showed no overall significant association with knowledge, but participants with prior complications answered the complication-reporting item better (p = 0.026)](complication-experience-reporting-knowledge-association.md) — related
 - [Participation in theoretical or practical training did not differentially change knowledge scores over time](training-no-differential-knowledge-effect.md) — related
 - [A majority of surveyed medical professionals reported having no training on human trafficking identification and intervention](63-percent-medical-professionals-no-trafficking-training.md) — related
+- [Greater training extent and receiving training were associated with better self-rated preparation, but not with self-efficacy or teaching-skills preparation](training-extent-preparation-associations.md) — related

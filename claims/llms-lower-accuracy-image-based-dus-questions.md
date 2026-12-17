@@ -72,3 +72,4 @@ Statistical comparison of image-based versus text-based accuracy per model (Tabl
 - [LLM accuracy is uniformly high in OT basic sciences but lower on OT-specific content, widening further on visuals](basic-sciences-high-ot-specific-lower.md) — related
 - [Chatbot performance on image-based questions is inconsistent, with most models at 50–75% accuracy](chatbot-image-based-question-weakness.md) — a narrower finding that bears on this claim
 - [Accuracy on questions with images drops sharply for all models: ChatGPT-o1pro 52.6% and ChatGPT-4 45.4% versus Gemini 12.4% and Copilot 11.3%, with frequent response-generation failures](image-question-accuracy-collapse-llms.md) — related
+- [Large language models show markedly lower accuracy on medical multiple-response (X-type) items than on single-select items, a gap of 12.52 percentage points observed and 13.55 adjusted](llm-x-type-accuracy-penalty-medical-exams.md) — related
