@@ -44,7 +44,7 @@ The ISS contest functioned as a STEM educational project implemented through con
 
 ### Claims
 - [Iss Contest 110 Projects 54 Schools](../claims/iss-contest-110-projects-54-schools.md) [+M]
-- [Iss Participants Stem Enrollment](../claims/iss-participants-stem-enrollment.md) [+M]
+- [Iss Participants Stem Enrollment](../claims/iss-participants-stem-enrollment.md) [+W]
 
 ## Patterns Used
 - [Project-Based Learning](../patterns/project-based-learning.md): student teams launch from the authentic challenge of proposing ISS experiments, sustain inquiry with technical tutors, and produce experimentation proposals as tangible products evaluated through the contest

@@ -40,7 +40,7 @@ BSC is an approach in which "two or more physical classrooms" are "fully integra
 ### Claims
 
 - [Bsc Improved Rural Learning Performance](../claims/bsc-improved-rural-learning-performance.md) [+M]
-- [Equal Teacher Attention Key To Bsc Success](../claims/equal-teacher-attention-key-to-bsc-success.md) [+M]
+- [Equal Teacher Attention Key To Bsc Success](../claims/equal-teacher-attention-key-to-bsc-success.md) [+W]
 - [Local and remote students in a BSC did not differ significantly in their perceptions of the efficiency of BSC](../claims/bsc-no-perception-difference-local-remote.md) [+W]
 
 ## Related Designs

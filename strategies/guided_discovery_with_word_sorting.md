@@ -47,7 +47,7 @@ Discovery of orthographic patterns through structured comparison is more effecti
 
 ### Target Learning Goals
 - Inductive rule formation: deriving position-based and convention-based spelling generalizations
-- Word-reading automaticity: knowledge of orthographic patterns supports rapid word recognition [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Word-reading automaticity: knowledge of orthographic patterns supports rapid word recognition [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Orthographic mapping: connecting phonemes to spellings rather than memorizing whole words
 
 ### Instructions

@@ -42,7 +42,7 @@ Reciprocal peer teaching is an instructional strategy for cooperative learning i
 
 ### Claims
 - [Cle Peer Teaching Student Listening Speaking Increased](../claims/cle-peer-teaching-student-listening-speaking-increased.md) [+M]
-- [Cle Peer Teaching Positive Teacher Opinions](../claims/cle-peer-teaching-positive-teacher-opinions.md) [+M]
+- [Cle Peer Teaching Positive Teacher Opinions](../claims/cle-peer-teaching-positive-teacher-opinions.md) [+W]
 
 ## Patterns Used
 - [Peer Teaching](../patterns/peer-teaching.md): running its cooperative-learning sessions as a turn-taking routine in which students in small groups alternate between teaching and being taught, explaining content and exchanging roles

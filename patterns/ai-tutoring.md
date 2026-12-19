@@ -145,7 +145,7 @@ Claims linked to this pattern that the model above does not use. All were read a
 **Intelligent tutoring systems**
 - [Meta-analytic evidence indicates ITS yield positive outcomes](../claims/its-meta-analytic-positive-outcomes.md) [+M] — a review restating Ma et al. (2014), already used.
 - [ITS improve upon typical classroom instruction](../claims/its-improve-upon-typical-classroom-instruction.md) [+M] — a review's summary sentence; the meta-analyses above carry the comparison.
-- [ITS improve outcomes particularly with immediate actionable feedback](../claims/its-improve-learning-outcomes-with-actionable-feedback.md) [+M] — a position paper's reading of VanLehn and Kulik & Fletcher; the feedback bullet uses the primary evidence.
+- [ITS improve outcomes particularly with immediate actionable feedback](../claims/its-improve-learning-outcomes-with-actionable-feedback.md) [+W] — a position paper's reading of VanLehn and Kulik & Fletcher; the feedback bullet uses the primary evidence.
 - [ITS are a mature implementation of personalized learning](../claims/its-mature-implementation-personalized-learning.md) [+M] — a review's characterisation, no comparison.
 - [Personalized learning environments outperform standardized settings](../claims/personalized-learning-outperforms-standardized-settings.md) [+W] — second-hand review assertion with no design described.
 - [AutoTutor achieved gains comparable to human tutors](../claims/autotutor-learning-gains-comparable-human-tutors.md) [+M] — restates the AutoTutor result already used.

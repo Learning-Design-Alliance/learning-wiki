@@ -41,7 +41,7 @@ A workshop format in which student teams construct and program a robot within a 
 
 ### Claims
 - [Roboblimp Workshop Significant Learning Gains](../claims/roboblimp-workshop-significant-learning-gains.md) [+M]
-- [Roboblimp Qualitative Engagement Teamwork](../claims/roboblimp-qualitative-engagement-teamwork.md) [+M]
+- [Roboblimp Qualitative Engagement Teamwork](../claims/roboblimp-qualitative-engagement-teamwork.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

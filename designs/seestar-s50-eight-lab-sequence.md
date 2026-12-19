@@ -47,7 +47,7 @@ A reusable course-level design in which students begin with a galaxy-size invest
 
 ### Claims
 
-- [Smart Telescopes Make Intro Astronomy Observational](../claims/smart-telescopes-make-intro-astronomy-observational.md) [+M]
+- [Smart Telescopes Make Intro Astronomy Observational](../claims/smart-telescopes-make-intro-astronomy-observational.md) [+W]
 - [The author predicts that after the sequence students will be able to define a measurement rule, distinguish observation from inference, convert pixels to angular quantities, use the small-angle relation, and name a claim-limiting factor.](../claims/expected-outcomes-image-to-evidence-skills.md) [+W]
 - [Students misinterpret what spectra indicate, including temperature, composition, and distance information](../claims/spectra-interpretation-misconceptions.md) [~W]
 

@@ -42,7 +42,7 @@ A semester-long course design (roughly 20 lectures) that defers formal mathemati
 - foundations for linear algebra
 
 ### Claims
-- [High School Math Sufficient Quantum Information Fundamentals](../claims/high-school-math-sufficient-quantum-information-fundamentals.md) [+M]
+- [High School Math Sufficient Quantum Information Fundamentals](../claims/high-school-math-sufficient-quantum-information-fundamentals.md) [+W]
 - Pictorial Mist Notation Distinct Shapes [+M]
 
 ## Sequence

@@ -19,7 +19,7 @@ Read aloud (text-to-speech) features present digital text aurally while synchron
 
 ## Design Implications
 
-Simultaneous audio and visual presentation of text supports learners whose decoding is slow or effortful, freeing working memory for comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]. Highlighting serves an attention-guiding function, keeping the learner's gaze aligned with the spoken word and reducing place-loss in longer passages [~M]. The approach draws on dual coding: pairing auditory and visual channels can strengthen encoding, but only when both channels carry the same essential content rather than redundant decoration [Decorative illustrations do not improve learning.](../claims/seductive-details-effect.md) [-W].
+Simultaneous audio and visual presentation of text supports learners whose decoding is slow or effortful, freeing working memory for comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]. Highlighting serves an attention-guiding function, keeping the learner's gaze aligned with the spoken word and reducing place-loss in longer passages [~M]. The approach draws on dual coding: pairing auditory and visual channels can strengthen encoding, but only when both channels carry the same essential content rather than redundant decoration [Decorative illustrations do not improve learning.](../claims/seductive-details-effect.md) [-W].
 
 ### Context
 #### Requirements
@@ -43,7 +43,7 @@ Simultaneous audio and visual presentation of text supports learners whose decod
 - Students with decoding difficulties or dyslexia, for whom bimodal presentation improves comprehension over reading alone [+M]
 - Learners with visual impairments or reading fatigue
 - English language learners, who benefit from hearing pronunciation while seeing spelling
-- Early readers still building automatic word recognition [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Early readers still building automatic word recognition [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Less beneficial for proficient readers with strong decoding, who typically read faster silently
 
 ### Target Learning Goals

@@ -20,7 +20,7 @@ Explicit systematic phonics instruction teaches grapheme–phoneme correspondenc
 
 ## Design Implications
 
-Phonics instruction is one of the most consistently supported findings in educational research: systematic phonics programs outperform unsystematic or no-phonics comparison conditions on word reading, and the advantage for decoding underpins later comprehension [Automatic word recognition frees cognitive resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]. The mechanism is [Automaticity](../elements/automaticity.md): when decoding becomes effortless, working memory is released for meaning-making, consistent with [Cognitive Load Management](../principles/cognitive-load-management.md). Effectiveness depends on the instruction actually being explicit and systematic — teaching a few correspondences per lesson, modeling blending, and giving immediate practice with words containing only taught patterns.
+Phonics instruction is one of the most consistently supported findings in educational research: systematic phonics programs outperform unsystematic or no-phonics comparison conditions on word reading, and the advantage for decoding underpins later comprehension [Automatic word recognition frees cognitive resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]. The mechanism is [Automaticity](../elements/automaticity.md): when decoding becomes effortless, working memory is released for meaning-making, consistent with [Cognitive Load Management](../principles/cognitive-load-management.md). Effectiveness depends on the instruction actually being explicit and systematic — teaching a few correspondences per lesson, modeling blending, and giving immediate practice with words containing only taught patterns.
 
 ### Context
 #### Requirements
@@ -77,7 +77,7 @@ Phonics instruction is one of the most consistently supported findings in educat
 
 ### Target Learning Goals
 - Alphabetic principle: mapping letters to sounds
-- Decoding accuracy and automaticity of word recognition [Automatic word recognition frees cognitive resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Decoding accuracy and automaticity of word recognition [Automatic word recognition frees cognitive resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Foundational skill for reading fluency and, indirectly, comprehension
 - Alphabetic principle: understanding that letters map to sounds in a systematic way
 - Encoding (spelling) through the same correspondences taught in reverse

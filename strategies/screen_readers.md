@@ -19,7 +19,7 @@ Screen readers are assistive software applications (e.g., JAWS, NVDA, VoiceOver)
 
 ## Design Implications
 
-Screen readers remove the decoding bottleneck for learners who can comprehend spoken language more readily than print, freeing working memory for meaning-making rather than word recognition [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]. Their benefit depends on the accessibility of the underlying content: a screen reader can only announce what the document structure exposes, so authors share responsibility for the learner's experience. For learners with reading difficulties, listening supports access but does not by itself build decoding skill; it should complement, not replace, reading instruction [~M].
+Screen readers remove the decoding bottleneck for learners who can comprehend spoken language more readily than print, freeing working memory for meaning-making rather than word recognition [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]. Their benefit depends on the accessibility of the underlying content: a screen reader can only announce what the document structure exposes, so authors share responsibility for the learner's experience. For learners with reading difficulties, listening supports access but does not by itself build decoding skill; it should complement, not replace, reading instruction [~M].
 
 ### Context
 #### Requirements
@@ -40,7 +40,7 @@ Screen readers remove the decoding bottleneck for learners who can comprehend sp
 
 ### Target Learners
 - Learners who are blind or have low vision — screen readers are primary access, not an option
-- Learners with dyslexia or decoding difficulties, for whom listening bypasses the decoding bottleneck [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Learners with dyslexia or decoding difficulties, for whom listening bypasses the decoding bottleneck [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Less beneficial for strong readers with intact visual access, where listening may be slower than reading and modality preference effects are weak [~W]
 
 ### Target Learning Goals

@@ -13,6 +13,7 @@ generated:
 # Graded Exposure
 
 > **Element** · [All elements](index.md)
+> **Evidence** · 11 claims (5 for, 4 mixed, 2 against) · 9 studies (4 qualitative, 2 associational, 2 design, 1 causal), `q2`–`q3` · 0 of 9 report an effect size · 11 claims rest on one study
 
 ## Description
 

@@ -38,7 +38,7 @@ The article presents LXD as a design framework extending beyond traditional inst
 - proportional reasoning
 
 ### Claims
-- [Qualitative Four Themes Blended Lxd](../claims/qualitative-four-themes-blended-lxd.md) [+M]
+- [Qualitative Four Themes Blended Lxd](../claims/qualitative-four-themes-blended-lxd.md) [+W]
 
 ## Related Designs
 

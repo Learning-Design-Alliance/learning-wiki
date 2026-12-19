@@ -19,7 +19,7 @@ When newcomer multilingual students arrive in a classroom, the teacher asks them
 
 ## Design Implications
 
-The strategy rests on the linguistic interdependence hypothesis: literacy-related skills transfer across languages, so reading ability demonstrated in the home language predicts and supports English reading development [Cummins' interdependence hypothesis: L1 literacy supports L2 literacy.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]. It also functions as asset-based assessment — the demonstration reveals competence that an English-only assessment would mask, and it positions the multilingual student as an expert rather than a deficit [Activation of prior knowledge improves learning.](../claims/activation-improves-learning.md) [+M].
+The strategy rests on the linguistic interdependence hypothesis: literacy-related skills transfer across languages, so reading ability demonstrated in the home language predicts and supports English reading development [Cummins' interdependence hypothesis: L1 literacy supports L2 literacy.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]. It also functions as asset-based assessment — the demonstration reveals competence that an English-only assessment would mask, and it positions the multilingual student as an expert rather than a deficit [Activation of prior knowledge improves learning.](../claims/activation-improves-learning.md) [+M].
 
 ### Context
 #### Requirements
@@ -41,7 +41,7 @@ The strategy rests on the linguistic interdependence hypothesis: literacy-relate
 - Repeated demonstrations over the year to document growth in the home language alongside English growth
 
 ### Target Learners
-- Newcomer English language learners with some home-language schooling, who can show what reading knowledge transfers [L1 literacy skills predict L2 reading outcomes.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Newcomer English language learners with some home-language schooling, who can show what reading knowledge transfers [L1 literacy skills predict L2 reading outcomes.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Younger children, who are typically less self-conscious reading aloud than adolescents
 - Less applicable to students with interrupted formal education or home languages without a shared written form the teacher can observe
 

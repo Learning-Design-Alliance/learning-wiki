@@ -20,7 +20,7 @@ Paired Reading is a structured oral reading technique in which a learner and a m
 
 ## Design Implications
 
-Paired Reading works because unison reading supplies a fluent model at the moment of decoding, keeping the learner inside the text rather than stalled on individual words, while the read-along reduces the working-memory burden of simultaneous decoding and comprehension [Chunking reduces working memory load.](../claims/chunking-reduces-working-memory-load.md) [+M]. Repeated successful oral reading builds automatic word recognition, which frees attentional resources for comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]. The technique deliberately pairs modeling with supported practice and immediate, low-stakes correction — a combination consistent with [Social Learning Theory](../theories/social-learning-theory.md) and the modeling-to-practice arc of [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md).
+Paired Reading works because unison reading supplies a fluent model at the moment of decoding, keeping the learner inside the text rather than stalled on individual words, while the read-along reduces the working-memory burden of simultaneous decoding and comprehension [Chunking reduces working memory load.](../claims/chunking-reduces-working-memory-load.md) [+M]. Repeated successful oral reading builds automatic word recognition, which frees attentional resources for comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]. The technique deliberately pairs modeling with supported practice and immediate, low-stakes correction — a combination consistent with [Social Learning Theory](../theories/social-learning-theory.md) and the modeling-to-practice arc of [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md).
 
 ### Context
 #### Requirements
@@ -54,7 +54,7 @@ Paired Reading works because unison reading supplies a fluent model at the momen
 - **Partner reading in class**: two students of similar ability alternate pages, with fluency modeling from a recorded or teacher-read first pass
 
 ### Target Learners
-- Beginning and struggling readers in K–3 who have some decoding skill but lack fluency [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Beginning and struggling readers in K–3 who have some decoding skill but lack fluency [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Older struggling readers and English learners, provided texts match their comprehension level even when decoding lags
 - Less appropriate for learners still mastering letter–sound correspondence, who need explicit phonics instruction first [~M]
 - Struggling readers and learners with reading difficulties, who benefit from hearing prosodic models they cannot yet produce alone [+M]

@@ -41,7 +41,7 @@ SCS is a training programme the authors designed for application in operating th
 ### Claims
 
 - [Scs Improves 11 Of 16 Pba Domains](../claims/scs-improves-11-of-16-pba-domains.md) [+M]
-- [Scs Subjective Benefits Real Theatre](../claims/scs-subjective-benefits-real-theatre.md) [+M]
+- [Scs Subjective Benefits Real Theatre](../claims/scs-subjective-benefits-real-theatre.md) [+W]
 - [SCS training produced a statistically significant greater improvement in global performance score than control (+1.742 versus +0.357; P = 0.011)](../claims/scs-improves-global-performance-score.md) [+W]
 
 ## Sequence

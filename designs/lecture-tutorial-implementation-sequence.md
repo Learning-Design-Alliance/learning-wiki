@@ -38,7 +38,7 @@ The article prescribes a recurring classroom sequence: a tightly focused interac
 
 ### Claims
 
-- [Implementation Quality Determines Learning Gains](../claims/implementation-quality-determines-learning-gains.md) [+M]
+- [Implementation Quality Determines Learning Gains](../claims/implementation-quality-determines-learning-gains.md) [+W]
 - [Many students wanted Lecture-Tutorial answers provided, and instructors reported less resistance after adding explicit post-tutorial debriefing](../claims/lecture-tutorial-answer-verification-resistance.md) [+W]
 
 ## Patterns Used

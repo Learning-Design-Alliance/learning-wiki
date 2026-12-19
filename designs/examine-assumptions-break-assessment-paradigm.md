@@ -37,7 +37,7 @@ The presentation invokes an NRC (2001) position that designing new kinds of situ
 - Complex cognition and learning captured through new assessment situations
 
 ### Claims
-- [Ecd Ap Motivating Challenges](../claims/ecd-ap-motivating-challenges.md) [+M]
+- [Ecd Ap Motivating Challenges](../claims/ecd-ap-motivating-challenges.md) [+W]
 
 ## Related Designs
 - 

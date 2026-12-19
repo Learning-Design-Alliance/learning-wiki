@@ -41,7 +41,7 @@ An instructional experience element in which secondary school students join sche
 - knowing the methods for observing Venus
 
 ### Claims
-- [Student Executed Spes Operations List](../claims/student-executed-spes-operations-list.md) [+M]
+- [Student Executed Spes Operations List](../claims/student-executed-spes-operations-list.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

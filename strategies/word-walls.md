@@ -59,7 +59,7 @@ Word walls work as a form of distributed, repeated exposure: revisiting the same
 - Struggling readers who benefit from persistent external support for word recognition [~W]
 - K–12 learners across disciplines, especially during initial content-unit vocabulary introduction
 - English language learners, who benefit from persistent access plus visual and dual-language supports [~M]
-- Beginning readers building automatic word recognition, where repeated exposure to high-frequency words frees resources for comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Beginning readers building automatic word recognition, where repeated exposure to high-frequency words frees resources for comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Less valuable for advanced learners who already control the displayed vocabulary; walls should be refreshed as expertise grows [~W]
 
 ### Target Learning Goals

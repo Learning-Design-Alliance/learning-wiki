@@ -40,7 +40,7 @@ The intervention combined an online Active Learning Module of approximately 6 h 
 
 ### Claims
 - [Rural Gps Low Uptake Online Diabetes Alm](../claims/rural-gps-low-uptake-online-diabetes-alm.md) [+M]
-- [No Gp Contacts Specialist Advice Service](../claims/no-gp-contacts-specialist-advice-service.md) [-S]
+- [No Gp Contacts Specialist Advice Service](../claims/no-gp-contacts-specialist-advice-service.md) [-M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

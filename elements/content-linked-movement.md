@@ -13,6 +13,7 @@ generated:
 # Content-Linked Movement
 
 > **Element** · [All elements](index.md)
+> **Evidence** · 16 claims (14 for, 2 mixed) · 13 studies (4 qualitative, 3 causal, 3 review, 3 design), `q1`–`q3` · 3 of 13 report an effect size · 16 claims rest on one study
 
 ## Description
 

@@ -39,8 +39,8 @@ A customized AI tutor implemented with Google's Gemini Gems feature, configured 
 - conceptual and quantitative reasoning in electromagnetism
 
 ### Claims
-- [Gem Multimodal Force Diagram Notation Feedback](../claims/gem-multimodal-force-diagram-notation-feedback.md) [+M]
-- [Gem Socratic Electromagnetic Induction Reasoning](../claims/gem-socratic-electromagnetic-induction-reasoning.md) [+M]
+- [Gem Multimodal Force Diagram Notation Feedback](../claims/gem-multimodal-force-diagram-notation-feedback.md) [+W]
+- [Gem Socratic Electromagnetic Induction Reasoning](../claims/gem-socratic-electromagnetic-induction-reasoning.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

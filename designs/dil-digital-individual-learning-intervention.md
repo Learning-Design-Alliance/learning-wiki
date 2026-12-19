@@ -41,7 +41,7 @@ Digital Individual Learning (DIL) for Body and Mind is an individual, digitally 
 - Attention
 
 ### Claims
-- [Semla Dil Differential Effect Hypotheses](../claims/semla-dil-differential-effect-hypotheses.md) [+M]
+- [Semla Dil Differential Effect Hypotheses](../claims/semla-dil-differential-effect-hypotheses.md) [+W]
 
 ## Related Designs
 

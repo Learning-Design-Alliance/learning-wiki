@@ -39,7 +39,7 @@ The article presents dusty plasma — an ionized gas into which micron-sized sol
 - understanding collective behaviour and complex physical phenomena at the microscopic level
 
 ### Claims
-- [Dusty Plasma Experiments Learning Tool Physics Students](../claims/dusty-plasma-experiments-learning-tool-physics-students.md) [+M]
+- [Dusty Plasma Experiments Learning Tool Physics Students](../claims/dusty-plasma-experiments-learning-tool-physics-students.md) [+W]
 
 ## Related Designs
 - 

@@ -44,7 +44,7 @@ Word-problem failure is often a comprehension failure rather than an arithmetic 
 ### Target Learners
 - English language learners in math classrooms, who face compounded linguistic and mathematical demands [+M]
 - Novices who rely on keyword strategies and fail on multi-step or inconsistent problems
-- Struggling readers whose decoding effort competes with situation-model construction [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Struggling readers whose decoding effort competes with situation-model construction [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Less necessary for learners with strong mathematical reading fluency, for whom explicit translation routines may be redundant
 
 ### Target Learning Goals

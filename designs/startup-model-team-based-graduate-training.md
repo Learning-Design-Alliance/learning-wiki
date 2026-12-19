@@ -36,7 +36,7 @@ The roadmap proposes organizing graduate QISE training around teams rather than 
 - cross-disciplinary communication and team-based research capability
 
 ### Claims
-- [No Single Structural Model Graduate Qise](../claims/no-single-structural-model-graduate-qise.md) [+M]
+- [No Single Structural Model Graduate Qise](../claims/no-single-structural-model-graduate-qise.md) [+W]
 
 ## Related Designs
 - 

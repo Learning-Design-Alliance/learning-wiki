@@ -61,7 +61,7 @@ Multisensory instruction is best understood as explicit, systematic phonics inst
 - Not uniquely beneficial for typical readers beyond what explicit phonics already provides; no evidence of advantage for proficient learners [~W]
 
 ### Target Learning Goals
-- Decoding, encoding (spelling), and word recognition — automatic word-level skill [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Decoding, encoding (spelling), and word recognition — automatic word-level skill [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Fluency and reading accuracy as prerequisites for comprehension
 - Retention of paired verbal–visual associations generally [Media combinations affect recall and retention.](../claims/media-combinations-affect-recall-and-retention.md) [~M]
 - Phoneme–grapheme correspondence and decoding (alphabetic principle)

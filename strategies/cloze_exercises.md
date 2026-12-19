@@ -41,7 +41,7 @@ Cloze tasks convert reading from passive reception into generative retrieval: le
 - **Collaborative cloze**: pairs negotiate completions, adding discussion and justification of choices
 
 ### Target Learners
-- Second-language learners developing contextual inference and automatic word recognition [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Second-language learners developing contextual inference and automatic word recognition [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Developing readers who need practice integrating sentence-level cues
 - Struggling readers benefit most from the maze variant; free-recall cloze suits more proficient readers [~M]
 

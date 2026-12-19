@@ -44,8 +44,8 @@ The article's organizing framework holds that connecting quantum information sci
 
 ### Claims
 - [Ideas Course Majority Medical Projects](../claims/ideas-course-majority-medical-projects.md) [+M]
-- [Vision Poster Shifted Premed Perspectives](../claims/vision-poster-shifted-premed-perspectives.md) [+M]
-- [Qise Recruitment Needs Active Outreach](../claims/qise-recruitment-needs-active-outreach.md) [~M]
+- [Vision Poster Shifted Premed Perspectives](../claims/vision-poster-shifted-premed-perspectives.md) [+W]
+- [Qise Recruitment Needs Active Outreach](../claims/qise-recruitment-needs-active-outreach.md) [~W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

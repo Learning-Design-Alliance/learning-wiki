@@ -13,6 +13,7 @@ generated:
 # Language Focus Instruction
 
 > **Element** · [All elements](index.md)
+> **Evidence** · 18 claims (12 for, 4 mixed, 2 against) · 18 studies (9 causal, 4 quant-synthesis, 4 review, 1 theoretical), `q1`–`q3` · 1 of 18 report an effect size · 17 claims rest on one study
 
 ## Description
 

@@ -44,7 +44,7 @@ Morphological analysis converts vocabulary learning from rote memorization of th
 #### Constraints
 - Opaque or irregular derivations (e.g., *two* → *twin*) can mislead learners if taught as transparent; instruction must address shifts explicitly [-M]
 - Isolated morpheme drills detached from reading produce weak transfer to comprehension Carlisle found effects strongest when instruction connected morphological analysis to comprehension of connected text.
-- Over-reliance on analysis can slow fluent readers; once [Automaticity](../elements/automaticity.md) in word recognition is established, deliberate decomposition of every word becomes counterproductive [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [-M]
+- Over-reliance on analysis can slow fluent readers; once [Automaticity](../elements/automaticity.md) in word recognition is established, deliberate decomposition of every word becomes counterproductive [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [-W]
 - Benefits are smaller for very young learners whose oral vocabulary is still limited [~M]
 - Opaque etymologies and false morpheme splits (*butterfly* is not *butter* + *fly*) can teach incorrect generalizations if examples are not vetted [-M]
 - Low utility for high-frequency irregular words whose meanings are not compositional; over-application can slow fluent readers [~M]

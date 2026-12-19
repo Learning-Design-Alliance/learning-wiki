@@ -39,7 +39,7 @@ The article's BL delivery combined a one-day block workshop covering all EBM con
 - competency in the five steps of the EBM process, including critical appraisal and application of evidence to clinical scenarios
 
 ### Claims
-- [Focus Groups Prefer Blended Ebm Theory Practice Link](../claims/focus-groups-prefer-blended-ebm-theory-practice-link.md) [+M]
+- [Focus Groups Prefer Blended Ebm Theory Practice Link](../claims/focus-groups-prefer-blended-ebm-theory-practice-link.md) [+W]
 - [Blended Higher Second Assessment Task](../claims/blended-higher-second-assessment-task.md) [+M]
 
 ## Sequence

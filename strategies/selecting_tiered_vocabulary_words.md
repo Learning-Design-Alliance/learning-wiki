@@ -56,7 +56,7 @@ Because instructional time and working memory are limited, word selection is the
 - Middle and high school students encountering academic language across disciplines [Nagy & Townsend, 2012](https://doi.org/10.1002/rrq.011) [+M]
 - English learners, who benefit disproportionately from explicit Tier 2 instruction because these words are rarely acquired incidentally [+M]
 - Adult learners in developmental or career-technical education building academic register
-- Less useful for beginning readers still consolidating Tier 1 decoding and word recognition [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [~M]
+- Less useful for beginning readers still consolidating Tier 1 decoding and word recognition [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [~W]
 
 ### Target Learning Goals
 - Academic language development: acquiring words that recur across disciplines and texts

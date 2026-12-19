@@ -41,7 +41,7 @@ Adding spoken narration to educational content draws on the modality principle: 
 - **Voice choice**: consistent single voice across a course reduces extraneous processing; voice similarity to the learner can affect social response and engagement [~W]
 
 ### Target Learners
-- Beginning readers and learners with reading difficulties, for whom audio removes decoding demands and frees resources for comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Beginning readers and learners with reading difficulties, for whom audio removes decoding demands and frees resources for comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Learners with visual impairments, when TTS provides an alternative to costly human narration
 - Language learners, who benefit from consistent, repeatable pronunciation models [~M]
 - Less beneficial as a default for skilled readers with well-matched text

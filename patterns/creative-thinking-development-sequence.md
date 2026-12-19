@@ -14,6 +14,7 @@ grain_size: lesson
 # Creative Thinking Development Sequence
 
 > **Pattern** · [All patterns](index.md)
+> **Evidence** · 30 claims (18 for, 11 mixed, 1 against) · 17 studies (10 causal, 3 qualitative, 2 review, 1 quant-synthesis, 1 design), `q1`–`q3` · 1 of 17 report an effect size · 30 claims rest on one study
 
 ## Description and scope
 

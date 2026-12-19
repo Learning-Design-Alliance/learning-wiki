@@ -41,7 +41,7 @@ An integrated instructional model for vocational entrepreneurship learning. The 
 ### Claims
 
 - [Construction Project Model Achievement Beats Lecture](../claims/construction-project-model-achievement-beats-lecture.md) [+M]
-- [Student Changes Barrow Syntax Observation](../claims/student-changes-barrow-syntax-observation.md) [+M]
+- [Student Changes Barrow Syntax Observation](../claims/student-changes-barrow-syntax-observation.md) [+W]
 - [Implementation of the model is rated good by students and very good by teachers](../claims/construction-project-model-implementation-ratings.md) [+W]
 - [Simple house design planning quality is rated good by both industry and teachers](../claims/simple-house-design-planning-good-ratings.md) [+W]
 - [Final simple house design products are rated very good by both industry and teachers](../claims/simple-house-final-product-very-good-ratings.md) [+W]

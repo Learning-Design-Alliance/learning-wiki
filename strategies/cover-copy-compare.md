@@ -48,7 +48,7 @@ CCC packages several well-supported mechanisms into one low-cost routine: immedi
 - Less appropriate for learners who still need conceptual development of the content (e.g., number sense before fact fluency) [-M]
 
 ### Target Learning Goals
-- Automaticity on a bounded set of written responses — spelling, math facts, sight words [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Automaticity on a bounded set of written responses — spelling, math facts, sight words [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Fluency maintenance through distributed, repeated retrieval
 - Self-regulated study habits: learners run and monitor their own practice loop
 

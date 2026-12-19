@@ -37,7 +37,7 @@ A small department should, as the authors put it, 'develop a program that utiliz
 - Rigorous physics training comparable to larger programs despite limited staffing and funding
 
 ### Claims
-- [Mville Physics Program Revitalization](../claims/mville-physics-program-revitalization.md) [+M]
+- [Mville Physics Program Revitalization](../claims/mville-physics-program-revitalization.md) [+W]
 
 ## Related Designs
 - 

@@ -39,7 +39,7 @@ The article uses a three-level problem scheme introduced by Abdullah (2014) that
 - problem solving across difficulty levels
 
 ### Claims
-- [Problem Difficulty Metacognitive Level](../claims/problem-difficulty-metacognitive-level.md) [+M]
+- [Problem Difficulty Metacognitive Level](../claims/problem-difficulty-metacognitive-level.md) [+W]
 
 ## Related Designs
 - 

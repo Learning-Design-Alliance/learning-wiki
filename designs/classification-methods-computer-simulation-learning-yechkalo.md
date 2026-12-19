@@ -38,7 +38,7 @@ sources:
 - засвоєння системи фундаментальних фізичних знань
 
 ### Claims
-- [Computational Experiment Special Method Computer Simulation](../claims/computational-experiment-special-method-computer-simulation.md) [+M]
+- [Computational Experiment Special Method Computer Simulation](../claims/computational-experiment-special-method-computer-simulation.md) [+W]
 
 ## Related Designs
 - 

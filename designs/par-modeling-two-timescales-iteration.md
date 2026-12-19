@@ -39,7 +39,7 @@ This pattern combines PAR's small-scale revision cycles with Modeling Instructio
 - relating model assumptions to ambiguous concepts such as fairness
 
 ### Claims
-- [Modeling Revision Prompts Assumption Change](../claims/modeling-revision-prompts-assumption-change.md) [+M]
+- [Modeling Revision Prompts Assumption Change](../claims/modeling-revision-prompts-assumption-change.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

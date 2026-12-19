@@ -47,7 +47,7 @@ Phoneme awareness is one of the best-established causal predictors of reading an
 ### Target Learning Goals
 - Phonemic segmentation and blending as foundations for decoding
 - Spelling accuracy through sound-to-letter mapping
-- Automatic word recognition, which frees attention for comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Automatic word recognition, which frees attention for comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 
 ### Instructions
 1. Begin with oral blending and segmenting of two-phoneme words using [Practice](../elements/practice.md) with manipulatives (one chip per sound).

@@ -13,6 +13,7 @@ generated:
 # Flexible Grouping
 
 > **Element** · [All elements](index.md)
+> **Evidence** · 20 claims (11 for, 8 mixed, 1 against) · 14 studies (4 causal, 4 design, 3 qualitative, 1 quant-synthesis, 1 review, 1 associational), `q2`–`q3` · 2 of 14 report an effect size · 20 claims rest on one study
 
 ## Description
 

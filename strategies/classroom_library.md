@@ -49,7 +49,7 @@ Access to books is one of the strongest environmental predictors of reading volu
 ### Target Learning Goals
 - Reading engagement and motivation: building voluntary reading habits [+M]
 - Vocabulary and background knowledge growth through volume of reading [+M]
-- Reading fluency and automaticity — practice from wide reading supports [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Reading fluency and automaticity — practice from wide reading supports [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Perspective-taking and empathy through diverse fiction [Fiction reading improves empathy.](../claims/reading-literary-fiction-improves-theory-of-mind.md) [+W]
 
 ### Instructions

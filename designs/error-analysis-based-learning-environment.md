@@ -39,7 +39,7 @@ Error analysis-based learning is an instructional environment in which students 
 
 ### Claims
 - [Error Analysis Proportional Reasoning Gain](../claims/error-analysis-proportional-reasoning-gain.md) [+M]
-- [Error Analysis Reduced Error Fear](../claims/error-analysis-reduced-error-fear.md) [+M]
+- [Error Analysis Reduced Error Fear](../claims/error-analysis-reduced-error-fear.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

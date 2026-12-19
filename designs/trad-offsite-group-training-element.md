@@ -37,7 +37,7 @@ The control arm is the traditional in-service training approach common in Nigeri
 - BEmONC knowledge and skills in day of birth care
 
 ### Claims
-- [Ldhf Vs Trad Cluster Rct Protocol](../claims/ldhf-vs-trad-cluster-rct-protocol.md) [+M]
+- [Ldhf Vs Trad Cluster Rct Protocol](../claims/ldhf-vs-trad-cluster-rct-protocol.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

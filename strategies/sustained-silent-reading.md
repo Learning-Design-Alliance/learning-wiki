@@ -31,7 +31,7 @@ SSR rests on the premise that reading volume drives vocabulary growth, fluency, 
 
 #### Constraints
 - The National Reading Panel's meta-analysis found no significant comprehension benefit from SSR alone when compared with regular instruction [-S] — reading practice without feedback does not by itself close skill gaps
-- Struggling readers with weak decoding skills often fake-read or stall during SSR; unguided silent reading can leave them practicing failure [~M] — automatic word recognition is a prerequisite for silent reading to build comprehension resources [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Struggling readers with weak decoding skills often fake-read or stall during SSR; unguided silent reading can leave them practicing failure [~M] — automatic word recognition is a prerequisite for silent reading to build comprehension resources [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Accountability add-ons (logs, quizzes, summaries) tend to undermine the intrinsic motivation that choice is meant to support [Autonomy supports intrinsic motivation.](../claims/autonomy-supports-intrinsic-motivation.md) [+M] — external evaluation shifts reading from interest-driven to compliance-driven
 - Short or sporadic implementations (a few minutes, a few weeks) show no effects; benefits of reading volume accrue over years, not weeks [-W]
 

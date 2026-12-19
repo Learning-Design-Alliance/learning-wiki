@@ -13,6 +13,7 @@ generated:
 # Analogy Mapping
 
 > **Element** · [All elements](index.md)
+> **Evidence** · 11 claims (7 for, 3 mixed, 1 against) · 5 studies (3 causal, 1 qualitative, 1 theoretical), `q2`–`q3` · 0 of 5 report an effect size · 11 claims rest on one study
 
 ## Description
 

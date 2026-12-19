@@ -58,7 +58,7 @@ Annotation works because it forces selection and organization of ideas rather th
 - Intermediate readers who can decode fluently but need to learn disciplinary selection criteria; complete novices need a provided scheme first [~M]
 - Students preparing for writing or discussion tasks, where annotations serve as raw material
 - Less beneficial for beginning readers, for whom annotation competes with decoding for limited working-memory resources [~M]
-- Adolescent and adult readers with decoding fluency, who can devote working memory to comprehension strategies [Automatic word recognition frees resources for comprehension strategies.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Adolescent and adult readers with decoding fluency, who can devote working memory to comprehension strategies [Automatic word recognition frees resources for comprehension strategies.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Students preparing for discussion, writing, or exams who need a durable record of engagement
 - Less suitable as an untaught expectation: learners must be trained in annotation moves before independent use
 

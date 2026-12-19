@@ -13,6 +13,7 @@ generated:
 # Project Proposal
 
 > **Element** · [All elements](index.md)
+> **Evidence** · 9 claims (6 for, 1 mixed, 2 against) · 6 studies (4 design, 1 causal, 1 qualitative), `q1`–`q2` · 0 of 6 report an effect size · 9 claims rest on one study
 
 ## Description
 

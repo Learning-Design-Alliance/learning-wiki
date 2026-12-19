@@ -80,7 +80,7 @@ Explicit instruction outperforms incidental exposure for teaching specific word 
 - Word-specific knowledge: accurate, flexible understanding of target word meanings
 - Receptive and expressive use: recognizing words in context and producing them in speech and writing
 - Word-consciousness and generative strategies: morphological analysis and independent word-learning habits
-- Comprehension support: removing vocabulary barriers to text understanding [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Comprehension support: removing vocabulary barriers to text understanding [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Word knowledge: accurate meaning, usage, and multiple senses of target words
 - Reading comprehension: understanding challenging texts containing taught vocabulary
 - Academic language development: using disciplinary vocabulary productively in writing and discussion

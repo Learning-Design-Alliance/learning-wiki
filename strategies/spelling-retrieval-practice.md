@@ -20,7 +20,7 @@ Spelling retrieval practice asks learners to produce the correct spelling of a w
 
 ## Design Implications
 
-Retrieval attempts strengthen orthographic representations more effectively than repeated copying or visual study, because generation forces learners to reconstruct the word's letter sequence rather than merely recognize it [+S]. The benefit is largest when retrieval is effortful but successful: feedback should follow each attempt so errors are corrected before they consolidate [~S]. Because spelling is a production skill that must eventually operate under time pressure during writing, retrieval practice also builds the [automaticity](../elements/automaticity.md) that frees working memory for composing [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M].
+Retrieval attempts strengthen orthographic representations more effectively than repeated copying or visual study, because generation forces learners to reconstruct the word's letter sequence rather than merely recognize it [+S]. The benefit is largest when retrieval is effortful but successful: feedback should follow each attempt so errors are corrected before they consolidate [~S]. Because spelling is a production skill that must eventually operate under time pressure during writing, retrieval practice also builds the [automaticity](../elements/automaticity.md) that frees working memory for composing [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W].
 
 ### Context
 #### Requirements

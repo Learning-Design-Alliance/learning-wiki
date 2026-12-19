@@ -13,6 +13,7 @@ generated:
 # Text Set Curation
 
 > **Element** · [All elements](index.md)
+> **Evidence** · 6 claims (2 mixed, 4 against) · 6 studies (3 design, 1 causal, 1 review, 1 theoretical), `q1`–`q2` · 0 of 6 report an effect size · 6 claims rest on one study
 
 ## Description
 

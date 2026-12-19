@@ -39,7 +39,7 @@ The article situates archaeo-astronomy activities within place-based teaching, a
 - sustainability and environmental responsibility
 
 ### Claims
-- [Archaeo Astronomy Fosters Citizenship Empathy](../claims/archaeo-astronomy-fosters-citizenship-empathy.md) [+M]
+- [Archaeo Astronomy Fosters Citizenship Empathy](../claims/archaeo-astronomy-fosters-citizenship-empathy.md) [+W]
 
 ## Related Designs
 

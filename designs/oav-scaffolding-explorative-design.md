@@ -39,7 +39,7 @@ Students identified design features of the OAV environment that supported their 
 - algorithmic thinking
 
 ### Claims
-- [Oav Perceived Contributions Seven Themes](../claims/oav-perceived-contributions-seven-themes.md) [+M]
+- [Oav Perceived Contributions Seven Themes](../claims/oav-perceived-contributions-seven-themes.md) [+W]
 
 ## Related Designs
 - 

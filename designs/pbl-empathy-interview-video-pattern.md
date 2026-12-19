@@ -42,7 +42,7 @@ A semester-long course pattern in which student groups plan, conduct and record 
 
 ### Claims
 - [Pbl Empathy Lower Group Improved](../claims/pbl-empathy-lower-group-improved.md) [+M]
-- [Pbl Empathy Student Reflections](../claims/pbl-empathy-student-reflections.md) [+M]
+- [Pbl Empathy Student Reflections](../claims/pbl-empathy-student-reflections.md) [+W]
 
 ## Patterns Used
 - [Project-Based Learning](../patterns/project-based-learning.md): structuring the semester as a team project that launches from the assigned interview task, sustains inquiry through planning and conducting the interview, and culminates in a tangible video artifact revised through weekly guidelines and formative feedback

@@ -1,0 +1,172 @@
+# Contract view of patterns/worked-examples.md (issue #715). A read-only projection for agent reasoning, not a
+# source of truth: the page is canonical. Every slot, action, constraint and diagnosis quotes the page under the
+# named heading; scripts/contract_view.py --check verifies each quotation and the revision. Values marked
+# `local: true` are local decision parameters this projection names, not wiki values. Briefs are invented
+# test cases, not learners or evidence.
+contract: worked-examples
+view: pattern/worked-examples
+role: operation
+revision: f28f764769ce8b772653fd382008e393e279ba1e
+review: {status: unreviewed, by: null, at: null, note: "Drafted by an agent from the page; needs a person's reading before any use beyond tests."}
+
+slots:
+  first_response:
+    dimension: learner-state
+    field: learner_start
+    local: true
+    domain: [not-started, weak-reasoning, aid-dependent, routine-correct-explained, fluent-weak-integration, low-participation]
+    source: {anchor: "Sequence and conditional policy", quote: "Ask for a first decision and justification without showing the worked answer."}
+  task_structure:
+    dimension: goal
+    field: knowledge_type
+    local: true
+    domain: [structured, open-ended]
+    source: {anchor: "Elements and limits", quote: "This pattern is scoped to selecting solution support for structured tasks."}
+  example_checked:
+    dimension: design-variable
+    field: treatment
+    local: true
+    domain: [checked, unchecked]
+    source: {anchor: "Inputs: establish the design brief", quote: "Check the solution and scoring key for correctness and alignment first."}
+  aids_defined:
+    dimension: design-variable
+    field: treatment
+    local: true
+    domain: [defined, undefined]
+    source: {anchor: "Inputs: establish the design brief", quote: "identify what must be independent and which aids are permitted"}
+  expertise:
+    dimension: learner-state
+    field: expertise
+    domain: [novice, intermediate, advanced, mixed]
+    source: {state: not-elicited, note: "The page asks for a first response, not a label; expertise is used only to read the scope a claim reports."}
+  timing:
+    dimension: outcome
+    field: timing
+    domain: [immediate, delayed]
+    source: {anchor: "Inputs: establish the design brief", quote: "immediate/delayed horizon"}
+  duration:
+    dimension: conditions
+    field: duration
+    domain: [single-session, days-weeks, term-plus]
+    source: {anchor: "Fitting the design to a situation", quote: "A unit of several lessons"}
+  valued_goal:
+    dimension: valued-goal
+    field: valued_goal
+    local: true
+    domain: [stated, not-elicited]
+    source: {anchor: "Inputs: establish the design brief", quote: "Ask what the learner wants and why."}
+
+actions:
+  full-example-then-problem:
+    status: evidence-supported
+    guard:
+      all:
+        - {slot: task_structure, in: [structured]}
+        - {slot: example_checked, in: [checked]}
+        - {slot: first_response, in: [not-started, weak-reasoning]}
+    source: {anchor: "Sequence and conditional policy", quote: "If task-specific reasoning is weak and the task is structured, consider a correct example with visible decision rationale."}
+    evidence:
+      - claim: worked-example-problem-sequences
+        marker: "+W"
+        anchor: "Choosing configurations from evidence"
+        contrast: causal
+        scope: {all: [{slot: expertise, in: [novice]}, {slot: timing, in: [immediate]}]}
+      - claim: lower-prior-knowledge-learners-score-higher-with-full-than-completion-worked-examples
+        marker: "+M"
+        anchor: "Fitting the design to a situation"
+        contrast: causal
+        scope: {slot: expertise, in: [novice]}
+    next_observation: "Ask which relation licenses a step or how a relevant condition would change it."
+  fade-steps-across-unit:
+    status: evidence-supported
+    guard:
+      all:
+        - {slot: duration, in: [days-weeks, term-plus]}
+        - {slot: task_structure, in: [structured]}
+        - {slot: example_checked, in: [checked]}
+    source: {anchor: "Fitting the design to a situation", quote: "Move from full examples to examples with the last step left out, then two steps, then bare problems"}
+    evidence:
+      - claim: fading-worked-steps-facilitates-example-to-problem-transition
+        marker: "+M"
+        anchor: "Fitting the design to a situation"
+        contrast: causal
+        scope: {slot: expertise, in: [novice]}
+    next_observation: "Reobserve on a new representative task under the agreed aids, rubric and horizon."
+  independent-work-or-targeted-help:
+    status: untested
+    guard: {slot: first_response, in: [routine-correct-explained]}
+    source: {anchor: "Sequence and conditional policy", quote: "If varied independent performance is already available, consider independent work or targeted help"}
+    evidence:
+      - claim: worked-examples-less-effective-with-expertise
+        marker: "~M"
+        anchor: "Fitting the design to a situation"
+        contrast: descriptive
+        scope: {slot: expertise, in: [intermediate, advanced]}
+    next_observation: "Change a relevant condition as well as surface details; ask what changes and why."
+  model-relation-and-reattempt:
+    status: untested
+    guard: {slot: first_response, in: [not-started]}
+    source: {anchor: "Sequence and conditional policy", quote: "If reasoning remains weak, model the relevant relation and invite another attempt."}
+    next_observation: "Compare first-step reasoning in matched familiar and changed representations"
+  negotiate-purpose-or-conditions:
+    status: untested
+    guard: {slot: first_response, in: [low-participation]}
+    source: {anchor: "Sequence and conditional policy", quote: "Negotiate purpose or conditions when warranted."}
+    next_observation: "Ask about purpose and barriers; compare accuracy/reasoning under accessible, meaningful conditions."
+
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: "A response on a new representative task under the agreed aids, rubric and horizon. Not a mastery claim."
+    records:
+      - {response_task: new-representative, assistance: none, aid_status: known}
+      - {response_task: new-representative, assistance: access-aids, aid_status: known}
+  continue:
+    kind: continue
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: "The page keeps unresolved explanations open; an unresolved record is not a pass."
+
+loop:
+  nontermination_possible: true
+  note: "The page names no stop rule, attempt limit or time budget for repeating steps 4 and 5."
+
+diagnoses:
+  - observation: "Cannot start independently"
+    rivals: ["weak task-specific reasoning", "recognition or access failure"]
+    discriminating: "Compare first-step reasoning in matched familiar and changed representations; permit an accessible response mode without supplying the reasoning."
+    source: {anchor: "Sequence and conditional policy", quote: "Compare first-step reasoning in matched familiar and changed representations; permit an accessible response mode without supplying the reasoning."}
+  - observation: "Low effort or little participation"
+    rivals: ["the task lacks purpose for the learner, or a barrier blocks it", "the learner lacks the knowledge"]
+    discriminating: "Ask about purpose and barriers; compare accuracy/reasoning under accessible, meaningful conditions."
+    source: {anchor: "Sequence and conditional policy", quote: "Ask about purpose and barriers; compare accuracy/reasoning under accessible, meaningful conditions."}
+
+gaps:
+  - "No stop rule, attempt limit or time budget for the reobserve loop (steps 4-5)."
+  - "No dose: how many example-problem pairs, or how long each segment runs, in a single session."
+  - "No fading threshold: the page says one success is insufficient to establish one."
+
+briefs:
+  - id: full-brief
+    label: "Invented test brief: a structured procedure, first attempt shows weak reasoning, a novice, an immediate check in one session."
+    values: {first_response: weak-reasoning, task_structure: structured, example_checked: checked, aids_defined: defined,
+             expertise: novice, timing: immediate, duration: single-session, valued_goal: stated}
+    expect: {full-example-then-problem: evidence-supported-in-scope, fade-steps-across-unit: excluded,
+             independent-work-or-targeted-help: excluded, model-relation-and-reattempt: excluded}
+  - id: withheld-brief
+    label: "Invented test brief withholding the starting response, the target, the example check and the goal."
+    values: {task_structure: structured}
+    expect: {full-example-then-problem: elicit, independent-work-or-targeted-help: elicit, fade-steps-across-unit: elicit}
+  - id: able-learner-brief
+    label: "Invented opposing brief: the first attempt is correct and explained, an advanced learner, a delayed check."
+    values: {first_response: routine-correct-explained, task_structure: structured, example_checked: checked,
+             expertise: advanced, timing: delayed, duration: single-session, valued_goal: stated}
+    expect: {full-example-then-problem: excluded, independent-work-or-targeted-help: untested-default}
+  - id: intermediate-weak-brief
+    label: "Invented brief outside the cited scope: weak first reasoning from a learner the brief calls intermediate."
+    values: {first_response: weak-reasoning, task_structure: structured, example_checked: checked,
+             expertise: intermediate, timing: immediate, duration: single-session}
+    expect: {full-example-then-problem: extrapolated}

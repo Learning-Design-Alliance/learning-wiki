@@ -24,7 +24,7 @@ The article's central framework proposes four practical shifts for establishing 
 ### Claims
 
 - [In classroom video labeling, high raw agreement (often exceeding 90%) co-occurred with low chance-corrected κ due to temporal misalignment](../claims/raw-agreement-kappa-paradox-classroom-video.md) [+M]
-- [Providing LLM pre-labels can decrease human annotation accuracy when the model is incorrect, due to automation bias](../claims/llm-prelabels-decrease-human-accuracy.md) [+M]
+- [Providing LLM pre-labels can decrease human annotation accuracy when the model is incorrect, due to automation bias](../claims/llm-prelabels-decrease-human-accuracy.md) [+W]
 - [Multimodal LLMs grading handwritten student work achieved κ = 0.90 on arithmetic but κ ≈ 0.47 on interpreting student illustrations](../claims/multimodal-llm-grading-kappa-arithmetic-illustrations.md) [+M]
 - [Gemini 2.0 Flash validated as a reliable LLM annotator of feedback focus types](../claims/gemini-flash-reliable-feedback-focus-annotator.md) [+W]
 - [AI-teacher diagnostic agreement was higher in the Diagnostic Review class and varied by issue type, with local language issues best diagnosed](../claims/ai-teacher-agreement-issue-type-variation.md) [+M]

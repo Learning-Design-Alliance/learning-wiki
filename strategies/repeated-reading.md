@@ -20,7 +20,7 @@ Repeated reading asks learners to read the same short passage aloud several time
 
 ## Design Implications
 
-Repeated reading builds fluency by strengthening the orthographic representations of words through multiple successful exposures, supporting the transition from decoding to automatic word recognition [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]. Meta-analytic evidence shows reliable, moderate gains in reading fluency and transfer to unpracticed passages, particularly when rereading is combined with listening to a model and with feedback [~S]. The strategy works best as a short, frequent routine on texts at the learner's instructional level — not as extended whole-text rereading.
+Repeated reading builds fluency by strengthening the orthographic representations of words through multiple successful exposures, supporting the transition from decoding to automatic word recognition [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]. Meta-analytic evidence shows reliable, moderate gains in reading fluency and transfer to unpracticed passages, particularly when rereading is combined with listening to a model and with feedback [~S]. The strategy works best as a short, frequent routine on texts at the learner's instructional level — not as extended whole-text rereading.
 
 ### Context
 #### Requirements
@@ -65,7 +65,7 @@ Repeated reading builds fluency by strengthening the orthographic representation
 - **Passage length**: 50–200 words is typical; shorter passages allow criterion to be reached within one session
 
 ### Target Learners
-- Struggling decoders and readers with dyslexia who have not achieved automatic word recognition [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Struggling decoders and readers with dyslexia who have not achieved automatic word recognition [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - English learners building oral reading fluency in a new language [~M]
 - Whole-class use is defensible but least efficient; benefits concentrate in the bottom third of fluency distributions [-M]
 - Struggling readers in grades 2–8 whose decoding is inaccurate or effortful — the population with the largest documented gains [+S]

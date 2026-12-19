@@ -38,7 +38,7 @@ The article details a preregistered intervention trial delivered online through 
 - assessing changes in attitudes toward STEM careers
 
 ### Claims
-- [Qp Visual Approach Lowers Technical Barrier](../claims/qp-visual-approach-lowers-technical-barrier.md) [~M]
+- [Qp Visual Approach Lowers Technical Barrier](../claims/qp-visual-approach-lowers-technical-barrier.md) [~W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

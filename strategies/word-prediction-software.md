@@ -19,7 +19,7 @@ Word prediction software displays a list of likely next words as a learner types
 
 ## Design Implications
 
-Word prediction functions as an [accommodation](../elements/accommodations.md) that offloads low-level transcription so working memory is available for planning and composing [Chunking reduces working memory load.](../claims/chunking-reduces-working-memory-load.md) [+M]. Because transcription fluency is a bottleneck for struggling writers, freeing it can improve both writing volume and quality [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]. The trade-off is that scanning and evaluating prediction lists imposes its own cognitive load; poorly tuned prediction can interrupt the flow of composition [Cognitive overload degrades learning.](../claims/cognitive-overload-degrades-learning.md) [~M].
+Word prediction functions as an [accommodation](../elements/accommodations.md) that offloads low-level transcription so working memory is available for planning and composing [Chunking reduces working memory load.](../claims/chunking-reduces-working-memory-load.md) [+M]. Because transcription fluency is a bottleneck for struggling writers, freeing it can improve both writing volume and quality [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]. The trade-off is that scanning and evaluating prediction lists imposes its own cognitive load; poorly tuned prediction can interrupt the flow of composition [Cognitive overload degrades learning.](../claims/cognitive-overload-degrades-learning.md) [~M].
 
 ### Context
 #### Requirements

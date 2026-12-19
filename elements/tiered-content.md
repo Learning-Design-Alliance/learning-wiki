@@ -13,6 +13,7 @@ generated:
 # Tiered Content
 
 > **Element** · [All elements](index.md)
+> **Evidence** · 12 claims (5 for, 5 mixed, 2 against) · 13 studies (8 causal, 2 qualitative, 2 design, 1 associational), `q1`–`q3` · 6 of 13 report an effect size · 11 claims rest on one study
 
 ## Description
 

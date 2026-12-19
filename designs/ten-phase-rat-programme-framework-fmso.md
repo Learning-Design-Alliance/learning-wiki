@@ -40,7 +40,7 @@ The article proposes a ten-phase RaT programme for the Faculty of Medicine of So
 - Teaching ability, self-efficacy and teacher identity, capacity to evaluate and give feedback, interest in education as a career
 
 ### Claims
-- [Fmso Residents Preferred Teaching Methods](../claims/fmso-residents-preferred-teaching-methods.md) [+M]
+- [Fmso Residents Preferred Teaching Methods](../claims/fmso-residents-preferred-teaching-methods.md) [+W]
 
 ## Related Designs
 - 

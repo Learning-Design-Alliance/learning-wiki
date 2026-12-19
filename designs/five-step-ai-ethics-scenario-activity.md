@@ -40,7 +40,7 @@ A lesson-level activity of five core elements with optional extensions, typicall
 - academic integrity awareness
 
 ### Claims
-- [Ai Ethical Complexity Context Dependent](../claims/ai-ethical-complexity-context-dependent.md) [+M]
+- [Ai Ethical Complexity Context Dependent](../claims/ai-ethical-complexity-context-dependent.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

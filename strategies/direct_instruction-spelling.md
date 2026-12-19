@@ -42,7 +42,7 @@ Explicit, systematic phonics-based spelling instruction produces stronger genera
 ### Target Learners
 - Beginning readers and spellers in K–2 acquiring alphabetic and orthographic patterns [Phonics instruction outperforms whole-word approaches for generalization.](../claims/phonics-instruction-outperforms-whole-word-for-generalization.md) [+S]
 - Struggling spellers and learners with dyslexia, who benefit most from explicit structure and cumulative review rather than incidental exposure
-- Fluent readers with persistent spelling errors, for whom automatic word recognition has masked weak production-side orthography [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Fluent readers with persistent spelling errors, for whom automatic word recognition has masked weak production-side orthography [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 
 ### Target Learning Goals
 - Orthographic pattern knowledge: generalizable spelling rules and letter-sound correspondences

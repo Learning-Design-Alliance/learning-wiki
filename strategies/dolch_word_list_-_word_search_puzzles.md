@@ -19,7 +19,7 @@ This strategy uses word search puzzles whose target words are drawn from the Dol
 
 ## Design Implications
 
-The rationale is that automatic recognition of high-frequency words frees working memory and attention for comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]. Word searches supply repeated visual exposure, but exposure alone is weak for building orthographic representations; recognition is strengthened when visual scanning is paired with reading, writing, and spelling the same words [~M]. Because the Dolch list is fixed and finite, puzzles can be sequenced by frequency and revisited over time, which aligns with spaced practice [Spaced repetition improves retention.](../claims/spaced-practice-improves-retention.md) [+S].
+The rationale is that automatic recognition of high-frequency words frees working memory and attention for comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]. Word searches supply repeated visual exposure, but exposure alone is weak for building orthographic representations; recognition is strengthened when visual scanning is paired with reading, writing, and spelling the same words [~M]. Because the Dolch list is fixed and finite, puzzles can be sequenced by frequency and revisited over time, which aligns with spaced practice [Spaced repetition improves retention.](../claims/spaced-practice-improves-retention.md) [+S].
 
 ### Context
 #### Requirements
@@ -41,7 +41,7 @@ The rationale is that automatic recognition of high-frequency words frees workin
 - **Sentence context:** located words are immediately used in a dictated sentence, connecting sight words to meaning
 
 ### Target Learners
-- Early readers (K–2) still building automatic recognition of high-frequency words [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Early readers (K–2) still building automatic recognition of high-frequency words [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Struggling readers who need low-anxiety, self-checkable practice with irregular or high-frequency words
 - Less appropriate for learners already reading fluently, for whom the activity adds no new learning [~M]
 

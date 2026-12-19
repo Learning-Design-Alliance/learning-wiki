@@ -40,7 +40,7 @@ The Autopsy Learning Module is a standardized residency resource combining pre-r
 - autopsy consent and communication skills
 
 ### Claims
-- [Residents Lack Autopsy Requisition Skills](../claims/residents-lack-autopsy-requisition-skills.md) [+M]
+- [Residents Lack Autopsy Requisition Skills](../claims/residents-lack-autopsy-requisition-skills.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

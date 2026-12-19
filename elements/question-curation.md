@@ -13,6 +13,7 @@ generated:
 # Question Curation
 
 > **Element** · [All elements](index.md)
+> **Evidence** · 10 claims (6 for, 4 mixed) · 11 studies (6 design, 3 causal, 1 associational, 1 qualitative), `q2`–`q3` · 1 of 11 report an effect size · 9 claims rest on one study
 
 ## Description
 

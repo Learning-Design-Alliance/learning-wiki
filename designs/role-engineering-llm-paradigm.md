@@ -38,7 +38,7 @@ Role engineering is the paradigm of customizing a general-purpose LLM by assigni
 - Socratic conceptual reasoning and problem-solving in physics
 
 ### Claims
-- [Role Engineered Gem Socratic Vs Standard Gemini](../claims/role-engineered-gem-socratic-vs-standard-gemini.md) [+M]
+- [Role Engineered Gem Socratic Vs Standard Gemini](../claims/role-engineered-gem-socratic-vs-standard-gemini.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

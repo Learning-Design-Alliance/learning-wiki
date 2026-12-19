@@ -20,7 +20,7 @@ Text-to-speech (TTS) software converts written text into synthesized spoken audi
 
 ## Design Implications
 
-TTS bypasses decoding bottlenecks so learners can devote working memory to comprehension rather than word recognition [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]. A meta-analysis of read-aloud tools for students with reading disabilities found moderate positive effects on comprehension, with stronger effects when TTS was used as an accommodation during instruction than as a substitute for reading instruction itself Wood et al., 2018. Synchronized highlighting (audio plus visual text) supports dual-channel processing consistent with multimedia learning principles [Media combinations affect recall and retention.](../claims/media-combinations-affect-recall-and-retention.md) [~M].
+TTS bypasses decoding bottlenecks so learners can devote working memory to comprehension rather than word recognition [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]. A meta-analysis of read-aloud tools for students with reading disabilities found moderate positive effects on comprehension, with stronger effects when TTS was used as an accommodation during instruction than as a substitute for reading instruction itself Wood et al., 2018. Synchronized highlighting (audio plus visual text) supports dual-channel processing consistent with multimedia learning principles [Media combinations affect recall and retention.](../claims/media-combinations-affect-recall-and-retention.md) [~M].
 
 ### Context
 #### Requirements

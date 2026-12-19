@@ -15,7 +15,7 @@ generated:
 > **Evidence** · 2 claims (2 for) · 8 studies (3 causal, 3 quant-synthesis, 1 review, 1 theoretical), `q1`–`q4` · 2 of 8 report an effect size
 
 ## Description
-Encoding instruction teaches spelling by requiring learners to *produce* written words — typically from dictation — rather than merely reading, copying, or recognizing them. Learners segment a spoken word into phonemes, map each phoneme to plausible graphemes, and write the word, then compare their attempt against the correct form. This production requirement converts spelling practice into a form of retrieval practice with feedback, and builds the orthographic representations that support both accurate spelling and automatic word recognition [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M].
+Encoding instruction teaches spelling by requiring learners to *produce* written words — typically from dictation — rather than merely reading, copying, or recognizing them. Learners segment a spoken word into phonemes, map each phoneme to plausible graphemes, and write the word, then compare their attempt against the correct form. This production requirement converts spelling practice into a form of retrieval practice with feedback, and builds the orthographic representations that support both accurate spelling and automatic word recognition [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W].
 
 ## Design Implications
 
@@ -48,7 +48,7 @@ Encoding is more effective than exposure-only methods because producing a spelli
 
 ### Target Learning Goals
 - Accurate spelling in independent writing
-- Orthographic mapping: building the stored word representations that underpin automatic reading [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Orthographic mapping: building the stored word representations that underpin automatic reading [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Transfer of phonics knowledge from reading to writing
 
 ### Instructions

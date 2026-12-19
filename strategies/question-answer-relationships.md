@@ -42,7 +42,7 @@ QAR improves comprehension by making the question–text relationship explicit, 
 - Transfer beyond the trained genre is limited if instruction uses only one text type [~M]
 - If teachers use QAR labels to justify asking mostly low-level questions, the strategy reinforces shallow reading rather than correcting it [-M]
 - Effectiveness drops when QAR is taught as a labeling drill on isolated questions rather than applied to connected text [Strategy instruction transfers poorly when taught decontextualized from authentic reading.](https://doi.org/10.2307/747623) [-M]
-- Weaker for learners whose decoding is not yet automatic — the strategy presumes comprehension-level processing [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [~M]
+- Weaker for learners whose decoding is not yet automatic — the strategy presumes comprehension-level processing [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [~W]
 - Over-reliance on the four labels can lead to mechanical sorting without genuine evaluation of where an answer lives; teachers must keep justification of classifications central
 - Less useful for tasks where the answer location is genuinely ambiguous or where questions are poorly constructed
 - Over-reliance on the four labels can become a mechanical sorting exercise; benefits diminish when classification is drilled without discussion of *why* a question maps to a category [Strategy instruction effects weaken when taught as routines without flexible application.](../claims/reading-strategy-instruction-improves-comprehension.md) [~M]

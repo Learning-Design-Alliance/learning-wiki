@@ -13,6 +13,7 @@ generated:
 # Culminating Event
 
 > **Element** · [All elements](index.md)
+> **Evidence** · 10 claims (6 for, 2 mixed, 2 against) · 10 studies (7 design, 2 causal, 1 qualitative), `q1`–`q2` · 0 of 10 report an effect size · 9 claims rest on one study
 
 ## Description
 

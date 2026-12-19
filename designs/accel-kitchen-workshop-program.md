@@ -39,7 +39,7 @@ Accel Kitchen is a workshop series held in December 2018 and July 2019 at the Cy
 - career exploration in physics and radiation-related fields
 
 ### Claims
-- [Accel Kitchen Motivates Interest Accelerator Physics](../claims/accel-kitchen-motivates-interest-accelerator-physics.md) [+M]
+- [Accel Kitchen Motivates Interest Accelerator Physics](../claims/accel-kitchen-motivates-interest-accelerator-physics.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

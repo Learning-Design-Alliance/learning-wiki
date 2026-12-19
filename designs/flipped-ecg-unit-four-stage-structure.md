@@ -37,7 +37,7 @@ A unit-level flipped design for the ECG chapter: expert-verified micro-videos wi
 - analysing and diagnosing typical lesions on ECGs
 
 ### Claims
-- [Teacher Time Investment Flipped Higher](../claims/teacher-time-investment-flipped-higher.md) [~M]
+- [Teacher Time Investment Flipped Higher](../claims/teacher-time-investment-flipped-higher.md) [~W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

@@ -38,7 +38,7 @@ Building on Murray Shanahan's framing of LLMs as "stochastic simulators rather t
 - replacing the retrieval/oracle mental model with a generative probabilistic model
 
 ### Claims
-- [Llm Resampling Reveals Stochastic Flips](../claims/llm-resampling-reveals-stochastic-flips.md) [+M]
+- [Llm Resampling Reveals Stochastic Flips](../claims/llm-resampling-reveals-stochastic-flips.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

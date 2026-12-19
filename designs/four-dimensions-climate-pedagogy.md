@@ -37,7 +37,7 @@ The article proposes that an effective climate pedagogy operates along four dime
 - Understanding climate science and its impacts; climate justice; epistemic shift regarding social-scientific paradigms; personal agency and engagement with social-environmental problems
 
 ### Claims
-- [Climate Science Alone Causes Apathy](../claims/climate-science-alone-causes-apathy.md) [+M]
+- [Climate Science Alone Causes Apathy](../claims/climate-science-alone-causes-apathy.md) [+W]
 
 ## Related Designs
 - 

@@ -37,7 +37,7 @@ The article recommends replacing four-choice multiple-choice items with a binary
 - efficient assessment of conceptual understanding
 
 ### Claims
-- [80 Percent Students Complete Within 50 Minutes](../claims/80-percent-students-complete-within-50-minutes.md) [+M]
+- [80 Percent Students Complete Within 50 Minutes](../claims/80-percent-students-complete-within-50-minutes.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

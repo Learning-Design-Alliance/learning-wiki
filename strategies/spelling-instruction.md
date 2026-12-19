@@ -20,7 +20,7 @@ Spelling instruction teaches learners to encode words accurately by making the o
 
 ## Design Implications
 
-Explicit, systematic spelling instruction produces measurable gains in spelling accuracy and contributes to reading and writing development, because accurate word encoding and decoding draw on the same orthographic knowledge [Explicit spelling instruction improves spelling and writing outcomes.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]. Instruction works best when it teaches *why* a word is spelled as it is — mapping sounds to letters, identifying morphemes, and noting etymology — so learners build generalizable knowledge instead of item-by-item memorization. Weekly word-list testing alone, without instruction and feedback, yields little durable learning.
+Explicit, systematic spelling instruction produces measurable gains in spelling accuracy and contributes to reading and writing development, because accurate word encoding and decoding draw on the same orthographic knowledge [Explicit spelling instruction improves spelling and writing outcomes.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]. Instruction works best when it teaches *why* a word is spelled as it is — mapping sounds to letters, identifying morphemes, and noting etymology — so learners build generalizable knowledge instead of item-by-item memorization. Weekly word-list testing alone, without instruction and feedback, yields little durable learning.
 
 ### Context
 #### Requirements
@@ -65,7 +65,7 @@ Explicit, systematic spelling instruction produces measurable gains in spelling 
 - Less beneficial for already-proficient spellers, for whom additional explicit instruction adds little beyond what reading provides [~W]
 
 ### Target Learning Goals
-- Automatic, accurate word encoding that frees working memory during composition [Automatic word recognition frees cognitive resources for comprehension; the same holds for production.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Automatic, accurate word encoding that frees working memory during composition [Automatic word recognition frees cognitive resources for comprehension; the same holds for production.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Generalizable orthographic knowledge: applying patterns to untaught words
 - Reading support: spelling knowledge strengthens decoding and word recognition
 - Spelling accuracy in writing, especially transfer from tests to composed text

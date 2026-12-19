@@ -37,7 +37,7 @@ The qualitative component was an exploratory case study that took "a more in-dep
 - Understanding behaviours and motivations linked to digital skill development
 
 ### Claims
-- [High Scorers Concentration And Strategies Digital Skills](../claims/high-scorers-concentration-and-strategies-digital-skills.md) [+M]
+- [High Scorers Concentration And Strategies Digital Skills](../claims/high-scorers-concentration-and-strategies-digital-skills.md) [+W]
 
 ## Related Designs
 - 

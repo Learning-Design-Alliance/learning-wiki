@@ -40,7 +40,7 @@ Algoritmos-Rayuela is the article's own didactic device: problem-solving algorit
 - strengthening self-confidence and autonomous learning regulation
 
 ### Claims
-- [Algoritmos Rayuela Positively Valued Testimonies](../claims/algoritmos-rayuela-positively-valued-testimonies.md) [+S]
+- [Algoritmos Rayuela Positively Valued Testimonies](../claims/algoritmos-rayuela-positively-valued-testimonies.md) [+M]
 - Algorithms Presented Flexibly Antidogmatically [+M]
 
 ## Related Designs

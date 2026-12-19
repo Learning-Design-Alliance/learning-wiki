@@ -37,7 +37,7 @@ A hands-on quantum key distribution teaching apparatus using the BB84 protocol, 
 - hands-on experience with quantum key distribution via the BB84 protocol, including eavesdropper detection
 
 ### Claims
-- [Hands On Crypto Setup Improved Retention](../claims/hands-on-crypto-setup-improved-retention.md) [+M]
+- [Hands On Crypto Setup Improved Retention](../claims/hands-on-crypto-setup-improved-retention.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

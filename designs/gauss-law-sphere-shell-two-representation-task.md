@@ -38,7 +38,7 @@ A two-representation Gauss’s law task: students write an expression for the el
 - applying Gauss’s law with spherical symmetry
 
 ### Claims
-- [Plots Inconsistent With Mathematical Expressions](../claims/plots-inconsistent-with-mathematical-expressions.md) [+M]
+- [Plots Inconsistent With Mathematical Expressions](../claims/plots-inconsistent-with-mathematical-expressions.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

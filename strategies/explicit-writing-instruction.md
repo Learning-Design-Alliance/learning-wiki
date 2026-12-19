@@ -47,7 +47,7 @@ Explicit writing instruction is among the most consistently supported approaches
 
 ### Target Learning Goals
 - Genre and text-structure knowledge: knowing how a genre is organized
-- Procedural fluency: planning, drafting, and revising routines that become automatic [Automaticity frees resources for higher-level processing.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Procedural fluency: planning, drafting, and revising routines that become automatic [Automaticity frees resources for higher-level processing.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Self-regulation: goal setting, self-monitoring, and revising one's own composing process
 - Sentence-level craft: syntax variety, cohesion, and vocabulary use
 

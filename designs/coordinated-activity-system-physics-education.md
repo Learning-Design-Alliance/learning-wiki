@@ -41,7 +41,7 @@ The article proposes a course model whose three components — physics content s
 
 ### Claims
 - [Tlp Course Conceptual Gains Em](../claims/tlp-course-conceptual-gains-em.md) [+M]
-- [Tlp Teaching Conceptions Shift](../claims/tlp-teaching-conceptions-shift.md) [+M]
+- [Tlp Teaching Conceptions Shift](../claims/tlp-teaching-conceptions-shift.md) [+W]
 
 ## Patterns Used
 - [Content-Pedagogy-Practice Integration](../patterns/content-pedagogy-practice-integration.md): The course runs three interleaved strands — studying E&M content, reading research on how physics is learned and taught, and teaching real learners in supervised community fieldwork — temporally aligned so the same week's concept is studied, read about, and taught, with the strands co-constructing each other

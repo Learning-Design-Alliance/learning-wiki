@@ -41,7 +41,7 @@ An 18-week, two-credit elective Emergency Care course design in which team-based
 ### Claims
 - [Integrative Curriculum Higher Self Rated Core Nursing Competencies](../claims/integrative-curriculum-higher-self-rated-core-nursing-competencies.md) [+M]
 - [Integrative Curriculum Higher Course Teacher Evaluations](../claims/integrative-curriculum-higher-course-teacher-evaluations.md) [+M]
-- [Topsis Ranks Integrative Curriculum First](../claims/topsis-ranks-integrative-curriculum-first.md) [+M]
+- [Topsis Ranks Integrative Curriculum First](../claims/topsis-ranks-integrative-curriculum-first.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

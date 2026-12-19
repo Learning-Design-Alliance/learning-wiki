@@ -41,7 +41,7 @@ This pattern combines project-based learning with game techniques: student group
 
 ### Claims
 - [Pbl Game Techniques Higher Physics Posttest](../claims/pbl-game-techniques-higher-physics-posttest.md) [+M]
-- [Pbl Game Student Enjoyment Interviews](../claims/pbl-game-student-enjoyment-interviews.md) [+M]
+- [Pbl Game Student Enjoyment Interviews](../claims/pbl-game-student-enjoyment-interviews.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

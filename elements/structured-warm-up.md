@@ -13,6 +13,7 @@ generated:
 # Structured Warm-Up
 
 > **Element** · [All elements](index.md)
+> **Evidence** · 7 claims (5 for, 2 mixed) · 6 studies (3 qualitative, 2 design, 1 causal), `q1`–`q2` · 0 of 6 report an effect size · 7 claims rest on one study
 
 ## Description
 

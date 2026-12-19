@@ -20,7 +20,7 @@ Partner reading is a cooperative learning strategy in which two learners work to
 
 ## Design Implications
 
-Partner reading converts independent reading into structured [practice](../elements/practice.md) with immediate feedback, combining fluency rehearsal with a model of proficient reading from the stronger partner. Its effectiveness depends on the quality of the feedback protocol: feedback must be actionable, timely, and framed to sustain effort rather than discourage it [assessment-for-learning-improves-achievement](../claims/assessment-for-learning-improves-achievement.md) [+M]. Repeated oral reading with feedback builds automatic word recognition, which frees working-memory resources for comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M].
+Partner reading converts independent reading into structured [practice](../elements/practice.md) with immediate feedback, combining fluency rehearsal with a model of proficient reading from the stronger partner. Its effectiveness depends on the quality of the feedback protocol: feedback must be actionable, timely, and framed to sustain effort rather than discourage it [assessment-for-learning-improves-achievement](../claims/assessment-for-learning-improves-achievement.md) [+M]. Repeated oral reading with feedback builds automatic word recognition, which frees working-memory resources for comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W].
 
 ### Context
 #### Requirements

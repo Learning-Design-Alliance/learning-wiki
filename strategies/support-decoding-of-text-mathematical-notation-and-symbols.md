@@ -20,7 +20,7 @@ This strategy ensures that the surface code of instruction — printed words, ma
 
 ## Design Implications
 
-Decoding is a prerequisite skill: until word or symbol recognition is automatic, learners spend limited working-memory resources on transcription rather than comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]. This is the core rationale from [Cognitive Load Theory](../theories/cognitive-load-theory.md): every unit of effort spent parsing notation is unavailable for reasoning [Chunking reduces working memory load.](../claims/chunking-reduces-working-memory-load.md) [+S]. The design goal is therefore twofold — build automaticity where decoding is itself a goal (e.g., early reading), and offload or simplify decoding where it is not (e.g., a physics student struggling with notation rather than Newtonian concepts).
+Decoding is a prerequisite skill: until word or symbol recognition is automatic, learners spend limited working-memory resources on transcription rather than comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]. This is the core rationale from [Cognitive Load Theory](../theories/cognitive-load-theory.md): every unit of effort spent parsing notation is unavailable for reasoning [Chunking reduces working memory load.](../claims/chunking-reduces-working-memory-load.md) [+S]. The design goal is therefore twofold — build automaticity where decoding is itself a goal (e.g., early reading), and offload or simplify decoding where it is not (e.g., a physics student struggling with notation rather than Newtonian concepts).
 
 ### Context
 #### Requirements
@@ -51,7 +51,7 @@ Decoding is a prerequisite skill: until word or symbol recognition is automatic,
 - **Digital environments:** hover definitions, toggleable notation layers, adjustable reading level
 
 ### Target Learners
-- Beginning readers and learners with dyslexia or other decoding disabilities, for whom automaticity support is essential [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Beginning readers and learners with dyslexia or other decoding disabilities, for whom automaticity support is essential [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Novices in symbol-heavy domains (algebra, chemistry, music, programming) who must learn notation conventions alongside concepts
 - Multilingual learners managing new vocabulary simultaneously with new content
 - Less beneficial for fluent readers and domain experts, for whom decoding supports add redundancy [Guidance becomes less effective as learner expertise increases.](../claims/expertise-reversal-effect.md) [~M]

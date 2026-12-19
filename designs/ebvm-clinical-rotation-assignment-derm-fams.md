@@ -40,7 +40,7 @@ A recurring DERM (since 2011) and FAMS (since 2015) rotation assignment: student
 
 ### Claims
 - [Ebvm Assignment Grades High With Rounds Revision](../claims/ebvm-assignment-grades-high-with-rounds-revision.md) [+M]
-- [Clinical Recommendation Strength Transforms Ebvm Exercise](../claims/clinical-recommendation-strength-transforms-ebvm-exercise.md) [+M]
+- [Clinical Recommendation Strength Transforms Ebvm Exercise](../claims/clinical-recommendation-strength-transforms-ebvm-exercise.md) [+W]
 
 ## Patterns Used
 - [Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)](../patterns/evidence-informed-inquiry-cycle.md): each rotation assignment runs the Ask–Acquire–Appraise–Apply cycle: students convert a clinical case into a PICO question, receive candidate papers (the acquire phase delegated to the pharmacologist rather than learner-run search), appraise them with a structured form, and apply the findings to a graded evidence-based recommendation with stated strength

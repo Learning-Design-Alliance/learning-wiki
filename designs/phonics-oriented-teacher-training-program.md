@@ -39,8 +39,8 @@ The four-month training-of-teachers program was organized so that "five sections
 - Interactive English teaching skills
 
 ### Claims
-- [Phonics Training Improved Teacher Pronunciation Vocabulary](../claims/phonics-training-improved-teacher-pronunciation-vocabulary.md) [+M]
-- [Trained Teachers More Active Vivid Teaching](../claims/trained-teachers-more-active-vivid-teaching.md) [+M]
+- [Phonics Training Improved Teacher Pronunciation Vocabulary](../claims/phonics-training-improved-teacher-pronunciation-vocabulary.md) [+W]
+- [Trained Teachers More Active Vivid Teaching](../claims/trained-teachers-more-active-vivid-teaching.md) [+W]
 
 ## Related Designs
 

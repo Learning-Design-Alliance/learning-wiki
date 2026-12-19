@@ -37,7 +37,7 @@ QEP's next major project is a 3-hour tutorial workshop debuting at the IEEE Inte
 - articulate quantum ethics principles, distinguish hype from genuine issues, apply ethical decision-making tools
 
 ### Claims
-- [Qep Workshop Anecdotal Engagement](../claims/qep-workshop-anecdotal-engagement.md) [+M]
+- [Qep Workshop Anecdotal Engagement](../claims/qep-workshop-anecdotal-engagement.md) [+W]
 - [Modular Adaptable Ethics Resources](modular-adaptable-ethics-resources.md) [+M]
 
 ## Sequence

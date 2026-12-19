@@ -39,8 +39,8 @@ A two-part laboratory for an 'Astro 101' survey course for non-majors in which s
 - value of prior planning and good note-taking
 
 ### Claims
-- [Note Taking And Planning Required For Mosaic](../claims/note-taking-and-planning-required-for-mosaic.md) [+M]
-- [Students Report Enjoyment And Measurement Learning](../claims/students-report-enjoyment-and-measurement-learning.md) [+M]
+- [Note Taking And Planning Required For Mosaic](../claims/note-taking-and-planning-required-for-mosaic.md) [+W]
+- [Students Report Enjoyment And Measurement Learning](../claims/students-report-enjoyment-and-measurement-learning.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

@@ -13,6 +13,7 @@ generated:
 # Analogy Breakdown
 
 > **Element** · [All elements](index.md)
+> **Evidence** · 9 claims (4 for, 3 mixed, 2 against) · 7 studies (3 causal, 3 qualitative, 1 associational), `q1`–`q3` · 0 of 7 report an effect size · 9 claims rest on one study
 
 ## Description
 

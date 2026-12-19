@@ -20,7 +20,7 @@ Shared reading is an interactive reading experience in which an adult reads alou
 
 ## Design Implications
 
-Shared reading works because it makes expert reading behavior observable and imitable before learners must produce it themselves — a form of modeling consistent with [Social Learning Theory](../theories/social-learning-theory.md). Interactive styles that go beyond reading aloud — pointing to print, asking questions, discussing vocabulary — produce larger language and literacy gains than non-interactive read-alouds [Dialogic reading improves expressive language.](../claims/dialogic-reading-improves-language-outcomes.md) [+S]. The adult's modeling of fluency matters because automatic word recognition frees attention for comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M].
+Shared reading works because it makes expert reading behavior observable and imitable before learners must produce it themselves — a form of modeling consistent with [Social Learning Theory](../theories/social-learning-theory.md). Interactive styles that go beyond reading aloud — pointing to print, asking questions, discussing vocabulary — produce larger language and literacy gains than non-interactive read-alouds [Dialogic reading improves expressive language.](../claims/dialogic-reading-improves-language-outcomes.md) [+S]. The adult's modeling of fluency matters because automatic word recognition frees attention for comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W].
 
 ### Context
 #### Requirements

@@ -40,7 +40,7 @@ Cloze tasks work because generation requires deeper processing than recognition:
 - **Self-generated cloze**: learners create deleted-word texts for peers, shifting them to author perspective
 
 ### Target Learners
-- Developing readers in upper elementary through adult literacy contexts, once decoding is reasonably automatic [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Developing readers in upper elementary through adult literacy contexts, once decoding is reasonably automatic [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Second-language learners practicing contextual vocabulary inference [~M] — effective when most of the surrounding text is already comprehensible
 - Less suitable for beginning decoders, who lack the fluency to hold sentence meaning in mind while reconstructing a gap
 

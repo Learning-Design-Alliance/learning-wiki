@@ -20,7 +20,7 @@ Choral reading is a group oral reading strategy in which learners read a text al
 
 ## Design Implications
 
-Choral reading works by pairing a strong oral model with low-stakes group practice: learners rehearse words they might otherwise stumble on while the group's unison masks individual errors, keeping anxiety low and participation high. Repeated supported oral reading builds automatic word recognition, which frees working-memory resources for comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]. The National Reading Panel's synthesis found repeated guided oral reading improves fluency and overall reading achievement compared with silent or round-robin reading [National Reading Panel, 2000] [+S].
+Choral reading works by pairing a strong oral model with low-stakes group practice: learners rehearse words they might otherwise stumble on while the group's unison masks individual errors, keeping anxiety low and participation high. Repeated supported oral reading builds automatic word recognition, which frees working-memory resources for comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]. The National Reading Panel's synthesis found repeated guided oral reading improves fluency and overall reading achievement compared with silent or round-robin reading [National Reading Panel, 2000] [+S].
 
 ### Context
 #### Requirements
@@ -54,7 +54,7 @@ Choral reading works by pairing a strong oral model with low-stakes group practi
 - **Recorded-model choral reading**: audiobook or recorded narration as the model, enabling independent or station-based use
 
 ### Target Learners
-- Emergent and developing readers (K–3) building automatic word recognition [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Emergent and developing readers (K–3) building automatic word recognition [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Struggling adolescent readers, who often lack fluency but resist babyish individual practice; group reading lowers the social cost of rereading [+M]
 - English language learners, who gain prosody, pronunciation, and vocabulary from a simultaneous model [+M]
 - Less appropriate for fluent readers, for whom repeated oral reading adds little beyond engagement [~M]

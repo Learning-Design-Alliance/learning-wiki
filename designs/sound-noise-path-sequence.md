@@ -39,7 +39,7 @@ A unit-level sequence that starts by introducing waves and characterizing sound 
 - understanding resonance, transduction and signal-to-noise ratio
 
 ### Claims
-- [Optional Lab Distributed Time Weak Assessment Limits](../claims/optional-lab-distributed-time-weak-assessment-limits.md) [~M]
+- [Optional Lab Distributed Time Weak Assessment Limits](../claims/optional-lab-distributed-time-weak-assessment-limits.md) [~W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

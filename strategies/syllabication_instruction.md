@@ -19,7 +19,7 @@ Syllabication instruction explicitly teaches the six basic syllable types (close
 
 ## Design Implications
 
-Syllabication gives learners a structural schema for attacking multisyllable words, reducing the working-memory burden of decoding letter-by-letter and freeing resources for comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]. It works only as part of systematic, explicit phonics instruction — teaching syllable types in isolation or incidentally produces weak effects compared with structured sequences that pair each type with immediate [Practice](../elements/practice.md) and [Provide Feedback](../elements/provide-feedback.md) [Systematic phonics instruction outperforms nonsystematic or no phonics instruction.](../claims/phonics-instruction-outperforms-whole-word-for-generalization.md) [+S].
+Syllabication gives learners a structural schema for attacking multisyllable words, reducing the working-memory burden of decoding letter-by-letter and freeing resources for comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]. It works only as part of systematic, explicit phonics instruction — teaching syllable types in isolation or incidentally produces weak effects compared with structured sequences that pair each type with immediate [Practice](../elements/practice.md) and [Provide Feedback](../elements/provide-feedback.md) [Systematic phonics instruction outperforms nonsystematic or no phonics instruction.](../claims/phonics-instruction-outperforms-whole-word-for-generalization.md) [+S].
 
 ### Context
 #### Requirements
@@ -31,7 +31,7 @@ Syllabication gives learners a structural schema for attacking multisyllable wor
 #### Constraints
 - Ineffective when taught as an isolated rule set without application to real reading and writing of connected text [Systematic phonics instruction outperforms nonsystematic or no phonics instruction.](../claims/phonics-instruction-outperforms-whole-word-for-generalization.md) [-M]
 - Requires accurate teacher knowledge of syllable structure; misclassification of syllable types (e.g., treating *-tion* as two syllables) creates confusion
-- Overreliance on syllable division routines can slow fluent readers; instruction should fade as automatic word recognition develops [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [~M]
+- Overreliance on syllable division routines can slow fluent readers; instruction should fade as automatic word recognition develops [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [~W]
 - English orthography is not fully regular; syllable rules are probabilistic and must be taught with exceptions acknowledged
 
 #### Implementation Variability
@@ -48,7 +48,7 @@ Syllabication gives learners a structural schema for attacking multisyllable wor
 ### Target Learning Goals
 - Decoding accuracy for multisyllable words
 - Spelling accuracy, especially doubling and vowel-pattern conventions
-- Reading fluency through faster, chunk-based word recognition [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Reading fluency through faster, chunk-based word recognition [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 
 ### Instructions
 1. Assess which syllable types students already control; begin instruction at the first unmastered type.

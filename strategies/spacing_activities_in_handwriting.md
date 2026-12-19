@@ -19,7 +19,7 @@ Spacing activities target the spatial organization of handwriting — consistent
 
 ## Design Implications
 
-Spacing is a perceptual-motor subskill that must be automatized before it can support fluent composition; explicit, well-sequenced practice with feedback is the mechanism by which it becomes automatic [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]. Because young writers have limited working memory, externalizing the spacing rule (a physical spacer, a highlighted margin) reduces the load of monitoring spacing while forming letters [Chunking reduces working memory load.](../claims/chunking-reduces-working-memory-load.md) [+M].
+Spacing is a perceptual-motor subskill that must be automatized before it can support fluent composition; explicit, well-sequenced practice with feedback is the mechanism by which it becomes automatic [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]. Because young writers have limited working memory, externalizing the spacing rule (a physical spacer, a highlighted margin) reduces the load of monitoring spacing while forming letters [Chunking reduces working memory load.](../claims/chunking-reduces-working-memory-load.md) [+M].
 
 ### Context
 #### Requirements

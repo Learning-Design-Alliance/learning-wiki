@@ -20,7 +20,7 @@ Decodable texts are passages in which the majority of words are restricted to gr
 
 ## Design Implications
 
-Decodable practice closes the loop between phonics instruction and actual reading: systematic phonics improves word reading, but the gains depend on learners applying new correspondences in connected text [Systematic phonics instruction improves word reading and comprehension.](../claims/phonics-instruction-outperforms-whole-word-for-generalization.md) [+S]. Because each word is decodable, learners build [Automaticity](../elements/automaticity.md) in word recognition, which frees working-memory resources for comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]. Text difficulty must track the instructional sequence — a text is only "decodable" relative to what a particular learner has been taught.
+Decodable practice closes the loop between phonics instruction and actual reading: systematic phonics improves word reading, but the gains depend on learners applying new correspondences in connected text [Systematic phonics instruction improves word reading and comprehension.](../claims/phonics-instruction-outperforms-whole-word-for-generalization.md) [+S]. Because each word is decodable, learners build [Automaticity](../elements/automaticity.md) in word recognition, which frees working-memory resources for comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]. Text difficulty must track the instructional sequence — a text is only "decodable" relative to what a particular learner has been taught.
 
 ### Context
 #### Requirements
@@ -75,7 +75,7 @@ Decodable practice closes the loop between phonics instruction and actual readin
 ### Target Learning Goals
 - Orthographic mapping: bonding spellings to pronunciations and meanings in memory
 - Transfer of taught phonics patterns from isolated words to connected text
-- Reading fluency and automaticity as a precondition for comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Reading fluency and automaticity as a precondition for comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Phonics application: transferring taught sound–spelling correspondences from isolation to connected text
 - Foundational accuracy before fluency and comprehension work
 - Phonics application: transferring taught letter–sound correspondences to connected text

@@ -37,7 +37,7 @@ The article's central organising model: a nationally coordinated master's progra
 
 ### Claims
 
-- [Nmp Hep First Year Feasibility](../claims/nmp-hep-first-year-feasibility.md) [+M]
+- [Nmp Hep First Year Feasibility](../claims/nmp-hep-first-year-feasibility.md) [+W]
 - [Graduate enrolment in physics at the four partner universities is small relative to undergraduate enrolment, challenging continuity of the educational pathway](../claims/small-graduate-enrolment-physics-romania.md) [~W]
 - [Minimum enrolment thresholds for master's programmes threaten the operation of small specialised programmes in Romania](../claims/minimum-enrolment-thresholds-specialised-programmes.md) [~W]
 

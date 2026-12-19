@@ -40,8 +40,8 @@ A whole-course design in which students first find existing reviews, then collec
 - presentation and discussion skills
 
 ### Claims
-- [Publication Goal Graduate Course Learning Outcomes](../claims/publication-goal-graduate-course-learning-outcomes.md) [+M]
-- [Peer Review Dual Role Writing And Understanding](../claims/peer-review-dual-role-writing-and-understanding.md) [+M]
+- [Publication Goal Graduate Course Learning Outcomes](../claims/publication-goal-graduate-course-learning-outcomes.md) [+W]
+- [Peer Review Dual Role Writing And Understanding](../claims/peer-review-dual-role-writing-and-understanding.md) [+W]
 
 ## Patterns Used
 - [Structured Peer Review](../patterns/structured-peer-review.md): its multi-round peer review of student-drafted sections — in-class discussion, two randomly chosen student reviewers, then electronic commenting and editing — with required revision before the work is judged via journal submission

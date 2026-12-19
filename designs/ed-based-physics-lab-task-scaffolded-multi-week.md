@@ -40,8 +40,8 @@ A five-week (weeks 06–10) engineering design problem embedded in a large-enrol
 - iterative design, modeling, and making assumptions and approximations
 
 ### Claims
-- [Scaffolds May Have Prompted Catapult Solution Choice](../claims/scaffolds-may-have-prompted-catapult-solution-choice.md) [+M]
-- [Scaffolds Felt Constraining Launch Mechanism Premature Favoring](../claims/scaffolds-felt-constraining-launch-mechanism-premature-favoring.md) [~M]
+- [Scaffolds May Have Prompted Catapult Solution Choice](../claims/scaffolds-may-have-prompted-catapult-solution-choice.md) [+W]
+- [Scaffolds Felt Constraining Launch Mechanism Premature Favoring](../claims/scaffolds-felt-constraining-launch-mechanism-premature-favoring.md) [~W]
 
 ## Patterns Used
 - [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): structuring the five-week payload-launch task as an iterative engineering design cycle: teams get an open-ended authentic challenge with constraints, build needed physics knowledge through interwoven hands-on and computational inquiry, then generate, model, test, and revise launcher designs against the criteria

@@ -13,6 +13,7 @@ generated:
 # Timed Rotation
 
 > **Element** · [All elements](index.md)
+> **Evidence** · 4 claims (2 for, 2 mixed) · 4 studies (2 causal, 1 quant-synthesis, 1 qualitative), `q2`–`q3` · 0 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 

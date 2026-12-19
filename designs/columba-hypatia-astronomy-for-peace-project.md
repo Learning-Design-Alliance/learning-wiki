@@ -43,7 +43,7 @@ A joint astronomy outreach project by GalileoMobile and the Association for Hist
 - empathy and global citizenship
 
 ### Claims
-- [Columba Hypatia Reported Empathy After Bicommunal Days](../claims/columba-hypatia-reported-empathy-after-bicommunal-days.md) [+M]
+- [Columba Hypatia Reported Empathy After Bicommunal Days](../claims/columba-hypatia-reported-empathy-after-bicommunal-days.md) [+W]
 
 ## Related Designs
 

@@ -39,8 +39,8 @@ A 5-phase, 3-ECTS-credit (72-hour), 2-month Web-based course hosted on the Moodl
 
 ### Claims
 - [Web Course Increased Staff Self Efficacy](../claims/web-course-increased-staff-self-efficacy.md) [+M]
-- [Web Course Qualitative Advantages](../claims/web-course-qualitative-advantages.md) [+M]
-- [Web Course Qualitative Disadvantages](../claims/web-course-qualitative-disadvantages.md) [~M]
+- [Web Course Qualitative Advantages](../claims/web-course-qualitative-advantages.md) [+W]
+- [Web Course Qualitative Disadvantages](../claims/web-course-qualitative-disadvantages.md) [~W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

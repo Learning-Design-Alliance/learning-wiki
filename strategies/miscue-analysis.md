@@ -30,7 +30,7 @@ Miscue analysis operationalizes [Assessment for Learning](../principles/assessme
 
 #### Constraints
 - Time-intensive: one-to-one administration and coding limit whole-class use; teachers typically rotate through a schedule of individual conferences
-- The "three-cueing" interpretation of miscues has been challenged by word-recognition research: encouraging readers to guess from context and picture cues can establish habits that interfere with orthographic mapping [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [~M] — use miscue data to *diagnose* decoding gaps, not to teach guessing as a compensatory strategy
+- The "three-cueing" interpretation of miscues has been challenged by word-recognition research: encouraging readers to guess from context and picture cues can establish habits that interfere with orthographic mapping [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [~W] — use miscue data to *diagnose* decoding gaps, not to teach guessing as a compensatory strategy
 - Miscue patterns alone can mislead: a reader may self-correct using meaning while still lacking phonemic decoding skill, so miscue data should be triangulated with phonics and phonological awareness measures
 - Reliability depends on coder training; untrained observers code the same reading differently
 
@@ -41,7 +41,7 @@ Miscue analysis operationalizes [Assessment for Learning](../principles/assessme
 
 ### Target Learners
 - Beginning readers (K–2) whose cueing-system balance is still developing
-- Struggling readers in upper grades, where miscue profiles reveal whether the problem is decoding, comprehension monitoring, or both [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Struggling readers in upper grades, where miscue profiles reveal whether the problem is decoding, comprehension monitoring, or both [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Multilingual learners — miscues that reflect first-language syntax transfer should be interpreted as evidence of sense-making, not deficit
 - Less appropriate as a sole measure for fluent readers, where oral reading is no longer a sensitive index of comprehension
 

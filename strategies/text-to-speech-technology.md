@@ -19,7 +19,7 @@ Text-to-speech (TTS) technology converts written text into synthesized spoken au
 
 ## Design Implications
 
-TTS reduces the decoding burden of reading, which matters because struggling decoders spend so many working-memory resources on word recognition that comprehension suffers [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]. By offloading decoding to audio, TTS gives learners access to grade-level content they could not yet read independently — but it supports *comprehension of content* more than it *teaches reading*. Evidence for comprehension gains is strongest when TTS is combined with synchronized text highlighting (bimodal presentation) and when learners actively engage with the text rather than passively listening [~M].
+TTS reduces the decoding burden of reading, which matters because struggling decoders spend so many working-memory resources on word recognition that comprehension suffers [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]. By offloading decoding to audio, TTS gives learners access to grade-level content they could not yet read independently — but it supports *comprehension of content* more than it *teaches reading*. Evidence for comprehension gains is strongest when TTS is combined with synchronized text highlighting (bimodal presentation) and when learners actively engage with the text rather than passively listening [~M].
 
 ### Context
 #### Requirements
@@ -42,7 +42,7 @@ TTS reduces the decoding burden of reading, which matters because struggling dec
 
 ### Target Learners
 - Learners with dyslexia, low vision, or other print disabilities, for whom TTS is a well-established access accommodation [+M]
-- Struggling decoders who need access to age-appropriate content and vocabulary beyond their independent reading level [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [~M]
+- Struggling decoders who need access to age-appropriate content and vocabulary beyond their independent reading level [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [~W]
 - English learners who benefit from hearing pronunciation alongside text
 - Proficient readers gain little; TTS may even reduce efficiency for them [~W]
 

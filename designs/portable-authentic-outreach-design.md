@@ -38,7 +38,7 @@ The article recommends that public-engagement installations be built for mobilit
 - informal learning about astroparticle physics
 
 ### Claims
-- [Escape Room Test Feedback Improved Design](../claims/escape-room-test-feedback-improved-design.md) [+M]
+- [Escape Room Test Feedback Improved Design](../claims/escape-room-test-feedback-improved-design.md) [+W]
 
 ## Related Designs
 - Skynet Scape Room Escape Room

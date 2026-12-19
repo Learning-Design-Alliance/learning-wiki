@@ -39,7 +39,7 @@ The curriculum spine is a sequence of four tiers (representation learning, fusio
 - out-of-distribution detection and abstention
 
 ### Claims
-- [Three Structural Gaps Medical Ai Lab Teaching](../claims/three-structural-gaps-medical-ai-lab-teaching.md) [+M]
+- [Three Structural Gaps Medical Ai Lab Teaching](../claims/three-structural-gaps-medical-ai-lab-teaching.md) [+W]
 
 ## Related Designs
 

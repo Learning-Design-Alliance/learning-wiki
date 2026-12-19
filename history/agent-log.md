@@ -5,6 +5,30 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-19 · Contract views for three patterns (issue #715); evidence markers capped
+
+The maintainer's issue #715 proposed typed "contracts" for principles, patterns and operations, to be piloted
+read-only on public pages before any schema work. Built as proposed, and nothing more:
+
+- **`scripts/contract_view.py`** validates a fixture against its live page (every slot, action, constraint and
+  diagnosis quotes the page under a named heading; dimensions and controlled values come from
+  `evidence-dimensions.json`; an evidence reference must be a claim this page cites with that marker under that
+  heading; a causal contrast must rest on causal or meta-analytic evidence), evaluates guards over a partial brief
+  with four values (true, false, unknown, inconsistent), returns a decision record per action, checks sequential
+  composition (every output record of A's exit against B's entry) and checks a design instance's bindings.
+- **Three fixtures** (`eval/contracts/`): worked examples, mastery learning and formative assessment, each with
+  a full brief, an opposing brief and a withheld one. All unreviewed. Worked examples' met exit composes into
+  mastery learning's parallel recheck; an answer with solution hints or unknown help does not.
+- **27 tests** (`scripts/test_contract_view.py`, in CI), covering the issue's positive and negative cases and
+  showing every guard fail as well as succeed (learning-design-spec decision 0006).
+- **Gaps found on the pages**, left unknown in the fixtures: no stop rule for the worked-example and formative
+  loops, no dose or fading threshold for worked examples, no cut score for mastery learning (by design).
+
+**Markers capped.** Reading the pages turned up citations stronger than their claim's evidence allows.
+486 of 125,912 claim citations on 345 pages were above `strength_cap` (458 M to W, 28 S to M), mostly where a claim
+lost a study after the marker was written. `scripts/cap_evidence_markers.py --apply` lowered them; it changes only
+the strength letter, never the direction, and leaves links inside comments alone.
+
 ## 2026-12-15 · Graph expansion for evidence questions: third test, not supported
 
 Pre-registered (`eval/search/graph-evidence/PREREGISTRATION.md`) and frozen before ranking: 60 new evidence questions,

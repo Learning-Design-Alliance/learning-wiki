@@ -40,7 +40,7 @@ The module is organized around six recurrent learner barriers drawn from physics
 - communicate reasoning in consistent Dirac notation
 
 ### Claims
-- [Quantum Instruction Bottleneck Is Design Packaging Not Simulators](../claims/quantum-instruction-bottleneck-is-design-packaging-not-simulators.md) [+M]
+- [Quantum Instruction Bottleneck Is Design Packaging Not Simulators](../claims/quantum-instruction-bottleneck-is-design-packaging-not-simulators.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

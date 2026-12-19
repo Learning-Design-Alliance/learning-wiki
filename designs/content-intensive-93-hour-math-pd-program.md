@@ -48,11 +48,11 @@ A 93-hour professional development program focused on deepening grade 4 teachers
 - Improve mathematical quality of instruction
 
 ### Claims
-- [Content Intensive Pd Improved Teacher Math Knowledge](../claims/content-intensive-pd-improved-teacher-math-knowledge.md) [+S]
+- [Content Intensive Pd Improved Teacher Math Knowledge](../claims/content-intensive-pd-improved-teacher-math-knowledge.md) [+M]
 - Pd Improved Richness Of Mathematics Only [+S]
-- [Content Intensive Pd No Student Achievement Impact](../claims/content-intensive-pd-no-student-achievement-impact.md) [-S]
-- [Content Intensive Pd Teacher Knowledge Gain](../claims/content-intensive-pd-teacher-knowledge-gain.md) [+S]
-- [Pd Improved Richness Of Mathematics Practice](../claims/pd-improved-richness-of-mathematics-practice.md) [+S]
+- [Content Intensive Pd No Student Achievement Impact](../claims/content-intensive-pd-no-student-achievement-impact.md) [-M]
+- [Content Intensive Pd Teacher Knowledge Gain](../claims/content-intensive-pd-teacher-knowledge-gain.md) [+M]
+- [Pd Improved Richness Of Mathematics Practice](../claims/pd-improved-richness-of-mathematics-practice.md) [+M]
 - [Pd No Student Achievement Impact](../claims/pd-no-student-achievement-impact.md) [-M]
 
 ## Sequence

@@ -39,7 +39,7 @@ Uma estrutura de nível de atividade em que duas alas do mesmo experimento são 
 
 ### Claims
 - Standardized Germination Conditions Expected Concentrated Timing [+M]
-- [Bean Germination Curves Compared To Pandemic Curves](../claims/bean-germination-curves-compared-to-pandemic-curves.md) [+M]
+- [Bean Germination Curves Compared To Pandemic Curves](../claims/bean-germination-curves-compared-to-pandemic-curves.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

@@ -43,7 +43,7 @@ The intervention supplements training-as-usual with weekly attendance at real tr
 - Habituation to the emotional challenges of working with distressed patients
 
 ### Claims
-- [Apprenticeship Rct Protocol Fis Outcome](../claims/apprenticeship-rct-protocol-fis-outcome.md) [+M]
+- [Apprenticeship Rct Protocol Fis Outcome](../claims/apprenticeship-rct-protocol-fis-outcome.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

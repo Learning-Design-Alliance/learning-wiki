@@ -42,7 +42,7 @@ Vocabulary knowledge is a strong predictor of comprehension, and it grows throug
 
 ### Target Learners
 - Struggling readers and English learners, who benefit most from explicit, interactive word teaching with peer models [+M]
-- Young learners building foundational word knowledge before independent reading [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Young learners building foundational word knowledge before independent reading [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Learners with limited home-language exposure to academic vocabulary, for whom school is the primary source of Tier Two words
 
 ### Target Learning Goals

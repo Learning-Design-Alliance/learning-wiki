@@ -13,6 +13,7 @@ generated:
 # Real-Time Data Capture
 
 > **Element** · [All elements](index.md)
+> **Evidence** · 15 claims (11 for, 4 mixed) · 15 studies (9 design, 2 causal, 2 review, 1 associational, 1 qualitative), `q1`–`q2` · 0 of 15 report an effect size · 15 claims rest on one study
 
 ## Description
 

@@ -42,7 +42,7 @@ Incidental word learning from context is real but low-yield per exposure: meta-a
 - Texts at roughly 95–98% known-word coverage, so unknown words are inferable rather than overwhelming
 - Multiple encounters with each target word across varied contexts — meaning knowledge accrues gradually with repetition [Vocabulary knowledge grows incrementally with repeated encounters in varied contexts.](../claims/vocabulary-knowledge-grows-incrementally-with-repeated-encounters-in-varied-contexts.md) [+S]
 - Contexts that genuinely constrain the target word's meaning (definitions, synonyms, contrasts, cause–effect signals), not merely mention it
-- Learners with sufficient decoding fluency to spare cognitive resources for meaning inference [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Learners with sufficient decoding fluency to spare cognitive resources for meaning inference [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 
 #### Constraints
 - Single-exposure learning is unreliable: most unknown words in one passage are *not* learned, and learners who need vocabulary most (weak readers) gain least from incidental exposure [~S] — the strategy alone cannot close vocabulary gaps
@@ -58,7 +58,7 @@ Incidental word learning from context is real but low-yield per exposure: meta-a
 - **Audio-supported reading** — [Audiobooks](../elements/audiobooks.md) pair pronunciation with contextual meaning, useful for second-language learners
 
 ### Target Learners
-- Intermediate and fluent readers who can decode automatically and devote attention to meaning inference [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Intermediate and fluent readers who can decode automatically and devote attention to meaning inference [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Second-language learners reading texts within their comprehension threshold (≥95% coverage); below that threshold, contextual inference breaks down [~M]
 - Least effective as a stand-alone approach for beginning readers and students with already-limited vocabularies, who need more explicit pathways [~S]
 

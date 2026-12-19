@@ -38,7 +38,7 @@ Literacy centers operationalize differentiated instruction: the teacher works wi
 - Tasks that are not scaffolded or aligned to core instruction produce busywork and little learning [-M]
 - Unclear expectations or unmodeled procedures lead to off-task behavior and frequent interruptions of small-group teaching [-M]
 - Centers require substantial planning and preparation time; poorly resourced implementations tend to devolve into worksheet completion [-W]
-- Independent work at centers is less effective for students who have not yet reached minimal decoding automaticity, since they cannot access tasks without adult support [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [~M]
+- Independent work at centers is less effective for students who have not yet reached minimal decoding automaticity, since they cannot access tasks without adult support [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [~W]
 - Centers fail when tasks are not scaffolded to reading level — students who cannot decode the center materials disengage or practice errors [-M]
 - Off-task behavior rises sharply when routines have not been explicitly taught and rehearsed; independence must be built gradually, not assumed [-M]
 - Poorly designed accountability (e.g., completion-only checklists) can produce low-quality, rushed work [-W]

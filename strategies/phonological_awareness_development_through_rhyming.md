@@ -47,7 +47,7 @@ Rhyming makes the phonological structure of language salient and memorable, whic
 
 ### Target Learning Goals
 - Phonological awareness: detecting rhyme, alliteration, and shared rime units
-- Foundational decoding: understanding that spoken words map onto written spellings [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Foundational decoding: understanding that spoken words map onto written spellings [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Oral language and vocabulary growth through rich read-aloud contexts
 
 ### Instructions

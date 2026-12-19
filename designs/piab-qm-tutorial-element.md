@@ -37,7 +37,7 @@ The Particle in a Box (PIAB) tutorial is a research-based quantum mechanics tuto
 - consciously selecting between quantum, classical, or hybrid reasoning when problem solving
 
 ### Claims
-- [Tutorial Wording Can We Define Escape Hatch](../claims/tutorial-wording-can-we-define-escape-hatch.md) [~M]
+- [Tutorial Wording Can We Define Escape Hatch](../claims/tutorial-wording-can-we-define-escape-hatch.md) [~W]
 
 ## Related Designs
 - 

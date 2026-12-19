@@ -42,7 +42,7 @@ A three-part response structure for assessments that permit web and GenAI use. X
 
 ### Claims
 
-- [X123 Made Ai Use Visible Assessable](../claims/x123-made-ai-use-visible-assessable.md) [+M]
+- [X123 Made Ai Use Visible Assessable](../claims/x123-made-ai-use-visible-assessable.md) [+W]
 - [Only 44.0% of attempted practice-exam triads were substantively complete, and attempts declined across questions](../claims/practice-exam-triad-completion-44-percent.md) [~W]
 - [The AI-integrated essay subtotal (mean 0.486) was not trivially maximized relative to the MCQ subtotal (mean 0.767), and module components were descriptively summarized](../claims/genai-coursework-descriptive-attainment.md) [~W]
 

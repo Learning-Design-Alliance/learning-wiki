@@ -1,0 +1,165 @@
+# Contract view of patterns/mastery-learning.md (issue #715). A read-only projection, not a source of truth: the
+# page is canonical. Every slot, action and diagnosis quotes the page under the named heading;
+# scripts/contract_view.py --check verifies each quotation and the revision. `local: true` marks local decision
+# parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: mastery-learning
+view: pattern/mastery-learning
+role: operation
+revision: 376277ba3cb7d9d96144d0c10e6b940046a30430
+review: {status: unreviewed, by: null, at: null, note: "Drafted by an agent from the page; needs a person's reading before any use beyond tests."}
+
+slots:
+  unit_response:
+    dimension: learner-state
+    field: learner_start
+    local: true
+    domain: [below-criterion, at-criterion]
+    source: {anchor: "Sequence and conditional policy", quote: "Score it against the criterion and record the reasoning or error, not only the score."}
+  criterion_stated:
+    dimension: outcome
+    field: measure_alignment
+    local: true
+    domain: [stated, not-stated]
+    source: {anchor: "Sequence and conditional policy", quote: "Name the capability, the representative task, the cut score, permitted aids, and a parallel form for rechecks."}
+  parallel_form:
+    dimension: outcome
+    field: measure_alignment
+    local: true
+    domain: [exists, missing]
+    source: {anchor: "Inputs: establish the design brief", quote: "Check that the unit check samples the capability the next unit needs and that a parallel form exists before relying on a recheck."}
+  attempt_limit:
+    dimension: conditions
+    field: duration
+    local: true
+    domain: [set, not-set]
+    source: {anchor: "Sequence and conditional policy", quote: "Advance on criterion, or by the agreed rule when the attempt or time limit is reached, recording any unresolved gap"}
+  pacing:
+    dimension: conditions
+    field: setting
+    local: true
+    domain: [group-paced, self-paced]
+    source: {anchor: "Fitting the design to a situation", quote: "group-paced or self-paced progression"}
+  population_band:
+    dimension: learner-state
+    field: population_band
+    domain: [pre-k-12, postsecondary, adult-workplace, mixed]
+    source: {anchor: "Inputs: establish the design brief", quote: "Use `expertise`, `age` and `population_band` values where known"}
+  outcome:
+    dimension: outcome
+    field: outcome
+    domain: [general-achievement, delayed-retention, persistence, learning-time]
+    source: {anchor: "Inputs: establish the design brief", quote: "the course or programme examination (`general-achievement`)"}
+  response_task:
+    dimension: outcome
+    field: measure_alignment
+    local: true
+    domain: [new-representative, repeated-item, example-following]
+    source: {anchor: "Sequence and conditional policy", quote: "do not count a repeated-item pass as meeting the criterion"}
+  assistance:
+    dimension: design-variable
+    field: treatment
+    local: true
+    domain: [none, access-aids, solution-hints]
+    source: {anchor: "Inputs: establish the design brief", quote: "aids permitted on checks"}
+  aid_status:
+    dimension: design-variable
+    field: treatment
+    local: true
+    domain: [known, unknown]
+    source: {state: assumption, note: "The page records permitted aids; whether the aid actually used is known is this projection's slot, following the issue's distinction between aid offered and aid used."}
+
+# The input a criterion-referenced recheck may count: a parallel task, with the help actually used known, and no
+# solution assistance. An accessibility aid the target permits is not solution assistance.
+entry:
+  all:
+    - {slot: response_task, in: [new-representative]}
+    - {slot: aid_status, in: [known]}
+    - {slot: assistance, in: [none, access-aids]}
+
+actions:
+  gate-correct-recheck:
+    status: evidence-supported
+    guard:
+      all:
+        - {slot: criterion_stated, in: [stated]}
+        - {slot: parallel_form, in: [exists]}
+        - {slot: attempt_limit, in: [set]}
+    source: {anchor: "Fitting the design to a situation", quote: "Use the full loop: unit check, corrective work, parallel recheck, then advance"}
+    evidence:
+      - claim: mastery-learning-improves-outcomes
+        marker: "+M"
+        anchor: "Choosing configurations from evidence"
+        contrast: causal
+        scope: {slot: outcome, in: [general-achievement]}
+    next_observation: "Recheck on a parallel task with changed surface features and at least one relevant condition."
+  add-pacing-checkpoints:
+    status: evidence-supported
+    guard:
+      all:
+        - {slot: pacing, in: [self-paced]}
+        - {slot: population_band, in: [postsecondary]}
+    source: {anchor: "Fitting the design to a situation", quote: "Add deadlines or pacing checkpoints, because self-paced mastery courses lose more students"}
+    evidence:
+      - claim: self-paced-mastery-programs-reduce-college-course-completion
+        marker: "-M"
+        anchor: "Fitting the design to a situation"
+        contrast: causal
+        scope: {slot: outcome, in: [persistence]}
+    next_observation: "Record time and attempts per unit; ask what the learner wants from the course."
+  change-correction-form:
+    status: untested
+    guard: {slot: unit_response, in: [below-criterion]}
+    source: {anchor: "Sequence and conditional policy", quote: "Change the form of instruction to address what the response showed, rather than replaying the unit."}
+    next_observation: "A short prerequisite probe set apart from the unit task"
+
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: "Passed on a parallel recheck with known, permitted aids. A local criterion, not a mastery certificate."
+    records:
+      - {response_task: new-representative, assistance: none, aid_status: known}
+  advanced_at_limit:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+    note: "Advances by the agreed rule with the unresolved gap recorded for the next unit's first task."
+  different_route:
+    kind: alternate_route
+    asserts_criterion: false
+  declined:
+    kind: decline
+    asserts_criterion: false
+
+loop:
+  budget_slot: attempt_limit
+  note: "Correct and recheck until the criterion is met or the agreed attempt or time limit is reached."
+
+diagnoses:
+  - observation: "Below criterion on the first check"
+    rivals: ["a prerequisite is missing", "the unit relation is not yet learned", "the representation or access blocks the response"]
+    discriminating: "A short prerequisite probe set apart from the unit task; one item on the same relation in another representation; ask the learner to explain one wrong step."
+    source: {anchor: "Sequence and conditional policy", quote: "A short prerequisite probe set apart from the unit task; one item on the same relation in another representation; ask the learner to explain one wrong step."}
+  - observation: "Passes the gate, then fails the next unit's first task"
+    rivals: ["the previous check was too narrow", "forgetting", "a genuinely new demand"]
+    discriminating: null
+    source: {anchor: "Sequence and conditional policy", quote: "a narrow check, forgetting and a genuinely new demand each lead to a different action, and one observation does not separate them."}
+
+gaps:
+  - "No cut score: the page leaves it to a local, justified decision."
+  - "No pooled effect size for the gate itself: the synthesis is recorded from its abstract."
+
+briefs:
+  - id: full-brief
+    label: "Invented test brief: a group-paced college course, criterion and parallel form ready, an attempt limit set, course examination as the outcome."
+    values: {criterion_stated: stated, parallel_form: exists, attempt_limit: set, pacing: group-paced,
+             population_band: postsecondary, outcome: general-achievement, unit_response: below-criterion}
+    expect: {gate-correct-recheck: evidence-supported-in-scope, add-pacing-checkpoints: excluded, change-correction-form: untested-default}
+  - id: self-paced-brief
+    label: "Invented opposing brief: a self-paced college course where completion is the outcome watched."
+    values: {criterion_stated: stated, parallel_form: exists, attempt_limit: set, pacing: self-paced,
+             population_band: postsecondary, outcome: persistence, unit_response: at-criterion}
+    expect: {add-pacing-checkpoints: evidence-supported-in-scope, gate-correct-recheck: extrapolated, change-correction-form: excluded}
+  - id: withheld-brief
+    label: "Invented test brief withholding the criterion, the recheck form, the limit and the outcome."
+    values: {}
+    expect: {gate-correct-recheck: elicit, add-pacing-checkpoints: elicit, change-correction-form: elicit}

@@ -47,7 +47,7 @@ The strategy combines repeated, meaningful encounters with new words in authenti
 ### Target Learning Goals
 - Vocabulary depth: defining words in students' own words with examples
 - Word-learning strategy: using context clues, morphology, and dictionaries as coordinated tools
-- Comprehension: freeing attention for meaning as word recognition and word knowledge grow [Automatic word recognition frees cognitive resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Comprehension: freeing attention for meaning as word recognition and word knowledge grow [Automatic word recognition frees cognitive resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 
 ### Instructions
 1. Pre-assess: administer the vocabulary pre-assessment for the upcoming chapter and identify 3–4 unknown target words.

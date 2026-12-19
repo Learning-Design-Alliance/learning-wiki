@@ -41,7 +41,7 @@ Case-Based Collaborative Learning is described as combining "principles of team-
 - Self-regulated learning
 
 ### Claims
-- [Cbcl Feasible Accepted Brazilian Radiology Residency](../claims/cbcl-feasible-accepted-brazilian-radiology-residency.md) [+M]
+- [Cbcl Feasible Accepted Brazilian Radiology Residency](../claims/cbcl-feasible-accepted-brazilian-radiology-residency.md) [+W]
 - Cbcl Three Step Case Sequence Pattern [+M]
 
 ## Sequence

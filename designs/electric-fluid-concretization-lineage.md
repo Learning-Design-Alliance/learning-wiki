@@ -40,7 +40,7 @@ The article presents a historical account in which electricity was first regarde
 - understanding why the water-flow analogy is used and where it misleads
 
 ### Claims
-- [Water Flow Model Popular But Rarely Hardware](../claims/water-flow-model-popular-but-rarely-hardware.md) [+M]
+- [Water Flow Model Popular But Rarely Hardware](../claims/water-flow-model-popular-but-rarely-hardware.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

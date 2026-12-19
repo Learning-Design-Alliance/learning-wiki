@@ -40,7 +40,7 @@ The laboratory is organized as a sequence of interconnected activities: the Dira
 - experimental and artistic practices
 
 ### Claims
-- [Art Physics Polarization Lab Engagement](../claims/art-physics-polarization-lab-engagement.md) [+M]
+- [Art Physics Polarization Lab Engagement](../claims/art-physics-polarization-lab-engagement.md) [+W]
 - Dirac Three Filter Light Reappears [+M]
 - Sucrose Fructose Opposite Rotation Erase [+M]
 
