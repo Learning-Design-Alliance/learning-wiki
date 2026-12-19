@@ -19,7 +19,7 @@ Subitizing is the rapid, accurate perceptual recognition of the number of items 
 
 ## Design Implications
 
-Subitizing activities convert a laborious counting procedure into an automatic perceptual judgment, freeing working memory for reasoning about number relationships [Chunking reduces working memory load.](../claims/chunking-reduces-working-memory-load.md) [+S]. Because the goal is automatic recognition, activities must be brief, high-frequency, and timed so that counting is impossible — a flashed display or a two-second reveal [Automaticity in a component skill frees capacity for higher-level processing.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]. Varying the arrangement of the same quantity (dots in a line, a ring, scattered) pushes learners beyond a single stored image toward a flexible concept of number.
+Subitizing activities convert a laborious counting procedure into an automatic perceptual judgment, freeing working memory for reasoning about number relationships [Chunking reduces working memory load.](../claims/chunking-reduces-working-memory-load.md) [+S]. Because the goal is automatic recognition, activities must be brief, high-frequency, and timed so that counting is impossible — a flashed display or a two-second reveal [Automaticity in a component skill frees capacity for higher-level processing.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]. Varying the arrangement of the same quantity (dots in a line, a ring, scattered) pushes learners beyond a single stored image toward a flexible concept of number.
 
 ### Context
 #### Requirements

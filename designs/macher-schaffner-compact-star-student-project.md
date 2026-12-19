@@ -39,7 +39,7 @@ The element is the research project itself: "a three–month research project fo
 - Numerical stellar-structure computation, equation-of-state modelling, and scientific report writing
 
 ### Claims
-- [Frontier Research Tractable Undergrad Level](../claims/frontier-research-tractable-undergrad-level.md) [+M]
+- [Frontier Research Tractable Undergrad Level](../claims/frontier-research-tractable-undergrad-level.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

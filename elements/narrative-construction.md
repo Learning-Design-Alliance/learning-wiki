@@ -13,6 +13,7 @@ generated:
 # Narrative Construction
 
 > **Element** · [All elements](index.md)
+> **Evidence** · 12 claims (9 for, 3 mixed) · 10 studies (6 causal, 2 qualitative, 1 review, 1 design), `q1`–`q3` · 2 of 10 report an effect size · 11 claims rest on one study
 
 ## Description
 

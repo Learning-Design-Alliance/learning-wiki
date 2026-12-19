@@ -30,7 +30,7 @@ Morphology instruction works because it converts thousands of arbitrary word-lea
 
 #### Constraints
 - Effects shrink or reverse when morpheme analysis is taught as rote affix memorization detached from meaning and word families [-M]
-- Less effective for learners who have not yet automated basic decoding; decomposition adds load rather than reducing it when letter-sound mapping is still effortful [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [~M]
+- Less effective for learners who have not yet automated basic decoding; decomposition adds load rather than reducing it when letter-sound mapping is still effortful [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [~W]
 - Transparent, consistent morphemes (e.g., *un-*, *-ing*) yield larger gains than low-frequency or semantically opaque ones (e.g., the *-mit* in *submit*) [~M]
 - English's mixed orthography means morphology explains spelling only partially; overreliance on morphological rules produces errors on irregular words [-W]
 
@@ -42,7 +42,7 @@ Morphology instruction works because it converts thousands of arbitrary word-lea
 ### Target Learners
 - Struggling readers in upper elementary and secondary school, who gain the largest decoding and comprehension benefits ([Goodwin & Ahn, 2013](https://doi.org/10.1080/10888438.2012.689791)) [+M]
 - English learners, whose first language often supplies cognate morphemes that transfer (e.g., Spanish *-ción* → English *-tion*) [+M]
-- Beginning decoders benefit less until word recognition is partially automatic [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [~M]
+- Beginning decoders benefit less until word recognition is partially automatic [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [~W]
 
 ### Target Learning Goals
 - Vocabulary growth: inferring meanings of unfamiliar polymorphemic words in content-area text

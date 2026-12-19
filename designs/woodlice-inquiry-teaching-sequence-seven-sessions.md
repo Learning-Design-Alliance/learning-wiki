@@ -38,7 +38,7 @@ A seven-session inquiry-based teaching sequence about woodlice for preschool chi
 
 ### Claims
 
-- [Preschool Inquiry Hypotheses Predictions Woodlice](../claims/preschool-inquiry-hypotheses-predictions-woodlice.md) [+M]
+- [Preschool Inquiry Hypotheses Predictions Woodlice](../claims/preschool-inquiry-hypotheses-predictions-woodlice.md) [+W]
 - [Children's contributions exceeded half of total interventions in inquiry sessions, with five-year-olds participating most](../claims/children-contributions-majority-inquiry-sessions.md) [+W]
 - [Five-year-old children led experimental planning while three- and four-year-olds contributed design ideas with teacher guidance](../claims/five-year-olds-lead-experiment-planning.md) [+W]
 - [Preschool children's prior ideas about woodlice showed naming confusion and age-related anthropomorphic and syncretic explanations](../claims/preschool-children-ideas-woodlice-anthropomorphic-syncretic.md) [+W]

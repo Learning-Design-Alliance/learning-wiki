@@ -41,7 +41,7 @@ The Dead Stars Society co-developed a student-level research workflow centered o
 - ownership of learning and research autonomy
 
 ### Claims
-- [Dss Students Analyzed 150 Datasets 800 Sources](../claims/dss-students-analyzed-150-datasets-800-sources.md) [+M]
+- [Dss Students Analyzed 150 Datasets 800 Sources](../claims/dss-students-analyzed-150-datasets-800-sources.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

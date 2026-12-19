@@ -38,7 +38,7 @@ A laboratory established at Irkutsk State University to support the TAIGA gamma 
 - training highly qualified specialists in data processing and analysis for multi-messenger astronomy
 
 ### Claims
-- [Experiment Stability Requires Human Aspects Maintenance](../claims/experiment-stability-requires-human-aspects-maintenance.md) [+M]
+- [Experiment Stability Requires Human Aspects Maintenance](../claims/experiment-stability-requires-human-aspects-maintenance.md) [+W]
 
 ## Related Designs
 - Astroparticle Online Web Resource

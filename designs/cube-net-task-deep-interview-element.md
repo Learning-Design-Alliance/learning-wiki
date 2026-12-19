@@ -40,7 +40,7 @@ The study's core instrument is a geometry test built on the cube object: "There 
 
 ### Claims
 
-- [Gender Differences Cube Net Representation](../claims/gender-differences-cube-net-representation.md) [+M]
+- [Gender Differences Cube Net Representation](../claims/gender-differences-cube-net-representation.md) [+W]
 - [Elementary students' internal thinking in geometry involves two types of abstraction: process and product](../claims/abstraction-process-product-types.md) [+W]
 - [Elementary students' internal thinking in geometry involves two types of distortion: process and product](../claims/distortion-process-product-types.md) [+W]
 - [Analogy functions as a problem-solving process in students' cube-net representation](../claims/analogy-problem-solving-cube-nets.md) [+W]

@@ -39,7 +39,7 @@ A simplified BB84 quantum key distribution implementation for pre-university stu
 - understanding how pulse sequences transmit information over a classical channel
 
 ### Claims
-- [Cognitive Conflict Hacking Bb84](../claims/cognitive-conflict-hacking-bb84.md) [+M]
+- [Cognitive Conflict Hacking Bb84](../claims/cognitive-conflict-hacking-bb84.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

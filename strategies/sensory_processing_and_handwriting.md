@@ -47,7 +47,7 @@ Multisensory input supports early letter knowledge: children who trace and explo
 
 ### Target Learning Goals
 - Letter recognition and letter-form schema formation
-- Motor planning and automatic letter production, which frees working memory for composing [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Motor planning and automatic letter production, which frees working memory for composing [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Pencil control: pressure, grip, and stroke sequence
 
 ### Instructions

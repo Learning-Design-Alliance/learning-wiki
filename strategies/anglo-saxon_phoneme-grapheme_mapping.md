@@ -19,7 +19,7 @@ Phoneme-grapheme mapping is a structured spelling routine in which learners segm
 
 ## Design Implications
 
-The routine converts spelling from visual memorization into analysis of the sound structure of words, building the phoneme-grapheme connections that underpin both encoding and decoding. Because it requires segmenting before writing, it also strengthens phonemic awareness, which is a causal contributor to reading and spelling success in alphabetic orthographies. Automatic word recognition frees working-memory resources for comprehension, so early mapping practice supports later reading comprehension as well as spelling [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+The routine converts spelling from visual memorization into analysis of the sound structure of words, building the phoneme-grapheme connections that underpin both encoding and decoding. Because it requires segmenting before writing, it also strengthens phonemic awareness, which is a causal contributor to reading and spelling success in alphabetic orthographies. Automatic word recognition frees working-memory resources for comprehension, so early mapping practice supports later reading comprehension as well as spelling [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 
 ### Context
 #### Requirements
@@ -46,7 +46,7 @@ The routine converts spelling from visual memorization into analysis of the soun
 
 ### Target Learning Goals
 - Spelling accuracy through phoneme-grapheme correspondences
-- Decoding and word reading: the same mappings support reading [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Decoding and word reading: the same mappings support reading [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Phonemic segmentation skill as a by-product of the routine
 
 ### Instructions

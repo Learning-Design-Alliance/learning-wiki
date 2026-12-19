@@ -43,7 +43,7 @@ Based on the finding that Guided examples helped low prior knowledge students wh
 
 ## Claims
 
-- [Worked example type interacted with prior knowledge: Guided examples benefited low prior knowledge students while Buggy examples benefited high prior knowledge students](../claims/ati-buggy-high-guided-low-prior-knowledge.md) [+S]
+- [Worked example type interacted with prior knowledge: Guided examples benefited low prior knowledge students while Buggy examples benefited high prior knowledge students](../claims/ati-buggy-high-guided-low-prior-knowledge.md) [+M]
 - [Markov transition analysis of tutor logs showed Buggy examples produced error-loop struggle patterns while Guided examples redirected errors toward hint-seeking](../claims/markov-behavior-patterns-logic-tutor.md) [+M]
 - [Minimal guidance is less effective for novices than explicit instruction](../claims/minimal-guidance-less-effective-for-novices.md) [+M]
 - [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](../claims/expertise-reversal-effect.md) [+S]

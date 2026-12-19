@@ -40,7 +40,7 @@ The SCT learning model is a development of the snowball throwing model in which 
 
 ### Claims
 - [Sct Exploration Beats Direct Expository Mpsa](../claims/sct-exploration-beats-direct-expository-mpsa.md) [+M]
-- [Cube Presentation Engagement Observation](../claims/cube-presentation-engagement-observation.md) [+M]
+- [Cube Presentation Engagement Observation](../claims/cube-presentation-engagement-observation.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

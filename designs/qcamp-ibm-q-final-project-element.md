@@ -37,7 +37,7 @@ The camp culminated in a hands-on research exercise using IBM's cloud-based quan
 - Characterizing quantum device error rates, interpreting measurement histograms, recognizing correlations in Bell-state measurement outcomes, and practicing the scientific method
 
 ### Claims
-- [Qcamp Correlation Spreadsheet Most Challenging](../claims/qcamp-correlation-spreadsheet-most-challenging.md) [+M]
+- [Qcamp Correlation Spreadsheet Most Challenging](../claims/qcamp-correlation-spreadsheet-most-challenging.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

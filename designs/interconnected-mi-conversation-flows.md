@@ -38,7 +38,7 @@ The V-CCT's dialogue is built from "four conversation flows; an MI-consistent fl
 - Recognise and consciously choose MI-consistent versus MI-inconsistent dialogue moves during client conversations
 
 ### Claims
-- [Typing Responses Active Mi Practice](../claims/typing-responses-active-mi-practice.md) [+M]
+- [Typing Responses Active Mi Practice](../claims/typing-responses-active-mi-practice.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

@@ -40,7 +40,7 @@ A course-level design in which five distinct micromagnetic simulation projects a
 - peer discussion of solutions to overlapping subprojects
 
 ### Claims
-- [Micromagnetics Projects Improve Learning Experience](../claims/micromagnetics-projects-improve-learning-experience.md) [+M]
+- [Micromagnetics Projects Improve Learning Experience](../claims/micromagnetics-projects-improve-learning-experience.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

@@ -39,7 +39,7 @@ Quantum Picturalism (QP) is a framework for studying, teaching and practising qu
 
 ### Claims
 - Qp Teleportation Proof Reveals Shared Building Blocks [+M]
-- [Qp Visual Approach Lowers Technical Barrier](../claims/qp-visual-approach-lowers-technical-barrier.md) [+M]
+- [Qp Visual Approach Lowers Technical Barrier](../claims/qp-visual-approach-lowers-technical-barrier.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

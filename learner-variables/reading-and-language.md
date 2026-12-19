@@ -40,7 +40,7 @@ What a learner can read without effort, and whether the language of instruction 
 - Directly targeted where literacy itself is the goal.
 
 ## Claims
-- [Automatic word recognition frees resources for comprehension](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M] — the mechanism linking decoding to everything downstream
+- [Automatic word recognition frees resources for comprehension](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W] — the mechanism linking decoding to everything downstream
 - [Systematic phonics improves word reading](../claims/phonics-instruction-outperforms-whole-word-for-generalization.md) [+S] — the best-evidenced instructional response for decoding
 - [Vocabulary instruction improves comprehension](../claims/vocabulary-instruction-improves-comprehension.md) [+M] — the second lever, acting on meaning rather than decoding
 - [Morphological instruction improves literacy](../claims/morphological-instruction-improves-literacy.md) [+M] — teaches word structure so unfamiliar words are partly decodable
@@ -230,7 +230,7 @@ What a learner can read without effort, and whether the language of instruction 
 - [Extensive reading shows small-to-medium significant positive effects on every measured language domain, including vocabulary, reading comprehension, and general proficiency](../claims/er-effects-across-language-domains.md) [+W] — instruction changes it
 - [Goal setting combined with performance feedback showed a positive effect on reading fluency](../claims/goal-setting-plus-performance-feedback-fluency.md) [+W] — instruction changes it
 - [An instructional focus on advanced reading abilities benefits poor comprehenders while good readers suffer under that focus](../claims/advanced-reading-focus-benefits-poor-comprehenders.md) [~M] — an instructional effect differs with it
-- [Topical vocabulary knowledge is positively associated with adolescents' multiple-source integration, evaluation, and synthesis performance](../claims/topical-vocabulary-associated-with-multiple-source-performance.md) [+M] — learners who differ on it differ in outcomes
+- [Topical vocabulary knowledge is positively associated with adolescents' multiple-source integration, evaluation, and synthesis performance](../claims/topical-vocabulary-associated-with-multiple-source-performance.md) [+W] — learners who differ on it differ in outcomes
 - [Decoding ability did not predict cognitive load directly or through interaction with modality, contradicting the hypothesis that weak decoding raises reading effort](../claims/decoding-no-cognitive-load-effect.md) [-M] — learners who differ on it differ in outcomes
 - [Reading comprehension predicted retrieval, transfer, and retention more strongly than decoding, with a weaker modality interaction favoring lower-comprehension children in retention](../claims/reading-comprehension-predicts-multimedia-learning.md) [+M] — learners who differ on it differ in outcomes
 - [Semantic abilities act as the key protective factor against the negative effect of reading fluency impairments on reading comprehension, especially in low SES contexts (reported by the special issue editors, citing Lefèvre et al.)](../claims/semantic-abilities-protect-reading-comprehension-fluency-impairment.md) [+W] — an instructional effect differs with it

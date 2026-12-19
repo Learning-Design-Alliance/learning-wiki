@@ -1,0 +1,156 @@
+# Contract view of patterns/formative-assessment.md (issue #715). A read-only projection, not a source of truth:
+# the page is canonical. Every slot, action, constraint and diagnosis quotes the page under the named heading;
+# scripts/contract_view.py --check verifies each quotation and the revision. `local: true` marks local decision
+# parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: formative-assessment
+view: pattern/formative-assessment
+role: operation
+revision: 2037a436449042f75b361ee5fbdc4d454bfb1b0e
+review: {status: unreviewed, by: null, at: null, note: "Drafted by an agent from the page; needs a person's reading before any use beyond tests."}
+
+slots:
+  target_defined:
+    dimension: goal
+    field: knowledge_type
+    local: true
+    domain: [defined, missing]
+    source: {anchor: "Learner state, objective and valued goal", quote: "Define the intended capability, a representative assessment task and scoring instrument, the criterion chosen for this design, and the assessment horizon."}
+  next_action_available:
+    dimension: design-variable
+    field: treatment
+    local: true
+    domain: ["yes", "no"]
+    source: {anchor: "Observation and adaptation", quote: "a checkpoint without a usable next action is not this pattern"}
+  feedback_follows:
+    dimension: design-variable
+    field: treatment
+    local: true
+    domain: ["yes", "no"]
+    source: {anchor: "Fitting the design to a situation", quote: "whether feedback can follow every check"}
+  knowledge_type:
+    dimension: goal
+    field: knowledge_type
+    domain: [verbal-association, concept, procedure, principle, complex-skill]
+    source: {anchor: "Fitting the design to a situation", quote: "The goal includes durable recall (facts, vocabulary, the steps of a procedure)"}
+  reader:
+    dimension: design-variable
+    field: treatment
+    local: true
+    domain: [teacher, learner, peers, software]
+    source: {anchor: "Fitting the design to a situation", quote: "who or what reads the responses (the teacher, the learner, peers or software)"}
+  timing:
+    dimension: outcome
+    field: timing
+    domain: [immediate, delayed]
+    source: {anchor: "Learner state, objective and valued goal", quote: "So the response that settles a branch is the one taken at the stated horizon, not the one taken during the session."}
+  population_band:
+    dimension: learner-state
+    field: population_band
+    domain: [pre-k-12, postsecondary, adult-workplace, mixed]
+    source: {anchor: "Fitting the design to a situation", quote: "Unit-based school course (`pre-k-12`)"}
+
+constraints:
+  usable-next-action:
+    kind: normative
+    require: {slot: next_action_available, in: ["yes"]}
+    source: {anchor: "Observation and adaptation", quote: "a checkpoint without a usable next action is not this pattern"}
+
+actions:
+  recall-check-with-corrective-feedback:
+    status: evidence-supported
+    guard:
+      all:
+        - {slot: knowledge_type, in: [verbal-association, procedure]}
+        - {slot: feedback_follows, in: ["yes"]}
+    source: {anchor: "Fitting the design to a situation", quote: "Make the check a recall attempt, return the correct answer after each error rather than after every item"}
+    evidence:
+      - claim: retrieval-practice-improves-retention
+        marker: "+S"
+        anchor: "Fitting the design to a situation"
+        contrast: causal
+        scope: {slot: timing, in: [delayed]}
+      - claim: feedback-enhances-retrieval-practice
+        marker: "+S"
+        anchor: "Fitting the design to a situation"
+        contrast: causal
+        scope: {slot: timing, in: [delayed]}
+    next_observation: "judge the branch by a check a day or more later"
+  multiple-choice-without-feedback:
+    status: evidence-supported
+    guard: {slot: feedback_follows, in: ["no"]}
+    source: {anchor: "Fitting the design to a situation", quote: "Prefer multiple-choice items, which learners answer correctly far more often"}
+    evidence:
+      - claim: feedback-determines-whether-short-answer-retrieval-outperforms-multiple-choice
+        marker: "~M"
+        anchor: "Fitting the design to a situation"
+        contrast: descriptive
+        scope: {slot: population_band, in: [postsecondary]}
+    next_observation: "switch to short-answer items once the correct answer will follow"
+  judge-from-performance:
+    status: evidence-supported
+    guard: {slot: reader, in: [teacher]}
+    source: {anchor: "Fitting the design to a situation", quote: "Give the teacher the learner's performance on the task and base each judgment on it"}
+    evidence:
+      - claim: diagnostic-cues-improve-teacher-judgment-accuracy
+        marker: "+M"
+        anchor: "Fitting the design to a situation"
+        contrast: causal
+        scope: {slot: population_band, in: [pre-k-12]}
+    next_observation: "note which piece of work each judgment rests on"
+  contingent-next-action:
+    status: untested
+    guard: {slot: target_defined, in: [defined]}
+    source: {anchor: "Observation and adaptation", quote: "This diagnostic policy is a **design proposal; synthesis-level effects do not validate its specific branches**."}
+    next_observation: "Ask for a new unassisted case and justification, then repeat at the intended delay."
+
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: "A new unassisted case at the stated horizon. Not a mastery claim."
+    records:
+      - {response_task: new-representative, assistance: none, aid_status: known}
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+
+loop:
+  nontermination_possible: true
+  note: "The page names no limit on elicit-interpret-act-reobserve cycles; the brief's cycle length is asked for but no stop rule is given."
+
+diagnoses:
+  - observation: "An explanation omits an important relation"
+    rivals: ["a conceptual misconception", "an expression or language barrier"]
+    discriminating: "Compare two cases varying one relevant quantity, ask for a prediction and justification, and allow a diagram or accessible oral response."
+    source: {anchor: "Observation and adaptation", quote: "Compare two cases varying one relevant quantity, ask for a prediction and justification, and allow a diagram or accessible oral response."}
+  - observation: "A revised answer becomes correct"
+    rivals: ["answer copying", "revised understanding"]
+    discriminating: "Ask for a new unassisted case and justification, then repeat at the intended delay."
+    source: {anchor: "Observation and adaptation", quote: "Ask for a new unassisted case and justification, then repeat at the intended delay."}
+
+gaps:
+  - "No stop rule or cycle limit for the elicit-interpret-act-reobserve loop."
+  - "The number of checks in a lecture is a stated untested proposal."
+
+briefs:
+  - id: full-brief
+    label: "Invented test brief: vocabulary recall in a secondary school course, feedback follows each check, a delayed target, a usable next action."
+    values: {target_defined: defined, next_action_available: "yes", feedback_follows: "yes", knowledge_type: verbal-association,
+             reader: teacher, timing: delayed, population_band: pre-k-12}
+    expect: {recall-check-with-corrective-feedback: evidence-supported-in-scope, multiple-choice-without-feedback: excluded,
+             judge-from-performance: evidence-supported-in-scope, contingent-next-action: untested-default}
+  - id: no-feedback-brief
+    label: "Invented opposing brief: checks are scored later and not returned, in a university course, with an immediate target."
+    values: {target_defined: defined, next_action_available: "yes", feedback_follows: "no", knowledge_type: concept,
+             reader: software, timing: immediate, population_band: postsecondary}
+    expect: {multiple-choice-without-feedback: evidence-supported-in-scope, recall-check-with-corrective-feedback: excluded,
+             judge-from-performance: excluded}
+  - id: withheld-brief
+    label: "Invented test brief withholding the target, the next action, feedback and the reader."
+    values: {}
+    expect: {recall-check-with-corrective-feedback: elicit, contingent-next-action: elicit}
+  - id: no-next-action-brief
+    label: "Invented brief where nothing can follow the check."
+    values: {target_defined: defined, next_action_available: "no", feedback_follows: "yes", knowledge_type: procedure,
+             reader: teacher, timing: delayed, population_band: pre-k-12}
+    expect: {recall-check-with-corrective-feedback: refuse, contingent-next-action: refuse}

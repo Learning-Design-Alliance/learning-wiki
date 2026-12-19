@@ -38,8 +38,8 @@ The professional development pattern proceeds in stages: test the interactive ac
 - autonomous treatment of gravity and General Relativity in the classroom
 
 ### Claims
-- [Teachers Positive Reaction Rsa Training](../claims/teachers-positive-reaction-rsa-training.md) [+M]
-- [Manual Reader Questionnaire Ratings](../claims/manual-reader-questionnaire-ratings.md) [+M]
+- [Teachers Positive Reaction Rsa Training](../claims/teachers-positive-reaction-rsa-training.md) [+W]
+- [Manual Reader Questionnaire Ratings](../claims/manual-reader-questionnaire-ratings.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

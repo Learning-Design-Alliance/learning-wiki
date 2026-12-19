@@ -38,7 +38,7 @@ The workshop follows a timed sequence: introduction and objectives (10 minutes),
 - Planning interactive virtual case-based teaching sessions
 
 ### Claims
-- [Breakout Groups Developed Unique Teaching Plans](../claims/breakout-groups-developed-unique-teaching-plans.md) [+M]
+- [Breakout Groups Developed Unique Teaching Plans](../claims/breakout-groups-developed-unique-teaching-plans.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

@@ -37,7 +37,7 @@ The article's CBT curriculum for primary teachers on brain-based learning manage
 - competency in brain-based learning management
 
 ### Claims
-- [Expert Evaluation Cbt Curriculum Highest Efficiency](../claims/expert-evaluation-cbt-curriculum-highest-efficiency.md) [+M]
+- [Expert Evaluation Cbt Curriculum Highest Efficiency](../claims/expert-evaluation-cbt-curriculum-highest-efficiency.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

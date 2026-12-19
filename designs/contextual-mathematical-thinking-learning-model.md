@@ -39,8 +39,8 @@ A learning model the authors develop by combining constructivism, problem-based 
 
 ### Claims
 - [Cmtl Model Higher Gain Than Control](../claims/cmtl-model-higher-gain-than-control.md) [+M]
-- [Cmtl Model Expert Validation](../claims/cmtl-model-expert-validation.md) [+M]
-- [Cmtl Model Practicality Observations](../claims/cmtl-model-practicality-observations.md) [+M]
+- [Cmtl Model Expert Validation](../claims/cmtl-model-expert-validation.md) [+W]
+- [Cmtl Model Practicality Observations](../claims/cmtl-model-practicality-observations.md) [+W]
 
 ## Patterns Used
 - [Context-Based Learning](../patterns/context-based-learning.md): structuring its Grade VIII geometry lessons around contextual problems — opening with a contextual problem, individual and group investigation, presentation and discussion, and reflection — to develop higher-order thinking

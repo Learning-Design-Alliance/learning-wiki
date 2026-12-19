@@ -41,7 +41,7 @@ A first-year communication skills curriculum pattern structured around three ste
 
 ### Claims
 - [Csas Improvement After Srl Communication Curriculum](../claims/csas-improvement-after-srl-communication-curriculum.md) [+M]
-- [Sp Reflections Prepared Students Perform Better](../claims/sp-reflections-prepared-students-perform-better.md) [+M]
+- [Sp Reflections Prepared Students Perform Better](../claims/sp-reflections-prepared-students-perform-better.md) [+W]
 
 ## Patterns Used
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): structuring each simulation session as a fixed prepare–enact–debrief arc, with students pre-briefing themselves through advance microlearning materials, enacting communication scenarios with simulated-patient feedback, and closing with a structured reflective debrief

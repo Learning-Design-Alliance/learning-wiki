@@ -90,7 +90,7 @@ Independent reading builds fluency and vocabulary through volume of authentic re
 - **Scaffolded silent reading (ScSR)** (Reutzel et al.): structured silent reading with teacher-student conferences and goal setting, replacing round-robin accountability
 
 ### Target Learners
-- Developing readers who have basic decoding skills and need volume to build fluency and vocabulary [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Developing readers who have basic decoding skills and need volume to build fluency and vocabulary [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Reluctant or disengaged readers, for whom choice is the primary motivational lever [Autonomy supports intrinsic motivation.](../claims/autonomy-supports-intrinsic-motivation.md) [+M]
 - Struggling decoders benefit only with text-matching and audio or teacher support; unmodified independent reading time is least effective for them [~M]
 - Advanced readers who need access to texts beyond grade-level instruction
@@ -107,7 +107,7 @@ Independent reading builds fluency and vocabulary through volume of authentic re
 - Less appropriate as a primary approach for pre-decoding students or students with severe reading disabilities without [accommodations](../elements/accommodations.md)
 
 ### Target Learning Goals
-- Fluency and automaticity through high-volume practice [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Fluency and automaticity through high-volume practice [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Vocabulary growth through wide incidental reading [~M]
 - Reading motivation, identity, and lifelong reading habits [Autonomy supports intrinsic motivation.](../claims/autonomy-supports-intrinsic-motivation.md) [+M]
 - Self-regulation of reading behavior (choosing, monitoring, persisting with texts) [Self-monitoring improves self-regulation.](../claims/self-monitoring-improves-self-regulation.md) [+M]

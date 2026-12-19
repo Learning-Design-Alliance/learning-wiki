@@ -37,7 +37,7 @@ An approach to writing instruction holding that writing competence is "acquired 
 - writing quality, handwriting fluency, and attitude towards writing
 
 ### Claims
-- [Fus Meaningful Writing No Quality Advantage](../claims/fus-meaningful-writing-no-quality-advantage.md) [-S]
+- [Fus Meaningful Writing No Quality Advantage](../claims/fus-meaningful-writing-no-quality-advantage.md) [-M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

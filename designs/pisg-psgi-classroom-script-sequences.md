@@ -38,7 +38,7 @@ Both scripts begin with the teacher modeling each inquiry skill at the plenary l
 
 ### Claims
 - [Pisg Psgi No Significant Grounding Testing Difference](../claims/pisg-psgi-no-significant-grounding-testing-difference.md) [+M]
-- [Pisg Individual Observations Off Target Then Improved](../claims/pisg-individual-observations-off-target-then-improved.md) [+M]
+- [Pisg Individual Observations Off Target Then Improved](../claims/pisg-individual-observations-off-target-then-improved.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

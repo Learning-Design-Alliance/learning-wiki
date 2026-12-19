@@ -39,7 +39,7 @@ The researchers created 'A total of 200 questions on excretory activities' using
 - theoretical knowledge of excretory activities (urinary and intestinal elimination)
 
 ### Claims
-- [Puzzle Teaching Increases Nursing Knowledge](../claims/puzzle-teaching-increases-nursing-knowledge.md) [+S]
+- [Puzzle Teaching Increases Nursing Knowledge](../claims/puzzle-teaching-increases-nursing-knowledge.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

@@ -37,8 +37,8 @@ A guided-inquiry tutorial used in upper-division thermal physics courses at Scho
 - connecting the Carnot cycle, reversibility, and entropy changes as dictated by the Second Law
 
 ### Claims
-- [Difficulty Reasoning Impossible Situations](../claims/difficulty-reasoning-impossible-situations.md) [+M]
-- [Differential Versus Net Change Confusion](../claims/differential-versus-net-change-confusion.md) [+M]
+- [Difficulty Reasoning Impossible Situations](../claims/difficulty-reasoning-impossible-situations.md) [+W]
+- [Differential Versus Net Change Confusion](../claims/differential-versus-net-change-confusion.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

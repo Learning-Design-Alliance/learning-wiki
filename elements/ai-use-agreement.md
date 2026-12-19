@@ -13,6 +13,7 @@ generated:
 # AI Use Agreement
 
 > **Element** · [All elements](index.md)
+> **Evidence** · 13 claims (10 for, 3 mixed) · 13 studies (4 design, 3 causal, 3 qualitative, 2 associational, 1 review), `q1`–`q4` · 0 of 13 report an effect size · 12 claims rest on one study
 
 ## Description
 

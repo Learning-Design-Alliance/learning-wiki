@@ -39,7 +39,7 @@ The article argues that existing table-top and small classroom models of Orion a
 
 ### Claims
 
-- [Stars Placed Within Solar System Misconception](../claims/stars-placed-within-solar-system-misconception.md) [+M]
+- [Stars Placed Within Solar System Misconception](../claims/stars-placed-within-solar-system-misconception.md) [+W]
 
 ## Related Designs
 - 

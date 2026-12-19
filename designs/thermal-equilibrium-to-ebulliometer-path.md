@@ -40,8 +40,8 @@ The path starts "by characterizing thermal equilibrium, gave some elements of ca
 - Understanding the functioning of the Malligand ebulliometer and alcoholic-strength measurement
 
 ### Claims
-- [Winery Context Increased Physics Involvement](../claims/winery-context-increased-physics-involvement.md) [+M]
-- [Ebulliometer Path Partial Conceptual Gains](../claims/ebulliometer-path-partial-conceptual-gains.md) [+M]
+- [Winery Context Increased Physics Involvement](../claims/winery-context-increased-physics-involvement.md) [+W]
+- [Ebulliometer Path Partial Conceptual Gains](../claims/ebulliometer-path-partial-conceptual-gains.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

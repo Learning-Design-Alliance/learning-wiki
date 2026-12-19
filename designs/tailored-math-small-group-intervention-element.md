@@ -37,7 +37,7 @@ A 12-week small-group mathematics instruction intervention for the 20% lowest ac
 - Mathematics competencies across curriculum areas, including filling individual math holes, mathematical vocabulary, and motivation for learning
 
 ### Claims
-- [Tailored Small Group Math Instruction Improves Low Achievers](../claims/tailored-small-group-math-instruction-improves-low-achievers.md) [+S]
+- [Tailored Small Group Math Instruction Improves Low Achievers](../claims/tailored-small-group-math-instruction-improves-low-achievers.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

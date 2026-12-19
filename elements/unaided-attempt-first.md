@@ -13,6 +13,7 @@ generated:
 # Unaided Attempt First
 
 > **Element** · [All elements](index.md)
+> **Evidence** · 6 claims (6 mixed) · 6 studies (3 design, 1 causal, 1 associational, 1 qualitative), `q2` · 1 of 6 report an effect size · 6 claims rest on one study
 
 ## Description
 

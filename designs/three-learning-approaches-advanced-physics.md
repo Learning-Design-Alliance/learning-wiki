@@ -37,7 +37,7 @@ The authors propose that "We identified three main learning approaches: empirica
 - mastering electromagnetic reflection and refraction through problem-solving success and topic explanation
 
 ### Claims
-- [Abstraction Hierarchy No Outcome Hierarchy](../claims/abstraction-hierarchy-no-outcome-hierarchy.md) [+M]
+- [Abstraction Hierarchy No Outcome Hierarchy](../claims/abstraction-hierarchy-no-outcome-hierarchy.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

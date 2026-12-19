@@ -39,7 +39,7 @@ A unit-level instructional pattern in which each week anchors target vocabulary 
 - communicating about financial statements in English
 
 ### Claims
-- [Positive Student Perceptions Situated Learning Vocational English](../claims/positive-student-perceptions-situated-learning-vocational-english.md) [+M]
+- [Positive Student Perceptions Situated Learning Vocational English](../claims/positive-student-perceptions-situated-learning-vocational-english.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

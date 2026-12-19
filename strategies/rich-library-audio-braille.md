@@ -19,7 +19,7 @@ A rich library of audio and braille materials gives learners multiple, equivalen
 
 ## Design Implications
 
-Access to the same content through a preferred sensory modality removes the decoding bottleneck and lets working memory be spent on comprehension rather than transcription or struggle [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]. Listening is not a lesser substitute for reading: for narrative and expository comprehension, audio can support understanding comparable to print when the goal is meaning-making rather than decoding practice [Media combinations affect recall and retention.](../claims/media-combinations-affect-recall-and-retention.md) [~M]. The critical design decision is matching format to goal — audio for content access and volume of reading, braille for literacy skill development, print (possibly enlarged) when the instructional objective is decoding itself.
+Access to the same content through a preferred sensory modality removes the decoding bottleneck and lets working memory be spent on comprehension rather than transcription or struggle [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]. Listening is not a lesser substitute for reading: for narrative and expository comprehension, audio can support understanding comparable to print when the goal is meaning-making rather than decoding practice [Media combinations affect recall and retention.](../claims/media-combinations-affect-recall-and-retention.md) [~M]. The critical design decision is matching format to goal — audio for content access and volume of reading, braille for literacy skill development, print (possibly enlarged) when the instructional objective is decoding itself.
 
 ### Context
 #### Requirements
@@ -45,7 +45,7 @@ Access to the same content through a preferred sensory modality removes the deco
 
 ### Target Learners
 - Learners who are blind or have low vision, for whom braille and audio are primary literacy channels
-- Learners with dyslexia or other print disabilities, who can comprehend grade-level content aurally well above their print-reading level [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Learners with dyslexia or other print disabilities, who can comprehend grade-level content aurally well above their print-reading level [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Beginning readers and language learners, who benefit from hearing fluent narration while following text [Joint book reading predicts literacy success.](../claims/joint-book-reading-predicts-literacy-success.md) [+M]
 - Less appropriate as a *substitute* for decoding instruction when the instructional goal is learning to read print
 

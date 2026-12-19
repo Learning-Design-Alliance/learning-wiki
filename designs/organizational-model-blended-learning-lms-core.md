@@ -38,7 +38,7 @@ sources:
 - організація комбінованого навчання у вищій освіті
 
 ### Claims
-- [No Existing Model Meets Domestic Hei Requirements](../claims/no-existing-model-meets-domestic-hei-requirements.md) [+M]
+- [No Existing Model Meets Domestic Hei Requirements](../claims/no-existing-model-meets-domestic-hei-requirements.md) [+W]
 
 ## Related Designs
 - 

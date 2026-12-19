@@ -19,7 +19,7 @@ Multisensory handwriting instruction teaches letter formation by pairing the mot
 
 ## Design Implications
 
-Handwriting is a graphomotor skill whose fluency underpins later composition: when letter formation becomes automatic, working memory is freed for spelling and composing [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]. Multisensory presentation exploits the fact that motor production creates distinctive, self-generated perceptual traces of letterforms that visual study alone does not [James & Engelhardt, 2012](https://doi.org/10.1016/j.tine.2012.08.001) [+M]. The verbal component (naming the letter and its sound while writing) links graphomotor memory to phonological representation, supporting early reading as well as writing Bara et al., 2004.
+Handwriting is a graphomotor skill whose fluency underpins later composition: when letter formation becomes automatic, working memory is freed for spelling and composing [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]. Multisensory presentation exploits the fact that motor production creates distinctive, self-generated perceptual traces of letterforms that visual study alone does not [James & Engelhardt, 2012](https://doi.org/10.1016/j.tine.2012.08.001) [+M]. The verbal component (naming the letter and its sound while writing) links graphomotor memory to phonological representation, supporting early reading as well as writing Bara et al., 2004.
 
 ### Context
 #### Requirements
@@ -46,7 +46,7 @@ Handwriting is a graphomotor skill whose fluency underpins later composition: wh
 ### Target Learning Goals
 - Letter formation accuracy and legibility
 - Letter-name and letter-sound knowledge (grapheme–phoneme mapping)
-- Automaticity of transcription, as a prerequisite for fluent composition [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Automaticity of transcription, as a prerequisite for fluent composition [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 
 ### Instructions
 1. **Name and show**: the instructor names the letter and its sound while presenting a large model ([Demonstration](../elements/demonstration.md)).

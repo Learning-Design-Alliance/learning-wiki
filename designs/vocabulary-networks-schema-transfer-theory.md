@@ -39,7 +39,7 @@ The article's theoretical framework holds that schemas are "an abstract knowledg
 - depth of domain-specific vocabulary knowledge
 
 ### Claims
-- [Vocabulary Mediation 69 Percent Treatment Effect](../claims/vocabulary-mediation-69-percent-treatment-effect.md) [+S]
+- [Vocabulary Mediation 69 Percent Treatment Effect](../claims/vocabulary-mediation-69-percent-treatment-effect.md) [+M]
 - [Indirect Only Mediation Null Direct Effect](../claims/indirect-only-mediation-null-direct-effect.md) [+M]
 
 ## Related Designs

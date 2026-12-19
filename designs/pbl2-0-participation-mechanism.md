@@ -39,7 +39,7 @@ The authors' explanatory account of why PBL works and why it had gone stale: "th
 
 ### Claims
 - [Pbl2 0 Increased Interaction](../claims/pbl2-0-increased-interaction.md) [+M]
-- [Pbl Reviews Retention Not Acquisition](../claims/pbl-reviews-retention-not-acquisition.md) [+M]
+- [Pbl Reviews Retention Not Acquisition](../claims/pbl-reviews-retention-not-acquisition.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

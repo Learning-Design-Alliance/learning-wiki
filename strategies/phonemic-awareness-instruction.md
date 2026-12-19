@@ -46,7 +46,7 @@ PA instruction is one of the most consistently supported early-literacy interven
 
 ### Target Learning Goals
 - Alphabetic insight: understanding that spoken words are sequences of phonemes
-- Decoding readiness: building the oral foundation that letter-sound mapping requires [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Decoding readiness: building the oral foundation that letter-sound mapping requires [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Spelling: segmentation skill directly supports encoding words sound-by-sound
 
 ### Instructions

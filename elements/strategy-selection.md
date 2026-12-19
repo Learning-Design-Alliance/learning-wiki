@@ -13,6 +13,7 @@ generated:
 # Strategy Selection
 
 > **Element** · [All elements](index.md)
+> **Evidence** · 17 claims (7 for, 9 mixed, 1 against) · 13 studies (7 causal, 3 associational, 3 design), `q1`–`q3` · 4 of 13 report an effect size · 17 claims rest on one study
 
 ## Description
 

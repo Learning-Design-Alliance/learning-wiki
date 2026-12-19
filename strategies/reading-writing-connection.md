@@ -30,7 +30,7 @@ Reading and writing instruction produce stronger outcomes when integrated than w
 
 #### Constraints
 - Writing about text does not improve comprehension when the writing task is copying or answering low-level recall questions; the effect depends on generative writing such as summarizing and responding [Graham & Hebert, 2010] [~S]
-- Weak decoding or transcription skills consume working memory, leaving few resources for the higher-level connection between reading and composing [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [~M]
+- Weak decoding or transcription skills consume working memory, leaving few resources for the higher-level connection between reading and composing [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [~W]
 - Studying mentor texts without drafting produces shallow gains; the connection requires production, not just analysis [Collaborative writing improves text quality.](../claims/collaborative-writing-improves-text-quality.md) [~M]
 - Genre mismatch (reading narrative, writing exposition) weakens transfer; shared-structure benefits are strongest within the same genre ([Fitzgerald & Shanahan, 2000](https://doi.org/10.1207/s15326985ep3501_5)) [~M]
 
@@ -43,7 +43,7 @@ Reading and writing instruction produce stronger outcomes when integrated than w
 ### Target Learners
 - Adolescent and upper-elementary learners, where integrated instruction shows the largest comprehension gains [Graham & Hebert, 2010] [+S]
 - Struggling readers, who benefit from approaching text through composing and from explicit genre structure
-- Less effective as a substitute for foundational decoding and transcription instruction in early literacy [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [~M]
+- Less effective as a substitute for foundational decoding and transcription instruction in early literacy [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [~W]
 
 ### Target Learning Goals
 - Reading comprehension: deepening understanding of read material through written response [Graham & Hebert, 2010] [+S]

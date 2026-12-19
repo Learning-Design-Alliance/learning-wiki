@@ -60,7 +60,7 @@ The strategy converts passive reading into generative processing: selecting key 
 - Less beneficial for advanced readers reading easy text, for whom the routine adds little beyond what they do automatically [~W]
 - Middle school, high school, and adult learners building reading comprehension and analysis skills with challenging disciplinary texts
 - Emergent multilingual learners benefit from the explicit vocabulary-identification phase, provided headings may be drafted in multiple languages before negotiation
-- Less suitable for beginning readers still decoding; the strategy assumes fluent word recognition so attention can go to meaning [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Less suitable for beginning readers still decoding; the strategy assumes fluent word recognition so attention can go to meaning [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 
 ### Target Learning Goals
 - Reading comprehension: identifying main ideas and supporting evidence in expository text

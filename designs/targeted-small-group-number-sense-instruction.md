@@ -44,8 +44,8 @@ The article demonstrates that a targeted small-group number sense intervention f
 - number combinations
 
 ### Claims
-- [Number Sense Intervention Improves Kindergarten Math](../claims/number-sense-intervention-improves-kindergarten-math.md) [+S]
-- [Number Sense Intervention Large Effects 14 Of 20](../claims/number-sense-intervention-large-effects-14-of-20.md) [+S]
+- [Number Sense Intervention Improves Kindergarten Math](../claims/number-sense-intervention-improves-kindergarten-math.md) [+M]
+- [Number Sense Intervention Large Effects 14 Of 20](../claims/number-sense-intervention-large-effects-14-of-20.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

@@ -38,7 +38,7 @@ Intervention 2 of the trial is a self-directed online training developed concord
 - Knowledge about parental cancer and age-appropriate communication
 
 ### Claims
-- [Three Arm Rct Pilot Hcp Training Parental Cancer](../claims/three-arm-rct-pilot-hcp-training-parental-cancer.md) [+M]
+- [Three Arm Rct Pilot Hcp Training Parental Cancer](../claims/three-arm-rct-pilot-hcp-training-parental-cancer.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

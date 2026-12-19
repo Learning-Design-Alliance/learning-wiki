@@ -40,7 +40,7 @@ A digitally enhanced lab experiment for determining the electron charge-to-mass 
 
 ### Claims
 - Ar Fine Beam Tube Measurement Accuracy [+M]
-- [Ar Measurement Series Quick Single Student](../claims/ar-measurement-series-quick-single-student.md) [+M]
+- [Ar Measurement Series Quick Single Student](../claims/ar-measurement-series-quick-single-student.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

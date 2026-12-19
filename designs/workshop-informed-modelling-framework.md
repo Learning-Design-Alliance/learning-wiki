@@ -46,7 +46,7 @@ The framework couples educational workshops with a national electricity system m
 
 ### Claims
 - Student Landscape Exclusions Halve Onshore Wind Potential [+M]
-- [Feedback Session Deepens Understanding Trade Offs](../claims/feedback-session-deepens-understanding-trade-offs.md) [+M]
+- [Feedback Session Deepens Understanding Trade Offs](../claims/feedback-session-deepens-understanding-trade-offs.md) [+W]
 - Costly Designs Do Not Guarantee Equity [+M]
 
 ## Sequence

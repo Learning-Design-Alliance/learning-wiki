@@ -19,7 +19,7 @@ Creative handwriting activities replace repetitive copywork with varied, playful
 
 ## Design Implications
 
-Handwriting fluency matters because letter production that is not automatic consumes working memory that could otherwise support composing and spelling [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]; the same logic applies on the production side, where effortful letter formation constrains text generation [Graham, Harris, & Fink show handwriting instruction improves composing quality.](https://doi.org/10.1037/0022-0663.92.4.620) [+S]. Creative variation helps primarily by sustaining engagement and providing multiple encoding channels, but the underlying practice must still be frequent, brief, and feedback-informed.
+Handwriting fluency matters because letter production that is not automatic consumes working memory that could otherwise support composing and spelling [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]; the same logic applies on the production side, where effortful letter formation constrains text generation [Graham, Harris, & Fink show handwriting instruction improves composing quality.](https://doi.org/10.1037/0022-0663.92.4.620) [+S]. Creative variation helps primarily by sustaining engagement and providing multiple encoding channels, but the underlying practice must still be frequent, brief, and feedback-informed.
 
 ### Context
 #### Requirements
@@ -49,7 +49,7 @@ Handwriting fluency matters because letter production that is not automatic cons
 ### Target Learning Goals
 - Procedural fluency: automatic, legible letter formation
 - Letter knowledge: recognition and stroke sequence of graphemes [Longcamp et al. show handwriting practice improves letter recognition.](https://doi.org/10.1016/j.neuropsychologia.2005.01.020) [+M]
-- Composition readiness: freeing working memory for idea generation and spelling [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Composition readiness: freeing working memory for idea generation and spelling [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Motivation: positive orientation toward writing as an activity
 
 ### Instructions

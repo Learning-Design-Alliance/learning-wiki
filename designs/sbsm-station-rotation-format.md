@@ -38,7 +38,7 @@ The SBSM curriculum organizes each of thirty lessons into Warm-up, Workout, and 
 - Confidence in physical activity
 
 ### Claims
-- [Sbsm Teachers Rated Highly Effective Higher Participation](../claims/sbsm-teachers-rated-highly-effective-higher-participation.md) [+M]
+- [Sbsm Teachers Rated Highly Effective Higher Participation](../claims/sbsm-teachers-rated-highly-effective-higher-participation.md) [+W]
 
 ## Patterns Used
 - [Station Rotation Cycle](../patterns/station-rotation-cycle.md): running the Workout segment as small groups rotating on a timed schedule through 4–6 equipment-based physical-task stations, with the warm-up framing and cool-down closing the cycle, adapted to small-space inner-city P.E. classes

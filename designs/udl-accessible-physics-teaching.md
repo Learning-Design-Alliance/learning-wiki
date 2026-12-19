@@ -37,7 +37,7 @@ The article invokes Universal Design for Learning (UDL) as the framing for a key
 - conceptual understanding of physics conveyed through multiple auditory, tactile, and visual channels
 
 ### Claims
-- [Sighted Students Appreciated Tactile Aids](../claims/sighted-students-appreciated-tactile-aids.md) [+M]
+- [Sighted Students Appreciated Tactile Aids](../claims/sighted-students-appreciated-tactile-aids.md) [+W]
 - Convey Board Content Orally Accessible Lectures [+M]
 
 ## Related Designs

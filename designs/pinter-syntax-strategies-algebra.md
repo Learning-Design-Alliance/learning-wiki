@@ -38,7 +38,7 @@ Lesson-level pattern pairing each PINTER phase with strategies: contextual probl
 - mathematical communication skills
 
 ### Claims
-- [Pinter Students Multiple Solution Procedures](../claims/pinter-students-multiple-solution-procedures.md) [+M]
+- [Pinter Students Multiple Solution Procedures](../claims/pinter-students-multiple-solution-procedures.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

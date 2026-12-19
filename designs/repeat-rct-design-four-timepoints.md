@@ -37,8 +37,8 @@ REPeaT is a double-blinded, active-controlled randomized trial conducted and rep
 - Working memory, decision-making, and functional outcomes (academic, social, behavioural, quality of life)
 
 ### Claims
-- [Cogmed Hypothesized Improve Wm Dm Pediatric Tbi](../claims/cogmed-hypothesized-improve-wm-dm-pediatric-tbi.md) [+M]
-- [Wm Gains Hypothesized Transfer Functional Outcomes Tbi](../claims/wm-gains-hypothesized-transfer-functional-outcomes-tbi.md) [+M]
+- [Cogmed Hypothesized Improve Wm Dm Pediatric Tbi](../claims/cogmed-hypothesized-improve-wm-dm-pediatric-tbi.md) [+W]
+- [Wm Gains Hypothesized Transfer Functional Outcomes Tbi](../claims/wm-gains-hypothesized-transfer-functional-outcomes-tbi.md) [+W]
 
 ## Related Designs
 - 

@@ -37,9 +37,9 @@ The paper proposes five key considerations for designing the EJSS teacher dashbo
 - Supporting teachers' diagnosis of student thinking, effort, motivation and class-wide feedback during simulation-based learning
 
 ### Claims
-- [Ejss Dashboard Reveals Vector Angle Misconception](../claims/ejss-dashboard-reveals-vector-angle-misconception.md) [+M]
-- [Ejss Data Reveals Trial And Error Strategy](../claims/ejss-data-reveals-trial-and-error-strategy.md) [+M]
-- [Ejss Attempt Data Localise Direction Difficulties](../claims/ejss-attempt-data-localise-direction-difficulties.md) [+M]
+- [Ejss Dashboard Reveals Vector Angle Misconception](../claims/ejss-dashboard-reveals-vector-angle-misconception.md) [+W]
+- [Ejss Data Reveals Trial And Error Strategy](../claims/ejss-data-reveals-trial-and-error-strategy.md) [+W]
+- [Ejss Attempt Data Localise Direction Difficulties](../claims/ejss-attempt-data-localise-direction-difficulties.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

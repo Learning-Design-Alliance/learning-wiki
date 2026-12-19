@@ -37,8 +37,8 @@ The article describes a four-stage iterative development cycle for its tutorial:
 - foundational quantum mechanics concepts including measurement collapse and superposition
 
 ### Claims
-- [Photon Polarization Basis State Difficulty](../claims/photon-polarization-basis-state-difficulty.md) [+M]
-- [Bob Knows Photon Polarization Difficulty](../claims/bob-knows-photon-polarization-difficulty.md) [+M]
+- [Photon Polarization Basis State Difficulty](../claims/photon-polarization-basis-state-difficulty.md) [+W]
+- [Bob Knows Photon Polarization Difficulty](../claims/bob-knows-photon-polarization-difficulty.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

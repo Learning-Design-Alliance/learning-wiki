@@ -38,7 +38,7 @@ The textbook is "scientific writing learning material that presents multicultura
 
 ### Claims
 - [Anova Significant Difference Multicultural Textbook Scientific Writing](../claims/anova-significant-difference-multicultural-textbook-scientific-writing.md) [+M]
-- [Positive Stakeholder Responses Multicultural Writing Textbook](../claims/positive-stakeholder-responses-multicultural-writing-textbook.md) [+M]
+- [Positive Stakeholder Responses Multicultural Writing Textbook](../claims/positive-stakeholder-responses-multicultural-writing-textbook.md) [+W]
 
 ## Related Designs
 - 

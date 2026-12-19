@@ -13,6 +13,7 @@ generated:
 # Process Artefact Log
 
 > **Element** · [All elements](index.md)
+> **Evidence** · 9 claims (4 for, 4 mixed, 1 against) · 9 studies (4 qualitative, 2 causal, 2 theoretical, 1 design), `q1`–`q2` · 1 of 9 report an effect size · 9 claims rest on one study
 
 ## Description
 

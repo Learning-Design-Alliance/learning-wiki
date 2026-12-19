@@ -19,7 +19,7 @@ Braille texts are tactile reading materials — raised-dot representations of le
 
 ## Design Implications
 
-Braille reading is a serial, tactile process with higher working-memory demands than print reading; text design and instructional sequencing must manage that load [Chunking reduces working memory load.](../claims/chunking-reduces-working-memory-load.md) [+M]. Early, abundant exposure to braille is the strongest predictor of later braille fluency, and braille literacy is strongly associated with academic attainment and employment outcomes for blind adults [+M]. Automatic recognition of braille contractions frees attentional resources for comprehension, mirroring the automaticity–comprehension relationship in print reading [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M].
+Braille reading is a serial, tactile process with higher working-memory demands than print reading; text design and instructional sequencing must manage that load [Chunking reduces working memory load.](../claims/chunking-reduces-working-memory-load.md) [+M]. Early, abundant exposure to braille is the strongest predictor of later braille fluency, and braille literacy is strongly associated with academic attainment and employment outcomes for blind adults [+M]. Automatic recognition of braille contractions frees attentional resources for comprehension, mirroring the automaticity–comprehension relationship in print reading [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W].
 
 ### Context
 #### Requirements

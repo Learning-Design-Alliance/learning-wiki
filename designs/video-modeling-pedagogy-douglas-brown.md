@@ -38,7 +38,7 @@ Video modeling, a pedagogical approach by Douglas Brown, couples computer model 
 - overcoming projectile motion misconceptions
 
 ### Claims
-- [Dynamic Particle Model Refutes Impetus Misconceptions](../claims/dynamic-particle-model-refutes-impetus-misconceptions.md) [+M]
+- [Dynamic Particle Model Refutes Impetus Misconceptions](../claims/dynamic-particle-model-refutes-impetus-misconceptions.md) [+W]
 - Air Drag Negligible Low Velocity Projectile [+M]
 
 ## Patterns Used

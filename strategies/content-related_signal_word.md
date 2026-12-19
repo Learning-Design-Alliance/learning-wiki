@@ -58,7 +58,7 @@ The strategy pairs a conditioned attention signal with low-stakes retrieval: eac
 - Multilingual learners, for whom frequent low-stakes exposure to academic vocabulary is beneficial [~M]
 - Less appropriate for older secondary students, who may find the routine infantilizing and disengage from the vocabulary component [-W]
 - Middle school and upper elementary students, who respond well to ritualized routines while still benefiting from explicit vocabulary building
-- Emergent bilinguals and students with weak word recognition, when words are pre-taught — repeated exposure to salient terms supports the fluency that [frees resources for comprehension](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Emergent bilinguals and students with weak word recognition, when words are pre-taught — repeated exposure to salient terms supports the fluency that [frees resources for comprehension](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Less appropriate for older secondary or adult learners, for whom the routine may feel infantilizing and who need fewer external attention cues [~W]
 
 ### Target Learning Goals

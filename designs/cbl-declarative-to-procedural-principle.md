@@ -40,7 +40,7 @@ The article's stated aim for its case-based e-learning is that "declarative know
 - clinical reasoning and decision making
 
 ### Claims
-- [E Case Questions Three Foci](../claims/e-case-questions-three-foci.md) [+M]
+- [E Case Questions Three Foci](../claims/e-case-questions-three-foci.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

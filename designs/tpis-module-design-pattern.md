@@ -44,7 +44,7 @@ A year-3 optional 10-credit module whose main learning component is "a weekly 3 
 - supporting school pupils' physics learning
 
 ### Claims
-- [Tpis Two Themes Explaining Enjoying Physics](../claims/tpis-two-themes-explaining-enjoying-physics.md) [+M]
+- [Tpis Two Themes Explaining Enjoying Physics](../claims/tpis-two-themes-explaining-enjoying-physics.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

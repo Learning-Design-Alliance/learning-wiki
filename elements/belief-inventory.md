@@ -13,6 +13,7 @@ generated:
 # Belief Inventory
 
 > **Element** · [All elements](index.md)
+> **Evidence** · 11 claims (4 for, 4 mixed, 3 against) · 9 studies (5 qualitative, 2 design, 1 causal, 1 associational), `q1`–`q3` · 0 of 9 report an effect size · 11 claims rest on one study
 
 ## Description
 

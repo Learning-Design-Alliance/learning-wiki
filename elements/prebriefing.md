@@ -13,6 +13,7 @@ generated:
 # Prebriefing
 
 > **Element** · [All elements](index.md)
+> **Evidence** · 15 claims (11 for, 2 mixed, 2 against) · 15 studies (5 causal, 4 review, 3 design, 2 qualitative), `q1`–`q3` · 2 of 15 report an effect size · 14 claims rest on one study
 
 ## Description
 

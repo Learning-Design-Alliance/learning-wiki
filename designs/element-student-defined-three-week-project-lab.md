@@ -39,7 +39,7 @@ A remote lab structured as "a three-week long, student-deﬁned project" offerin
 - analyzing data and answering a self-defined question
 
 ### Claims
-- [Claim Project Lab Learned Most Interviews](../claims/claim-project-lab-learned-most-interviews.md) [+M]
+- [Claim Project Lab Learned Most Interviews](../claims/claim-project-lab-learned-most-interviews.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

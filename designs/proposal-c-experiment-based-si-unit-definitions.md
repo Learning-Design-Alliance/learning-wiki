@@ -39,7 +39,7 @@ Proposal C is the paper's alternative introduction text, built on the premise th
 
 ### Claims
 
-- [Simplifying Proposal C Improved Wording Understanding](../claims/simplifying-proposal-c-improved-wording-understanding.md) [+S]
+- [Simplifying Proposal C Improved Wording Understanding](../claims/simplifying-proposal-c-improved-wording-understanding.md) [+M]
 - [Students modestly preferred Proposal C over Proposal B, and both substantially over Proposal A, for wording clarity and motivation](../claims/students-prefer-proposal-c-over-constants-list.md) [+W]
 - [The authors argue that beginning STEM students grasp units based on experiments more easily than units based on deﬁning constants](../claims/experiment-based-units-easier-for-beginning-students.md) [+W]
 

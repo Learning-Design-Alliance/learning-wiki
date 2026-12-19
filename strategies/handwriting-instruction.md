@@ -16,7 +16,7 @@ generated:
 > **Evidence** · 4 claims (3 for, 1 mixed) · 13 studies (5 causal, 5 quant-synthesis, 2 review, 1 theoretical), `q1`–`q4` · 5 of 13 report an effect size
 
 ## Description
-Handwriting instruction is the explicit, systematic teaching of letter formation, legibility, and writing fluency. It typically progresses from letter formation (stroke direction, starting points) to fluency building (writing letters and words quickly and legibly without conscious attention), so that transcription becomes automatic and working memory is freed for composing [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]. Instruction combines teacher modeling of strokes, guided practice with immediate feedback, and brief distributed fluency sessions.
+Handwriting instruction is the explicit, systematic teaching of letter formation, legibility, and writing fluency. It typically progresses from letter formation (stroke direction, starting points) to fluency building (writing letters and words quickly and legibly without conscious attention), so that transcription becomes automatic and working memory is freed for composing [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]. Instruction combines teacher modeling of strokes, guided practice with immediate feedback, and brief distributed fluency sessions.
 
 ## Design Implications
 
@@ -59,7 +59,7 @@ Handwriting is a transcription skill: when letter production is effortful, worki
 - Less appropriate as a stand-alone intervention for learners whose difficulty stems from motor or perceptual deficits
 
 ### Target Learning Goals
-- Transcription automaticity: producing letters without conscious attention [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Transcription automaticity: producing letters without conscious attention [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Composition quality: freeing working memory for planning, sentence construction, and idea generation
 - Reading support: letter-form learning recruits reading networks and supports letter recognition in early readers [+W]
 - Automatic letter formation and transcription fluency

@@ -46,7 +46,7 @@ An instructional system for laparoscopic partial nephrectomy residency training 
 - [Holography Cbl Higher Satisfaction Self Directed Learning](../claims/holography-cbl-higher-satisfaction-self-directed-learning.md) [+M]
 - [Holography Cbl Critical Thinking Mixed](../claims/holography-cbl-critical-thinking-mixed.md) [+M]
 - [Holography Cbl Better Knowledge Retention](../claims/holography-cbl-better-knowledge-retention.md) [+M]
-- [Mr Hololens Real World Superimposition Argument](../claims/mr-hololens-real-world-superimposition-argument.md) [+M]
+- [Mr Hololens Real World Superimposition Argument](../claims/mr-hololens-real-world-superimposition-argument.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

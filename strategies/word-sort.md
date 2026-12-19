@@ -100,7 +100,7 @@ Word Sorts work by forcing retrieval and elaboration of prior knowledge before a
 - Learners with partial, fragmented prior knowledge — the sort reveals what they already know and exposes gaps [Activation of prior knowledge prepares learners to integrate new information.](../principles/activation.md) [+M]
 - Less suitable for absolute novices with no experiential foothold, who lack material to activate [~W]
 - Elementary to middle school learners in regular word study or spelling instruction
-- Older struggling readers who need foundational literacy support; sorts allow age-appropriate word choices while remediating patterns [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Older struggling readers who need foundational literacy support; sorts allow age-appropriate word choices while remediating patterns [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - English learners, for whom concept sorts connect vocabulary meaning to word form
 - Less appropriate for learners who have already fully automatized the target pattern — sorting known material adds little [~W]
 - Beginning readers working on letter-sound correspondences and short/long vowel patterns [+M]

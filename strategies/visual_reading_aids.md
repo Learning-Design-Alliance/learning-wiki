@@ -19,7 +19,7 @@ Visual reading aids are external supports that reduce the visual and attentional
 
 ## Design Implications
 
-Visual reading aids operate on the principle that decoding and visual tracking consume working memory; reducing that burden leaves more capacity for meaning-making [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]. Their effectiveness varies sharply by type: structural aids (guides, line focus, enlarged spacing) have plausible, modest support, while claims that specific colored overlays treat an underlying "visual stress" syndrome are scientifically contested [~W].
+Visual reading aids operate on the principle that decoding and visual tracking consume working memory; reducing that burden leaves more capacity for meaning-making [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]. Their effectiveness varies sharply by type: structural aids (guides, line focus, enlarged spacing) have plausible, modest support, while claims that specific colored overlays treat an underlying "visual stress" syndrome are scientifically contested [~W].
 
 ### Context
 #### Requirements
@@ -40,7 +40,7 @@ Visual reading aids operate on the principle that decoding and visual tracking c
 - **Finger/pointer tracking**: developmentally appropriate for early readers; fades naturally as fluency develops
 
 ### Target Learners
-- Early readers still automating word recognition, for whom tracking support reduces extraneous load [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Early readers still automating word recognition, for whom tracking support reduces extraneous load [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Learners with documented visual processing or attention difficulties (e.g., ADHD-related place-keeping losses) as an [Accommodations](../elements/accommodations.md) measure
 - Struggling readers in dense informational text, where structural supports function like [Chunking](../principles/chunking.md) of the visual field [Chunking reduces working memory load.](../claims/chunking-reduces-working-memory-load.md) [+M]
 - Less appropriate for fluent readers, where aids add no benefit and may slow reading [-W]

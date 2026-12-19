@@ -412,7 +412,15 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
 - **Rigour is never re-judged in a merge or cleanup** from the entry text.
 - **The load-bearing check** (`check_load_bearing.py`, runbook `eval/load-bearing/README.md`)
   runs in every batch; read a judge's failure before acting on it, and `--dismiss` a checked one.
-- Markers are capped by the claim's recorded evidence (`strength_cap`).
+- Markers are capped by the claim's recorded evidence (`strength_cap`). `scripts/cap_evidence_markers.py --apply`
+  lowers a marker whose claim has since lost the evidence for it (486 on 2026-12-19); it never raises one or changes
+  its direction.
+- **Contract views are projections, never sources of truth** (issue #715, 2026-12-19). `eval/contracts/<id>.yaml`
+  types one page's brief slots, guards, evidence scope, exits and rival explanations for agent reasoning, quoting the
+  page for every slot; `scripts/contract_view.py` validates them against the live page and returns decision records
+  (`refuse`, `excluded`, `elicit`, `untested-default`, `extrapolated`, `evidence-supported-in-scope`). Nothing from a
+  contract is written into frontmatter, and a page edit that removes a quoted passage fails
+  `test_contract_view.py`: update the fixture, not the page, unless the page was wrong.
 - **A claim states how current it is** (maintainer, 2026-10-24, after the wiki's first outside feedback:
   "there is no expiry for research but agents need to know how stale it is"). `scripts/add_currency.py`
   writes `newest_evidence` (year of the newest study cited), `source_checked` (the latest date the

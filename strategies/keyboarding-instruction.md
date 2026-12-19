@@ -19,7 +19,7 @@ Keyboarding instruction teaches learners to type by touch — keys mapped to fin
 
 ## Design Implications
 
-The rationale is cognitive: writing quality depends on working-memory resources, and laborious transcription consumes resources that would otherwise support planning, sentence generation, and revision [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]. Keyboarding is a low-level subskill whose automatization follows the same trajectory as decoding fluency — it must become fast and effortless before higher-level composition benefits. Instruction should therefore prioritize accuracy first and speed second, since speed built on uncorrected error patterns entrenches bad habits that are costly to remediate.
+The rationale is cognitive: writing quality depends on working-memory resources, and laborious transcription consumes resources that would otherwise support planning, sentence generation, and revision [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]. Keyboarding is a low-level subskill whose automatization follows the same trajectory as decoding fluency — it must become fast and effortless before higher-level composition benefits. Instruction should therefore prioritize accuracy first and speed second, since speed built on uncorrected error patterns entrenches bad habits that are costly to remediate.
 
 ### Context
 #### Requirements

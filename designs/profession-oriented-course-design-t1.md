@@ -39,8 +39,8 @@ A reusable course-level design in which a university theoretical physics course 
 - deep content knowledge for teaching
 
 ### Claims
-- [Interview Bonus Points Plgs Valued](../claims/interview-bonus-points-plgs-valued.md) [+M]
-- [Inertial Forces Contexts Conceptual Insights](../claims/inertial-forces-contexts-conceptual-insights.md) [+M]
+- [Interview Bonus Points Plgs Valued](../claims/interview-bonus-points-plgs-valued.md) [+W]
+- [Inertial Forces Contexts Conceptual Insights](../claims/inertial-forces-contexts-conceptual-insights.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

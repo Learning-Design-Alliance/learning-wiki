@@ -38,7 +38,7 @@ An exploratory assignment in which student groups scrape at least 100 digital im
 - examining image metadata for copyright and ownership issues
 
 ### Claims
-- [Dataset Exercise Scrape Metadata Fake Photo Ai](../claims/dataset-exercise-scrape-metadata-fake-photo-ai.md) [+M]
+- [Dataset Exercise Scrape Metadata Fake Photo Ai](../claims/dataset-exercise-scrape-metadata-fake-photo-ai.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

@@ -41,7 +41,7 @@ The article's experimental design used a 9-session gamified experience organised
 - collaborative problem solving
 
 ### Claims
-- [Escape Room Qualitative Motivation Cohesion Engagement](../claims/escape-room-qualitative-motivation-cohesion-engagement.md) [+M]
+- [Escape Room Qualitative Motivation Cohesion Engagement](../claims/escape-room-qualitative-motivation-cohesion-engagement.md) [+W]
 
 ## Patterns Used
 - [Educational Escape Room](../patterns/educational-escape-room.md): stretching the escape-room structure across nine sessions: a thematic route map frames the mission, each station's tasks and puzzles gate progress, and earned badges release the clues needed to solve the riddles

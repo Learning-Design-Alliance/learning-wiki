@@ -30,7 +30,7 @@ Counting All embodies the developmental progression documented in [Cognitively G
 #### Constraints
 - Counting All becomes inefficient and error-prone as numbers grow; learners who remain dependent on it past the point of efficiency fall behind peers who transition to counting on and derived facts [-M] — persistent use signals a need for intervention, not more of the same practice
 - Counting errors compound: miscounting either subset corrupts the total, and learners rarely detect the error [-W]
-- If instruction treats it as the *goal* rather than a waypoint, learners may plateau; the strategy must be deliberately superseded [Automaticity of basic facts frees working memory for higher-level reasoning.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [~M]
+- If instruction treats it as the *goal* rather than a waypoint, learners may plateau; the strategy must be deliberately superseded [Automaticity of basic facts frees working memory for higher-level reasoning.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [~W]
 
 #### Implementation Variability
 - **With objects (direct modeling):** physical counters moved and counted — the canonical form

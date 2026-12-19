@@ -19,7 +19,7 @@ Letter formation activities teach learners how to produce legible letterforms th
 
 ## Design Implications
 
-Handwriting is a complex perceptual-motor skill; explicit modeling plus distributed practice is more effective than incidental exposure [Distributed practice improves retention.](../claims/spaced-practice-improves-retention.md) [+S]. Because each letter's motor plan must be retrieved automatically during composition, formation instruction reduces the working-memory burden of writing [Chunking reduces working memory load.](../claims/chunking-reduces-working-memory-load.md) [+M] — fluent letter production is a prerequisite for higher-quality written composition. Handwriting experience itself supports letter recognition and early reading, particularly when letters are produced rather than only traced or typed [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M].
+Handwriting is a complex perceptual-motor skill; explicit modeling plus distributed practice is more effective than incidental exposure [Distributed practice improves retention.](../claims/spaced-practice-improves-retention.md) [+S]. Because each letter's motor plan must be retrieved automatically during composition, formation instruction reduces the working-memory burden of writing [Chunking reduces working memory load.](../claims/chunking-reduces-working-memory-load.md) [+M] — fluent letter production is a prerequisite for higher-quality written composition. Handwriting experience itself supports letter recognition and early reading, particularly when letters are produced rather than only traced or typed [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W].
 
 ### Context
 #### Requirements
@@ -47,7 +47,7 @@ Handwriting is a complex perceptual-motor skill; explicit modeling plus distribu
 ### Target Learning Goals
 - Procedural skill acquisition: automatic, legible letter production
 - Working-memory offload during composition [Chunking reduces working memory load.](../claims/chunking-reduces-working-memory-load.md) [+M]
-- Letter knowledge supporting early reading and spelling [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Letter knowledge supporting early reading and spelling [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 
 ### Instructions
 1. Model the letter with explicit stroke narration ("start at the top, pull down, then slide back up") — a form of [Think-Aloud](../elements/think-aloud.md) applied to motor skill

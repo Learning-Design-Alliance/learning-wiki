@@ -54,7 +54,7 @@ The strategy operationalizes a core insight from vocabulary research: instructio
 ### Target Learners
 - Upper elementary through high school students, when the gap between conversational and academic vocabulary widens most
 - English learners and students from language-minority backgrounds, who benefit disproportionately from explicit teaching of high-utility academic words [+M]
-- Struggling readers, for whom targeted word knowledge directly frees resources for comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Struggling readers, for whom targeted word knowledge directly frees resources for comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Upper elementary through secondary students who know common words but lack the mature, precise vocabulary of academic language [~M]
 - English learners benefit from explicit Tier Two instruction, though they may need Tier One words re-taught and Tier Three words heavily scaffolded [~M]
 - Struggling readers, for whom broad independent word learning from context is unreliable — direct instruction substitutes for missed incidental learning [~M]

@@ -41,7 +41,7 @@ Making Words converts phonics instruction from passive rule-learning into active
 - **Working with Words block** — Cunningham's Four-Blocks framework embeds Making Words as a daily 10–15 minute routine alongside other word-work activities
 
 ### Target Learners
-- Beginning readers in kindergarten through grade 3 who are consolidating letter–sound correspondences [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Beginning readers in kindergarten through grade 3 who are consolidating letter–sound correspondences [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Struggling readers and students with dyslexia, who benefit from multisensory, explicitly sequenced phonics work [~S]
 - Less appropriate for learners already reading fluently, for whom the activity offers little challenge or new pattern information [~W]
 

@@ -39,7 +39,7 @@ The article presents a model of reform implementation for introductory astronomy
 
 ### Claims
 - Lsci Gains Above National Average [+M]
-- [Epistemological Expectation Mismatches Astronomy](../claims/epistemological-expectation-mismatches-astronomy.md) [+M]
+- [Epistemological Expectation Mismatches Astronomy](../claims/epistemological-expectation-mismatches-astronomy.md) [+W]
 
 ## Related Designs
 

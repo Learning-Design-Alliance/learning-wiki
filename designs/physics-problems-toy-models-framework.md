@@ -39,13 +39,13 @@ The article's organizing framework holds that physics problems act as toy models
 - metacognitive and affective self-understanding
 
 ### Claims
-- [Physics Problems Build Confidence](../claims/physics-problems-build-confidence.md) [+M]
-- [Assumptions Simplify Problem Solving](../claims/assumptions-simplify-problem-solving.md) [+M]
+- [Physics Problems Build Confidence](../claims/physics-problems-build-confidence.md) [+W]
+- [Assumptions Simplify Problem Solving](../claims/assumptions-simplify-problem-solving.md) [+W]
 - Orders Of Approximation Prioritize Factors [+M]
-- [Distinguish Principles From Surface Features](../claims/distinguish-principles-from-surface-features.md) [+M]
-- [Problem Solving Heuristics Experience Built](../claims/problem-solving-heuristics-experience-built.md) [+M]
-- [Diverse Perspectives Enrich Problem Solving](../claims/diverse-perspectives-enrich-problem-solving.md) [+M]
-- [Post Solution Reflection And Mistake Analysis](../claims/post-solution-reflection-and-mistake-analysis.md) [+M]
+- [Distinguish Principles From Surface Features](../claims/distinguish-principles-from-surface-features.md) [+W]
+- [Problem Solving Heuristics Experience Built](../claims/problem-solving-heuristics-experience-built.md) [+W]
+- [Diverse Perspectives Enrich Problem Solving](../claims/diverse-perspectives-enrich-problem-solving.md) [+W]
+- [Post Solution Reflection And Mistake Analysis](../claims/post-solution-reflection-and-mistake-analysis.md) [+W]
 
 ## Related Designs
 - 

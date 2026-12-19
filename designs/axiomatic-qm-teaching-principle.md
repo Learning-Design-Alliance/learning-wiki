@@ -37,7 +37,7 @@ The article's central design principle: present the postulates systematically as
 - understanding the basic postulates and universal formalism of non-relativistic quantum theory
 
 ### Claims
-- [Four Benefits Axiomatic Approach](../claims/four-benefits-axiomatic-approach.md) [+M]
+- [Four Benefits Axiomatic Approach](../claims/four-benefits-axiomatic-approach.md) [+W]
 - Uncertainty Relation Kinematical Ensemble [+M]
 - Atom Open System Quantum Jumps [+M]
 

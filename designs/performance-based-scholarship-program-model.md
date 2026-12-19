@@ -41,8 +41,8 @@ A financial aid intervention in which students are paid at multiple points durin
 - Academic progress measured by credits earned, benchmark attainment, persistence, and degree completion
 
 ### Claims
-- [Pbs Increase Benchmark Meeting Except New York](../claims/pbs-increase-benchmark-meeting-except-new-york.md) [+S]
-- [Pbs Increase First Year Credits Most Sites](../claims/pbs-increase-first-year-credits-most-sites.md) [+S]
+- [Pbs Increase Benchmark Meeting Except New York](../claims/pbs-increase-benchmark-meeting-except-new-york.md) [+M]
+- [Pbs Increase First Year Credits Most Sites](../claims/pbs-increase-first-year-credits-most-sites.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

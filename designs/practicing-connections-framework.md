@@ -39,9 +39,9 @@ The practicing connections framework holds that deep understanding in complex do
 - Adaptive expertise: flexibly applying knowledge in novel contexts
 
 ### Claims
-- [Understanding As Connected Coherent Schemas](../claims/understanding-as-connected-coherent-schemas.md) [+M]
+- [Understanding As Connected Coherent Schemas](../claims/understanding-as-connected-coherent-schemas.md) [+W]
 - Guided Discovery More Effective Than Unguided [+M]
-- [Struggle Before Instruction Prepares For Learning](../claims/struggle-before-instruction-prepares-for-learning.md) [+M]
+- [Struggle Before Instruction Prepares For Learning](../claims/struggle-before-instruction-prepares-for-learning.md) [+W]
 
 ## Related Designs
 

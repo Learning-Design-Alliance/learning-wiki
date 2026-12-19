@@ -13,6 +13,7 @@ generated:
 # Self-Persuasion Exercise
 
 > **Element** · [All elements](index.md)
+> **Evidence** · 11 claims (5 for, 6 mixed) · 13 studies (9 causal, 3 review, 1 quant-synthesis), `q2`–`q4` · 4 of 13 report an effect size · 9 claims rest on one study
 
 ## Description
 

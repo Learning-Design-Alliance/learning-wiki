@@ -38,7 +38,7 @@ The SMART VHV Plus Model is an original framework mapping the acronym to five op
 
 ### Claims
 - [Smart Vhv Plus Model Significant Competency Gain](../claims/smart-vhv-plus-model-significant-competency-gain.md) [+M]
-- [Vhv Qualitative Gaps In Five Domains](../claims/vhv-qualitative-gaps-in-five-domains.md) [+S]
+- [Vhv Qualitative Gaps In Five Domains](../claims/vhv-qualitative-gaps-in-five-domains.md) [+M]
 
 ## Related Designs
 - 

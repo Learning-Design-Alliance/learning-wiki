@@ -19,7 +19,7 @@ Text-to-speech (TTS) tools render digital text as synthesized speech, typically 
 
 ## Design Implications
 
-TTS offloads decoding work so that limited working-memory resources can be directed toward comprehension rather than word recognition [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]. For learners whose decoding is slow or effortful, listening removes a bottleneck that otherwise degrades understanding [Cognitive overload degrades learning.](../claims/cognitive-overload-degrades-learning.md) [+M]. For fluent readers, however, TTS adds little and can interfere: reading and listening simultaneously can create redundancy effects when the audio merely duplicates the on-screen text [Clark, R. C., & Mayer, R. E. (2016)](https://doi.org/10.1002/9781119239086) [~M].
+TTS offloads decoding work so that limited working-memory resources can be directed toward comprehension rather than word recognition [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]. For learners whose decoding is slow or effortful, listening removes a bottleneck that otherwise degrades understanding [Cognitive overload degrades learning.](../claims/cognitive-overload-degrades-learning.md) [+M]. For fluent readers, however, TTS adds little and can interfere: reading and listening simultaneously can create redundancy effects when the audio merely duplicates the on-screen text [Clark, R. C., & Mayer, R. E. (2016)](https://doi.org/10.1002/9781119239086) [~M].
 
 ### Context
 #### Requirements

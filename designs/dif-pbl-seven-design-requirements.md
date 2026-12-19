@@ -41,7 +41,7 @@ From triangulating questionnaire and observation data, the study derives seven i
 - [Sen Anxiety Abstract Numeracy Tasks](../claims/sen-anxiety-abstract-numeracy-tasks.md) [+M]
 - [Conventional Pbl Insufficient Inclusive Classrooms](../claims/conventional-pbl-insufficient-inclusive-classrooms.md) [+M]
 - [Differentiated Instruction Implementation Difficulties](../claims/differentiated-instruction-implementation-difficulties.md) [+M]
-- [Learner Profile Numeracy Observation Differences](../claims/learner-profile-numeracy-observation-differences.md) [+M]
+- [Learner Profile Numeracy Observation Differences](../claims/learner-profile-numeracy-observation-differences.md) [+W]
 
 ## Related Designs
 - 

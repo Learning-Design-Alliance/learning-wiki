@@ -39,7 +39,7 @@ A simulation design merging the world view of many spring-mass systems excited b
 - comparing steady-state amplitudes across damping levels
 
 ### Claims
-- [Existing Resonance Simulations Approximate Static Curves](../claims/existing-resonance-simulations-approximate-static-curves.md) [+M]
+- [Existing Resonance Simulations Approximate Static Curves](../claims/existing-resonance-simulations-approximate-static-curves.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

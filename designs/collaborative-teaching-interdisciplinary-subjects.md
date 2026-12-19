@@ -42,7 +42,7 @@ The article recommends delivering interdisciplinary subjects like PVE through mu
 - [Collaborative Teaching Improves Pve Achievement](../claims/collaborative-teaching-improves-pve-achievement.md) [+M]
 - [Collaborative Teaching Improves Pve Attitudes](../claims/collaborative-teaching-improves-pve-attitudes.md) [+M]
 - [Collaborative Teaching Improves Pve Practical Skills](../claims/collaborative-teaching-improves-pve-practical-skills.md) [+M]
-- [Teacher Perceived Benefits Pve Collaboration](../claims/teacher-perceived-benefits-pve-collaboration.md) [+M]
+- [Teacher Perceived Benefits Pve Collaboration](../claims/teacher-perceived-benefits-pve-collaboration.md) [+W]
 
 ## Related Designs
 - 

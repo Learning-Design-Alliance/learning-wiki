@@ -37,8 +37,8 @@ A pair of black-board lectures given at the Institute of Quantum Optics and Quan
 - understand foundational problems of probability and randomness and the inter-relation between classical and quantum structures
 
 ### Claims
-- [Physics Curricula Lack Deep Probability Course](../claims/physics-curricula-lack-deep-probability-course.md) [+M]
-- [Physics Students High Interest Probability Foundations](../claims/physics-students-high-interest-probability-foundations.md) [+M]
+- [Physics Curricula Lack Deep Probability Course](../claims/physics-curricula-lack-deep-probability-course.md) [+W]
+- [Physics Students High Interest Probability Foundations](../claims/physics-students-high-interest-probability-foundations.md) [+W]
 
 ## Related Designs
 - 

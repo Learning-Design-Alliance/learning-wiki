@@ -37,8 +37,8 @@ The article organizes its case around three educational modalities distinguished
 - development of scientific culture and interest in astronomical research
 
 ### Claims
-- [Maes 2019 Meteor Project First Place State Schools](../claims/maes-2019-meteor-project-first-place-state-schools.md) [+M]
-- [Maes 2018 Astrometrica Finalist Three Scholarships](../claims/maes-2018-astrometrica-finalist-three-scholarships.md) [+M]
+- [Maes 2019 Meteor Project First Place State Schools](../claims/maes-2019-meteor-project-first-place-state-schools.md) [+W]
+- [Maes 2018 Astrometrica Finalist Three Scholarships](../claims/maes-2018-astrometrica-finalist-three-scholarships.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

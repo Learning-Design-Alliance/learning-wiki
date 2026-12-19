@@ -41,7 +41,7 @@ A freely accessible e-learning platform built on Moodle with the H5P module, tra
 - general knowledge, red flags, and patient management
 
 ### Claims
-- [Kolb Cycle Blended Elearning Mapping](../claims/kolb-cycle-blended-elearning-mapping.md) [+M]
+- [Kolb Cycle Blended Elearning Mapping](../claims/kolb-cycle-blended-elearning-mapping.md) [+W]
 
 ## Related Designs
 - 

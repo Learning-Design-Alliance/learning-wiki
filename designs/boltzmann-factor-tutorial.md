@@ -40,7 +40,7 @@ A guided-inquiry tutorial activity for undergraduate statistical mechanics cours
 
 ### Claims
 - [Boltzmann Tutorial Improves Appropriate Use](../claims/boltzmann-tutorial-improves-appropriate-use.md) [+M]
-- [Tutorial Video Appreciation Of Origin](../claims/tutorial-video-appreciation-of-origin.md) [+M]
+- [Tutorial Video Appreciation Of Origin](../claims/tutorial-video-appreciation-of-origin.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

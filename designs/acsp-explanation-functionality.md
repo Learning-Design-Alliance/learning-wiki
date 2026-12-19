@@ -39,7 +39,7 @@ The explanation functionality is an addition to the ACSP applet that lets studen
 - More effective use of the ACSP applet's interactive tools
 
 ### Claims
-- [Pilot Why Explanations Most Requested](../claims/pilot-why-explanations-most-requested.md) [+M]
+- [Pilot Why Explanations Most Requested](../claims/pilot-why-explanations-most-requested.md) [+W]
 - [Acsp Explanation Usage Patterns](../claims/acsp-explanation-usage-patterns.md) [+M]
 
 ## Related Designs

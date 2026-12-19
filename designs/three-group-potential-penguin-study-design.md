@@ -37,8 +37,8 @@ The article proposes a controlled experiment with three groups: two playing Pote
 - explicit understanding of kinetic and potential energy and transfer to Quantum Moves
 
 ### Claims
-- [Hypothesis Dynamic Font Size Facilitates Explicit Understanding](../claims/hypothesis-dynamic-font-size-facilitates-explicit-understanding.md) [+M]
-- [Hypothesis Inter Game Transfer Penguin To Quantum Moves](../claims/hypothesis-inter-game-transfer-penguin-to-quantum-moves.md) [+M]
+- [Hypothesis Dynamic Font Size Facilitates Explicit Understanding](../claims/hypothesis-dynamic-font-size-facilitates-explicit-understanding.md) [+W]
+- [Hypothesis Inter Game Transfer Penguin To Quantum Moves](../claims/hypothesis-inter-game-transfer-penguin-to-quantum-moves.md) [+W]
 
 ## Related Designs
 

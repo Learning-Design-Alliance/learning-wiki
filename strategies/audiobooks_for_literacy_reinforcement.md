@@ -19,7 +19,7 @@ Audiobooks present literature and informational texts in audio form, either alon
 
 ## Design Implications
 
-Audiobooks leverage the auditory channel to deliver rich language input while bypassing the decoding bottleneck that consumes working memory in struggling readers [Automatic word recognition frees cognitive resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]. Comprehension from listening alone is generally comparable to reading for narrative material at moderate difficulty [~M], so the strategy works best as a *reinforcement and access* tool rather than a replacement for independent reading instruction.
+Audiobooks leverage the auditory channel to deliver rich language input while bypassing the decoding bottleneck that consumes working memory in struggling readers [Automatic word recognition frees cognitive resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]. Comprehension from listening alone is generally comparable to reading for narrative material at moderate difficulty [~M], so the strategy works best as a *reinforcement and access* tool rather than a replacement for independent reading instruction.
 
 ### Context
 #### Requirements
@@ -42,7 +42,7 @@ Audiobooks leverage the auditory channel to deliver rich language input while by
 - Variable playback speed and re-listening to support processing-speed differences
 
 ### Target Learners
-- Emerging readers who can comprehend stories beyond their decoding level, keeping them engaged with grade-level ideas while print skills develop [Automatic word recognition frees cognitive resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Emerging readers who can comprehend stories beyond their decoding level, keeping them engaged with grade-level ideas while print skills develop [Automatic word recognition frees cognitive resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - ESL/ELL learners, who benefit from hearing prosody, pronunciation, and intonation modeled while building vocabulary [Dialogic reading improves expressive language.](../claims/dialogic-reading-improves-language-outcomes.md) [+M]
 - Students with print disabilities (dyslexia, visual impairment) for whom audio is an [accommodation](../elements/accommodations.md) that provides equitable access to curriculum
 - Proficient readers, for whom audiobooks primarily add volume of reading and enjoyment rather than new skill [~W]

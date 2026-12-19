@@ -38,7 +38,7 @@ A real-world field deployment in which "For three consecutive weeks, we tested f
 
 ### Claims
 - [Homework Email Versions No Click Rate Difference](../claims/homework-email-versions-no-click-rate-difference.md) [+M]
-- [Ts Drastic Shift Inconsistent Favoured Arm](../claims/ts-drastic-shift-inconsistent-favoured-arm.md) [+M]
+- [Ts Drastic Shift Inconsistent Favoured Arm](../claims/ts-drastic-shift-inconsistent-favoured-arm.md) [+W]
 
 ## Related Designs
 - 

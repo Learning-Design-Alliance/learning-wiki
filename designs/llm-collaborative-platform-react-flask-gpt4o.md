@@ -39,7 +39,7 @@ A web-based collaborative learning platform implemented with React for the front
 - discussion participation
 
 ### Claims
-- [Llm Moderator Mean Latency 1 84 Seconds Simulated](../claims/llm-moderator-mean-latency-1-84-seconds-simulated.md) [+M]
+- [Llm Moderator Mean Latency 1 84 Seconds Simulated](../claims/llm-moderator-mean-latency-1-84-seconds-simulated.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

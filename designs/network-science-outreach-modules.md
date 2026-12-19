@@ -42,7 +42,7 @@ The authors designed seven interactive modules for 30–45 minute outreach sessi
 
 ### Claims
 - [Interactivity Predicts Outreach Module Success](../claims/interactivity-predicts-outreach-module-success.md) [+M]
-- [Friendship Paradox Module Failed](../claims/friendship-paradox-module-failed.md) [-M]
+- [Friendship Paradox Module Failed](../claims/friendship-paradox-module-failed.md) [-W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

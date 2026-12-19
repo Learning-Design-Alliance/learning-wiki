@@ -49,7 +49,7 @@ Fluency in basic facts is a well-documented predictor of later mathematics achie
 
 ### Target Learning Goals
 - Automaticity of basic fact recall — the explicit goal of this strategy
-- Working-memory liberation for complex procedures (multi-digit computation, fractions, algebra) [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M] — the same resource argument applies to fact fluency in math
+- Working-memory liberation for complex procedures (multi-digit computation, fractions, algebra) [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W] — the same resource argument applies to fact fluency in math
 - Long-term retention of facts through spaced retrieval [+S]
 
 ### Instructions

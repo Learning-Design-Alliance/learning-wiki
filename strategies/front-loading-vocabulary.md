@@ -42,7 +42,7 @@ Pre-teaching vocabulary reduces the extraneous cognitive load of decoding unfami
 - **Multimedia pre-teaching** — images, video, or [Act It Out](../elements/act-it-out.md) gestures paired with definitions, leveraging dual channels [Pairing verbal definitions with visual representations supports vocabulary learning.](../claims/dual-coding-improves-learning.md) [+M]
 
 ### Target Learners
-- Beginning readers and English language learners, for whom unfamiliar vocabulary is the dominant barrier to comprehension [Automatic word recognition frees resources for comprehension; unfamiliar vocabulary has the opposite effect.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Beginning readers and English language learners, for whom unfamiliar vocabulary is the dominant barrier to comprehension [Automatic word recognition frees resources for comprehension; unfamiliar vocabulary has the opposite effect.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Learners with limited background knowledge of the topic domain, who lack contextual cues for inferring meanings
 - Less necessary for proficient readers with strong domain knowledge, who can infer most word meanings from context [~W]
 

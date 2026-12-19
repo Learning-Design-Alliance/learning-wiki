@@ -39,7 +39,7 @@ A professional development program designed with 4C/ID and the Ten Steps to teac
 ### Claims
 
 - Five Principles Expert Differentiation [+M]
-- [Four Phases Expert Differentiation](../claims/four-phases-expert-differentiation.md) [+M]
+- [Four Phases Expert Differentiation](../claims/four-phases-expert-differentiation.md) [+W]
 - [Ten Steps design of a workplace PD program is time and resource-intensive, spanning nearly two years for a five-month program](../claims/ten-steps-design-cost-time-intensive.md) [~W]
 
 ## Patterns Used

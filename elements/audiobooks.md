@@ -30,7 +30,7 @@ Audiobooks present written content as narrated audio, giving learners an alterna
 
 ## Design Implications
 
-Listening comprehension and reading comprehension draw on shared language processes, so well-narrated audiobooks can convey complex content to learners who cannot yet decode it themselves [Listening and reading comprehension are strongly correlated, supporting shared underlying language processes.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]. Audiobooks free learners from decoding demands, letting them engage with content above their independent reading level and build vocabulary and world knowledge that later supports reading. However, listening alone does not teach decoding; audiobooks supplement rather than replace reading instruction [~M].
+Listening comprehension and reading comprehension draw on shared language processes, so well-narrated audiobooks can convey complex content to learners who cannot yet decode it themselves [Listening and reading comprehension are strongly correlated, supporting shared underlying language processes.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]. Audiobooks free learners from decoding demands, letting them engage with content above their independent reading level and build vocabulary and world knowledge that later supports reading. However, listening alone does not teach decoding; audiobooks supplement rather than replace reading instruction [~M].
 
 ### Context
 #### Requirements
@@ -69,7 +69,7 @@ Listening comprehension and reading comprehension draw on shared language proces
 - Listening comprehension as a goal in itself (e.g., language learning)
 
 ### Affordances
-- [Cognitive Load Management](../principles/cognitive-load-management.md) — narration removes decoding demands, freeing working memory for meaning-making; this is the same mechanism by which fluent word recognition supports comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- [Cognitive Load Management](../principles/cognitive-load-management.md) — narration removes decoding demands, freeing working memory for meaning-making; this is the same mechanism by which fluent word recognition supports comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - [Chunking](../principles/chunking.md) — chapter and section structure of audiobooks segments content into listenable units; pacing controls let learners set their own segment size
 - [Dual Coding Theory](../theories/dual-coding-theory.md) — pairing audio narration with text or images creates two memory traces; audio-plus-text ("ear reading" with "eye reading") can outperform either alone for struggling readers [+W]
 - [Accessible Vocabulary & Syntax](../principles/accessible-vocabulary-syntax.md) — professional narration supplies pronunciation and prosodic cues that clarify syntax for learners below the text's independent reading level

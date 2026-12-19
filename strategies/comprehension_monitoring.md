@@ -43,7 +43,7 @@ Comprehension monitoring is among the most consistently supported reading strate
 ### Target Learners
 - Upper elementary through adult readers who decode adequately but struggle with meaning-making
 - Struggling readers and readers with weak self-regulation, who benefit most from explicit monitoring instruction ([Palincsar & Brown, 1984](https://doi.org/10.1207/s1532690xci0102_1)) [+S]
-- Less valuable for beginning decoders, whose working memory is consumed by word recognition [automatic word recognition frees resources for comprehension](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Less valuable for beginning decoders, whose working memory is consumed by word recognition [automatic word recognition frees resources for comprehension](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 
 ### Target Learning Goals
 - Reading comprehension of expository and complex narrative text ([Dunlosky et al., 2013](https://doi.org/10.1177/1529100612453266)) [+S]

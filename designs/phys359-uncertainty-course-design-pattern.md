@@ -38,7 +38,7 @@ The 2022 PHYS 359 honors laboratory combined structural elements the authors lin
 
 ### Claims
 
-- [Phys359 2022 Cdpa Jump Design Factors](../claims/phys359-2022-cdpa-jump-design-factors.md) [+M]
+- [Phys359 2022 Cdpa Jump Design Factors](../claims/phys359-2022-cdpa-jump-design-factors.md) [+W]
 - [Students perceived a jump in accountable disciplinary knowledge in the advanced laboratory, describing more authentic, less prescribed work than in previous labs](../claims/adlab-students-perceived-adk-jump-and-authentic-practice.md) [+W]
 
 ## Sequence

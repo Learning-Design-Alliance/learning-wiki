@@ -20,7 +20,7 @@ Phonics instruction teaches the relationships between written letters (graphemes
 
 ## Design Implications
 
-Phonics works because it builds automatic word recognition, which frees limited working-memory resources for comprehension rather than laborious decoding [Automatic word recognition frees cognitive resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]. Meta-analytic evidence shows systematic phonics outperforms non-phonics and incidental approaches, with the largest effects for kindergarten and first-grade learners [Ehri et al. meta-analysis of systematic phonics.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]. Effectiveness depends on explicitness and sequencing: teaching correspondences in isolation without blending practice, or teaching them out of utility order, sharply reduces gains [-M].
+Phonics works because it builds automatic word recognition, which frees limited working-memory resources for comprehension rather than laborious decoding [Automatic word recognition frees cognitive resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]. Meta-analytic evidence shows systematic phonics outperforms non-phonics and incidental approaches, with the largest effects for kindergarten and first-grade learners [Ehri et al. meta-analysis of systematic phonics.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]. Effectiveness depends on explicitness and sequencing: teaching correspondences in isolation without blending practice, or teaching them out of utility order, sharply reduces gains [-M].
 
 ### Context
 #### Requirements

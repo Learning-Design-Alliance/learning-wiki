@@ -39,7 +39,7 @@ A compendium of "tricks of the trade" for teaching qualitative methods in quantu
 - order-of-magnitude estimates and simplified models
 
 ### Claims
-- [Qualitative Qm Examples Higher Enthusiasm](../claims/qualitative-qm-examples-higher-enthusiasm.md) [+M]
+- [Qualitative Qm Examples Higher Enthusiasm](../claims/qualitative-qm-examples-higher-enthusiasm.md) [+W]
 
 ## Related Designs
 - 

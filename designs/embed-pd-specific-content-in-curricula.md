@@ -40,8 +40,8 @@ This principle holds that advanced practitioner curricula should embed personali
 - building therapeutic relationships
 
 ### Claims
-- [Anp Training Lacks Personality Disorder Content](../claims/anp-training-lacks-personality-disorder-content.md) [+S]
-- [Anps Feel Underprepared For Pd Consultations](../claims/anps-feel-underprepared-for-pd-consultations.md) [+S]
+- [Anp Training Lacks Personality Disorder Content](../claims/anp-training-lacks-personality-disorder-content.md) [+M]
+- [Anps Feel Underprepared For Pd Consultations](../claims/anps-feel-underprepared-for-pd-consultations.md) [+M]
 
 ## Related Designs
 - 

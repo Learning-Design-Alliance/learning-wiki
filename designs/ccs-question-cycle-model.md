@@ -39,7 +39,7 @@ The question cycle is the bulletin's model for organizing in-class CCS teaching:
 - conceptual understanding and reasoning rather than recall of answers
 
 ### Claims
-- [Ccs Answer Commitment Boosts Attention](../claims/ccs-answer-commitment-boosts-attention.md) [+M]
+- [Ccs Answer Commitment Boosts Attention](../claims/ccs-answer-commitment-boosts-attention.md) [+W]
 - Ccs Small Group Primes Whole Class Speaking [+M]
 
 ## Sequence

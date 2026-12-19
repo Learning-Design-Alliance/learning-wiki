@@ -31,7 +31,7 @@ Compounds act as a bridge between single-syllable word spelling and general mult
 #### Constraints
 - Requires explicit and systematic instruction; unsystematic word lists or worksheet-only exposure produce weak gains [-M]
 - Compounds are a limited word class — most English multisyllable words are not compounds, so the strategy is an entry point, not a complete spelling program [~M]
-- Learners who have not automatized single-syllable base-word spelling gain little; the strategy presupposes that foundation [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [~M]
+- Learners who have not automatized single-syllable base-word spelling gain little; the strategy presupposes that foundation [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [~W]
 - Some compounds contain reduced or shifted pronunciation (e.g., *cupboard*), which can mislead learners if not addressed explicitly [-W]
 
 #### Implementation Variability

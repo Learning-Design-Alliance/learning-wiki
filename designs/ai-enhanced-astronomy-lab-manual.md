@@ -42,7 +42,7 @@ A comprehensive methodological guide for the pilot laboratory, comprising an int
 - prompt engineering
 
 ### Claims
-- [Genai Astronomy Lab High Engagement Voluntary Continuation](../claims/genai-astronomy-lab-high-engagement-voluntary-continuation.md) [+M]
+- [Genai Astronomy Lab High Engagement Voluntary Continuation](../claims/genai-astronomy-lab-high-engagement-voluntary-continuation.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

@@ -38,8 +38,8 @@ The article proposes the NFLC as a new configuration of collaborative teacher le
 - sharing and disseminating course materials
 
 ### Claims
-- [Learning Occurs Without Pd Intention](../claims/learning-occurs-without-pd-intention.md) [+M]
-- [Nflc Bring Take Consensus Phases](../claims/nflc-bring-take-consensus-phases.md) [+M]
+- [Learning Occurs Without Pd Intention](../claims/learning-occurs-without-pd-intention.md) [+W]
+- [Nflc Bring Take Consensus Phases](../claims/nflc-bring-take-consensus-phases.md) [+W]
 
 ## Related Designs
 - [Communities Of Practice](../principles/communities-of-practice.md)

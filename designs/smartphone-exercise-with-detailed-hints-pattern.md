@@ -40,7 +40,7 @@ Each experimental exercise pairs an open task text (e.g. "Calculatethemomentofin
 - estimating measurement uncertainties
 
 ### Claims
-- [Survey Motivation Interest Positive Reports Criticized](../claims/survey-motivation-interest-positive-reports-criticized.md) [+M]
+- [Survey Motivation Interest Positive Reports Criticized](../claims/survey-motivation-interest-positive-reports-criticized.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

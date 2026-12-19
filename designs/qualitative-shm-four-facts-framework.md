@@ -38,7 +38,7 @@ The article proposes analyzing simple harmonic motion qualitatively using only k
 - graphical analysis of motion under a varying force
 
 ### Claims
-- [Qualitative Shm Analysis Reveals Features Weak Math Students](../claims/qualitative-shm-analysis-reveals-features-weak-math-students.md) [+M]
+- [Qualitative Shm Analysis Reveals Features Weak Math Students](../claims/qualitative-shm-analysis-reveals-features-weak-math-students.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

@@ -37,7 +37,7 @@ The intervention arm consists of two 4-day "low-dose" onsite BEmONC training cou
 - BEmONC knowledge and skills at 80% or higher competence level
 
 ### Claims
-- [Ldhf Vs Trad Cluster Rct Protocol](../claims/ldhf-vs-trad-cluster-rct-protocol.md) [+M]
+- [Ldhf Vs Trad Cluster Rct Protocol](../claims/ldhf-vs-trad-cluster-rct-protocol.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

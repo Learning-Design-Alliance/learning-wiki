@@ -39,8 +39,8 @@ The article's organizing framework: teaching time through a didactic process in 
 - development of the sense of historical time
 
 ### Claims
-- [Chronological Foundation For Historical Time](../claims/chronological-foundation-for-historical-time.md) [+M]
-- [Historical Time From Age Five](../claims/historical-time-from-age-five.md) [+M]
+- [Chronological Foundation For Historical Time](../claims/chronological-foundation-for-historical-time.md) [+W]
+- [Historical Time From Age Five](../claims/historical-time-from-age-five.md) [+W]
 
 ## Related Designs
 - 

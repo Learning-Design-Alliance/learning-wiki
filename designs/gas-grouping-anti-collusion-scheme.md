@@ -37,7 +37,7 @@ The GAS is the article's core anti-collusion design for distanced online testing
 - valid measurement of learning outcomes in remote online exams
 
 ### Claims
-- [Theorem1 Collusion Gain Upper Bound](../claims/theorem1-collusion-gain-upper-bound.md) [+M]
+- [Theorem1 Collusion Gain Upper Bound](../claims/theorem1-collusion-gain-upper-bound.md) [+W]
 - [Dot Final Exam Collusion Gain Three Orders Reduction](../claims/dot-final-exam-collusion-gain-three-orders-reduction.md) [+M]
 
 ## Sequence

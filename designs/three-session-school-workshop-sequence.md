@@ -41,7 +41,7 @@ The workshop design consists of three 90-minute sessions during school hours, us
 - Developing informed, expressed perspectives on energy transition choices
 
 ### Claims
-- [Feedback Session Deepens Understanding Trade Offs](../claims/feedback-session-deepens-understanding-trade-offs.md) [+M]
+- [Feedback Session Deepens Understanding Trade Offs](../claims/feedback-session-deepens-understanding-trade-offs.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

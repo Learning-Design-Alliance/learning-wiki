@@ -39,7 +39,7 @@ sources:
 - підготовка до практичної діяльності
 
 ### Claims
-- [Project Method Leading Computer Simulation Physics](../claims/project-method-leading-computer-simulation-physics.md) [+M]
+- [Project Method Leading Computer Simulation Physics](../claims/project-method-leading-computer-simulation-physics.md) [+W]
 
 ## Related Designs
 - 

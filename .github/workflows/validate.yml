@@ -35,6 +35,11 @@ jobs:
       # that has drifted from disk is worse than none: that side reads it as
       # fact and has nothing to check it against. Nothing else notices, since
       # a stale index is valid JSON about a wiki that no longer exists.
+      # Contract views (issue #715): the fixtures' quotations still stand on their pages, and the positive and
+      # negative cases hold.
+      - name: Contract view tests
+        run: python3 scripts/test_contract_view.py
+
       - name: Generated indexes are current
         run: |
           python3 scripts/build_reverse_index.py --check

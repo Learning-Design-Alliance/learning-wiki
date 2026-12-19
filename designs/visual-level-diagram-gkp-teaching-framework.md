@@ -39,7 +39,7 @@ The article organises a two-hour session around a sequence of visual level diagr
 - understand quantum error correction concepts: encoding, syndrome measurement, decoding, logical vs physical errors
 
 ### Claims
-- [Gkp Session Cs Prerequisites Only](../claims/gkp-session-cs-prerequisites-only.md) [+M]
+- [Gkp Session Cs Prerequisites Only](../claims/gkp-session-cs-prerequisites-only.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

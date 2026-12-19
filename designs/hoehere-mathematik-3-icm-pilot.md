@@ -39,7 +39,7 @@ The pilot inverted the topic of differential equation systems (about three lectu
 - Mastering differential equation systems through application and practice in the in-person phase
 
 ### Claims
-- [Icm Pilot Most Students Watched Videos](../claims/icm-pilot-most-students-watched-videos.md) [+M]
+- [Icm Pilot Most Students Watched Videos](../claims/icm-pilot-most-students-watched-videos.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

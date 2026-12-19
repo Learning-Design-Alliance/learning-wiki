@@ -13,6 +13,7 @@ generated:
 # Belief Reframing Message
 
 > **Element** · [All elements](index.md)
+> **Evidence** · 15 claims (9 for, 5 mixed, 1 against) · 7 studies (4 causal, 2 design, 1 theoretical), `q1`–`q3` · 3 of 7 report an effect size · 15 claims rest on one study
 
 ## Description
 

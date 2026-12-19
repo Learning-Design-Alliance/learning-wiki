@@ -13,6 +13,7 @@ generated:
 # Prototyping
 
 > **Element** · [All elements](index.md)
+> **Evidence** · 11 claims (4 for, 6 mixed, 1 against) · 9 studies (4 design, 2 associational, 1 causal, 1 review, 1 qualitative), `q1`–`q3` · 1 of 9 report an effect size · 11 claims rest on one study
 
 ## Description
 

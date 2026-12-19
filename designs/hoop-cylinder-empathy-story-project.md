@@ -38,7 +38,7 @@ An example student submission from an algebra-based introductory physics course:
 - deepening physics knowledge of rolling motion through creative contemplation
 
 ### Claims
-- [Positive Feedback Extra Credit Physics Humanities Projects](../claims/positive-feedback-extra-credit-physics-humanities-projects.md) [+M]
+- [Positive Feedback Extra Credit Physics Humanities Projects](../claims/positive-feedback-extra-credit-physics-humanities-projects.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

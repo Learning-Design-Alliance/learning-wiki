@@ -39,7 +39,7 @@ A network of remote laboratories operated by partner UIS in Bucaramanga, Colombi
 - remote data acquisition and analysis
 
 ### Claims
-- [La Conga Remote Labs Low Bandwidth Proof Of Concept](../claims/la-conga-remote-labs-low-bandwidth-proof-of-concept.md) [+M]
+- [La Conga Remote Labs Low Bandwidth Proof Of Concept](../claims/la-conga-remote-labs-low-bandwidth-proof-of-concept.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

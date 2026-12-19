@@ -39,8 +39,8 @@ SBI's theoretical framework is "an elaboration of schema theory" guided by cogni
 - procedural flexibility in selecting solution methods
 
 ### Claims
-- [Sbi Improves Proportional Problem Solving Posttest](../claims/sbi-improves-proportional-problem-solving-posttest.md) [+S]
-- [Sbi Retention Proportional Problem Solving 9 Weeks](../claims/sbi-retention-proportional-problem-solving-9-weeks.md) [+S]
+- [Sbi Improves Proportional Problem Solving Posttest](../claims/sbi-improves-proportional-problem-solving-posttest.md) [+M]
+- [Sbi Retention Proportional Problem Solving 9 Weeks](../claims/sbi-retention-proportional-problem-solving-9-weeks.md) [+M]
 - [Sbi No Effect Gmade Process Applications](../claims/sbi-no-effect-gmade-process-applications.md) [~M]
 
 ## Patterns Used

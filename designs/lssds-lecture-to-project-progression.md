@@ -40,7 +40,7 @@ A program-level instructional pattern in which an intensive school moves gradual
 
 ### Claims
 - [Lssds Time Allocation Lectures Labs Projects](../claims/lssds-time-allocation-lectures-labs-projects.md) [+M]
-- [Lssds Four Student Diverse Project Groups](../claims/lssds-four-student-diverse-project-groups.md) [+M]
+- [Lssds Four Student Diverse Project Groups](../claims/lssds-four-student-diverse-project-groups.md) [+W]
 
 ## Patterns Used
 - [Research-Integrated Teaching](../patterns/research-integrated-teaching.md): sequencing the school from lecture-settled foundations through hands-on lab practice into faculty-mentored group projects that produce authentic analyses of real data problems

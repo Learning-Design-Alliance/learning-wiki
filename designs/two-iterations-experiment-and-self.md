@@ -38,7 +38,7 @@ The course framework centers on two complementary iteration cycles. The first is
 - lifelong learning skills such as organization, collaboration, and persistence
 
 ### Claims
-- [Taylor Feedback Struggle Reframe](../claims/taylor-feedback-struggle-reframe.md) [+M]
+- [Taylor Feedback Struggle Reframe](../claims/taylor-feedback-struggle-reframe.md) [+W]
 - [Reflections Focus Organization Collaboration Persistence](../claims/reflections-focus-organization-collaboration-persistence.md) [+M]
 
 ## Patterns Used

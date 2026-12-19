@@ -20,7 +20,7 @@ Read-alouds involve an educator reading a text aloud to learners, often pausing 
 
 ## Design Implications
 
-Read-alouds work by removing the decoding burden so working memory is freed for comprehension, and by making expert thinking visible through think-aloud modeling [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]. Their effectiveness depends heavily on interactivity: dialogic read-alouds with deliberate pauses, questions, and vocabulary elaboration outperform straight reading aloud [Dialogic reading improves expressive language.](../claims/dialogic-reading-improves-language-outcomes.md) [+S]. Text selection and discussion quality matter as much as the reading itself — skilled facilitation turns a passive listening session into an active comprehension experience.
+Read-alouds work by removing the decoding burden so working memory is freed for comprehension, and by making expert thinking visible through think-aloud modeling [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]. Their effectiveness depends heavily on interactivity: dialogic read-alouds with deliberate pauses, questions, and vocabulary elaboration outperform straight reading aloud [Dialogic reading improves expressive language.](../claims/dialogic-reading-improves-language-outcomes.md) [+S]. Text selection and discussion quality matter as much as the reading itself — skilled facilitation turns a passive listening session into an active comprehension experience.
 
 ### Context
 #### Requirements

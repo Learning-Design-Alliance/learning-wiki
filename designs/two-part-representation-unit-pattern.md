@@ -40,7 +40,7 @@ A curricular pattern for large enrollment courses: a two-part unit (one 75-minut
 
 ### Claims
 - [Representation Unit Positive Reactions](../claims/representation-unit-positive-reactions.md) [+M]
-- [Notecard Activity Representation Themes](../claims/notecard-activity-representation-themes.md) [+M]
+- [Notecard Activity Representation Themes](../claims/notecard-activity-representation-themes.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

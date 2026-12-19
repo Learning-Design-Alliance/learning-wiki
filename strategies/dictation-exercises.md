@@ -19,7 +19,7 @@ Dictation exercises ask learners to listen to spoken language and transcribe it 
 
 ## Design Implications
 
-Dictation is a form of retrieval practice applied to the sound–spelling system: each word must be reconstructed from a degraded acoustic trace rather than copied [Spaced retrieval practice produces durable retention.](../claims/spaced-retrieval-improves-retention.md) [+M]. Because transcription requires simultaneous listening, segmenting, and writing, the task is working-memory intensive; texts must be short and delivered in manageable chunks [Chunking reduces working memory load.](../claims/chunking-reduces-working-memory-load.md) [+S]. For beginning readers, accurate transcription practice strengthens automatic word recognition, which in turn frees cognitive resources for comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M].
+Dictation is a form of retrieval practice applied to the sound–spelling system: each word must be reconstructed from a degraded acoustic trace rather than copied [Spaced retrieval practice produces durable retention.](../claims/spaced-retrieval-improves-retention.md) [+M]. Because transcription requires simultaneous listening, segmenting, and writing, the task is working-memory intensive; texts must be short and delivered in manageable chunks [Chunking reduces working memory load.](../claims/chunking-reduces-working-memory-load.md) [+S]. For beginning readers, accurate transcription practice strengthens automatic word recognition, which in turn frees cognitive resources for comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W].
 
 ### Context
 #### Requirements
@@ -41,7 +41,7 @@ Dictation is a form of retrieval practice applied to the sound–spelling system
 - **Self-dictation**: learners record themselves or use apps (e.g., [ReadTheory](https://www.readtheory.org)-style tools, or spaced-repetition apps like [Anki](https://apps.ankiweb.net) with audio cloze cards) for independent practice
 
 ### Target Learners
-- Beginning readers and emergent writers building phoneme–grapheme mappings [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Beginning readers and emergent writers building phoneme–grapheme mappings [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Second-language learners developing listening decoding and orthographic knowledge
 - Learners with dyslexia or processing-speed challenges benefit from partial dictation and extended time ([Accommodations](../elements/accommodations.md)); full-speed verbatim dictation is counterproductive for them [~M]
 

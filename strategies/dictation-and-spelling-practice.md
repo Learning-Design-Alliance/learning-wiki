@@ -19,7 +19,7 @@ Dictation and spelling practice asks learners to write words, phrases, or senten
 
 ## Design Implications
 
-Spelling practice works because producing a word from memory requires learners to map phonemes onto graphemes and to retrieve stored orthographic patterns, a process that consolidates word-specific knowledge [Ehri's phase theory of word reading](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]. Meta-analytic evidence shows formal spelling instruction produces reliable gains in spelling and modest gains in reading, with explicit, structured programs outperforming informal exposure [Graham & Santangelo meta-analysis] [+S]. The feedback loop is essential: dictation without immediate comparison to the correct form risks rehearsing and cementing errors.
+Spelling practice works because producing a word from memory requires learners to map phonemes onto graphemes and to retrieve stored orthographic patterns, a process that consolidates word-specific knowledge [Ehri's phase theory of word reading](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]. Meta-analytic evidence shows formal spelling instruction produces reliable gains in spelling and modest gains in reading, with explicit, structured programs outperforming informal exposure [Graham & Santangelo meta-analysis] [+S]. The feedback loop is essential: dictation without immediate comparison to the correct form risks rehearsing and cementing errors.
 
 ### Context
 #### Requirements
@@ -42,14 +42,14 @@ Spelling practice works because producing a word from memory requires learners t
 - **Digital adaptive spelling** (e.g., Nessy, Read Naturally) adjusts word difficulty to learner performance
 
 ### Target Learners
-- Beginning readers in the full alphabetic phase, once basic letter-sound correspondences are known [Ehri's phase theory of word reading](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Beginning readers in the full alphabetic phase, once basic letter-sound correspondences are known [Ehri's phase theory of word reading](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Struggling readers and spellers who need explicit, structured orthographic practice; structured dictation is a core component of programs like Orton-Gillingham
 - Older learners with weak spelling who benefit from morphological and etymological pattern instruction rather than phonics alone
 - Less appropriate for learners who already spell a pattern accurately — continued practice on mastered words wastes time [~M]
 
 ### Target Learning Goals
 - Orthographic representation: storing word-specific spellings in memory
-- Automatic word recognition, which frees resources for comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+M]
+- Automatic word recognition, which frees resources for comprehension [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W]
 - Encoding accuracy: correct spelling in independent writing
 - Phoneme-grapheme mapping: applying sound-letter knowledge to new words
 

@@ -29,7 +29,7 @@ Effective questioning converts passive reception into generative processing: ans
 - Follow-up probes ("Why?", "How does that compare to…?") that press for reasoning, not just answers
 
 #### Constraints
-- Default wait time in classrooms is often under one second, which reliably reduces the length and quality of student responses [Increasing wait time improves the quality of student responses.](../claims/increasing-wait-time-improves-response-quality.md) [+S]
+- Default wait time in classrooms is often under one second, which reliably reduces the length and quality of student responses [Increasing wait time improves the quality of student responses.](../claims/increasing-wait-time-improves-response-quality.md) [+M]
 - Rapid-fire low-level recall questioning can feel punitive and suppress participation, particularly for anxious learners [~M]
 - Questions pitched far above learners' current knowledge produce guessing rather than reasoning; effectiveness depends on calibration to prior knowledge [~M]
 - Calling only on volunteers systematically skews formative information toward the most confident learners [-M]
@@ -54,7 +54,7 @@ Effective questioning converts passive reception into generative processing: ans
 ### Instructions
 1. **Open with activation questions** — pose one or two questions that surface what learners already know or believe about the topic ([Activation](activation.md)).
 2. **Ask at the right cognitive level** — favor "why," "how," "predict," and "compare" questions over yes/no or pure recall; reserve recall questions for checking prerequisites.
-3. **Wait** — hold 3–5 seconds of silence after asking, and after a learner answers, before responding [Increasing wait time improves the quality of student responses.](../claims/increasing-wait-time-improves-response-quality.md) [+S].
+3. **Wait** — hold 3–5 seconds of silence after asking, and after a learner answers, before responding [Increasing wait time improves the quality of student responses.](../claims/increasing-wait-time-improves-response-quality.md) [+M].
 4. **Distribute responses** — use think-pair-share, cold call with norms of safety, or response systems so all learners answer, not just volunteers.
 5. **Probe for reasoning** — follow answers with "What makes you say that?" or "How would that work if…?" to elicit [articulation](../elements/articulation.md) of underlying thinking.
 6. **Act on the answers** — treat responses as formative data; reteach or re-sequence when answers reveal misconceptions [Assessment for learning improves achievement.](../claims/assessment-for-learning-improves-achievement.md) [+S].

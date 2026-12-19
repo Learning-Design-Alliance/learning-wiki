@@ -40,7 +40,7 @@ Groups of three to four students drop a ball with a water bottle balanced on top
 
 ### Claims
 - Ball Bounce Minimum Intermediate Bottle Mass [+M]
-- [Student Groups Reveal Bounce Minimum](../claims/student-groups-reveal-bounce-minimum.md) [+M]
+- [Student Groups Reveal Bounce Minimum](../claims/student-groups-reveal-bounce-minimum.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

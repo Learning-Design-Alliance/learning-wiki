@@ -39,8 +39,8 @@ A Unity game-engine prototype in which users explore an architectural precedent 
 - building composition and assemblage knowledge
 
 ### Claims
-- [Abstract Concepts Vr Precedent Faster Assemblage](../claims/abstract-concepts-vr-precedent-faster-assemblage.md) [+M]
-- [Snap Features Improve Assemblage Completion](../claims/snap-features-improve-assemblage-completion.md) [+M]
+- [Abstract Concepts Vr Precedent Faster Assemblage](../claims/abstract-concepts-vr-precedent-faster-assemblage.md) [+W]
+- [Snap Features Improve Assemblage Completion](../claims/snap-features-improve-assemblage-completion.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

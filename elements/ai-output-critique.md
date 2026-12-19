@@ -13,6 +13,7 @@ generated:
 # AI Output Critique
 
 > **Element** · [All elements](index.md)
+> **Evidence** · 16 claims (7 for, 5 mixed, 4 against) · 19 studies (5 qualitative, 5 design, 4 theoretical, 3 causal, 2 review), `q1`–`q3` · 0 of 19 report an effect size · 13 claims rest on one study
 
 ## Description
 

@@ -13,6 +13,7 @@ generated:
 # Field Teaching Practicum
 
 > **Element** · [All elements](index.md)
+> **Evidence** · 14 claims (7 for, 3 mixed, 4 against) · 13 studies (7 causal, 3 associational, 2 qualitative, 1 quant-synthesis), `q1`–`q3` · 2 of 13 report an effect size · 13 claims rest on one study
 
 ## Description
 
