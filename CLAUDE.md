@@ -425,7 +425,11 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
   `scripts/draft_contracts.py` drafts each with one model and keeps it only when it passes the fixture tests and a
   second model finds every item faithful to the passage it quotes; a page that fails gets none and is listed in
   `eval/contracts/drafting.ndjson`. All are `review.status: unreviewed` and name their models under `drafted_by`.
-  Re-draft one whose page changed with `--pages <kind/slug> --redo`; never a pilot.
+  Re-draft one whose page changed with `--pages <kind/slug> --redo`; never a pilot. **Issue #717 (2026-12-19)** added,
+  as optional fields: slot premise kinds and brief provenance (an unobserved value never settles a guard on an
+  observation slot), minimal sufficient premises with a counterexample, activity roles and reactive reads, claim
+  transport in composition kept apart from the workflow check, `menu()`, `consequences()` and stop kinds
+  (`eval/contracts/REVIEW-717.md` says what the pages still leave open).
 - **Each claim's evidence scope is an index, never frontmatter** (`claim-index/<xx>.ndjson`, 2026-12-19; CLAUDE.md
   proposals 1 and 3, applied at the maintainer's request). `scripts/build_claim_index.py` (run by `build_indexes.py`,
   `--check` in CI) writes, per claim, one row per coded study result: variable, outcome, timing, direction, design,

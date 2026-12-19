@@ -27,6 +27,16 @@ exclude every value). Unknown is never replaced with a typical value.
     python3 scripts/contract_view.py --check                    # validate every fixture against the pages
     python3 scripts/contract_view.py --decide worked-examples full-brief
     python3 scripts/contract_view.py --compose worked-examples:met_local_criterion mastery-learning
+    python3 scripts/contract_view.py --menu worked-examples full-brief
+    python3 scripts/contract_view.py --edit worked-examples full-brief timing=delayed
+
+Issue #717 adds, all optional so every fixture stays valid: a slot's `premise` (constraint, context,
+observation, choice) and a brief's `provenance` per value, so an elicited, defaulted or assumed value never
+settles a guard on an observation slot; inclusion-minimal sufficient premise sets and a counterexample for
+every unresolved guard; an action's `roles` (instructional, informational, evidential) and `observation`
+(what is read, when, whether reading it is reactive); `history_dependent` actions, for which a fixed-sequence
+contrast is not transported; a view's `criterion.match`, so composition reports claim transport separately
+from the workflow check; `loop.stops` by kind; and `menu()` and `consequences()`.
 
 Eligibility does not establish benefit, an in-scope evidence reference does not establish that a policy
 is optimal, and passing a local criterion does not establish mastery; the decision record keeps the three
@@ -50,6 +60,19 @@ ROLES = {"theory", "principle", "operation", "design", "programme"}
 STATUSES = {"evidence-supported", "untested"}
 EXIT_KINDS = {"continue", "met_local_criterion", "alternate_route", "time_or_attempt_limit", "decline", "unknown"}
 SOURCE_STATES = {"unfilled", "assumption", "not-elicited"}
+# issue #717. What kind of premise a slot is: a hard normative or feasibility constraint, an empirical or contextual
+# premise, an observation of the learner, or a local choice by the designer or learner.
+PREMISES = {"constraint", "context", "observation", "choice"}
+# Where a brief's value came from. Only an observation settles a guard on an observation slot; an elicited answer, a
+# published context-matched default or an assumption can fill a proposal, never validate an unobserved learner state.
+PROVENANCE = {"observed", "elicited", "public-default", "assumption"}
+# What an activity does: changes later capability, discriminates explanations or changes the next action, or bears
+# on a scoped claim. Not interchangeable, and they may coexist.
+ROLES_OF_ACTIVITY = {"instructional", "informational", "evidential"}
+READ_WHEN = {"before", "during", "after"}
+# Why a loop may stop. Distinct: information no longer changes a feasible decision; sufficient criterion-specific
+# evidence; budget or consent exhausted; advance with the unresolved gap recorded.
+STOP_KINDS = {"no-decision-change", "sufficient-evidence", "budget-or-consent", "advance-with-gap"}
 CAUSAL_KINDS = {"causal", "quant-synthesis"}
 MARKER = re.compile(r"^[+~\-][SMW]$")
 
@@ -160,10 +183,71 @@ def evaluate(contract: dict, pred, brief: dict) -> tuple:
 
 # ---------------------------------------------------------------- decisions
 
+def settling_brief(contract: dict, brief: dict) -> tuple:
+    """(brief, unobserved): the brief a hard guard may be settled by. A value on an `observation` slot whose
+    provenance is not `observed` (elicited, a public default, an assumption) is set aside: it may fill a
+    proposal, but it does not validate a learner condition nobody observed. Values with no stated provenance
+    are taken as given. Assumptions on such a slot are kept only to detect a contradiction."""
+    prov = brief.get("provenance") or {}
+    out = {"values": dict(brief.get("values") or {}), "assumptions": dict(brief.get("assumptions") or {})}
+    unobserved = []
+    for slot, s in (contract.get("slots") or {}).items():
+        if s.get("premise") != "observation":
+            continue
+        if slot in out["values"] and prov.get(slot, "observed") != "observed":
+            unobserved.append(slot)
+            given = out["values"].pop(slot)
+            given = set(given if isinstance(given, list) else [given])
+            if given - set(s["domain"]):
+                out["values"][slot] = sorted(given)          # still inconsistent: a refusal, not an elicitation
+        if slot in out["assumptions"] and slot not in out["values"]:
+            assumed = out["assumptions"].pop(slot)
+            unobserved.append(slot)
+            assumed = set(assumed if isinstance(assumed, list) else [assumed])
+            if not assumed & set(s["domain"]):
+                out["assumptions"][slot] = sorted(assumed)
+    return out, sorted(set(unobserved))
+
+
+def premise_sets(contract: dict, pred, brief: dict, limit: int = 6) -> dict:
+    """For a guard the brief leaves unknown: inclusion-minimal sets of further premises (slot = value, each
+    within what the brief admits) that would make it hold, and one completion compatible with the brief under
+    which it fails. Inclusion-minimal is not smallest or cheapest, and several sets can each be minimal."""
+    slots = sorted(pred_slots(pred))
+    sets = {sl: sorted(admissible(contract, brief, sl)) for sl in slots}
+    open_slots = [sl for sl in slots if len(sets[sl]) > 1]
+    fixed = {sl: sets[sl][0] for sl in slots if len(sets[sl]) == 1}
+
+    def holds_all(partial: dict) -> bool:
+        rest = [sl for sl in open_slots if sl not in partial]
+        return all(holds(pred, {**fixed, **partial, **dict(zip(rest, combo))})
+                   for combo in itertools.product(*(sets[sl] for sl in rest)))
+
+    found = []
+    for k in range(1, len(open_slots) + 1):
+        for subset in itertools.combinations(open_slots, k):
+            for combo in itertools.product(*(sets[sl] for sl in subset)):
+                cand = dict(zip(subset, combo))
+                if any(all(cand.get(x) == v for x, v in f.items()) for f in found):
+                    continue                                   # contains a smaller sufficient set
+                if holds_all(cand):
+                    found.append(cand)
+    counter = None
+    for combo in itertools.product(*(sets[sl] for sl in open_slots)):
+        if not holds(pred, {**fixed, **dict(zip(open_slots, combo))}):
+            counter = dict(zip(open_slots, combo))
+            break
+    return {"sufficient": found[:limit], "more": max(0, len(found) - limit), "minimal": "by inclusion",
+            "counterexample": counter}
+
+
 def decide(contract: dict, brief: dict) -> dict:
     """A decision record: per action, the guard verdict, what is missing, the evidence in and out of scope,
     and one category: refuse, excluded, elicit, untested-default, extrapolated, evidence-supported-in-scope."""
     record = {"contract": contract["contract"], "brief": brief.get("id"), "actions": {}, "constraints": {}}
+    shown = brief
+    brief, unobserved = settling_brief(contract, brief)
+    record["set_aside"] = unobserved
     refused = False
     for cid, c in (contract.get("constraints") or {}).items():
         verdict, missing = evaluate(contract, c["require"], brief)
@@ -173,11 +257,21 @@ def decide(contract: dict, brief: dict) -> dict:
     for aid, a in contract["actions"].items():
         verdict, missing = evaluate(contract, a.get("guard"), brief)
         row = {"guard": verdict, "missing": missing, "status": a["status"], "in_scope": [], "out_of_scope": [],
-               "next_observation": a.get("next_observation")}
+               "next_observation": a.get("next_observation"), "roles": a.get("roles") or [],
+               "observation": a.get("observation"), "qualifications": []}
+        if verdict == "unknown":
+            row["premises"] = premise_sets(contract, a.get("guard"), brief)
+        gslots = pred_slots(a.get("guard"))
+        row["set_aside"] = [sl for sl in unobserved if sl in gslots]
         for ev in a.get("evidence", []):
             sv, sm = evaluate(contract, ev.get("scope"), brief)
             ref = {"claim": ev["claim"], "marker": ev["marker"], "contrast": ev.get("contrast"), "scope": sv,
-                   "missing": sm}
+                   "missing": sm, "comparator": ev.get("comparator")}
+            if sv == "true" and a.get("history_dependent") and ev.get("design") != "adaptive":
+                # a standalone or fixed-sequence contrast does not warrant an effect for an adaptive policy
+                sv = ref["scope"] = "not-transported"
+                ref["reason"] = "the branch depends on the learner's history; the cited contrast is not of an adaptive policy"
+                row["qualifications"].append(f"{ev['claim']}: fixed-sequence or standalone contrast, adaptive policy not tested")
             (row["in_scope"] if sv == "true" else row["out_of_scope"]).append(ref)
         if refused or verdict == "inconsistent":
             row["category"] = "refuse"
@@ -198,6 +292,8 @@ def decide(contract: dict, brief: dict) -> dict:
                             "result": "discriminable" if d.get("discriminating") else "non-identified",
                             "rivals": d["rivals"], "discriminating": d.get("discriminating")}
                            for d in contract.get("diagnoses", [])]
+    record["stopping"] = stopping(contract)
+    record["provenance"] = {sl: (shown.get("provenance") or {}).get(sl, "given") for sl in (shown.get("values") or {})}
     record["note"] = ("Eligibility is not benefit, an in-scope reference is not policy optimality, and a met local "
                       "criterion is not mastery.")
     return record
@@ -210,7 +306,8 @@ def compose(a: dict, exit_id: str, b: dict) -> dict:
     satisfy B's entry predicate. Each modelled record is evaluated as a brief over B's slots."""
     ex = a["exits"][exit_id]
     if not ex.get("records"):
-        return {"verdict": "unknown", "reason": f"{a['contract']}:{exit_id} models no output records"}
+        return {"verdict": "unknown", "reason": f"{a['contract']}:{exit_id} models no output records",
+                "claims": claim_transport(ex, b)}
     verdicts = []
     for rec in ex["records"]:
         v, missing = evaluate(b, b.get("entry"), {"values": rec})
@@ -219,7 +316,114 @@ def compose(a: dict, exit_id: str, b: dict) -> dict:
     verdict = ("true" if vs == {"true"} else "false" if "false" in vs else "inconsistent" if "inconsistent" in vs
                else "unknown")
     return {"verdict": verdict, "asserts_criterion": ex.get("asserts_criterion", False),
-            "counterexamples": [{"record": r, "verdict": v, "missing": m} for v, m, r in verdicts if v != "true"]}
+            "counterexamples": [{"record": r, "verdict": v, "missing": m} for v, m, r in verdicts if v != "true"],
+            "claims": claim_transport(ex, b),
+            "note": "A workflow check only: an exit satisfying the next entry does not establish comparable "
+                    "measurement, a new outcome, transfer or a combined effect."}
+
+
+def claim_transport(ex: dict, b: dict) -> dict:
+    """Whether a criterion claim made at A's exit carries into B's criterion (issue #717): every field B names
+    in `criterion.match` (target, horizon, actor, assistance, representation...) must be recorded on every
+    exit record and equal B's, or the transport is unknown (ask for a bridging observation) or mismatched."""
+    crit = b.get("criterion") or {}
+    fields = crit.get("match") or []
+    if not fields:
+        return {"transport": "not-declared", "reason": f"{b.get('contract')} names no criterion fields to match"}
+    if not ex.get("asserts_criterion"):
+        return {"transport": "none", "reason": "this exit asserts no criterion, so there is no claim to carry"}
+    missing, mismatched = set(), set()
+    for rec in ex.get("records") or []:
+        for f in fields:
+            if f not in rec or rec[f] in (None, "unknown"):
+                missing.add(f)
+            elif f in (crit.get("values") or {}) and rec[f] not in crit["values"][f]:
+                mismatched.add(f)
+    if mismatched:
+        return {"transport": "mismatched", "fields": sorted(mismatched),
+                "reason": "the earlier criterion differs on these; it cannot stand for the later one"}
+    if missing:
+        return {"transport": "unknown", "fields": sorted(missing),
+                "reason": "not recorded at the exit; a bridging observation under the later criterion is needed"}
+    return {"transport": "matched", "fields": fields,
+            "reason": "the recorded criterion fields match; this still says nothing about a combined effect"}
+
+
+def stopping(contract: dict) -> dict:
+    """The stop rules a loop states, by kind, or the nontermination flag. Kept apart from exits: stopping
+    diagnosis is not establishing a criterion, and a stop may still require a later observation."""
+    loop = contract.get("loop")
+    if loop is None:
+        return {"loop": False}
+    return {"loop": True, "stops": [{"kind": x.get("kind"), "requires": x.get("requires")} for x in loop.get("stops") or []],
+            "budget_slot": loop.get("budget_slot"), "nontermination_possible": bool(loop.get("nontermination_possible"))}
+
+
+# ---------------------------------------------------------------- decision menu and edit consequences
+
+def menu(contract: dict, brief: dict) -> dict:
+    """A small set of context-feasible candidates for the designer or learner to choose among, not a ranking:
+    every action the brief does not exclude or refuse, each with its cited comparator and scope, what is
+    missing, the provenance of what it read, its roles and observation, the exits, and the rivals still open."""
+    rec = decide(contract, brief)
+    open_rivals = [d for d in rec["diagnoses"] if d["result"] == "non-identified"]
+    items = []
+    for aid, r in rec["actions"].items():
+        if r["category"] in ("excluded", "refuse"):
+            continue
+        a = contract["actions"][aid]
+        items.append({"action": aid, "category": r["category"], "missing": r["missing"],
+                      "premises": r.get("premises"), "set_aside": r["set_aside"],
+                      "read": {sl: rec["provenance"].get(sl, "absent") for sl in sorted(pred_slots(a.get("guard")))},
+                      "evidence": [{"claim": e["claim"], "comparator": e.get("comparator") or "as the claim states",
+                                    "contrast": e["contrast"]} for e in r["in_scope"]],
+                      "extrapolated_from": [e["claim"] for e in r["out_of_scope"]],
+                      "roles": r["roles"], "observation": r["observation"], "qualifications": r["qualifications"],
+                      "next_observation": r["next_observation"]})
+    return {"contract": contract["contract"], "brief": brief.get("id"), "candidates": items,
+            "exits": sorted((contract.get("exits") or {}).keys()), "open_rivals": open_rivals,
+            "stopping": rec["stopping"],
+            "note": "Alternatives for a person to choose among, not a best action. Eligibility is not "
+                    "effectiveness, an in-scope reference is not optimality, and a score is not mastery."}
+
+
+def consequences(contract: dict, before: dict, after: dict) -> dict:
+    """What a design edit does to the evidence (issue #717): per action, the category before and after, the
+    cited evidence that no longer applies and the slot changes responsible, what still applies, and the
+    observation that would restore a lost reference. An edit to a slot nothing reads changes nothing."""
+    a_rec, b_rec = decide(contract, before), decide(contract, after)
+    bv, av = before.get("values") or {}, after.get("values") or {}
+    changed = sorted(k for k in set(bv) | set(av) if bv.get(k) != av.get(k))
+    out = {}
+    for aid, act in contract["actions"].items():
+        reads = pred_slots(act.get("guard")) | set().union(*(pred_slots(e.get("scope")) for e in act.get("evidence", [])))
+        lost = [e["claim"] for e in a_rec["actions"][aid]["in_scope"]
+                if e["claim"] not in {x["claim"] for x in b_rec["actions"][aid]["in_scope"]}]
+        kept = [e["claim"] for e in b_rec["actions"][aid]["in_scope"]
+                if e["claim"] in {x["claim"] for x in a_rec["actions"][aid]["in_scope"]}]
+        gained = [e["claim"] for e in b_rec["actions"][aid]["in_scope"] if e["claim"] not in kept]
+        relevant = sorted(set(changed) & reads)
+        restore = {}
+        for e in act.get("evidence", []):
+            if e["claim"] in lost:
+                restore[e["claim"]] = {sl: sorted(contract["slots"][sl]["domain"]) if not e.get("scope") else
+                                       sorted(next((p["in"] for p in _leaves(e["scope"]) if p["slot"] == sl), []))
+                                       for sl in sorted(pred_slots(e.get("scope")) & set(changed))}
+        out[aid] = {"before": a_rec["actions"][aid]["category"], "after": b_rec["actions"][aid]["category"],
+                    "changed_slots_read": relevant, "no_longer_applies": lost, "still_applies": kept,
+                    "newly_applies": gained, "restore_with": restore,
+                    "next_observation": act.get("next_observation") if lost else None}
+    return {"contract": contract["contract"], "changed": changed, "actions": out}
+
+
+def _leaves(pred) -> list:
+    if not pred:
+        return []
+    if "slot" in pred:
+        return [pred]
+    if "not" in pred:
+        return []                       # a negated condition names what to avoid, not a value to restore
+    return [x for p in pred.get("all", []) + pred.get("any", []) for x in _leaves(p)]
 
 
 # ---------------------------------------------------------------- instantiation
@@ -323,6 +527,8 @@ def validate(contract: dict, root: Path = WIKI_ROOT, check_text: bool = True) ->
                             f"domain is local and must say local: true")
         if not s.get("domain"):
             errs.append(f"{cid}.slots.{name}: needs a nonempty domain")
+        if s.get("premise") is not None and s["premise"] not in PREMISES:
+            errs.append(f"{cid}.slots.{name}: premise must be one of {sorted(PREMISES)}")
         errs += check_source(s.get("source"), secs, f"{cid}.slots.{name}", check_text)
     known = set(slots)
 
@@ -335,6 +541,22 @@ def validate(contract: dict, root: Path = WIKI_ROOT, check_text: bool = True) ->
             errs.append(f"{where}: status must be one of {sorted(STATUSES)}")
         errs += slot_refs(a.get("guard"), where)
         errs += check_source(a.get("source"), secs, where, check_text)
+        roles = a.get("roles")
+        if roles is not None and (not isinstance(roles, list) or set(roles) - ROLES_OF_ACTIVITY):
+            errs.append(f"{where}: roles must be a list from {sorted(ROLES_OF_ACTIVITY)}")
+        obs = a.get("observation")
+        if obs is not None:
+            if not isinstance(obs, dict):
+                errs.append(f"{where}.observation: must be a mapping")
+            else:
+                if obs.get("when") not in READ_WHEN:
+                    errs.append(f"{where}.observation: when must be one of {sorted(READ_WHEN)} (what is read, "
+                                f"and when relative to the action)")
+                if not isinstance(obs.get("reactive"), bool):
+                    errs.append(f"{where}.observation: reactive must be true or false (does taking it change later performance?)")
+                errs += [f"{where}.observation: reads unknown slot {x!r}" for x in obs.get("reads") or [] if x not in known]
+                if obs.get("source") is not None:
+                    errs += check_source(obs.get("source"), secs, f"{where}.observation", check_text)
         guard_slots = pred_slots(a.get("guard"))
         # decision 0006: every guard shows failure as well as success
         if guard_slots:
@@ -371,6 +593,15 @@ def validate(contract: dict, root: Path = WIKI_ROOT, check_text: bool = True) ->
         if x.get("asserts_criterion") and x.get("kind") != "met_local_criterion":
             errs.append(f"{where}: a {x.get('kind')} exit cannot assert that the criterion was met")
     loop = contract.get("loop")
+    for i, st in enumerate((loop or {}).get("stops") or []):
+        if st.get("kind") not in STOP_KINDS:
+            errs.append(f"{cid}.loop.stops[{i}]: kind must be one of {sorted(STOP_KINDS)}")
+        errs += check_source(st.get("source"), secs, f"{cid}.loop.stops[{i}]", check_text)
+    crit = contract.get("criterion")
+    if crit is not None:
+        if not crit.get("match"):
+            errs.append(f"{cid}.criterion: names no fields to match")
+        errs += check_source(crit.get("source"), secs, f"{cid}.criterion", check_text)
     if loop is not None and not loop.get("budget_slot") and not loop.get("nontermination_possible"):
         errs.append(f"{cid}.loop: a loop needs a budget slot or must say nontermination_possible: true")
     if loop and loop.get("budget_slot") and loop["budget_slot"] not in known:
@@ -383,10 +614,17 @@ def validate(contract: dict, root: Path = WIKI_ROOT, check_text: bool = True) ->
         if len(d.get("rivals") or []) < 2:
             errs.append(f"{cid}.diagnoses[{i}]: a diagnosis separates at least two rival explanations")
         errs += check_source(d.get("source"), secs, f"{cid}.diagnoses[{i}]", check_text)
+    for i, d in enumerate(contract.get("diagnoses") or []):
+        by = d.get("by_action")
+        if by and "informational" not in ((contract.get("actions") or {}).get(by, {}).get("roles") or []):
+            errs.append(f"{cid}.diagnoses[{i}]: by_action {by!r} must be an action with the informational role")
     for b in contract.get("briefs") or []:
         for s in list(b.get("values", {})) + list(b.get("assumptions", {})):
             if s not in known:
                 errs.append(f"{cid}.briefs.{b.get('id')}: unknown slot {s!r}")
+        for s, pv in (b.get("provenance") or {}).items():
+            if s not in known or pv not in PROVENANCE:
+                errs.append(f"{cid}.briefs.{b.get('id')}: provenance {s}: {pv!r} (slots and {sorted(PROVENANCE)})")
         if not b.get("label"):
             errs.append(f"{cid}.briefs.{b.get('id')}: a brief is an invented test case and must say so in label")
     return errs, warns
@@ -406,6 +644,9 @@ def main():
     g.add_argument("--check", action="store_true", help="validate every fixture against the live pages")
     g.add_argument("--decide", nargs=2, metavar=("CONTRACT", "BRIEF"))
     g.add_argument("--compose", nargs=2, metavar=("A:EXIT", "B"))
+    g.add_argument("--menu", nargs=2, metavar=("CONTRACT", "BRIEF"), help="the feasible candidates, for choosing")
+    g.add_argument("--edit", nargs=3, metavar=("CONTRACT", "BRIEF", "SLOT=VALUE"),
+                   help="what changing one brief value does to the evidence each action can use")
     a = ap.parse_args()
     if a.check:
         bad = 0
@@ -432,6 +673,19 @@ def main():
         if brief is None:
             sys.exit(f"no brief {a.decide[1]!r} in {a.decide[0]}")
         print(json.dumps(decide(c, brief), indent=2, ensure_ascii=False))
+        return
+    if a.menu or a.edit:
+        cid, bid = (a.menu or a.edit)[:2]
+        c = load(cid)
+        brief = next((b for b in c.get("briefs") or [] if b["id"] == bid), None)
+        if brief is None:
+            sys.exit(f"no brief {bid!r} in {cid}")
+        if a.menu:
+            print(json.dumps(menu(c, brief), indent=2, ensure_ascii=False))
+        else:
+            k, _, v = a.edit[2].partition("=")
+            after = {**brief, "values": {**(brief.get("values") or {}), k: v}}
+            print(json.dumps(consequences(c, brief, after), indent=2, ensure_ascii=False))
         return
     aid, xid = a.compose[0].split(":", 1)
     print(json.dumps(compose(load(aid), xid, load(a.compose[1])), indent=2, ensure_ascii=False))

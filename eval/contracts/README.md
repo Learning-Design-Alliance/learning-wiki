@@ -60,7 +60,45 @@ Recorded in each fixture's `gaps:` and left unknown rather than invented:
 - **One non-identification** stated by the page itself: mastery learning's "passes the gate, then fails the next
   unit" has three rivals that one observation does not separate.
 
+## The follow-up review (issue #717)
+
+Optional fields, so every earlier fixture and draft stays valid; [REVIEW-717.md](REVIEW-717.md) says what was
+already covered, what was added and what the pages still leave open.
+
+- **Premises.** A slot says what kind of premise it is (`premise: constraint | context | observation | choice`),
+  and a brief may say where each value came from (`provenance: observed | elicited | public-default | assumption`).
+  A value on an observation slot that nobody observed is set aside: it can fill a proposal, never settle a hard
+  guard. An unresolved guard returns its inclusion-minimal sufficient premise sets (minimal by inclusion, not
+  cheapest; several may exist) and one completion compatible with the brief under which it fails.
+- **Roles.** An action may say what it does (`roles: instructional | informational | evidential`) and what it
+  reads (`observation: {reads, when: before | during | after, reactive}`); a reactive read, such as a retrieval
+  attempt, is declared rather than assumed neutral.
+- **Composition without composed claims.** A view may name the fields its criterion must match
+  (`criterion.match`). `compose` reports the workflow check and, separately, whether a criterion claim carries:
+  matched, unknown (ask for a bridging observation) or mismatched. A `history_dependent` action does not take a
+  fixed-sequence or standalone contrast as evidence for the adaptive policy.
+- **Menu and edits.** `menu()` lists the feasible candidates with their comparators, scope, missing inputs, the
+  provenance of what they read, roles, exits and open rivals: alternatives, not a ranking. `consequences()` says
+  what a brief edit does to the evidence each action can use, and what would restore it; an edit to a field
+  nothing reads changes nothing.
+- **Stopping.** `loop.stops` names why a loop may stop (`no-decision-change`, `sufficient-evidence`,
+  `budget-or-consent`, `advance-with-gap`), each quoting the page; a page with no stop rule keeps
+  `nontermination_possible`.
+
+```bash
+python3 scripts/contract_view.py --menu worked-examples withheld-brief
+python3 scripts/contract_view.py --edit worked-examples full-brief timing=delayed
+```
+
+## Beyond the three pilots
+
+Every converted principle and pattern page gets a view drafted by `scripts/draft_contracts.py` (maintainer,
+2026-12-19): one model drafts it from the page, and it is kept only when it passes the fixture tests and a second
+model finds every item faithful to its quotation. These carry `drafted_by` and stay `review.status: unreviewed`.
+A page that fails gets none and is listed in `drafting.ndjson`; `--stale` (run in every batch) re-drafts a view
+whose page has moved on, or removes it.
+
 ## Not done, on purpose
 
-No content migration, no new claim, no structured storage on pages, no new dependency. A fourth fixture, or a
-change to the spec's pattern grammar, is the maintainer's call.
+No content migration, no new claim, no structured storage on pages, no new dependency. A change to the spec's
+pattern grammar belongs to learning-design-spec.

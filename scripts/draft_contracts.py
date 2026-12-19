@@ -110,6 +110,15 @@ VALIDATION RULES the draft must pass:
   a guard false -> excluded; a guard unknown (a slot it reads is missing) -> elicit; eligible and status untested
   -> untested-default; eligible, evidence-supported, and every evidence scope predicate true for the brief ->
   evidence-supported-in-scope; eligible but no evidence scope covers the brief -> extrapolated.
+- Issue #717 fields, as in the examples. Give every slot a `premise`: constraint (a hard normative or feasibility
+  condition), context (an empirical or contextual premise), observation (something observed of the learner) or
+  choice (a local designer or learner choice). Give every action `roles` from instructional, informational,
+  evidential. Where an action reads a response, add `observation: {{reads: [slots], when: before|during|after,
+  reactive: true|false, source: ...}}`, reactive true for a retrieval attempt or another read that changes later
+  performance. Mark `history_dependent: true` on a branch that depends on the learner's earlier responses. Where
+  the page states why a loop stops, list `loop.stops` with kinds no-decision-change, sufficient-evidence,
+  budget-or-consent or advance-with-gap, each quoting the page; never invent one. Where the page names what a
+  criterion is checked against, add `criterion: {{match: [fields], source: ...}}`.
 - Do not write `revision`, `review` or `drafted_by`; they are added for you. Write `contract: {cid}`, `view: {view}`,
   and `role: {role}`.
 
@@ -139,6 +148,8 @@ def gate(c: dict) -> list:
     if not acts:
         errs.append("no actions")
     for aid, a in acts.items():
+        if not (isinstance(a.get("source"), dict) and a["source"].get("quote")):
+            errs.append(f"actions.{aid}: an action must quote the page that proposes it; drop it if the page does not")
         if not a.get("next_observation"):
             errs.append(f"actions.{aid}: names no next_observation")
         if a.get("status") == "evidence-supported" and not a.get("evidence"):
@@ -185,11 +196,17 @@ def verify(c: dict, page: str, model: str, key: str) -> tuple:
     from scripts.eval import openrouter_client as oc
     from scripts.eval.jsonutil import extract_json
     body = {k: c.get(k) for k in ("slots", "constraints", "actions", "diagnoses") if c.get(k)}
+    # an item that says it is an assumption or unfilled quotes nothing, so there is nothing to check it against
+    for k in ("slots", "constraints"):
+        body[k] = {n: v for n, v in (body.get(k) or {}).items()
+                   if not (isinstance(v, dict) and isinstance(v.get("source"), dict) and "state" in v["source"])}
     gen = oc.generate(model, "You check a derived document for faithfulness to its source. Reply with JSON only.",
                       VERIFY.format(contract=yaml.safe_dump(body, sort_keys=False, allow_unicode=True, width=120),
                                     page=page[:60000]), key, max_tokens=3000, temperature=0)
     d = extract_json(gen.raw_text) or {}
-    probs = [f"{x.get('item')}: a second reader found the quote does not support it: {x.get('why')}"
+    probs = [f"{x.get('item')}: a second reader found the quote does not support it: {x.get('why')} Quote a "
+             f"passage that does say it; if the page never does, give the item `source: {{state: assumption, note: "
+             f"...}}` (or unfilled / not-elicited) and say so, or drop the item"
              for x in d.get("unsupported") or [] if isinstance(x, dict)]
     return probs, gen.cost_usd or 0
 
