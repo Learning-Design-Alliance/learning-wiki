@@ -421,6 +421,18 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
   (`refuse`, `excluded`, `elicit`, `untested-default`, `extrapolated`, `evidence-supported-in-scope`). Nothing from a
   contract is written into frontmatter, and a page edit that removes a quoted passage fails
   `test_contract_view.py`: update the fixture, not the page, unless the page was wrong.
+- **Each claim's evidence scope is an index, never frontmatter** (`claim-index/<xx>.ndjson`, 2026-12-19; CLAUDE.md
+  proposals 1 and 3, applied at the maintainer's request). `scripts/build_claim_index.py` (run by `build_indexes.py`,
+  `--check` in CI) writes, per claim, one row per coded study result: variable, outcome, timing, direction, design,
+  setting, duration, age, expertise, knowledge type, population band and the effect sizes the cell prints, as
+  printed (`claim-index/SCHEMA.json`). Values are the evidence cells', `?` kept; `population_band` is derived by
+  rule from the coded age and the entry's own words (`unknown` where they do not say). A cell counts for an entry
+  whose text has changed only if it was read from the full article under the same anchor or from the abstract of
+  the DOI the entry still cites (`build_claim_index.current`), and `code_evidence_axes.py` does not pay to re-code
+  those. Each new cell record names its coder (`coder: {model, prompt}`). The MCP `search` takes `scope` (claims
+  with one coded result matching every field) and `fetch` returns a claim's scope. It is a model's coding, for
+  finding and filtering, never a citation: agreement per field is in `eval/claim-index/AGREEMENT.md`
+  (`claim_index_agreement.py`, `check_population_band.py`), and `human-sample.csv` waits for a person.
 - **A claim states how current it is** (maintainer, 2026-10-24, after the wiki's first outside feedback:
   "there is no expiry for research but agents need to know how stale it is"). `scripts/add_currency.py`
   writes `newest_evidence` (year of the newest study cited), `source_checked` (the latest date the
@@ -502,10 +514,13 @@ cannot answer today, so the tool falls back to keywords, markers or regexes ther
 1. **Expose the evidence cells per claim**, in frontmatter or a compact index, recording the coder
    (model and prompt version) and an agreement check against a human-coded sample. Today the cells are
    a model's labels with no reference, so they can find candidates but cannot be cited as evidence.
+   **Applied 2026-12-19 as `claim-index/`** (see the standing rule under *Evidence on claim pages*), with a
+   two-model agreement check; the human-coded sample is prepared and not yet coded.
 2. **A per-claim effect field**: design variable, direction, outcome and timing.
 3. **A structured population field** that can say post-secondary, workplace or MOOC. The cells code
    `L.age`, which says only `adult`; `evidence-dimensions.json` defines `population_band`, but no cell
-   codes it, and the claim's `n:` is free text and usually empty.
+   codes it, and the claim's `n:` is free text and usually empty. **Applied 2026-12-19** as a rule-derived
+   `population_band` in `claim-index/`, checked against a model on samples it was not tuned on.
 4. **A `moderated_by` edge**, so a boundary condition ("for novices only") is not found only in prose.
 5. **Same-study backlinks** between claims split from one study, so a practice decrement and a retention
    gain from the same experiment are linked by more than a shared source entry.
@@ -1709,6 +1724,7 @@ ld-wiki/
   reverse-index.json ← generated: which pages point AT each page (see The reverse index below)
   wiki-index.json    ← generated: id + kind + title per page, for the design-spec side (see The wiki index below)
   wiki-index/        ← generated: the same page records, sharded as <kind>/<xx>.ndjson (see the standing rules)
+  claim-index/       ← generated: each claim's coded evidence scope and printed effect sizes, per study result
   evidence-scales.json ← what q3 / i2 / n= mean, as data (read by agents and by the docs hook)
   evidence-dimensions.json ← the shared dimensions of evidence and design (learner state, goal, outcome, ...)
   evidence.md        ← generated: the state of the wiki's evidence (build_evidence_report.py)
@@ -1751,6 +1767,7 @@ ld-wiki/
     page_identity.py   ← stable `id:`/`aliases:` for the kinds design docs point at (see below)
     build_reverse_index.py ← who points at this page, as shippable data (see below)
     build_wiki_index.py ← the resolution table learning-design-spec reads (see below)
+    build_claim_index.py ← claim-index/: each claim's coded scope and printed effects (see Evidence on claim pages)
     check_evidence_markers.py ← claim citations carrying no [±~][SMW] marker (see below)
     evidence_rollup.py ← distinct-study roll-ups behind the evidence profiles and evidence.md
     add_evidence_profile.py ← the `> **Evidence** ·` line on pages that cite claims

@@ -70,6 +70,8 @@ GENERATED = [
     "wiki-index.json",
     "wiki-index/*/*.ndjson",   # the same page records, sharded (build_wiki_index.page_shards)
     "situation-index.json",
+    "claim-index/*.ndjson",     # per-claim scope and effects (build_claim_index, run by build_indexes)
+    "claim-index/SCHEMA.json",
 ]
 REGENERATE = [
     ["scripts/build_indexes.py"],

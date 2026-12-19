@@ -437,8 +437,9 @@ def main():
     # the evidence-dimensions tags, for the MCP `situations` tool and the site's
     # "Design for a situation" pages.
     # checks.md is the fifth: how claims are checked and how far each check has reached.
+    # claim-index/ is the sixth: each claim's coded scope and printed effect sizes, per finding.
     for generated in ("build_reverse_index.py", "build_wiki_index.py", "build_evidence_report.py",
-                      "build_situation_index.py", "build_check_report.py"):
+                      "build_situation_index.py", "build_check_report.py", "build_claim_index.py"):
         # check=True: a generator that crashes must stop the run, not leave last
         # run's file in place looking current (build_reverse_index, 2026-10-09).
         subprocess.run([_sys.executable, str(Path(__file__).parent / generated)],

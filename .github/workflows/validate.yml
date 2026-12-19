@@ -39,6 +39,8 @@ jobs:
       # negative cases hold.
       - name: Contract view tests
         run: python3 scripts/test_contract_view.py
+      - name: Claim index tests
+        run: python3 scripts/test_claim_index.py
 
       - name: Generated indexes are current
         run: |
@@ -47,6 +49,7 @@ jobs:
           python3 scripts/build_evidence_report.py --check
           python3 scripts/build_check_report.py --check
           python3 scripts/build_situation_index.py --check
+          python3 scripts/build_claim_index.py --check
           python3 scripts/build_indexes.py --check
 
       # The curated tier with mkdocs, the long tail with build_longtail.py, and the
