@@ -34,6 +34,7 @@ source are the evidence.
 
     python3 scripts/build_claim_index.py           # write claim-index/
     python3 scripts/build_claim_index.py --check   # exit 1 when the committed copy is stale
+    python3 scripts/build_claim_index.py --coverage  # how much of each field is stated, and the effect sizes
 """
 import argparse
 import collections
@@ -304,10 +305,33 @@ def render(shards: dict) -> dict:
     return files
 
 
+def coverage() -> dict:
+    """What the committed index covers: claims, findings, how often each field is stated, and effect sizes."""
+    claims = sorted(p.stem for p in (WIKI_ROOT / "claims").glob("*.md") if p.stem != "index")
+    recs = [json.loads(l) for p in sorted(OUT.glob("*.ndjson")) for l in p.read_text(encoding="utf-8").splitlines()]
+    rows = [dict(zip(ROW, r)) for rec in recs for r in rec["f"]]
+    n = len(rows) or 1
+    effects = [dict(zip(EFFECT_ROW, e)) for r in rows for e in r["effects"]]
+    metrics = collections.Counter(e["metric"] for e in effects)
+    return {
+        "claims": len(claims), "claims_indexed": len(recs), "findings": len(rows),
+        "stated": {f: round(sum(1 for r in rows if r[f] not in ("?", "unknown", None)) / n, 3) for f in FIELDS},
+        "basis": dict(collections.Counter(r["basis"] for r in rows)),
+        "quote_checked": round(sum(1 for r in rows if r["quote_ok"]) / n, 3),
+        "findings_with_effect": round(sum(1 for r in rows if r["effects"]) / n, 3),
+        "effects": len(effects), "effects_in_page": sum(1 for e in effects if e["in_page"]),
+        "effects_with_ci": sum(1 for e in effects if e["ci"]), "effect_metrics": dict(metrics.most_common()),
+    }
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--check", action="store_true")
+    ap.add_argument("--coverage", action="store_true", help="what the committed index covers, as JSON")
     a = ap.parse_args()
+    if a.coverage:
+        print(json.dumps(coverage(), indent=1))
+        return
     files = render(build())
     if a.check:
         have = {p.name: p.read_text(encoding="utf-8") for p in list(OUT.glob("*.ndjson")) + list(OUT.glob("SCHEMA.json"))} if OUT.exists() else {}

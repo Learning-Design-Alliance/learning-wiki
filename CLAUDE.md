@@ -420,7 +420,12 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
   page for every slot; `scripts/contract_view.py` validates them against the live page and returns decision records
   (`refuse`, `excluded`, `elicit`, `untested-default`, `extrapolated`, `evidence-supported-in-scope`). Nothing from a
   contract is written into frontmatter, and a page edit that removes a quoted passage fails
-  `test_contract_view.py`: update the fixture, not the page, unless the page was wrong.
+  `test_contract_view.py`: update the fixture, not the page, unless the page was wrong. **Beyond the three pilots
+  every converted principle and pattern page gets one** (maintainer, 2026-12-19: no pilot review, no human review):
+  `scripts/draft_contracts.py` drafts each with one model and keeps it only when it passes the fixture tests and a
+  second model finds every item faithful to the passage it quotes; a page that fails gets none and is listed in
+  `eval/contracts/drafting.ndjson`. All are `review.status: unreviewed` and name their models under `drafted_by`.
+  Re-draft one whose page changed with `--pages <kind/slug> --redo`; never a pilot.
 - **Each claim's evidence scope is an index, never frontmatter** (`claim-index/<xx>.ndjson`, 2026-12-19; CLAUDE.md
   proposals 1 and 3, applied at the maintainer's request). `scripts/build_claim_index.py` (run by `build_indexes.py`,
   `--check` in CI) writes, per claim, one row per coded study result: variable, outcome, timing, direction, design,
@@ -431,8 +436,9 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
   the DOI the entry still cites (`build_claim_index.current`), and `code_evidence_axes.py` does not pay to re-code
   those. Each new cell record names its coder (`coder: {model, prompt}`). The MCP `search` takes `scope` (claims
   with one coded result matching every field) and `fetch` returns a claim's scope. It is a model's coding, for
-  finding and filtering, never a citation: agreement per field is in `eval/claim-index/AGREEMENT.md`
-  (`claim_index_agreement.py`, `check_population_band.py`), and `human-sample.csv` waits for a person.
+  finding and filtering, never a citation: agreement per field between two models is in
+  `eval/claim-index/AGREEMENT.md` (`claim_index_agreement.py`, `check_population_band.py`). No human-coded sample
+  is planned (maintainer, 2026-12-19: "don't worry about the human review").
 - **A claim states how current it is** (maintainer, 2026-10-24, after the wiki's first outside feedback:
   "there is no expiry for research but agents need to know how stale it is"). `scripts/add_currency.py`
   writes `newest_evidence` (year of the newest study cited), `source_checked` (the latest date the
@@ -515,7 +521,7 @@ cannot answer today, so the tool falls back to keywords, markers or regexes ther
    (model and prompt version) and an agreement check against a human-coded sample. Today the cells are
    a model's labels with no reference, so they can find candidates but cannot be cited as evidence.
    **Applied 2026-12-19 as `claim-index/`** (see the standing rule under *Evidence on claim pages*), with a
-   two-model agreement check; the human-coded sample is prepared and not yet coded.
+   two-model agreement check in place of a human-coded sample (maintainer's decision).
 2. **A per-claim effect field**: design variable, direction, outcome and timing.
 3. **A structured population field** that can say post-secondary, workplace or MOOC. The cells code
    `L.age`, which says only `adult`; `evidence-dimensions.json` defines `population_band`, but no cell
