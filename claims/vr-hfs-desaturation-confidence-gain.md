@@ -69,3 +69,4 @@ In the randomized controlled trial of 164 analyzed interns, the pre- to posttrai
 - [Baseline confidence in practice differed significantly among the three groups before the intervention, though baseline knowledge did not](baseline-confidence-differed-among-groups.md) — related
 - [Among students in the intervention group, confidence in performing visual acuity measurement rose from pre-test to post-test after viewing the EME visual acuity video.](eme-video-confidence-increase.md) — a narrower finding that bears on this claim
 - [The workshop significantly improves theatre safety confidence among house officers (d = 0.78)](ipc-workshop-improves-theatre-safety-confidence.md) — related
+- [No significant difference in self-efficacy change between VR and textbook conditions, though both groups improved](no-self-efficacy-difference-vr-textbook.md) — related

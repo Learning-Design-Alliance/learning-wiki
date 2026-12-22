@@ -56,3 +56,4 @@ Thematic synthesis of the 48 included studies in the review's barriers section, 
 - [E-learning is resource-intensive in time, cost and labour](e-learning-resource-intensive-barrier.md) — related
 - [Implementing ECD faces four stated challenges: upfront resource investment, dependence on proper infrastructure, barrier-forming terminology and jargon, and the need for a fresh perspective on evidence](ecd-implementation-challenges-four-barriers.md) — related
 - [DST implementation faced technological barriers, digital literacy issues, feasibility concerns, and needs for culturally tailored interventions](dst-implementation-challenges-immigrant-groups.md) — a narrower finding that bears on this claim
+- [Implementation of immersive technologies in education faces challenges of high costs, technological literacy, and curricular integration](immersive-tech-implementation-challenges.md) — related

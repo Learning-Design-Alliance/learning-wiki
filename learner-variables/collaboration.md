@@ -13,7 +13,7 @@ generated:
 # Collaboration
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 238 claims (182 show a difference, 37 mixed, 19 no difference) · 206 studies (80 causal, 33 review, 28 qualitative, 23 associational, 21 design, 13 quant-synthesis, 8 theoretical), `q1`–`q3` · 24 of 206 report an effect size · 236 claims rest on one study
+> **Evidence** · 239 claims (182 show a difference, 37 mixed, 20 no difference) · 207 studies (81 causal, 33 review, 28 qualitative, 23 associational, 21 design, 13 quant-synthesis, 8 theoretical), `q1`–`q3` · 24 of 207 report an effect size · 237 claims rest on one study
 
 ## Description
 Collaboration is the ability to work with a diverse group toward a common goal: putting forward one's own ideas, listening to others' thoughts and needs, being flexible and compromising, and sharing responsibility for the result. It is measured in several ways, including observation, self-report, rating scales, standardised measures and performance tasks.
@@ -294,6 +294,7 @@ It overlaps with [social awareness and relationship skills](social-awareness-and
 - [Cooperative Learning in physical education develops interpersonal skills, empathy, and leadership, occurring alongside academic gains](../claims/cl-pe-social-learning-outcomes.md) [+W] — measured as an outcome of the instruction studied
 - [PBL is associated with improved communication, discussion, and teamwork skills in pharmacy students](../claims/pbl-strengthens-communication-teamwork-pharmacy.md) [+M] — measured as an outcome of the instruction studied
 - [Team communication and active participation functioned as mechanisms for collaborative problem-solving in action learning teams](../claims/team-communication-collaborative-problem-solving-action-learning.md) [+M] — learners who differ on it differ in outcomes
+- [SVVR training does not significantly improve teamwork among inexperienced volunteers compared with no training](../claims/svvr-no-teamwork-improvement.md) [-M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Measuring Student Collaboration** (Evans et al., 2020): a guide to collaboration measures of several types: observation, self-report, rating scales, standardised measures and performance assessments.

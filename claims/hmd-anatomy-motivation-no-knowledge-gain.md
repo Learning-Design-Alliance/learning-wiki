@@ -57,3 +57,4 @@ The review's knowledge synthesis, drawing on controlled anatomy comparisons incl
 - [Evidence on HMDs in medical education comes overwhelmingly from high-income countries](hmd-evidence-scarce-in-lmics.md) — related
 - [IVR shows a clear advantage over teacher-based instruction and analog media, particularly for acquiring declarative knowledge](ivr-outperforms-analog-media-declarative-knowledge.md) — reports the opposite
 - [IVR is not necessarily the ideal medium for teaching factual knowledge; comparative findings are mixed](ivr-not-ideal-factual-knowledge.md) — a broader claim this one bears on
+- [Textbook learning outperformed VR on both factual and conceptual knowledge gains in vegetation-fire training](textbook-beats-vr-factual-conceptual-knowledge.md) — related

@@ -47,6 +47,7 @@ The article details an implementable field-trip recipe: before the trip the teac
 - [Run the dam visit as a multidisciplinary activity in which Physics, History and Geography teachers contextualize the same site around operation, economy and impacts](multidisciplinary-dam-visit-activity.md)
 - [Take students with telescopes to accessible non-formal sites where they observe, plan and transmit what they learned](telescope-outings-students-as-transmitters.md)
 - [Structure school excursions with preparation before, educational activities during, and evaluation after the trip](excursion-preparation-action-evaluation-cycle.md)
+- [Use virtual field trips as a substitute for actual field trips when time, cost, or safety constraints prevent site visits, pairing them with real visits where possible](vft-substitute-when-constrained.md)
 
 ## Examples
 -

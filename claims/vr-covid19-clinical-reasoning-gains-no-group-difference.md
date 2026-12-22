@@ -70,3 +70,5 @@ Independent t test in the quasi-experimental study found "The experimental group
 - [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
 - [Within both the traditional lecture and digital-human ultrasound simulation groups, immediate post-test echocardiography knowledge scores rose from pre-test to post-test 1 in one study](both-methods-improve-echo-posttest1-scores.md) — related
 - [Interactive 3D stereoscopic video produced higher post-test scores on anatomical relationships and clinical reasoning than 2D video (Bernard et al.)](bernard-3d-stereoscopy-relationships-reasoning.md) — related
+- [No significant difference in self-efficacy change between VR and textbook conditions, though both groups improved](no-self-efficacy-difference-vr-textbook.md) — related
+- [VR-based learning does not significantly improve learning competency of librarian students compared to traditional text-based learning](vr-no-competency-gain-librarian-metadata.md) — related

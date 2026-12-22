@@ -13,7 +13,7 @@ generated:
 # Digital Tools
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 182 claims (105 for, 65 mixed, 12 against) · 152 studies (66 causal, 25 review, 18 design, 16 associational, 14 quant-synthesis, 7 theoretical, 6 qualitative), `q1`–`q4` · 20 of 152 report an effect size · 181 claims rest on one study
+> **Evidence** · 185 claims (108 for, 65 mixed, 12 against) · 154 studies (68 causal, 25 review, 18 design, 16 associational, 14 quant-synthesis, 7 theoretical, 6 qualitative), `q1`–`q4` · 20 of 154 report an effect size · 184 claims rest on one study
 
 ## Description
 Digital tools are the element in which learners use software, platforms, or digital applications to create, collaborate, practice, or receive feedback. They are useful when a tool meaningfully extends what learners can do.
@@ -223,6 +223,9 @@ Digital tools are the element in which learners use software, platforms, or digi
 - [AI-assisted platform training was followed by a substantial pre-to-post diagnostic score gain in the experimental resident group (P = 0.002, Cohen’s d=-1.44)](../claims/ai-platform-breast-ultrasound-experimental-gain.md) [+W] — attached 2026-12-17 from Wu Shuang et al. (2026), which proposed "AI-assisted breast ultrasound teaching platform (vision encoder + visual resampling module + LLM report generation)".
 - [Residents reported that the AI software facilitated learning, enhanced pattern recognition and clinical reasoning, and was an effective tool](../claims/resident-satisfaction-ai-ultrasound-platform.md) [+W] — attached 2026-12-17 from Wu Shuang et al. (2026), which proposed "AI-assisted breast ultrasound teaching platform (vision encoder + visual resampling module + LLM report generation)".
 - [Consumer-technology headset displays can improve learners' immersion in virtual-world learning activities](../claims/consumer-headset-improves-vw-immersion.md) [+W] — attached 2026-12-22 from Torsten Reiners et al. (2014), which proposed "Consumer headset display allowing perspective change with a flick of the head in virtual environments".
+- [VR users showed a significantly greater pre-to-post improvement in understanding Python collections than booklet readers, with a Cohen's d of 3.4806 versus 1.6552](../claims/vr-greater-python-collection-gains-than-booklet.md) [+M] — attached 2026-12-22 from Omer Emin Cinar et al. (2024), which proposed "AI-powered VR application for learning Python collection data types".
+- [EEG-measured attention and engagement were higher on average for VR users than for booklet readers](../claims/eeg-higher-attention-engagement-vr.md) [+W] — attached 2026-12-22 from Omer Emin Cinar et al. (2024), which proposed "AI-powered VR application for learning Python collection data types".
+- [Immersive VR-based teaching significantly improved immediate cognitive learning outcomes for identifying computer hardware components in a single-group study of 12 students](../claims/vr-immersive-teaching-improved-hardware-cognition-immediate.md) [+W] — attached 2026-12-22 from Cheng-Hsiu Li (2023), which proposed "Cost-effective smartphone-connected Google Cardboard VR device for learning computer hardware component identification".
 
 ## The evidence by question
 - *Does putting instruction on a digital medium change learning by itself, or only through the method, time and teaching it carries?* [Media comparison studies produce uninterpretable "no significant difference" findings.](../claims/media-comparison-studies-produce-uninterpretable-results.md) [+M]

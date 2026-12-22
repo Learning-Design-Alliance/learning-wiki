@@ -31,7 +31,7 @@ sources:
 # Digital Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 108 claims (47 for, 54 mixed, 7 against) · 117 studies (33 causal, 24 review, 19 theoretical, 16 quant-synthesis, 10 associational, 8 qualitative, 7 design), `q1`–`q4` · 14 of 117 report an effect size · 97 claims rest on one study
+> **Evidence** · 109 claims (48 for, 54 mixed, 7 against) · 118 studies (33 causal, 25 review, 19 theoretical, 16 quant-synthesis, 10 associational, 8 qualitative, 7 design), `q1`–`q4` · 14 of 118 report an effect size · 98 claims rest on one study
 
 ## Conditional relationship
 
@@ -176,6 +176,7 @@ Claims read against this model that bear on it only at the edges, or not at all.
 - [Girls faced disadvantaged access when household phones were shared, and women shouldered a larger household-work burden than men during online teaching](../claims/gendered-device-access-and-household-burden.md) [+W] — attached 2026-12-01 from V. Madhurima et al. (2021), which proposed "Online teaching requires institutional infrastructural and financial support so teachers and students do not fund resources personally".
 - [LINE ChatBot contextual conversation exercises were followed by slightly higher speaking and listening post-test scores in both the competition and no-competition groups](../claims/line-chatbot-speaking-listening-gains.md) [~W] — attached 2026-12-10 from Chien Y-C et al. (2022), which proposed "Use mobile chatbot environments to extend English conversation practice beyond the classroom, at any time and place".
 - [Peer feedback interactions on Facebook and Brightspace produced no statistically significant difference in learners' peer feedback self-efficacy](../claims/facebook-brightspace-no-difference-peer-feedback-self-efficacy.md) [~W] — attached 2026-12-12 from Lucia Urena-Rodriguez et al. (2025), which proposed "Design the learning experience—repetition, modeling, social interaction, and feedback—rather than relying on platform choice to determine peer feedback outcomes"; tests this page's relationship.
+- [Focused attention on interface design and user experience of eLearning systems is crucial for effective learning in higher education](../claims/ux-ui-attention-crucial-effective-elearning.md) [+W] — attached 2026-12-22 from Miya et al. (2022), which proposed "Integrate Learning Management Systems and asynchronous eLearning tools into revised curriculum development for tertiary students"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

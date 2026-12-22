@@ -74,3 +74,4 @@ Descriptive final-exam statistics on a 10-point scale for the same two-group exp
 - [Integrating a \"W + flipped classroom\" design with a \"B + BOPPPS\" model raised course scores, final-exam pass rate, and online learning engagement in Biological Separation Engineering](wfc-boppps-integration-improved-academic-performance.md) — related
 - [PBL produces higher examination scores than LBL in undergraduate pharmacology education (SMD = 2.03)](pbl-higher-examination-scores-pharmacology.md) — related
 - [A higher proportion of online feedback practice students reached the top grade level (Level 1) than face-to-face students](online-feedback-practice-more-top-level-scores.md) — related
+- [Metaverse-enhanced learning produced 15% higher average final exam scores than traditional digital methods in a randomized controlled trial](metaverse-15-percent-higher-exam-scores.md) — related

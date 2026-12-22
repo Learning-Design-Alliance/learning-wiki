@@ -71,3 +71,4 @@ NASA Task Load Index questionnaire administered after the simulated procedure. T
 - [Reviewer experience does not directly affect rating scale accuracy and does not interact with training condition](reviewer-experience-no-accuracy-effect.md) — related
 - [Peer attention cues do not significantly change cognitive workload, and workload positively correlates with test accuracy](peer-attention-workload-null-and-positive-correlation.md) — related
 - [Perceived cognitive load did not differ between VR and slideshow learning conditions](no-cognitive-load-difference-vr-slideshow.md) — related
+- [Perceived workload did not differ significantly between novice and expert firefighters, though the difference in mental demand approached significance with experts higher](vr-workload-no-group-difference.md) — a narrower finding that bears on this claim

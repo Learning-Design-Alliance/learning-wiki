@@ -55,3 +55,4 @@ Thematic synthesis of gaps in this conceptual review of 39 articles. The review 
 - [Teachers report concerns about infrastructure, reliability, age appropriateness, teacher competence, and student over-reliance on AI](teacher-constraints-responsible-ai-integration.md) — related
 - [Parental and teacher attitudes and technology infrastructure costs are barriers to adopting games in schools](barriers-to-dgbl-adoption-attitudes-and-infrastructure.md) — related
 - [Flipped classroom implementation faces challenges of insufficient training, technology access, and teacher motivation linked to salary cuts](fc-implementation-challenges-palestine.md) — a narrower finding that bears on this claim
+- [Implementation of immersive technologies in education faces challenges of high costs, technological literacy, and curricular integration](immersive-tech-implementation-challenges.md) — related

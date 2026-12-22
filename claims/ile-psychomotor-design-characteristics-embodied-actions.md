@@ -48,3 +48,4 @@ Frequency analysis of design characteristics of virtual environments across the 
 ## Related Claims
 - [A 2024 vendor white paper cites research that avatars provide social presence and that realistic avatars in intelligent tutoring systems can increase student-tutor engagement](avatar-social-presence-increases-tutor-engagement.md) — related
 - [HMDs and camera-based systems are the most prevalent ILE technologies for psychomotor training](ile-psychomotor-technology-trends-hmd-cameras.md) — related
+- [Viewpoint and select were the most common task-level interaction techniques in immersive learning experiences (25 articles each, 59.5%)](ile-review-viewpoint-select-interactions.md) — related

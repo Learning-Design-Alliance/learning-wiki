@@ -80,3 +80,4 @@ Authors' interpretation of two included studies' performance curves: surgeons' s
 - [VR-based surgical simulation addresses the non-reusable and expensive nature of physical oral implant training materials](vr-simulation-avoids-physical-material-waste.md) — related
 - [Beginner participants improved their simulator scores after repeated practice, with significant improvement after 10 experiments](epidurosim-beginners-improve-repeated-practice.md) — a narrower finding that bears on this claim
 - [Basic-skills pre-training in a VR vitreoretinal simulator showed no positive skill transfer to procedure-specific modules](vr-basic-skills-pretraining-no-transfer-vitreoretinal.md) — related
+- [VR-trained students showed significantly less prosodic erosion across repeated rehearsals than Non-VR students](vr-training-reduces-prosodic-erosion.md) — related

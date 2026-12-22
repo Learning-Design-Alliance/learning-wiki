@@ -85,3 +85,6 @@ Baseline comparison in the same assessor-blinded RCT of 50 clinical medical stud
 - [Before training, the experimental and control groups did not differ significantly on the baseline theoretical examination](virtual-simulation-pulpotomy-baseline-equivalence.md) — a narrower finding that bears on this claim
 - [Knowledge acquisition ability did not differ significantly between the PBL-CBL and LBL groups](no-difference-knowledge-acquisition-ability-icd.md) — related
 - [Theoretical examination scores did not differ significantly between the segmented and traditional teaching groups, before or after training](segmented-teaching-no-theoretical-score-difference.md) — related
+- [Both conventional and conventional-plus-VR teaching significantly improve written and practical examination scores from baseline](both-teaching-modes-improve-pelvic-exam-scores.md) — related
+- [No significant difference between VR-assisted and conventional teaching groups on written examination scores](no-written-exam-difference-vr-vs-conventional.md) — related
+- [The VR and 2D video groups did not differ significantly in baseline knowledge before the intervention](vr-and-video-groups-equivalent-baseline-knowledge.md) — a narrower finding that bears on this claim

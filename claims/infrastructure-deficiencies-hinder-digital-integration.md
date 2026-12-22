@@ -61,3 +61,4 @@ Qualitative thematic analysis of teacher interviews in the mixed-methods study. 
 - [Digital NCD education faces implementation challenges including time constraints, outdated hardware, connectivity limits and low uptake](digital-hpe-implementation-challenges.md) — related
 - [Unreliable internet connectivity, power outages, and outdated hardware disrupted AI-assisted ESL instruction in under-resourced schools](infrastructure-barriers-ai-esl-pakistan.md) — a narrower finding that bears on this claim
 - [Hardware and software problems including small screens and system crashes hinder mLearning](hardware-software-problems-hinder-mlearning.md) — related
+- [Within academia, hardware constraints have hindered the ability to provide positive empirical evidence of flight simulator XR effectiveness](academic-hardware-constraints-hinder-xr-effectiveness-evidence.md) — a narrower finding that bears on this claim

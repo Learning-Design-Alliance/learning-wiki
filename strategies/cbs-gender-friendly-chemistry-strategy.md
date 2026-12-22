@@ -50,6 +50,7 @@ The article recommends adopting computer-based simulations for chemistry instruc
 - [Using virtual laboratories to enable otherwise impossible experimental work and dynamic submicroscopic visualization](virtual-laboratory-teaching-strategy-advantages.md)
 - [Pay particular attention to supporting female students' performance when using the demonstration method in agricultural science](support-female-students-demonstration-method.md)
 - [Adopt the flipped classroom approach to teach studio-based Visual Art subjects and supplement it with virtual simulations](adopt-fc-studio-visual-art-strategy.md)
+- [Adapt virtual reality content to science topics that are difficult or impossible to observe directly](adapt-vr-for-unobservable-science-topics-strategy.md)
 
 ## Examples
 -

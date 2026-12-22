@@ -57,3 +57,4 @@ Independent-samples t-test (Hypothesis 3) on the interest scale; the article's s
 - [The benefit of preliminary VR training was limited to questions posed in VR, with no improvement on 2D computer-based posttest questions](vr-training-benefit-limited-to-vr-posed-questions.md) — related
 - [Overall satisfaction with the virtual tour did not differ significantly by participation medium (HMD, Desktop mode, or YouTube)](no-satisfaction-difference-by-medium.md) — reports the opposite
 - [Self-rated interest in VR for learning rose from pretest to posttest in the full sample while exploring an educational VR environment via HMD](vr-hmd-increases-situational-interest-in-vr-learning.md) — related
+- [FVR-based cultural learning produces significantly higher cultural literacy than video learning media in elementary students](fvr-improves-cultural-literacy-vs-video.md) — related

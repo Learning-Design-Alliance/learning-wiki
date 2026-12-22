@@ -76,3 +76,9 @@ SSQ administered after the lab session; Table I reports nausea 3.18 (SD 4.77), o
 - [External factors including usability, cyber sickness, prior experience, and individual differences moderate IVR learning](external-factors-moderate-ivr-learning.md) — related
 - [VR sickness was minimal and unchanged by training (pretest and posttest means both 0.44)](vr-sickness-minimal-unchanged.md) — related
 - [Fully immersive enriched-environment VR cognitive training is feasible and usable for patients with mild cognitive impairment and mild dementia, with high satisfaction among specialists and patients](vr-cognitive-training-feasible-mci-dementia.md) — a broader claim this one bears on
+- [Users reported high satisfaction with the cardboard VR wetland system, with slight dizziness the main complaint](cardboard-vr-wetland-satisfaction-dizziness.md) — related
+- [IVR-based lessons produce moderate motion sickness symptoms, with means below the scale midpoint across three measurement points](moderate-motion-sickness-ivr-lessons.md) — related
+- [Motion sickness symptoms experienced during IVR lessons show no significant link to domain-specific posttest performance](motion-sickness-no-link-posttest.md) — related
+- [Players reported spatial unawareness and disorientation in VR, with Explorers more likely to experience it](spatial-unawareness-in-vr-explorers.md) — related
+- [Cybersickness decreased significantly over time for novice firefighters but not for experts, and individual susceptibility to cybersickness varied widely, with one participant terminating participation](vr-cybersickness-novice-decrease-expert-increase.md) — related
+- [Patients with M-NCD report moderate-to-high satisfaction with non-immersive VRT and report no adverse events](vrt-satisfaction-moderate-high-mncd.md) — related

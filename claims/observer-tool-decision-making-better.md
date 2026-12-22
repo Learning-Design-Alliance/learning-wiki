@@ -51,3 +51,4 @@ In the same randomised trial (OT+ n = 33, OT- n = 30), the decision-making sub-i
 - [Observer-tool use shows no significant difference in team performance, satisfaction, or perceived impact on future professional life](observer-tool-no-secondary-outcome-differences.md) — related
 - [Observer tool use lowered student satisfaction and showed no benefit for non-technical skills or perceived improvement](observer-tool-lower-satisfaction-no-nts-benefit.md) — related
 - [Observer tools may be more effective when technical and non-technical skills are trained together, per the reviewed literature](observer-tools-mixed-skills-training-context.md) — related
+- [Debriefing raises both interpretation and decision-making knowledge scores, with a larger effect on decision making](debriefing-effect-decision-making-greater-than-interpretation.md) — related

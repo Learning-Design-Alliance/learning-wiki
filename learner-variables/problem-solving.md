@@ -13,7 +13,7 @@ generated:
 # Problem Solving
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 271 claims (201 show a difference, 30 mixed, 40 no difference) · 219 studies (123 causal, 29 review, 16 associational, 16 qualitative, 15 design, 13 quant-synthesis, 6 theoretical), `q1`–`q4` · 39 of 219 report an effect size · 263 claims rest on one study
+> **Evidence** · 273 claims (203 show a difference, 30 mixed, 40 no difference) · 221 studies (125 causal, 29 review, 16 associational, 16 qualitative, 15 design, 13 quant-synthesis, 6 theoretical), `q1`–`q4` · 40 of 221 report an effect size · 265 claims rest on one study
 
 ## Description
 Problem solving is the ability to work through a challenge that has no ready answer: defining the goal, drawing on relevant [prior knowledge](prior-knowledge.md), resources and skills, generating options and choosing among them. The LVN record (written for adult learners) treats it broadly, covering everyday, career and academic problems and conflicts, and includes both critical and creative thinking within it. It can be measured with scenario-based tasks in which learners analyse realistic problems from home, family and work life.
@@ -328,6 +328,8 @@ For adults, problem solving bears on navigating personal, workplace and educatio
 - [TFC improved problem-solving skills on the PSI, with the improvement not extending to the Negative Problem Orientation subscale](../claims/tfc-improves-problem-solving-skills.md) [~M] — measured as an outcome of the instruction studied
 - [REDI significantly improved children's emotional understanding and social problem-solving skills, with effect sizes ranging from .21 to .35](../claims/redi-emotional-understanding-social-problem-solving-gains.md) [+M] — measured as an outcome of the instruction studied
 - [Peer instruction improves students' ability to solve novel problems and transfer knowledge](../claims/pi-improves-problem-solving-transfer.md) [+W] — measured as an outcome of the instruction studied
+- [IVR-based 3D modeling improved elementary students' problem-solving skills tendency more than CVR-based 3D modeling](../claims/ivr-3d-modeling-problem-solving-tendency.md) [+M] — measured as an outcome of the instruction studied
+- [SVVR training significantly improves inexperienced drug-use-prevention volunteers' problem-solving skills compared with no training](../claims/svvr-improves-volunteer-problem-solving.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Everyday Problem Solving Inventory** (Cornelius & Capsi, 1987): task-based assessment in which learners analyse 48 real-life scenarios about family, home, conflict and managing information.

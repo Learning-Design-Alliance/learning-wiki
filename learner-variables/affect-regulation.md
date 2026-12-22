@@ -13,7 +13,7 @@ generated:
 # Affect Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 420 claims (286 show a difference, 85 mixed, 49 no difference) · 280 studies (107 associational, 81 causal, 35 review, 20 qualitative, 17 quant-synthesis, 10 design, 10 theoretical), `q1`–`q4` · 69 of 280 report an effect size · 407 claims rest on one study
+> **Evidence** · 422 claims (287 show a difference, 86 mixed, 49 no difference) · 282 studies (107 associational, 81 causal, 36 review, 21 qualitative, 17 quant-synthesis, 10 design, 10 theoretical), `q1`–`q4` · 69 of 282 report an effect size · 409 claims rest on one study
 
 ## Description
 What a learner does with frustration, anxiety and failure while the work is still in front of them. It decides whether a hard check needs a recoverable framing and how failure is surfaced. Anxiety is not only unpleasant — it consumes the same working memory the task needs, so it degrades performance through a mechanism entirely separate from motivation [-M]. Naming an emotion measurably reduces its grip, which is why the strategies here look unexpectedly linguistic.
@@ -478,6 +478,8 @@ What a learner does with frustration, anxiety and failure while the work is stil
 - [Mathematics anxiety is more closely related to test anxiety than to academic performance, but is not reducible to test or general anxiety](../claims/math-anxiety-related-to-test-anxiety-not-reducible.md) [~M] — learners who differ on it differ in outcomes
 - [Trait math anxiety correlates negatively with achievement and competence beliefs, while state math anxiety shows no significant correlation with achievement](../claims/trait-state-anxiety-achievement-correlations.md) [~M] — learners who differ on it differ in outcomes
 - [Blended practicum students reported significantly lower use of avoidance coping than conventional practicum students](../claims/blended-practicum-lower-avoidance-coping.md) [+W] — measured as an outcome of the instruction studied
+- [VR participants reported high satisfaction and praised hands-on interactivity, but were frustrated by weak knowledge reinforcement and initial control difficulties](../claims/vr-qualitative-satisfaction-frustration-firefighter-vrle.md) [+M] — measured as an outcome of the instruction studied
+- [VR shows potential to decrease language learning anxiety, particularly public speaking anxiety, though students in one reviewed study felt anxious using it](../claims/vr-decreases-language-anxiety-public-speaking.md) [~M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

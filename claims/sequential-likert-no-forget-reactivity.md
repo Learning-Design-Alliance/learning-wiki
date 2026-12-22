@@ -54,3 +54,4 @@ Experiment 4 with 161 undergraduates viewing 16 words sequentially for 5 s each;
 - [In self-cued directed forgetting, selected words were better recalled than unselected words regardless of whether they were designated to-be-remembered or to-be-forgotten](self-cued-directed-forgetting-selection-benefit.md) — reports the opposite
 - [Merely selecting words by clicking on them, without any memorability instructions, enhanced their recall (a choice effect)](word-selection-choice-effect-enhances-recall.md) — related
 - [Studying one's highest-curiosity items produced better recall than studying lowest-curiosity items](studying-high-curiosity-items-improves-recall.md) — related
+- [Higher post-treatment negative affect predicts lower cued recall of the presented content](negative-affect-predicts-lower-cued-recall.md) — related

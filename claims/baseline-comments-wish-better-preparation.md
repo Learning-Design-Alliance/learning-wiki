@@ -52,3 +52,4 @@ Qualitative content analysis of baseline free-text comments from 25 students, di
 - [All surveyed residents wanted more expert-made videos of specific surgical techniques in their training](residents-want-more-expert-technique-videos.md) — related
 - [Preclinical students who received part of their skills training as early clinical experiences in primary health care centers feel better prepared to perform clinical skills in their first clerkships than peers trained exclusively in a skills laboratory.](ece-phc-better-prepared-first-clerkships.md) — related
 - [Nearly three quarters of tutors did not feel adequately prepared by physician supervision and wished for more of it at the start of their role](inadequate-physician-supervision-perceived-by-tutors.md) — related
+- [Participants wanted more interaction with the 360° environment and perceived teacher presence as crucial when a skill is new or difficult](360-vle-interaction-and-teacher-presence-needs.md) — related

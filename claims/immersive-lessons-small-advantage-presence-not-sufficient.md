@@ -96,3 +96,7 @@ The theoretical article, which proposes the Theory of Immersive Collaborative Le
 - [An immersive virtual reality classroom in Primary Education significantly improved students’ academic performance and motivation while reducing cognitive load](ivr-classroom-primary-science-motivation-performance.md) — related
 - [IVR is not necessarily the ideal medium for teaching factual knowledge; comparative findings are mixed](ivr-not-ideal-factual-knowledge.md) — related
 - [Teaching a fellow student improves retention, transfer, and self-efficacy in IVR but not desktop VR](media-method-interaction-teaching-ivr.md) — a narrower finding that bears on this claim
+- [Collaboration in VR can alleviate cognitive load, and removing collaboration vastly increased it in Cellverse](collaboration-alleviates-vr-cognitive-load.md) — related
+- [Prior work found symmetric VR collaboration yielded higher presence, immersion and lower intrinsic cognitive load than asymmetric, with equal learning effectiveness](symmetric-vs-asymmetric-vr-cl-presence-cognitive-load.md) — a narrower finding that bears on this claim
+- [Review reports VR simulations improved secondary students' conceptual understanding of complex and abstract physics topics](vr-improved-physics-conceptual-understanding.md) — related
+- [Review reports VR simulations produced higher knowledge retention and engagement than traditional methods in a UCL science education study](vr-simulations-higher-retention-engagement-ucl.md) — related

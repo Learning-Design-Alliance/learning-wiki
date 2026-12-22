@@ -49,3 +49,4 @@ Multi-user study measuring wearing time from holding the HMD to reporting comple
 - [The HTC Vive Pro was rated the most compatible HMD with eyeglasses among the three finalist devices](vive-pro-most-compatible-with-glasses.md) — related
 - [The Samsung Odyssey+ showed the least heat development inside the HMD among the three finalist devices](odyssey-plus-least-heat-development.md) — related
 - [The Samsung Odyssey+ showed the best perceived contrast, with the lowest average alpha value at which users could discern shape rotation](odyssey-plus-best-perceived-contrast.md) — related
+- [Students report technical and comfort difficulties with VR head-mounted displays, including for glasses wearers](vr-headset-setup-difficulties-librarian-students.md) — related

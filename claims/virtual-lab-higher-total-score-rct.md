@@ -50,3 +50,4 @@ Randomized controlled trial in which 68 residents with no prior PCR experience w
 - [Third-year medical students who took the VR-based IAVSE course achieved higher human anatomy theory scores than students in the traditional laboratory course](iavse-higher-anatomy-theory-scores.md) — related
 - [Fourth-year dental undergraduates taught with the REPs-VS platform scored significantly higher on the post-intervention theory examination than peers taught traditionally, from a comparable baseline](reps-vs-higher-theory-exam-scores.md) — related
 - [Trainees trained on an animal-experiment-based simulation platform achieved significantly higher anatomy scores than control trainees (d = 0.68)](simulation-platform-higher-anatomy-scores-endoscopic-thyroidectomy.md) — related
+- [Students in a VR lab with an attentional guidance mechanism achieve higher academic performance than students in a VR lab without it](vr-attentional-guidance-higher-academic-performance.md) — related

@@ -78,3 +78,4 @@ The first Physics Playground lab study (44 participants, within-between design, 
 - [VR module matched a textbook on anatomy knowledge at pre-, post- and retention testing while being rated more engaging and motivating (Stepan et al.)](stepan-vr-equal-knowledge-higher-motivation.md) — related
 - [Science majors slightly outperformed non-science majors across all conditions when controlling for pre-test score](science-majors-outperform-non-science-majors-moon-phases.md) — related
 - [Immediate factual knowledge gains are media-equivalent across immersive VR, desktop VR, and control conditions](immediate-factual-learning-media-equivalent.md) — reports the opposite
+- [Textbook learning outperformed VR on both factual and conceptual knowledge gains in vegetation-fire training](textbook-beats-vr-factual-conceptual-knowledge.md) — related

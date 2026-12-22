@@ -68,3 +68,4 @@ The same repeated-measures ANOVA on mean phasic GSR activity found no significan
 - [Adding construction noise does not significantly affect comprehension accuracy or interest ratings during video learning](noise-no-effect-comprehension-interest.md) — related
 - [Noise condition modulates neural speech tracking, with better decoding of speech in continuous than quiet or intermittent noise](speech-tracking-modulated-by-noise-type.md) — related
 - [Low-interest segments show higher alpha and lower beta power, while noise has no effect on either band](low-interest-alpha-beta-signature.md) — related
+- [Heart rate did not differ between VR and 2D video groups, but skin conductance responses were significantly more frequent in the 2D video group](scr-higher-in-2d-video-group-hr-no-difference.md) — related

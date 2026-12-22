@@ -50,3 +50,4 @@ RT analysis of the full sample in the randomized trial. "shorter RT at post-test
 - [Dyslexic students are slower than controls across conditions but show comparable sensitivity (d') in the word-pair task (Experiment 1)](exp1-dyslexic-slower-comparable-sensitivity.md) — related
 - [Adults with dyscalculia perform the number comparison task as accurately as controls but respond significantly more slowly](dyscalculia-equal-accuracy-slower-reaction-time.md) — related
 - [Reaction-time benefit from predictive context is similar across ages 12–24, suggesting mature prediction abilities by age 12](prediction-rt-benefit-mature-by-age-12.md) — related
+- [Five weeks of VR reaction training shortens cognitive-task response time in young healthy adults](vrrt-improves-cognitive-response-time.md) — reports the opposite

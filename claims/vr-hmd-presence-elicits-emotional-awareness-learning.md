@@ -58,3 +58,4 @@ Focus-group and observational data from the theme 'Playful and emotionally affec
 - [Immediate and specific feedback in immersive VR significantly improved EFL learners' performance compared to no such feedback](immediate-specific-feedback-immersive-vr-improves-performance.md) — related
 - [Expert karate athletes preferred HMD over CAVE as a display for VR training](karate-athletes-prefer-hmd-over-cave.md) — related
 - [VR presence improved windsurfing pumping performance across force, heart rate and cadence](vr-presence-improved-windsurfing-pumping-performance.md) — related
+- [The 1st-person 360° view clarified working posture and tool handling, and the HMD helped half of participants focus on the demonstration](first-person-360-hmd-observation-concentration.md) — related

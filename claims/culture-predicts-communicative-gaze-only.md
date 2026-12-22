@@ -47,3 +47,4 @@ Beta regression results from the UK–Hong Kong teacher eye-tracking study: no s
 ## Related Claims
 - [Culture differentiates communicative but not attentional teacher scanpaths once expertise is controlled](culture-differentiates-communicative-scanpaths.md) — related
 - [Expertise did not significantly predict gaze proportions toward student materials or teacher materials in either attentional or communicative gaze](expertise-null-material-gaze.md) — related
+- [Culture influences communication priorities of teachers observed with eye tracking](culture-influences-teacher-gaze-communication.md) — reports the opposite

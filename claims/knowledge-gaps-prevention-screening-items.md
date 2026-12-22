@@ -49,3 +49,4 @@ Item-level frequencies from the survey (Tab. II, n = 143). The article lists ite
 - [Most nurses perceive patient education as their responsibility and endorse screening, yet only 18.9% feel confident counseling about osteoporosis](counseling-confidence-gap-nurses.md) — related
 - [Residents' correct answers vary widely across nutrition topics, lowest for macronutrient distribution and highest for fish portions](topic-level-nutrition-knowledge-gaps-residents.md) — related
 - [Orthopedic nurses' osteoporosis knowledge and attitude scores fall in the moderate range and are described as not satisfactory](nurse-osteoporosis-knowledge-moderate-not-satisfactory.md) — related
+- [VR's knowledge advantage concentrates in risk factors, symptoms, home blood pressure monitoring, and complications, not definition or medication use](vr-advantage-varies-by-topic.md) — related

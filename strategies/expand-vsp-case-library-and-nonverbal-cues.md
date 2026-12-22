@@ -70,6 +70,7 @@ The authors' forward-looking recommendations for strengthening VSP-based psychia
 - [Evaluate AI virtual patient training platforms with randomized controlled designs and objective competence assessments](rct-objective-competence-evaluation-strategy.md)
 - [Combine VSP for daily practice with traditional SP for periodic assessment and empathy cultivation](vsp-daily-practice-sp-periodic-assessment.md)
 - [Teach cultural conversational protocols through immersive virtual human interaction with interactive feedback, assessed by enactment before videos of real people](virtual-human-interactive-feedback-cultural-training-strategy.md)
+- [Next step: add interaction with the trained tool inside the virtual environment and link it to the ongoing story](add-in-vr-tool-interaction-to-story-training.md)
 
 ## Examples
 -

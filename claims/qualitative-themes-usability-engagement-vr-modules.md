@@ -50,3 +50,4 @@ Semi-structured group interviews with all ten participants analyzed via Braun an
 - [TBVR yields higher global satisfaction and hedonic appeal than IBVR despite IBVR's performance advantage](tbvr-higher-satisfaction-hedonic-than-ibvr.md) — related
 - [IBVR and TBVR show no significant differences in quiz knowledge gain, cognitive load, or most HRV metrics](ibvr-tbvr-no-difference-knowledge-load-hrv.md) — related
 - [Qualitative analysis identifies realism, usability, technical performance, social presence, and engagement as key experience themes with the VP system](qualitative-vp-experience-themes.md) — related
+- [VR participants reported high satisfaction and praised hands-on interactivity, but were frustrated by weak knowledge reinforcement and initial control difficulties](vr-qualitative-satisfaction-frustration-firefighter-vrle.md) — related

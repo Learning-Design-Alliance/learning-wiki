@@ -13,7 +13,7 @@ generated:
 # Spatial Ability
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 166 claims (112 show a difference, 31 mixed, 23 no difference) · 103 studies (47 causal, 29 associational, 13 review, 9 quant-synthesis, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 28 of 103 report an effect size · 164 claims rest on one study
+> **Evidence** · 170 claims (114 show a difference, 33 mixed, 23 no difference) · 105 studies (49 causal, 29 associational, 13 review, 9 quant-synthesis, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 28 of 105 report an effect size · 168 claims rest on one study
 
 ## Description
 Spatial ability covers mental rotation, visualising objects from other viewpoints, holding visual-spatial information in memory and reasoning about the relations among shapes. It is measured with timed tasks (mental rotation, paper folding, embedded figures). It correlates moderately with mathematics and science achievement and is strongly associated with entry into and success in STEM fields, and training studies show it can be improved. It overlaps with [general cognitive ability](general-cognitive-ability.md) and with visual-spatial [working memory](working-memory.md).
@@ -211,6 +211,10 @@ Spatial ability covers mental rotation, visualising objects from other viewpoint
 - [Students with higher Mental Rotation Test scores performed equally well in all three intervention conditions](../claims/mrt-high-equal-across-conditions.md) [-M] — an instructional effect differs with it
 - [The visuospatial sketch pad uniquely predicted mathematics achievement while the phonological loop uniquely predicted word reading](../claims/visuospatial-predicts-math-phonological-reading.md) [+M] — learners who differ on it differ in outcomes
 - [Mental rotation (MRT) score correlated positively with the number of puzzles assembled during training, more strongly for the physically trained group](../claims/mrt-correlates-training-performance.md) [+M] — learners who differ on it differ in outcomes
+- [Students perceived IVR-based 3D modeling as more intuitive, natural, and immersive, and as improving spatial ability, more than CVR-based 3D modeling](../claims/ivr-3d-modeling-student-perceptions.md) [+W] — measured as an outcome of the instruction studied
+- [The effect of media presentation on self-location is moderated by visuospatial imagery, with IVR advantages diminishing as imagery increases](../claims/imagery-moderates-condition-self-location.md) [~M] — an instructional effect differs with it
+- [The indirect advantage of IVR over desktop VR on semantic knowledge through self-location and enjoyment depends on learners' visuospatial imagery level](../claims/moderated-mediation-imagery-semantic.md) [~M] — an instructional effect differs with it
+- [Visuospatial imagery is positively associated with sense of self-location in virtual environments](../claims/imagery-positive-self-location-association.md) [+M] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

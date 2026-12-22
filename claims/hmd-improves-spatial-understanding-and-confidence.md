@@ -53,3 +53,4 @@ Descriptive synthesis of the three head-mounted display RCTs; the review reports
 - [HMDs increase motivation and enjoyment but do not improve anatomy knowledge test performance versus textbooks](hmd-anatomy-motivation-no-knowledge-gain.md) — reports the opposite
 - [Most studies of XR head-mounted devices in medical education find HMD-based interventions effective](hmd-interventions-found-effective-majority.md) — related
 - [HMD-based training is effective or noninferior for practical skills, especially in surgery](hmd-skills-training-noninferior.md) — related
+- [Motor skill acquisition on the SVIPT occurs at a similar rate in HMD-VR and conventional screen environments](svipt-acquisition-similar-rate-hmd-vr-screen.md) — related

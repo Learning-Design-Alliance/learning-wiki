@@ -49,3 +49,4 @@ SSQ administered after the VR session (one user's data discarded due to recordin
 - [Pooled total SSQ scores across all HMD content types were relatively high (M = 28.00) relative to recommended cut-off scores, and the mean dropout rate due to VR sickness was 15.6%](pooled-ssq-high-dropout-15-6-percent.md) — related
 - [Physical symptoms such as dizziness and nausea are common during VR MCI training and can degrade training quality for some users](vr-mci-training-physical-symptoms.md) — related
 - [VR sickness was minimal and unchanged by training (pretest and posttest means both 0.44)](vr-sickness-minimal-unchanged.md) — related
+- [IVR-based lessons produce moderate motion sickness symptoms, with means below the scale midpoint across three measurement points](moderate-motion-sickness-ivr-lessons.md) — related

@@ -49,3 +49,4 @@ The review reports, citing Bonde et al. (2014), a study of gamified simulation-b
 - [The gamified AIER group scored significantly higher learning achievement than the traditional instruction group in a laboratory safety course](gaier-higher-achievement-lab-safety.md) — related
 - [Integrating virtual reality and gamification increased students' learning outcomes, motivation, engagement, and self-efficacy](gamified-vr-increased-learning-outcomes-motivation-engagement-self-efficacy.md) — a broader claim this one bears on
 - [Reward techniques show positive meta-analytic effects for gamification and personalization, but perceptual fluency did not directly affect learning outcomes](reward-techniques-meta-analytic-effects-mixed.md) — a broader claim this one bears on
+- [VR laboratories enhance learning experiences and knowledge levels, and can match traditional laboratory outcomes](vr-laboratories-enhance-learning.md) — related

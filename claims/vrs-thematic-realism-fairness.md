@@ -60,3 +60,4 @@ Thematic analysis of anonymous open-ended responses from VRS participants, coded
 - [Third-year physics majors and their teachers gave largely positive survey feedback on the EJS U-tube simulation](ejs-u-tube-simulation-positive-survey-feedback.md) — related
 - [Nurses valued the simulation most for its relevance to practice, instructional strategies, and fostering problem solving](web-simulation-valued-themes.md) — related
 - [Most AI-student conversation comments were lexically positive, suggesting generally positive engagement with the simulator](sentiment-majority-positive-ai-conversations.md) — related
+- [Participants perceived the VRLE as helpful, but reported technical concerns and visual strain](vrle-subjective-experience-feedback.md) — related

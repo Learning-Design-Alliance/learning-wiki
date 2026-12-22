@@ -13,7 +13,7 @@ generated:
 # Gain attention
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 3 studies (2 review, 1 causal), `q2`–`q3` · 1 of 3 report an effect size · 1 claim rests on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 4 studies (2 causal, 2 review), `q2`–`q3` · 2 of 4 report an effect size · 2 claims rest on one study
 
 ## Description
 Gaining attention is the opening move of instruction: an unexpected event, provocative question, vivid scenario, or perceptual cue that orients learners toward the material before content delivery begins. It functions by activating curiosity and directing working-memory resources to the upcoming task, rather than by transmitting content itself.
@@ -53,7 +53,7 @@ Attention-gaining events increase readiness to learn by creating an information 
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- 
+- [Students in a VR lab with a 3D yellow arrow attentional guidance mechanism report lower cognitive load than students in an otherwise identical VR lab without it](../claims/vr-attentional-guidance-lower-cognitive-load.md) [+M] — attached 2026-12-22 from Pingping Wen et al. (2024), which proposed "VR lab with a suspended 3D yellow arrow attentional guidance mechanism"; tests this page's relationship.
 
 ## Related Elements
 - [Activation](activation.md) — the natural follow-on; attention capture should lead into activating prior knowledge

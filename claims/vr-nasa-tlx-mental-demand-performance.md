@@ -71,3 +71,4 @@ NASA-TLX experienced-performance subscale comparison between groups using the Wi
 - [NASA-TLX mental workload scores are higher in novices and differ significantly by experience level in tasks 1 and 2](nasa-tlx-mental-workload-differs-by-laparoscopic-experience.md) — related
 - [VR-trained students reported mixed workload profiles: less temporal demand but more mental demand, physical demand, and effort than controls, none statistically significant](vr-mixed-nasa-tlx-workload-profile.md) — related
 - [Experienced welders scored higher than novices on welding quality when using a VR welding simulator](experienced-welders-outscore-novices-vr-simulator.md) — related
+- [Perceived workload did not differ significantly between novice and expert firefighters, though the difference in mental demand approached significance with experts higher](vr-workload-no-group-difference.md) — related

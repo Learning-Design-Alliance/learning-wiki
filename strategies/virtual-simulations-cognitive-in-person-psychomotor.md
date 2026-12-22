@@ -71,6 +71,7 @@ The review's concluding recommendation for a balanced instructional approach: "t
 - [For online lab courses, use interactive virtual labs, simulations, and reflective assignments based on pedagogical journal articles](virtual-labs-simulations-journal-article-reflection-labs.md)
 - [Use PC-based electromagnetic simulations as a pedagogical tool in basic electrodynamics courses](pc-electromagnetic-simulations-basic-courses.md)
 - [Use OFC+CBL for cognitive reasoning development and reserve on-site SBL for psychomotor skill training in a blended approach](blended-ofc-cbl-cognitive-sbl-psychomotor-strategy.md)
+- [Adapt virtual reality content to science topics that are difficult or impossible to observe directly](adapt-vr-for-unobservable-science-topics-strategy.md)
 
 ## Examples
 -

@@ -46,3 +46,4 @@ Time-use data from the randomized pilot trial: video group viewing was logged on
 
 ## Related Claims
 - [The e-learning module took longer to complete than the video, but paramedics judged its duration more adequate](elearning-longer-completion-adequate-duration.md) — related
+- [LV VR training duration of roughly 29 to 44 minutes is considered suitable, with 77.8% of participants rating it perfect](vr-lv-training-duration-suitable.md) — related

@@ -51,3 +51,5 @@ This evidence comes from the study's first reported finding, a within-condition 
 - [State math anxiety decreases across repeated measurement points during the arithmetic task, consistent with habituation](state-math-anxiety-decreases-during-task.md) — a broader claim this one bears on
 - [Second-year medical students improve their intercultural and interprofessional communication performance between first and second run-throughs of MPathic-VR scenarios](mpathic-vr-repeat-runthrough-improvement.md) — related
 - [All four preparation modalities reduced self-reported MRI anxiety, with no significant difference between conditions](all-modalities-reduce-mri-anxiety.md) — related
+- [High-school students perceived VR public-speaking training as more useful and beneficial for their future oral presentations than classroom rehearsal](students-rate-vr-training-more-useful.md) — related
+- [Three sessions of public-speaking practice, in VR or alone in a classroom, significantly reduce high-school students' self-assessed anxiety at post-training](vr-or-classroom-practice-reduces-speaking-anxiety.md) — related

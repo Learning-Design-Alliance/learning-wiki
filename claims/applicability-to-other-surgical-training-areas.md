@@ -49,3 +49,4 @@ Focus group data from 20 students and one instructor interview. Participants "de
 - [Participants reported perceived increases in confidence when approaching early clinical tasks after completing the integrated module.](integrated-module-increases-confidence-early-clinical-tasks.md) — related
 - [Participants reported acquiring a pedagogical toolbox of simulation, feedback, and teaching-orchestration skills through the internship track.](pedagogical-internship-track-toolbox-theme.md) — related
 - [Senior medical students rated the pilot robotic training as valuable and increasing preparedness for surgical sub-internships and surgical training](students-rate-robotic-training-valuable-preparedness.md) — related
+- [IVR holds considerable potential in higher education disciplines requiring practical applications, such as simulation-based training and testing](ivr-potential-practical-application-disciplines.md) — a broader claim this one bears on

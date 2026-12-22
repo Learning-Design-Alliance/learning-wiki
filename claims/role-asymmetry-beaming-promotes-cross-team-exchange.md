@@ -57,3 +57,4 @@ Design-narrative observation of middle school students from an urban Boston scho
 - [Team members' technical aptitude shaped role adoption, with less game-experienced members taking passive roles and power asymmetries limiting exploration](technical-aptitude-shapes-team-roles.md) — related
 - [Students strongly oppose preassigned teams and value autonomy in review game participation](review-game-team-autonomy.md) — related
 - [When opposing groups exchange raw position data, each team's data reproduces the other team's initial results, showing the discrepancy is in the calculation, not the data](peer-data-exchange-reveals-calculation-error.md) — related
+- [Navigators tended to take the lead in the cross-platform collaborative game, revealing information imbalance between roles](navigator-lead-information-imbalance.md) — related

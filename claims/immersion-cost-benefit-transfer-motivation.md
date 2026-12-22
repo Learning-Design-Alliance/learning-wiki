@@ -120,3 +120,7 @@ The review reports, citing Frederiksen et al. (2020) in surgical training, that 
 - [An immersive virtual reality classroom in Primary Education significantly improved students’ academic performance and motivation while reducing cognitive load](ivr-classroom-primary-science-motivation-performance.md) — related
 - [Learning in IVR leads to higher extraneous cognitive load than less immersive media, and presence and agency can increase extraneous load](ivr-higher-extraneous-cognitive-load.md) — related
 - [Pre-training improves retention, transfer, and self-efficacy in IVR but not video, indicating a media-by-method interaction](media-method-interaction-pre-training-ivr.md) — related
+- [Media immersiveness does not differentially affect positive affect change across article, 2D, and VR conditions](immersiveness-no-positive-affect-difference.md) — related
+- [Prior work found symmetric VR collaboration yielded higher presence, immersion and lower intrinsic cognitive load than asymmetric, with equal learning effectiveness](symmetric-vs-asymmetric-vr-cl-presence-cognitive-load.md) — related
+- [VR and AR interventions in higher education science programs span the academic crossing, from introductory courses to advanced laboratory work](vr-ar-applied-across-academic-stages.md) — related
+- [Review reports VR simulations produced higher knowledge retention and engagement than traditional methods in a UCL science education study](vr-simulations-higher-retention-engagement-ucl.md) — related

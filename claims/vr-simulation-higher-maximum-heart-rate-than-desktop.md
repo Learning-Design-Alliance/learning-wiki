@@ -47,3 +47,4 @@ Prospective interventional study of 116 final-year medical students experiencing
 ## Related Claims
 - [Students report significantly higher enjoyment of VR simulation than desktop simulation, but subjective engagement does not differ significantly](vr-enjoyment-significant-engagement-not-significant.md) — related
 - [Students' mean heart rates are significantly higher during VR simulation than during desktop simulation](vr-simulation-higher-mean-heart-rate-than-desktop.md) — related
+- [Heart rate did not differ between VR and 2D video groups, but skin conductance responses were significantly more frequent in the 2D video group](scr-higher-in-2d-video-group-hr-no-difference.md) — related

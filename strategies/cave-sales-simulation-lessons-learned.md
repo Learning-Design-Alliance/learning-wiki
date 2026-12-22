@@ -51,6 +51,7 @@ From the study's descriptive results and qualitative feedback, the authors disti
 - [Design and implement VS teaching with simplified interfaces, multimodal feedback, multilingual diverse case libraries, pre-training, and controlled VR session lengths](vs-design-recommendations-strategy.md)
 - [Ensure participant familiarity with VR before deploying it for instruction](ensure-vr-familiarity-before-instruction.md)
 - [Integrate LLM-driven avatars and multimodal feedback to enable dynamic, context-dependent sales dialogue practice](llm-avatars-future-vr-sales-training.md)
+- [Improve VR safety training tools by increasing scenario realism, tool interaction quality, pre-task instruction, and difficulty progression based on trainee feedback](vr-training-improvements-from-firefighter-feedback.md)
 
 ## Examples
 -

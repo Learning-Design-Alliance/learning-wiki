@@ -1,0 +1,50 @@
+---
+type: claim
+title: "VIST transferred to real-world clinical measures: significant improvements in cervical neuromotor control, endurance, isometric strength, standing balance, and inspection time versus control"
+description: "VIST transferred to real-world clinical measures: significant improvements in cervical neuromotor control, endurance, isometric strength, standing balance, and inspection time versus control"
+id: vist-transfer-to-clinical-sensorimotor-measures
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-22
+evidence_strength: moderate
+newest_evidence: 2020
+sources:
+  - id: reneker-jennifer-c-2020
+    resource: "https://doi.org/10.1016/j.heliyon.2020.e04527"
+    title: "Reneker Jennifer C., Pannell W. Cody, Babl Ryan M., Zhang Yunxi, Lirette Seth T., Adah Felix, Reneker Matthew R. (2020). Virtual immersive sensorimotor training (VIST) in collegiate soccer athletes: A quasi-experimental study. Heliyon, 6(7). https://doi.org/10.1016/j.heliyon.2020.e04527"
+    author: Reneker Jennifer C., Pannell W. Cody, Babl Ryan M., Zhang Yunxi, Lirette Seth T., Adah Felix, Reneker Matthew R.
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# VIST transferred to real-world clinical measures: significant improvements in cervical neuromotor control, endurance, isometric strength, standing balance, and inspection time versus control
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q3`
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` The experimental group improved significantly on CCFT3 (p < 0.0001), DNFT endurance (p = 0.009), all cervical isometric strength measurements, all Sway balance stances and overall balance (p-values between <0.0001 and 0.005), and inspection time (p = 0.008), but not on simple reaction time or impulse control. [→ Reneker Jennifer C. 2020](#reneker-jennifer-c-2020)
+
+## Evidence
+
+### Reneker Jennifer C. 2020
+
+Reneker Jennifer C., Pannell W. Cody, Babl Ryan M., Zhang Yunxi, Lirette Seth T., Adah Felix, Reneker Matthew R. (2020). Virtual immersive sensorimotor training (VIST) in collegiate soccer athletes: A quasi-experimental study. Heliyon, 6(7). https://doi.org/10.1016/j.heliyon.2020.e04527
+
+`q3 · i?` · `causal · r2`
+
+Regression analysis of clinical test score changes (baseline to post-test) in the same quasi-experimental trial, controlling for baseline scores and concussion history. The article reports significant improvements in cervical neuromotor control (CCFT3; p < 0.0001) and endurance (DNFT; p = 0.009), plus the isometric, balance, and inspection-time findings quoted; simple reaction time (p = 0.319) and impulse control (p = 0.257) were not significant.
+
+> "Additionally, each isometric strength measurement, balance stances, and total balance score on the Sway produced a significant improvement in the experimental group compared to the control at post-testing (p-values between <0.0001 and 0.005). For inspection time, there was a significant improvement for the experimental group (p = 0.008) but a significant difference was not attained for simple reaction time or impulse control pre-to post-in the experimental group compared to the control."
+
+## Discussion
+
+
+## Related Claims
+- [VIST gains partially persisted after training ceased: experimental group outperformed control on saccades, visual figure, DNFT, and balance after a period of non-training, while smooth pursuit VR scores degraded](vist-retention-after-non-training.md) — related
+- [Six weeks of VIST produced significant pre-to-post training effects on seven of nine VR exercises in collegiate soccer athletes versus control](vist-training-effects-seven-of-nine-exercises.md) — related
+- [VIST endovascular simulator training transferred to real-world performance, with improved technical skill metrics on real patients (LoE 3/5)](vist-training-transfers-to-patients.md) — related

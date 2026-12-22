@@ -73,3 +73,4 @@ Learning curves were generated using the cumulative sum (CUSUM) method based on 
 - [Individual embryo transfer learning curves plateau after approximately 12 procedures, with competence acquisition varying between individuals](et-learning-curve-plateau-12-procedures.md) — related
 - [OCHRA can quantify proficiency–gain curves marking a trainee's attainment of the proficiency zone, and P-GCs are surgeon- and operation-specific](ochra-proficiency-gain-curves.md) — related
 - [In one group with no comparison group, all participants crossed the procedural proficiency threshold in simulated preterm airway endoscopy within 12 assessed trials, with most crossing by the second trial](lc-cusum-proficiency-preterm-airway-endoscopy-simulation.md) — related
+- [Most VRT learning gains occur within the first ten sessions, with smaller improvements thereafter](vrt-gains-first-ten-sessions.md) — related

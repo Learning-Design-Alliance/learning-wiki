@@ -68,3 +68,5 @@ In the RHOME-VR study (161 participants), overall learning did not differ by con
 - [In Physics Playground's lab study, the slideshow control produced larger immediate learning gains than IVR](slideshow-outperformed-vr-physics-knowledge.md) — reports the opposite
 - [VR, desktop simulation, and hands-on activities produced no significant differences in immediate post-test learning about Moon phases](no-learning-difference-vr-desktop-hands-on-moon-phases.md) — related
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
+- [Media presentation alone did not directly affect enjoyment or semantic knowledge performance](no-direct-media-effect-enjoyment-semantic.md) — related
+- [A plot-based VR COVID-19 education system produces significantly higher public-health knowledge scores than no media (control)](vr-covid-education-beats-control-knowledge.md) — reports the opposite

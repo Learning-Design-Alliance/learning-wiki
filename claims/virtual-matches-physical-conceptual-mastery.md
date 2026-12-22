@@ -61,3 +61,4 @@ Narrative synthesis of single-modality comparisons in the review corpus. The rev
 - [A review of 50 empirical studies found virtual laboratory learning outcomes equal or better than traditional labs](virtual-labs-outcomes-equal-or-better-50-study-review.md) — related
 - [The article reports, citing Corter and colleagues, that remote hands-on lab experiments are at least as effective as traditional brick-and-mortar labs for student learning](remote-hands-on-labs-at-least-as-effective-corter.md) — related
 - [Students using an AI-enhanced virtual laboratory achieved significantly superior post-test knowledge scores compared to traditional laboratory students](ai-virtual-lab-superior-knowledge-scores.md) — reports the opposite
+- [VR laboratories enhance learning experiences and knowledge levels, and can match traditional laboratory outcomes](vr-laboratories-enhance-learning.md) — related

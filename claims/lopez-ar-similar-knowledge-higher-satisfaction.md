@@ -92,3 +92,4 @@ A systematic review of nine studies; this entry gives its account of one include
 - [Video-based interventions outperformed conventional teaching methods in 7 of 9 comparison studies](video-beats-conventional-surgical-teaching.md) — related
 - [Overall anatomical knowledge posttest scores did not differ significantly between the stereoscopic 3D AR, monoscopic 3D desktop, and 2D anatomical atlas conditions](ar-stereoscopic-overall-posttest-similar-to-controls.md) — related
 - [Participants preferred the VR condition over the paper condition despite the VR task being more difficult](vr-preferred-over-paper-mci-dementia.md) — related
+- [In one quasi-experimental comparison, VR scored highly for engagement but was not significantly different from mobile apps](vr-engagement-not-significantly-different-mobile-apps.md) — related

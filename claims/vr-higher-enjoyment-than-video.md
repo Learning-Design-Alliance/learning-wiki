@@ -67,3 +67,6 @@ MANCOVA in the same randomized experiment (N = 91) using five enjoyment items fr
 - [Mobile HMD VR gives higher presence than screen-based alternatives, which the authors link to higher learning effect](hmd-presence-higher-than-screen-based-vr.md) — related
 - [Immediate and specific feedback in immersive VR significantly improved EFL learners' performance compared to no such feedback](immediate-specific-feedback-immersive-vr-improves-performance.md) — related
 - [Self-rated intrinsic motivation scores rose from pretest to posttest after VR training in one uncontrolled pre-post study (d=0.61), and presence correlated strongly with posttraining intrinsic motivation (r=.62)](vr-training-increased-intrinsic-motivation.md) — related
+- [Both video modules produced significantly positive learning experiences on all AttrakDiff2 scales, with no significant differences between the 360° VR and 2D video groups](attrakdiff2-positive-experience-both-modules.md) — related
+- [No significant differences among DC, DR, VI, and VE conditions on engagement, enjoyment, user experience, or memory performance](no-significant-differences-four-cvr-control-conditions.md) — reports the opposite
+- [VR learning produced higher reported situational interest than textbook learning](vr-higher-situational-interest-firefighter-training.md) — related

@@ -70,3 +70,4 @@ Linear mixed model comparison of task completion time between groups; Table 3 sh
 - [Both novice and expert surgeons rated the VR environment significantly higher than cross-sectional viewing on overall user experience](vr-higher-user-experience-ratings.md) — related
 - [Novices' task performance in VR approached expert level after five temporal bone sessions, suggesting a shorter learning curve](vr-shorter-learning-curve-novices.md) — related
 - [Task completion time was not selected by the best model, suggesting completion time is not necessarily predictive when evaluating surgeons on a finer scale than novice-versus-expert](completion-time-not-predictive-finer-scale.md) — related
+- [Expert firefighters made more errors than novices during the VR scenarios, an unexpected and non-significant difference the authors link to the tutoring system's proximity warnings](vr-error-rate-expert-higher-unexpected.md) — related

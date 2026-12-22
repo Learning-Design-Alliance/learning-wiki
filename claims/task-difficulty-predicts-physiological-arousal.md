@@ -52,3 +52,4 @@ GEE models with gamma log link on clustered repeated measures; Table 1 shows pre
 - [Physiological arousal is higher in sessions where the task is perceived as less difficult at the end](higher-eda-when-task-perceived-easier-at-end.md) — possibly the same claim (merge candidate)
 - [A U-shaped EDA curve was found during physics tasks: arousal increased at the start, dropped during the first part, and increased again at the end.](u-shaped-eda-curve-physics-tasks.md) — related
 - [Nine of fourteen studies found a significant relationship between physiological arousal as measured by EDA and learning outcomes, while three reported no significant relations.](nine-of-fourteen-eda-learning-outcome-significant.md) — related
+- [Participants in the VR condition showed on average less physiological arousal during training than those in the physical condition](vr-training-lower-physiological-arousal.md) — related

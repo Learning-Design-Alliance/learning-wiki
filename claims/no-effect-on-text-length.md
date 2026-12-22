@@ -51,3 +51,4 @@ Null finding from the same randomized experiment, stated in the Discussion; the 
 - [Intervention students used more correctly spelled forms of instructed words in extended writing, with no significant condition effect on measures of general vocabulary or writing fluency](morphological-instruction-extended-writing-transfer-limited.md) — related
 - [Collaborative and individual writing tasks showed similar patterns of intervention effects on text quality](collaborative-and-individual-tasks-similar-effects.md) — related
 - [Planning-strategy instruction did not increase text length relative to control](no-text-length-effect-first-grade.md) — reports the opposite
+- [IVR learners wrote significantly longer vocabulary use in the descriptive task (15.54 more words) but not in the imagination-based task](ivr-word-count-task-dependent.md) — related

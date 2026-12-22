@@ -72,3 +72,4 @@ Qualitative thematic finding from focus group discussions with 40 undergraduate 
 - [Real or simulated clinical contexts enabled safe experiential learning of pharmacotherapy skills](simulated-clinical-contexts-experiential-pharmacology.md) — related
 - [In resource-limited settings, learners use simulation as guided rehearsal of competence under constraint, valuing orientation and readiness over high-fidelity realism](guided-rehearsal-competence-under-constraint.md) — related
 - [Experimental-group students' reflective journals associate case-based discussions and situational simulations with understanding humanistic care and professional ethics](7e-ipe-ent-reflective-feedback-values.md) — related
+- [AR/VR hand hygiene training triggers the learning mechanisms of repeated practice, task realism, feedback and reminding, and interactivity](ar-vr-learning-mechanisms-hand-hygiene.md) — related

@@ -57,3 +57,6 @@ In the 2x2 between-subjects experiment, 177 high school students learned a pipet
 - [Avatar choice and immersion level shape embodiment, agency, and physiological arousal in Envisioning Corals](avatar-embodiment-envisioning-corals.md) — related
 - [Whole-body embodied learning in an interactive digital environment yields higher performance, engagement and attitudes than desktop learning](whole-body-embodied-learning-outperforms-desktop.md) — related
 - [Mobile HMD VR gives higher presence than screen-based alternatives, which the authors link to higher learning effect](hmd-presence-higher-than-screen-based-vr.md) — related
+- [First-person perspective of a moving virtual body induces significantly stronger subjective body ownership and agency in elderly participants than third-person perspective](1pp-virtual-body-ownership-agency-elderly.md) — a narrower finding that bears on this claim
+- [HMD VR produces a higher sense of presence than desktop VR in the virtual ecological environment](hmd-vr-higher-presence-than-desktop.md) — a narrower finding that bears on this claim
+- [Post-session offline questionnaire confirms stronger locatedness, ownership, effort, vection and walking sensations in the 1PP group](offline-questionnaire-illusion-1pp-elderly.md) — related

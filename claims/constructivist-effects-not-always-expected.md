@@ -52,3 +52,4 @@ The special issue introduction, a narrative synthesis, attributes this to earlie
 - [Portfolios do not work by themselves; they only work if conditions such as mentoring, open structure, a supporting learning environment and direct learning gain are fulfilled](portfolio-conditions-for-success-mentoring-open-structure.md) — related
 - [Diversity is not intrinsically valuable; it is valuable only in its consequences, which must be explicitly shown](diversity-valuable-only-in-consequences.md) — related
 - [Criticism that minimally guided instruction yields poorer outcomes than direct instruction applies only if those strategies are taken as the sole constructivist arrangements](minimally-guided-criticism-limited-scope.md) — related
+- [VR improves learning outcomes when aligned with pedagogical theories such as constructivism, experiential learning, and collaborative learning](vr-aligned-with-theories-improves-outcomes.md) — related

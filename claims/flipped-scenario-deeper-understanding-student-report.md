@@ -59,3 +59,4 @@ Authors' interpretation of student feedback from the intervention group, reporte
 - [Technology-enhanced pre-instructional peer assessment helps students prepare for new content acquisition in the following lesson, per students' perceptions](pre-instructional-peer-assessment-prepares-content-acquisition.md) — related
 - [Most flipped-classroom students perceived improved knowledge acquisition and learning abilities after the physiology course](fc-student-perceived-gains-physiology.md) — related
 - [Students rated the semi-flipped chapters as helping them distinguish clinical features and extend textbook knowledge](sfc-chapter-ratings-oral-medicine.md) — related
+- [The review concludes that VR and AR captivate students' interest and facilitate deeper understanding and retention of complex material](vr-ar-interest-understanding-retention.md) — related

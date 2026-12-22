@@ -50,3 +50,4 @@ Study 2 narrative ANOVA on spelling accuracy (words correctly spelled / words wr
 - [A higher-order early literacy factor (reading and spelling) is uniquely and positively related to kindergarten compositional fluency and first-grade writing fluency and quality](literacy-factor-predicts-early-writing.md) — related
 - [Kindergarten lexical literacy (word reading and spelling) predicts third-grade writing quality in both narrative and expository genres](kindergarten-lexical-literacy-predicts-writing-quality.md) — related
 - [Medium by error-type interaction in copying: keyboard raises phonological and orthographic errors, not morphological](copying-medium-error-type-interaction.md) — related
+- [IVR effects on lexical density and spelling were task-dependent: significant on the creative task but absent on the descriptive task, with IVR learners making more spelling errors](ivr-lexical-density-spelling-task-dependent.md) — related

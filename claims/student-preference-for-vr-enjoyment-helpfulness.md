@@ -59,3 +59,4 @@ Attitudinal questions administered to the same randomized treatment groups in th
 - [Immersive VR conditions outperform 2D video on knowledge retention, and Game-VR yields the highest overall preparedness](game-vr-highest-preparedness.md) — related
 - [Nurses rated the dynamic scenario-based module significantly higher than the static module on all five engagement and satisfaction domains](dynamic-education-module-higher-nurse-satisfaction.md) — related
 - [Participants in the stereoscopic 3D AR group enjoyed the learning session more than participants in the other two groups, while perceived knowledge gain did not differ](ar-group-enjoyed-session-more-perceived-gain-equal.md) — related
+- [In a stereotypical learning context, 2D video bundled with a congruent scent was rated highest on perceived quality of the learning experience, with plain 2D video rated higher than VR conditions](congruent-scent-2d-video-highest-perceived-quality.md) — reports the opposite

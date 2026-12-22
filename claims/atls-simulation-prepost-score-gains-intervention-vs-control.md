@@ -62,3 +62,4 @@ Descriptive results from the quasi-experimental study (intervention n = 31, cont
 - [Online PBL produced larger pre-to-post test-score gains than traditional online teaching in a practical Chinese course for engineering students](online-pbl-higher-test-gains-chinese-engineering.md) — related
 - [Game simulation produced higher post-training TCCC knowledge test scores than a video-based online course](sg-outperformed-video-knowledge-tccc.md) — related
 - [Partial replacement of nursing-home clinical hours with simulation training yields larger knowledge gains than traditional clinical practice for first-year nursing students](simulation-partial-replacement-knowledge-gains-nursing-homes.md) — related
+- [Debriefing raises both interpretation and decision-making knowledge scores, with a larger effect on decision making](debriefing-effect-decision-making-greater-than-interpretation.md) — related

@@ -52,3 +52,4 @@ An ANOVA on oral temperature reported in the Results section revealed "a signifi
 - [Skill acquisition during a finger-tapping training session does not differ according to time of day of training](motor-acquisition-independent-of-time-of-day.md) — related
 - [Game comprehension after studying basketball game actions is higher in the morning than in the late afternoon for all three visualization formats](cl-morning-superiority-game-comprehension.md) — related
 - [Game performance after studying basketball game actions is higher in the morning than in the late afternoon for all three visualization formats](cl-morning-superiority-game-performance.md) — related
+- [Mood (pleasure and arousal) did not differ between groups before or after sessions, though both declined across the intervention](tdms-mood-no-group-differences-vhie.md) — related

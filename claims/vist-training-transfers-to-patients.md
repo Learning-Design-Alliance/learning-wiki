@@ -51,3 +51,4 @@ Review narrative of VIST validation studies. Chaer et al. was a randomized, cont
 - [Evidence on transfer to clinical behavior and patient outcomes is scarce: only 2 studies reached Kirkpatrick level 3 and 1 reached level 4](transfer-and-patient-outcomes-scarce.md) — related
 - [Non-expert delivered feedback is as effective as expert feedback on most outcomes in endovascular simulator training](non-expert-feedback-comparable-expert.md) — related
 - [No included study reached translational outcomes beyond the clinical-context level: no evidence of effects on patient or systemic outcomes](no-patient-outcome-evidence-video-surgical-education.md) — related
+- [VIST transferred to real-world clinical measures: significant improvements in cervical neuromotor control, endurance, isometric strength, standing balance, and inspection time versus control](vist-transfer-to-clinical-sensorimotor-measures.md) — related

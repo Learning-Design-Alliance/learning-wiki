@@ -51,3 +51,4 @@ The review attributes this to two value-added studies it describes: De Lorenzis 
 - [IVR shows tentative advantages over practical hands-on exercises for conveying procedural knowledge, with medium to high effects](ivr-advantage-practical-exercise-procedural.md) — related
 - [IVR is not necessarily the ideal medium for teaching factual knowledge; comparative findings are mixed](ivr-not-ideal-factual-knowledge.md) — related
 - [Enactment after a lesson improves procedural knowledge and transfer in IVR but not video](media-method-interaction-enactment-ivr.md) — a narrower finding that bears on this claim
+- [IVR in higher education improves student learning and behaviours, while presenting challenges of technology issues, learning-inhibiting behaviours, and learning to use IVR](ivr-higher-ed-benefits-and-challenges-overview.md) — related

@@ -48,3 +48,4 @@ Front-end and formative evaluation student comment reported in the results on ph
 - [Web-based museum trails enhanced design students' knowledge of, interest in, and closeness to museum objects](trails-enhanced-knowledge-interest-closeness-objects.md) — related
 - [Identical representational designs produced wide individual variation in what felt helpful versus overwhelming (representational fit)](representational-fit-individual-variation.md) — related
 - [Students preferred conducting a trail outside their own subject area, and help with learning to look was welcomed at all course levels](trails-outside-subject-area-welcomed.md) — related
+- [Students report distraction from learning objectives when exploring VR museums without guidance](vr-uncontrolled-exploration-distracts-from-objectives.md) — related

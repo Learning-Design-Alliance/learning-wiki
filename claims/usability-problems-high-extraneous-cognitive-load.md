@@ -47,3 +47,4 @@ Cognitive load scale (Klepsch et al, range 0-7) administered in the n=18 study: 
 ## Related Claims
 - [Extraneous cognitive load does not correlate significantly with usability, and germane load does not correlate significantly with post-training knowledge](cognitive-load-usability-null-correlations.md) — reports the opposite
 - [Self-reported extraneous cognitive load correlates negatively with germane load and with expected probability of success in an algebra task](extraneous-cognitive-load-correlates-negatively-with-germane-load-and-probability-of-success.md) — related
+- [The VRLE's design scored in hypothesized CAMIL affordance ranges, with embodied learning unexpectedly high and unrelated to knowledge test results](vrle-design-camil-affordance-scores.md) — reports the opposite

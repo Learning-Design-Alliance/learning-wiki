@@ -60,3 +60,4 @@ Two-group comparison of 128 third-year medical undergraduates (66 experimental, 
 - [Safety engineering students taught with the virtual simulation platform scored significantly higher on the post-test than students taught by traditional teaching](virtual-simulation-platform-higher-post-test-scores.md) — related
 - [AI-assisted PET/CT training produces higher total image interpretation scores on an AI-free postintervention examination than conventional workstation-based training among undergraduate medical imaging students](ai-assisted-petct-training-higher-ai-free-exam-scores.md) — related
 - [Virtual laboratory training produced higher theoretical knowledge scores than traditional instruction in the randomized trial](virtual-lab-higher-theory-score-rct.md) — related
+- [No significant difference between VR-assisted and conventional teaching groups on written examination scores](no-written-exam-difference-vr-vs-conventional.md) — reports the opposite

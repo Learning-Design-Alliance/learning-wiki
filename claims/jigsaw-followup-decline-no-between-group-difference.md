@@ -81,3 +81,4 @@ Dependent t test within the jigsaw group (n=23) one month after instruction; the
 - [Positive effects of refutation text persist over time, with no significant difference by outcome test timing](refutation-text-effects-persist-over-time.md) — related
 - [Reading intervention effects decline from a moderate dw = 0.37 at posttest to a small dw = 0.22 at follow-up (M = 11.17 months)](reading-intervention-effects-decline-posttest-to-followup.md) — related
 - [The breakout-group experimental group retained its cognitive achievement one month after teaching stopped, with no significant post-to-follow-up difference](breakout-group-retention-one-month.md) — reports the opposite
+- [Practical examination performance declines significantly from posttest to two-week follow-up while written performance is retained](practical-skill-declines-two-week-follow-up.md) — related

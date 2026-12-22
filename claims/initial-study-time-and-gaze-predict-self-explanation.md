@@ -8,20 +8,20 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-10-16
 evidence_strength: moderate
-newest_evidence: 2005
-recheck_by: 2008
+newest_evidence: 2006
+recheck_by: 2009
 sources:
-  - id: christina-merten-and-cristina-conati-2005
+  - id: christina-merten-and-cristina-conati-2006
     resource: "https://doi.org/10.1145/1111449.1111465"
-    title: "Christina Merten and Cristina Conati. (2005). Eye-Tracking to Model and Adapt to User Meta-cognition in Intelligent Learning Environments. https://www.cs.ubc.ca [doi:10.1145/1111449.1111465](https://doi.org/10.1145/1111449.1111465)"
+    title: "Christina Merten and Cristina Conati. (2006). Eye-Tracking to Model and Adapt to User Meta-cognition in Intelligent Learning Environments. https://www.cs.ubc.ca [doi:10.1145/1111449.1111465](https://doi.org/10.1145/1111449.1111465)"
     author: Christina Merten and Cristina Conati
     q: 2
     i: "?"
     kind: design
     rigour: 3
-  - id: christina-merten-and-cristina-conati-2005-2
+  - id: christina-merten-and-cristina-conati-2006-2
     resource: "https://www.cs.ubc.ca"
-    title: "Christina Merten and Cristina Conati. (2005). Eye-Tracking to Model and Adapt to User Meta-cognition in Intelligent Learning Environments. https://www.cs.ubc.ca"
+    title: "Christina Merten and Cristina Conati. (2006). Eye-Tracking to Model and Adapt to User Meta-cognition in Intelligent Learning Environments. https://www.cs.ubc.ca"
     author: Christina Merten and Cristina Conati
     q: 2
     i: "?"
@@ -33,17 +33,17 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2`–`r3` · `q2`
-> **Currency** · newest study 2005 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2008**: tool and model accuracy changes quickly
+> **Currency** · newest study 2006 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2009**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Actions accompanied by self-explanation took significantly longer on average than actions without it, and ROC analysis determined 16 seconds as the sufficient-time threshold. [→ Christina Merten and Cristina Conati 2005](#christina-merten-and-cristina-conati-2005)
-`q2 i?` Among gaze shifts only, time only, and both combined, gaze shifts proved most reliable at detecting absence of self-explanation, while gaze shifts and time together performed best at identifying self-explanation when it occurred. [→ Christina Merten and Cristina Conati 2005 (2)](#christina-merten-and-cristina-conati-2005-2)
+`q2 i?` Actions accompanied by self-explanation took significantly longer on average than actions without it, and ROC analysis determined 16 seconds as the sufficient-time threshold. [→ Christina Merten and Cristina Conati 2006](#christina-merten-and-cristina-conati-2006)
+`q2 i?` Among gaze shifts only, time only, and both combined, gaze shifts proved most reliable at detecting absence of self-explanation, while gaze shifts and time together performed best at identifying self-explanation when it occurred. [→ Christina Merten and Cristina Conati 2006 (2)](#christina-merten-and-cristina-conati-2006-2)
 
 ## Evidence
 
-### Christina Merten and Cristina Conati 2005
+### Christina Merten and Cristina Conati 2006
 
-Christina Merten and Cristina Conati. (2005). Eye-Tracking to Model and Adapt to User Meta-cognition in Intelligent Learning Environments. https://www.cs.ubc.ca [doi:10.1145/1111449.1111465](https://doi.org/10.1145/1111449.1111465)
+Christina Merten and Cristina Conati. (2006). Eye-Tracking to Model and Adapt to User Meta-cognition in Intelligent Learning Environments. https://www.cs.ubc.ca [doi:10.1145/1111449.1111465](https://doi.org/10.1145/1111449.1111465)
 
 `q2 · i?` · `design · r3`
 
@@ -51,9 +51,9 @@ User study with 18 university students using ACE with gaze tracked by an Eyelink
 
 > "We found a statistically significant difference between the average time taken for actions accompanied by self-explanation and actions that were not, indicating that time can be a predictor of self-explanation behavior"
 
-### Christina Merten and Cristina Conati 2005 (2)
+### Christina Merten and Cristina Conati 2006 (2)
 
-Christina Merten and Cristina Conati. (2005). Eye-Tracking to Model and Adapt to User Meta-cognition in Intelligent Learning Environments. https://www.cs.ubc.ca
+Christina Merten and Cristina Conati. (2006). Eye-Tracking to Model and Adapt to User Meta-cognition in Intelligent Learning Environments. https://www.cs.ubc.ca
 
 `q2 · i?` · `design · r2`
 

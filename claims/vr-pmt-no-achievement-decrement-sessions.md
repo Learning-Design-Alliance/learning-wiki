@@ -49,3 +49,5 @@ Session-level task achievement rates for all ten participants across VRT session
 - [Task difficulty increases error counts, with significantly more errors on Medium and Hard tasks than Easy tasks](task-difficulty-increases-errors-scratch-videos.md) — related
 - [Blood loss, transfusion, and conversion outcomes remained low and did not change significantly across the learning curve](blood-loss-transfusion-stable-across-lrp-learning-curve.md) — related
 - [VR task achievement strongly correlates with both MIST and visual-imagery scores in the VR-PMT validation with ten healthy adults](vr-pmt-task-achievement-correlates-mist-imagery.md) — related
+- [Most VRT learning gains occur within the first ten sessions, with smaller improvements thereafter](vrt-gains-first-ten-sessions.md) — related
+- [Across VRT sessions, correct responses rose while missing responses, clues, and execution times fell, but errors did not change](vrt-session-learning-curve-parameters.md) — related

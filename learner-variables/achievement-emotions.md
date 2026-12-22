@@ -13,7 +13,7 @@ generated:
 # Achievement Emotions
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 334 claims (229 show a difference, 73 mixed, 32 no difference) · 213 studies (79 associational, 68 causal, 20 review, 17 qualitative, 15 design, 10 theoretical, 4 quant-synthesis), `q1`–`q4` · 50 of 213 report an effect size · 330 claims rest on one study
+> **Evidence** · 336 claims (230 show a difference, 74 mixed, 32 no difference) · 215 studies (79 associational, 69 causal, 20 review, 18 qualitative, 15 design, 10 theoretical, 4 quant-synthesis), `q1`–`q4` · 50 of 215 report an effect size · 332 claims rest on one study
 
 ## Description
 Achievement emotions are the emotions learners feel about learning activities (enjoyment, boredom, frustration) and about their outcomes (pride, shame, hope, hopelessness). In control-value theory they arise from how much control a learner feels over an activity and how much they value it. Positive activating emotions such as enjoyment go with engagement and achievement, deactivating ones such as boredom with disengagement, and the relationship runs both ways. Anxiety is an achievement emotion with its own page, [academic anxiety](academic-anxiety.md); enjoyment overlaps with [interest](interest.md).
@@ -379,6 +379,8 @@ Achievement emotions are the emotions learners feel about learning activities (e
 - [Perceived control and value appraisals shape achievement emotions, which in turn affect learning and achievement](../claims/control-value-appraisals-shape-achievement-emotions.md) [+M] — learners who differ on it differ in outcomes
 - [Effects of math achievement on subsequent emotions are mediated by perceived competence, as posited in control-value theory](../claims/achievement-effects-on-emotions-mediated-by-competence.md) [+M] — measured as an outcome of the instruction studied
 - [Prior perceived value of math positively predicts subsequent enjoyment and negatively predicts subsequent anger and boredom, with value effects on enjoyment and boredom significant only from Time 1 to 2](../claims/value-appraisals-predict-subsequent-math-emotions.md) [~M] — measured as an outcome of the instruction studied
+- [Spatial presence promotes semantic knowledge acquisition through increased enjoyment, supporting a serial mediation pathway](../claims/presence-enjoyment-semantic-mediation.md) [+M] — measured as an outcome of the instruction studied
+- [VR participants reported high satisfaction and praised hands-on interactivity, but were frustrated by weak knowledge reinforcement and initial control difficulties](../claims/vr-qualitative-satisfaction-frustration-firefighter-vrle.md) [~M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

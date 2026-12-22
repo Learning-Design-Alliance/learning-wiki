@@ -53,3 +53,4 @@ Null ANOVA result on misplaced-feature scores (real-world M = 2.57, video M = 3.
 - [After a delayed post-test, IVR experience of a complex building yields significantly higher spatial recall of correctly placed features than real-world field trip or video walkthrough experience](ivr-outperforms-real-world-video-spatial-recall.md) — related
 - [The authors interpret the real-world group's worst performance as evidence that layout learning is highly sensitive to distraction in crowded group field trips](layout-learning-sensitive-to-distraction.md) — related
 - [Field-independent subjects more accurately reconstruct spatial arrays than field-dependent subjects](field-independent-better-map-feature-placement.md) — related
+- [Narrow overlay field of view does not significantly impair two-day transfer of spatial memory to an equivalent real-world scenario](small-ofov-no-transfer-effect-two-days.md) — related

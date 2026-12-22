@@ -47,3 +47,4 @@ Fisher's exact test comparing the categorical distribution of Neo-Kohlberg schem
 ## Related Claims
 - [A year-long value-focused fellowship increased the total number of values scientists invoked when discussing ethical vignettes, with a large effect](value-fellowship-increases-total-values-invoked.md) — related
 - [The total number of reasoning schemas invoked increased significantly after the fellowship even though their distribution did not](value-fellowship-total-schemas-increase.md) — related
+- [The Kinoscope control VR film produced no significant transition in moral reasoning schemas](kinoscope-control-no-moral-reasoning-change.md) — related

@@ -51,3 +51,4 @@ The review reports, citing Imam et al. [33], an evaluation of whether VR has adv
 - [Significant patient-safety improvements were found in 80% of comparative virtual reality simulation studies for cataract surgery training](vrs-comparative-studies-safety-improvements.md) — related
 - [Manikin-based simulation produced equal or superior competency outcomes versus traditional clinical practice, except in the Patient Safety domain](manikin-simulation-competency-versus-clinical.md) — related
 - [Active methodologies show no definitive superiority over traditional teaching in undergraduate dentistry](no-definitive-superiority-active-methods-dentistry.md) — related
+- [VR is reported as more effective when applied as an alternative training method than traditional teaching methods in Türkiye](vr-more-effective-than-traditional-methods-turkiye.md) — related

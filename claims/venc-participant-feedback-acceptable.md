@@ -60,3 +60,4 @@ Six-month follow-up survey on a 1-to-5 Likert scale completed by participants in
 - [First-year medical students accept app-based anonymous peer assessment in PBL, with over two-thirds agreeing to implementation and finding the app easy to use](peera-student-acceptance-pbl.md) — related
 - [Residents most valued repeatable practice convenience (82.9%) and targeted feedback (71.4%), while insufficient emotional realism was the most cited limitation (60.0%)](qualitative-themes-vsp-acceptability.md) — related
 - [PEMT showed high user acceptance in clinical deployments, with 95% of users finding the program easy to use](pemt-high-user-acceptance-clinical-deployments.md) — related
+- [Graduate students reported positive user experience and usability of VR for OSH learning, with most adapting quickly](positive-ux-usability-vr-graduate-students.md) — related

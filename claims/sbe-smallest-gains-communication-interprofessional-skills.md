@@ -57,3 +57,4 @@ Descriptive item-level comparison in the combined cohort; communication showed "
 - [All three OCTQ global ratings showed mean scores greater than 4, raising ceiling-effect concerns](octq-global-ratings-ceiling-effect.md) — related
 - [Post-intervention self-efficacy improved significantly across the De Noble domains, with the smallest change in initiating investor relationships (p = 0.012)](self-efficacy-domain-gains-de-noble-pharmacy.md) — related
 - [Items on patient background and sustainable care showed only small pre-post changes, likely due to ceiling effects from high baseline ratings](small-changes-patient-background-sustainable-care-ceiling.md) — related
+- [VR dangerous goods training produced no significant pre- to post-training knowledge gain, likely due to a ceiling effect from participants' already high pre-training knowledge](vr-training-no-knowledge-gain-ceiling.md) — related

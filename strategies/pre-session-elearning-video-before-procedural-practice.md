@@ -67,6 +67,7 @@ Provide learners with a short instructional video available for flexible, repeat
 - [Bedside hands-on training combining lectures, pelvic model practice, and supervised clinical application](hands-on-bpst-bedside-training-strategy.md)
 - [Use pre-class procedure videos with repeated viewing to build clinical skill and self-efficacy](preclass-procedure-videos-repeated-viewing-strategy.md)
 - [Provide supplemental flexible e-learning before and after hands-on CPR training to prepare participants and reinforce learning](supplemental-elearning-around-hands-on-cpr-training.md)
+- [Schedule 360° video observation before hands-on practice so classroom time is used for supervised practice and feedback (flipped learning)](flipped-360-video-before-hands-on-practice.md)
 
 ## Examples
 -

@@ -117,3 +117,4 @@ Completion-sample participants answered the 5-question NASA-TLX after each task.
 - [AR telestration reduces subjective workload and stress during laparoscopic training (NASA-TLX)](ar-telestration-reduces-subjective-workload.md) — related
 - [Real-time feedback increased subjective workload in both resuscitation tasks](subjective-workload-increased-with-feedback.md) — related
 - [Task completion clicks were close to the criterion group while completion times were longer, supporting efficiency](efficiency-clicks-close-duration-longer.md) — related
+- [IVR-based 3D modeling reduced students' cognitive load, including both mental load and mental effort, compared with CVR-based 3D modeling](ivr-3d-modeling-reduces-cognitive-load.md) — related

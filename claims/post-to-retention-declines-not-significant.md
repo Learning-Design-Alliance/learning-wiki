@@ -62,3 +62,4 @@ McNemar tests comparing post-test and retention-test benchmark attainment in the
 - [Score gains after Lëttëra use were statistically significant in only two of six student groups, while four groups showed non-significant decreases](lettera-score-gains-limited-two-groups.md) — related
 - [Gains were maintained at the three-week follow-up, with the experimental group higher than the control group on all criteria, though some effect sizes decreased slightly](ds-followup-maintenance-partial-decline.md) — related
 - [Skills and knowledge acquired through either simulation fidelity were retained at 3 months with no significant between-group difference](three-month-retention-similar-both-groups.md) — related
+- [Practical examination performance declines significantly from posttest to two-week follow-up while written performance is retained](practical-skill-declines-two-week-follow-up.md) — related

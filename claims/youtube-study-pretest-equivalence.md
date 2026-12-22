@@ -54,3 +54,4 @@ Independent-sample t-test on pre-test Vocabulary Knowledge Scale scores before t
 - [Control group students began the study with significantly higher pre-test scores than intervention group students (28.4 vs 23.6, p = 0.004)](control-group-higher-pretest-scores.md) — related
 - [No significant pre-test difference between the flipped and traditional instruction groups at the start of the study](no-baseline-difference-flipped-traditional-grade6-science.md) — related
 - [Before the intervention, the treatment and control groups did not differ significantly in collaboration level](pbl-collaboration-pretest-no-difference.md) — related
+- [The IVR and control groups showed equivalent social studies prior knowledge before the intervention, with no significant pre-test difference](ivr-pretest-equivalent-prior-knowledge.md) — related

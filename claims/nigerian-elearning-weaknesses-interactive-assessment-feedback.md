@@ -50,3 +50,4 @@ The same heuristic evaluation of the Nigerian university e-learning system repor
 - [Heuristic evaluation of a Nigerian university e-learning system reveals strengths in Web 2.0 support, learning content and e-learning features](nigerian-elearning-strong-web20-content-features.md) — related
 - [Focus group interviews identified four user-experience themes: individualized learning, clinical reasoning engagement, educational applicability, and areas for improvement](vega-focus-group-four-themes.md) — related
 - [LangLingual identifies recurring improvement areas from aggregated learner input once a heuristic threshold of interactions is reached](langlingual-improvement-area-identification.md) — related
+- [Focused attention on interface design and user experience of eLearning systems is crucial for effective learning in higher education](ux-ui-attention-crucial-effective-elearning.md) — a broader claim this one bears on

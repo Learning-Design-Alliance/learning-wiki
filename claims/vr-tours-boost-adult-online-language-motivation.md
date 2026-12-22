@@ -53,3 +53,4 @@ Reflexive thematic analysis of nine surveys, observation notes and three intervi
 - [Learners rarely used the provided low-cost VR head-mounted displays, with discomfort and dizziness limiting immersive capability's role](low-cost-hmds-rarely-used-discomfort.md) — related
 - [Spatial presence differed by cultural background but not by age group or learning environment, with no significant post-hoc group differences](spatial-presence-culture-difference.md) — related
 - [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — related
+- [VR is enjoyable and motivating for language learners, especially those initially uninterested or unconfident, though novelty effects are a caveat](vr-enjoyable-motivating-language-learners.md) — related

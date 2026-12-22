@@ -51,3 +51,4 @@ Subjective ratings in the randomized trial: B-E feeling improved versus all grou
 - [No effects of combined breakfast and exercise on working memory (Digit-Span) or oral word fluency](no-effect-digit-span-oral-word-fluency.md) — related
 - [Blood glucose falls over the morning in fasted groups relative to the combined breakfast-and-exercise group](fasted-groups-blood-glucose-decline.md) — related
 - [A high-SAG breakfast improved word recall at 150 and 210 minutes after breakfast compared with a high-RAG breakfast, but not earlier](high-sag-breakfast-delayed-word-recall.md) — related
+- [Mood (pleasure and arousal) did not differ between groups before or after sessions, though both declined across the intervention](tdms-mood-no-group-differences-vhie.md) — related

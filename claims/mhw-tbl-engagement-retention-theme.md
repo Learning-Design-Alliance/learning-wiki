@@ -69,3 +69,4 @@ Illustrative student quotation (S2) within the engagement and retention theme of
 - [Five of seven pilot participants found MHW-based TBL more engaging than traditional TBL for learning complex pharmacology concepts](mhw-tbl-more-engaging-than-traditional.md) — related
 - [Six of seven students found the VR environment interactive and collaborative and recommended future MHW use, and most agreed it could be a game changer in pharmacology education](mhw-tbl-recommended-future-pharmacology-use.md) — related
 - [Qualitative theme: minor technical issues (echo, login difficulties) reported by two participants formed a distinct barrier theme in the MHW TBL session](mhw-tbl-technical-challenges-theme.md) — related
+- [Focus group participants reported the virtual tour felt game-like and immersive and helped them understand the manufacturing process](vt-focus-group-motivation-immersion-comprehension.md) — related

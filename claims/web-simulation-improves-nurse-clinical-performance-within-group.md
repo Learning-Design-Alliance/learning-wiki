@@ -49,3 +49,4 @@ Randomized controlled trial with pretest-posttest design on 67 registered nurses
 - [Both virtual patient simulation and mannequin-based simulation significantly improve nursing students' clinical performance in assessing and managing deterioration, with no significant between-group difference over time](vp-mannequin-simulation-both-improve-deterioration.md) — related
 - [Experimental group achieved significantly higher clinical performance posttest scores than the control group after controlling for pretest scores](web-simulation-outperforms-control-ancova.md) — related
 - [Desktop VR and face-to-face simulation produce no significant difference in clinical performance outcomes for assessing and managing clinical deterioration](desktop-vr-similar-performance-to-face-to-face-simulation.md) — related
+- [Within-group gains reach significance only for the VR group, not the textbook group](vr-group-significant-gain-textbook-group-not.md) — related

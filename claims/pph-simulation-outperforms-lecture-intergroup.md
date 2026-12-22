@@ -102,3 +102,4 @@ Control-group result in the same RCT: nurses receiving lecture plus routine inst
 - [No significant difference in theoretical knowledge between mobile app and control groups](no-theoretical-knowledge-difference-mobile-app.md) — related
 - [A metaverse-based early onset schizophrenia nursing simulation program increased nursing students' knowledge more than an online lecture alone](metaverse-simulation-increases-schizophrenia-knowledge.md) — related
 - [Partial replacement of nursing-home clinical hours with simulation training yields larger knowledge gains than traditional clinical practice for first-year nursing students](simulation-partial-replacement-knowledge-gains-nursing-homes.md) — related
+- [VR-based simulation of sustainable manufacturing scenarios yields a larger post-test improvement (25%) than traditional instruction (10%) in undergraduate engineering education](vr-treatment-25-percent-posttest-improvement-vs-control.md) — related
