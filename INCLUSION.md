@@ -24,6 +24,15 @@ building or iterating an intervention, or an account of how an intervention was 
 Design-based research qualifies, because it is a way of designing. A methods paper useful only to
 researchers is out under E2.
 
+**Interface and interaction design is in when it bears on learning** (maintainer, 2026-12-21). A source
+about the interface a learner uses (layout, navigation, feedback placement, notifications and nudges,
+learner-facing dashboards, the interface of an AI tutor, accessibility, usability) is in when its evidence
+is about learning, about a learner's ability to use a learning tool, or about access to learning. A
+usability study of a learning tool qualifies; a usability study of a banking app, a general UI law such as
+Fitts' law, or a conversion-rate study does not (E2). Such sources go into the existing kinds, principles,
+elements, strategies and theories, through the candidate ledger as usual; there is no separate HCI folder.
+Their outcomes are coded `usability` or `accessibility` where that is what was measured, never as learning.
+
 **I2. It offers something that can be extracted.** That can be a finding, a reasoned argument, a
 model or framework, a design process or method, a described practice, or a synthesis of other work.
 
