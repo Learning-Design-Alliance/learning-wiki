@@ -9,7 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2023
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: amogh-sirnoorkar-and-james-t-laverty-2023
     resource: "https://doi.org/10.48550/arXiv.2302.11478"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` A set of task features which elicit the sensemaking elements increases the likelihood of students sensemaking in physics, as a probabilistic rather than deterministic argument. [→ Amogh Sirnoorkar and James T. Laverty 2023](#amogh-sirnoorkar-and-james-t-laverty-2023)

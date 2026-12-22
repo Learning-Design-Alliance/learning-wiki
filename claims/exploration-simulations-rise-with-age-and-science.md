@@ -9,7 +9,7 @@ generated:
   at: 2026-10-07
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: ragonis-2026
     resource: "https://doi.org/10.15388/infedu.2506.019"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Among secondary teachers, 66% of exact/life-science scripts but 30% of humanities/social-science scripts were demonstration-and-exploration simulations, versus 0% and 7% in the combined preschool-and-elementary group (the study compares two age bands, not each level). [→ Ragonis 2026](#ragonis-2026)

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: moderate
 newest_evidence: 2014
+source_checked: 2026-12-22
 sources:
   - id: umanodan-rino-2014
     resource: "https://doi.org/10.2486/indhealth.2013-0209"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2014 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Excluding the 'dashed study group', significant group × time interactions were found for problem-solving (F=5.029, p=0.007), avoidance and suppression (F=3.171, p=0.043), and knowledge about stress management (F=7.819, p<0.001). [→ UMANODAN Rino 2014](#umanodan-rino-2014)

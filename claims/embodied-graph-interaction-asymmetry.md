@@ -9,7 +9,7 @@ generated:
   at: 2026-10-27
 evidence_strength: weak
 newest_evidence: 2015
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: richard-cox-paul-brna-2015
     resource: "https://doi.org/10.1007/s40593-015-0054-z"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In two studies of Garcia Garcia's interactive graphing system, graph interactions with racetrack behaviour visualisations produced greater improvements in graph interpretation skills than the converse condition. [→ Richard Cox & Paul Brna 2015](#richard-cox-paul-brna-2015)

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Tutors with Tutor CoPilot access use more understanding-fostering strategies (e.g., prompting students to explain) and rely less on giving away answers than control tutors
-description: Tutors with Tutor CoPilot access use more understanding-fostering strategies (e.g., prompting students to explain) and rely less on giving away answers than control tutors
+title: Tutors with Tutor CoPilot access prompted students to explain more, and encouraged them generically less, than control tutors; less answer-giving appeared only in secondary analyses
+description: Tutors with Tutor CoPilot access prompted students to explain more, and encouraged them generically less, than control tutors; less answer-giving appeared only in secondary analyses
 id: tutor-copilot-shifts-tutors-toward-understanding-fostering-strategies
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 3
 ---
 
-# Tutors with Tutor CoPilot access use more understanding-fostering strategies (e.g., prompting students to explain) and rely less on giving away answers than control tutors
+# Tutors with Tutor CoPilot access prompted students to explain more, and encouraged them generically less, than control tutors; less answer-giving appeared only in secondary analyses
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r3` · `q3`
@@ -36,8 +36,8 @@ sources:
 > **Design limits** · Rose E. Wang 2025 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q3 i?` Treatment tutors used strategies fostering student skills and comprehension significantly more; prompting the student to explain and asking questions to guide thinking appeared roughly 2 standard deviations more frequently on a log-odds scale. [→ Rose E. Wang 2024](#rose-e-wang-2024)
-`q3 i?` Control tutors tended to rely on strategies that directly lead students to the solution or provide passive support, such as giving away the answer or providing the solution strategy. [→ Rose E. Wang 2025 (2)](#rose-e-wang-2025-2)
+`q3 i?` In a logit regression on 241,005 classified tutor messages, treatment tutors used "prompting the student to explain" approximately 10% more than control tutors, and control tutors used generic encouragement approximately 10% more; both differences were robust across specifications and multiple-testing adjustments. [→ Rose E. Wang 2024](#rose-e-wang-2024)
+`q3 i?` In an alternative specification (z-scored log odds, not accounting for repeated pairs), control tutors appeared to rely more on strategies that directly lead students to the solution or provide passive support, such as giving away the answer or providing the solution strategy; in the main specification, reduced answer-giving appeared only among the most experienced treatment tutors. [→ Rose E. Wang 2025 (2)](#rose-e-wang-2025-2)
 
 ## Evidence
 
@@ -47,9 +47,9 @@ Rose E. Wang, Ana T. Ribeiro, Carly D. Robinson, Susanna Loeb, and Dora Demszky.
 
 `q3 · i?` · `causal · r3`
 
-Classifier-based analysis of 550,000+ chat messages from the RCT sessions: fine-tuned RoBERTa classifiers (F1-scores 0.65–0.90) labeled strategies, and z-scored log-odds ratios compared usage across conditions (Figure 3). The article prints the ~2 standard deviation log-odds difference but no standardized effect size.
+Classifier-based analysis of the RCT sessions' 350,000+ chat messages: fine-tuned classifiers (test F1 0.65–0.90) labeled strategies in 241,005 tutor messages, and a logit regression with standard errors clustered by student-tutor pair compared usage across conditions (Figure 3). No standardized effect size is printed for the strategy differences.
 
-> "For example, "prompting the student to explain" and "asking questions to guide thinking" were used approximately 2 standard deviations more frequently on a log-odds scale in treatment sessions compared to control sessions."
+> "This strategy was used approximately 10% more in treatment sessions compared to control sessions. In contrast, control tutors were more likely to “encourage students in a generic way” compared to treatment tutors, using this strategy 10% more."
 
 ### Rose E. Wang 2025 (2)
 

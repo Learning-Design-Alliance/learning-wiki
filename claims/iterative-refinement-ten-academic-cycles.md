@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: gonzalez-caminal-g-2026
     resource: "https://doi.org/10.1186/s12909-026-09289-2"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Over the cycles, the SBEP was progressively refined based on faculty, simulated participants' and students' feedback, focusing on scenario fidelity, feasibility, and alignment with intended CR sub-processes. [→ Gonzalez-Caminal G 2026](#gonzalez-caminal-g-2026)

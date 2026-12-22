@@ -68,7 +68,7 @@ This review addresses the "representation dilemma": students often must learn un
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Hahn and Klein 2025](https://doi.org/10.3389/fpsyg.2025.1544764) | q2 · causal · r1 | i2 · medium effect, d=0.40 | this claim |
+| [Hahn and Klein 2025](https://doi.org/10.3389/fpsyg.2025.1544764) | q2 · causal · r1 | i2 · d=0.40, which the authors call a small-sized effect | this claim |
 | [Rau 2017](https://doi.org/10.1007/s10648-016-9365-3) | q2 · review · r? | i? | this claim |
 | [Lin 2016](https://doi.org/10.5539/elt.v9n10p1) | q3 · causal · r2 | i2 | [Video with concurrent narration and on-screen text yields higher immediate macrostructure ](video-narration-text-improves-immediate-macs-comprehension.md) (supports) |
 | Steinbach 2022 | q2 · review · r2 | i? | [Combining voiced auditory descriptions with tactile graphics increased braille readers' li](auditory-descriptions-plus-tactile-graphics-improve-bvi-assessment.md) (supports) |

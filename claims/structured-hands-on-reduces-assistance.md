@@ -45,6 +45,6 @@ Experiment 2 secondary measure: number of sub-tasks requiring standardized assis
 
 
 ## Related Claims
-- [Providing a syringe pump during e-Learning and instructing trainees to repeat the presented content does not improve procedural skills, knowledge, confidence, or assistance needs compared with e-Learning only](concurrent-hands-on-repeat-no-benefit.md) — related
+- [Providing a syringe pump during e-Learning and instructing trainees to repeat the presented content showed no significant difference from e-Learning only in procedural skills, knowledge, confidence, or assistance needs, in one experiment](concurrent-hands-on-repeat-no-benefit.md) — related
 - [A structured procedure alternating short e-Learning units with separate hands-on exercises improves syringe pump skills test performance compared with e-Learning only, but the benefit is significant only immediately after learning](structured-alternating-hands-on-improves-skills.md) — related
 - [The structured alternating hands-on procedure does not improve knowledge or confidence in operating the pump compared with e-Learning only](structured-hands-on-no-knowledge-confidence-benefit.md) — related

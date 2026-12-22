@@ -9,7 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: vu-thi-ha-2023
     resource: "https://doi.org/10.3390/educsci13030247"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` All three learning-interest sub-scale means differed across the three groups, ordered A-5E-STEM > 5E-STEM > conventional didactic. [→ Vu Thi Ha 2023](#vu-thi-ha-2023)

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: ilechukwu-lc-2021
     resource: "https://doi.org/10.1097/MD.0000000000026177"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` At post-treatment assessment, the REE treatment group showed a significantly greater reduction in mean perceived stress scores than the control group. [→ Ilechukwu LC 2021](#ilechukwu-lc-2021)
@@ -48,7 +48,7 @@ Between-group independent samples t test (Table 2, Time 2) from a randomized con
 ## Related Claims
 - [The stress reduction achieved by the REE program was maintained at 3-month follow-up, with treatment-group scores remaining far below control-group scores](ree-stress-reduction-maintained-followup.md) — related
 - [Religious education undergraduates showed very high baseline perceived stress with no significant difference between treatment and control groups before the intervention](ree-trial-high-baseline-stress-equivalent-groups.md) — related
-- [Within the treatment group, perceived stress dropped significantly from pre-test to post-test and remained stable from post-test to follow-up](ree-within-group-stress-change-sustained.md) — related
+- [Within the treatment group, perceived stress dropped significantly from pre-test to post-test, with no significant further change from post-test to follow-up](ree-within-group-stress-change-sustained.md) — related
 - [ANOVA by demographic subgroups (sex, residence, year of study, monthly allowance, ethnicity, location) indicated significant group differences at post-test and follow-up](ree-stress-effects-across-demographic-subgroups.md) — related
 - [A critical thinking intervention reduces perceived stress more than a waitlist control at post-test among adult education and extramural studies undergraduates](cti-reduces-stress-posttest-adult-education-undergraduates.md) — a narrower finding that bears on this claim
 - [Within the experimental group, mean stress decreased significantly from pre-test to post-test and from pre-test to follow-up](cti-within-group-pre-post-stress-decrease.md) — related

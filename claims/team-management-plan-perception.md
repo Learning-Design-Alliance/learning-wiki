@@ -9,6 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2022
+source_checked: 2026-12-22
 sources:
   - id: abasi-amefon-o-affia-2022
     resource: "https://doi.org/10.1145/3510456.3514151"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` High grade teams (M = 3.88) reported higher perceived value of the team management plan than low grade teams (M = 3.75) and middle grade teams (M = 3.00). [→ Abasi-amefon O. Affia 2022](#abasi-amefon-o-affia-2022)

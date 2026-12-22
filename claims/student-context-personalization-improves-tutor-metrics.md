@@ -90,4 +90,4 @@ Live experiment providing Khanmigo a summary of the student's attempt history fo
 - CLST's predicted mastery levels track response correctness and move similarly for related knowledge components — related
 - [Most models struggle to engage with a student's prior debugging attempts even when the iteration history is provided](models-struggle-acknowledging-debugging-progression.md) — related
 - [Cumulative rapid experimentation improved next-item correctness by 10% and cognitive engagement by 14% over five months](rapid-experimentation-cumulative-metric-gains.md) — a broader claim this one bears on
-- [Tutors with Tutor CoPilot access use more understanding-fostering strategies (e.g., prompting students to explain) and rely less on giving away answers than control tutors](tutor-copilot-shifts-tutors-toward-understanding-fostering-strategies.md) — related
+- [Tutors with Tutor CoPilot access prompted students to explain more, and encouraged them generically less, than control tutors; less answer-giving appeared only in secondary analyses](tutor-copilot-shifts-tutors-toward-understanding-fostering-strategies.md) — related

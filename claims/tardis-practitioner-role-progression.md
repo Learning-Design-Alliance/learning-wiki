@@ -9,7 +9,7 @@ generated:
   at: 2026-10-27
 evidence_strength: weak
 newest_evidence: 2016
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: kaśka-porayska-pomsta-2016
     resource: "https://doi.org/10.1007/s40593-016-0101-4"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Through TARDIS's three stages (familiarisation; testing, critique and design of use; independent use and research), practitioners changed from willing informants to co-designers and then to lead-practitioners initiating projects independently. [→ Kaśka Porayska-Pomsta 2016](#kaska-porayska-pomsta-2016)

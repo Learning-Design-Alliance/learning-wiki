@@ -46,4 +46,4 @@ Analysis of exam and group-work data showed a student 'conflates the mathematica
 
 ## Related Claims
 - [Bi-stable drawings help show that quantum teleportation transports no object, because the destination identity is present from channel preparation](bi-stable-drawings-teleportation-misconception.md) — related
-- [The diagrammatically matched game design allows jargon-free teaching and implicit learning of quantum teleportation](quantum-port-jargon-free-implicit-learning.md) — related
+- [The authors argue that the diagrammatically matched game design allows jargon-free teaching and implicit learning of quantum teleportation](quantum-port-jargon-free-implicit-learning.md) — related

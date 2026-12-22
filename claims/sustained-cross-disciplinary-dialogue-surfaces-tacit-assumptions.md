@@ -9,7 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2013
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: edward-f-redish-and-todd-j-cooke-2013
     resource: "https://doi.org/10.1187/cbe.12-09-0147"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r1`–`r2` · `q2`
-> **Currency** · newest study 2013 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` From their own case, the authors conclude that tacit disciplinary perceptions are brought to light only through frequent conversations between disciplines. [→ Edward F. Redish and Todd J. Cooke 2013](#edward-f-redish-and-todd-j-cooke-2013)

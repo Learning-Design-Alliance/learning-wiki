@@ -9,7 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: lara-alecio-2024
     resource: "https://doi.org/10.26822/iejee.2024.347"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In the physical grouping domain, treatment teachers had students work in pairs more often than control teachers, while whole-class instruction dominated both conditions. [→ Lara-Alecio 2024](#lara-alecio-2024)

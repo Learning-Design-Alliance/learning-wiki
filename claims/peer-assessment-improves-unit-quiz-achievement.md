@@ -17,7 +17,7 @@ sources:
     i: 0
     kind: causal
     rigour: 2
-  - id: dennis-l-sun-2014
+  - id: dennis-l-sun-2015
     resource: "https://doi.org/10.1371/journal.pone.0143177"
     title: "Dennis L. Sun, Naftali Harris, Guenther Walther, and Michael Baiocchi. (2015). Peer assessment enhances student learning. [doi:10.1371/journal.pone.0143177](https://doi.org/10.1371/journal.pone.0143177)"
     author: Dennis L. Sun, Naftali Harris, Guenther Walther, and Michael Baiocchi
@@ -39,7 +39,7 @@ sources:
 
 `q3 i0` Students assigned to peer assessment during a unit scored significantly better on that unit's quiz than students in the control condition, d = .115. [→ Sun Dennis L. 2015](#sun-dl-2015)
 
-`q3 i0` Students assigned to peer assessment during a unit scored significantly higher on that unit's quiz than when assigned to control. [→ Dennis L. Sun 2014](#dennis-l-sun-2014)
+`q3 i0` Students assigned to peer assessment during a unit scored significantly higher on that unit's quiz than when assigned to control. [→ Dennis L. Sun 2015](#dennis-l-sun-2015)
 
 ## Evidence
 
@@ -65,7 +65,7 @@ Randomized crossover experiment in a college introductory statistics class; 299 
 > "The students who participated in peer assessment during a given unit performed significantly better on the unit quizzes (Cohen's d = .115, t(298) = 2.92, p = .002), as compared with students who did not."
 -->
 
-### Dennis L. Sun 2014
+### Dennis L. Sun 2015
 
 Dennis L. Sun, Naftali Harris, Guenther Walther, and Michael Baiocchi. (2015). Peer assessment enhances student learning. [doi:10.1371/journal.pone.0143177](https://doi.org/10.1371/journal.pone.0143177)
 

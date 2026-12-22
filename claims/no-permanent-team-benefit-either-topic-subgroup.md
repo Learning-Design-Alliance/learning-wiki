@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: mixed
 newest_evidence: 2024
+source_checked: 2026-12-22
 sources:
   - id: heber-stefan-2024
     resource: "https://doi.org/10.1080/10872981.2024.2397864"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2`–`r3` · `q3`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` For students who attended the cardiovascular TBL before the dkTest, permanent teams tended to perform worse than temporary teams on cardiovascular items (p = 0.06). [→ Heber Stefan 2024](#heber-stefan-2024)

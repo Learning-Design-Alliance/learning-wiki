@@ -9,7 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: louise-maddens-2023
     resource: "https://doi.org/10.1007/s11251-022-09606-4"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i1`–`i2`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Louise Maddens 2023: groups were assigned but students were analysed as independent · Louise Maddens 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims

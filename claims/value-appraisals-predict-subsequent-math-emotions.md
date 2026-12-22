@@ -9,6 +9,7 @@ generated:
   at: 2026-12-13
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-22
 sources:
   - id: forsblom-et-al-2022
     resource: "https://doi.org/10.1037/edu0000671"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r3` · `q3`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Prior perceived positive value positively predicted subsequent enjoyment and negatively predicted subsequent anger and boredom, but the effects on enjoyment and boredom were only significant between the first and second measurement points. [→ Forsblom et al. 2022](#forsblom-et-al-2022)

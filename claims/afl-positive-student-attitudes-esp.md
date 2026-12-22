@@ -9,7 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: al-tayib-umar-2018
     resource: "https://doi.org/10.5539/elt.v11n2p15"
@@ -33,11 +33,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` 84% of subjects agreed or strongly agreed that immediate feedback helps them discover mistakes early, and 88% agreed it reduces the tension and anxiety of final exams. [→ Al-Tayib Umar 2018](#al-tayib-umar-2018)
-`q2 i?` Majorities also endorsed self-assessment (81% reported increased self-confidence and autonomy), peer assessment (82% reported teamwork benefits), and motivation (75%). [→ Al-Tayib Umar 2018 (2)](#al-tayib-umar-2018-2)
+`q2 i?` Majorities also endorsed self-assessment (81% reported increased self-confidence and autonomy, as the text states; the article's Table 5 gives 23% strongly agree and 68% agree, which sums to 91%), peer assessment (82% reported teamwork benefits), and motivation (75%). [→ Al-Tayib Umar 2018 (2)](#al-tayib-umar-2018-2)
 
 ## Evidence
 
@@ -57,7 +57,7 @@ Abdul Majeed Al-Tayib Umar. (2018). The Impact of Assessment for Learning on Stu
 
 `q2 · i?` · `causal · r1`
 
-Same questionnaire data: 81% credited self-assessment with increased self-confidence and autonomy, 82% said peer assessment helped them practice team work, 75% said the approach motivated them, and 78% said it helped improve their English performance.
+Same questionnaire data: the text reports that 81% credited self-assessment with increased self-confidence and autonomy (its own Table 5 shows 23% strongly agree plus 68% agree, 91%, so the two figures are inconsistent), 82% said peer assessment helped them practice team work, 75% said the approach motivated them, and 78% said it helped improve their English performance.
 
 > "(81%) of the sample believe that self-assessment which is practiced during assessment for learning has increased their self-confidence and autonomy"
 

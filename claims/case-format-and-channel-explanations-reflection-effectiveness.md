@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: fink-maximilian-c-2021
     resource: "https://doi.org/10.1186/s12909-021-02937-9"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q1`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The authors propose that serial cue cases leave more room for implicit reflective processes, possibly making explicit reflection phases less effective in simulation-based learning. [→ Fink Maximilian C. 2021](#fink-maximilian-c-2021)

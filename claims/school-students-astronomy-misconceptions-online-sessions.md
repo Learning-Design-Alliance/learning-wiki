@@ -9,7 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2023
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 recheck_by: 2028
 sources:
   - id: postiglione-a-2023
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: baselines and conditions change
+> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Among the 152 of 173 participating students (8 classes) who took the Kahoot! quiz, about 37% showed the misconception that seasons are due to distance from the Sun, about 34% could not explain polar months of darkness and light, and about 31% placed the Sun's zenith outside the Tropics. [→ Postiglione A. 2023](#postiglione-a-2023)

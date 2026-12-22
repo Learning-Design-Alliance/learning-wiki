@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: moore-amber-jennifer-sara-2025
     resource: "https://doi.org/10.1186/s12909-025-08477-w"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q1`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Thematic analysis of post-simulation free-text responses identified hands-on learning, structured debriefing and facilitator continuity as prominent themes in students' perceptions of the course's effectiveness. [→ Moore Amber Jennifer Sara 2025](#moore-amber-jennifer-sara-2025)

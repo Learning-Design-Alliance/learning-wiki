@@ -379,6 +379,13 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
   query it ran in its header. PubMed Central by date added to PubMed, ERIC by re-running to this year, OpenAlex
   this year and last with no citation minimum, arXiv from DataCite (export.arxiv.org's robots.txt refuses
   automated clients) with the subject-only rescreen. Never widen a frozen universe's query in place.
+- **Interface and interaction design is in when it bears on learning** (maintainer, 2026-12-21; `INCLUSION.md`).
+  No separate folder: such sources settle into principles, elements, strategies and theories through the ledger,
+  and their results are coded `usability` or `accessibility` (outcome values) where that is what was measured, never
+  as learning. They come in through the `openalex-hci-learning` universe (`screen_sources.py`; HCI papers naming
+  learners or education, and education papers whose title names an interface concept; open access only, since
+  seven of the ten hand-picked pilot syntheses were paywalled), screened by both models with the interface rule in
+  the prompt, swept by `drive.sh` after the OpenAlex queue and refreshed monthly (`refresh.sh hci`).
 - **Topic search** (`--pmc`, `--eric`, `--topics-file`) adds volume, not decisions; prefer
   named syntheses and the curated lists.
 

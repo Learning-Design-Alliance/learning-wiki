@@ -39,7 +39,7 @@ A set of out-of-lab extensions in which students apply fluctuation analysis with
 ## Claims
 
 - [Smartphone sensor fluctuations, rather than mean values alone, can be used to teach fundamental error-analysis concepts](../claims/smartphone-sensor-fluctuations-error-analysis.md) [+W]
-- [Authors report greater student understanding of, and interest in, statistical tools with the smartphone-sensor home lab than with the traditional laboratory](../claims/didactic-advantages-smartphone-uncertainty-home-lab.md) [+W]
+- [Authors report that the smartphone-sensor home lab helps students understand statistical tools, and that students show more interest in it than in the traditional laboratory](../claims/didactic-advantages-smartphone-uncertainty-home-lab.md) [+W]
 
 ## Related Strategies
 

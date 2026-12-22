@@ -9,6 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2020
+source_checked: 2026-12-22
 sources:
   - id: danny-doucette-and-chandralekha-singh-2020
     resource: "https://doi.org/10.1119/1.5145518"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Paulette described her research internship with a female professor, deliberately sought out, as a source of weekly support, said she would feel more comfortable talking to a female professor, and said a friend as lab partner would have kept her in the lab course. [→ Danny Doucette and Chandralekha Singh 2020](#danny-doucette-and-chandralekha-singh-2020)

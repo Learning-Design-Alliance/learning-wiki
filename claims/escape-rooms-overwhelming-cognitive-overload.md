@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: tekin-murat-2026
     resource: "https://doi.org/10.1186/s12909-026-09005-0"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In the pilot, some students found the puzzles too complex and difficult, reported frustration and cognitive overload, and a few gave up within 20–25 minutes and asked to leave. [→ Tekin Murat 2026](#tekin-murat-2026)

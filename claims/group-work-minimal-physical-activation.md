@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: rupp-robert-2025
     resource: "https://doi.org/10.1186/s12889-025-22075-x"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Lecturers reported that group work, the most frequently used method (12 references), often turns out to be just another reason for sitting that hardly contributes to interrupting sitting or physical activation. [→ Rupp Robert 2025](#rupp-robert-2025)

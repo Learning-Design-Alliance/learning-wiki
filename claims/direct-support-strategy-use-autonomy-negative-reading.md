@@ -9,7 +9,7 @@ generated:
   at: 2026-10-22
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: charlotte-dignath-marcel-v-j-veenman-2021
     resource: "https://doi.org/10.1007/s10648-020-09534-0"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Kistner et al. found teachers' direct instructional support strongly associated with students' use of self-regulation strategies. [→ Charlotte Dignath & Marcel V. J. Veenman 2021](#charlotte-dignath-marcel-v-j-veenman-2021)

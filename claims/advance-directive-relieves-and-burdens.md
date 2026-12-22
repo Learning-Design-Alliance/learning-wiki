@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: weak
 newest_evidence: 2023
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: hinzmann-dominik-2023
     resource: "https://doi.org/10.1186/s12909-023-04638-x"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Interviewees perceived the appearance of the living will as a clarifying event that relieved them of the decision-making, yet uncertainties about its validity and the patient's comprehension made them doubt the AD. [→ Hinzmann Dominik 2023](#hinzmann-dominik-2023)

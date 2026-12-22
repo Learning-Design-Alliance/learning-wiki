@@ -42,7 +42,7 @@ Because students may not recognize the value of constructing their own knowledge
 
 ## Claims
 
-- [Prediction activities yield larger pretest-to-posttest learning gains than worked example or tell-then-practice activities in a genetics course](../claims/prediction-activities-largest-learning-gains-genetics.md) [+W]
+- [Questions on topics taught with prediction activities showed larger pretest-to-posttest gains than those taught with worked examples or tell-then-practice in a genetics course](../claims/prediction-activities-largest-learning-gains-genetics.md) [+W]
 - [Students perceive no difference in effort among prediction, worked example, and tell-then-practice activities](../claims/equal-perceived-effort-across-problem-solving-pedagogies.md) [~W]
 
 ## Related Patterns

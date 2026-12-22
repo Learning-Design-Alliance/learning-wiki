@@ -55,3 +55,4 @@ Paired sample t-test for the no-captions control group (n=15), Table 2. The pair
 - [Full captions significantly improved EFL learners' general listening comprehension from pre-test to post-test](full-captions-improve-listening-comprehension.md) — related
 - [Keyword captions significantly improved EFL learners' general listening comprehension from pre-test to post-test](keyword-captions-improve-listening-comprehension.md) — related
 - [Viewing captioned instructional videos does not significantly improve EFL learners' content comprehension compared to viewing without captions.](captions-no-effect-content-comprehension-efl.md) — related
+- [Same-language captions improve second-language learners' listening comprehension across languages and genres](captions-improve-l2-listening-comprehension-across-genres.md) — related

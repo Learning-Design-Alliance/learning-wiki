@@ -48,5 +48,5 @@ Item analysis of the experimental group's posttest responses in the randomized t
 - [The game produced large gains on the constructed-response household conservation item but no significant effect on the Las Vegas water-conservation importance item](losing-the-lake-constructed-response-gains.md) — related
 - [Playing the game produced a small but significant increase in student interest, driven by items about Las Vegas water sources and home water conservation](losing-the-lake-interest-increase.md) — related
 - [Students rated the game positively, most often citing fun/interactive features, visuals, and new information learned](losing-the-lake-positive-student-feedback.md) — related
-- [PAIR-C scaffolding shows mixed evidence for deep understanding and reduced misconceptions in emergent-phenomena instruction](pair-c-scaffolding-shows-mixed-evidence-for-emergent-phenomena-instruction.md) — related
+- [PAIR-C scaffolding improved near transfer and, by the authors' account, deep understanding and misconception reduction in emergent-phenomena instruction](pair-c-scaffolding-shows-mixed-evidence-for-emergent-phenomena-instruction.md) — related
 - [Playing Losing the Lake significantly increased seventh graders' objective-test content knowledge relative to a control group viewing an earth science website](losing-the-lake-objective-test-gains.md) — related

@@ -57,4 +57,4 @@ The article recommends supplementing traditional quantum computation course topi
 -
 
 ## Key Sources
-- Singh, C., Asfaw, A., & Levy, J. (2021). Preparing students to be leaders of the quantum information revolution. https://arxiv.org/abs/2111.06438
+- Singh, C., Asfaw, A., & Levy, J. (2021). Preparing students to be leaders of the quantum information revolution. https://arxiv.org/abs/2111.06438. [doi:10.48550/arxiv.2111.06438](https://doi.org/10.48550/arxiv.2111.06438)

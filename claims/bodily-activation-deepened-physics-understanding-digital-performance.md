@@ -9,7 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: carol-marie-webster-2022
     resource: "https://doi.org/10.48550/arXiv.2208.08441"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r1` · `q1`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` In a seminar-type classroom experiment, activation of bodies with gestures and poses deepened the students' and teacher's understandings of what took place in the digitized performance video. [→ Carol Marie Webster 2022](#carol-marie-webster-2022)

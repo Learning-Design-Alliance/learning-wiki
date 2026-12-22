@@ -9,10 +9,10 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 recheck_by: 2031
 sources:
-  - id: kudina-2025
+  - id: kudina-2026
     resource: "https://doi.org/10.48550/arxiv.2606.16626"
     title: "Kudina, O. (2026). Using AI in engineering education: a balancing act, driven by clear purpose. Draft version, to appear in The Routledge Handbook of the Philosophy of Engineering, 2nd ed. https://arxiv.org/abs/2606.16626 [doi:10.48550/arxiv.2606.16626](https://doi.org/10.48550/arxiv.2606.16626)"
     author: Kudina, O.
@@ -26,14 +26,14 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2031: baselines and conditions change
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2031: baselines and conditions change
 
 ## Subclaims
-`q2 i?` Asked what higher education institutions should do about LLMs, an overwhelming majority of responses urged teaching responsible and ethical AI use to both teachers and students (N=41) and clear rules and guidelines (N=27). [→ Kudina 2025](#kudina-2025)
+`q2 i?` Asked what higher education institutions should do about LLMs, an overwhelming majority of responses urged teaching responsible and ethical AI use to both teachers and students (N=41) and clear rules and guidelines (N=27). [→ Kudina 2026](#kudina-2026)
 
 ## Evidence
 
-### Kudina 2025
+### Kudina 2026
 
 Kudina, O. (2026). Using AI in engineering education: a balancing act, driven by clear purpose. Draft version, to appear in The Routledge Handbook of the Philosophy of Engineering, 2nd ed. https://arxiv.org/abs/2606.16626 [doi:10.48550/arxiv.2606.16626](https://doi.org/10.48550/arxiv.2606.16626)
 

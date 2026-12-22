@@ -48,7 +48,7 @@ Baseline (Time 1) between-group comparison in Table 2 from the randomized contro
 ## Related Claims
 - [The stress reduction achieved by the REE program was maintained at 3-month follow-up, with treatment-group scores remaining far below control-group scores](ree-stress-reduction-maintained-followup.md) — related
 - [A 10-week REE program delivered via WhatsApp significantly reduced perceived stress at post-test among religious education undergraduates compared with a control group](ree-whatsapp-reduces-stress-posttest-religious-education-undergraduates.md) — related
-- [Within the treatment group, perceived stress dropped significantly from pre-test to post-test and remained stable from post-test to follow-up](ree-within-group-stress-change-sustained.md) — related
+- [Within the treatment group, perceived stress dropped significantly from pre-test to post-test, with no significant further change from post-test to follow-up](ree-within-group-stress-change-sustained.md) — related
 - The treatment and control groups had equivalent vocabulary sizes at pre-test — related
 - [The control group showed no significant change in stress scores from pretest to posttest while continuing normal daily life](control-group-stress-unchanged-without-swimming-training.md) — related
 - [A critical thinking intervention reduces perceived stress more than a waitlist control at post-test among adult education and extramural studies undergraduates](cti-reduces-stress-posttest-adult-education-undergraduates.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: lynch-julia-2022
     resource: "https://doi.org/10.3390/ijerph19137775"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Compared to no break, self-reported vigour and concentration increased and fatigue decreased significantly immediately following an active movement break, with improvements sustained for 20 minutes. [→ Lynch Julia 2022](#lynch-julia-2022)

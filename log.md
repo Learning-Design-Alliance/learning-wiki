@@ -10,6 +10,30 @@ This file holds the current month. Earlier months are in `log/YYYY-MM.md`, moved
 
 ---
 
+## 2026-12-22
+
+* **Ingest**: [strategies/turn-on-captions-in-classrooms-strategy](strategies/turn-on-captions-in-classrooms-strategy.md) — Ingested from hci-gernsbacher-2015 (Video captions benefit everyone) via eval_harness.py + ingest_extractions.py
+* **Ingest**: [claims/educators-rarely-turn-on-captions](claims/educators-rarely-turn-on-captions.md) — Ingested from hci-gernsbacher-2015 (Video captions benefit everyone) via eval_harness.py + ingest_extractions.py
+* **Ingest**: [claims/auto-generated-captions-contain-interfering-errors](claims/auto-generated-captions-contain-interfering-errors.md) — Ingested from hci-gernsbacher-2015 (Video captions benefit everyone) via eval_harness.py + ingest_extractions.py
+* **Ingest**: [claims/captions-benefit-highly-literate-adults](claims/captions-benefit-highly-literate-adults.md) — Ingested from hci-gernsbacher-2015 (Video captions benefit everyone) via eval_harness.py + ingest_extractions.py
+* **Ingest**: [claims/captions-improve-l2-listening-comprehension-across-genres](claims/captions-improve-l2-listening-comprehension-across-genres.md) — Ingested from hci-gernsbacher-2015 (Video captions benefit everyone) via eval_harness.py + ingest_extractions.py
+* **Ingest**: [claims/same-language-captions-beat-native-language-captions-l2-recall](claims/same-language-captions-beat-native-language-captions-l2-recall.md) — Ingested from hci-gernsbacher-2015 (Video captions benefit everyone) via eval_harness.py + ingest_extractions.py
+* **Ingest**: [claims/same-language-subtitling-accelerates-adult-literacy](claims/same-language-subtitling-accelerates-adult-literacy.md) — Ingested from hci-gernsbacher-2015 (Video captions benefit everyone) via eval_harness.py + ingest_extractions.py
+* **Ingest**: [claims/captions-improve-reading-skills-hearing-children](claims/captions-improve-reading-skills-hearing-children.md) — Ingested from hci-gernsbacher-2015 (Video captions benefit everyone) via eval_harness.py + ingest_extractions.py
+* **Ingest**: [claims/captions-benefit-deaf-and-hearing-children-equally](claims/captions-benefit-deaf-and-hearing-children-equally.md) — Ingested from hci-gernsbacher-2015 (Video captions benefit everyone) via eval_harness.py + ingest_extractions.py
+* **Ingest**: [strategies/low-cost-nudges-education-decisions](strategies/low-cost-nudges-education-decisions.md) — Ingested from hci-damgaard-2018 (Nudging in education) via eval_harness.py + ingest_extractions.py
+* **Ingest**: [claims/nudge-negative-effects-conditions](claims/nudge-negative-effects-conditions.md) — Ingested from hci-damgaard-2018 (Nudging in education) via eval_harness.py + ingest_extractions.py
+* **Ingest**: [claims/nudge-effects-largest-for-most-affected](claims/nudge-effects-largest-for-most-affected.md) — Ingested from hci-damgaard-2018 (Nudging in education) via eval_harness.py + ingest_extractions.py
+* **Ingest**: [claims/nudging-education-often-positive-effects](claims/nudging-education-often-positive-effects.md) — Ingested from hci-damgaard-2018 (Nudging in education) via eval_harness.py + ingest_extractions.py
+* **Ingest**: [strategies/combine-recommendations-with-feedback-visualizations](strategies/combine-recommendations-with-feedback-visualizations.md) — Ingested from hci-bodily-2017 (Review of research on student-facing learning analytics dashboards and educational recommender systems) via eval_harness.py + ingest_extractions.py
+* **Ingest**: claims/awareness-reflection-purpose-untested-skills-effects (removed 2026-12-22) — Ingested from hci-bodily-2017 (Review of research on student-facing learning analytics dashboards and educational recommender systems) via eval_harness.py + ingest_extractions.py
+* **Ingest**: [claims/low-student-use-notifications-increase-use](claims/low-student-use-notifications-increase-use.md) — Ingested from hci-bodily-2017 (Review of research on student-facing learning analytics dashboards and educational recommender systems) via eval_harness.py + ingest_extractions.py
+* **Ingest**: [claims/measured-effects-mixed-behavior-achievement-skills](claims/measured-effects-mixed-behavior-achievement-skills.md) — Ingested from hci-bodily-2017 (Review of research on student-facing learning analytics dashboards and educational recommender systems) via eval_harness.py + ingest_extractions.py
+* **Ingest**: claims/design-process-rigor-rarely-reported-needs-assessment-information-selection-usability (removed 2026-12-22) — Ingested from hci-bodily-2017 (Review of research on student-facing learning analytics dashboards and educational recommender systems) via eval_harness.py + ingest_extractions.py
+* **Ingest**: [claims/social-interaction-resource-use-most-common-data-source](claims/social-interaction-resource-use-most-common-data-source.md) — Ingested from hci-bodily-2017 (Review of research on student-facing learning analytics dashboards and educational recommender systems) via eval_harness.py + ingest_extractions.py
+* **Ingest**: [claims/sixty-eight-unique-student-facing-reporting-system-types](claims/sixty-eight-unique-student-facing-reporting-system-types.md) — Ingested from hci-bodily-2017 (Review of research on student-facing learning analytics dashboards and educational recommender systems) via eval_harness.py + ingest_extractions.py
+* **Ingest**: [claims/prevalent-student-facing-la-system-types-enhanced-visualizations-and-data-mining-recommenders](claims/prevalent-student-facing-la-system-types-enhanced-visualizations-and-data-mining-recommenders.md) — Ingested from hci-bodily-2017 (Review of research on student-facing learning analytics dashboards and educational recommender systems) via eval_harness.py + ingest_extractions.py
+
 ## 2026-12-17
 
 * **Ingest**: [strategies/university-sleep-awareness-stress-management-strategy](strategies/university-sleep-awareness-stress-management-strategy.md) — Ingested from pmc-13854917 (Sleep, mental health, and academic performance: A study among university students in Lebanon.) via eval_harness.py + ingest_extractions.py

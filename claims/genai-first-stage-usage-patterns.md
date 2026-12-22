@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2`–`r3` · `q4`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q4 i?` Assignment to the AI-allowed condition increases measured AI usage by 65.9 pp and self-reported use by 60.9 pp, from a near-zero control baseline, with 88 percent of users reporting AI helpful. [→ Zara Contractor and Germán Reyes 2026](#zara-contractor-and-german-reyes-2026)

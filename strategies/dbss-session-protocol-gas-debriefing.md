@@ -47,7 +47,7 @@ A repeatable weekly session structure for implementing DBSS: after a unified lec
 - [NAs reported higher teaching satisfaction after DBSS than after traditional teaching](../claims/dbss-higher-teaching-satisfaction-than-tt.md) [+W]
 - [In practicing nurse anesthetists, core anesthesia nursing skill scores rose from after traditional teaching to after DBSS training in a one-group before–after study](../claims/dbss-improves-na-core-skill-scores.md) [+W]
 - [Self-rated critical thinking disposition scores of nurse anesthetists rose from the measurement after traditional teaching to the measurement after DBSS in one group with no comparison group, though both values remained below the positive-disposition threshold](../claims/dbss-improves-na-critical-thinking-disposition.md) [+W]
-- [Error rates in audited clinical practice were lower after DBSS than after traditional teaching across the three core procedures](../claims/dbss-reduces-clinical-practice-error-rates.md) [+W]
+- [In audited clinical practice, the three most error-prone checklist items in each of three core procedures occurred less often after DBSS than after traditional teaching](../claims/dbss-reduces-clinical-practice-error-rates.md) [+W]
 
 ## Related Patterns
 - [Error-Embedded Simulation (Room of Horrors)](../patterns/error-embedded-simulation.md): carries out the whole pattern

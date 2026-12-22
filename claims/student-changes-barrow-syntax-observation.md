@@ -9,7 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: weak
 newest_evidence: 2023
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: hariyanto-2023
     resource: "https://doi.org/10.29333/iji.2023.16316a"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Observations across the model's ten sub-indicators, organized by Barrow's syntax, indicate significant changes in students from difficulty with product themes, business plans, confidence and marketing to active, confident, market-aligned work. [→ Hariyanto 2023](#hariyanto-2023)

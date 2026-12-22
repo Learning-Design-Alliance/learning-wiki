@@ -53,3 +53,5 @@ Survey of 61 respondents recruited via university mailing lists on caption usage
 - [Providing captions of any type improved general listening comprehension of EFL students compared with no captions](captions-any-type-effective-listening.md) — related
 - [Standard captions were top-ranked for comprehension and entertainment, while timed keyword highlights were top-ranked only for learning](standard-captions-top-ranked-comprehension-entertainment.md) — related
 - [Viewing captioned instructional videos does not significantly improve EFL learners' content comprehension compared to viewing without captions.](captions-no-effect-content-comprehension-efl.md) — related
+- [Same-language subtitling of broadcast music videos accelerated adult literacy growth in India](same-language-subtitling-accelerates-adult-literacy.md) — related
+- [Captions benefit even highly literate adults, improving brand-name memory and lecture content memory](captions-benefit-highly-literate-adults.md) — related

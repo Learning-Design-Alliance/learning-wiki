@@ -9,7 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: linda-froese-2022
     resource: "https://doi.org/10.1007/s11409-022-09293-z"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q3`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The effect of expert example standards on relative accuracy (gamma correlations) did not reach statistical significance (p = .058). [→ Linda Froese 2022](#linda-froese-2022)

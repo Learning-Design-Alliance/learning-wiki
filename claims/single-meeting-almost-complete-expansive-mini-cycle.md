@@ -9,7 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: rantavuori-2016
     resource: "http://dx.doi.org/10.14786/flr.v4i3.174"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In one two-hour meeting of six pre-service teachers, all expansive learning actions of the cycle were identified except consolidating the new practice. [→ Rantavuori 2016](#rantavuori-2016)

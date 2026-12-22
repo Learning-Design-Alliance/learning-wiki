@@ -9,7 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: dimitri-r-dounas-frazer-2017
     resource: "https://doi.org/10.1103/physrevphyseducres.13.020136"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Cross-case analysis of three successful project groups found that coupling division of labor with collective brainstorming can help balance student agency, instructor mentorship, and peer collaboration. [→ Dimitri R. Dounas-Frazer 2017](#dimitri-r-dounas-frazer-2017)

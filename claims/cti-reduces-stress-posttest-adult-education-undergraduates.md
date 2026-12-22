@@ -9,7 +9,7 @@ generated:
   at: 2026-12-04
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: okide-cc-2020
     resource: "https://doi.org/10.1097/MD.0000000000021697"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` At post-test, the experimental group's mean stress (14.21 ± 2.79) was significantly lower than the control group's (32.40 ± 2.52). [→ Okide CC 2020](#okide-cc-2020)

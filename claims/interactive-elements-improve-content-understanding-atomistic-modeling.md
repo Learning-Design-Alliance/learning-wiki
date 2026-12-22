@@ -9,7 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2017
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: gregor-feldbauer-und-marcel-steffen-2017
     resource: "https://doi.org/10.48550/arXiv.1708.08838"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students rated that the interactive units, especially worksheets and computer exercises, helped them understand the lecture contents, and lecturer observations showed motivated group work. [→ Gregor Feldbauer und Marcel Steffen 2017](#gregor-feldbauer-und-marcel-steffen-2017)

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-22
 sources:
   - id: shams-el-adawy-2023
     resource: "https://doi.org/10.48550/arXiv.2307.06149"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` For one of the three participants (Madison), obtaining get-started information provided a roadmap for moving from research interest to a viable research question and project in DBER; for another (Akemi), who had already started a project, it provided a roadmap for moving that project forward. [→ Shams El-Adawy 2023](#shams-el-adawy-2023)

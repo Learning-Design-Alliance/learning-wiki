@@ -9,7 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: currat-2022
     resource: "https://doi.org/10.3390/ijerph19053077"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Time required to perform the doffing procedure did not differ significantly between groups. [→ Currat 2022](#currat-2022)

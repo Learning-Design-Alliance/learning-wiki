@@ -9,6 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-22
 sources:
   - id: veloso-sérgio-geraldo-2019
     resource: "https://doi.org/10.1186/s12909-019-1500-7"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Veloso Sérgio Geraldo 2019: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-09)
 
 ## Subclaims

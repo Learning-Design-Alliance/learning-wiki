@@ -9,7 +9,7 @@ J=${SWEEP_DIR:-$W/eval/runs/sweep}
 mkdir -p "$J"
 log() { echo "$(date +%H:%M:%S) $*" >> "$J/drive.log"; }
 # A monthly refresh's queues come first; the frozen universes' queues are drained.
-order=(ref:sweep-refresh oa:sweep-openalex-education-syntheses-trials pmc:sweep-pmc-teaching-trials arxiv:sweep-arxiv-education-research eric:sweep-eric-intervention-studies split:sweep-split refsplit:sweep-refresh-split)
+order=(ref:sweep-refresh oa:sweep-openalex-education-syntheses-trials hci:sweep-openalex-hci-learning pmc:sweep-pmc-teaching-trials arxiv:sweep-arxiv-education-research eric:sweep-eric-intervention-studies split:sweep-split refsplit:sweep-refresh-split)
 while true; do
   while [ -e "$J/ATTENTION" ]; do sleep 30; done
   [ -e "$J/PAUSE" ] && { log "PAUSED"; exit 0; }

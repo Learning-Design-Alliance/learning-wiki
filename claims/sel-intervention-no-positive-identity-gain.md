@@ -9,7 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: weak
 newest_evidence: 2023
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: aghatabay-2023
     resource: "https://doi.org/10.1038/s41598-023-42040-1"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i0` negligible
-> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i0` Changes in positive identity and in the other measured asset and well-being variables were not statistically significant (Table 6 prints η² = 0 for positive identity and 0 to .01 for the other non-significant outcomes); the one exception was social competencies, with a significant intervention effect (p = .02, η² = .03). [→ Aghatabay 2023](#aghatabay-2023)

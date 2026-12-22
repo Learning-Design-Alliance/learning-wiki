@@ -50,3 +50,4 @@ Correlational analysis of the two 5-point Likert questions in Survey 1 (2023, 71
 - [The authors conclude Masterclasses have a nudging effect on participants open to a scientific career and function as cultural transfer beyond particle physics](imc-nudging-effect-and-cultural-transfer.md) — a broader claim this one bears on
 - [Most surveyed young HEP practitioners report being influenced by Masterclasses towards particle physics, including six who had no prior ambition](imc-practitioners-influenced-toward-particle-physics.md) — related
 - [In a streamlined ATLAS Z-path masterclass, three of four ASP students became newly interested in pursuing particle physics in graduate school after analyzing ATLAS data](asp2022-atlas-masterclass-career-interest.md) — related
+- [Nudging interventions in education often have positive effects on education-related decisions](nudging-education-often-positive-effects.md) — a broader claim this one bears on

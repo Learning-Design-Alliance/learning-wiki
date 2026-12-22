@@ -9,7 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: volgemute-2024
     resource: "https://doi.org/10.3390/educsci14050513"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After the three-month intervention, scores on all five imagery scales and on physical self-efficacy improved reliably (Wilcoxon signed-rank p-values 0.018–0.047). [→ Volgemute 2024](#volgemute-2024)

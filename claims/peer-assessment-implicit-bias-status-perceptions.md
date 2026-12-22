@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: de-jesus-m-m-2026
     resource: "https://doi.org/10.1187/cbe.25-07-0154"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Peer assessment is vulnerable to implicit bias influenced by status perceptions and concerns about the distribution of effort. [→ De Jesus M. M. 2026](#de-jesus-m-m-2026)
@@ -38,7 +38,7 @@ De Jesus M. M., Hobbs K. S., Adams P. E., Ammamoo E., Costello R. A., Cotner S.,
 
 `q2 · i?` · `theoretical · r3`
 
-The essay's evaluation section reports observational studies attributing this to Grunspan et al., Bloodhart et al., and Stark et al. The essay states "Peer assessment is vulnerable to implicit bias" and that in mixed-gender groups women received lower evaluations despite substantive contributions. Biases based on race/ethnicity also influenced peer evaluations, with white students receiving higher ratings compared with students of other racial identities. No effect size is printed.
+The essay's evaluation section summarises earlier studies. It states "Peer assessment is vulnerable to implicit bias" (citing Stonewall et al., 2018) and that in mixed-gender groups women were perceived as less competent (citing Grunspan et al., 2016; Bloodhart et al., 2020) and received lower evaluations despite substantive contributions (citing Stark et al., 2007; De Pillis et al., 2015). It adds that biases based on race/ethnicity also influence peer evaluations, with white students receiving higher ratings compared with students of other racial identities (citing Watson et al., 2010). No effect size is printed.
 
 > "Peer assessment is vulnerable to implicit bias (Stonewall et al., 2018), influenced by status perceptions and concerns about the distribution of effort (Anderson and Kilduff, 2009; Hall and Buzwell, 2013). For example, in mixed-gender groups, women were perceived as less competent (Grunspan et al., 2016; Bloodhart et al., 2020) and received lower evaluations despite substantive contributions"
 

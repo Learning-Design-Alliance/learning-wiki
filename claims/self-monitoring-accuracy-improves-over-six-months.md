@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: hautz-wolf-e-2026
     resource: "https://doi.org/10.5334/pme.1767"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In medical students assessed by OSCE, self-reported confidence decreased in proportion to skill decline over six months, suggesting improved self-monitoring accuracy at the delayed retest. [→ Hautz Wolf E. 2026](#hautz-wolf-e-2026)

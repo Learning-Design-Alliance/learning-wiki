@@ -9,7 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: hae-kyoung-son-2023
     resource: "https://doi.org/10.1186/s12909-023-04567-9"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Clinical reasoning scores differed significantly across the pre-test and three S-PBL post-tests, with post-test scores significantly higher than the pre-test score (F = 61.668, p < .001). [→ Hae Kyoung Son 2023](#hae-kyoung-son-2023)

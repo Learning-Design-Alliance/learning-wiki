@@ -68,5 +68,5 @@ Independent-samples t-test of post-test problem-solving accuracy between metacog
 
 ## Related Claims
 - [Participation in the CPSSM module was associated with modest pre-post gains in problem-solving accuracy, significant overall and largest among students with high baseline metacognitive awareness](cpssm-gains-problem-solving-accuracy.md) — reports the opposite
-- [Students with high baseline metacognitive awareness reported higher self-perceived creativity than moderately aware peers, with no between-group differences in problem-solving, strategy use, group metacognition, or knowledge](cpssm-high-mai-higher-self-perceived-creativity.md) — related
+- [Students with high baseline metacognitive awareness reported higher self-perceived creativity than moderately aware peers, with no statistically significant between-group differences in problem-solving, strategy use, group metacognition, or knowledge](cpssm-high-mai-higher-self-perceived-creativity.md) — related
 - [High school students taught with the SSCS model show higher mathematical problem-solving ability than students taught conventionally](sscs-improves-problem-solving-ability.md) — related

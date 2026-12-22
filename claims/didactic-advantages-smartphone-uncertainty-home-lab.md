@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Authors report greater student understanding of, and interest in, statistical tools with the smartphone-sensor home lab than with the traditional laboratory
-description: Authors report greater student understanding of, and interest in, statistical tools with the smartphone-sensor home lab than with the traditional laboratory
+title: Authors report that the smartphone-sensor home lab helps students understand statistical tools, and that students show more interest in it than in the traditional laboratory
+description: Authors report that the smartphone-sensor home lab helps students understand statistical tools, and that students show more interest in it than in the traditional laboratory
 id: didactic-advantages-smartphone-uncertainty-home-lab
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2024
+source_checked: 2026-12-22
 sources:
   - id: martín-monteiro-2024
     resource: "https://doi.org/10.1088/1742-6596/2750/1/012032"
@@ -28,11 +29,11 @@ sources:
     rigour: 1
 ---
 
-# Authors report greater student understanding of, and interest in, statistical tools with the smartphone-sensor home lab than with the traditional laboratory
+# Authors report that the smartphone-sensor home lab helps students understand statistical tools, and that students show more interest in it than in the traditional laboratory
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r1` · `q1`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The authors report that the activity helps students gain understanding of the physical meaning of histograms, standard deviation and other statistical tools. [→ Martín Monteiro 2024](#martin-monteiro-2024)

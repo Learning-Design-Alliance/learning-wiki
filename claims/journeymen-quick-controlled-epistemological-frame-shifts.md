@@ -9,7 +9,7 @@ generated:
   at: 2026-11-16
 evidence_strength: weak
 newest_evidence: 2012
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: bing-2011
     resource: "https://doi.org/10.1103/physrevstper.8.010105"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2012 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Case study of two quantum mechanics students shows rapid, controlled shifting among framings in a homework episode. [→ Bing 2011](#bing-2011)

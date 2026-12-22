@@ -9,7 +9,7 @@ generated:
   at: 2026-09-28
 evidence_strength: moderate
 newest_evidence: 2011
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: sarré-2011
     resource: "https://dx.doi.org/10.14705/rpnet.2011.000012"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2011 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Meaning-focused task completion through computer-mediated communication fosters negotiated interactions, with negotiation of meaning occurring in discussion board, text chat and videoconferencing interactions. [→ Sarré 2011](#sarre-2011)
@@ -38,7 +38,7 @@ Sarré, C. (2011). Computer-mediated negotiated interactions: how is meaning neg
 
 `q2 · i?` · `causal · r1`
 
-Analysis of interactions from 12 groups of four French NNS biology students completing five ESP scenarios online (24 chat logs, 24 discussion board files, 24 video files) shows that "the completion of meaning-focused tasks through computer-mediated communication does foster negotiated interactions" in all three modes.
+Analysis of interactions from 12 groups of four French NNS biology students who completed five ESP scenarios online, with the six collaborative tasks of scenarios 2–5 analysed (data from the first scenario were not used; 24 chat logs, 24 discussion board files, 24 video files) shows that "the completion of meaning-focused tasks through computer-mediated communication does foster negotiated interactions" in all three modes.
 
 > "The very first conclusion that can be drawn from the analysis of the data collected is the fact that the completion of meaning-focused tasks through computer-mediated communication does foster negotiated interactions."
 
@@ -49,7 +49,7 @@ Analysis of interactions from 12 groups of four French NNS biology students comp
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Sarré 2011](https://doi.org/10.14705/rpnet.2011.000012) | q2 · causal · r1 | i? | this claim; [Closed meaning-focused tasks foster more negotiation of meaning and negative feedback than](closed-tasks-foster-more-negotiation-than-open-tasks.md) (supports); [Discussion board interactions generated no negative feedback at all, suggesting synchrony ](discussion-board-no-negative-feedback-synchrony-required.md) (supports); [Videoconferencing was conducive to more negotiation of meaning than text chat and discussi](videoconferencing-more-negotiated-turns-than-chat-and-board.md) (qualifies); [Content-related problems trigger most negotiation routines, and syntactic triggers are abs](content-triggers-dominate-syntactic-triggers-absent-text-chat.md) (qualifies); [Unprompted self-correction dominates negative feedback in NNS-NNS CMC interaction, interpr](self-correction-dominates-negative-feedback-face-saving.md) (qualifies) |
+| [Sarré 2011](https://doi.org/10.14705/rpnet.2011.000012) | q2 · causal · r1 | i? | this claim; [Closed meaning-focused tasks foster more negotiation of meaning and negative feedback than](closed-tasks-foster-more-negotiation-than-open-tasks.md) (supports); [In one study, discussion board interactions produced no negative feedback, which the autho](discussion-board-no-negative-feedback-synchrony-required.md) (supports); [Videoconferencing was conducive to more negotiation of meaning than text chat and discussi](videoconferencing-more-negotiated-turns-than-chat-and-board.md) (qualifies); [Content-related problems trigger most negotiation routines, and syntactic triggers are abs](content-triggers-dominate-syntactic-triggers-absent-text-chat.md) (qualifies); [Unprompted self-correction dominates negative feedback in NNS-NNS CMC interaction, interpr](self-correction-dominates-negative-feedback-face-saving.md) (qualifies) |
 | Arslanyilmaz 2010 | q2 · causal · r2 | i3 | [Non-native speaker dyads provided with subtitled videos before tasks produce a significant](subtitled-videos-increase-negotiation-of-meaning-online-tbll.md) (supports) |
 <!-- synthesis:end -->
 

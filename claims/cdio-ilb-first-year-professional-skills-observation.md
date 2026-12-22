@@ -9,7 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2020
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: mouhamed-abdulla-2020
     resource: "https://doi.org/10.48550/arXiv.2006.03150"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The authors observed that engaging in a CDIO-ILB project promoted professional-engineer skills including project and time management, critical thinking, creativity, and innovation among first-year students. [→ Mouhamed Abdulla 2020](#mouhamed-abdulla-2020)

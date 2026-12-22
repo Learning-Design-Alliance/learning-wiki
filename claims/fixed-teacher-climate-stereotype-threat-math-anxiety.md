@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: weak
 newest_evidence: 2024
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: stohlmann-2024
     resource: "https://doi.org/10.33902/JPR.202424437"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r?` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students who perceived their math teachers as creating fixed mindset climates experienced greater stereotype threat and mathematics anxiety. [→ Stohlmann 2024](#stohlmann-2024)

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2012
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: alelaimat-and-ghoneem-2012
     resource: "https://doi.org/10.5539/hes.v2n2p40"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2012 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` At á ≤ 0.05, direct post-test achievement differed significantly by teaching method in favor of the modules group (experimental mean 38.38 vs control 31.89). [→ Alelaimat and Ghoneem 2012](#alelaimat-and-ghoneem-2012)

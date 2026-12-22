@@ -9,7 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2013
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: yoke-et-al-2013
     resource: "https://doi.org/10.5539/elt.v6n12p175"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2013 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Table 1 splits each group's errors between the first and final draft: for the online corrective feedback group the split was 73.7%/26.3% for sentence structure, 85.3%/14.7% for grammar and 72.7%/27.3% for vocabulary (the authors report these as decreases of 47.4%, 70.6% and 45.4%, which are percentage-point differences), against 61.6%/38.4% (23.2 points), 50%/50% (no change) and 58.8%/41.2% (17.6 points) for the conventional group. The two classes were a convenience sample, not randomly assigned. [→ Yoke et al. 2013](#yoke-et-al-2013)

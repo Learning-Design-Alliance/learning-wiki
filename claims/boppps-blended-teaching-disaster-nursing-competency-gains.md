@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: li-p-2026
     resource: "https://doi.org/10.2196/77728"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Gains on a self-reported competency questionnaire were significantly higher in the BOPPPS elective section than in non-enrolled students who received no disaster-nursing instruction (mean rank 48.79 vs 29.76, Padj=.009), but not significantly higher than in the lecture-taught section of the same elective (mean rank 38.32, Padj=.34). The significant contrast sets the whole elective, with its Chaoxing blended delivery, against no instruction, so it cannot be credited to BOPPPS itself; groups were self-selected course sessions and a convenience sample, analysed as 77 independent students. [→ Li P 2026](#li-p-2026)

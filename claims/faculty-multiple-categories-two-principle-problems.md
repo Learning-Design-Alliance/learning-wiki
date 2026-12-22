@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-22
 sources:
   - id: andrew-mason-and-chandralekha-singh-2016
     resource: "https://doi.org/10.1088/0031-9120/51/2/025009"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1`–`r2` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Physics professors pointed out multiple methods for solving a problem and specified multiple categories for a particular problem more often than the Ph.D. students and introductory students. [→ Andrew Mason and Chandralekha Singh 2016](#andrew-mason-and-chandralekha-singh-2016)

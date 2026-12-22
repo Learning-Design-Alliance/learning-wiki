@@ -64,7 +64,7 @@ Chi-square test on theme exemplification essay score distributions across four c
 
 
 ## Related Claims
-- [Discussion-based instruction improves transfer of reading comprehension to beyond-lesson texts](discussion-based-instruction-improves-beyond-lesson-transfer-efl.md) — related
+- [One EFL study reports that discussion-based instruction improved transfer of reading comprehension to beyond-lesson texts, but its printed means favour the control group](discussion-based-instruction-improves-beyond-lesson-transfer-efl.md) — related
 - [Discussion-based instruction improves interpretive comprehension over basal instruction in EFL college students](discussion-based-instruction-improves-interpretive-comprehension-efl.md) — related
 - [Supplementary exercises targeting outlining, coherence, and unity developed experimental-group students' writing skills to some extent in a controlled pre/post-test experiment](supplementary-exercises-improve-organized-efl-writing.md) — related
 - Instruction in thematic choice produced positive effects on Chinese college students' use of topical Themes, interpersonal Themes, unmarked Themes, and conjunctive adjuncts in academic English writing — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: weak
 newest_evidence: 2024
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: álvarez-vanegas-a-2024
     resource: "https://doi.org/10.3389/feduc.2024.1291669"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` SL pedagogical practices are reported to foster pro-social attitudes among teachers and students and to enhance civic engagement. [→ Álvarez-Vanegas A 2024](#alvarez-vanegas-a-2024)

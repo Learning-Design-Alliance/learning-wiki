@@ -46,6 +46,6 @@ Within-condition pre/post comparison for the CC group using McNemar's tests, sho
 
 
 ## Related Claims
-- [GR students gave the common incorrect magnitude answer half as often as CC students, who matched surface features of the positive-charge case](cc-surface-feature-incorrect-magnitude-responses.md) — related
+- [GR students gave the common incorrect magnitude answer half as often as CC students; the authors propose CC students may have matched surface features of the positive-charge case](cc-surface-feature-incorrect-magnitude-responses.md) — related
 - [The GR advantage persists at a reduced level after subsequent direct instruction, being neither nullified nor enhanced](gr-advantage-persists-after-direct-instruction.md) — related
 - [General Rule analogical instruction outperforms Case-by-Case instruction on the magnitude mid-test question, with no difference on the direction question](general-rule-beats-case-by-case-magnitude-midtest.md) — related

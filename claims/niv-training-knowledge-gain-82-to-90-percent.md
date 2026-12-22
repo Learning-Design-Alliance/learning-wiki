@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: placanalda-elsa-2025
     resource: "https://doi.org/10.1111/tct.70168"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Across 66 participants, correct answers on a 12-item NIV knowledge test rose from 82.2% preintervention to 89.8% after theoretical-practical formation and 90.2% after simulation, a total improvement of 9.15%. [→ Pla‐Canalda Elsa 2025](#placanalda-elsa-2025)

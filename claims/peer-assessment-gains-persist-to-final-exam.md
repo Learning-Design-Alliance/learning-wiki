@@ -17,7 +17,7 @@ sources:
     i: 0
     kind: causal
     rigour: 2
-  - id: dennis-l-sun-2014
+  - id: dennis-l-sun-2015
     resource: "https://doi.org/10.1371/journal.pone.0143177"
     title: "Dennis L. Sun, Naftali Harris, Guenther Walther, and Michael Baiocchi. (2014). Peer assessment enhances student learning. [doi:10.1371/journal.pone.0143177](https://doi.org/10.1371/journal.pone.0143177)"
     author: Dennis L. Sun, Naftali Harris, Guenther Walther, and Michael Baiocchi
@@ -39,7 +39,7 @@ sources:
 
 `q3 i0` Students participating in peer assessment scored better on corresponding final exam questions, d = .122, indicating the benefits persist. [→ Sun Dennis L. 2015](#sun-dl-2015)
 
-`q3 i0` Students who peer assessed in a unit also scored higher on the corresponding final exam questions, indicating longer-term benefit. [→ Dennis L. Sun 2014](#dennis-l-sun-2014)
+`q3 i0` Students who peer assessed in a unit also scored higher on the corresponding final exam questions, indicating longer-term benefit. [→ Dennis L. Sun 2015](#dennis-l-sun-2015)
 
 ## Evidence
 
@@ -65,7 +65,7 @@ Long-term measure from the same matched randomized crossover experiment, with 32
 > "Students participating in peer assessment also did better on the corresponding questions on the final exam (d = .122, t(319) = 3.03, p = .001), which suggests that the benefits of peer assessment persist over time."
 -->
 
-### Dennis L. Sun 2014
+### Dennis L. Sun 2015
 
 Dennis L. Sun, Naftali Harris, Guenther Walther, and Michael Baiocchi. (2014). Peer assessment enhances student learning. [doi:10.1371/journal.pone.0143177](https://doi.org/10.1371/journal.pone.0143177)
 

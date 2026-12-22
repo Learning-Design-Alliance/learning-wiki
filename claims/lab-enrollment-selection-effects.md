@@ -46,7 +46,7 @@ Descriptive observation from the methods section motivating the difference-score
 
 ## Related Claims
 - [Taking an optional introductory physics lab that aims to reinforce lecture content provides no measurable added value to final-exam performance on lab-related questions](instructional-labs-no-added-value-final-exams.md) — related
-- [Taking a stand-alone introductory electricity and magnetism lab course produced no measurable difference in normalized final exam performance on lab-related questions in physics 2](physics2-lab-no-exam-effect.md) — related
+- [Students who took a stand-alone introductory electricity and magnetism lab course showed no measurable difference from non-takers in normalized final exam performance on lab-related questions in physics 2](physics2-lab-no-exam-effect.md) — related
 - [Students who self-selected into the optional lab course scored higher on the overall physics 2 final exam than students who did not](lab-takers-higher-overall-exam-self-selection.md) — possibly the same claim (merge candidate)
 - [Students who took a stand-alone introductory mechanics lab course showed no measurable difference from non-takers in normalized final exam performance on lab-related questions in physics 1](physics1-lab-no-exam-effect.md) — related
 - [Unconditionally, students who self-enroll in the paired lab are more likely to complete nonmajors introductory biology and earn higher grades than students who do not](lab-enrollment-unconditional-outcome-advantage.md) — related

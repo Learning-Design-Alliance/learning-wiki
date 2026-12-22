@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: mixed
 newest_evidence: 2023
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: grundgeiger-2023
     resource: "https://doi.org/10.1007/s10459-022-10148-0"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2`–`i3`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` In Experiment 2, the e-Learning + hands-on group solved significantly more skills test tasks than the e-Learning only group (p = 0.008, ηp2 = 0.124). [→ Grundgeiger 2023](#grundgeiger-2023)
@@ -47,7 +47,7 @@ Grundgeiger, T., Ertle, F., Diethei, D., Mengelkamp, C., & Held, V. (2023). Impr
 
 `q3 · i2` · `causal · r2`
 
-Experiment 2 with 56 nursing and social science students randomly assigned; the structured alternating procedure produced a significant skills advantage, "p = 0.008, ηp2 = 0.124", with the learning method × test interaction also significant, p = 0.007, ηp2 = 0.128.
+Experiment 2 randomly assigned 58 nursing and social science students (56 analysed after two missed the follow-up test); the structured alternating procedure produced a significant skills advantage, "p = 0.008, ηp2 = 0.124", with the learning method × test interaction also significant, p = 0.007, ηp2 = 0.128.
 
 > "The e-Learning + hands-on group (M = 0.77, SD = 0.16) solved significantly more tasks in the skills test than the e-Learning only group (M = 0.67, SD = 0.18), p = 0.008, ηp2 = 0.124 (Fig. 4)."
 
@@ -65,6 +65,6 @@ Follow-up decomposition of the Experiment 2 interaction: the advantage was "sign
 
 
 ## Related Claims
-- [Providing a syringe pump during e-Learning and instructing trainees to repeat the presented content does not improve procedural skills, knowledge, confidence, or assistance needs compared with e-Learning only](concurrent-hands-on-repeat-no-benefit.md) — related
+- [Providing a syringe pump during e-Learning and instructing trainees to repeat the presented content showed no significant difference from e-Learning only in procedural skills, knowledge, confidence, or assistance needs, in one experiment](concurrent-hands-on-repeat-no-benefit.md) — related
 - [The structured alternating hands-on procedure does not improve knowledge or confidence in operating the pump compared with e-Learning only](structured-hands-on-no-knowledge-confidence-benefit.md) — related
 - [The structured alternating e-Learning plus hands-on procedure reduces the assistance needed during a skills test compared with e-Learning only, significantly so immediately after learning](structured-hands-on-reduces-assistance.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2014
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: mahmoud-sulaiman-hamad-bani-abdelrahman-muwafaq-saleem-bsharah-2014
     resource: "http://dx.doi.org/10.5539/elt.v7n6p168"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2014 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Second secondary literary students trained on speed reading strategies scored significantly higher on a reading comprehension post-test than an equivalent control group at α ≤ 0.05. [→ Mahmoud Sulaiman Hamad Bani Abdelrahman & Muwafaq Saleem Bsharah 2014](#mahmoud-sulaiman-hamad-bani-abdelrahman-muwafaq-saleem-bsharah-2014)

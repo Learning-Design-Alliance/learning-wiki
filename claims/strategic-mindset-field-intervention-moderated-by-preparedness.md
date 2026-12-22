@@ -9,7 +9,7 @@ generated:
   at: 2026-10-26
 evidence_strength: mixed
 newest_evidence: 2025
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: chen-2025
     resource: "https://doi.org/10.1038/s41539-025-00367-6"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In a field RCT with 1070 secondary students, the intervention did not increase strategy use overall (p = 0.429), but a significant Condition × Prior Performance interaction (b = 0.19, p = 0.011) showed a significant benefit for students 1 SD above the prior-performance mean and no statistically significant benefit at the mean or 1 SD below it (ps > 0.180), which does not show the intervention had no effect for them. [→ Chen 2025](#chen-2025)

@@ -129,6 +129,21 @@ UNIVERSES = {
         "note": "OpenAlex articles in the 100 journals the wiki cites most, on education or educational "
                 "psychology, English, open access, cited 10+ times, naming a synthesis or a trial",
     },
+    # Interface and interaction design bearing on learning (maintainer, 2026-12-21; INCLUSION.md). Two parts:
+    # works in OpenAlex's Human-Computer Interaction subfield whose title or abstract names learners or
+    # education, and works in education or educational psychology whose TITLE names an interface concept;
+    # both English, open access, cited 10+ times, since 2005, with an evidence design or a usability study
+    # named in the title or abstract (HCI_EVIDENCE). The ten-synthesis pilot (eval/runs/queues/hci-pilot*)
+    # came first; seven of its ten were paywalled, hence open access only.
+    "openalex-hci-learning": {
+        "source": "openalex-hci",
+        "query": ("[primary_topic.subfield.id:1709, title+abstract match HCI_EDU] or "
+                  "[primary_topic.subfield.id:3304|3204, title match HCI_TERMS]; type:article, has_doi, is_oa, "
+                  "language:en, publication_year 2005 on (one query a year), cited_by_count > 9; "
+                  "title+abstract match HCI_EVIDENCE"),
+        "note": "OpenAlex: HCI papers about learners or education, and education papers whose title names an "
+                "interface concept, English, open access, cited 10+ times, naming an evidence design or usability study",
+    },
     "arxiv-education-research": {
         "source": "arxiv",
         "query": "categories contains physics.ed-ph; or primary in cs.CY, cs.HC, cs.AI, cs.CL, cs.LG, stat.AP "
@@ -148,6 +163,14 @@ ARXIV_OUTCOME = re.compile(r"(learning (outcomes?|gains?)|achievement|post-?test
 OPENALEX_DESIGN = re.compile(r"(meta-?analy|systematic review|randomi[sz]ed|controlled trial|quasi-?experiment|"
                              r"experimental (group|condition|study|design)|field experiment|cluster[- ]randomi)", re.I)
 OPENALEX_VENUES = Path(__file__).resolve().parent.parent / "eval" / "screening" / "openalex-venues.json"
+HCI_EDU = re.compile(r"\b(students?|learners?|pupils?|classrooms?|teachers?|tutor(ing|s)?|instruction(al)?|curricul\w*|"
+                     r"courses?|courseware|e-?learning|education(al)?|MOOCs?|training|trainees?)\b", re.I)
+HCI_TERMS = re.compile(r"(usability|user experience|\bUX\b|user interface|interface design|interaction design|accessib|"
+                       r"assistive technolog|screen reader|captions?|navigation|dashboards?|learner control|"
+                       r"notifications?|nudg|screen layout|visual design|emotional design|pedagogical agents?|"
+                       r"conversational agents?|chatbots?|human-computer|human–computer)", re.I)
+HCI_EVIDENCE = re.compile(OPENALEX_DESIGN.pattern + r"|usability (test|study|studies|evaluation)|user stud(y|ies)|"
+                          r"think-?aloud|eye[- ]tracking|system usability scale|between-subjects|within-subjects", re.I)
 
 PROMPT = """You are screening a source for a learning-design wiki, from its title and abstract only.
 The default is to INCLUDE. Anyone designing learning, in any setting, uses this wiki.
@@ -168,6 +191,9 @@ Exclude only for one of these:
   is in only if what it tests is how people learn (an instructional design, a teaching method, a
   training programme, learning outcomes); a trial whose outcome is a clinical or health result of a
   treatment is out. A research-methods paper is out unless it helps someone design an intervention.
+  Interface and interaction design is in when its evidence is about learning, a learner's use of a
+  learning tool, or access to learning (usability of a learning app, accessible course materials,
+  dashboards for learners); a general interface study of a tool that is not for learning is out.
 - no-ingestable-content: nothing to extract (a protocol announcement with no results, an erratum, a
   table of contents, a bare bibliography).
 When in doubt, include.
@@ -308,6 +334,65 @@ def build_pmc(spec):
             m["ptype"] = "; ".join(t.text for t in art.iter("PublicationType") if t.text)
         time.sleep(0.4)
     return list(members.values())
+
+
+def build_openalex_hci(spec):
+    """The two parts of the HCI universe, one query a year each, kept by the HCI word lists above (a server-side
+    text search over-matches, so the server filter stays narrow and the words are matched here)."""
+    import openalex
+    extra = spec.get("openalex_extra", ",cited_by_count:>9")
+    # The education part is 330,000 open works, past paging; OpenAlex's title search narrows it (it stems
+    # broadly, "usability" matching "use", about 2,000 a year) and HCI_TERMS then decides.
+    title_terms = ("usability|accessibility|accessible|dashboard|dashboards|interface|interfaces|navigation|caption|"
+                   "captions|captioning|chatbot|chatbots|nudge|nudges|nudging|notification|notifications|"
+                   "\"user experience\"|\"emotional design\"|\"pedagogical agent\"|\"pedagogical agents\"|"
+                   "\"learner control\"|\"assistive technology\"|\"screen reader\"|\"conversational agent\"")
+    parts = (("1709", "", lambda t, a: HCI_EDU.search(f"{t} {a}")),
+             ("3304|3204", f",title.search:{title_terms}", lambda t, a: HCI_TERMS.search(t)))
+    members, seen, ids = [], 0, set()
+    for subfield, server_text, keep in parts:
+        base = (f"primary_topic.subfield.id:{subfield},type:article,has_doi:true,is_oa:true,language:en" + extra
+                + server_text)
+        for year in (spec.get("years") or range(2005, date.today().year + 1)):
+            flt, page = f"{base},publication_year:{year}", 1
+            while True:
+                data = openalex.get("/works", {"filter": flt, "per-page": 200, "page": page,
+                                               "select": "id,doi,title,publication_year,authorships,"
+                                                         "abstract_inverted_index,best_oa_location,type"})
+                if not data or data.get("error"):
+                    sys.exit(f"OpenAlex could not be read ({flt}, page {page}); nothing written")
+                count = (data.get("meta") or {}).get("count", 0)
+                if count > 10000:
+                    sys.exit(f"{flt} has {count} works, past OpenAlex's 10,000 a query; split it")
+                results = data.get("results", [])
+                for w in results:
+                    seen += 1
+                    inv = w.get("abstract_inverted_index") or {}
+                    abstract = " ".join(word for _, word in sorted((pos, word) for word, ps in inv.items() for pos in ps))
+                    title = " ".join((w.get("title") or "").split())
+                    if not title or not keep(title, abstract) or not HCI_EVIDENCE.search(f"{title} {abstract}"):
+                        continue
+                    wid = w["id"].rsplit("/", 1)[-1].lower()
+                    if wid in ids:
+                        continue
+                    ids.add(wid)
+                    doi = openalex.clean_doi(w.get("doi"))
+                    oa = openalex.open_copy(w) or {}
+                    members.append({
+                        "id": f"oa-{wid}", "title": title, "year": w.get("publication_year"), "doi": doi or None,
+                        "ptype": w.get("type") or "", "abstract": abstract,
+                        "authors": ", ".join((a.get("author") or {}).get("display_name", "")
+                                             for a in (w.get("authorships") or [])[:6]) or "et al.",
+                        "url": f"https://doi.org/{doi}" if doi else w["id"],
+                        "fetch_url": oa.get("url") or f"https://doi.org/{doi}",
+                        "fetch_source": "oa" if oa.get("pdf") else "web",
+                    })
+                if len(results) < 200 or page * 200 >= count:
+                    break
+                page += 1
+                time.sleep(0.2)
+    print(f"{seen} OpenAlex works read; {len(members)} kept for the HCI universe", flush=True)
+    return members
 
 
 def build_openalex(spec):
@@ -477,6 +562,12 @@ def refresh_spec(base):
                 "query": spec["query"].replace(", cited_by_count > 9", "").replace(
                     "publication_year 2005 on (one query a year)", f"publication_year {years[0]}-{years[1]}"),
                 "note": "the universe's OpenAlex query for this year and last, with no citation minimum"}
+    if spec["source"] == "openalex-hci":
+        years = [today.year - 1, today.year]
+        return {"source": "openalex-hci", "years": years, "openalex_extra": "", "since": since,
+                "query": spec["query"].replace(", cited_by_count > 9", "").replace(
+                    "publication_year 2005 on (one query a year)", f"publication_year {years[0]}-{years[1]}"),
+                "note": "the HCI universe's OpenAlex query for this year and last, with no citation minimum"}
     if spec["source"] == "arxiv":
         start = (date.fromisoformat(since) - timedelta(days=45)).isoformat()
         return {"source": "arxiv", "since": start,
@@ -500,7 +591,8 @@ def refresh(base):
                 known_ids.add(m["id"])
                 if m.get("doi"):
                     known_dois.add(m["doi"].lower())
-    found = {"eric": build_eric, "pmc": build_pmc, "openalex": build_openalex, "arxiv": build_arxiv_datacite}[spec["source"]](spec)
+    found = {"eric": build_eric, "pmc": build_pmc, "openalex": build_openalex, "openalex-hci": build_openalex_hci,
+             "arxiv": build_arxiv_datacite}[spec["source"]](spec)
     members = [m for m in found if m["id"] not in known_ids and not (m.get("doi") and m["doi"].lower() in known_dois)]
     print(f"{base}: the refresh query found {len(found)}, {len(members)} new to the universe")
     if not members:
@@ -525,7 +617,8 @@ def write_members(name, spec, members):
 
 def build(name, snapshot=None):
     spec = UNIVERSES[name]
-    members = {"eric": build_eric, "pmc": build_pmc, "openalex": build_openalex}[spec["source"]](spec) if spec["source"] != "arxiv" \
+    members = {"eric": build_eric, "pmc": build_pmc, "openalex": build_openalex,
+               "openalex-hci": build_openalex_hci}[spec["source"]](spec) if spec["source"] != "arxiv" \
         else build_arxiv(snapshot)
     write_members(name, spec, members)
 

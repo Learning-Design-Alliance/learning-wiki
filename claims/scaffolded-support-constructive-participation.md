@@ -61,7 +61,7 @@ Covariate-adjusted within-setting models from Results Section 2.3 of the observa
 ## Related Claims
 - [Constructive engagement is ecologically organized: amplified by explicit learning-oriented framing, higher in coding than writing, and more visible in sustained exchanges](constructive-engagement-contextual-organization.md) — related
 - [Coding-oriented conversations show higher cognitive and constructive engagement than writing-oriented conversations across all three corpora](coding-vs-writing-constructive-engagement.md) — related
-- [Contingent tutoring held delegation at the level of an answer-on-request assistant while delivering more artifacts, one decision at a time](contingent-tutor-delegation-held-delivery-rose.md) — related
+- [Contingent tutoring did not substantially reduce delegation below an answer-on-request assistant's level while delivering more artifacts, one decision at a time](contingent-tutor-delegation-held-delivery-rose.md) — related
 - [Adjacent-turn support–engagement coupling is state- and form-dependent: explaining predicts constructive follow-up after all prior states, while feedback's positive association concentrates after prior passive turns](adjacent-turn-support-engagement-coupling.md) — related
 - [After-school setting offered richer activity diversity, dialogue, and peer interaction than regular classrooms](after-school-richer-interaction-than-classroom.md) — related
 - [Using generative AI as a dialogic partner for brainstorming, feedback, and co-construction can support constructive and interactive learning](ai-dialogic-partner-constructive-interactive-learning.md) — a broader claim this one bears on

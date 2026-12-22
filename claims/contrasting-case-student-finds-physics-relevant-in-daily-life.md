@@ -9,7 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2019
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: abhilash-nair-and-vashti-sawtelle-2019
     resource: "https://doi.org/10.1119/perc.2018.pr.nair"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` A life science student who began a physics course with maximum anxiety and low sense of capability later described reasoning with physics about everyday events such as biking (in answer to an interviewer's question about physics outside class) and falling icicles (which the authors call unprompted); the authors credit her course knowledge, interests and an engineering friend, and a single case cannot show what caused the change. [→ Abhilash Nair and Vashti Sawtelle 2019](#abhilash-nair-and-vashti-sawtelle-2019)

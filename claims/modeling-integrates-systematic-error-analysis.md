@@ -9,7 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2013
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: benjamin-m-zwickl-2013
     resource: "https://doi.org/10.1119/1.4875924"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2013 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Modeling provides a natural way to discuss systematic error in the laboratory: students connect error sources to model assumptions and idealizations and refine models or apparatus to reduce systematic error. [→ Benjamin M. Zwickl 2013](#benjamin-m-zwickl-2013)

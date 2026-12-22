@@ -45,3 +45,5 @@ Across both phases of the quasi-experiment, Group S&C had the lowest means (e.g.
 ## Related Claims
 - [Captions-only video tutorials are more effective than sign language only or the combination for deaf students' acquisition of declarative content](captions-only-best-declarative-deaf-video.md) — related
 - [Sign-language-only video tutorials are more effective than captions only or the combination for deaf students' acquisition of procedural content](sign-only-best-procedural-deaf-video.md) — related
+- [Captions benefit D/deaf and hearing children equally, with no interaction between hearing status and captioning](captions-benefit-deaf-and-hearing-children-equally.md) — related
+- [Watching captioned videos improves reading skills in hearing children learning to read](captions-improve-reading-skills-hearing-children.md) — related

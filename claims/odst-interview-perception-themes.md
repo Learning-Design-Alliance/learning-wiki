@@ -9,7 +9,7 @@ generated:
   at: 2026-12-12
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: weiwei-wang-2026
     resource: "https://doi.org/10.1038/s41598-026-36913-4"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` ODST students attributed improved comprehension and persistence to multimodal scaffolds and to narrative features that made listening feel purposeful and emotionally engaging. [→ Weiwei Wang 2026](#weiwei-wang-2026)

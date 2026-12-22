@@ -9,7 +9,7 @@ generated:
   at: 2026-10-16
 evidence_strength: weak
 newest_evidence: 2013
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: belland-brian-r-2013
     resource: "https://doi.org/10.1080/00461520.2013.838920"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · theoretical `r3` · `q1`
-> **Currency** · newest study 2013 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Perceived high task value is associated with greater effort and higher achievement relative to perceived low value. [→ Belland Brian R. 2013](#belland-brian-r-2013)

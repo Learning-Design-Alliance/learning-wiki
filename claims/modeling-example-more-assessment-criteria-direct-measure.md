@@ -9,7 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: floris-m-van-blankenstein-2019
     resource: "https://doi.org/10.1007/s11251-019-09482-5"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` On the direct feedback measure, the modeling example condition generated significantly more feedback referring to assessment criteria than the practice condition (Mdn 7.00 vs 5.00). [→ Floris M. van Blankenstein 2019](#floris-m-van-blankenstein-2019)

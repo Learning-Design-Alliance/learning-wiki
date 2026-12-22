@@ -9,7 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: daniel-howard-and-mariel-meier-2021
     resource: "https://doi.org/10.1119/5.0021600"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q1`–`q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` End-of-semester survey responses indicated students perceived learning benefits from the kit experiments beyond what simulations or instructor-provided data could provide. [→ Daniel Howard and Mariel Meier 2021](#daniel-howard-and-mariel-meier-2021)

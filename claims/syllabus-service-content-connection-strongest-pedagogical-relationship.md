@@ -50,7 +50,7 @@ Pearson correlation analysis of pedagogical items with civic competence outcome 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | Stokamer 2013 | q2 · associational · r1 | i3 · r = .569 (i3 under r bins); i2 | this claim; [Exploration of diversity is associated with all civic competence outcomes in community-bas](diversity-enhances-all-civic-competence-outcomes.md) (supports) |
-| [Sturgill 2014](https://doi.org/10.20343/teachlearninqu.2.1.81) | q2 · causal · r1 | i? | [Guided written reflection yields more analytic and integrative paragraphs than free reflec](guided-reflection-yields-more-higher-order-paragraphs-than-free.md) (supports) |
+| [Sturgill 2014](https://doi.org/10.20343/teachlearninqu.2.1.81) | q2 · causal · r1 | i? | [In one graduate service-learning course, guided written reflection contained more analytic](guided-reflection-yields-more-higher-order-paragraphs-than-free.md) (supports) |
 | [Engeström & Käyhkö 2021](https://doi.org/10.1080/10508406.2021.1908296) | q1 · qualitative · r2 | i? | [Community projects need conceptual framing to avoid narrowing the learning object](community-projects-need-conceptual-framing-to-avoid-narrowing-the-learning-object.md) (supports) |
 <!-- synthesis:end -->
 

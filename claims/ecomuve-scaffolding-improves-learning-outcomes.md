@@ -49,4 +49,4 @@ The article's synthesis of empirical studies of EcoMUVE reports that "the EcoMUV
 
 ## Related Claims
 - [Scaffolding improves learning](scaffolding-improves-learning.md) — a broader claim this one bears on
-- [PAIR-C scaffolding shows mixed evidence for deep understanding and reduced misconceptions in emergent-phenomena instruction](pair-c-scaffolding-shows-mixed-evidence-for-emergent-phenomena-instruction.md) — related
+- [PAIR-C scaffolding improved near transfer and, by the authors' account, deep understanding and misconception reduction in emergent-phenomena instruction](pair-c-scaffolding-shows-mixed-evidence-for-emergent-phenomena-instruction.md) — related

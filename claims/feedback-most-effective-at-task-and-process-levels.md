@@ -9,6 +9,7 @@ id: feedback-most-effective-at-task-and-process-levels
 aliases: [high-information-feedback-d099-versus-reinforcement-d024, feedback-addressing-task-improves-learning, feedback-improves-learning-when-it-addresses-task-goals]
 evidence_strength:
 newest_evidence: 2020
+source_checked: 2026-12-22
 sources:
   - id: wisniewski-et-al-2020
     resource: "https://doi.org/10.3389/fpsyg.2019.03087"
@@ -34,7 +35,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 quant-synthesis `r?` · `q4` · `i2`–`i3`
-> **Currency** · newest study 2020 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 Feedback directed at the task (how well the work meets the goal) and at the process (the strategies used to do the work) supports learning more than feedback directed at the person (praise or criticism of the self).
 
@@ -56,7 +57,7 @@ Wisniewski, B., Zierer, K., & Hattie, J. (2020). The power of feedback revisited
 
 `q4 · meta-analysis (random effects; no preregistration reported)` · `i3 · very large effect for high-information feedback, d=0.99` · `n=435 studies` · `quant-synthesis · r?`
 
-A random-effects meta-analysis of 435 studies (994 effect sizes, more than 61,000 learners) of feedback on student learning, set up to test the Hattie and Timperley (2007) model. The overall effect was medium (d = 0.48 after removing outliers) with very high heterogeneity (I² about 83%). Studies were coded by the type of information feedback carried: reinforcement or punishment (d = 0.24), corrective feedback (d = 0.46), and high-information feedback that addresses the task, the process and sometimes self-regulation (d = 0.99). Motivational outcomes showed smaller effects (d = 0.33) than cognitive ones (d = 0.51). The authors did not code self-level praise as its own category, so the self-level contrast here rests on the reinforcement/punishment group and on their summary of Hattie and Timperley.
+A random-effects meta-analysis of 435 studies (994 effect sizes, more than 61,000 participants, mostly students, with some studies of student-to-teacher feedback) of feedback on student learning, set up to test the Hattie and Timperley (2007) model. The overall effect was medium (d = 0.48 after removing outliers) with very high heterogeneity (I² about 83%). Studies were coded by the type of information feedback carried: reinforcement or punishment (d = 0.24), corrective feedback (d = 0.46), and high-information feedback that addresses the task, the process and sometimes self-regulation (d = 0.99). Motivational outcomes showed smaller effects (d = 0.33) than cognitive ones (d = 0.51). The authors did not code self-level praise as its own category, so the self-level contrast here rests on the reinforcement/punishment group and on their summary of Hattie and Timperley.
 
 <!-- merged 2026-10-15 from high-information-feedback-d099-versus-reinforcement-d024: that page's entry for this study, which differed from the one above, kept verbatim.
 ### Wisniewski B 2020
@@ -77,7 +78,7 @@ Wisniewski, B., Zierer, K., & Hattie, J. (2020). The power of feedback revisited
 
 `q4 · meta-analysis (random effects; no preregistration reported)` · `i3 · very large effect for high-information feedback, d=0.99` · `n=435 studies` · `quant-synthesis · r2`
 
-A random-effects meta-analysis of 435 studies (994 effect sizes, more than 61,000 learners) of feedback on student learning, set up to test the Hattie and Timperley (2007) model. The overall effect was medium (d = 0.48 after removing outliers) with very high heterogeneity (I² about 83%). Studies were coded by the type of information feedback carried: reinforcement or punishment (d = 0.24), corrective feedback (d = 0.46), and high-information feedback that addresses the task, the process and sometimes self-regulation (d = 0.99). Motivational outcomes showed smaller effects (d = 0.33) than cognitive ones (d = 0.51). The authors did not code self-level praise as its own category, so the self-level contrast here rests on the reinforcement/punishment group and on their summary of Hattie and Timperley.
+A random-effects meta-analysis of 435 studies (994 effect sizes, more than 61,000 participants, mostly students, with some studies of student-to-teacher feedback) of feedback on student learning, set up to test the Hattie and Timperley (2007) model. The overall effect was medium (d = 0.48 after removing outliers) with very high heterogeneity (I² about 83%). Studies were coded by the type of information feedback carried: reinforcement or punishment (d = 0.24), corrective feedback (d = 0.46), and high-information feedback that addresses the task, the process and sometimes self-regulation (d = 0.99). Motivational outcomes showed smaller effects (d = 0.33) than cognitive ones (d = 0.51). The authors did not code self-level praise as its own category, so the self-level contrast here rests on the reinforcement/punishment group and on their summary of Hattie and Timperley.
 -->
 
 <!-- merged 2026-10-16 from feedback-improves-learning-when-it-addresses-task-goals: that page's entry for this study, which differed from the one above, kept verbatim.
@@ -87,7 +88,7 @@ Wisniewski, B., Zierer, K., & Hattie, J. (2020). The power of feedback revisited
 
 `q4 · meta-analysis (random effects; no preregistration reported)` · `i3 · very large effect for high-information feedback, d=0.99` · `n=435 studies` · `quant-synthesis · r2`
 
-A random-effects meta-analysis of 435 studies (994 effect sizes, more than 61,000 learners) of feedback on student learning, set up to test the Hattie and Timperley (2007) model. The overall effect was medium (d = 0.48 after removing outliers) with very high heterogeneity (I² about 83%). Studies were coded by the type of information feedback carried: reinforcement or punishment (d = 0.24), corrective feedback (d = 0.46), and high-information feedback that addresses the task, the process and sometimes self-regulation (d = 0.99). Motivational outcomes showed smaller effects (d = 0.33) than cognitive ones (d = 0.51). The authors did not code self-level praise as its own category, so the self-level contrast here rests on the reinforcement/punishment group and on their summary of Hattie and Timperley.
+A random-effects meta-analysis of 435 studies (994 effect sizes, more than 61,000 participants, mostly students, with some studies of student-to-teacher feedback) of feedback on student learning, set up to test the Hattie and Timperley (2007) model. The overall effect was medium (d = 0.48 after removing outliers) with very high heterogeneity (I² about 83%). Studies were coded by the type of information feedback carried: reinforcement or punishment (d = 0.24), corrective feedback (d = 0.46), and high-information feedback that addresses the task, the process and sometimes self-regulation (d = 0.99). Motivational outcomes showed smaller effects (d = 0.33) than cognitive ones (d = 0.51). The authors did not code self-level praise as its own category, so the self-level contrast here rests on the reinforcement/punishment group and on their summary of Hattie and Timperley.
 -->
 
 ### Kluger & DeNisi 1996

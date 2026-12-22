@@ -9,7 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: dimitri-r-dounas-frazer-and-daniel-l-reinholz-2015
     resource: "https://doi.org/10.1119/1.4930083"
@@ -41,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · design `r3` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` 94% of the 97 weekly reflections contained at least one narrative, growth, or action statement. [→ Dimitri R. Dounas-Frazer and Daniel L. Reinholz 2015](#dimitri-r-dounas-frazer-and-daniel-l-reinholz-2015)

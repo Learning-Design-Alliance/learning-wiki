@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The diagrammatically matched game design allows jargon-free teaching and implicit learning of quantum teleportation
-description: The diagrammatically matched game design allows jargon-free teaching and implicit learning of quantum teleportation
+title: The authors argue that the diagrammatically matched game design allows jargon-free teaching and implicit learning of quantum teleportation
+description: The authors argue that the diagrammatically matched game design allows jargon-free teaching and implicit learning of quantum teleportation
 id: quantum-port-jargon-free-implicit-learning
 status: review
 generated:
@@ -9,11 +9,11 @@ generated:
   at: 2026-11-21
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: pak-shen-choong-2026
     resource: "https://doi.org/10.26599/phys.2026.9320453"
-    title: "Pak Shen Choong, Aqilah Rasat, Afiqa Nik Aimi, Nurisya Mohd Shah. (2026). Quantum Port: Gamification of quantum teleportation for public engagement. arXiv preprint. Originally published 2025. [doi:10.26599/phys.2026.9320453](https://doi.org/10.26599/phys.2026.9320453)"
+    title: "Pak Shen Choong, Aqilah Rasat, Afiqa Nik Aimi, Nurisya Mohd Shah. (2026). Quantum Port: Gamification of quantum teleportation for public engagement. arXiv preprint. [doi:10.26599/phys.2026.9320453](https://doi.org/10.26599/phys.2026.9320453)"
     author: Pak Shen Choong, Aqilah Rasat, Afiqa Nik Aimi, Nurisya Mohd Shah
     q: 1
     i: "?"
@@ -21,20 +21,20 @@ sources:
     rigour: 1
 ---
 
-# The diagrammatically matched game design allows jargon-free teaching and implicit learning of quantum teleportation
+# The authors argue that the diagrammatically matched game design allows jargon-free teaching and implicit learning of quantum teleportation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Because the game is designed to match the diagrammatic framework, it can be taught without jargon, and players learn quantum teleportation implicitly through the gaming rules. [→ Pak Shen Choong 2026](#pak-shen-choong-2026)
+`q1 i?` The authors argue, from their experience running the game at public events and without empirical data, that because the game is designed to match the diagrammatic framework it can be taught without jargon, and that players learn quantum teleportation implicitly through the gaming rules. [→ Pak Shen Choong 2026](#pak-shen-choong-2026)
 
 ## Evidence
 
 ### Pak Shen Choong 2026
 
-Pak Shen Choong, Aqilah Rasat, Afiqa Nik Aimi, Nurisya Mohd Shah. (2026). Quantum Port: Gamification of quantum teleportation for public engagement. arXiv preprint. Originally published 2025. [doi:10.26599/phys.2026.9320453](https://doi.org/10.26599/phys.2026.9320453)
+Pak Shen Choong, Aqilah Rasat, Afiqa Nik Aimi, Nurisya Mohd Shah. (2026). Quantum Port: Gamification of quantum teleportation for public engagement. arXiv preprint. [doi:10.26599/phys.2026.9320453](https://doi.org/10.26599/phys.2026.9320453)
 
 `q1 · i?` · `design · r1`
 

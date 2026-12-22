@@ -13,7 +13,7 @@ generated:
 # Reading and Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 385 claims (242 show a difference, 71 mixed, 72 no difference) · 275 studies (113 causal, 65 associational, 42 quant-synthesis, 36 review, 8 theoretical, 6 design, 5 qualitative), `q1`–`q4` · 63 of 275 report an effect size · 372 claims rest on one study
+> **Evidence** · 387 claims (244 show a difference, 71 mixed, 72 no difference) · 276 studies (113 causal, 65 associational, 42 quant-synthesis, 37 review, 8 theoretical, 6 design, 5 qualitative), `q1`–`q4` · 63 of 276 report an effect size · 374 claims rest on one study
 
 ## Description
 What a learner can read without effort, and whether the language of instruction is the one they think in. LVN's largest factor family — decoding, vocabulary, fluency, composition, disciplinary literacy and language of instruction all sit here. The load-bearing fact is that decoding which is not automatic spends the same budget comprehension needs, so a reading problem presents as a thinking problem [+S].
@@ -463,6 +463,8 @@ What a learner can read without effort, and whether the language of instruction 
 - [Adding comprehension scaffolding to oral reading scaffolding did not significantly improve ITBS Total Reading over oral reading scaffolding alone](../claims/oral-comprehension-vs-oral-only-scaffolding-no-difference.md) [-M] — measured as an outcome of the instruction studied
 - [Heritage-language phonological, morphological, and comprehension skills transfer to learning to read in English](../claims/heritage-language-skills-transfer-english-literacy.md) [+M] — learners who differ on it differ in outcomes
 - [Publication year and pretest reading ability did not predict effect sizes of intensive early reading interventions](../claims/publication-year-pretest-ability-null-moderators.md) [-M] — an instructional effect differs with it
+- [Same-language (English) captions yield better second-language recall than native-language (Japanese) captions](../claims/same-language-captions-beat-native-language-captions-l2-recall.md) [+M] — an instructional effect differs with it
+- [Same-language captions improve second-language learners' listening comprehension across languages and genres](../claims/captions-improve-l2-listening-comprehension-across-genres.md) [+M] — an instructional effect differs with it
 
 ## The evidence by question
 - *Does a learner's oral language and vocabulary predict how well they come to read and understand texts?* [A 1997 conference paper reports, citing Sticht, a positive correlation between preschool oral language skills and later reading achievement](../claims/oral-language-predicts-reading-achievement.md) [+W]

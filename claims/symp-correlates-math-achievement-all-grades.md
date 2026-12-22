@@ -9,7 +9,7 @@ generated:
   at: 2026-10-17
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 recheck_by: 2020
 sources:
   - id: brankaer-2017
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q3`
-> **Currency** · newest study 2017 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2020**: tool and model accuracy changes quickly
+> **Currency** · newest study 2017 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2020**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q3 i?` In a subsample with both standardized tests, SYMP Test correlations with mathematics achievement were moderate and significant across all grades (one-digit r = .28; two-digit r = .30). [→ Brankaer 2017](#brankaer-2017)

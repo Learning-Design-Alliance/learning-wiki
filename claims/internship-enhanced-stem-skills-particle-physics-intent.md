@@ -9,7 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2024
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: santanu-banerjee-2024
     resource: "https://doi.org/10.48550/arXiv.2401.16217"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In post-internship self-reports, interns rated their skills toward a STEM career as enhanced (no comparison group, so the gain is perceived rather than shown to be caused by the internship), and a majority of interns wanted to pursue particle physics for research after completing their undergraduate degree. [→ Santanu Banerjee 2024](#santanu-banerjee-2024)

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: kalyva-2026
     resource: "https://doi.org/10.1111/iej.70022"
@@ -33,12 +33,12 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Kalyva 2026: the intervention came bundled with another change (read from the study by two models, 2026-11-05)
 
 ## Subclaims
 `q3 i?` Students scored higher on final exam questions covering tested material (Mean = 25.284) than on questions covering non-tested material (Mean = 21.111). [→ Kalyva 2026](#kalyva-2026)
-`q3 i3` The mean difference between tested and non-tested exam subscores was statistically significant in a repeated measures ANOVA with a very large effect size (η² = 0.575). [→ Kalyva 2026 (2)](#kalyva-2026-2)
+`q3 i3` The mean difference between tested and non-tested exam subscores was statistically significant in a repeated measures ANOVA with a very large effect size (partial η² = 0.575). [→ Kalyva 2026 (2)](#kalyva-2026-2)
 
 ## Evidence
 
@@ -58,7 +58,7 @@ Kalyva, M., Kavvadia, K., Louca, L., Televantou, I., & Michaelides, M. P. (2026)
 
 `q3 · i3` · `causal · r2`
 
-Repeated measures ANOVA on the two final exam subscores of the same 81 students confirmed the difference was "statistically significant with a very large effect size" (F 1,80 = 108.329, p < 0.001), effect size η² = 0.575, a large effect.
+Repeated measures ANOVA on the two final exam subscores of the same 81 students confirmed the difference was "statistically significant with a very large effect size" (F 1,80 = 108.329, p < 0.001), effect size partial η² (ηp²) = 0.575, a large effect.
 
 > "Repeated measures ANOVA between the scores on the tested and non‐tested material showed that the mean difference between the two scores was statistically significant with a very large effect size (F 1,80 = 108.329, p < 0.001, η p 2 = 0.575)"
 

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-22
 sources:
   - id: albaloul-o-2024
     title: Albaloul O 2024
@@ -40,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 4 causal `r1`–`r2` · `q2` · `i0`–`i3`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-22 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` Kuwaiti SE students showed a significant Group X Time interaction in interest-enjoyment (η = 0.763) with a significant within-group change (d = 0.69). [→ Albaloul O 2024](#albaloul-o-2024)

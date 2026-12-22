@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Within the treatment group, perceived stress dropped significantly from pre-test to post-test and remained stable from post-test to follow-up
-description: Within the treatment group, perceived stress dropped significantly from pre-test to post-test and remained stable from post-test to follow-up
+title: Within the treatment group, perceived stress dropped significantly from pre-test to post-test, with no significant further change from post-test to follow-up
+description: Within the treatment group, perceived stress dropped significantly from pre-test to post-test, with no significant further change from post-test to follow-up
 id: ree-within-group-stress-change-sustained
 status: review
 generated:
@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: ilechukwu-lc-2021
     resource: "https://doi.org/10.1097/MD.0000000000026177"
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Within the treatment group, perceived stress dropped significantly from pre-test to post-test and remained stable from post-test to follow-up
+# Within the treatment group, perceived stress dropped significantly from pre-test to post-test, with no significant further change from post-test to follow-up
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Paired t tests showed a significant within-group change from Time 1 to Time 2 in the treatment group, which was sustained (no further significant change) from Time 2 to Time 3. [→ Ilechukwu LC 2021](#ilechukwu-lc-2021)
+`q3 i?` Paired t tests showed a significant within-group change from Time 1 to Time 2 in the treatment group, and no significant further change from Time 2 to Time 3 (which the authors describe as the change being sustained; a non-significant test does not show the level was unchanged). [→ Ilechukwu LC 2021](#ilechukwu-lc-2021)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Ilechukwu LC, Egenti NT, Aloh HE, Uwakwe RC, Obande-Ogbuinya N, Eke CL, Kalu IA,
 
 `q3 · i?` · `causal · r2`
 
-Within-group paired sample t tests (Table 3) in the treatment group of the randomized controlled trial. The Time 1 to Time 2 change was significant (t[74] = 49.214, P < .001), while the Time 2 to Time 3 change was non-significant (t[74] = 1.28, P = .202), indicating the reduced level held at follow-up; no effect size was printed.
+Within-group paired sample t tests (Table 3) in the treatment group of the randomized controlled trial. The Time 1 to Time 2 change was significant (t[74] = 49.214, P < .001), while the Time 2 to Time 3 change was non-significant (t[74] = 1.28, P = .202), so no further change was detected at follow-up, which the authors describe as the reduction being sustained (a non-significant difference is not evidence that stress stayed the same); no effect size was printed.
 
 > "significant change in mean perceived stress scores of the religious education students in the treatment group at Time 1 paired with Time 2 (t[74] = 49.214, P < .001); this significant change in mean perceived stress scores among religious education students was sustained at Time 2 paired with Time 3 (t[74] = 1.28, P = .202)."
 

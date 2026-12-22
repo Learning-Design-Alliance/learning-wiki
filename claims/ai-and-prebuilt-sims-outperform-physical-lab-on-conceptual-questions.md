@@ -9,7 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: yossi-ben-zion-2026
     resource: "https://doi.org/10.1103/s8dy-kqy5"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2` · `i3` large
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Yossi Ben-Zion 2025: groups were assigned but students were analysed as independent · Yossi Ben-Zion 2025 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-21)
 
 ## Subclaims
@@ -68,7 +68,7 @@ Dunn's post-hoc analysis of the same conceptual-question scores reported adjuste
 ## Related Claims
 - [AI-generated and prebuilt simulations produced higher immediate conceptual-assessment scores than physical laboratory work, but the advantage did not persist in later examinations](simulation-advantage-immediate-not-sustained.md) — possibly the same claim (merge candidate)
 - Combining analogy-based simulation with laboratory activities produces significantly higher corrected post-test achievement in simple electricity than either environment alone — related
-- [Taking a stand-alone introductory electricity and magnetism lab course produced no measurable difference in normalized final exam performance on lab-related questions in physics 2](physics2-lab-no-exam-effect.md) — related
+- [Students who took a stand-alone introductory electricity and magnetism lab course showed no measurable difference from non-takers in normalized final exam performance on lab-related questions in physics 2](physics2-lab-no-exam-effect.md) — related
 - [In a large-scale college introductory physics course, simulated equipment (PhET) improved students' mastery of physics concepts better than assembling real circuits](phet-simulation-better-than-real-circuits.md) — related
 - [Question-by-question analysis of the conceptual questions was mostly consistent with the omnibus result, except that prebuilt-simulation students were more likely to answer CQ4 correctly than AI-group students.](question-by-question-conceptual-analysis-consistent-with-omnibus.md) — a narrower finding that bears on this claim
 - [Students in both simulation conditions reported more favorable attitudes toward their lab than students using physical equipment; between the two simulation groups only lab-liking (AQ1) favored the prebuilt simulation.](simulation-conditions-more-favorable-attitudes-than-physical-lab.md) — related

@@ -46,7 +46,7 @@ The claim concerns dynamic, transient media (animation, video, narrated slides) 
 
 `q3 i?` In a study without learner control, students with lower prior knowledge learned more efficiently from segmented animations, while students with higher prior knowledge learned equally efficiently from both formats. [→ Spanjers 2010](#spanjers-2010)
 
-`q3 i?` In a slideshow study on gearing systems, learner control over slide progression produced larger pretest-to-posttest gains, significant only in the low prior knowledge group. [→ Spanjers 2010 (2)](#spanjers-2010)
+`q3 i?` The review reports that in Boucheix and Guignard's (2005) slideshow study on gearing systems, students given a version in which they could start the next slide or repeat the previous one showed larger pretest-to-posttest gains than students given fast or slow versions without learner control, significant only in the low prior knowledge group; the versions differed in more than who controlled progression. [→ Spanjers 2010 (reporting Boucheix & Guignard 2005)](#spanjers-2010)
 
 ## Evidence
 

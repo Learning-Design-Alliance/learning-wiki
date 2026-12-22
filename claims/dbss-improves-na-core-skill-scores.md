@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: ma-yanli-2026
     resource: "https://doi.org/10.1186/s12909-026-09098-7"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Ma Yanli 2026: the intervention came bundled with another change (read from the study by two models, 2026-11-05)
 
 ## Subclaims
@@ -48,7 +48,7 @@ Results of the before–after within-subject assessment of 43 NAs after each 3-w
 
 ## Related Claims
 - [NAs reported higher teaching satisfaction after DBSS than after traditional teaching](dbss-higher-teaching-satisfaction-than-tt.md) — related
-- [Error rates in audited clinical practice were lower after DBSS than after traditional teaching across the three core procedures](dbss-reduces-clinical-practice-error-rates.md) — related
+- [In audited clinical practice, the three most error-prone checklist items in each of three core procedures occurred less often after DBSS than after traditional teaching](dbss-reduces-clinical-practice-error-rates.md) — related
 - [Self-rated critical thinking disposition scores of nurse anesthetists rose from the measurement after traditional teaching to the measurement after DBSS in one group with no comparison group, though both values remained below the positive-disposition threshold](dbss-improves-na-critical-thinking-disposition.md) — related
 - [All critical thinking subscales except inquisitiveness improved after DBSS; inquisitiveness showed no significant change](dbss-cctdi-subscales-except-inquisitiveness-improve.md) — related
 - [In the same RCT, no significant between-group differences were observed in baseline theoretical knowledge or clinical skills scores before teaching](pbl-virtual-simulation-no-baseline-differences-trauma-orthopedics.md) — related

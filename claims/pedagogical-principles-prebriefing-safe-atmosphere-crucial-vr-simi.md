@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-22
 sources:
   - id: birkheim-sl-2024
     resource: "https://doi.org/10.1186/s12913-024-11941-w"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Participants reported that prebriefing with relevant theory strengthened the learning process, and that a pleasant, safe group atmosphere was the most important factor for sharing thoughts and experiences. [→ Birkheim SL 2024 (2)](#birkheim-sl-2024-2)

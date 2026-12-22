@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A typical IPLS exam problem can be physically authentic yet not biologically authentic, because it does not require using physics tools for biological ends
-description: A typical IPLS exam problem can be physically authentic yet not biologically authentic, because it does not require using physics tools for biological ends
+title: An IPLS exam problem used to illustrate how such courses typically use physics tools can be physically authentic yet not biologically authentic, because it does not require using physics tools for biological ends
+description: An IPLS exam problem used to illustrate how such courses typically use physics tools can be physically authentic yet not biologically authentic, because it does not require using physics tools for biological ends
 id: physically-authentic-not-biologically-authentic
 status: review
 generated:
@@ -9,7 +9,7 @@ generated:
   at: 2026-11-16
 evidence_strength: moderate
 newest_evidence: 2012
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: jessica-watkins-2010
     resource: "https://doi.org/10.1103/physrevstper.8.010112"
@@ -21,11 +21,11 @@ sources:
     rigour: 3
 ---
 
-# A typical IPLS exam problem can be physically authentic yet not biologically authentic, because it does not require using physics tools for biological ends
+# An IPLS exam problem used to illustrate how such courses typically use physics tools can be physically authentic yet not biologically authentic, because it does not require using physics tools for biological ends
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q2`
-> **Currency** · newest study 2012 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The cheetah-pronghorn kinematics problem reflects the epistemology of physics through multistep reasoning, translation between physical situation and formalism, and simplifying assumptions, but lacks elements biologists would require for biological authenticity. [→ Jessica Watkins 2010](#jessica-watkins-2010)

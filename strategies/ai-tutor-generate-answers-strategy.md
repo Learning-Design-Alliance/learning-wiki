@@ -41,7 +41,7 @@ The paper's AI-tutor prompt instructs the AI to explain ideas and ask questions 
 
 ## Claims
 
-- [Tutors with Tutor CoPilot access use more understanding-fostering strategies (e.g., prompting students to explain) and rely less on giving away answers than control tutors](../claims/tutor-copilot-shifts-tutors-toward-understanding-fostering-strategies.md) [+W]
+- [Tutors with Tutor CoPilot access prompted students to explain more, and encouraged them generically less, than control tutors; less answer-giving appeared only in secondary analyses](../claims/tutor-copilot-shifts-tutors-toward-understanding-fostering-strategies.md) [+W]
 
 ## Related Strategies
 

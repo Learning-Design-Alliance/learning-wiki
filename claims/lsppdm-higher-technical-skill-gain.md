@@ -9,7 +9,7 @@ generated:
   at: 2026-12-10
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: liaqat-m-2021
     resource: "https://doi.org/10.1186/s12909-021-02846-x"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In a randomized controlled trial of 60 nursing students, the mean change in technical skill score (reported as "mean difference in post technical skill score") was significantly higher (p < 0.001) in the LSPPDM pedagogy group than in the traditional group. [→ Liaqat M 2021](#liaqat-m-2021)

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: zante-bjoern-2020
     resource: "https://doi.org/10.1186/s12909-020-02419-4"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` External assessment rated 29 of 29 fellows (100%) with a positive change in supervision level for cricothyroidotomy (median change from observation but not execution to execution with reactive supervision, p < 0.0001). [→ Zante Bjoern 2020](#zante-bjoern-2020)

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-16
 evidence_strength: moderate
 newest_evidence: 2011
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: jessica-watkins-2010
     resource: "https://doi.org/10.48550/arXiv.1109.4983"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2011 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Qualitative coding of 75 exam, homework, and worksheet questions from two semesters of the course yielded four categories of mathematics and physics use, each conveying different messages about how biology students should use these tools. [→ Jessica Watkins 2010](#jessica-watkins-2010)
@@ -51,7 +51,7 @@ Qualitative analysis of course materials from two semesters of the reformed Orga
 - [Students in a reformed biology course report that math and physics are not necessary for understanding biology, and this expectation shapes their participation in physics-based activities and exam approaches](biology-students-math-physics-unnecessary-expectation.md) — related
 - [One interviewed student responded negatively to equations in biology, viewing biology as tangible and perceivable and treating equations as material to memorize for exams](student-negative-epistemology-biology-tangible.md) — related
 - [In a reformed introductory biology course, students report expecting knowledge to consist of facts given by authority, and this expectation shapes their exam and study strategies](biology-students-authority-facts-expectation.md) — related
-- [A typical IPLS exam problem can be physically authentic yet not biologically authentic, because it does not require using physics tools for biological ends](physically-authentic-not-biologically-authentic.md) — related
+- [An IPLS exam problem used to illustrate how such courses typically use physics tools can be physically authentic yet not biologically authentic, because it does not require using physics tools for biological ends](physically-authentic-not-biologically-authentic.md) — related
 - [Students' epistemologies about math-physics-biology connections can shift through biologically authentic instruction, though many introductory biology students initially see no connection](student-epistemology-shifts-interdisciplinary-biology.md) — related
 - [Some students hold robust expectations about learning biology that impede the implementation of even well-orchestrated reforms](sticky-expectations-impede-reform.md) — related
 - [In one interdisciplinary course reform, the designers adopted biological authenticity as a problem-selection criterion: a physics problem is valuable when solving it gives a deeper understanding of why a biological system behaves as it does (an author case study, not a test of benefits).](biological-authenticity-criterion-interdisciplinary-problems.md) — related

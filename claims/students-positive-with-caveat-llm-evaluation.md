@@ -10,7 +10,7 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2025
 sources:
-  - id: kudina-2025
+  - id: kudina-2026
     resource: "https://doi.org/10.48550/arxiv.2606.16626"
     title: "Kudina, O. (2025). Using AI in engineering education: a balancing act, driven by clear purpose. Draft version, to appear in The Routledge Handbook of the Philosophy of Engineering, 2nd ed. https://arxiv.org/abs/2606.16626 [doi:10.48550/arxiv.2606.16626](https://doi.org/10.48550/arxiv.2606.16626)"
     author: Kudina, O.
@@ -27,11 +27,11 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Among overall impressions of LLMs in education, the predominant trend (42%) was a positive evaluation with a caveat, praising speed and efficiency while noting the work of verifying sources and outputs. [→ Kudina 2025](#kudina-2025)
+`q2 i?` Among overall impressions of LLMs in education, the predominant trend (42%) was a positive evaluation with a caveat, praising speed and efficiency while noting the work of verifying sources and outputs. [→ Kudina 2026](#kudina-2026)
 
 ## Evidence
 
-### Kudina 2025
+### Kudina 2026
 
 Kudina, O. (2025). Using AI in engineering education: a balancing act, driven by clear purpose. Draft version, to appear in The Routledge Handbook of the Philosophy of Engineering, 2nd ed. https://arxiv.org/abs/2606.16626 [doi:10.48550/arxiv.2606.16626](https://doi.org/10.48550/arxiv.2606.16626)
 

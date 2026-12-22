@@ -26,7 +26,7 @@ Tutor CoPilot is a human-AI tutoring-support tool developed by Wang and colleagu
 - [Students whose tutors have access to Tutor CoPilot are 4 percentage points more likely to master lesson topics (pass exit tickets) in live K-12 math tutoring](../claims/tutor-copilot-raises-exit-ticket-mastery-4pp.md) [+M]
 - [Tutors perceive Tutor CoPilot as helpful for on-the-spot explanations but flag suggestions that are not grade-level appropriate and 'too smart'](../claims/tutors-perceive-tutor-copilot-helpful-but-grade-level-issues.md) [~W]
 - [Tutor CoPilot's benefit is largest for lower-rated and less-experienced tutors (9 p.p. and 7 p.p.), diminishing as tutor effectiveness increases](../claims/tutor-copilot-benefits-concentrated-among-lower-rated-tutors.md) [+M]
-- [Tutors with Tutor CoPilot access use more understanding-fostering strategies (e.g., prompting students to explain) and rely less on giving away answers than control tutors](../claims/tutor-copilot-shifts-tutors-toward-understanding-fostering-strategies.md) [+M]
+- [Tutors with Tutor CoPilot access prompted students to explain more, and encouraged them generically less, than control tutors; less answer-giving appeared only in secondary analyses](../claims/tutor-copilot-shifts-tutors-toward-understanding-fostering-strategies.md) [+M]
 
 ## Related Products and Programmes
 -

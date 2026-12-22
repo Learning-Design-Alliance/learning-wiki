@@ -10,7 +10,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: harr-2014
     resource: "https://doi.org/10.3389/fpsyg.2014.00924"
@@ -34,13 +34,13 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 
 `q3 i2` The integrated group significantly outperformed the separated group in applying both knowledge types simultaneously to classroom scenarios (d = 0.74). [→ Harr 2014](#harr-2014)
 
-`q3 i2` The two integrated conditions (provided and prompted integration), taken together in a planned contrast, showed greater simultaneous application of both knowledge types than the separated condition (η² = 0.07); each was not tested separately against the separated condition. [→ Harr N 2015](#harr-n-2015)
+`q3 i2` The two integrated conditions (provided and prompted integration), taken together in a planned contrast, showed greater simultaneous application of both knowledge types than the separated condition (ηp² = 0.07); each was not tested separately against the separated condition. [→ Harr N 2015](#harr-n-2015)
 
 ## Evidence
 
@@ -60,9 +60,9 @@ Harr N, Eichler A and Renkl A (2015). Integrated learning: ways of fostering the
 
 `q3 · i2` · `causal · r2`
 
-In the same three-condition randomized experiment, the contrast on combined use of knowledge types (scoring a point when a teaching scenario was solved using PPK and PCK components together) favored the integrated conditions over the separated condition, "t(65) = 2.27, p = 0.014 (one-tailed), η2 = 0.07"; provided and prompted integration did not differ significantly (t(65) = 1.41, p = 0.162).
+In the same three-condition randomized experiment, the contrast on combined use of knowledge types (scoring a point when a teaching scenario was solved using PPK and PCK components together) favored the integrated conditions over the separated condition, "t(65) = 2.27, p = 0.014 (one-tailed), ηp2 = 0.07"; provided and prompted integration did not differ significantly (t(65) = 1.41, p = 0.162).
 
-> "Planned contrasts revealed that the integrated conditions showed a greater simultaneous application of both knowledge types than the separated condition, t(65) = 2.27, p = 0.014 (one-tailed), η2 = 0.07"
+> "Planned contrasts revealed that the integrated conditions showed a greater simultaneous application of both knowledge types than the separated condition, t(65) = 2.27, p = 0.014 (one-tailed), ηp2 = 0.07"
 
 ## Discussion
 

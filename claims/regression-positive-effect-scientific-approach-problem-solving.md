@@ -9,7 +9,7 @@ generated:
   at: 2026-12-06
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: haenilah-2021
     resource: "https://doi.org/10.29333/iji.2021.14217a"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a simple linear regression, the scientific approach significantly predicted problem-solving ability (b = 0.697, Sig. .000), with higher scientific-approach values associated with higher problem-solving values. [→ Haenilah 2021](#haenilah-2021)

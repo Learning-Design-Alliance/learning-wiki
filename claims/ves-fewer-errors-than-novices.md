@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: mottrie-a-2021
     resource: "https://doi.org/10.1111/bju.15311"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In blinded video scoring, very experienced surgeons made significantly fewer procedural errors (median 7) than novice surgeons (median 27) (12 of each were evaluated; one very experienced surgeon was excluded for using a posterior Retzius-sparing approach, leaving 11 against 12) performing a standard nerve-sparing RARP (P = 0.027). [→ Mottrie A 2021](#mottrie-a-2021)

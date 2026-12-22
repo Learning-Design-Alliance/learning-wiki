@@ -9,7 +9,7 @@ generated:
   at: 2026-10-12
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: linus-brunnström-lisa-palmqvist-2026
     resource: "https://doi.org/10.1080/02602938.2026.2731261"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · theoretical `r2` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` At nearly every step the default output was too broad or too complex, and the learner had to intervene with meta-level prompts such as 'simplify' and 'make it approachable' before responses became pedagogically useful. [→ Linus Brunnström & Lisa Palmqvist 2026](#linus-brunnstrom-lisa-palmqvist-2026)
@@ -57,7 +57,7 @@ Linus Brunnström & Lisa Palmqvist. (2026). AI-interaction literacy: reflections
 
 `q1 · i?` · `theoretical · r2`
 
-The authors' summary of the conversational trajectory: the three-step loop (set one small goal, learn and practise, reflect) was rated the most pedagogically effective response, coded relational/extended abstract, and required multiple prior rounds of learner-driven calibration.
+The authors' summary of the conversational trajectory: the three-step loop (set one small goal, learn and practise, reflect) was, in the authors' own reflective judgement (no formal rating was made), the "most pedagogically effective response", which they placed at the relational/extended abstract SOLO level, and required multiple prior rounds of learner-driven calibration.
 
 > "The condensed three-step learning loop, as shown in Step 8 in Table 1, was the most actionable and accessible response in the entire conversation, yet it took seven prior rounds of calibration to get there."
 

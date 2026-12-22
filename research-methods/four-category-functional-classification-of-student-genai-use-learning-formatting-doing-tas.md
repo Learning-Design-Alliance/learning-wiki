@@ -22,7 +22,7 @@ A descriptive coding framework developed inductively from students' mandatory Ge
 - **Four-category functional classification of student GenAI use (Learning, Formatting, Doing Task, Feedback) with SAMR mapping**: A descriptive coding framework developed inductively from students' mandatory GenAI-use declarations in the physics unit, classifying the "clearly stated pedagogical function of each reported GenAI use" into four themes: Learning (researching, understanding, conceptualising, refining understanding), Formatting (structure, organisation, admin tasks), Doing Task (calculations), and Feedback (clarification, feedback, verification, checking results). Each category was mapped to SAMR levels: Learning to Substitution→Augmentation, Formatting to Substitution, Doing Task to Modification→Redefinition, and Feedback across all levels. Frequencies per assessment provided the primary evidence for evaluating student GenAI use. (Zachery Quince et al. (2026))
 
 ### Claims
-- [Student GenAI use patterns shifted across assessments: Learning and Formatting dominated under purpose-specific use, while Feedback became the dominant use (66.7%) under open use](../claims/genai-use-functions-shift-toward-feedback-across-assessments.md) [+M]
+- [Student GenAI use patterns shifted across assessments: Learning and Formatting dominated under purpose-specific use, and under open use Learning dominated the second assessment (83.3%) before Feedback became the dominant use (66.7%) in the third](../claims/genai-use-functions-shift-toward-feedback-across-assessments.md) [+M]
 
 ## Related Research Methods
 -

@@ -73,3 +73,4 @@ Authors' interpretation in the conclusions section, framed as the impact on the 
 - [Masterclasses act as a nudge: they support participants ambivalent about particle physics but do not convert those clearly opposed](imc-nudge-effect-ambivalent-participants.md) — a narrower finding that bears on this claim
 - [Planned professions stated right after a Masterclass largely match respondents' actual later careers](imc-planned-vs-actual-career-diagonal.md) — related
 - [Interns reported enhanced skills toward a STEM career and a majority wanted to pursue particle physics research after their undergraduate degree](internship-enhanced-stem-skills-particle-physics-intent.md) — related
+- [Nudging interventions in education often have positive effects on education-related decisions](nudging-education-often-positive-effects.md) — a broader claim this one bears on

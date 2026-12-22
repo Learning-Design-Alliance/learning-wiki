@@ -9,7 +9,7 @@ generated:
   at: 2026-10-28
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: gehret-2025
     resource: "https://doi.org/10.1007/s11423-025-10476-z"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Communication preference partly predicts feature attention: ASL users valued the combination of sign, captions and voice over playback control (though they reported not using the voice feature), while spoken English users largely ignored sign language interpreting. [→ Gehret 2025](#gehret-2025)
@@ -53,3 +53,4 @@ Survey of 32 DHH postsecondary students using asynchronous chemistry tutorials. 
 - [DHH students' feedback suggests the coherence principle is important to reduce visual distraction](dhh-coherence-principle-visual-distraction.md) — related
 - [Most caption users activate captions for comprehension, and only a few intentionally use them for language learning](captions-used-for-comprehension-not-learning-survey.md) — related
 - [Sign-language-only video tutorials are more effective than captions only or the combination for deaf students' acquisition of procedural content](sign-only-best-procedural-deaf-video.md) — related
+- [Captions benefit D/deaf and hearing children equally, with no interaction between hearing status and captioning](captions-benefit-deaf-and-hearing-children-equally.md) — related

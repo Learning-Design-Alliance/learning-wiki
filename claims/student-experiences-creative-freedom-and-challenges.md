@@ -9,7 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2020
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: tor-ole-b-odden-and-john-burk-2020
     resource: "https://doi.org/10.1119/1.5145471"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In follow-up interviews, students expressed appreciation for the creative freedom and non-linear nature of the project. [→ Tor Ole B. Odden and John Burk 2020 (2)](#tor-ole-b-odden-and-john-burk-2020-2)

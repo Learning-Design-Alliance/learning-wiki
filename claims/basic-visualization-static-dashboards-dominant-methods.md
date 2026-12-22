@@ -67,3 +67,4 @@ Visualization Settings subsection of the review. Static web dashboards dominate 
 - [Activity data from default logging mechanisms is the dominant data type in LA tools, and most tools implement custom data models rather than standards](activity-data-and-custom-data-models-dominant.md) — related
 - [Formal learning environments such as LMS and VLE are the most common data source for learning analytics tools, used by 82 of 137 reviewed tools](formal-environments-dominant-la-data-source.md) — related
 - [Monitoring and analysis is the dominant LA objective, and surveyed tools support predefined objectives with a lack of flexible mechanisms for new objectives](monitoring-analysis-dominant-la-objective.md) — related
+- [The most prevalent student-facing learning analytics reporting system types are enhanced visualizations and data mining recommender systems](prevalent-student-facing-la-system-types-enhanced-visualizations-and-data-mining-recommenders.md) — related

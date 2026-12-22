@@ -9,6 +9,7 @@ generated:
   at: 2026-10-12
 evidence_strength: weak
 newest_evidence: 2025
+source_checked: 2026-12-22
 sources:
   - id: françois-parlant-2025
     resource: "https://doi.org/10.35542/osf.io/bmh7k_v1"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` By reframing a threat as a common challenge and offering coping resources, the intervention shifts the student's appraisal from inability to cope to joint problem-solving. [→ François PARLANT 2025](#francois-parlant-2025)

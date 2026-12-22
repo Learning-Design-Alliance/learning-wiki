@@ -9,7 +9,7 @@ generated:
   at: 2026-12-17
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: fajt-2026
     resource: "https://doi.org/10.1111/jvp.13516"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Student grades on the written assignments were usually in the range of As and Bs (80%–100%), partly because students could revise after the rounds discussion. [→ Fajt 2026](#fajt-2026)

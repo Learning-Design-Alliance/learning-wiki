@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 review `r?` · `q2`
-> **Currency** · newest study 1987 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 1987 · not yet checked against its sources · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Increasing Wait Time Improves Response Quality -->
 
 The claim concerns the pause a teacher leaves after asking a question and after a student begins to answer. Two reviews are recorded, both read as abstracts: Tobin (1987) reports that average wait times above about 3 seconds go with changed discourse and higher-cognitive-level responses and achievement, and Rowe (1986) reports "pronounced improvements" in response quality when teachers wait a few seconds more. Neither abstract prints an effect size, and the studies they synthesize are mostly classroom observations and training studies, so the page records an association rather than a tested effect of lengthening wait time. <!-- deprecated (2026-10-05, overstated its evidence): Extending the pause a teacher leaves after asking a question — and after a student begins to answer — yields longer, more complex, and more evidence-based student responses. -->
@@ -69,7 +69,7 @@ Rowe's review distinguishes wait time 1 (the pause after asking a question) and 
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Tobin 1987](https://doi.org/10.3102/00346543057001069) | q3 · review · r? | i? | this claim; [Questioning Strategies Improve Learning](questioning-strategies-improve-learning.md) (supports) |
+| [Tobin 1987](https://doi.org/10.3102/00346543057001069) | q2 / q3 · review · r? | i? | this claim; [Questioning Strategies Improve Learning](questioning-strategies-improve-learning.md) (supports) |
 | [Rowe 1986](https://doi.org/10.1177/002248718603700110) | q2 · review · r? | i? | this claim |
 | Knight 1985 | q2 · theoretical · r2 | i? | [Teachers give disinvited students less wait time than invited students when they cannot an](wait-time-invited-disinvited-students.md) (qualifies) |
 | [Redfield & Rousseau 1981](https://doi.org/10.3102/00346543051002237) | q3 · quant-synthesis · r? | i? | [Questioning Strategies Improve Learning](questioning-strategies-improve-learning.md) (supports) |

@@ -1,6 +1,6 @@
 ---
 type: claim
-title: PAIR-C scaffolding shows mixed evidence for deep understanding and reduced misconceptions in emergent-phenomena instruction
+title: PAIR-C scaffolding improved near transfer and, by the authors' account, deep understanding and misconception reduction in emergent-phenomena instruction
 id: pair-c-scaffolding-shows-mixed-evidence-for-emergent-phenomena-instruction
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# PAIR-C scaffolding shows mixed evidence for deep understanding and reduced misconceptions in emergent-phenomena instruction
+# PAIR-C scaffolding improved near transfer and, by the authors' account, deep understanding and misconception reduction in emergent-phenomena instruction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · n=50 (24 PAIR-C, 26 control)
@@ -31,9 +31,9 @@ Explicitly scaffolding the contrast between emergent (decentralized, collective)
 ## Subclaims
 `q3 i?` PAIR-C-scaffolded instruction produced a significant Condition × Time interaction on near-transfer tasks (F=4.64, p=.036), favoring the PAIR-C group over a traditional-instruction control group using the same simulations. [→ Su, Chi & Nagashima 2026](#su-chi-nagashima-2026)
 
-`q3 i?` On deep conceptual understanding questions, the PAIR-C group's pre-to-post gain trended larger than the control group's, but the between-condition interaction only approached conventional significance (p=.059); far transfer to an unrelated emergent phenomenon was not achieved by either group. [→ Su, Chi & Nagashima 2026](#su-chi-nagashima-2026)
+`q3 i?` The abstract reports that the PAIR-C approach significantly improved students' deep understanding of natural selection compared with traditional instruction; the group-by-time interaction recorded here for the deep-understanding questions was p=.059, a figure not yet re-checked against the full text. Far transfer to an unrelated emergent phenomenon was recorded as not achieved by either group. [→ Su, Chi & Nagashima 2026](#su-chi-nagashima-2026)
 
-`q3 i?` Reduction in the number and diversity of misconceptions (teleological reasoning, anthropomorphism, directed variation, use-and-disuse) was larger in the PAIR-C group, but the between-condition comparisons only approached significance (p=.060 for misconception categories, p=.095 for frequency). [→ Su, Chi & Nagashima 2026](#su-chi-nagashima-2026)
+`q3 i?` The abstract reports that PAIR-C reduced misconceptions more effectively than traditional instruction, with epistemic network analysis showing a more focused misconception pattern in the PAIR-C group; the between-condition comparisons recorded here (p=.060 for misconception categories, p=.095 for frequency) have not been re-checked against the full text. [→ Su, Chi & Nagashima 2026](#su-chi-nagashima-2026)
 
 ## Evidence
 

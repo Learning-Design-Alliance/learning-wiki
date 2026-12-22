@@ -42,7 +42,7 @@ The authors recommend that 'Future research should include learners from multipl
 ## Claims
 
 - [Participation in the CPSSM module was associated with modest pre-post gains in problem-solving accuracy, significant overall and largest among students with high baseline metacognitive awareness](../claims/cpssm-gains-problem-solving-accuracy.md) [+W]
-- [Students with high baseline metacognitive awareness reported higher self-perceived creativity than moderately aware peers, with no between-group differences in problem-solving, strategy use, group metacognition, or knowledge](../claims/cpssm-high-mai-higher-self-perceived-creativity.md) [~W]
+- [Students with high baseline metacognitive awareness reported higher self-perceived creativity than moderately aware peers, with no statistically significant between-group differences in problem-solving, strategy use, group metacognition, or knowledge](../claims/cpssm-high-mai-higher-self-perceived-creativity.md) [~W]
 - [No significant post-test differences in problem-solving accuracy across self-perceived creativity levels or between metacognitive awareness categories](../claims/cpssm-no-posttest-differences-sscs-mai.md) [~W]
 - [Students most often cited teamwork and motivation as facilitators of the model-making task, while coordination, resources, and knowledge gaps were the leading challenges](../claims/cpssm-teamwork-dominant-facilitator.md) [~W]
 

@@ -8,6 +8,7 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-21
 evidence_strength: moderate
+source_checked: 2026-12-22
 sources:
   - id: shi-liu-2026
     title: Shi Liu 2026
@@ -21,7 +22,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
-> **Currency** · no dated study recorded · not yet checked against its sources · not reviewed by a person
+> **Currency** · no dated study recorded · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i2` ADI changed significantly over the three weeks, localized to a week 2 vs week 3 difference (d = 0.728; the authors describe an ADI decrease in week 3), with no significant main effect of Group or Week × Group interaction. [→ Shi Liu 2026](#shi-liu-2026)

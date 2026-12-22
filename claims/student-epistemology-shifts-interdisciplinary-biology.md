@@ -68,7 +68,7 @@ Qualitative case analysis of one videotaped interview with a sophomore ecology m
 - [Domain Context](../learner-variables/domain-context.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [A typical IPLS exam problem can be physically authentic yet not biologically authentic, because it does not require using physics tools for biological ends](physically-authentic-not-biologically-authentic.md) — related
+- [An IPLS exam problem used to illustrate how such courses typically use physics tools can be physically authentic yet not biologically authentic, because it does not require using physics tools for biological ends](physically-authentic-not-biologically-authentic.md) — related
 - [In the studied organismal biology course, instructors' uses of mathematics and physics fell into four categories: recalling, synthesizing data, calculating, and making sense of biological phenomena](four-categories-math-physics-use-biology-course.md) — related
 - [About half of the analyzed questions used mathematics and physics for biologically authentic sense-making of organisms, a use differing from typical physics-course uses of the same tools](biologically-authentic-sense-making-prevalent.md) — related
 - [In a reformed introductory biology course, instructors used equations as referents for reasoning about biological systems rather than for problem-solving with precise answers, unlike typical introductory physics use](biology-equations-as-referents-not-problem-solving.md) — related

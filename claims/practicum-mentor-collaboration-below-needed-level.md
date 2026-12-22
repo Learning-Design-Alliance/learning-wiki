@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-22
 sources:
   - id: leránoz-iglesias-2023
     resource: "https://doi.org/10.3390/educsci13020104"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1`–`r2` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Across the 20 practicum activities and procedures, current collaboration between university and school mentors is rated lower than the level mentors consider necessary (overall means 3.02/5 current vs. 3.94/5 needed). [→ Leránoz-Iglesias 2023](#leranoz-iglesias-2023)

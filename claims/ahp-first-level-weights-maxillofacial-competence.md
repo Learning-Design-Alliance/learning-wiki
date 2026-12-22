@@ -9,7 +9,7 @@ generated:
   at: 2026-12-17
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: zhao-xinyi-2026
     resource: "https://doi.org/10.1002/nop2.71079"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` AHP weights of the first-level indicators were highest for comprehensive abilities (0.387), followed by practical skills (0.275), personal traits (0.198), and theoretical knowledge (0.140). [→ Zhao Xinyi 2026](#zhao-xinyi-2026)

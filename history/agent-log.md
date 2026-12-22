@@ -5,6 +5,29 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-23 · HCI layer: scope rule, pilot, universe; 75 load-bearing failures fixed
+
+The maintainer asked whether interface and interaction design belongs in the wiki, then for a pilot and a
+universe. Settled as a narrow layer inside the existing kinds (`INCLUSION.md`, CLAUDE.md under *Batches*).
+
+- **Pilot.** Ten syntheses, each DOI checked on Crossref and none yet cited. Seven could not be fetched (paywalls,
+  JavaScript pages), so three were read: Bodily & Verbert 2017 (student-facing dashboards), Damgaard & Nielsen 2018
+  (nudging in education) and Gernsbacher 2015 (video captions). They wrote 18 claims and 3 strategies. No new
+  principle formed: promotion needs two independent sources. The coder offered `usability` and `accessibility` but
+  coded none, correctly, since these sources measured learning outcomes.
+- **Universe** `openalex-hci-learning`: 37,154 OpenAlex works read, 1,109 kept by the HCI word lists, 749 passing
+  the two-model screen (78 on a split vote), 323 already in the wiki or turned away; 671 queued for the sweep.
+- **Load-bearing.** The pilot's judge reached claims newly cited by three design pages: 41 failures, then 34 more
+  on a re-run. Seven agents fixed or dismissed all 75 against their sources (years corrected on Crossref or
+  DataCite, causal wording on one-group and non-random comparisons, a misread effect-size label, titles that
+  overstated). Open failures: 0. A wrong DOI (10.33682/a3vc-nfcx, a 2020 VUE article) sat on ten citations of a
+  2019 LPI report; `standardize_citations.py` had spread it from the majority. It is removed everywhere.
+- **An accident, recorded so it is not repeated.** One fixing agent ran a shell loop whose search pattern was empty
+  and emptied 7,597 files; it restored them from the last commit, which lost the batch's uncommitted edits to design,
+  element and pattern pages. They were rebuilt by `run_scrape_batch.py --post-only --verified` (its decisions are
+  cached), and the one new design page by `settle_candidates.write_design` from its recorded decision. Agents that
+  edit pages here should use single-file edits, never a loop that opens files for writing.
+
 ## 2026-12-22 · Claim scope index; contract views for every converted page; issue #717
 
 Three pieces, each at the maintainer's request.

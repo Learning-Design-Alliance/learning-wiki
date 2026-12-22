@@ -11,7 +11,7 @@ evidence_strength: moderate
 newest_evidence: 2025
 recheck_by: 2030
 sources:
-  - id: kudina-2025
+  - id: kudina-2026
     resource: "https://doi.org/10.48550/arxiv.2606.16626"
     title: "Kudina, O. (2025). Using AI in engineering education: a balancing act, driven by clear purpose. Draft version, to appear in The Routledge Handbook of the Philosophy of Engineering, 2nd ed. https://arxiv.org/abs/2606.16626 [doi:10.48550/arxiv.2606.16626](https://doi.org/10.48550/arxiv.2606.16626)"
     author: Kudina, O.
@@ -28,11 +28,11 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2030: baselines and conditions change
 
 ## Subclaims
-`q2 i?` In a 2023-24 questionnaire of 100 higher-education students dominated by engineering fields, the most prevalent LLM use pattern (27%) was drafting, improving and refining text, followed by learning and conceptual clarification (20%), programming support (17%) and brainstorming (13%). [→ Kudina 2025](#kudina-2025)
+`q2 i?` In a 2023-24 questionnaire of 100 higher-education students dominated by engineering fields, the most prevalent LLM use pattern (27%) was drafting, improving and refining text, followed by learning and conceptual clarification (20%), programming support (17%) and brainstorming (13%). [→ Kudina 2026](#kudina-2026)
 
 ## Evidence
 
-### Kudina 2025
+### Kudina 2026
 
 Kudina, O. (2025). Using AI in engineering education: a balancing act, driven by clear purpose. Draft version, to appear in The Routledge Handbook of the Philosophy of Engineering, 2nd ed. https://arxiv.org/abs/2606.16626 [doi:10.48550/arxiv.2606.16626](https://doi.org/10.48550/arxiv.2606.16626)
 

@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 quant-synthesis `r3`, 1 review `r2` · `q3` · `i3` large · n=24 studies (29 effect sizes, N=2,771)
-> **Currency** · newest study 2023 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 <!-- deprecated title (2026-09-30, contradicted by the synthesis added below): Reading produces greater incidental vocabulary gains and retention than listening, but listening may yield slightly higher retention for high-proficiency learners -->
 
 ## Subclaims

@@ -46,4 +46,4 @@ Prospective mono-centric cross-over study of 66 ICU nurses randomised to two seq
 
 ## Related Claims
 - [Training-sequence order did not significantly affect time to blood pressure measurement or time to arterial biological sample](training-sequence-no-time-difference.md) — related
-- [Error rates in audited clinical practice were lower after DBSS than after traditional teaching across the three core procedures](dbss-reduces-clinical-practice-error-rates.md) — related
+- [In audited clinical practice, the three most error-prone checklist items in each of three core procedures occurred less often after DBSS than after traditional teaching](dbss-reduces-clinical-practice-error-rates.md) — related

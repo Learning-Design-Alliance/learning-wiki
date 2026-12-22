@@ -9,7 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 recheck_by: 2030
 sources:
   - id: ren-2025
@@ -34,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2030: baselines and conditions change
+> **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2030: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Across the three design rounds, novice focus shifted from format completeness and correctness, to content effectiveness and objectives, to technology integration (PowerPoint, videos, audio). [→ Ren 2025](#ren-2025)

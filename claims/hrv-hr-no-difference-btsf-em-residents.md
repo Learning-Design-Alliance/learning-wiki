@@ -9,7 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: aronson-matthew-2022
     resource: "https://doi.org/10.5811/westjem.2021.10.53892"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Heart rate variability and heart rate changes during simulated resuscitation did not differ significantly between the intervention and control groups (mean HRV change −3.8 ms in both groups; p = 0.58). [→ Aronson Matthew 2022](#aronson-matthew-2022)

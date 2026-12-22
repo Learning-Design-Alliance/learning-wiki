@@ -40,7 +40,7 @@ The treatment condition was a weekly REE series of "duration of 10 weeks which l
 
 - [Ree Whatsapp Reduces Stress Posttest Religious Education Undergraduates](../claims/ree-whatsapp-reduces-stress-posttest-religious-education-undergraduates.md) [+M]
 - [Ree Stress Reduction Maintained Followup](../claims/ree-stress-reduction-maintained-followup.md) [+M]
-- [Within the treatment group, perceived stress dropped significantly from pre-test to post-test and remained stable from post-test to follow-up](../claims/ree-within-group-stress-change-sustained.md) [+W]
+- [Within the treatment group, perceived stress dropped significantly from pre-test to post-test, with no significant further change from post-test to follow-up](../claims/ree-within-group-stress-change-sustained.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

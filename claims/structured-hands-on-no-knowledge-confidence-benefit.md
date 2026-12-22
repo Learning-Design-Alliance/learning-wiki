@@ -64,7 +64,7 @@ Experiment 2 confidence rating (1-7 scale) administered before the skills test; 
 
 
 ## Related Claims
-- [Providing a syringe pump during e-Learning and instructing trainees to repeat the presented content does not improve procedural skills, knowledge, confidence, or assistance needs compared with e-Learning only](concurrent-hands-on-repeat-no-benefit.md) — related
+- [Providing a syringe pump during e-Learning and instructing trainees to repeat the presented content showed no significant difference from e-Learning only in procedural skills, knowledge, confidence, or assistance needs, in one experiment](concurrent-hands-on-repeat-no-benefit.md) — related
 - [Confidence in operating a syringe pump declines substantially in the two weeks after e-Learning-based device training, regardless of learning method](confidence-declines-after-device-training.md) — related
 - [A structured procedure alternating short e-Learning units with separate hands-on exercises improves syringe pump skills test performance compared with e-Learning only, but the benefit is significant only immediately after learning](structured-alternating-hands-on-improves-skills.md) — related
 - [The structured alternating e-Learning plus hands-on procedure reduces the assistance needed during a skills test compared with e-Learning only, significantly so immediately after learning](structured-hands-on-reduces-assistance.md) — related

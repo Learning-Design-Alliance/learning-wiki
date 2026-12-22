@@ -9,6 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-22
 sources:
   - id: s-staacks-2022
     resource: "https://doi.org/10.1088/1361-6404/ac7830"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a live lecture-hall experiment, pairs of students built spring oscillators with phones and chocolate bars, and periodically submitted oscillation frequencies so a server could generate and project a frequency-over-mass plot to determine the spring constant in real time. [→ S Staacks 2022](#s-staacks-2022)

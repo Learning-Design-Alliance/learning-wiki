@@ -55,3 +55,4 @@ The article reports, citing McCrocklin (2026), that pre-deep-learning dictation 
 - [Some ESL learners felt their English was not high enough to use ASR because their speech was not always intelligible to it, although overall perceived usefulness was positive](low-proficiency-intelligibility-barrier-asr.md) — related
 - [The voice recognition system in the VR module was highly accurate, with incorrect NLP interpretations affecting under 2% of scoring modifications](vr-voice-recognition-high-accuracy.md) — related
 - [AI-based speech recognition correction of oral tests is feasible, showing a small score gap versus teacher grading](ai-sr-oral-correction-feasible.md) — related
+- [Automated speech-recognition captions still contain interfering errors and lag human-transcribed captions](auto-generated-captions-contain-interfering-errors.md) — related

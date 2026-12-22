@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Prediction activities yield larger pretest-to-posttest learning gains than worked example or tell-then-practice activities in a genetics course
-description: Prediction activities yield larger pretest-to-posttest learning gains than worked example or tell-then-practice activities in a genetics course
+title: Questions on topics taught with prediction activities showed larger pretest-to-posttest gains than those taught with worked examples or tell-then-practice in a genetics course
+description: Questions on topics taught with prediction activities showed larger pretest-to-posttest gains than those taught with worked examples or tell-then-practice in a genetics course
 id: prediction-activities-largest-learning-gains-genetics
 status: review
 generated:
@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: walck-shannon-2025
     resource: "https://doi.org/10.1187/cbe.24-10-0251"
@@ -37,11 +37,11 @@ sources:
     rigour: 1
 ---
 
-# Prediction activities yield larger pretest-to-posttest learning gains than worked example or tell-then-practice activities in a genetics course
+# Questions on topics taught with prediction activities showed larger pretest-to-posttest gains than those taught with worked examples or tell-then-practice in a genetics course
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q3` · `i1`–`i3`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person
 > **Design limits** · Walck-Shannon 2025 (3): the intervention came bundled with another change (read from the study by two models, 2026-11-06)
 
 ## Subclaims
@@ -67,7 +67,7 @@ Walck-Shannon, E. M., Barton, H. D., Rowell, S. F., Chalker, D. L., & Fink, A. (
 
 `q3 · i1` · `causal · r1`
 
-Two-way within-subjects ANOVA on pretest/posttest percent correct for 444 students. "there was also a significant interaction between time of test and activity type" (partial η² = 0.017); gains were 24.5% for prediction, 21.5% for tell-then-practice, and 18.3% for worked examples.
+Two-way within-subjects ANOVA on pretest/posttest percent correct for 444 students. "there was also a significant interaction between time of test and activity type" (partial η² = 0.017); gains were 24.5% for prediction, 21.5% for tell-then-practice, and 18.3% for worked examples. Each topic was taught to the whole class with one pedagogy ("all students in the course were exposed to the same problem-solving pedagogy for each topic, but the types of pedagogies varied among topics"), so pedagogy was not randomly assigned and is confounded with topic: the gains are associated with the pedagogy, not shown to be caused by it.
 
 > "there was also a significant interaction between time of test and activity type (F(2, 888) = 7.70, p < 0.001, partial η2 =  0.017). Questions aligned with prediction activities showed a significantly larger increase in score from pretest to posttest compared with questions aligned with worked example activities (t = 7.31, p < 0.001) and tell-then-practice activities (t = 8.44, p < 0.001)"
 

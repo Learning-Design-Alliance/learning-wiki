@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2009
+source_checked: 2026-12-22
 sources:
   - id: ross-s-2009
     resource: "https://doi.org/10.1186/1472-6920-9-69"
@@ -24,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2009 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Most students wanted the portfolio's purpose explained in a format allowing questions, supplemented by written guidance including worked examples, and wanted support and feedback on early reflective writing. [→ Ross S 2009](#ross-s-2009)
+`q2 i?` Most students wanted the portfolio's purpose explained in a format allowing questions, supplemented by written guidance (several students asked for it to include worked examples), and wanted support and feedback on early reflective writing. [→ Ross S 2009](#ross-s-2009)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Ross S, Maclachlan A, Cleland J. (2009). Students' attitudes towards the introdu
 
 `q2 · i?` · `qualitative · r3`
 
-First theme from framework analysis of four focus groups with 32 portfolio-naïve medical students: "most students wanted a clear explanation of the purpose of a portfolio" with opportunity for questions. Written guidance with worked examples was seen as essential, and most were anxious about writing reflectively and wanted feedback.
+First theme from framework analysis of four focus groups with 32 portfolio-naïve medical students: "most students wanted a clear explanation of the purpose of a portfolio" with opportunity for questions. Written guidance was seen as essential to supplement the introduction, and several students said it should include worked examples and links to further resources; most were anxious about writing reflectively and wanted feedback.
 
 > "The data indicated that most students wanted a clear explanation of the purpose of a portfolio, in a format which incorporated opportunity for questions, such as a lecture or tutorial."
 

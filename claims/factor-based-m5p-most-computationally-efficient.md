@@ -46,5 +46,5 @@ Results evaluation section reports model build/test times in Table III; the fact
 
 
 ## Related Claims
-- [Decision trees achieve accuracy competitive with LR, RF and SVM, which performed slightly better but are less interpretable (RF and SVM black-box, LR partially explainable)](dt-competitive-with-black-box-classifiers.md) — related
+- [Decision trees achieve accuracy competitive with LR, RF and SVM, which scored slightly higher in three of four courses but are less interpretable (RF and SVM black-box, LR partially explainable)](dt-competitive-with-black-box-classifiers.md) — related
 - [Under the variable-based LRC model, 3 of the 70 investigated variables are insignificant, 32 have positive significance and 35 have negative significance to programming performance](lrc-variable-significance-counts.md) — related

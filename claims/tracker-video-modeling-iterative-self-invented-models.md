@@ -9,7 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2014
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: loo-kang-wee-2014
     resource: "https://doi.org/10.48550/arXiv.1408.5992"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
-> **Currency** · newest study 2014 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Students using Tracker video modeling discover from evidence and incomplete models they propose themselves, and incrementally and iteratively improve and self-invent a better model to predict and explain the motion of their chosen question. [→ Loo Kang WEE 2014](#loo-kang-wee-2014)

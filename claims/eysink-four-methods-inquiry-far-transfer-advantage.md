@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r1` · `q2`
-> **Currency** · newest study 2024 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` As this rebuttal reports an earlier computer-delivered experiment with 613 secondary students, the inquiry condition outperformed hypermedia and observational conditions and all other conditions on far transfer problems. [→ Ton de Jong 2024](#ton-de-jong-2024)

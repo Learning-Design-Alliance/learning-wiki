@@ -9,7 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2014
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: mike-ross-2014
     resource: "https://doi.org/10.48550/arXiv.1408.2502"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2014 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Longitudinal analysis of teacher talk yielded four phases of meaning negotiation of "inquiry," ending in the shared definition that inquiry is "socially constructing evidence-based meaning of phenomena through intentionally sequenced events." [→ Mike Ross 2014](#mike-ross-2014)

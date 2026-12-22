@@ -9,7 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: riasat-islam-and-thomas-roelleke-2026
     resource: "https://doi.org/10.48550/arXiv.2608.12351"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r3` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Relative to a product-only format, the framework made students' sourcing, revision, and justification visible to markers and therefore more assessable. [→ Riasat Islam and Thomas Roelleke 2026](#riasat-islam-and-thomas-roelleke-2026)

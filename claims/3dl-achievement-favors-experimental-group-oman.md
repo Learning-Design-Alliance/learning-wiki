@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: ali-al-musawi-2017
     resource: "https://doi.org/10.11114/jets.v5i11.2743"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a pre-post test control group design, both the 3D-lab group (12.54 to 16.02) and the control group (11.02 to 15.85) improved significantly on the achievement test in paired t-tests; the abstract states differences favoured the experimental group, but no between-group achievement test is reported. [→ Ali Al Musawi 2017](#ali-al-musawi-2017)

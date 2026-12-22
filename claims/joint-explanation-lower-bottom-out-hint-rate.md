@@ -9,7 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: moderate
 newest_evidence: 2008
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: robert-gm-hausmann-2008
     resource: "https://doi.org/10.48550/arXiv.0806.0599"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2008 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2008 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` In a between-condition experiment, dyads in the joint-explanation condition showed a lower rate of bottom-out hint requests (M = .05, SD = .07) than individuals in the self-explanation condition (M = .16, SD = .17); the ANOVA on the total number of bottom-out hint requests gave d = .93. [→ Robert G.M. Hausmann 2008](#robert-gm-hausmann-2008)

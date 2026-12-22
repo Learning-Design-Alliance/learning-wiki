@@ -44,4 +44,4 @@ Within-subjects effect from the same repeated-measures ANOVA of the 66-participa
 
 ## Related Claims
 - [Multimodal input produces significantly better L2 phrase learning than unimodal paper-based input in EFL secondary learners](multimodal-input-beats-unimodal-phrase-learning.md) — related
-- [Prediction activities yield larger pretest-to-posttest learning gains than worked example or tell-then-practice activities in a genetics course](prediction-activities-largest-learning-gains-genetics.md) — related
+- [Questions on topics taught with prediction activities showed larger pretest-to-posttest gains than those taught with worked examples or tell-then-practice in a genetics course](prediction-activities-largest-learning-gains-genetics.md) — related

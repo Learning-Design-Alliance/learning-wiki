@@ -9,7 +9,7 @@ generated:
   at: 2026-10-23
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: nathalie-aerts-2026
     resource: "https://doi.org/10.1016/j.learninstruc.2026.102414"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The article offers an interpretation that competitive environments may provide clear goals, structures, and rewards fostering engagement, which could especially benefit disadvantaged students; this is an untested explanation offered in discussion. [→ Nathalie Aerts 2026](#nathalie-aerts-2026)

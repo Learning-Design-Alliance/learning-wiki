@@ -45,7 +45,7 @@ Given the null content-reinforcement benefit and labs' high cost, the article re
 - [Stand-alone intro labs provide no added value to lecture content learning whether their goals target content reinforcement or modeling and experimentation](../claims/stand-alone-labs-no-content-value-either-goal-set.md) [+W]
 - [A redesigned lab course emphasizing modeling and data analysis showed no added benefit on lecture-course exam performance: ratio scores did not differ significantly between lab and non-lab students](../claims/redesigned-modeling-lab-no-exam-benefit.md) [-W]
 - [Students who took a stand-alone introductory mechanics lab course showed no measurable difference from non-takers in normalized final exam performance on lab-related questions in physics 1](../claims/physics1-lab-no-exam-effect.md) [+W]
-- [Taking a stand-alone introductory electricity and magnetism lab course produced no measurable difference in normalized final exam performance on lab-related questions in physics 2](../claims/physics2-lab-no-exam-effect.md) [+W]
+- [Students who took a stand-alone introductory electricity and magnetism lab course showed no measurable difference from non-takers in normalized final exam performance on lab-related questions in physics 2](../claims/physics2-lab-no-exam-effect.md) [+W]
 
 ## Related Strategies
 

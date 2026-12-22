@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students with high baseline metacognitive awareness reported higher self-perceived creativity than moderately aware peers, with no between-group differences in problem-solving, strategy use, group metacognition, or knowledge
-description: Students with high baseline metacognitive awareness reported higher self-perceived creativity than moderately aware peers, with no between-group differences in problem-solving, strategy use, group metacognition, or kn...
+title: Students with high baseline metacognitive awareness reported higher self-perceived creativity than moderately aware peers, with no statistically significant between-group differences in problem-solving, strategy use, group metacognition, or knowledge
+description: Students with high baseline metacognitive awareness reported higher self-perceived creativity than moderately aware peers, with no statistically significant between-group differences in problem-solving, strategy use, group metacognition, or knowledge
 id: cpssm-high-mai-higher-self-perceived-creativity
 status: review
 generated:
@@ -9,7 +9,7 @@ generated:
   at: 2026-12-17
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: charmode-sundip-hemant-2026
     resource: "https://doi.org/10.1186/s12909-026-10157-2"
@@ -21,11 +21,11 @@ sources:
     rigour: 1
 ---
 
-# Students with high baseline metacognitive awareness reported higher self-perceived creativity than moderately aware peers, with no between-group differences in problem-solving, strategy use, group metacognition, or knowledge
+# Students with high baseline metacognitive awareness reported higher self-perceived creativity than moderately aware peers, with no statistically significant between-group differences in problem-solving, strategy use, group metacognition, or knowledge
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` High-metacognition students scored higher on self-perceived creativity than moderate-metacognition students (M = 59.09 vs. 52.72, p = 0.01). [→ Charmode Sundip Hemant 2026](#charmode-sundip-hemant-2026)
