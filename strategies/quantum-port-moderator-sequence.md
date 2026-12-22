@@ -39,7 +39,7 @@ The article prescribes an introduction sequence in which the moderator first und
 
 ## Claims
 
-- [The diagrammatically matched game design allows jargon-free teaching and implicit learning of quantum teleportation](../claims/quantum-port-jargon-free-implicit-learning.md) [+W]
+- [The authors argue that the diagrammatically matched game design allows jargon-free teaching and implicit learning of quantum teleportation](../claims/quantum-port-jargon-free-implicit-learning.md) [+W]
 - [Quantum Port was prototyped and featured at three public engagement events](../claims/quantum-port-three-engagement-events.md) [+W]
 
 ## Related Patterns

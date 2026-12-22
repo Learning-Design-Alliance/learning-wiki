@@ -9,7 +9,7 @@ generated:
   at: 2026-12-04
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: aaron-kuo-huo-lai-2020
     resource: "https://doi.org/10.1186/s12909-020-02173-7"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2020 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` For theoretical knowledge scores, the interaction between educational approach (conventional vs CRUSH) and time was not statistically significant, F(2, 58) = 3.06, p = 0.06, partial η2 = 0.095. [→ Aaron Kuo Huo Lai 2020](#aaron-kuo-huo-lai-2020)

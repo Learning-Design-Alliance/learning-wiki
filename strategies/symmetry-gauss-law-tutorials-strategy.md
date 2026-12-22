@@ -41,7 +41,7 @@ The authors are implementing and refining tutorials in which students learn to "
 
 ## Claims
 
-- [Research-based tutorials on Coulomb's law, superposition, symmetry and Gauss's law improve pre-/post-test performance in calculus-based introductory physics courses](../claims/electrostatics-tutorials-pre-post-gains.md) [+W]
+- [Scores rose from pre-test to post-test after research-based tutorials on Coulomb's law, superposition, symmetry and Gauss's law in calculus-based introductory physics courses (no untreated comparison)](../claims/electrostatics-tutorials-pre-post-gains.md) [+W]
 - [Many introductory physics students incorrectly believe the electric field is zero everywhere inside any sphere with charges on its surface, invoking electrical shielding even for insulators](../claims/students-claim-zero-field-inside-insulating-charged-sphere.md) [+W]
 - [Introductory physics students commonly confuse the electric field at a point with the contribution to electric flux through an area, e.g., claiming the field is zero where the area vector is perpendicular to the field](../claims/students-confuse-electric-field-with-electric-flux.md) [+W]
 - [Many introductory physics students incorrectly assume the electric field magnitude is the same at all points outside a sphere with discretely placed charges, overgeneralizing symmetry](../claims/students-overgeneralize-symmetry-field-magnitude-discrete-charges.md) [+W]

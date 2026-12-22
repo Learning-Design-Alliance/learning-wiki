@@ -47,7 +47,7 @@ ANOVA on students' difference scores (fractional score on lab-related minus non-
 ## Related Claims
 - [Students who took a stand-alone introductory mechanics lab course showed no measurable difference from non-takers in normalized final exam performance on lab-related questions in physics 1](physics1-lab-no-exam-effect.md) — related
 - [Stand-alone intro labs provide no added value to lecture content learning whether their goals target content reinforcement or modeling and experimentation](stand-alone-labs-no-content-value-either-goal-set.md) — a broader claim this one bears on
-- [Taking a stand-alone introductory electricity and magnetism lab course produced no measurable difference in normalized final exam performance on lab-related questions in physics 2](physics2-lab-no-exam-effect.md) — related
+- [Students who took a stand-alone introductory electricity and magnetism lab course showed no measurable difference from non-takers in normalized final exam performance on lab-related questions in physics 2](physics2-lab-no-exam-effect.md) — related
 - [A redesigned lab course emphasizing modeling and data analysis showed no added benefit on lecture-course exam performance: ratio scores did not differ significantly between lab and non-lab students](redesigned-modeling-lab-no-exam-benefit.md) — related
 - [Students who self-selected into the optional lab course scored higher on the overall physics 2 final exam than students who did not](lab-takers-higher-overall-exam-self-selection.md) — related
 - [Students who enroll in optional labs differ systematically from non-enrolled students, requiring normalization before any lab-effect comparison](lab-enrollment-selection-effects.md) — related

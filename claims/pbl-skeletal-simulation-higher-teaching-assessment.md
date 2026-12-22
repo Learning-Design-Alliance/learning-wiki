@@ -9,7 +9,7 @@ generated:
   at: 2026-12-17
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: yin-zhaoyang-2026
     resource: "https://doi.org/10.1186/s12909-026-10404-6"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The combined group scored significantly higher on the comprehensive teaching assessment covering case analysis, basic theory and practical operation (t = 4.0990, P = 0.0002). [→ Yin Zhaoyang 2026](#yin-zhaoyang-2026)

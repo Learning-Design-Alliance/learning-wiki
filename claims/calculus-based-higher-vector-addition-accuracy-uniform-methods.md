@@ -10,7 +10,7 @@ generated:
 evidence_strength: weak
 newest_evidence: 2010
 sources:
-  - id: jeffrey-m-hawkins-2009
+  - id: jeffrey-m-hawkins-2010
     resource: "https://doi.org/10.1063/1.3515188"
     title: "Jeffrey M. Hawkins, John R. Thompson, Michael C. Wittmann, Eleanor C. Sayre, Brian W. Frank. (2010). Students’ Responses To Different Representations Of A Vector Addition Question. 2010 Physics Education Research Conference, AIP Conference Proceedings 1289, 165–168. [doi:10.1063/1.3515188](https://doi.org/10.1063/1.3515188)"
     author: Jeffrey M. Hawkins, John R. Thompson, Michael C. Wittmann, Eleanor C. Sayre, Brian W. Frank
@@ -27,11 +27,11 @@ sources:
 > **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` At least 85% of calculus-based responses at both RIT and UMaine were correct versus 50% in the algebra-based class; correct students mostly used the same method and no significant differences in response patterns were seen. [→ Jeffrey M. Hawkins 2009](#jeffrey-m-hawkins-2009)
+`q2 i?` At least 85% of calculus-based responses at both RIT and UMaine were correct versus 50% in the algebra-based class; correct students mostly used the same method and no significant differences in response patterns were seen. [→ Jeffrey M. Hawkins 2010](#jeffrey-m-hawkins-2010)
 
 ## Evidence
 
-### Jeffrey M. Hawkins 2009
+### Jeffrey M. Hawkins 2010
 
 Jeffrey M. Hawkins, John R. Thompson, Michael C. Wittmann, Eleanor C. Sayre, Brian W. Frank. (2010). Students’ Responses To Different Representations Of A Vector Addition Question. 2010 Physics Education Research Conference, AIP Conference Proceedings 1289, 165–168. [doi:10.1063/1.3515188](https://doi.org/10.1063/1.3515188)
 

@@ -46,4 +46,4 @@ The review's historical narrative of the 2013–2019 expansion period reports th
 
 
 ## Related Claims
-- [Authors report greater student understanding of, and interest in, statistical tools with the smartphone-sensor home lab than with the traditional laboratory](didactic-advantages-smartphone-uncertainty-home-lab.md) — related
+- [Authors report that the smartphone-sensor home lab helps students understand statistical tools, and that students show more interest in it than in the traditional laboratory](didactic-advantages-smartphone-uncertainty-home-lab.md) — related

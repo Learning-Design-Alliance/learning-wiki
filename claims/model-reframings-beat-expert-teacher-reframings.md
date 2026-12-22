@@ -9,7 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: kunal-handa-2023
     resource: "https://doi.org/10.18653/v1/2023.emnlp-main.549"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` GPT-4 reframings were rated better than GMSL-trained teachers' reframings on perceived growth mindset, shame, respect, and challenge-seeking. [→ Kunal Handa 2023](#kunal-handa-2023)
@@ -38,7 +38,7 @@ Kunal Handa, Margaret Clapper, Jessica Boyle, Rose E Wang, Diyi Yang, David S Ye
 
 `q2 · i?` · `design · r2`
 
-Comparison of model versus EXPERT response types in the same teacher (n=174) and student (n=1,006) survey evaluation, with conditional means controlling for demographics and baseline motivational framework. "23% increased challenge-seeking behavior" for models over experts.
+Comparison of model versus EXPERT reframings rated in the same survey evaluation by 174 teacher evaluators and 1,006 adolescent student evaluators (response segments and their order randomised), with conditional means controlling for demographics and baseline motivational framework. "23% increased challenge-seeking behavior" for models over experts.
 
 > "However, unexpectedly, the models also consistently receive better ratings than the EXPERT teacher response, showing 8-10% increased perceived growth mindset, 9-15% decreased shame, 9-10% increased respect, and importantly, 23% increased challenge-seeking behavior."
 

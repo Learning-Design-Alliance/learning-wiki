@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: mixed
 newest_evidence: 2025
+source_checked: 2026-12-22
 sources:
   - id: tulis-2025
     resource: "https://doi.org/10.1111/bjep.12686"
@@ -40,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` The manipulation produced significant belief differences immediately after induction, ηp 2 = .25, with EG 1 > CG (d = .63) and CG > EG 2 (d = .85). [→ Tulis 2025](#tulis-2025)

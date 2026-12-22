@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2014
+source_checked: 2026-12-22
 sources:
   - id: bavaharji-2014
     resource: "https://doi.org/10.5539/elt.v7n5p1"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3`
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The experimental group scored significantly higher on the vocabulary sub-section of the Content Specific Tests than the control group. [→ BavaHarji 2014](#bavaharji-2014)
@@ -46,7 +47,7 @@ BavaHarji, M., Alavi, Z. K., & Letchumanan, K. (2014). Captioned Instructional V
 
 `q3 · i?` · `causal · r2`
 
-A quasi-experimental study of 92 Iranian EFL undergraduates randomly assigned to captioned (n=45) or non-captioned (n=47) video viewing over five weeks found a significant difference on the vocabulary sub-section of the Content Specific Tests, t(90) = -5.78, p = .000, with a mean difference of "14.41, in favour of the experiment group".
+A quasi-experimental study of 92 Iranian EFL undergraduates in two intact classes, one class randomly designated for captioned (n=45) and the other for non-captioned (n=47) video viewing over five weeks, found a significant difference on the vocabulary sub-section of the Content Specific Tests, t(90) = -5.78, p = .000, with a mean difference of "14.41, in favour of the experiment group".
 
 > "there was a wider mean difference of 14.41, in favour of the experiment group for the vocabulary section (Experimental, M = 46.20; Control, M = 31.79"
 

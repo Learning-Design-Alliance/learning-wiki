@@ -9,7 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: cheng-2026
     resource: "https://doi.org/10.19173/irrodl.v27i2.9189"
@@ -25,11 +25,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Cheng 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-04)
 
 ## Subclaims
-`q2 i?` Graduate students' collaborative knowledge construction with generative AI was of higher quality after a role-based intervention than before it; the abstract reports no comparison group. [→ Cheng 2026](#cheng-2026)
+`q2 i?` Graduate students' collaborative knowledge construction with generative AI was of higher quality after a role-based intervention than before it; the study had no comparison group. [→ Cheng 2026](#cheng-2026)
 
 ## Evidence
 
@@ -39,7 +39,7 @@ Cheng, N., Liu, H., Xu, X., Zhao, W., Qiao, L., & Zhang, G. (2026). Enhancing Hu
 
 `q2 · i?` · `causal · r?`
 
-Pretest-posttest study with 58 graduate students and no comparison group reported in the abstract, so the change cannot be attributed to the role design alone; statistical analyses and lag sequential analysis evaluated a symbiosis theory-based role intervention. The article reports the role design "significantly enhanced the quality of collaborative knowledge construction"; no effect size is printed in the supplied text.
+One-group pretest-posttest study with 58 graduate students and no comparison group, so the change cannot be attributed to the role design alone; statistical analyses and lag sequential analysis evaluated a symbiosis theory-based role intervention. The article reports the role design "significantly enhanced the quality of collaborative knowledge construction"; no effect size is printed for the knowledge-construction result (Wilcoxon signed-rank tests on mind-map content scores, z = 3.771, p < 0.001; the article's only Cohen's d, 0.306, is for the rise in collaborative cognitive load).
 
 > "The results indicated that the role design (a) significantly enhanced the quality of collaborative knowledge construction, (b) facilitated transitions among higher-order collaborative behaviors"
 

@@ -10,7 +10,7 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2010
 sources:
-  - id: jeffrey-m-hawkins-2009
+  - id: jeffrey-m-hawkins-2010
     resource: "https://doi.org/10.1063/1.3515188"
     title: "Jeffrey M. Hawkins, John R. Thompson, Michael C. Wittmann, Eleanor C. Sayre, Brian W. Frank. (2010). Students’ Responses To Different Representations Of A Vector Addition Question. 2010 Physics Education Research Conference, AIP Conference Proceedings 1289, 165–168. [doi:10.1063/1.3515188](https://doi.org/10.1063/1.3515188)"
     author: Jeffrey M. Hawkins, John R. Thompson, Michael C. Wittmann, Eleanor C. Sayre, Brian W. Frank
@@ -27,11 +27,11 @@ sources:
 > **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Students were more likely to depict the head-to-tail method than the bisector method on aligned arrangement questions, a statistically significant difference (Fisher's exact test, p < .05) for both grid and no-grid question pairs. [→ Jeffrey M. Hawkins 2009](#jeffrey-m-hawkins-2009)
+`q3 i?` Students were more likely to depict the head-to-tail method than the bisector method on aligned arrangement questions, a statistically significant difference (Fisher's exact test, p < .05) for both grid and no-grid question pairs. [→ Jeffrey M. Hawkins 2010](#jeffrey-m-hawkins-2010)
 
 ## Evidence
 
-### Jeffrey M. Hawkins 2009
+### Jeffrey M. Hawkins 2010
 
 Jeffrey M. Hawkins, John R. Thompson, Michael C. Wittmann, Eleanor C. Sayre, Brian W. Frank. (2010). Students’ Responses To Different Representations Of A Vector Addition Question. 2010 Physics Education Research Conference, AIP Conference Proceedings 1289, 165–168. [doi:10.1063/1.3515188](https://doi.org/10.1063/1.3515188)
 

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2015
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: go-2015
     resource: "https://doi.org/10.1016/j.addma.2016.03.001"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In the Spring 2014 offering with approximately 30 students enrolled, students reflected positively on the introductory materials and two design assignments, but some expressed concern with the time demands and scope of the term projects. [→ Go 2015](#go-2015)

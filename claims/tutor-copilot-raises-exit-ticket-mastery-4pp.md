@@ -130,7 +130,7 @@ The chapter reports, citing Wang et al., a randomised controlled trial of a huma
 
 - [Tutor Copilot No Significant Effects Secondary Outcomes](tutor-copilot-no-significant-effects-secondary-outcomes.md)
 - [Tutor Copilot Benefits Concentrated Among Lower Rated Tutors](tutor-copilot-benefits-concentrated-among-lower-rated-tutors.md)
-- [Tutors with Tutor CoPilot access use more understanding-fostering strategies (e.g., prompting students to explain) and rely less on giving away answers than control tutors](tutor-copilot-shifts-tutors-toward-understanding-fostering-strategies.md) — related
+- [Tutors with Tutor CoPilot access prompted students to explain more, and encouraged them generically less, than control tutors; less answer-giving appeared only in secondary analyses](tutor-copilot-shifts-tutors-toward-understanding-fostering-strategies.md) — related
 - [Tutors perceive Tutor CoPilot as helpful for on-the-spot explanations but flag suggestions that are not grade-level appropriate and 'too smart'](tutors-perceive-tutor-copilot-helpful-but-grade-level-issues.md) — related
 - [In one RCT, a content-rich prompt-engineered generative AI chat tutor improved performance and engagement in a Harvard physics course](genai-chat-tutor-rct-physics-improved-performance.md) — related
 - [In one uncontrolled pre-post study, tutors' probability of encountering pedagogical opportunities rose from 61.1% pre-training to 68.9% post-training, and execution quality within those opportunities rose from 65.5% to 68.1%](post-training-opportunity-and-execution-gains.md) — related

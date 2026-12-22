@@ -8,6 +8,7 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-10-11
 evidence_strength: weak
+source_checked: 2026-12-22
 sources:
   - id: evolution-1
     resource: "https://doi.org/10.48550/arxiv.2605.17857"
@@ -22,16 +23,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r?` · `q2`
-> **Currency** · no dated study recorded · not yet checked against its sources · not reviewed by a person
+> **Currency** · no dated study recorded · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Across four weekly revisions informed by learner feedback, the SocratiCode prompt evolved from adaptive explanatory tutorialing toward a dialogic tutoring flow with pauses, reflection, learner response requirements, and hard stopping points. [→ evolution-1](#evolution-1)
+`q2 i?` Across a four-week study, with prompt revisions introduced from W2 onward informed by learner feedback and none needed in W4, the SocratiCode prompt evolved from adaptive explanatory tutorialing toward a dialogic tutoring flow with pauses, reflection, learner response requirements, and hard stopping points. [→ evolution-1](#evolution-1)
 
 ## Evidence
 
 ### evolution-1
 
-Cassandra Lucas, Anshul Bihani, Rohini Kukka, Chun-Hua Tsai, Jaydeb Sarker, and Mia Mohammad Imran. 2026. TowardsSocratiCode: Designing a Generative AI-Based Programming Tutor for K-12 Students through a 4-Week Participatory Design Study. https://arxiv.org/abs/2605.17857 [doi:10.48550/arxiv.2605.17857](https://doi.org/10.48550/arxiv.2605.17857)
+Cassandra Lucas, Anshul Bihani, Rohini Kukka, Chun-Hua Tsai, Jaydeb Sarker, and Mia Mohammad Imran. 2026. Towards SocratiCode: Designing a Generative AI-Based Programming Tutor for K-12 Students through a 4-Week Participatory Design Study. https://arxiv.org/abs/2605.17857 [doi:10.48550/arxiv.2605.17857](https://doi.org/10.48550/arxiv.2605.17857)
 
 `q2 · i?` · `design · r?`
 

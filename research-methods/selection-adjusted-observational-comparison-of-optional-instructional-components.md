@@ -25,7 +25,7 @@ Because labs are almost always paired with lecture and students self-select into
 ### Claims
 - [The authors conclude that observed lab–grade differences are largely attributable to selection bias rather than a causal effect of the lab](../claims/paired-lab-selection-bias-not-causal.md) [+M]
 - [Students who took a stand-alone introductory mechanics lab course showed no measurable difference from non-takers in normalized final exam performance on lab-related questions in physics 1](../claims/physics1-lab-no-exam-effect.md) [+M]
-- [Taking a stand-alone introductory electricity and magnetism lab course produced no measurable difference in normalized final exam performance on lab-related questions in physics 2](../claims/physics2-lab-no-exam-effect.md) [+M]
+- [Students who took a stand-alone introductory electricity and magnetism lab course showed no measurable difference from non-takers in normalized final exam performance on lab-related questions in physics 2](../claims/physics2-lab-no-exam-effect.md) [+M]
 
 ## Related Research Methods
 -

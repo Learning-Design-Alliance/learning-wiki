@@ -9,7 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: rattanavich-2015
     resource: "https://doi.org/10.5539/ies.v8n7p21"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
-> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Meta-analysis of model 1-3 average scores on Thai language communicative performance showed 73% of control-group students in the four northeast provinces and 74% in the southern provinces scored lower than the experimental schools' mean. [→ Rattanavich 2015](#rattanavich-2015)

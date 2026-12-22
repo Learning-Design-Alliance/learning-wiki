@@ -9,7 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: silva-2023
     resource: "https://doi.org/10.29333/iji.2023.16315a"
@@ -49,7 +49,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (4 entries) · causal `r1`–`r2` · `q2` · `i0`–`i3`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 4 of 4 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` Jigsaw students' CTDS posttest scores were significantly higher than their pretest scores, with a large printed effect size (d = 0.81). [→ Silva 2023](#silva-2023)

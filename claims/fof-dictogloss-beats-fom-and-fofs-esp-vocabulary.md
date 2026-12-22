@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2012
+source_checked: 2026-12-22
 sources:
   - id: saeidi-et-al-2012
     resource: "https://doi.org/10.5539/elt.v5n10p72"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Learners in the FoF (dictogloss) group achieved significantly higher posttest scores than learners in the FoM and FoFs groups. [→ Saeidi et al. 2012](#saeidi-et-al-2012)

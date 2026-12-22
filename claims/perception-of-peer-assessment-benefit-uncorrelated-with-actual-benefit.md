@@ -17,7 +17,7 @@ sources:
     i: 0
     kind: causal
     rigour: 3
-  - id: dennis-l-sun-2014
+  - id: dennis-l-sun-2015
     resource: "https://doi.org/10.1371/journal.pone.0143177"
     title: "Dennis L. Sun, Naftali Harris, Guenther Walther, and Michael Baiocchi. (2014). Peer assessment enhances student learning. [doi:10.1371/journal.pone.0143177](https://doi.org/10.1371/journal.pone.0143177)"
     author: Dennis L. Sun, Naftali Harris, Guenther Walther, and Michael Baiocchi
@@ -39,7 +39,7 @@ sources:
 
 `q3 i0` Students' perceived benefit of peer assessment was virtually uncorrelated with their estimated actual benefit, r = .01, p = .94. [→ Sun Dennis L. 2015](#sun-dl-2015)
 
-`q3 i0` There was virtually zero correlation between students' perception of peer assessment's benefit and their estimated benefit. [→ Dennis L. Sun 2014](#dennis-l-sun-2014)
+`q3 i0` There was virtually zero correlation between students' perception of peer assessment's benefit and their estimated benefit. [→ Dennis L. Sun 2015](#dennis-l-sun-2015)
 
 ## Evidence
 
@@ -65,7 +65,7 @@ Survey within the crossover experiment asking students to rate peer assessment's
 > "there was virtually zero correlation (r = .01, p = .94) between a student's perception of the benefit and the estimated benefit. This lends credence to our concern that surveys may not be the best measure of student learning."
 -->
 
-### Dennis L. Sun 2014
+### Dennis L. Sun 2015
 
 Dennis L. Sun, Naftali Harris, Guenther Walther, and Michael Baiocchi. (2014). Peer assessment enhances student learning. [doi:10.1371/journal.pone.0143177](https://doi.org/10.1371/journal.pone.0143177)
 

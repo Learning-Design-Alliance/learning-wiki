@@ -51,5 +51,5 @@ A small study of forty eight undergraduate learners used GazeTutor with attentio
 ## Related Claims
 - [GazeTutor successfully reoriented learners' attentional patterns towards the interface](gazetutor-reoriented-attention.md) — related
 - [In a high-stakes field exam, proximity improved performance of low-achieving examinees only on questions containing irrelevant details](proximity-helps-low-achievers-irrelevant-details-field.md) — related
-- [PAIR-C scaffolding shows mixed evidence for deep understanding and reduced misconceptions in emergent-phenomena instruction](pair-c-scaffolding-shows-mixed-evidence-for-emergent-phenomena-instruction.md) — related
+- [PAIR-C scaffolding improved near transfer and, by the authors' account, deep understanding and misconception reduction in emergent-phenomena instruction](pair-c-scaffolding-shows-mixed-evidence-for-emergent-phenomena-instruction.md) — related
 - [With logical structure held constant, proximity improves accuracy of low-achieving participants by 28%](proximity-low-aat-lab-logical-structure-constant.md) — related

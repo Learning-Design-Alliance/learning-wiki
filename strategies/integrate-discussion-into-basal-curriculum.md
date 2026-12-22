@@ -17,7 +17,7 @@ sources:
 # Integrate discussion-based methods into a mandatory basal curriculum when it cannot be changed
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 against) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (2 for, 1 mixed, 1 against) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 For teachers constrained to a basal reading program, the article recommends implementing Book Club, Literature Circles, or Instructional Conversations as part of the existing curriculum rather than replacing it wholesale. The author states "if teachers cannot change the mandatory basal curriculum, they can implement Book Club, Literature Circles, or Instructional Conversations as part of their curriculum to help enhance EFL students’ reading comprehension." The article further advises that "at least some of the instructional time should be spent on discussion; a teacher’s lecturing can alternate with peer-led discussions."
@@ -38,7 +38,7 @@ For teachers constrained to a basal reading program, the article recommends impl
 
 ## Claims
 
-- [Discussion-based instruction improves transfer of reading comprehension to beyond-lesson texts](../claims/discussion-based-instruction-improves-beyond-lesson-transfer-efl.md) [+W]
+- [One EFL study reports that discussion-based instruction improved transfer of reading comprehension to beyond-lesson texts, but its printed means favour the control group](../claims/discussion-based-instruction-improves-beyond-lesson-transfer-efl.md) [~W]
 - [Discussion-based instruction improves interpretive comprehension over basal instruction in EFL college students](../claims/discussion-based-instruction-improves-interpretive-comprehension-efl.md) [+W]
 - [Discussion-based instruction improves theme-related essay performance over basal instruction](../claims/discussion-based-instruction-improves-theme-essays-efl.md) [+W]
 - [Discussion-based instruction does not improve factual comprehension relative to basal instruction](../claims/discussion-based-instruction-no-factual-comprehension-advantage.md) [-W]

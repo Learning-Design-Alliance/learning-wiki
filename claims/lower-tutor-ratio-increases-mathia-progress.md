@@ -42,4 +42,4 @@ Site 3 comparison of MATHia workspace lessons completed per hour between the Pil
 
 
 ## Related Claims
-- [Contingent tutoring held delegation at the level of an answer-on-request assistant while delivering more artifacts, one decision at a time](contingent-tutor-delegation-held-delivery-rose.md) — related
+- [Contingent tutoring did not substantially reduce delegation below an answer-on-request assistant's level while delivering more artifacts, one decision at a time](contingent-tutor-delegation-held-delivery-rose.md) — related

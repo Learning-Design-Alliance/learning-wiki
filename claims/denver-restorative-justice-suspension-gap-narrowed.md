@@ -12,7 +12,7 @@ newest_evidence: 2019
 sources:
   - id: cardichon-2019
     resource: "https://learningpolicyinstitute.org/product/student-civil-rights-school-discipline"
-    title: "Cardichon, J., & Darling-Hammond, L. (2019). Protecting students' civil rights: The federal role in school discipline. Palo Alto, CA: Learning Policy Institute. https://learningpolicyinstitute.org/product/student-civil-rights-school-discipline"
+    title: "Cardichon, J., & Darling-Hammond, L. (2019). Protecting students' civil rights: The federal role in school discipline. Palo Alto, CA: Learning Policy Institute. [https://learningpolicyinstitute.org/product/student-civil-rights-school-discipline](https://learningpolicyinstitute.org/product/student-civil-rights-school-discipline)"
     author: "Cardichon, J., & Darling-Hammond, L."
     q: 2
     i: "?"
@@ -33,7 +33,9 @@ sources:
 
 ### Cardichon 2019
 
-Cardichon, J., & Darling-Hammond, L. (2019). Protecting students' civil rights: The federal role in school discipline. Palo Alto, CA: Learning Policy Institute. https://learningpolicyinstitute.org/product/student-civil-rights-school-discipline
+Cardichon, J., & Darling-Hammond, L. (2019). Protecting students' civil rights: The federal role in school discipline. Palo Alto, CA: Learning Policy Institute. [https://learningpolicyinstitute.org/product/student-civil-rights-school-discipline](https://learningpolicyinstitute.org/product/student-civil-rights-school-discipline)
+
+The report has no DOI. The DOI formerly given here belongs to a different and shorter work with the same title (Cardichon & Darling-Hammond, 2020, *VUE (Voices in Urban Education)*, 49(2)); the figures below are from the 2019 Learning Policy Institute report.
 
 `q2 · i?` · `review · r1`
 

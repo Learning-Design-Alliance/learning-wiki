@@ -9,6 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2011
+source_checked: 2026-12-22
 sources:
   - id: molenaar-2011
     resource: "https://doi.org/10.1007/s11412-011-9130-z"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Students receiving either scaffold displayed proportionately more metacognitive activities than other students; the two scaffolds did not differ significantly. [→ Molenaar 2011](#molenaar-2011)

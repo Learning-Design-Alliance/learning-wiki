@@ -9,7 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: nischal-binod-gautam-2026
     resource: "https://doi.org/10.48550/arXiv.2604.27110"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students reported gains in scientific communication (4.30), confidence discussing quantum concepts (4.20), structuring a longer scientific report (4.20), and readiness for future research (4.10) on a five-point scale, as the item tables give them (the article's text gives 4.36, 4.18, 4.18 and 4.09). [→ Nischal Binod Gautam 2026](#nischal-binod-gautam-2026)

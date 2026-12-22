@@ -9,7 +9,7 @@ generated:
   at: 2026-12-17
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 recheck_by: 2031
 sources:
   - id: thillainadesan-janani-2026
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2031: baselines and conditions change
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2031: baselines and conditions change
 
 ## Subclaims
 `q3 i?` Of 52 postgraduate training programs reviewed across ANZ, the UK, and the USA, 24 (46%) included no core geriatric competencies, and among programs that did include them coverage ranged from 1 to 12 competencies. [→ Thillainadesan Janani 2026](#thillainadesan-janani-2026)

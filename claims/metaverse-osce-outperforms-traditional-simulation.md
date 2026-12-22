@@ -9,7 +9,6 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-17
 sources:
   - id: huang-h-2024
     resource: "https://doi.org/10.1186/s12909-024-05862-9"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Students taught through the metaverse immersive method scored significantly higher than students taught by traditional simulation-based teaching at all four OSCE stations. [→ Huang H 2024](#huang-h-2024)

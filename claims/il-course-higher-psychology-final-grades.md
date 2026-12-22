@@ -9,7 +9,6 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2014
-source_checked: 2026-12-17
 sources:
   - id: arendale-2014
     resource: "https://doi.org/10.5430/ijhe.v3n4p1"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2014 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a fall 2002 quasi-experimental study, IL course students' end-of-semester total points differed significantly from TRIO controls, with an overall ANOVA of F(2, 29)=6.53, p<.01. [→ Arendale 2014](#arendale-2014)

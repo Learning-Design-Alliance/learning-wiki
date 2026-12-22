@@ -43,7 +43,8 @@ The article integrates Weiner's causal attribution theory, Zimmerman's self-regu
 - [Intervention Improves English Performance Large Effect](../claims/intervention-improves-english-performance-large-effect.md) [+M]
 
 ## Related Designs
-- 
+
+- [Gross's process model integrated with Control–Value Theory as the framework for teachable emotion regulation in EFL speaking](gross-cvt-integrated-emotion-regulation-framework-efl.md)
 
 ## Examples
 -

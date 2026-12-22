@@ -48,6 +48,6 @@ Post hoc comparisons in the 53-child quasi-experiment found that "there was no s
 - [Oral Language](../learner-variables/oral-language.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Repeated read-aloud with embedded Q&A teaching or EF activities improves preschoolers' oral comprehension more than repeated read-aloud alone](embedded-read-aloud-improves-oral-comprehension.md) — related
+- [Repeated read-aloud combined with vocabulary teaching and embedded Q&A or EF activities improved preschoolers' oral comprehension more than repeated read-aloud alone](embedded-read-aloud-improves-oral-comprehension.md) — related
 - [Repeated read-aloud with embedded Q&A teaching or EF activities improves preschoolers' receptive vocabulary more than repeated read-aloud alone](embedded-read-aloud-improves-receptive-vocabulary.md) — related
 - [Neither embedded Q&A teaching nor embedded EF activities significantly improves preschoolers' inferential comprehension relative to read-aloud alone](embedded-read-aloud-no-inferential-comprehension-gain.md) — related

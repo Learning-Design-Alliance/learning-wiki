@@ -47,7 +47,7 @@ One-way ANOVA on post-treatment interpretive comprehension scores across four co
 
 
 ## Related Claims
-- [Discussion-based instruction improves transfer of reading comprehension to beyond-lesson texts](discussion-based-instruction-improves-beyond-lesson-transfer-efl.md) — related
+- [One EFL study reports that discussion-based instruction improved transfer of reading comprehension to beyond-lesson texts, but its printed means favour the control group](discussion-based-instruction-improves-beyond-lesson-transfer-efl.md) — related
 - [Discussion-based instruction improves theme-related essay performance over basal instruction](discussion-based-instruction-improves-theme-essays-efl.md) — related
 - [Discussion-based instruction does not improve factual comprehension relative to basal instruction](discussion-based-instruction-no-factual-comprehension-advantage.md) — related
 - [The article concludes that reading comprehension in general is enhanced through collaboration and interaction](comprehension-enhanced-through-collaboration-interpretation.md) — a broader claim this one bears on

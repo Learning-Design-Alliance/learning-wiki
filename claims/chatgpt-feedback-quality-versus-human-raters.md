@@ -10,6 +10,7 @@ generated:
   at: 2026-10-15
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-22
 recheck_by: 2027
 sources:
   - id: steiss-2023
@@ -34,7 +35,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r2`, 1 review `r2` · `q2`–`q3`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
+> **Currency** · newest study 2024 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
 
 ## Subclaims
 
@@ -50,7 +51,7 @@ Steiss, Jacob; Tate, Tamara; Graham, Steve; Cruz, Jazmin; Hebert, Michael; Wang,
 
 `q3 · i?` · `causal · r2`
 
-One-way ANOVA comparing blinded coded ratings of human and ChatGPT feedback on the same 198 secondary history essays. Human raters won four components; "AI outperformed human evaluators by .24 points on average (p = .03)" on criteria-based.
+One-way ANOVA comparing coded ratings of human and ChatGPT feedback (presented in random order, though the authors note it was apparent which feedback was ChatGPT's, so raters were not truly blind) on the same 198 secondary history essays. Human raters won four components; "AI outperformed human evaluators by .24 points on average (p = .03)" on criteria-based.
 
 > "We find that human feedback is better than AI feedback in every category except criteria-based, where AI outperformed human evaluators by .24 points on average (p = .03)."
 

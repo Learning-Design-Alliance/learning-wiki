@@ -9,7 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: mixed
 newest_evidence: 2017
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: alexia-katrimpouza-2017
     resource: "https://doi.org/10.48550/arXiv.1703.04047"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2` · `i3` large
-> **Currency** · newest study 2017 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` In the first study, the number of questions students put to the tutor on Twitter correlated with the course's final grade (r=.49, p=.03); total Twitter activity did not (r=.310, p=.196). [→ Alexia Katrimpouza 2017](#alexia-katrimpouza-2017)

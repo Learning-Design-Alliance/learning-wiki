@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Contingent tutoring held delegation at the level of an answer-on-request assistant while delivering more artifacts, one decision at a time
-description: Contingent tutoring held delegation at the level of an answer-on-request assistant while delivering more artifacts, one decision at a time
+title: Contingent tutoring did not substantially reduce delegation below an answer-on-request assistant's level while delivering more artifacts, one decision at a time
+description: Contingent tutoring did not substantially reduce delegation below an answer-on-request assistant's level while delivering more artifacts, one decision at a time
 id: contingent-tutor-delegation-held-delivery-rose
 status: review
 generated:
@@ -9,7 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: hou-2026
     resource: "https://doi.org/10.48550/arxiv.2609.22993"
@@ -37,11 +37,11 @@ sources:
     rigour: 2
 ---
 
-# Contingent tutoring held delegation at the level of an answer-on-request assistant while delivering more artifacts, one decision at a time
+# Contingent tutoring did not substantially reduce delegation below an answer-on-request assistant's level while delivering more artifacts, one decision at a time
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Learners asked the contingent tutor to build as often as the unrestricted assistant, and far more often than the question-only tutor. [→ Hou 2026](#hou-2026)

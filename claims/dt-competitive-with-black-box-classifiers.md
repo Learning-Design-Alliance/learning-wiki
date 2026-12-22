@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Decision trees achieve accuracy competitive with LR, RF and SVM, which performed slightly better but are less interpretable (RF and SVM black-box, LR partially explainable)
-description: Decision trees achieve accuracy competitive with LR, RF and SVM, which performed slightly better but are less interpretable (RF and SVM black-box, LR partially explainable)
+title: Decision trees achieve accuracy competitive with LR, RF and SVM, which scored slightly higher in three of four courses but are less interpretable (RF and SVM black-box, LR partially explainable)
+description: Decision trees achieve accuracy competitive with LR, RF and SVM, which scored slightly higher in three of four courses but are less interpretable (RF and SVM black-box, LR partially explainable)
 id: dt-competitive-with-black-box-classifiers
 status: review
 generated:
@@ -9,7 +9,7 @@ generated:
   at: 2026-10-12
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 recheck_by: 2028
 sources:
   - id: vincent-zhang-2025
@@ -22,14 +22,14 @@ sources:
     rigour: 2
 ---
 
-# Decision trees achieve accuracy competitive with LR, RF and SVM, which performed slightly better but are less interpretable (RF and SVM black-box, LR partially explainable)
+# Decision trees achieve accuracy competitive with LR, RF and SVM, which scored slightly higher in three of four courses but are less interpretable (RF and SVM black-box, LR partially explainable)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
+> **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` LR, RF and SVM performed slightly better than DTs, with SVM best at 83.9-94.4% accuracy, but SVM and RF are black-box and SVM and LR were slow to train. [→ Vincent Zhang 2025](#vincent-zhang-2025)
+`q2 i?` LR, RF and SVM scored slightly higher accuracy than DTs in three of the four courses (in Novice Blockly the DT's 85.3% was above LR 83.8%, RF 83.3% and SVM 83.9%); the authors name SVM the best performer, at 83.9-94.4% accuracy, though RF and LR reached 94.5% in single courses; but SVM and RF are black-box and SVM and LR were slow to train. [→ Vincent Zhang 2025](#vincent-zhang-2025)
 
 ## Evidence
 
@@ -39,7 +39,7 @@ Vincent Zhang, Bryn Jeffries, Irena Koprinska. (2025). A Machine Learning Approa
 
 `q2 · i?` · `associational · r2`
 
-Comparison reported in the Results section across the same four-course module-level evaluation: DTs versus Logistic Regression, Random Forest and Support Vector Machine, all with Weka default settings. The article reports SVM "achieved 83.9-94.4 accuracy" while noting the interpretability and training-speed trade-off.
+Comparison reported in the Results section across the same four-course module-level evaluation: DTs versus Logistic Regression, Random Forest and Support Vector Machine, all with Weka default settings. The article reports SVM "achieved 83.9-94.4 accuracy" while noting the interpretability and training-speed trade-off. Its Table 6 qualifies the prose summary: the comparison methods were more accurate than DTs in Beginners Blockly, Beginners Python and Intermediate Python, but in Novice Blockly the DT (85.3%) was more accurate than LR (83.8%), RF (83.3%) and SVM (83.9%), and RF and LR, not SVM, had the highest accuracy in Beginners Blockly (RF 94.5%) and Beginners Python (LR 94.5%).
 
 > "The machine learning methods used for comparison - LR, RF and SVM, performed slightly better than DTs, e.g. the best performing method SVM achieved 83.9-94.4 accuracy, 0.84-0.94 precision, 0.84-0.94 recall and 0.87-0.94 F1 score. These methods however lack interpretability, and SVM and LR were also slow to train which limits their applicability for our case study."
 

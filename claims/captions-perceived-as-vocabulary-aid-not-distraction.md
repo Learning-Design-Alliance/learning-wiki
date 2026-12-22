@@ -70,3 +70,5 @@ On the perception questionnaire, "28 (62.2%) participants disagreed" that readin
 - [Captioning second-language videos produces large benefits for comprehension and vocabulary acquisition](captioning-second-language-videos-large-benefits.md) — related
 - [Viewing captioned instructional videos does not significantly improve EFL learners' content comprehension compared to viewing without captions.](captions-no-effect-content-comprehension-efl.md) — related
 - [Most caption users activate captions for comprehension, and only a few intentionally use them for language learning](captions-used-for-comprehension-not-learning-survey.md) — related
+- [Most surveyed K-12 educators had never turned on captions despite frequently showing videos](educators-rarely-turn-on-captions.md) — related
+- [Same-language subtitling of broadcast music videos accelerated adult literacy growth in India](same-language-subtitling-accelerates-adult-literacy.md) — related

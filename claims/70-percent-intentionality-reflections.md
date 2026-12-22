@@ -8,11 +8,12 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-17
 evidence_strength: moderate
-newest_evidence: 2015
+newest_evidence: 2016
+source_checked: 2026-12-22
 sources:
-  - id: jacob-t-stanley-2015
+  - id: jacob-t-stanley-2016
     resource: "https://doi.org/10.1119/perc.2016.pr.079"
-    title: "Jacob T. Stanley, Dimitri R. Dounas-Frazer, Laura Kiepura, and H. J. Lewandowski. (2015). Investigating student ownership of projects in an upper-division physics lab course. [doi:10.1119/perc.2016.pr.079](https://doi.org/10.1119/perc.2016.pr.079)"
+    title: "Jacob T. Stanley, Dimitri R. Dounas-Frazer, Laura Kiepura, and H. J. Lewandowski. (2016). Investigating student ownership of projects in an upper-division physics lab course. *2016 Physics Education Research Conference Proceedings*, 336-339. [doi:10.1119/perc.2016.pr.079](https://doi.org/10.1119/perc.2016.pr.079)"
     author: Jacob T. Stanley, Dimitri R. Dounas-Frazer, Laura Kiepura, and H. J. Lewandowski
     q: 3
     i: "?"
@@ -24,16 +25,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q3`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Coded reflections showed intentionality (active role in goal-setting) for the majority of students, complementing agreement with POS item 6 on personal responsibility. [→ Jacob T. Stanley 2015](#jacob-t-stanley-2015)
+`q3 i?` Coded reflections showed intentionality (active role in goal-setting) for the majority of students, complementing agreement with POS item 6 on personal responsibility. [→ Jacob T. Stanley 2016](#jacob-t-stanley-2016)
 
 ## Evidence
 
-### Jacob T. Stanley 2015
+### Jacob T. Stanley 2016
 
-Jacob T. Stanley, Dimitri R. Dounas-Frazer, Laura Kiepura, and H. J. Lewandowski. (2015). Investigating student ownership of projects in an upper-division physics lab course. [doi:10.1119/perc.2016.pr.079](https://doi.org/10.1119/perc.2016.pr.079)
+Jacob T. Stanley, Dimitri R. Dounas-Frazer, Laura Kiepura, and H. J. Lewandowski. (2016). Investigating student ownership of projects in an upper-division physics lab course. *2016 Physics Education Research Conference Proceedings*, 336-339. [doi:10.1119/perc.2016.pr.079](https://doi.org/10.1119/perc.2016.pr.079)
 
 `q3 · i?` · `qualitative · r3`
 

@@ -9,7 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 recheck_by: 2029
 sources:
   - id: lan-anh-do-2026
@@ -26,10 +26,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Moving from Criteria Version 1 to Version 2 raised human–human agreement (QWK from 0.906 to 0.998, about +0.10; Randolph's κ from 0.705 to 0.986) but changed human–machine QWK only by about 0.01–0.04. [→ Lan Anh Do 2026](#lan-anh-do-2026)
+`q2 i?` Moving from Criteria Version 1 to Version 2 raised human–human agreement (QWK from 0.906 to 0.998, about +0.10; Randolph's κ from 0.705 to 0.986) but changed GPT-5.2 (ICL) human–machine QWK little: 0.631 to 0.635 overall, and 0.655 (Version 1, Stages 1–2) to 0.593 (Version 2, Stage 3); the paper's prose summarises the change as ∆QWK ≈ 0.01–0.04. [→ Lan Anh Do 2026](#lan-anh-do-2026)
 
 ## Evidence
 
@@ -39,7 +39,7 @@ Lan Anh Do, Hanling Jiang, Shuchin Aeron, Ayanna K. Thomas. (2026). Measuring Co
 
 `q2 · i?` · `design · r3`
 
-Comparative reliability analysis across annotation stages: GPT-5.2 with ICL prompting showed human–machine QWK of 0.593–0.655 across stages and criteria versions, with the human-refined framework yielding "only small changes in reliability" for LLMs.
+Comparative reliability analysis across annotation stages: GPT-5.2 with ICL prompting showed human–machine QWK of 0.593–0.655 across stages and criteria versions, with the human-refined framework yielding "only small changes in reliability" for LLMs. Table 2 prints overall QWK 0.631 (Version 1) and 0.635 (Version 2) for GPT-5.2 with ICL, and 0.607 and 0.589 for GPT-4o with ICL, so the printed overall change is smaller than, or in the opposite direction from, the prose's ∆QWK ≈ 0.01–0.04.
 
 > "The human-refined framework produced only small changes in reliability from Criteria Version 1 to Version 2 (overall ∆QWK≈0.01–0.04), in contrast to the larger gains observed for human–human agreement."
 

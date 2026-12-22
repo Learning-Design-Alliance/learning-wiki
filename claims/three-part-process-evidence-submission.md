@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r1`–`r2` · `q1`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` A concrete process-evidence proposal combines the deliverable, AI interaction logs showing the student's contribution, and a reflection document submitted as video to make it harder to generate. [→ Muhammad Sajjad Akbar 2026](#muhammad-sajjad-akbar-2026)

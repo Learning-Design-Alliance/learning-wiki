@@ -9,6 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2022
+source_checked: 2026-12-22
 sources:
   - id: martín-monteiro-and-arturo-c-martí-2022
     resource: "https://doi.org/10.1119/5.0073317"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In contrast with most smartphone experiments that use mean values, the fluctuations detected by smartphone sensors can be used to teach error analysis, including the physical meaning of the mean and standard deviation and the interpretation of histograms and distributions. [→ Martín Monteiro and Arturo C. Martí 2022](#martin-monteiro-and-arturo-c-marti-2022)
@@ -66,4 +67,4 @@ The same annotation states the cited article "shows how to use smartphone sensor
 - [The article argues smartphone sensors are an accessible innovation but open questions remain about future learning gains](open-questions-mobile-sensor-learning-gains.md) — related
 - [Mobile sensors let students take hundreds or thousands of repeated measurements in seconds, transforming error-analysis teaching](sensors-enable-mass-repeated-measurements-error-analysis.md) — possibly the same claim (merge candidate)
 - [Accelerometer fluctuations of a mobile device laid on a table or hand-held follow a normal distribution](sensor-fluctuations-normal-distribution-table-handheld.md) — a narrower finding that bears on this claim
-- [Authors report greater student understanding of, and interest in, statistical tools with the smartphone-sensor home lab than with the traditional laboratory](didactic-advantages-smartphone-uncertainty-home-lab.md) — related
+- [Authors report that the smartphone-sensor home lab helps students understand statistical tools, and that students show more interest in it than in the traditional laboratory](didactic-advantages-smartphone-uncertainty-home-lab.md) — related

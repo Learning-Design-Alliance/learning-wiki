@@ -9,7 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: moderate
 newest_evidence: 2013
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: hunziker-s-2013
     resource: "https://doi.org/10.1186/1471-227X-13-8"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2013 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Medical students randomized to a 10-minute task-focusing stress-coping instruction reported significantly lower overall stress/overload during simulated resuscitation than controls. [→ Hunziker S 2013](#hunziker-s-2013)

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2020
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: saumya-shivam-and-kasey-wagoner-2020
     resource: "https://doi.org/10.48550/arXiv.2008.04499"
@@ -41,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · qualitative `r2` · `q1`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-17 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` All but one interviewed student said they learned the most in the project lab, attributing this to understanding every detail and being involved in every step. [→ Saumya Shivam and Kasey Wagoner 2020](#saumya-shivam-and-kasey-wagoner-2020)

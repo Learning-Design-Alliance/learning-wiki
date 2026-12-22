@@ -10,18 +10,18 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2018
 sources:
-  - id: digital-promise-2018
+  - id: peters-2018
     resource: "https://doi.org/10.51388/20.500.12265/52"
-    title: "Digital Promise. (2018). Meeting Learners Where They Are: Using Microsoft Forms to Drive Improvement in Learning Outcomes. https://digitalpromise.dspacedirect.org/items/8a12967d-b67d-404f-875f-3dc61d0cc32e [doi:10.51388/20.500.12265/52](https://doi.org/10.51388/20.500.12265/52)"
-    author: Digital Promise
+    title: "Peters, V. L. (2018). Meeting Learners Where They Are: Using Microsoft Forms to Drive Improvement in Learning Outcomes. Digital Promise. https://digitalpromise.dspacedirect.org/items/8a12967d-b67d-404f-875f-3dc61d0cc32e [doi:10.51388/20.500.12265/52](https://doi.org/10.51388/20.500.12265/52)"
+    author: Peters, V. L.
     q: 2
     i: "?"
     kind: qualitative
     rigour: 2
-  - id: digital-promise-2018-2
+  - id: peters-2018-2
     resource: "https://digitalpromise.dspacedirect.org/items/8a12967d-b67d-404f-875f-3dc61d0cc32e"
-    title: "Digital Promise. (2018). Meeting Learners Where They Are: Using Microsoft Forms to Drive Improvement in Learning Outcomes. https://digitalpromise.dspacedirect.org/items/8a12967d-b67d-404f-875f-3dc61d0cc32e"
-    author: Digital Promise
+    title: "Peters, V. L. (2018). Meeting Learners Where They Are: Using Microsoft Forms to Drive Improvement in Learning Outcomes. Digital Promise. https://digitalpromise.dspacedirect.org/items/8a12967d-b67d-404f-875f-3dc61d0cc32e"
+    author: Peters, V. L.
     q: 2
     i: "?"
     kind: qualitative
@@ -35,14 +35,14 @@ sources:
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` A Scottish high-school teacher used Forms assessment results to create mixed-ability working groups and reteach small groups. [→ Digital Promise 2018](#digital-promise-2018)
-`q2 i?` A U.S. high-school teacher copied Forms assessments and modified them to meet IEP accommodations such as fewer answer choices. [→ Digital Promise 2018 (2)](#digital-promise-2018-2)
+`q2 i?` A Scottish high-school teacher used Forms assessment results to create mixed-ability working groups and reteach small groups. [→ Peters 2018](#peters-2018)
+`q2 i?` A U.S. high-school teacher copied Forms assessments and modified them to meet IEP accommodations such as fewer answer choices. [→ Peters 2018 (2)](#peters-2018-2)
 
 ## Evidence
 
-### Digital Promise 2018
+### Peters 2018
 
-Digital Promise. (2018). Meeting Learners Where They Are: Using Microsoft Forms to Drive Improvement in Learning Outcomes. https://digitalpromise.dspacedirect.org/items/8a12967d-b67d-404f-875f-3dc61d0cc32e [doi:10.51388/20.500.12265/52](https://doi.org/10.51388/20.500.12265/52)
+Peters, V. L. (2018). Meeting Learners Where They Are: Using Microsoft Forms to Drive Improvement in Learning Outcomes. Digital Promise. https://digitalpromise.dspacedirect.org/items/8a12967d-b67d-404f-875f-3dc61d0cc32e [doi:10.51388/20.500.12265/52](https://doi.org/10.51388/20.500.12265/52)
 
 `q2 · i?` · `qualitative · r2`
 
@@ -50,9 +50,9 @@ Interview evidence from one Scottish high-school teacher: Forms results were use
 
 > "If there was a wide spread of answers across the class he would group the top and middle-level pupils together so that the top students can provide support to the middle-level students."
 
-### Digital Promise 2018 (2)
+### Peters 2018 (2)
 
-Digital Promise. (2018). Meeting Learners Where They Are: Using Microsoft Forms to Drive Improvement in Learning Outcomes. https://digitalpromise.dspacedirect.org/items/8a12967d-b67d-404f-875f-3dc61d0cc32e
+Peters, V. L. (2018). Meeting Learners Where They Are: Using Microsoft Forms to Drive Improvement in Learning Outcomes. Digital Promise. https://digitalpromise.dspacedirect.org/items/8a12967d-b67d-404f-875f-3dc61d0cc32e
 
 `q2 · i?` · `qualitative · r2`
 

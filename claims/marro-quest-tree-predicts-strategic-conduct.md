@@ -9,7 +9,7 @@ generated:
   at: 2026-12-04
 evidence_strength: weak
 newest_evidence: 2020
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 recheck_by: 2023
 sources:
   - id: lavega-burgués-p-2020
@@ -30,7 +30,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 associational `r1` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person · **overdue for a recheck since 2023**: tool and model accuracy changes quickly
+> **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person · **overdue for a recheck since 2023**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` The multivariate QUEST classification tree correctly classified 64.1% of cases of team strategic conduct, with outcome the first explanatory variable in the first three levels. [→ Lavega-Burgués P 2020](#lavega-burgues-p-2020)

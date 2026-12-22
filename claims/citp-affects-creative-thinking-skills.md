@@ -9,6 +9,7 @@ generated:
   at: 2026-12-05
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-22
 sources:
   - id: rumahlatu-2020
     resource: "https://doi.org/10.29333/iji.2020.13138a"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` ANCOVA showed the learning model significantly affected students' creative thinking skills (p<0.05), with a post hoc mean difference of 9.73 points favoring CITP, though the LSD test reported no significant difference between the two models. [→ Rumahlatu 2020](#rumahlatu-2020)

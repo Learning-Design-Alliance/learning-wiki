@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: gilar-corbí-r-2018
     title: Gilar-Corbí R 2018
@@ -23,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2018 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` The time-of-evaluation × program interaction is significant (p ≤ 0.05) for the classroom, online, and coaching groups compared with the control group on EI measures (partial η² for the four-group interaction .161–.727 across outcomes). [→ Gilar-Corbí R 2018](#gilar-corbi-r-2018)

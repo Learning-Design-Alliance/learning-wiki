@@ -43,7 +43,7 @@ An implementable session recipe for blended medical device training: divide the 
 - [A structured procedure alternating short e-Learning units with separate hands-on exercises improves syringe pump skills test performance compared with e-Learning only, but the benefit is significant only immediately after learning](../claims/structured-alternating-hands-on-improves-skills.md) [+M]
 - [The structured alternating hands-on procedure does not improve knowledge or confidence in operating the pump compared with e-Learning only](../claims/structured-hands-on-no-knowledge-confidence-benefit.md) [~M]
 - [The structured alternating e-Learning plus hands-on procedure reduces the assistance needed during a skills test compared with e-Learning only, significantly so immediately after learning](../claims/structured-hands-on-reduces-assistance.md) [+M]
-- [Providing a syringe pump during e-Learning and instructing trainees to repeat the presented content does not improve procedural skills, knowledge, confidence, or assistance needs compared with e-Learning only](../claims/concurrent-hands-on-repeat-no-benefit.md) [-W]
+- [Providing a syringe pump during e-Learning and instructing trainees to repeat the presented content showed no significant difference from e-Learning only in procedural skills, knowledge, confidence, or assistance needs, in one experiment](../claims/concurrent-hands-on-repeat-no-benefit.md) [-W]
 
 ## Related Strategies
 

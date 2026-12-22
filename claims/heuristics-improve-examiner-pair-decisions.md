@@ -49,5 +49,5 @@ Simulation over 10,000 randomly sampled examiner pairs from the ten-examiner poo
 - [A ten-examiner majority-rule verdict is robust across experienced and most-confident subgroups](majority-rule-gold-standard-robust.md) — related
 - [Rater disagreement is significantly larger for low-performing candidates than for high-performing candidates in rater-based assessment](rater-disagreement-larger-for-low-performers.md) — related
 - [Grade discrepancies span about half a grade for excellent candidates but two to three grades for weaker candidates](grade-discrepancy-half-grade-versus-two-three-grades.md) — related
-- [Decision trees achieve accuracy competitive with LR, RF and SVM, which performed slightly better but are less interpretable (RF and SVM black-box, LR partially explainable)](dt-competitive-with-black-box-classifiers.md) — related
+- [Decision trees achieve accuracy competitive with LR, RF and SVM, which scored slightly higher in three of four courses but are less interpretable (RF and SVM black-box, LR partially explainable)](dt-competitive-with-black-box-classifiers.md) — related
 - [The borderline (average) candidate's outcome differed between solo and paired marking, with pairs never failing that performance](paired-marking-changes-borderline-candidate-outcome.md) — related

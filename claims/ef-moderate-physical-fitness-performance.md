@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: weak
 newest_evidence: 2019
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: cortés-pascual-a-2019
     title: Cortés Pascual A 2019
@@ -23,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Reviewed studies report a moderating/mediating role of executive functions between physical fitness, motor skills, or memory processes and academic performance, though findings are mixed across studies. [→ Cortés Pascual A 2019](#cortes-pascual-a-2019)

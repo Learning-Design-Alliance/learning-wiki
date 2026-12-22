@@ -9,7 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: mixed
 newest_evidence: 2023
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: pan-y-h-2023
     title: Pan Y-H 2023
@@ -35,7 +35,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r2` · `q2` · `i2` medium
-> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i2` TGfU-SE students scored higher than TGfU students on the responsibility components effort (η² = 0.08), self-direction (η² = 0.10) and help others (η² = 0.10). [→ Pan Y-H 2023](#pan-y-h-2023)

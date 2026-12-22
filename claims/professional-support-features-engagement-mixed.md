@@ -69,3 +69,4 @@ The review reports this from an RCT of a web-based weight loss intervention in w
 - [Text-message nudges achieving impacts of the same order as remote remedial instruction indicates motivation itself carries much of remote-learning effectiveness](nudge-impacts-match-remedial-instruction-order.md) — related
 - [Remote learning in Brazil was associated with increased dropout risk and reduced standardised test scores relative to in-person learning](brazil-remote-learning-dropout-and-test-score-decline.md) — related
 - [Learners showed positive attitudes toward receiving SMS vocabulary messages, and instant messaging raised intercultural awareness](sms-positive-attitudes-intercultural-awareness.md) — related
+- [Nudges can produce negative effects by crowding out motivation, pressurising individuals, or resting on poor mechanism understanding](nudge-negative-effects-conditions.md) — related

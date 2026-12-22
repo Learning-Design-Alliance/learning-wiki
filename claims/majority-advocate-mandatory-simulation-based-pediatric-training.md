@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: kamphausen-anne-2026
     resource: "https://doi.org/10.1186/s13049-026-01637-x"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` 76% of survey participants (n = 330) advocated for the introduction of mandatory, regular practical training in pediatric emergency medicine, and 73% indicated that enhanced integration of practical exercises within the 80-hour course could improve management. [→ Kamphausen Anne 2026](#kamphausen-anne-2026)

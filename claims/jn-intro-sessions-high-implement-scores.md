@@ -9,7 +9,7 @@ generated:
   at: 2026-11-20
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: e-tufino-2025
     resource: "https://doi.org/10.1088/1742-6596/2950/1/012022"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` High scores in the first two Python introduction sessions indicate an effective early grasp of Python programming essentials, particularly in Implement skills. [→ E. Tufino 2025](#e-tufino-2025)

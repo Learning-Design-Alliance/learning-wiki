@@ -9,7 +9,7 @@ generated:
   at: 2026-11-20
 evidence_strength: weak
 newest_evidence: 2024
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: paco-hernando-talero-lopez-2024
     resource: "https://doi.org/10.48550/arXiv.2405.07055"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Across 7 engineering students, actions 1–3 (drawing, reference system, particle model) were moderately achieved while actions 4–7 (slope association, graph connection, movement direction, URM sequences) were not achieved; only two students moderately achieved action 5. [→ Paco Hernando Talero Lopez 2024](#paco-hernando-talero-lopez-2024)

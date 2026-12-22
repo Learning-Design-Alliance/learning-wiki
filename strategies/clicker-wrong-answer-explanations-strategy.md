@@ -57,4 +57,4 @@ In the mathematical sensemaking large lecture, the instructors use peer-instruct
 -
 
 ## Key Sources
-- Kuo, E., Hull, M. M., Elby, A., & Gupta, A. (2019). Mathematical Sensemaking as Seeking Coherence between Calculations and Concepts: Instruction and Assessments for Introductory Physics.
+- Kuo, E., Hull, M. M., Elby, A., & Gupta, A. (2019). Mathematical Sensemaking as Seeking Coherence between Calculations and Concepts: Instruction and Assessments for Introductory Physics. [doi:10.48550/arxiv.1903.05596](https://doi.org/10.48550/arxiv.1903.05596)

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-25
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: abdulghani-2015
     resource: "https://doi.org/10.1038/srep09556"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Overall difficulty index values improved significantly from pre- to post-training (χ²=11.61, p=0.003), with moderate-difficulty items rising from 62.5% to 76.3% and easy items falling from 36.7% to 22.5%. [→ Abdulghani 2015](#abdulghani-2015)

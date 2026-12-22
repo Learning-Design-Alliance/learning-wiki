@@ -56,3 +56,4 @@ The article benchmarks its own effect sizes against a second-hand study it cites
 - [Remote learning in Brazil was associated with increased dropout risk and reduced standardised test scores relative to in-person learning](brazil-remote-learning-dropout-and-test-score-decline.md) — related
 - [Professional support features positively influence engagement, but coaching contact can increase dropout in some situations](professional-support-features-engagement-mixed.md) — related
 - [A combined weekly SMS plus live phone-call intervention improves primary-school children's numeracy by 0.121 standard deviations during school closures](phone-sms-remote-instruction-numeracy-gains-botswana.md) — related
+- [Nudges can produce negative effects by crowding out motivation, pressurising individuals, or resting on poor mechanism understanding](nudge-negative-effects-conditions.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: de-boer-2024
     resource: "https://doi.org/10.1371/journal.pone.0304394"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Writing more about the 'interest to learn' move is significantly and positively associated with both average master grade and first-year master grade (OLS on observational admissions data, which cannot show that the move causes higher grades). [→ de Boer 2024](#de-boer-2024)

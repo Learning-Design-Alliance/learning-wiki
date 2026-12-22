@@ -10,7 +10,7 @@ generated:
   at: 2026-12-12
 evidence_strength: weak
 newest_evidence: 2006
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: gholson-2006
     resource: "https://doi.org/10.1007/s10648-006-9006-3"
@@ -42,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (3 entries) · 1 causal `r2`, 1 review `r2` · `q2`–`q3`
-> **Currency** · newest study 2006 · checked against its sources 2026-12-17 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2006 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 

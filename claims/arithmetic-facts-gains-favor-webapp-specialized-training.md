@@ -9,7 +9,7 @@ generated:
   at: 2026-12-04
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: re-am-2020
     title: Re AM 2020
@@ -23,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2020 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Children with MD randomly assigned to tailored training plus the home Web App showed a significantly larger pre-to-post improvement in arithmetic facts than controls (group-by-time interaction η2p = 0.19). [→ Re AM 2020](#re-am-2020)

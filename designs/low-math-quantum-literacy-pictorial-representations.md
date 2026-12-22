@@ -46,4 +46,4 @@ For learners in quantum-adjacent roles, the article describes courses that devel
 -
 
 ## Key Sources
-- Singh, C., Asfaw, A., & Levy, J. (2021). Preparing students to be leaders of the quantum information revolution. https://physicstoday.aip.org/
+- Singh, C., Asfaw, A., & Levy, J. (2021). Preparing students to be leaders of the quantum information revolution. https://physicstoday.aip.org/. [doi:10.48550/arxiv.2111.06438](https://doi.org/10.48550/arxiv.2111.06438)

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: weak
 newest_evidence: 2017
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: egenberg-signe-2017
     resource: "https://doi.org/10.1186/s12909-017-0957-5"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Informants reported that debriefing sessions fostered reflective learning that carried into clinical practice, exemplified by the labour ward at the regional referral hospital starting its own morning report. [→ Egenberg Signe 2017](#egenberg-signe-2017)

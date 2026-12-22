@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 recheck_by: 2025
 sources:
   - id: bloodhart-2020
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2025**: baselines and conditions change
+> **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2025**: baselines and conditions change
 
 ## Subclaims
 `q3 i?` Participants in life science courses selected higher proportions of women than physical science participants for study partners (60.4% vs. 31.9%), help (55.6% vs. 31.1%), knowledgeable (56.3% vs. 27.2%), and best students (54.7% vs. 27.3%); in physical sciences both women and men were disproportionately less likely to select women than men as those they seek help from, find knowledgeable, and perceive as the best in the class. [→ Bloodhart 2020](#bloodhart-2020)
@@ -39,7 +39,7 @@ Bloodhart, B., Balgopal, M. M., Casper, A. M. A., Sample McMeeking, L. B., & Fis
 
 `q3 · i?` · `associational · r2`
 
-Course-type main effects from the same four multilevel peer-nomination models of survey participants, with classroom nesting and controls for the proportion of women enrolled. The same section reports parallel contrasts for knowledgeable (F(1, 553) = 61.88, p < .001) and best-student (F(1, 1.59) = 45.83, p < .05) nominations. No standardized effect sizes are printed.
+Course-type main effects from the same four multilevel peer-nomination models of survey participants, with classroom nesting and controls for the total number of women (versus men) in the class. The same section reports parallel contrasts for knowledgeable (F(1, 553) = 61.88, p < .001) and best-student (F(1, 1.59) = 45.83, p < .05) nominations. No standardized effect sizes are printed.
 
 > "Four significant main effects of course type revealed that participants in life science courses (M = 60.4%) were more likely than participants in physical science courses (M = 31.9%) to select a higher proportion of women students with whom they study, F (1, 541) = 71.00, p < .001, and participants in life science courses (M = 55.6%) were also more likely than participants in physical science courses (M = 31.1%) to select a higher proportion of women students from whom they sought help, F (1, 3.88) = 12.85, p < .05."
 

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2012
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: alelaimat-and-ghoneem-2012
     resource: "https://doi.org/10.5539/hes.v2n2p40"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2012 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` On the postponed post-test administered three weeks after instruction, the modules group mean (36.51) exceeded the control mean by 9.15 marks, reported as statistically significant at á ≤ 0.05 (F = 50.762, p = 0.000). [→ Alelaimat and Ghoneem 2012](#alelaimat-and-ghoneem-2012)

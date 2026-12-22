@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: marine-houssa-2017
     resource: "https://doi.org/10.11114/jets.v5i1.2081"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2017 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` Preschoolers with EB who received ToM or SIP training showed improvement in ToM and SIP measures at post-test. [→ Marine Houssa 2017](#marine-houssa-2017)
@@ -38,7 +38,7 @@ Marine Houssa, Emilie Jacobs, Nathalie Nader-Grosbois. (2017). Impact of Short-t
 
 `q2 · i3` · `causal · r1`
 
-Experimental and exploratory studies comparing trained EB groups (EB-ToM n=9, EB-SIP n=10) with controls; the article reports "some improvement in ToM and in SIP for both experimental groups". Table 4 prints within-group pre/post partial η² values for the trained groups of .31 to .48 (large), alongside paired t-tests several of which are only marginally significant; these are pre-post changes within groups of 9 and 10 children, not between-group contrasts, and the control group did not improve.
+Experimental and exploratory studies comparing trained EB groups (EB-ToM n=9, EB-SIP n=10) with controls; the article reports "some improvement in ToM and in SIP for both experimental groups". Table 4 prints within-group pre/post partial η² values for the trained groups of .30 to .48 (large), alongside paired t-tests several of which are only marginally significant; these are pre-post changes within groups of 9 and 10 children, not between-group contrasts, and the control group did not improve.
 
 > "Results showed some improvement in ToM and in SIP for both experimental groups."
 

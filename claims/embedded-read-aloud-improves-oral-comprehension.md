@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Repeated read-aloud with embedded Q&A teaching or EF activities improves preschoolers' oral comprehension more than repeated read-aloud alone"
-description: "Repeated read-aloud with embedded Q&A teaching or EF activities improves preschoolers' oral comprehension more than repeated read-aloud alone"
+title: "Repeated read-aloud combined with vocabulary teaching and embedded Q&A or EF activities improved preschoolers' oral comprehension more than repeated read-aloud alone"
+description: "Repeated read-aloud combined with vocabulary teaching and embedded Q&A or EF activities improved preschoolers' oral comprehension more than repeated read-aloud alone"
 id: embedded-read-aloud-improves-oral-comprehension
 status: review
 generated:
@@ -9,7 +9,7 @@ generated:
   at: 2026-12-04
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: chien-hy-2020
     resource: "https://doi.org/10.3389/fpsyg.2019.02932"
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Repeated read-aloud with embedded Q&A teaching or EF activities improves preschoolers' oral comprehension more than repeated read-aloud alone
+# Repeated read-aloud combined with vocabulary teaching and embedded Q&A or EF activities improved preschoolers' oral comprehension more than repeated read-aloud alone
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2020 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Both the Q&A group (post-test 21.83) and the EF group (22.17) scored significantly higher on oral comprehension than the control group (15.06), with no significant difference between the two experimental groups. [→ Chien HY 2020](#chien-hy-2020)
+`q3 i3` Both the Q&A group (adjusted post-test mean 21.83; raw 21.78) and the EF group (adjusted 22.17; raw 21.71) scored significantly higher on oral comprehension than the read-aloud-only control group (adjusted 15.06; raw 16.67), with no significant difference between the two experimental groups. Both experimental groups also received vocabulary teaching (picture cards, synonyms and antonyms, morpheme games), so the gain belongs to each combined package, not to the Q&A or EF activities alone. [→ Chien HY 2020](#chien-hy-2020)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Chien HY (2020). Effects of Two Teaching Strategies on Preschoolers' Oral Langua
 
 `q3 · i3` · `causal · r2`
 
-ANCOVA on the standardized oral comprehension test for young children (25 items) in the same 53-child quasi-experiment showed "a main eﬀect" with η2 = 0.212; post hoc analysis showed both experimental groups significantly higher than the control group.
+ANCOVA on the standardized oral comprehension test for young children (25 items) in the same 53-child quasi-experiment showed "a main eﬀect" with η2 = 0.212; post hoc analysis showed both experimental groups significantly higher than the control group. Both experimental groups combined read-aloud with vocabulary teaching (picture cards, synonyms and antonyms, a morpheme game) before their Q&A or EF stage, while the control group had repeated read-aloud only, so the comparison is of the whole packages against read-aloud alone.
 
 > "Analysis results showed a main eﬀect [ F(2,46) = 6.17, p = 0.004, η2 = 0.212, observed power = 0.89], indicating signiﬁcant contributory eﬀects of diﬀerent teaching strategies on children’s oral comprehension."
 

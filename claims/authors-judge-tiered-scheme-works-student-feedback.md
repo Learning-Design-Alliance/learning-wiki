@@ -9,6 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2017
+source_checked: 2026-12-22
 sources:
   - id: timo-a-nieminen-2017
     resource: "https://doi.org/10.48550/arXiv.1708.06053"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The authors believe the current assessment scheme works: some students enjoy the optional advanced problems and report learning a lot, and the authors perceive a correlation between achievement of learning outcomes and final grades. [→ Timo A. Nieminen 2017](#timo-a-nieminen-2017)

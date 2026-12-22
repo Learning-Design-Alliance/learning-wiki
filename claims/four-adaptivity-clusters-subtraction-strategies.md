@@ -9,6 +9,7 @@ generated:
   at: 2026-12-04
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-22
 sources:
   - id: nemeth-l-2019
     resource: "https://doi.org/10.3389/fpsyg.2019.00086"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` A hierarchical cluster analysis (Ward's method) identified four clusters of students differing in the adaptive use of the standard written algorithm, stepwise, compensation, and indirect addition strategies. [→ Nemeth L 2019](#nemeth-l-2019)

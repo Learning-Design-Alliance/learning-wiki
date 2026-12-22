@@ -9,7 +9,7 @@ generated:
   at: 2026-12-12
 evidence_strength: moderate
 newest_evidence: 2002
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: pollock-and-p-sweller-2002
     resource: "https://www.elsevier.com/locate/learninstruc"
@@ -25,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2002 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2002 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Novices taught electrical safety tests by the isolated-interacting elements method scored significantly higher on high-element interactivity written questions than novices taught with interacting elements instructions at both phases (a significant instruction-condition main effect across the two test phases, F(1,20)=7.06, with no significant condition × phase interaction; separate per-phase tests are not reported). [→ Pollock and P; Sweller 2002](#pollock-and-p-sweller-2002)
+`q3 i?` Novices taught electrical safety tests by the isolated-interacting elements method scored higher on high-element interactivity written questions than novices taught with interacting elements instructions, as a significant instruction-condition main effect across the two test phases, F(1,20)=7.06, with no significant condition × phase interaction; the article reports no separate test for either phase. [→ Pollock and P; Sweller 2002](#pollock-and-p-sweller-2002)
 
 ## Evidence
 

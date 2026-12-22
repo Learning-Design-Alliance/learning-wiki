@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-22
 sources:
   - id: hok-ko-pong-and-paul-lam-2023
     resource: "https://doi.org/10.3390/ijerph20064677"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Undergraduate business students at one Hong Kong university who chose to take part in the service learning programme (not randomly assigned) improved more from pre-test to post-test than non-participants on control, origin and ownership, reach and endurance of adversity quotient; the article says the groups did not differ at pre-test, though its Table 2 prints a significant pre-test difference on control (t = −2.016). [→ Hok-Ko Pong and Paul Lam 2023](#hok-ko-pong-and-paul-lam-2023)

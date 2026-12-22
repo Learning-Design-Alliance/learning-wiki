@@ -9,7 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2019
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: abhilash-nair-and-vashti-sawtelle-2019
     resource: "https://doi.org/10.1103/physrevphyseducres.15.020121"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r?` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Case student Maria identified physics concepts recurring in her prokaryotic physiology course and came to see physics as a tool usable in microbiology, an amplification she attributed to taking the courses alongside each other. [→ Abhilash Nair and Vashti Sawtelle 2019](#abhilash-nair-and-vashti-sawtelle-2019)

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2016
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: andrew-j-mason-and-charles-a-bertram-2016
     resource: "https://doi.org/10.1119/perc.2016.pr.051"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In the F15 class, there appeared to be only a small effect on overall games per minute by learning orientation or group dynamic; performance-oriented students used slightly more games per minute. [→ Andrew J. Mason and Charles A. Bertram 2016](#andrew-j-mason-and-charles-a-bertram-2016)

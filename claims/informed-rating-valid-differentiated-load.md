@@ -9,7 +9,7 @@ generated:
   at: 2026-12-13
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: klepsch-m-2017
     title: Klepsch M 2017
@@ -23,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Participants trained in CLT concepts rated theoretically high vs. low load tasks significantly differently for all three load types, which the authors take as evidence that the informed rating "seems to be" valid; because the tasks were hypothetical, they "cannot qualify the absolute accuracy of the learners’ ratings". [→ Klepsch M 2017](#klepsch-m-2017)

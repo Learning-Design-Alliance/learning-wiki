@@ -10,7 +10,7 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2014
 sources:
-  - id: dennis-l-sun-2014
+  - id: dennis-l-sun-2015
     resource: "https://doi.org/10.1371/journal.pone.0143177"
     title: "Dennis L. Sun, Naftali Harris, Guenther Walther, and Michael Baiocchi. (2014). Peer assessment enhances student learning. [doi:10.1371/journal.pone.0143177](https://doi.org/10.1371/journal.pone.0143177)"
     author: Dennis L. Sun, Naftali Harris, Guenther Walther, and Michael Baiocchi
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` A multivariable regression found no connection between covariates and the estimated individual-level treatment effect. [→ Dennis L. Sun 2014](#dennis-l-sun-2014)
-`q3 i?` Marginal models testing gender only and race only also found no differential treatment effect. [→ Dennis L. Sun 2014](#dennis-l-sun-2014)
-`q3 i?` A linear model on quiz 1 aptitude scores found no significant connection with the individual treatment effect. [→ Dennis L. Sun 2014](#dennis-l-sun-2014)
+`q3 i?` A multivariable regression found no connection between covariates and the estimated individual-level treatment effect. [→ Dennis L. Sun 2015](#dennis-l-sun-2015)
+`q3 i?` Marginal models testing gender only and race only also found no differential treatment effect. [→ Dennis L. Sun 2015](#dennis-l-sun-2015)
+`q3 i?` A linear model on quiz 1 aptitude scores found no significant connection with the individual treatment effect. [→ Dennis L. Sun 2015](#dennis-l-sun-2015)
 
 ## Evidence
 
-### Dennis L. Sun 2014
+### Dennis L. Sun 2015
 
 Dennis L. Sun, Naftali Harris, Guenther Walther, and Michael Baiocchi. (2014). Peer assessment enhances student learning. [doi:10.1371/journal.pone.0143177](https://doi.org/10.1371/journal.pone.0143177)
 

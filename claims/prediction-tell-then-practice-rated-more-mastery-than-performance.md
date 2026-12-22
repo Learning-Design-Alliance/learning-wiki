@@ -46,7 +46,7 @@ Three post-hoc ordinal regressions comparing mastery and performance ratings wit
 
 ## Related Claims
 - [Students perceive no difference in effort among prediction, worked example, and tell-then-practice activities](equal-perceived-effort-across-problem-solving-pedagogies.md) — related
-- [Prediction activities yield larger pretest-to-posttest learning gains than worked example or tell-then-practice activities in a genetics course](prediction-activities-largest-learning-gains-genetics.md) — related
+- [Questions on topics taught with prediction activities showed larger pretest-to-posttest gains than those taught with worked examples or tell-then-practice in a genetics course](prediction-activities-largest-learning-gains-genetics.md) — related
 - [Students rate faded worked examples as more helpful than prediction and tell-then-practice activities for exam performance](worked-examples-rated-most-helpful-performance-genetics.md) — related
 - [Students rate faded worked examples as more helpful than prediction and tell-then-practice activities for mastering the material in a large genetics course](worked-examples-rated-most-helpful-mastery-genetics.md) — related
 - [Invention activities lead to greater mastery-related goal adoption during learning than tell-and-practice activities](invention-activities-increase-mastery-goal-adoption.md) — related

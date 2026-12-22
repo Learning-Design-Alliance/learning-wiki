@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-22
 sources:
   - id: tudor-car-lorainne-2019
     resource: "https://doi.org/10.1186/s12916-019-1370-1"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r3` · `q3`
-> **Currency** · newest study 2019 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Of nine studies evaluating behaviour change, the review's narrative synthesis credits only the study comparing email-delivered spaced education to no intervention with improvement (RR 0.75, 95% CI 0.69–0.82), sustained at 18 months; its Table 1 also lists significant gains on two of the several behaviour measures it lists (the others, blood-pressure screening and identifying smoking and benzodiazepine use, were not significant) for an online module with performance feedback (Bonevski et al.: cholesterol screening RR 1.35, 95% CI 1.12–1.63; alcohol identification RR 1.14, 1.01–1.28). [→ Tudor Car Lorainne 2019](#tudor-car-lorainne-2019)

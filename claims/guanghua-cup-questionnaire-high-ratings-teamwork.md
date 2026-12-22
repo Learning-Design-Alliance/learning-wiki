@@ -9,6 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-22
 sources:
   - id: li-xiaolan-2021
     resource: "https://doi.org/10.1186/s12909-021-02841-2"
@@ -24,11 +25,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Of 338 valid questionnaires (87.79% response rate), participants agreed the competition helped develop collegiality and teamwork, improved clinical skills, and promoted improvement of teaching resources. [→ Li Xiaolan 2021](#li-xiaolan-2021)
-`q2 i?` Team leaders and participating students agreed more strongly than referees on several items, with significant differences on Q1, Q2, Q3, Q4, Q7, and Q12. [→ Li Xiaolan 2021](#li-xiaolan-2021)
+`q2 i?` Referees agreed less than both team leaders and participating students on Q1, Q2, Q3, Q7 and Q12; on Q4 (theoretical knowledge) the only significant difference reported was between referees and participating students. [→ Li Xiaolan 2021](#li-xiaolan-2021)
 
 ## Evidence
 

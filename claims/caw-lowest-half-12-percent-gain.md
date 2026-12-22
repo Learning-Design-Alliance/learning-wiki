@@ -52,3 +52,4 @@ Subgroup analysis of the same pre/post Berlin questionnaire study: the 30 studen
 - [Students with the lowest pretest scores showed the largest gains, with binned gains decreasing from 0.33 (0–3 correct) to 0.18 (4–6) to 0.05 (7–9)](lowest-pretest-scorers-largest-gains.md) — related
 - [Largest learning improvements occur in learners with the lowest pre-test scores](largest-gains-lowest-pretest-scores-bronchoscopy.md) — related
 - [Students' pooled grade average at the end of first year, not teaching method, was the sole significant predictor of critical appraisal performance](grade-average-sole-predictor-berlin-score.md) — related
+- [Largest nudge effects occur for individuals most affected by the targeted behavioural barrier](nudge-effects-largest-for-most-affected.md) — related

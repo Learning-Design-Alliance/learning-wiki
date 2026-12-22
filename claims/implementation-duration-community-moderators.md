@@ -9,11 +9,11 @@ generated:
   at: 2026-10-08
 evidence_strength: moderate
 newest_evidence: 2011
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: wilson-2011
-    resource: "https://doi.org/10.4073/csr.2011.8"
-    title: "Wilson, S. J., Tanner-Smith, E., & Lipsey, M. W. (2011). Dropout Prevention and Intervention Programs: Effects on School Completion and Dropout Among School-aged Children and Youth. Society for Research on Educational Effectiveness (SREE) conference abstract. https://eric.ed.gov/?id=ED519121"
+    resource: "https://eric.ed.gov/?id=ED519121"
+    title: "Wilson, S. J., Tanner-Smith, E., & Lipsey, M. W. (2011). Dropout Prevention and Intervention Programs: Effects on School Completion and Dropout Among School-aged Children and Youth. Society for Research on Educational Effectiveness (SREE) conference abstract. [ERIC ED519121](https://eric.ed.gov/?id=ED519121). [doi:10.4073/csr.2011.8](https://doi.org/10.4073/csr.2011.8)"
     author: "Wilson, S. J., Tanner-Smith, E., & Lipsey, M. W."
     q: 3
     i: "?"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
-> **Currency** · newest study 2011 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In an interim meta-regression (studies coded so far), the program characteristics associated with larger intervention-versus-comparison effects on dropout were implementation quality, shorter duration programs, and community-based programs; these are moderator associations, not causal effects, and the completed Campbell review kept only implementation quality (duration was not associated, and community-only programs had smaller effects). [→ Wilson 2011](#wilson-2011)
@@ -34,7 +34,7 @@ sources:
 
 ### Wilson 2011
 
-Wilson, S. J., Tanner-Smith, E., & Lipsey, M. W. (2011). Dropout Prevention and Intervention Programs: Effects on School Completion and Dropout Among School-aged Children and Youth. Society for Research on Educational Effectiveness (SREE) conference abstract. https://eric.ed.gov/?id=ED519121
+Wilson, S. J., Tanner-Smith, E., & Lipsey, M. W. (2011). Dropout Prevention and Intervention Programs: Effects on School Completion and Dropout Among School-aged Children and Youth. Society for Research on Educational Effectiveness (SREE) conference abstract. [ERIC ED519121](https://eric.ed.gov/?id=ED519121). [doi:10.4073/csr.2011.8](https://doi.org/10.4073/csr.2011.8)
 
 `q3 · i?` · `quant-synthesis · r2`
 

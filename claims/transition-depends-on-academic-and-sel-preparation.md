@@ -9,7 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 recheck_by: 2026
 sources:
   - id: james-soland-2021
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r?` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2026: baselines and conditions change
+> **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2026: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Remaining on track to graduate through the intermediate-to-secondary transition is a function of academic preparation and of SEL skills for a more independent secondary environment. [→ James Soland 2021](#james-soland-2021)

@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: rhodes-2024
     resource: "https://doi.org/10.20897/ejsteme/14570"
@@ -41,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · quant-synthesis `r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-17 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Ten of the 19 interventions used a multidisciplinary integration level; none used the lowest (connected) or highest (transdisciplinary) levels. [→ Rhodes 2024](#rhodes-2024)

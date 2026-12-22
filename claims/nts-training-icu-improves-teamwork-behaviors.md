@@ -9,7 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: fernandes-pimenta-isac-davidson-santiago-et-al-2025
     resource: "https://doi.org/10.1186/s12909-025-07037-6"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` A narrative synthesis, mostly of uncontrolled before-and-after studies, reports a relationship between adopting NTS training and improved teamwork, situational awareness, leadership and communication behaviors among ICU professionals; the authors call for more robust experimental studies to establish causality. [→ Fernandes Pimenta Isac Davidson Santiago et al 2025](#fernandes-pimenta-isac-davidson-santiago-et-al-2025)

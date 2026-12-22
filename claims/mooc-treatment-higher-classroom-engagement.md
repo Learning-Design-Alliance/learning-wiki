@@ -45,5 +45,5 @@ Teacher-rated engagement survey (four dimensions: participates in discussions, w
 
 ## Related Claims
 - [Group-level scaffolding training increases teacher process support and student participation](group-level-scaffolding-training-increases-teacher-process-support-and-student-participation.md) — related
-- [Tutors with Tutor CoPilot access use more understanding-fostering strategies (e.g., prompting students to explain) and rely less on giving away answers than control tutors](tutor-copilot-shifts-tutors-toward-understanding-fostering-strategies.md) — related
+- [Tutors with Tutor CoPilot access prompted students to explain more, and encouraged them generically less, than control tutors; less answer-giving appeared only in secondary analyses](tutor-copilot-shifts-tutors-toward-understanding-fostering-strategies.md) — related
 - [ISI-K treatment teachers provide significantly more individualized instruction than contrast teachers in fall and winter](isik-teachers-more-individualized-instruction.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: evans-kerry-2022
     resource: "https://doi.org/10.1186/s12909-022-03401-y"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Eighteen studies used ISS as an assessment method to identify medication errors, latent safety threats, guideline non-adherence and equipment issues, and authors reported positive benefits for detecting errors and informing improvement initiatives. [→ Evans Kerry 2022](#evans-kerry-2022)

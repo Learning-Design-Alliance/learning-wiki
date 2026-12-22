@@ -9,7 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: frerejean-2021
     resource: "https://doi.org/10.1007/s11251-021-09540-x"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Expert differentiation activities are organized in four phases—preparing the lesson period, preparing individual lessons, teaching during lessons, and post-lesson evaluation—with constituent skills that are highly interrelated across phases. [→ Frerejean 2021](#frerejean-2021)

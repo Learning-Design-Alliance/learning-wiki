@@ -9,6 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2017
+source_checked: 2026-12-22
 sources:
   - id: ying-cao-2017
     resource: "https://doi.org/10.48550/arXiv.1707.00175"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r?` · `q1`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Mengdi, the only focus-group student who drew visual narratives in every section, expressed ideas of electric charges in her narratives that increased from earlier to later sections. [→ Ying Cao 2017](#ying-cao-2017)

@@ -45,4 +45,4 @@ Hierarchical linear ANCOVA models with initial performance on the same measure a
 
 
 ## Related Claims
-- [Both a 20-week and a 30-week TA-delivered oral language intervention produced significantly greater oral language gains than an untreated waiting control, maintained at delayed follow-up](neli-improves-oral-language-vs-control.md) — related
+- [Both a 20-week and a 30-week TA-delivered oral language intervention produced significantly greater oral language gains than a waiting control group (untreated until post-test), maintained at delayed follow-up](neli-improves-oral-language-vs-control.md) — related

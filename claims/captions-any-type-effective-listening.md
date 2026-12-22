@@ -62,3 +62,8 @@ Sorayya Behroozizad, Sudabeh Majidi. (2015). The Effect of Different Modes of En
 - [Viewing instructional videos improves EFL learners' language proficiency regardless of whether captions are present.](video-viewing-improves-proficiency-regardless-captions.md) — related
 - [Most caption users activate captions for comprehension, and only a few intentionally use them for language learning](captions-used-for-comprehension-not-learning-survey.md) — related
 - [Caption type produced no differences in vocabulary recall scores, with clear ceiling effects in the tested vocabulary](no-vocabulary-recall-differences-ceiling-effects.md) — related
+- [Captions benefit even highly literate adults, improving brand-name memory and lecture content memory](captions-benefit-highly-literate-adults.md) — related
+- [Same-language captions improve second-language learners' listening comprehension across languages and genres](captions-improve-l2-listening-comprehension-across-genres.md) — a narrower finding that bears on this claim
+- [Watching captioned videos improves reading skills in hearing children learning to read](captions-improve-reading-skills-hearing-children.md) — related
+- [Same-language (English) captions yield better second-language recall than native-language (Japanese) captions](same-language-captions-beat-native-language-captions-l2-recall.md) — related
+- [Same-language subtitling of broadcast music videos accelerated adult literacy growth in India](same-language-subtitling-accelerates-adult-literacy.md) — a narrower finding that bears on this claim

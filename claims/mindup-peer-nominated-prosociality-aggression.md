@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: schonert-reichl-2015
     resource: "https://doi.org/10.1037/a0038454"
@@ -41,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Peer-nominated sharing (d = .42), trustworthiness (d = .76), helpfulness (d = .72), and taking others' views (d = .87) improved significantly more for MindUP children than for BAU children (ANCOVAs of change scores); peer-rated kind was not significant but in the expected direction (d = .36). [→ Schonert-Reichl 2015](#schonert-reichl-2015)

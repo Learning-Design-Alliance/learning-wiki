@@ -69,7 +69,7 @@ Two further vision-of-science items of the satisfaction questionnaire: 67.3% aff
 ## Related Claims
 - [The article claims masterclasses help students see data as scientists see data through interaction with physicists during data analysis](masterclass-physicist-interaction-goal.md) — related
 - [Hands-on experimental work with historical instruments helps students construct knowledge from their own experience and learn the connected Physics and Chemistry better than usual school didactics, per the authors](hands-on-historical-instruments-construct-knowledge.md) — related
-- [Authors report greater student understanding of, and interest in, statistical tools with the smartphone-sensor home lab than with the traditional laboratory](didactic-advantages-smartphone-uncertainty-home-lab.md) — related
+- [Authors report that the smartphone-sensor home lab helps students understand statistical tools, and that students show more interest in it than in the traditional laboratory](didactic-advantages-smartphone-uncertainty-home-lab.md) — related
 - [Open-ended lab exercises that rely on students to determine which features are of physical interest provide insight into how experimental research is conducted and build experimental skills like note-taking](open-ended-unguided-analysis-builds-experimental-skills.md) — related
 - [Interviewed ADI students reported engaging in scientific practices such as identifying variables, finding patterns in data, and developing methods, while no comparison-group students did](interviews-adi-scientific-thinking-practices.md) — related
 - [Students rated interactions with researchers as useful and helpful for understanding the remote experiments](researcher-interaction-useful-remote-lab.md) — related

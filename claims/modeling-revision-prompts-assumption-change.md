@@ -9,7 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2016
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: daniel-l-reinholz-2016
     resource: "https://doi.org/10.1119/1.4961181"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` One student changed his definition of "fair" between the constant-velocity and uniform-acceleration versions, leading to very different mathematical approaches; another student kept the same head start across both models. [→ Daniel L. Reinholz 2016](#daniel-l-reinholz-2016)

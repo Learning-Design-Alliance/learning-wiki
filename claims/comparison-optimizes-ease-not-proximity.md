@@ -8,6 +8,7 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-28
 evidence_strength: moderate
+source_checked: 2026-12-22
 sources:
   - id: star-2009
     title: Star 2009
@@ -21,7 +22,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · no dated study recorded · not yet checked against its sources · not reviewed by a person
+> **Currency** · no dated study recorded · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Compare students used the trunc strategy more often than sequential students, though trunc use was not correlated with performance on any measure. [→ Star 2009](#star-2009)

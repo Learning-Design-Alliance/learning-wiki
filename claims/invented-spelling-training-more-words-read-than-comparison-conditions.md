@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2012
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: sénéchal-2012
     resource: "https://doi.org/10.1007/s11145-011-9310-2"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2012 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` After training, invented spelling children learned to read more words than children in the phoneme-segmentation and storybook-reading conditions (Cohen's d = .50). [→ Sénéchal 2012](#senechal-2012)

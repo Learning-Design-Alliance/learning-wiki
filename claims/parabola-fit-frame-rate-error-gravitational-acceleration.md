@@ -9,7 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2014
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: loo-kang-wee-2014
     resource: "https://doi.org/10.48550/arXiv.1408.5992"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
-> **Currency** · newest study 2014 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` In the free-fall video analysis, a Parabola Fit of y vs t from t = 0.000 to 0.267 s gave A = -2.317, implying g = -4.634 m/s2, which the author says was "probably" due to a video frame rate incorrectly understood by the student. [→ Loo Kang WEE 2014](#loo-kang-wee-2014)

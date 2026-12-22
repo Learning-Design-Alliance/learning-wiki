@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: borman-geoffrey-d-2019
     resource: "https://doi.org/10.1073/pnas.1820317116"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2`–`r3` · `q3`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In a structural equation model, well-being and behavior variables mediated the total intervention impact on GPA (z = 2.88, P = 0.004), with indirect effects of 80% of the total effect. [→ Borman Geoffrey D. 2019](#borman-geoffrey-d-2019)

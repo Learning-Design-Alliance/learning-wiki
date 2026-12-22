@@ -73,7 +73,7 @@ Adults (Experiment 1, N=207) and youth (Experiment 2, N=193) were each randomly 
 | [Seufert et al. 2025](https://doi.org/10.3389/fpsyg.2025.1480935) | q3 · causal · r2 | i2 · medium-to-large effect, η²=.09–.14 | this claim |
 | [Lively et al. 2023](https://doi.org/10.1177/00938548221093283) | q3 · causal · r2 | i0 · negligible effect for animation on top of a text/audio channel; d=−0.07 [−0.62, 0.48] (caption alone vs. animation+caption) | this claim |
 | Ceballos & Nutta 2022 | q2 · review · r2 | i? | [A practice article reports that the studies it cites found better post-test outcomes from ](multimedia-principle-words-and-pictures-outcomes.md) (supports) |
-| [Hahn and Klein 2025](https://doi.org/10.3389/fpsyg.2025.1544764) | q2 · causal · r1 | i2 · medium effect, d=0.40 | [Multiple representations improve learning](multiple-representations-improve-learning.md) (supports) |
+| [Hahn and Klein 2025](https://doi.org/10.3389/fpsyg.2025.1544764) | q2 · causal · r1 | i2 · d=0.40, which the authors call a small-sized effect | [Multiple representations improve learning](multiple-representations-improve-learning.md) (supports) |
 | [Rau 2017](https://doi.org/10.1007/s10648-016-9365-3) | q2 · review · r? | i? | [Multiple representations improve learning](multiple-representations-improve-learning.md) (supports) |
 | [Richard E. Mayer 2008](https://doi.org/10.1037/0003-066x.63.8.760) | q3 · theoretical · r3 | i3 | [Generative processing principles: words with pictures and conversational-style words impro](generative-processing-principles-mayer-2008.md) (supports) |
 | Alty 2002 | q3 · causal · r? | i? | [In one 37-student classroom experiment, learning scores differ across media combinations i](media-combinations-affect-recall-and-retention.md) (supports) |

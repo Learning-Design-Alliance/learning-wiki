@@ -31,5 +31,5 @@ Qiskit is an open-source software framework from IBM for developing, simulating,
 
 ## Key Sources
 - Gleydson Fernandes de Jesus, Maria Helo´ısa Fraga da Silva, Teonas Gonc¸alves Dourado Netto, Lucas Queiroz Galv˜ao, Frankle Gabriel de Oliveira Souza, and Clebson Cruz. (2021). Quantum Computing: an undergraduate approach using Qiskit. https://arxiv.org/abs/2101.11388
-- Singh, C., Asfaw, A., & Levy, J. (2021). Preparing students to be leaders of the quantum information revolution. https://physicstoday.aip.org/
+- Singh, C., Asfaw, A., & Levy, J. (2021). Preparing students to be leaders of the quantum information revolution. https://physicstoday.aip.org/. [doi:10.48550/arxiv.2111.06438](https://doi.org/10.48550/arxiv.2111.06438)
 - Janche Sang, Chansu Yu. (2025). Hands-on Quantum Programming Labs for EECS Students. arXiv. https://arxiv.org/abs/2308.14002

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Providing a syringe pump during e-Learning and instructing trainees to repeat the presented content does not improve procedural skills, knowledge, confidence, or assistance needs compared with e-Learning only
-description: Providing a syringe pump during e-Learning and instructing trainees to repeat the presented content does not improve procedural skills, knowledge, confidence, or assistance needs compared with e-Learning only
+title: Providing a syringe pump during e-Learning and instructing trainees to repeat the presented content showed no significant difference from e-Learning only in procedural skills, knowledge, confidence, or assistance needs, in one experiment
+description: Providing a syringe pump during e-Learning and instructing trainees to repeat the presented content showed no significant difference from e-Learning only in procedural skills, knowledge, confidence, or assistance needs, in one experiment
 id: concurrent-hands-on-repeat-no-benefit
 status: review
 generated:
@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: grundgeiger-2023
     resource: "https://doi.org/10.1007/s10459-022-10148-0"
@@ -29,11 +29,11 @@ sources:
     rigour: 2
 ---
 
-# Providing a syringe pump during e-Learning and instructing trainees to repeat the presented content does not improve procedural skills, knowledge, confidence, or assistance needs compared with e-Learning only
+# Providing a syringe pump during e-Learning and instructing trainees to repeat the presented content showed no significant difference from e-Learning only in procedural skills, knowledge, confidence, or assistance needs, in one experiment
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In Experiment 1, the e-Learning + hands-on group instructed to repeat content on the pump did not differ from the e-Learning only group in skills test performance (p = 0.128). [→ Grundgeiger 2023](#grundgeiger-2023)
@@ -47,7 +47,7 @@ Grundgeiger, T., Ertle, F., Diethei, D., Mengelkamp, C., & Held, V. (2023). Impr
 
 `q3 · i?` · `causal · r2`
 
-Randomized experiment with 47 nursing students comparing e-Learning + hands-on (repeating content on the pump during e-Learning) with e-Learning only; the skills test difference "was not significant, p = 0.128". The learning method × test interaction was also not significant, p = 0.705.
+Randomized experiment with 51 nursing students (47 analysed after four missed the follow-up test) comparing e-Learning + hands-on (repeating content on the pump during e-Learning) with e-Learning only; the skills test difference "was not significant, p = 0.128". The learning method × test interaction was also not significant, p = 0.705.
 
 > "Considering clinical skills, the difference between the e-Learning + hands-on group and the e-Learning only group (M = 0.71, SD = 0.14) was not significant, p = 0.128 (Fig. 2)."
 
@@ -63,6 +63,7 @@ Same Experiment 1 sample (47 nursing students), 14-item knowledge test analyzed 
 
 ## Discussion
 
+These are non-significant differences, not a demonstrated absence of effect: the authors powered the study to detect only a large effect (ηp2 = 0.140, about a 10% difference in skills performance), so a smaller benefit would not have been detected.
 
 ## Related Claims
 - [A structured procedure alternating short e-Learning units with separate hands-on exercises improves syringe pump skills test performance compared with e-Learning only, but the benefit is significant only immediately after learning](structured-alternating-hands-on-improves-skills.md) — related

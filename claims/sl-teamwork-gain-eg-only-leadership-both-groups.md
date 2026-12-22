@@ -9,7 +9,7 @@ generated:
   at: 2026-12-10
 evidence_strength: mixed
 newest_evidence: 2021
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: santos-rego-ma-2021
     title: Santos Rego MA 2021
@@ -35,7 +35,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r1`–`r2` · `q1`–`q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` All students increased their leadership scores, but only the SL participants significantly improved their teamwork skills and relationship with others. [→ Santos Rego MA 2021](#santos-rego-ma-2021)

@@ -48,4 +48,4 @@ Comparison of the course-type distribution of the PER research population (Fig. 
 - [PER in the US does almost no research on physics students in two-year colleges](per-neglects-two-year-colleges.md) — related
 - [PER studies identify self-efficacy opportunities differing by gender and factors affecting women's physical-science career choices (Sawtelle et al.; Hazari et al.)](per-self-efficacy-and-career-choice-factors.md) — related
 - [Only about one-third of introductory physics students give a clear, correct verbal interpretation of the ratio 21 mph per second](porsche-per-interpretation-difficulty.md) — related
-- [Research-based tutorials on Coulomb's law, superposition, symmetry and Gauss's law improve pre-/post-test performance in calculus-based introductory physics courses](electrostatics-tutorials-pre-post-gains.md) — related
+- [Scores rose from pre-test to post-test after research-based tutorials on Coulomb's law, superposition, symmetry and Gauss's law in calculus-based introductory physics courses (no untreated comparison)](electrostatics-tutorials-pre-post-gains.md) — related

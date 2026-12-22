@@ -177,3 +177,4 @@ Small randomized experimental studies (Mueller and Dweck 1998) cited under Recom
 - [Positive teacher feedback increases mastery and performance-approach goals and reduces performance-avoidance goals, while negative feedback does the reverse](positive-negative-feedback-goal-orientations.md) — related
 - [Children under salient task goals requested help for more unsolved puzzles than children under salient ego goals](task-goal-prompts-more-help-requests-than-ego-goal.md) — a narrower finding that bears on this claim
 - [Task-oriented students value and use deeper processing study strategies more than ego-oriented students](task-orientation-deep-processing-strategies-lepper-1988.md) — related
+- [Nudges can produce negative effects by crowding out motivation, pressurising individuals, or resting on poor mechanism understanding](nudge-negative-effects-conditions.md) — related

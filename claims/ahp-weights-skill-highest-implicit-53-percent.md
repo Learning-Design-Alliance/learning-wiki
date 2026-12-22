@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: yu-caixia-2026
     resource: "https://doi.org/10.1186/s12909-026-09876-3"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Skill had the highest first-level weight (0.405), followed by trait (0.268), self-concept (0.163), motivation (0.100), and knowledge (0.065); implicit dimensions accounted for 53% of total weight versus 47% for explicit ones. [→ Yu Caixia 2026](#yu-caixia-2026)

@@ -46,7 +46,8 @@ The study follows Goleman's (2005) EI framework, in which EI comprises five char
 3. **Monitor progress through goal-setting** (self-monitor): no wiki element named. Learners are taught to monitor their progress through goal-setting.
 
 ## Related Designs
-- 
+
+- [Gross's process model integrated with Control–Value Theory as the framework for teachable emotion regulation in EFL speaking](gross-cvt-integrated-emotion-regulation-framework-efl.md)
 
 ## Examples
 -

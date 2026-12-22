@@ -9,7 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: josé-francisco-jiménez-parra-2023
     resource: "https://doi.org/10.3390/ijerph20010595"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Post-test intergroup differences favoured the EG on planning (p = 0.013) but not verbal fluency (p = 0.110), although verbal fluency did improve within the EG from pre- to post-test (p = 0.003). [→ José Francisco Jiménez-Parra 2023](#jose-francisco-jimenez-parra-2023)

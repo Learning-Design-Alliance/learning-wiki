@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Research-based tutorials on Coulomb's law, superposition, symmetry and Gauss's law improve pre-/post-test performance in calculus-based introductory physics courses"
-description: "Research-based tutorials on Coulomb's law, superposition, symmetry and Gauss's law improve pre-/post-test performance in calculus-based introductory physics courses"
+title: "Scores rose from pre-test to post-test after research-based tutorials on Coulomb's law, superposition, symmetry and Gauss's law in calculus-based introductory physics courses (no untreated comparison)"
+description: "Scores rose from pre-test to post-test after research-based tutorials on Coulomb's law, superposition, symmetry and Gauss's law in calculus-based introductory physics courses (no untreated comparison)"
 id: electrostatics-tutorials-pre-post-gains
 status: review
 generated:
@@ -9,7 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: zeynep-isvan-and-chandralekha-singh-2016
     resource: "https://doi.org/10.48550/arXiv.1602.06369"
@@ -21,11 +21,11 @@ sources:
     rigour: 3
 ---
 
-# Research-based tutorials on Coulomb's law, superposition, symmetry and Gauss's law improve pre-/post-test performance in calculus-based introductory physics courses
+# Scores rose from pre-test to post-test after research-based tutorials on Coulomb's law, superposition, symmetry and Gauss's law in calculus-based introductory physics courses (no untreated comparison)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Matched pre-/post-test average percentage scores rose substantially for each of the five tutorials (three classes for Tutorials I, III and IV; one class for Tutorials II and V, whose pre-tests were not given in the other classes) (e.g., Tutorial I class 1: 53% to 90%). [→ Zeynep Isvan and Chandralekha Singh 2016](#zeynep-isvan-and-chandralekha-singh-2016)

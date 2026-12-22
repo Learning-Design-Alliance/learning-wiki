@@ -50,3 +50,4 @@ Derived from the workshop's thematic analysis: three researchers collaboratively
 - [Ethical decision-making about AI emerges as tensions and contradictions negotiated across ecological levels](ethical-ai-decision-negotiated-across-levels.md) — a broader claim this one bears on
 - [Teachers perceive 20 distinct ethical tensions across five online language-teaching methods in AI-driven classes](twenty-ethical-tensions-five-methods.md) — related
 - [Barach argues game-based learning needs more pedagogical rigor, scaffolding integration, and learner accountability through design](need-pedagogical-rigor-learning-games.md) — related
+- [Nudging interventions in education often have positive effects on education-related decisions](nudging-education-often-positive-effects.md) — related

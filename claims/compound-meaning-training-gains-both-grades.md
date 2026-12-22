@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-22
 sources:
   - id: tsesmeli-sn-2017
     title: Tsesmeli SN 2017
@@ -22,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Both experimental groups improved significantly on the meaning of compounds from pre- to post-test (the author attributes this to the intervention, but no control group's meaning post-test is reported, so the gain cannot be attributed to it), with Grade 1 gaining 27.70 and Grade 2 gaining 21.51 percentage points. [→ Tsesmeli SN 2017](#tsesmeli-sn-2017)

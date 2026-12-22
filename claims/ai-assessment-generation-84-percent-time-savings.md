@@ -9,7 +9,7 @@ generated:
   at: 2026-12-17
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: kiyan-tsunami-carlos-2026
     resource: "https://doi.org/10.2196/86309"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Total AI-assisted processing time including expert review was 772.3 seconds per segment versus an estimated 4956 seconds for manual development, an 84.4% time saving. [→ Kiyan Tsunami Carlos 2026](#kiyan-tsunami-carlos-2026)

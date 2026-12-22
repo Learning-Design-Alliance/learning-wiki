@@ -9,6 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-22
 sources:
   - id: brandon-pardi-2026
     resource: "https://doi.org/10.48550/arxiv.2606.15572"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` In a satisfaction survey of 22 previous capstone students, three themes dominated team-assignment priorities: interesting topic, preferred teammates, and skill/career alignment. [→ Brandon Pardi 2026](#brandon-pardi-2026)

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Student GenAI use patterns shifted across assessments: Learning and Formatting dominated under purpose-specific use, while Feedback became the dominant use (66.7%) under open use"
-description: "Student GenAI use patterns shifted across assessments: Learning and Formatting dominated under purpose-specific use, while Feedback became the dominant use (66.7%) under open use"
+title: "Student GenAI use patterns shifted across assessments: Learning and Formatting dominated under purpose-specific use, and under open use Learning dominated the second assessment (83.3%) before Feedback became the dominant use (66.7%) in the third"
+description: "Student GenAI use patterns shifted across assessments: Learning and Formatting dominated under purpose-specific use, and under open use Learning dominated the second assessment (83.3%) before Feedback became the dominant use (66.7%) in the third"
 id: genai-use-functions-shift-toward-feedback-across-assessments
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-22
 sources:
   - id: zachery-quince-and-emily-faulconer-2026
     resource: "https://doi.org/10.1186/s40594-026-00651-w"
@@ -28,11 +29,11 @@ sources:
     rigour: "?"
 ---
 
-# Student GenAI use patterns shifted across assessments: Learning and Formatting dominated under purpose-specific use, while Feedback became the dominant use (66.7%) under open use
+# Student GenAI use patterns shifted across assessments: Learning and Formatting dominated under purpose-specific use, and under open use Learning dominated the second assessment (83.3%) before Feedback became the dominant use (66.7%) in the third
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r?` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In Assessment 1 (Purpose-Specific Use), student usage was dominated by Learning (54.5%) and Formatting (40.9%). [→ Zachery Quince and Emily Faulconer 2026](#zachery-quince-and-emily-faulconer-2026)
@@ -46,7 +47,7 @@ Zachery Quince and Emily Faulconer. (2026). Student GenAI use under changing ins
 
 `q2 · i?` · `qualitative · r?`
 
-Qualitative content analysis of 120+ student declarations in the physics case study, coded into four functional categories; A1 was an oral presentation under a purpose-specific policy.
+Qualitative content analysis of students' GenAI-use declarations in the physics case study (31 submissions for A1, 31 for A2 and 36 for A3; the methods describe "120 + unique GenAI use cases", the results 23 unique uses), coded into four functional categories; A1 was an oral presentation under a purpose-specific policy.
 
 > "In Assessment 1 ('Purpose-Specific' Use), student usage was dominated by Learning (54.5%) and Formatting (40.9%)."
 

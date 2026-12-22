@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Error rates in audited clinical practice were lower after DBSS than after traditional teaching across the three core procedures
-description: Error rates in audited clinical practice were lower after DBSS than after traditional teaching across the three core procedures
+title: In audited clinical practice, the three most error-prone checklist items in each of three core procedures occurred less often after DBSS than after traditional teaching
+description: In audited clinical practice, the three most error-prone checklist items in each of three core procedures occurred less often after DBSS than after traditional teaching
 id: dbss-reduces-clinical-practice-error-rates
 status: review
 generated:
@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: ma-yanli-2026
     resource: "https://doi.org/10.1186/s12909-026-09098-7"
@@ -37,16 +37,16 @@ sources:
     rigour: 1
 ---
 
-# Error rates in audited clinical practice were lower after DBSS than after traditional teaching across the three core procedures
+# In audited clinical practice, the three most error-prone checklist items in each of three core procedures occurred less often after DBSS than after traditional teaching
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person
 > **Design limits** · Ma Yanli 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-05)
 
 ## Subclaims
 `q2 i?` For equal case volumes per phase, error rates fell after DBSS, e.g. failure to perform the Allen test in arterial catheterization fell from 259 of 291 cases (89%) to 76 of 291 (26%), χ² test p < 0.001. [→ Ma Yanli 2026](#ma-yanli-2026)
-`q2 i?` Audits covered 291 arterial catheterization, 229 intubation assistance and 96 spinal anesthesia assistance cases per instructional model, analyzed at case level with χ² tests. [→ Ma Yanli 2026 (2)](#ma-yanli-2026-2)
+`q2 i?` Audits covered 291 arterial catheterization, 229 intubation assistance and 96 spinal anesthesia assistance cases per instructional model, analyzed at case level with χ² tests; the article reports the three most error-prone checklist items per procedure, not an overall error rate. [→ Ma Yanli 2026 (2)](#ma-yanli-2026-2)
 
 ## Evidence
 
@@ -66,7 +66,7 @@ Ma Yanli, Li Han, Zhang Huan, Gao Fengli, Ma Xiaobei. (2026). Defect-based scena
 
 `q2 · i?` · `causal · r1`
 
-Case-level audit using a hybrid model of live observation and operating-room video review, with equal case counts per phase: "arterial catheterization (291 cases for each instructional model)", intubation assistance 229 and spinal anesthesia assistance 96 per model.
+Case-level audit using a hybrid model of live observation and operating-room video review, with equal case counts per phase: "arterial catheterization (291 cases for each instructional model)", intubation assistance 229 and spinal anesthesia assistance 96 per model. Table 3 reports only the three most error-prone checklist items per procedure (each significantly lower after DBSS); it gives no overall error rate per procedure.
 
 > "The results of the clinical practice quality assessments: arterial catheterization (291 cases for each instructional model), endotracheal intubation assistance (229 cases for each instructional model), and spinal anesthesia assistance (96 cases for each instructional model)."
 

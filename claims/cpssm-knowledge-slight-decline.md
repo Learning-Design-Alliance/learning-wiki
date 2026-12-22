@@ -46,7 +46,7 @@ Descriptive pre-post comparison of the 20-item parallel-form anatomy MCQ reporte
 
 ## Related Claims
 - [Participation in the CPSSM module was associated with modest pre-post gains in problem-solving accuracy, significant overall and largest among students with high baseline metacognitive awareness](cpssm-gains-problem-solving-accuracy.md) — related
-- [Students with high baseline metacognitive awareness reported higher self-perceived creativity than moderately aware peers, with no between-group differences in problem-solving, strategy use, group metacognition, or knowledge](cpssm-high-mai-higher-self-perceived-creativity.md) — related
+- [Students with high baseline metacognitive awareness reported higher self-perceived creativity than moderately aware peers, with no statistically significant between-group differences in problem-solving, strategy use, group metacognition, or knowledge](cpssm-high-mai-higher-self-perceived-creativity.md) — related
 - [Knowledge gains persisted one month post-intervention despite a slight decline, remaining above pre-intervention levels](knowledge-gains-persisted-one-month-post-intervention.md) — related
 - [Knowledge gains from both Jigsaw and traditional teaching persist to three months, with a small decline from post-intervention](knowledge-retention-three-months-both-methods.md) — related
 - [PGY3 residents' knowledge decreased slightly from pre- to postsimulation on acute variceal hemorrhage (84.6% to 81.3%) and nonvariceal GI bleed treatment (100% to 96.9%)](pgy3-knowledge-slight-decrease.md) — related

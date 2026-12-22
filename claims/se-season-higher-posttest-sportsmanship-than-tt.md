@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: rafael-burgueño-jesús-medina-casaubón-2020
     resource: "https://doi.org/10.3390/ijerph17030837"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2020 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` At post-test, significant multivariate effects favored the Sport Education group over the Traditional Teaching group on the five sportsmanship orientations (Pillai's trace = 0.38, η2p = 0.38). [→ Rafael Burgueño; Jesús Medina-Casaubón 2020](#rafael-burgueno-jesus-medina-casaubon-2020)

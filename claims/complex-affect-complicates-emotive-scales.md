@@ -8,13 +8,13 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-17
 evidence_strength: weak
-newest_evidence: 2015
-source_checked: 2026-12-05
-recheck_by: 2018
+newest_evidence: 2016
+source_checked: 2026-12-22
+recheck_by: 2019
 sources:
-  - id: jacob-t-stanley-2015
+  - id: jacob-t-stanley-2016
     resource: "https://doi.org/10.1119/perc.2016.pr.079"
-    title: "Jacob T. Stanley, Dimitri R. Dounas-Frazer, Laura Kiepura, and H. J. Lewandowski. (2015). Investigating student ownership of projects in an upper-division physics lab course. [doi:10.1119/perc.2016.pr.079](https://doi.org/10.1119/perc.2016.pr.079)"
+    title: "Jacob T. Stanley, Dimitri R. Dounas-Frazer, Laura Kiepura, and H. J. Lewandowski. (2016). Investigating student ownership of projects in an upper-division physics lab course. *2016 Physics Education Research Conference Proceedings*, 336-339. [doi:10.1119/perc.2016.pr.079](https://doi.org/10.1119/perc.2016.pr.079)"
     author: Jacob T. Stanley, Dimitri R. Dounas-Frazer, Laura Kiepura, and H. J. Lewandowski
     q: 2
     i: "?"
@@ -26,16 +26,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2018**: tool and model accuracy changes quickly
+> **Currency** · newest study 2016 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2019**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` Students expressed both frustration and excitement within single affective episodes (e.g., feeling drained during a stalled mode-lock search and ecstatic upon finding one), so emotional evolution does not fit a single affective category. [→ Jacob T. Stanley 2015](#jacob-t-stanley-2015)
+`q3 i?` Students expressed both frustration and excitement within single affective episodes (e.g., feeling drained during a stalled mode-lock search and ecstatic upon finding one), so emotional evolution does not fit a single affective category. [→ Jacob T. Stanley 2016](#jacob-t-stanley-2016)
 
 ## Evidence
 
-### Jacob T. Stanley 2015
+### Jacob T. Stanley 2016
 
-Jacob T. Stanley, Dimitri R. Dounas-Frazer, Laura Kiepura, and H. J. Lewandowski. (2015). Investigating student ownership of projects in an upper-division physics lab course. [doi:10.1119/perc.2016.pr.079](https://doi.org/10.1119/perc.2016.pr.079)
+Jacob T. Stanley, Dimitri R. Dounas-Frazer, Laura Kiepura, and H. J. Lewandowski. (2016). Investigating student ownership of projects in an upper-division physics lab course. *2016 Physics Education Research Conference Proceedings*, 336-339. [doi:10.1119/perc.2016.pr.079](https://doi.org/10.1119/perc.2016.pr.079)
 
 `q2 · i?` · `qualitative · r2`
 

@@ -49,7 +49,7 @@ Quasi-experimental pretest-posttest study of 53 preschoolers in Taitung, Taiwan,
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Repeated read-aloud with embedded Q&A teaching or EF activities improves preschoolers' oral comprehension more than repeated read-aloud alone](embedded-read-aloud-improves-oral-comprehension.md) — related
+- [Repeated read-aloud combined with vocabulary teaching and embedded Q&A or EF activities improved preschoolers' oral comprehension more than repeated read-aloud alone](embedded-read-aloud-improves-oral-comprehension.md) — related
 - [Neither embedded Q&A teaching nor embedded EF activities significantly improves preschoolers' inferential comprehension relative to read-aloud alone](embedded-read-aloud-no-inferential-comprehension-gain.md) — related
 - [The two embedded interventions did not differ significantly from each other on any oral language outcome](qa-and-ef-embeddings-equally-effective.md) — related
 - [Preschoolers learn almost no challenging vocabulary from hearing stories without embedded lessons](storybook-exposure-alone-little-learning.md) — related

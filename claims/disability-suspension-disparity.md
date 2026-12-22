@@ -51,7 +51,7 @@ CRDC analysis disaggregating suspension rates by disability status and race (Fig
 |---|---|---|---|
 | [Leung-Gagné 2022](https://doi.org/10.54300/235.277) | q2 · associational · r2 | i? | this claim |
 | Arnold 2025 | q2 · qualitative · r2 | i? | [Students with disabilities are overrepresented in school discipline: 16 percent of enrollm](disability-discipline-overrepresentation-suspension-expulsion.md) (supports) |
-| [Cardichon 2019](https://doi.org/10.33682/a3vc-nfcx) | q2 · review · r1 | i? | [Students of color and students with disabilities are disproportionately suspended and refe](disproportionate-discipline-students-of-color-disabilities.md) (supports) |
+| Cardichon 2019 | q2 · review · r1 | i? | [Students of color and students with disabilities are disproportionately suspended and refe](disproportionate-discipline-students-of-color-disabilities.md) (supports) |
 | [DePaoli 2025](https://doi.org/10.54300/808.437) | q2 · review · r2 | i? | [Black students and students with disabilities are disproportionately referred for behavior](bta-referral-disparities-black-students-disabilities.md) (supports) |
 | Stephen Lipscomb 2017 | q2 · associational · r? | i? | [Youth with an IEP experience bullying and suspension at higher rates and are less engaged ](iep-youth-bullying-suspension-engagement.md) (supports) |
 | Albert Y. Liu 2018 | q2 · associational · r? | i? | [Grade retention, suspensions, and expulsions among youth with an IEP showed little change ](iep-youth-discipline-retention-little-change-decade.md) (qualifies) |

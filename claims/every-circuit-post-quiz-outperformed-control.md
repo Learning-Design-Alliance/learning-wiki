@@ -9,7 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: weak
 newest_evidence: 2016
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: gryczka-et-al-2016
     resource: "http://dx.doi.org/10.3926/jotse.191"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After a pre-quiz showing nearly identical baseline knowledge (70.37% experimental vs 70.83% control), the experimental group using the online module scored 70.37% on the post-quiz while the control group scored 66.67%. [→ Gryczka et al. 2016](#gryczka-et-al-2016)

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: wang-2026
     resource: "https://doi.org/10.2139/ssrn.7585318"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q4`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q4 i?` After a second assigned opportunity to use CAiSEY, students' voluntary contribution counts rose in the next session and across all future sessions (intention-to-treat β2 = 0.091 and 0.112 contributions per session); the qualifying-use (IV) estimate across all future sessions, β2 = 0.227, is roughly 31% of the sample mean of 0.73 contributions per session. [→ Wang 2026](#wang-2026)

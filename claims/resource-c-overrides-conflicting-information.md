@@ -9,10 +9,11 @@ generated:
   at: 2026-11-21
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-22
 sources:
   - id: jonan-rohi-s-plueger-2026
     resource: "https://doi.org/10.1103/6tn7-klxh"
-    title: "Jonan-Rohi S. Plueger, Bethany R. Wilcox, Steven J. Pollock, and Gina Passante. (2026). Can a CNOT Gate Affect the Control Qubit? Student Resources for Understanding CNOT and Entanglement. [doi:10.1103/6tn7-klxh](https://doi.org/10.1103/6tn7-klxh)"
+    title: "Jonan-Rohi S. Plueger, Bethany R. Wilcox, Steven J. Pollock, and Gina Passante. (2026). Can a controlled-not gate affect the control qubit? Student resources for understanding controlled-not. Physical Review Physics Education Research, 22(2), 020145. [doi:10.1103/6tn7-klxh](https://doi.org/10.1103/6tn7-klxh)"
     author: Jonan-Rohi S. Plueger, Bethany R. Wilcox, Steven J. Pollock, and Gina Passante
     q: 2
     i: "?"
@@ -20,7 +21,7 @@ sources:
     rigour: 2
   - id: jonan-rohi-s-plueger-2026-2
     resource: "https://doi.org/10.1103/6tn7-klxh"
-    title: "Jonan-Rohi S. Plueger, Bethany R. Wilcox, Steven J. Pollock, and Gina Passante. (2026). Can a CNOT Gate Affect the Control Qubit? Student Resources for Understanding CNOT and Entanglement. [doi:10.1103/6tn7-klxh](https://doi.org/10.1103/6tn7-klxh)"
+    title: "Jonan-Rohi S. Plueger, Bethany R. Wilcox, Steven J. Pollock, and Gina Passante. (2026). Can a controlled-not gate affect the control qubit? Student resources for understanding controlled-not. Physical Review Physics Education Research, 22(2), 020145. [doi:10.1103/6tn7-klxh](https://doi.org/10.1103/6tn7-klxh)"
     author: Jonan-Rohi S. Plueger, Bethany R. Wilcox, Steven J. Pollock, and Gina Passante
     q: 2
     i: "?"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
-> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Twelve of 29 students invoked the resource that CNOT does not change the control qubit unprompted in Question 2, arriving at least initially at an incorrect conclusion. [→ Jonan-Rohi S. Plueger 2026](#jonan-rohi-s-plueger-2026)
@@ -42,7 +43,7 @@ sources:
 
 ### Jonan-Rohi S. Plueger 2026
 
-Jonan-Rohi S. Plueger, Bethany R. Wilcox, Steven J. Pollock, and Gina Passante. (2026). Can a CNOT Gate Affect the Control Qubit? Student Resources for Understanding CNOT and Entanglement. [doi:10.1103/6tn7-klxh](https://doi.org/10.1103/6tn7-klxh)
+Jonan-Rohi S. Plueger, Bethany R. Wilcox, Steven J. Pollock, and Gina Passante. (2026). Can a controlled-not gate affect the control qubit? Student resources for understanding controlled-not. Physical Review Physics Education Research, 22(2), 020145. [doi:10.1103/6tn7-klxh](https://doi.org/10.1103/6tn7-klxh)
 
 `q2 · i?` · `qualitative · r2`
 
@@ -52,7 +53,7 @@ Think-aloud interview analysis of Question 2; the article reports "twelve studen
 
 ### Jonan-Rohi S. Plueger 2026 (2)
 
-Jonan-Rohi S. Plueger, Bethany R. Wilcox, Steven J. Pollock, and Gina Passante. (2026). Can a CNOT Gate Affect the Control Qubit? Student Resources for Understanding CNOT and Entanglement. [doi:10.1103/6tn7-klxh](https://doi.org/10.1103/6tn7-klxh)
+Jonan-Rohi S. Plueger, Bethany R. Wilcox, Steven J. Pollock, and Gina Passante. (2026). Can a controlled-not gate affect the control qubit? Student resources for understanding controlled-not. Physical Review Physics Education Research, 22(2), 020145. [doi:10.1103/6tn7-klxh](https://doi.org/10.1103/6tn7-klxh)
 
 `q2 · i?` · `qualitative · r2`
 

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2015
+source_checked: 2026-12-22
 sources:
   - id: sissi-l-li-2015
     resource: "https://doi.org/10.48550/arXiv.1411.5738"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q1`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` A peer instructor's end-of-class summary records that in Spring 2013, 18 of 53 students wanted LT answers and 20 of 53 disliked the Lecture-Tutorials; instructors reported less resistance after their explicit debriefing changes (an instructor report, not a measured outcome). [→ Sissi L. Li 2015](#sissi-l-li-2015)

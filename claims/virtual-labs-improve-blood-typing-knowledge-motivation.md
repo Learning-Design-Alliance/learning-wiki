@@ -9,7 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: owolabi-joshua-o-2025
     resource: "https://doi.org/10.1186/s12909-025-07819-y"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In one study included in this scoping review (Soraya et al., 2022, Indonesia), first-year medical students' assessment scores rose significantly after virtual laboratory simulations for medical biochemistry (p<0.0001 Wilcoxon signed rank test), with cognitive and motivational benefits reported in surveys; the vLABs were not compared with in-person laboratory teaching. [→ Owolabi Joshua O. 2025](#owolabi-joshua-o-2025)

@@ -62,3 +62,5 @@ Same quasi-experiment, declarative final exam: ANOVA significant with printed ef
 ## Related Claims
 - [Sign-language-only video tutorials are more effective than captions only or the combination for deaf students' acquisition of procedural content](sign-only-best-procedural-deaf-video.md) — related
 - [Combining sign language and captions simultaneously is the least effective delivery method for both declarative and procedural content in this study](combined-sign-captions-least-effective.md) — related
+- [Captions benefit D/deaf and hearing children equally, with no interaction between hearing status and captioning](captions-benefit-deaf-and-hearing-children-equally.md) — related
+- [Watching captioned videos improves reading skills in hearing children learning to read](captions-improve-reading-skills-hearing-children.md) — related

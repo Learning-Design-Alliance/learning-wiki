@@ -9,7 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: daniel-e-reichart-2021
     resource: "https://doi.org/10.1119/10.0007416"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r?` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Once obvious factors such as expected grade and career plans were controlled for, Skynet-based observing experiences significantly improved STEM attitudes, while traditional telescope labs, non-telescope labs, and in-class activities known to yield learning gains did not have a similar effect. [→ Daniel E. Reichart 2021](#daniel-e-reichart-2021)

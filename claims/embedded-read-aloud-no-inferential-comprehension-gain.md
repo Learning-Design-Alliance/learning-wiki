@@ -48,7 +48,7 @@ ANCOVA on the inferential comprehension test for young children in the 53-child 
 - [Inferencing](../learner-variables/inferencing.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Repeated read-aloud with embedded Q&A teaching or EF activities improves preschoolers' oral comprehension more than repeated read-aloud alone](embedded-read-aloud-improves-oral-comprehension.md) — related
+- [Repeated read-aloud combined with vocabulary teaching and embedded Q&A or EF activities improved preschoolers' oral comprehension more than repeated read-aloud alone](embedded-read-aloud-improves-oral-comprehension.md) — related
 - [Repeated read-aloud with embedded Q&A teaching or EF activities improves preschoolers' receptive vocabulary more than repeated read-aloud alone](embedded-read-aloud-improves-receptive-vocabulary.md) — related
 - [The two embedded interventions did not differ significantly from each other on any oral language outcome](qa-and-ef-embeddings-equally-effective.md) — related
 - [Embedded comprehension lessons did not improve story comprehension relative to story exposure alone](no-comprehension-effect-asc.md) — related

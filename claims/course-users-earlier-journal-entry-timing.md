@@ -49,3 +49,4 @@ Exploratory analysis of notification reliance among the 157 active participants:
 - [The example-based course increased perceived competence, but neither the course nor the assistant had a significant effect on perceived choice or pressure](course-increases-perceived-competence-journaling.md) — related
 - [The LLM-based journaling assistant shows no significant effect on students' intrinsic motivation for creating a learning journal](journaling-assistant-no-intrinsic-motivation-effect.md) — related
 - [Both the course and the assistant increase behavioral engagement, measured as characters written per journaling prompt](course-and-assistant-increase-writing-engagement.md) — related
+- [Student use of reporting systems is low (around 30% of students on average), and notification-based systems see higher use than static systems](low-student-use-notifications-increase-use.md) — related

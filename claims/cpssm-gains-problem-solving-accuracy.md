@@ -9,7 +9,7 @@ generated:
   at: 2026-12-17
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: charmode-sundip-hemant-2026
     resource: "https://doi.org/10.1186/s12909-026-10157-2"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Across the cohort, problem-solving accuracy improved from pre-test to post-test (MD = 1.48, p < 0.001). [→ Charmode Sundip Hemant 2026](#charmode-sundip-hemant-2026)
@@ -69,6 +69,6 @@ Within the same paired pre-post analysis by baseline metacognitive band (Table 4
 
 ## Related Claims
 - [No significant post-test differences in problem-solving accuracy across self-perceived creativity levels or between metacognitive awareness categories](cpssm-no-posttest-differences-sscs-mai.md) — reports the opposite
-- [Students with high baseline metacognitive awareness reported higher self-perceived creativity than moderately aware peers, with no between-group differences in problem-solving, strategy use, group metacognition, or knowledge](cpssm-high-mai-higher-self-perceived-creativity.md) — related
+- [Students with high baseline metacognitive awareness reported higher self-perceived creativity than moderately aware peers, with no statistically significant between-group differences in problem-solving, strategy use, group metacognition, or knowledge](cpssm-high-mai-higher-self-perceived-creativity.md) — related
 - [Female students significantly outperformed male students in problem-solving accuracy at both pre-test and post-test, with no gender differences in metacognitive or collaborative measures](cpssm-female-advantage-problem-solving.md) — related
 - [Objective anatomy knowledge scores declined slightly from pre- to post-intervention in both metacognitive awareness groups](cpssm-knowledge-slight-decline.md) — related

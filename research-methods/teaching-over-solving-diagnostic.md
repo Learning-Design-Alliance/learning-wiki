@@ -27,7 +27,7 @@ The article proposes a lightweight diagnostic that reaggregates public tutoring 
 
 - [Solving-oriented and pedagogy-oriented composite scores on the public MathTutorBench leaderboard are only moderately correlated (Pearson 0.421, Spearman 0.690)](../claims/solving-pedagogy-composites-moderately-correlated-mathtutorbench.md) [+M]
 - [In the public TutorBench sample, agency-oriented rubric criteria are most concentrated in the active-learning use case (agency-dimension density 0.720, agency-skill density 0.411)](../claims/tutorbench-rubrics-encode-agency-active-learning-highest.md) [+M]
-- [Tutors with Tutor CoPilot access use more understanding-fostering strategies (e.g., prompting students to explain) and rely less on giving away answers than control tutors](../claims/tutor-copilot-shifts-tutors-toward-understanding-fostering-strategies.md) [+M]
+- [Tutors with Tutor CoPilot access prompted students to explain more, and encouraged them generically less, than control tutors; less answer-giving appeared only in secondary analyses](../claims/tutor-copilot-shifts-tutors-toward-understanding-fostering-strategies.md) [+M]
 - [Model scale alone does not induce Socratic behavior: unaligned Qwen-72B achieves 0% scaffolding effectiveness and 96.7% keyword leakage](../claims/scale-alone-does-not-induce-socratic-behavior.md) [~W]
 
 ## Related Research Methods

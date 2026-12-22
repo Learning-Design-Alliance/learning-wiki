@@ -45,7 +45,7 @@ The authors recommend "a stress management intervention strategy with an REE-dri
 - [The stress reduction achieved by the REE program was maintained at 3-month follow-up, with treatment-group scores remaining far below control-group scores](../claims/ree-stress-reduction-maintained-followup.md) [+W]
 - [Religious education undergraduates showed very high baseline perceived stress with no significant difference between treatment and control groups before the intervention](../claims/ree-trial-high-baseline-stress-equivalent-groups.md) [+W]
 - [A 10-week REE program delivered via WhatsApp significantly reduced perceived stress at post-test among religious education undergraduates compared with a control group](../claims/ree-whatsapp-reduces-stress-posttest-religious-education-undergraduates.md) [+W]
-- [Within the treatment group, perceived stress dropped significantly from pre-test to post-test and remained stable from post-test to follow-up](../claims/ree-within-group-stress-change-sustained.md) [+W]
+- [Within the treatment group, perceived stress dropped significantly from pre-test to post-test, with no significant further change from post-test to follow-up](../claims/ree-within-group-stress-change-sustained.md) [+W]
 
 ## Related Strategies
 

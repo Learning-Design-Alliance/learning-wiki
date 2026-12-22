@@ -149990,5 +149990,89 @@
  "learner-difference\t1 SD above-mean HTKS-EF\tmean HTKS-EF": {
   "label": "higher vs mean HTKS-EF",
   "treatment_is_a": true
+ },
+ "?\tDM instructional strategy\tother instructional strategy (unnamed)": {
+  "label": "DM instructional strategy vs other instructional strategy",
+  "treatment_is_a": true
+ },
+ "?\tEarly Intervention in Reading®\tnot stated": {
+  "label": "Early Intervention in Reading vs no/other intervention",
+  "treatment_is_a": true
+ },
+ "?\tIE courses\tT courses": {
+  "label": "IE courses vs T courses",
+  "treatment_is_a": true
+ },
+ "?\tadvanced quantum mechanics instruction\t?": {
+  "label": "Advanced quantum mechanics instruction vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "?\tall three Reversi conditions\tnot stated": {
+  "label": "Reversi conditions vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "?\tbasics of systems thinking and conceptual modeling\t?": {
+  "label": "Systems thinking and conceptual modeling instruction vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "?\tchange in cardiorespiratory fitness\tnot stated": {
+  "label": "Change in cardiorespiratory fitness vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "?\tclassroom activity\tnot stated": {
+  "label": "Classroom activity vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "?\tcollaborative virtual and remote laboratories\tnot stated": {
+  "label": "Collaborative virtual and remote laboratories vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "?\tcourse participants\tcourse non-completers": {
+  "label": "Course participants vs non-completers",
+  "treatment_is_a": true
+ },
+ "?\tcourse participants\tnon-participants": {
+  "label": "Course participants vs non-participants",
+  "treatment_is_a": true
+ },
+ "?\texperimental condition\tcontrol condition": {
+  "label": "Experimental condition vs control condition",
+  "treatment_is_a": true
+ },
+ "?\thands-on QIST approaches\tnot stated": {
+  "label": "Hands-on QIST approaches vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "?\tmathematics interventions\tcomparison groups": {
+  "label": "Mathematics interventions vs comparison groups",
+  "treatment_is_a": true
+ },
+ "?\tmisleading recommendations\tcorrect recommendations": {
+  "label": "Misleading recommendations vs correct recommendations",
+  "treatment_is_a": true
+ },
+ "?\tone administration method\tanother administration method": {
+  "label": "One administration method vs another administration method",
+  "treatment_is_a": true
+ },
+ "?\tprogram without objectives\tother instructional-event groups": {
+  "label": "Program without objectives vs other instructional-event groups",
+  "treatment_is_a": true
+ },
+ "?\tquantum description of light instruction\tpre-instruction baseline": {
+  "label": "Quantum description of light instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "?\treported experimental condition\tcomparison condition": {
+  "label": "Experimental condition vs comparison condition",
+  "treatment_is_a": true
+ },
+ "?\tthe treatment used\t?": {
+  "label": "Treatment vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "?\tvoice\tnot stated": {
+  "label": "Voice vs unspecified comparison",
+  "treatment_is_a": true
  }
 }

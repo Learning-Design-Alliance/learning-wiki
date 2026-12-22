@@ -9,7 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: moderate
 newest_evidence: 2010
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: feldstein-david-a-2010
     resource: "https://doi.org/10.1186/1472-6920-10-59"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2010 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2010 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Randomized residents attending the workshop showed no significant difference in EBM test scores from controls at PGY-2 or PGY-3, before or after ANCOVA adjustment for baseline. [→ Feldstein David A 2010](#feldstein-david-a-2010)

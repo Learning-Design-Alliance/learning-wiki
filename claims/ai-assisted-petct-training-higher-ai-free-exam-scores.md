@@ -9,7 +9,7 @@ generated:
   at: 2026-12-17
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: zhang-shuo-2026
     resource: "https://doi.org/10.2196/100375"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q4`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q4 i?` Undergraduate medical imaging students trained with an AI-assisted PET/CT platform achieved a higher median total score on a 30-point AI-free case analysis examination than students trained on a conventional workstation. [→ Zhang Shuo 2026](#zhang-shuo-2026)

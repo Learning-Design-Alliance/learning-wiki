@@ -30,5 +30,5 @@ The article describes the development process distinguishing good concept invent
 
 ## Key Sources
 - Madsen, McKagan, and Sayre. (2016). Best Practices for Administering Concept Inventories. American Association of Physics Teachers, College Park, MD. https://www.physport.org/assessments. [doi:10.1119/1.5011826](https://doi.org/10.1119/1.5011826)
-- McKagan, S. B., Perkins, K. K., & Wieman, C. E. (2010). The Design and Validation of the Quantum Mechanics Conceptual Survey. https://arxiv.org/abs/1007.2015
+- McKagan, S. B., Perkins, K. K., & Wieman, C. E. (2010). The Design and Validation of the Quantum Mechanics Conceptual Survey. https://arxiv.org/abs/1007.2015. [doi:10.1103/physrevstper.6.020121](https://doi.org/10.1103/physrevstper.6.020121)
 - Adrian Madsen, Sam McKagan, and Eleanor C. Sayre. (2016). Resource Letter RBAI-1: Research-based Assessment Instruments in Physics and Astronomy. American Association of Physics Teachers, College Park, MD. https://physport.org/assessments

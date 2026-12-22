@@ -83,5 +83,5 @@ Same LMM: "The Time × VG2 interaction was small and non-significant, Estimate =
 
 
 ## Related Claims
-- [PAIR-C scaffolding shows mixed evidence for deep understanding and reduced misconceptions in emergent-phenomena instruction](pair-c-scaffolding-shows-mixed-evidence-for-emergent-phenomena-instruction.md) — related
+- [PAIR-C scaffolding improved near transfer and, by the authors' account, deep understanding and misconception reduction in emergent-phenomena instruction](pair-c-scaffolding-shows-mixed-evidence-for-emergent-phenomena-instruction.md) — related
 - [Synthetic competence improved significantly in the annotation and text-only groups but not in the video-only group](stage2-synthesis-annotation-and-writing-gains-video-only-null.md) — related

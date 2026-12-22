@@ -32,7 +32,7 @@ QUEUE_DIR = WIKI_ROOT / "eval" / "runs" / "queues"
 PMC_S3 = "https://pmc-oa-opendata.s3.amazonaws.com"  # scripts/eval/pmc_aws.py S3_BASE
 
 UNIVERSES = ("pmc-teaching-trials", "arxiv-education-research", "eric-intervention-studies",
-             "openalex-education-syntheses-trials")
+             "openalex-education-syntheses-trials", "openalex-hci-learning")
 
 
 def entry(m, universe):

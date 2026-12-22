@@ -9,7 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2014
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: farris-2014
     resource: "https://doi.org/10.48550/arXiv.1403.3790"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2014 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Two middle school students came to a joint understanding of the modeling goal by shifting across and negotiating the perspectives of the object in motion, the computational agent, the other student, and the graphs. [→ Farris 2014](#farris-2014)

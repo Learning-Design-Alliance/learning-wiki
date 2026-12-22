@@ -9,7 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: tjønnås-maria-suong-2022
     resource: "https://doi.org/10.1186/s12909-022-03841-6"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q3`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In a 28-day randomized controlled trial during surgeons' daily life including procedures with patients, mean stress score declined significantly for the intervention group but not the control group. [→ Tjønnås Maria Suong 2022](#tjnnas-maria-suong-2022)

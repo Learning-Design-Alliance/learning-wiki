@@ -64,7 +64,7 @@ Experiment 2 (56 participants) replicated the confidence decline, "p < 0.001; η
 
 
 ## Related Claims
-- [Providing a syringe pump during e-Learning and instructing trainees to repeat the presented content does not improve procedural skills, knowledge, confidence, or assistance needs compared with e-Learning only](concurrent-hands-on-repeat-no-benefit.md) — related
+- [Providing a syringe pump during e-Learning and instructing trainees to repeat the presented content showed no significant difference from e-Learning only in procedural skills, knowledge, confidence, or assistance needs, in one experiment](concurrent-hands-on-repeat-no-benefit.md) — related
 - [The structured alternating hands-on procedure does not improve knowledge or confidence in operating the pump compared with e-Learning only](structured-hands-on-no-knowledge-confidence-benefit.md) — related
 - [Gains in patient-centered communication competence are retained at 6-week follow-up regardless of teaching method](pcc-gains-retained-six-week-follow-up.md) — related
 - [Two versions of a retrieval-practice intervention left students with equal declarative metacognitive knowledge about retrieval practice, which declined over three weeks regardless of version](declarative-knowledge-no-version-difference-declines.md) — related

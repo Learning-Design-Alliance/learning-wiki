@@ -9,7 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: dimitri-r-dounas-frazer-2015
     resource: "https://doi.org/10.1119/perc.2015.pr.021"
@@ -25,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In think-aloud interviews, pairs of junior-level physics students engaged in Model Construction, Prediction, Comparison, and Proposal while troubleshooting a faulty circuit, demonstrating model-based reasoning throughout the process. [→ Dimitri R. Dounas-Frazer 2015](#dimitri-r-dounas-frazer-2015)
+`q2 i?` In a 90-second think-aloud excerpt analysed in detail, one pair of junior-level physics students engaged in Model Construction, Prediction, Comparison, and Proposal while troubleshooting a faulty circuit; the authors present this pair as an example of model-based reasoning throughout the troubleshooting process. [→ Dimitri R. Dounas-Frazer 2015](#dimitri-r-dounas-frazer-2015)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Dimitri R. Dounas-Frazer, Kevin L. Van De Bogart, MacKenzie R. Stetzer, and H. J
 
 `q2 · i?` · `qualitative · r3`
 
-Qualitative Interaction Analysis of think-aloud interviews in which 4 pairs of physics majors from each of two institutions (16 students total) diagnosed and repaired a faulty inverting cascade amplifier. The summary states the study demonstrated "model-based reasoning throughout the troubleshooting process."
+Qualitative Interaction Analysis of think-aloud interviews in which 4 pairs of physics majors from each of two institutions (16 students total) were asked to diagnose and repair a faulty inverting cascade amplifier. The detailed analysis is of a 90-second excerpt from one pair's interview, which the authors present as an example: applying the EMF to that pair, they conclude that students engage in "model-based reasoning throughout the troubleshooting process."
 
 > "We applied the EMF to an activity in which a pair of students troubleshot a malfunctioning electronic circuit, demonstrating that students engage in model-based reasoning throughout the troubleshooting process."
 

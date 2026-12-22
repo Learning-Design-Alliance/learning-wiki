@@ -9,6 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2020
+source_checked: 2026-12-22
 sources:
   - id: k-nikolopoulos-2020
     resource: "https://doi.org/10.1088/1361-6552/ab6952"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Feedback indicated that having live music and especially choosing the music themselves was extremely powerful and was thought to be the cornerstone of students taking ownership of the final product. [→ K. Nikolopoulos 2020](#k-nikolopoulos-2020)

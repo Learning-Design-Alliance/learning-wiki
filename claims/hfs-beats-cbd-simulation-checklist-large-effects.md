@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: moliterno-nathalia-veiga-2024
     resource: "https://doi.org/10.1016/j.jped.2024.03.007"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2024 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` The HFS group performed significantly better than the CBD group in all checklist dimensions with large effect sizes (Hedges g 1.15 to 2.20), except correct diagnosis in the first scenario and anamnesis in the second scenario (the article's summary sentence says "both scenarios", but its detailed results say the first). [→ Moliterno Nathalia Veiga 2024](#moliterno-nathalia-veiga-2024)
@@ -38,7 +38,7 @@ Moliterno Nathalia Veiga, Paravidino Vitor Barreto, Robaina Jaqueline Rodrigues,
 
 `q2 · i3` · `causal · r1`
 
-Quasi-experimental study of 33 medical interns (HFS n=18, CBD n=15) in a Brazilian private medical school; post-intervention OSCE-type simulation activity scored by two independent raters with standardized checklists, analyzed with linear and logistic regressions adjusting for student ranking. The article reports large effect sizes, "Hedges g varying from 1.15 to 2.20".
+Quasi-experimental study of 33 medical interns (HFS n=18, CBD n=15) in a Brazilian private medical school; post-intervention OSCE-type simulation activity scored by two independent raters with standardized checklists, analyzed with linear and logistic regressions adjusting for student ranking. The article reports large effect sizes, "Hedges g varying from 1.15 to 2.20". Its sentence on the adjusted models (quoted below) excepts correct diagnosis "in both scenarios", but its crude post-intervention results and its discussion say correct diagnosis showed no difference only in the first scenario, so the second-scenario diagnosis did differ there; the article is inconsistent on this point.
 
 > "The HFS group performed significantly better than the CBD group in all dimensions with large effect sizes (Hedges g varying from 1.15 to 2.20), except in correct diagnosis in both scenarios and anamnesis in the second scenario."
 

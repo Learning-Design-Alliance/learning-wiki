@@ -44,7 +44,7 @@ This strategy operationalizes disciplinary authenticity in course materials: rat
 
 - [About half of the analyzed questions used mathematics and physics for biologically authentic sense-making of organisms, a use differing from typical physics-course uses of the same tools](../claims/biologically-authentic-sense-making-prevalent.md) [+W]
 - [In the studied organismal biology course, instructors' uses of mathematics and physics fell into four categories: recalling, synthesizing data, calculating, and making sense of biological phenomena](../claims/four-categories-math-physics-use-biology-course.md) [+W]
-- [A typical IPLS exam problem can be physically authentic yet not biologically authentic, because it does not require using physics tools for biological ends](../claims/physically-authentic-not-biologically-authentic.md) [+W]
+- [An IPLS exam problem used to illustrate how such courses typically use physics tools can be physically authentic yet not biologically authentic, because it does not require using physics tools for biological ends](../claims/physically-authentic-not-biologically-authentic.md) [+W]
 - [Students' epistemologies about math-physics-biology connections can shift through biologically authentic instruction, though many introductory biology students initially see no connection](../claims/student-epistemology-shifts-interdisciplinary-biology.md) [+W]
 - [In a reformed introductory biology course, instructors used equations as referents for reasoning about biological systems rather than for problem-solving with precise answers, unlike typical introductory physics use](../claims/biology-equations-as-referents-not-problem-solving.md) [+W]
 

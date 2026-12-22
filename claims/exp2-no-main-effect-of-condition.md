@@ -69,7 +69,7 @@ Intent-to-treat hierarchical linear model (Model 2) with 395 Algebra I students 
 - [Prior knowledge significantly predicted algebra posttest scores and learning gains, with high-prior-knowledge students scoring higher and low-prior-knowledge students gaining more](prior-knowledge-moderates-algebra-outcomes.md) — related
 - [Order of worked examples and problem solving had no significant effect on application and transfer scores in experimental design or graphing](we-ps-sequence-no-effect-inquiry-competencies.md) — related
 - Example-based assignments improve procedural performance for students in high-minority classrooms — reports the opposite
-- [Prediction activities yield larger pretest-to-posttest learning gains than worked example or tell-then-practice activities in a genetics course](prediction-activities-largest-learning-gains-genetics.md) — related
+- [Questions on topics taught with prediction activities showed larger pretest-to-posttest gains than those taught with worked examples or tell-then-practice in a genetics course](prediction-activities-largest-learning-gains-genetics.md) — related
 - [Mere assignment of LLM feedback availability (ITT) did not significantly improve posttest performance](itt-availability-no-significant-effect.md) — related
 - [In Experiment 2, low prior knowledge students improved more in the worked-example condition than higher prior knowledge peers](prior-knowledge-moderates-worked-example-benefit.md) — related
 - [On the problem solving posttest, condition and grade main effects were statistically significant while the grade by condition interaction was not](drawing-condition-grade-main-effects-problem-solving.md) — related

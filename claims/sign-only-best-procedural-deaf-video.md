@@ -64,3 +64,4 @@ Procedural final exam in the same study: ANOVA significant with printed effect s
 - [Combining sign language and captions simultaneously is the least effective delivery method for both declarative and procedural content in this study](combined-sign-captions-least-effective.md) — related
 - [DHH students' communication preferences partly predict which multimedia tutorial features they attend to](dhh-communication-preference-predicts-feature-attention.md) — related
 - [Interviewed deaf students confirmed the quantitative findings and reported preferring video-based learning over traditional face-to-face instruction](interviews-confirm-video-preference-deaf.md) — related
+- [Captions benefit D/deaf and hearing children equally, with no interaction between hearing status and captioning](captions-benefit-deaf-and-hearing-children-equally.md) — related

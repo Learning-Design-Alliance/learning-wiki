@@ -9,7 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: chao-ming-yang-tzu-fan-hsu-2017
     resource: "https://doi.org/10.5430/ijhe.v6n2p188"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students taught with narrative theory scored significantly higher on total poster design score than control students taught by the case method (M 84.87 vs 81.20, F(1, 88) = 7.89, p = .009). [→ Chao-Ming Yang & Tzu-Fan Hsu 2017](#chao-ming-yang-tzu-fan-hsu-2017)

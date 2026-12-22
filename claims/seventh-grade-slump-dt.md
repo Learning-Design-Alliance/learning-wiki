@@ -9,10 +9,10 @@ generated:
   at: 2026-10-21
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 recheck_by: 2026
 sources:
-  - id: said-metwaly-2019
+  - id: said-metwaly-2021
     resource: "https://doi.org/10.1007/s10648-020-09547-9"
     title: "Said-Metwaly, S., Fernández-Castilla, B., Kyndt, E., Van den Noortgate, W., & Barbot, B. (2021). Does the Fourth-Grade Slump in Creativity Actually Exist? A Meta-Analysis of the Development of Divergent Thinking in School-Age Children and Adolescents. Educational Psychology Review, 33(1), 275–298. https://scholar.google.com/scholar?q=Does+the+Fourth-Grade+Slump+in+Creativity+Actually+Exist [doi:10.1007/s10648-020-09547-9](https://doi.org/10.1007/s10648-020-09547-9)"
     author: "Said-Metwaly, S., Fernández-Castilla, B., Kyndt, E., Van den Noortgate, W., & Barbot, B."
@@ -26,14 +26,14 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2026: baselines and conditions change
+> **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2026: baselines and conditions change
 
 ## Subclaims
-`q3 i?` Overall DT shows a significant drop from Grade 6 to Grade 7, and this slump is also observed at the DT indicator level. [→ Said-Metwaly 2019](#said-metwaly-2019)
+`q3 i?` Overall DT shows a significant drop from Grade 6 to Grade 7, and this slump is also observed at the DT indicator level. [→ Said-Metwaly 2021](#said-metwaly-2021)
 
 ## Evidence
 
-### Said-Metwaly 2019
+### Said-Metwaly 2021
 
 Said-Metwaly, S., Fernández-Castilla, B., Kyndt, E., Van den Noortgate, W., & Barbot, B. (2021). Does the Fourth-Grade Slump in Creativity Actually Exist? A Meta-Analysis of the Development of Divergent Thinking in School-Age Children and Adolescents. Educational Psychology Review, 33(1), 275–298. https://scholar.google.com/scholar?q=Does+the+Fourth-Grade+Slump+in+Creativity+Actually+Exist [doi:10.1007/s10648-020-09547-9](https://doi.org/10.1007/s10648-020-09547-9)
 

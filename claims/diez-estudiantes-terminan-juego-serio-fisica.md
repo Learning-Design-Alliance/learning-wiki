@@ -9,7 +9,6 @@ generated:
   at: 2026-11-20
 evidence_strength: weak
 newest_evidence: 2024
-source_checked: 2026-12-17
 sources:
   - id: pacheco-gonzález-2024
     resource: "https://doi.org/10.67458/re2024a554348"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r?` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` En dos grupos pequeños (el artículo no da el número de estudiantes), estudiantes sin experiencia previa de programación fueron capacitados en alrededor de 9 semanas (sesiones 3-11) y crearon el juego serio en alrededor de 20 semanas; la evaluación final reporta 100% de eficiencia terminal del proyecto, con calificaciones de 93 ±7. [→ Pacheco-González 2024](#pacheco-gonzalez-2024)
