@@ -1,0 +1,586 @@
+# Contract view of principles/distributed-cognition.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--distributed-cognition
+view: principle/distributed-cognition
+role: principle
+revision: 956e80e2d136ec7113e51c9aa07202796163eb3f
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  task_size:
+    dimension: goal
+    premise: context
+    field: element_interactivity
+    local: true
+    domain:
+    - fits-one-learner
+    - exceeds-one-learner
+    source:
+      anchor: Fitting the design to a situation
+      quote: Whether the task is too large for one person. Distribution earns its cost only when one learner cannot hold or
+        do the whole task in the time.
+  outcome_target:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - system-performance
+    - unaided-capability
+    - both
+    source:
+      anchor: Objective and learner-valued goal
+      quote: The designer's objective is either a working system (a team or learner that performs well with its aids) or individual
+        capability that survives removing them, at a stated horizon; say which.
+  target_parts_unaided:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - named
+    - not-named
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If both, name the parts each learner must be able to do unaided.
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: novice learners lean on external structure that advanced learners may not need
+  learner_age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `child` (primary age)
+  aid_use:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - under-use
+    - calibrated
+    - over-use
+    - unknown
+    source:
+      anchor: Observation, state and explanation
+      quote: which aids each learner used on which item
+  representation:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - laid-out
+    - blank-template
+    - graphical
+    - textual
+    - none
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Give the group one external representation that carries the shared memory.
+  aid_boundary:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - bounded-support
+    - open-collaboration
+    - no-aid
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: bounds the tool (hints and checks, no finished answers)
+  prediction_feedback:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Before learners use a reminder, a calculator, a reference sheet or an AI assistant on a practice item, ask them
+        to predict whether they would get it right unaided; after the item, show them how they actually did unaided and with
+        the aid.
+  unaided_check:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Observation, state and explanation
+      quote: which aids each learner used on which item, whether they predicted their own unaided performance and how accurately,
+        what the shared representation showed at the end, which role each person held, and how each learner did on the unaided
+        check.
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Conditional relationship
+      quote: and on the horizon.
+  sessions:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - single-session
+    - multi-session
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A default arc for a unit of four to six sessions
+entry:
+  all:
+  - slot: task_size
+    in:
+    - exceeds-one-learner
+  - slot: outcome_target
+    in:
+    - system-performance
+    - unaided-capability
+    - both
+constraints:
+  outcome-must-be-stated:
+    kind: normative
+    require:
+      slot: outcome_target
+      in:
+      - system-performance
+      - unaided-capability
+      - both
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Decide which outcome counts before dividing the work.
+actions:
+  decide-outcome-before-division:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      any:
+      - slot: outcome_target
+        in:
+        - both
+      - slot: target_parts_unaided
+        in:
+        - named
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Decide which outcome counts before dividing the work.
+    evidence:
+    - claim: effects-with-versus-effects-of-computer
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome_target
+        in:
+        - system-performance
+        - unaided-capability
+        - both
+    next_observation: Record whether success is the team's or system's performance with every aid present, the individual's
+      performance alone afterwards, or both.
+  assign-load-and-keep-critical-parts:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - task_size
+      - outcome_target
+      - target_parts_unaided
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: List what has to be remembered, tracked, computed, decided and checked.
+    guard:
+      all:
+      - slot: task_size
+        in:
+        - exceeds-one-learner
+      - slot: outcome_target
+        in:
+        - unaided-capability
+        - both
+      - slot: target_parts_unaided
+        in:
+        - named
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Keep with each learner what step 1 says must be done unaided; put the rest outside the head.
+    evidence:
+    - claim: chunking-reduces-working-memory-load
+      marker: ~S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: task_size
+        in:
+        - exceeds-one-learner
+    - claim: bounded-beats-open-week8-independent-outcomes
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: aid_boundary
+        in:
+        - bounded-support
+    next_observation: Record what each learner, external representation, tool or teammate carries.
+  use-shared-representation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: task_size
+        in:
+        - exceeds-one-learner
+      - slot: representation
+        in:
+        - laid-out
+        - blank-template
+        - graphical
+        - textual
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Give the group one external representation that carries the shared memory.
+    evidence:
+    - claim: gd-tool-higher-quality-representations
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: representation
+        in:
+        - graphical
+    - claim: item-quantity-quality-tradeoff-representations
+      marker: ~W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: representation
+        in:
+        - laid-out
+        - blank-template
+        - graphical
+        - textual
+    next_observation: Record what the shared representation showed at the end and which role each person held.
+  calibrate-offloading:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - aid_use
+      - prediction_feedback
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: whether they predicted their own unaided performance and how accurately
+    guard:
+      all:
+      - slot: aid_use
+        in:
+        - over-use
+        - under-use
+        - unknown
+      - slot: prediction_feedback
+        in:
+        - present
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Train the decision to rely on an aid.
+    evidence:
+    - claim: metacognitive-feedback-reduces-reminder-bias
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        all:
+        - slot: prediction_feedback
+          in:
+          - present
+        - slot: learner_age
+          in:
+          - adult
+    - claim: metacognitive-feedback-reduces-llm-answer-offloading-improves-unaided-performance
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        all:
+        - slot: prediction_feedback
+          in:
+          - present
+        - slot: learner_age
+          in:
+          - adult
+    next_observation: Compare the learner's prediction with how they actually did unaided and with the aid.
+  check-with-aids-removed:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - unaided_check
+      - outcome_target
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: End each session with one or two items, or one step of the task, done alone with the shared representation
+          and tools out of reach
+    guard:
+      all:
+      - slot: outcome_target
+        in:
+        - unaided-capability
+        - both
+      - slot: unaided_check
+        in:
+        - present
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Check each learner with the aids removed.
+    evidence:
+    - claim: bounded-beats-open-week8-independent-outcomes
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome_target
+        in:
+        - unaided-capability
+        - both
+    - claim: reminder-accuracy-unaffected-by-framing
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: unaided_check
+        in:
+        - present
+    next_observation: Record each learner's unaided performance and what aids were used in between.
+  fade-external-structure:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    guard:
+      all:
+      - slot: outcome_target
+        in:
+        - unaided-capability
+        - both
+      - slot: sessions
+        in:
+        - multi-session
+      - slot: unaided_check
+        in:
+        - present
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Fade the external structure across sessions, and move learners on by the unaided check.
+    next_observation: Record whether the learner or group passes the unaided check in two consecutive sessions.
+  keep-job-artifact:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: outcome_target
+        in:
+        - system-performance
+      - slot: representation
+        in:
+        - laid-out
+        - blank-template
+        - graphical
+        - textual
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 'If step 1 names only system performance (a team procedure where the checklist stays in use at work), do not
+        fade the representation: fade the teacher''s prompting and keep the artifact.'
+    next_observation: Evaluate the team's product with every aid in place.
+exits:
+  system-performance-checked:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The system was judged with every aid present; this does not assert unaided capability.
+    records:
+    - outcome_target: system-performance
+      unaided_check: absent
+  unaided-capability-checked:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The learner passed the local unaided check at the stated horizon; this is not a general mastery claim.
+    records:
+    - outcome_target: unaided-capability
+      unaided_check: present
+  alternate-route:
+    kind: alternate_route
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move a learner or group to the next stage once they pass the unaided check in two consecutive sessions
+  note: The page gives a two-consecutive-session advancement condition but no overall session, attempt or time limit.
+diagnoses:
+- observation: Group product is strong; most members fail the unaided check
+  rivals:
+  - The representation or one member carried the reasoning
+  - The unaided item differs from the task more than intended
+  - The aids were used as substitutes, not duplicates
+  discriminating: Ask each member to explain one entry of the representation unaided; give a matched unaided item with only
+    the template's headings visible.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask each member to explain one entry of the representation unaided; give a matched unaided item with only the template's
+      headings visible.
+- observation: A learner uses the aid on every item, including ones they solve unaided
+  rivals:
+  - Low confidence rather than low skill
+  - Habit
+  - The aid is cheaper than the effort
+  discriminating: Ask for a prediction before an item and compare it with their unaided result; repeat after feedback.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for a prediction before an item and compare it with their unaided result; repeat after feedback.
+- observation: Strong in-session unaided check, weak a week later
+  rivals:
+  - Little consolidation
+  - The check came straight after aided practice
+  discriminating: Re-test at the delay with a new item and record what aids were used in between.
+  source:
+    anchor: Observation, state and explanation
+    quote: Strong in-session unaided check, weak a week later
+gaps:
+- The present evidence sets no rule for how much to distribute.
+- The present evidence sets no group size.
+- The present evidence sets no fading schedule.
+- The page gives no overall session, attempt or time limit for the loop.
+- No study recorded in the wiki compares distributing a task across people, roles or shared representations with individual
+  work.
+- No threshold is stated for the amount of work that must remain with each learner.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an over-large task with an unaided-capability objective, named critical parts, bounded tool
+    support, prediction feedback, a shared representation and a multi-session unit.'
+  values:
+    task_size: exceeds-one-learner
+    outcome_target: unaided-capability
+    target_parts_unaided: named
+    learner_expertise: novice
+    learner_age: adolescent
+    aid_use: over-use
+    representation: laid-out
+    aid_boundary: bounded-support
+    prediction_feedback: present
+    unaided_check: present
+    horizon: delayed
+    sessions: multi-session
+  expect:
+    decide-outcome-before-division: evidence-supported-in-scope
+    assign-load-and-keep-critical-parts: evidence-supported-in-scope
+    use-shared-representation: evidence-supported-in-scope
+    calibrate-offloading: extrapolated
+    check-with-aids-removed: evidence-supported-in-scope
+    fade-external-structure: untested-default
+    keep-job-artifact: excluded
+- id: system-performance-brief
+  label: 'Invented opposing test brief: a workplace team must perform with its checklist and colleague present, with system
+    performance as the objective.'
+  values:
+    task_size: exceeds-one-learner
+    outcome_target: system-performance
+    target_parts_unaided: not-named
+    learner_expertise: intermediate
+    learner_age: adult
+    aid_use: calibrated
+    representation: laid-out
+    aid_boundary: bounded-support
+    prediction_feedback: absent
+    unaided_check: absent
+    horizon: immediate
+    sessions: multi-session
+  expect:
+    decide-outcome-before-division: excluded
+    assign-load-and-keep-critical-parts: excluded
+    use-shared-representation: evidence-supported-in-scope
+    calibrate-offloading: excluded
+    check-with-aids-removed: excluded
+    fade-external-structure: excluded
+    keep-job-artifact: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the task size, outcome, unaided target, aid use, representation, feedback, check
+    and horizon.
+  values: {}
+  expect:
+    decide-outcome-before-division: elicit
+    assign-load-and-keep-critical-parts: elicit
+    use-shared-representation: elicit
+    calibrate-offloading: elicit
+    check-with-aids-removed: elicit
+    fade-external-structure: elicit
+    keep-job-artifact: elicit
+criterion:
+  match:
+  - outcome_target
+  - target_parts_unaided
+  - horizon
+  source:
+    anchor: Objective and learner-valued goal
+    quote: individual capability that survives removing them, at a stated horizon; say which

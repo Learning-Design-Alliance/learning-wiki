@@ -1,0 +1,481 @@
+# Contract view of principles/minimize-errors-for-precision-and-associations.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--minimize-errors-for-precision-and-associations
+view: principle/minimize-errors-for-precision-and-associations
+role: principle
+revision: f21ecd7a1efb0c9de83db91f58f7aacf4cf2fb59
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  target_kind:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    source:
+      anchor: Conditional relationship
+      quote: Two kinds of target fall under it. Response precision is a performance that has to come within a tolerance
+  learner_expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: For a learner who is novice on this specific target
+  starting_response:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - low
+    - high
+    source:
+      anchor: Fitting the design to a situation
+      quote: before any teaching, how many of ten items (or how many of ten attempts within the final tolerance) does the
+        learner get right unaided?
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Conditional relationship
+      quote: Whether the result holds at delayed-retention depends on how fast the cues come away
+  expected_outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - skill-performance
+    - delayed-retention
+    - conceptual-understanding
+    source:
+      anchor: Conditional relationship
+      quote: is expected to produce accurate unaided performance
+  correction_timing:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Conditional relationship
+      quote: Errors that do occur are corrected at once with the correct response.
+  cue_support:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - full
+    - fading
+    - none
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Start with a cue that makes the correct answer near-certain, then remove it in steps.
+  unaided_check:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Fitting the design to a situation
+      quote: when must the learner produce the response, with what aids, and how will that be checked?
+  population_age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are young children (child)
+entry:
+  all:
+  - slot: target_kind
+    in:
+    - verbal-association
+    - procedure
+    - complex-skill
+  - slot: unaided_check
+    in:
+    - present
+constraints:
+  target_scope:
+    kind: normative
+    require:
+      slot: target_kind
+      in:
+      - verbal-association
+      - procedure
+      - complex-skill
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Keep the approach to precision and associations.
+  unaided_readiness:
+    kind: normative
+    require:
+      slot: unaided_check
+      in:
+      - present
+    source:
+      anchor: Fitting the design to a situation
+      quote: Judge readiness only on unaided, uncued responses at the start of a session
+actions:
+  error-minimize-novice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: false
+    observation:
+      reads:
+      - learner_expertise
+      - starting_response
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: The learner's starting response on these items.
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - novice
+      - slot: starting_response
+        in:
+        - low
+      - slot: target_kind
+        in:
+        - verbal-association
+        - procedure
+        - complex-skill
+    source:
+      anchor: Conditional relationship
+      quote: instruction that keeps responses almost always correct
+    evidence:
+    - claim: minimal-guidance-less-effective-for-novices
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: learner_expertise
+        in:
+        - novice
+    next_observation: Measure the learner's unaided response at the stated horizon.
+  mediator-for-associations:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - target_kind
+      - learner_expertise
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Give each new item a mediator the learner already knows
+    guard:
+      all:
+      - slot: target_kind
+        in:
+        - verbal-association
+      - slot: learner_expertise
+        in:
+        - novice
+        - intermediate
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Give each new item a mediator the learner already knows
+    evidence:
+    - claim: mnemonic-instruction-improves-recall-for-students-with-disabilities
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: target_kind
+        in:
+        - verbal-association
+    next_observation: Check unaided recall of the pairing at the stated horizon.
+  fade-cues:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - cue_support
+      - horizon
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: then remove it in steps
+    guard:
+      all:
+      - slot: cue_support
+        in:
+        - full
+        - fading
+      - slot: horizon
+        in:
+        - delayed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Start with a cue that makes the correct answer near-certain, then remove it in steps.
+    evidence:
+    - claim: less-initial-retrieval-support-produces-better-retention
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: horizon
+        in:
+        - delayed
+    next_observation: Re-test unaided at the start of a later session.
+  correct-every-error:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - correction_timing
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Correct every error at once with the correct response, then bring the item back.
+    guard:
+      all:
+      - slot: correction_timing
+        in:
+        - immediate
+      - slot: target_kind
+        in:
+        - verbal-association
+        - procedure
+        - complex-skill
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Correct every error at once with the correct response, then bring the item back.
+    evidence:
+    - claim: feedback-enhances-retrieval-practice
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: target_kind
+        in:
+        - verbal-association
+    next_observation: Re-present the item two or three items later and record the response.
+  use-productive-failure:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - target_kind
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: 'If unstated, ask: is there a single correct response (or a tolerance) for each item, or must the learner explain
+          or apply an idea to new cases?'
+    guard:
+      all:
+      - slot: target_kind
+        in:
+        - concept
+        - principle
+      - slot: expected_outcome
+        in:
+        - conceptual-understanding
+    source:
+      anchor: Fitting the design to a situation
+      quote: Do not use this design; let learners attempt problems first and teach from their attempts
+    evidence:
+    - claim: productive-failure-improves-conceptual-learning
+      marker: ~S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: target_kind
+        in:
+        - concept
+        - principle
+    next_observation: Observe the learner's attempts before instruction and compare conceptual understanding or transfer.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Unaided response within the stated tolerance, or unaided recall of the pairing, at the stated horizon.
+    records:
+    - unaided_check: present
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: The target is a concept or principle, so the page directs the design elsewhere.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page does not establish the learner's unaided performance at the stated horizon.
+loop:
+  nontermination_possible: true
+  note: The page gives proposals for fading and progression but does not establish a general stop rule for the instructional
+    loop.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: An association item retires from daily practice when it is recalled unaided, first time, at the start of two
+        separate sessions at least a day apart
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: a precision target is met when 8 of 10 attempts fall within the final tolerance at the start of a session, before
+        any warm-up
+diagnoses:
+- observation: Correct with the cue, wrong as soon as it is removed
+  rivals:
+  - The cue carried the answer
+  - The cue was removed in too large a step
+  - The mediator was never linked to the meaning
+  discriminating: Remove only part of the cue on the next presentation; ask the learner to say the mediator, then the answer.
+  source:
+    anchor: Observation, state and explanation
+    quote: Remove only part of the cue on the next presentation; ask the learner to say the mediator, then the answer.
+- observation: Precision improves within a session, then is back to the old spread at the start of the next
+  rivals:
+  - Little consolidation
+  - The band was narrowed faster than the learner could keep
+  - Fatigue at the end of the previous session
+  discriminating: Start the next session one band wider and measure; compare the first five attempts of each session across
+    a week.
+  source:
+    anchor: Observation, state and explanation
+    quote: Start the next session one band wider and measure; compare the first five attempts of each session across a week.
+- observation: Accurate in practice, inaccurate on the real task
+  rivals:
+  - Practice items differ from the real ones
+  - Time pressure or an audience
+  - The cue was present in practice
+  discriminating: Give one real-task attempt with no cue at the start of the next session and note the conditions.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give one real-task attempt with no cue at the start of the next session and note the conditions.
+gaps:
+- No claim in the wiki tests this relationship with human learners.
+- The tolerance-contraction half has no claim behind it here at all.
+- The present evidence establishes no starting band, no step size, no error rate and no rule for when to remove a cue.
+- No general dose, threshold or stop rule is established for the design.
+- Whether the result holds at delayed-retention depends on how fast the cues come away.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a novice learner acquires new word pairings, starts with low unaided accuracy, receives immediate
+    correction, and needs delayed unaided recall.'
+  values:
+    target_kind: verbal-association
+    learner_expertise: novice
+    starting_response: low
+    horizon: delayed
+    expected_outcome: delayed-retention
+    correction_timing: immediate
+    cue_support: fading
+    unaided_check: present
+  expect:
+    error-minimize-novice: evidence-supported-in-scope
+    mediator-for-associations: evidence-supported-in-scope
+    fade-cues: evidence-supported-in-scope
+    correct-every-error: evidence-supported-in-scope
+    use-productive-failure: excluded
+- id: concept-opposing-brief
+  label: 'Invented opposing test brief: a learner must understand a new concept and transfer it to new problems.'
+  values:
+    target_kind: concept
+    learner_expertise: novice
+    starting_response: low
+    horizon: delayed
+    expected_outcome: conceptual-understanding
+    correction_timing: delayed
+    cue_support: full
+    unaided_check: present
+  expect:
+    error-minimize-novice: refuse
+    mediator-for-associations: refuse
+    fade-cues: refuse
+    correct-every-error: refuse
+    use-productive-failure: refuse
+- id: advanced-brief
+  label: 'Invented opposing test brief: an advanced learner already responds accurately without aids on a precise target.'
+  values:
+    target_kind: procedure
+    learner_expertise: advanced
+    starting_response: high
+    horizon: immediate
+    expected_outcome: skill-performance
+    correction_timing: immediate
+    cue_support: none
+    unaided_check: present
+  expect:
+    error-minimize-novice: excluded
+    mediator-for-associations: excluded
+    fade-cues: excluded
+    correct-every-error: extrapolated
+    use-productive-failure: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the target, learner expertise, starting response, horizon, correction timing and
+    check conditions.
+  values: {}
+  expect:
+    error-minimize-novice: elicit
+    mediator-for-associations: elicit
+    fade-cues: elicit
+    correct-every-error: elicit
+    use-productive-failure: elicit
+criterion:
+  match:
+  - target_kind
+  - horizon
+  - unaided_check
+  source:
+    anchor: Objective and learner-valued goal
+    quote: The designer's objective is usually an unaided response within a stated tolerance, or unaided recall of a set of
+      pairings, at a stated horizon.

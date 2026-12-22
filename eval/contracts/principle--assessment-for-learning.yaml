@@ -1,0 +1,505 @@
+# Contract view of principles/assessment-for-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--assessment-for-learning
+view: principle/assessment-for-learning
+role: principle
+revision: 425e426271313a1d045161dfcde08daae5a7db1b
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: in `pre-k-12` or `postsecondary` settings
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are novices, or the tasks are unfamiliar
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - general-achievement
+    - assessment-accuracy
+    - persistence
+    - conceptual-understanding
+    source:
+      anchor: Conditional relationship
+      quote: The expected change is in `general-achievement`
+  criteria_shared:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - shown-before-attempt
+    - not-shown
+    source:
+      anchor: Conditional relationship
+      quote: the learner and the teacher share the criteria the response is read against
+  stakes:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - low
+    - graded-or-high
+    source:
+      anchor: Fitting the design to a situation
+      quote: whether the evidence will be graded or counted
+  revision_step:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Conditional relationship
+      quote: a revision, regrouping or reteaching step can follow before the summative judgement
+  learner_self_assessment:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - used
+    - not-used
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners will judge their own work against criteria
+  self_assessment_training:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - trained-or-checked
+    - not-trained
+    source:
+      anchor: Fitting the design to a situation
+      quote: Train self-assessment with modelling examples before relying on it, and check self-ratings against scored work
+  next_action:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - planned
+    - not-planned
+    source:
+      anchor: Observation, state and explanation
+      quote: No usable next action was planned
+  response:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - partial-understanding-revealed
+    - uncertainty-hidden
+    source:
+      anchor: Conditional relationship
+      quote: under conditions that make revealing partial understanding safe
+constraints:
+  shared-criteria:
+    kind: normative
+    require:
+      slot: criteria_shared
+      in:
+      - shown-before-attempt
+    source:
+      anchor: Conditional relationship
+      quote: the learner and the teacher share the criteria the response is read against
+  revision-before-judgement:
+    kind: normative
+    require:
+      slot: revision_step
+      in:
+      - available
+    source:
+      anchor: Conditional relationship
+      quote: a revision, regrouping or reteaching step can follow before the summative judgement
+  usable-next-action:
+    kind: normative
+    require:
+      slot: next_action
+      in:
+      - planned
+    source:
+      anchor: Observation, state and explanation
+      quote: No usable next action was planned
+actions:
+  gather-evidence-and-revise:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - response
+      - criteria_shared
+      - stakes
+      - revision_step
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: Record what was observed (a response to a named task, a self-rating, a revision, a silence) with its conditions
+    guard:
+      all:
+      - slot: criteria_shared
+        in:
+        - shown-before-attempt
+      - slot: stakes
+        in:
+        - low
+      - slot: revision_step
+        in:
+        - available
+      - slot: next_action
+        in:
+        - planned
+    source:
+      anchor: Conditional relationship
+      quote: a response elicited before the outcome is judged is expected to support later performance on that capability
+        only when three conditions hold
+    evidence:
+    - claim: assessment-for-learning-improves-achievement
+      marker: +M
+      anchor: Evidence and qualifications
+      contrast: descriptive
+      scope:
+        all:
+        - slot: population_band
+          in:
+          - pre-k-12
+          - postsecondary
+        - slot: outcome
+          in:
+          - general-achievement
+    - claim: formative-assessment-embedded-explicit-reflective-higher-posttest-nos-sks
+      marker: +W
+      anchor: Evidence and qualifications
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    - claim: formative-assessment-embedded-explicit-reflective-higher-retention-nos-sks
+      marker: +W
+      anchor: Evidence and qualifications
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: Check whether a new unassisted task shows the same gain.
+  train-self-assessment:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - learner_self_assessment
+      - self_assessment_training
+      - response
+      when: before
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: a self-rating
+    guard:
+      all:
+      - slot: learner_self_assessment
+        in:
+        - used
+      - slot: self_assessment_training
+        in:
+        - not-trained
+      - slot: expertise
+        in:
+        - novice
+        - intermediate
+    source:
+      anchor: Fitting the design to a situation
+      quote: Train self-assessment with modelling examples before relying on it, and check self-ratings against scored work
+    evidence:
+    - claim: self-assessment-accuracy-is-low-without-training
+      marker: ~M
+      anchor: Evidence and qualifications
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+        - postsecondary
+    - claim: prior-knowledge-needed-for-accurate-self-assessment
+      marker: ~M
+      anchor: Evidence and qualifications
+      contrast: descriptive
+      scope:
+        slot: expertise
+        in:
+        - novice
+        - intermediate
+    next_observation: Compare the self-rating with scored work.
+  use-self-assessment-for-self-regulation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - learner_self_assessment
+      - criteria_shared
+      when: after
+      reactive: true
+      source:
+        anchor: Objective and learner-valued goal
+        quote: whether their self-rating matches the teacher's, are things to elicit, not assume
+    guard:
+      all:
+      - slot: learner_self_assessment
+        in:
+        - used
+      - slot: criteria_shared
+        in:
+        - shown-before-attempt
+      - slot: revision_step
+        in:
+        - available
+    source:
+      anchor: Fitting the design to a situation
+      quote: Show the criteria with an exemplar before the attempt, have learners self-assess a draft, then revise
+    evidence:
+    - claim: self-assessment-improves-self-regulated-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - assessment-accuracy
+    next_observation: Check whether a new unassisted task shows the same gain.
+  separate-formative-evidence-from-grade:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: stakes
+        in:
+        - graded-or-high
+      - slot: revision_step
+        in:
+        - available
+    source:
+      anchor: Fitting the design to a situation
+      quote: Separate the formative evidence from the grade and lower the stakes on in-class checks
+    evidence:
+    - claim: low-stress-tbl-higher-isat-scores
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: stakes
+        in:
+        - low
+    next_observation: Re-elicit the same capability on an ungraded, private item of comparable difficulty.
+  plan-contingent-next-action:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - response
+      - next_action
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: Results are collected but the next lesson is unchanged
+    guard:
+      all:
+      - slot: next_action
+        in:
+        - not-planned
+      - slot: revision_step
+        in:
+        - available
+    source:
+      anchor: Observation, state and explanation
+      quote: Record the decision that each checkpoint was meant to inform before it is given
+    next_observation: Compare what was planned with what was done.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A new unassisted task at the stated horizon. Not a mastery claim.
+    records:
+    - response: partial-understanding-revealed
+      criteria_shared: shown-before-attempt
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page describes repeated evidence, revision and reobservation but gives no cycle limit.
+  stops:
+  - kind: advance-with-gap
+    source:
+      anchor: What would revise this model?
+      quote: if trained self-assessment remains as miscalibrated as untrained for the learners in question, in which case
+        the learner-side route should rely on external evidence
+diagnoses:
+- observation: Learner rates own work much higher than the teacher does
+  rivals:
+  - Missing task knowledge to see the errors
+  - criteria not understood
+  - incentive to inflate under competitive or graded norms
+  discriminating: Ask the learner to point to evidence in the work against each criterion; repeat the rating privately and
+    ungraded; compare with a peer's rating of the same work.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the learner to point to evidence in the work against each criterion; repeat the rating privately and ungraded;
+      compare with a peer's rating of the same work.
+- observation: Few errors or questions appear on a checkpoint that carries marks
+  rivals:
+  - Learners have reached the target
+  - learners avoid revealing uncertainty because the mark counts
+  - the task is too easy to discriminate
+  discriminating: Re-elicit the same capability on an ungraded, private item of comparable difficulty, and check whether the
+    item separates learners at all.
+  source:
+    anchor: Observation, state and explanation
+    quote: Re-elicit the same capability on an ungraded, private item of comparable difficulty, and check whether the item
+      separates learners at all.
+- observation: Self-ratings become accurate but the work does not improve
+  rivals:
+  - Calibration has improved without a revision opportunity
+  - criteria are understood but strategy is missing
+  - the rated task is not the target capability
+  discriminating: Check whether a revision step followed the rating, and whether a new unassisted task shows the same gain.
+  source:
+    anchor: Observation, state and explanation
+    quote: Check whether a revision step followed the rating, and whether a new unassisted task shows the same gain.
+gaps:
+- The page gives no threshold for a shared criterion or an accurate self-rating.
+- The page gives no dose or cycle limit for evidence, revision and reobservation.
+- The page gives no common outcome horizon for the synthesis-level achievement evidence.
+- The page states that no claim tests the three conditions together.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a postsecondary course shows criteria before an ungraded checkpoint, provides revision, plans
+    a next action, and targets general achievement.'
+  values:
+    population_band: postsecondary
+    expertise: intermediate
+    outcome: general-achievement
+    criteria_shared: shown-before-attempt
+    stakes: low
+    revision_step: available
+    learner_self_assessment: not-used
+    self_assessment_training: trained-or-checked
+    next_action: planned
+    response: partial-understanding-revealed
+  expect:
+    gather-evidence-and-revise: evidence-supported-in-scope
+    train-self-assessment: excluded
+    use-self-assessment-for-self-regulation: excluded
+    separate-formative-evidence-from-grade: excluded
+    plan-contingent-next-action: excluded
+- id: self-assessment-brief
+  label: 'Invented opposing test brief: novice learners self-assess against shown criteria without training, with a revision
+    step and assessment-accuracy as the outcome.'
+  values:
+    population_band: postsecondary
+    expertise: novice
+    outcome: assessment-accuracy
+    criteria_shared: shown-before-attempt
+    stakes: low
+    revision_step: available
+    learner_self_assessment: used
+    self_assessment_training: not-trained
+    next_action: planned
+    response: partial-understanding-revealed
+  expect:
+    train-self-assessment: evidence-supported-in-scope
+    use-self-assessment-for-self-regulation: evidence-supported-in-scope
+    gather-evidence-and-revise: extrapolated
+    separate-formative-evidence-from-grade: excluded
+    plan-contingent-next-action: excluded
+- id: high-stakes-brief
+  label: 'Invented opposing test brief: a graded checkpoint has no revision step and the next action is not planned.'
+  values:
+    population_band: postsecondary
+    expertise: intermediate
+    outcome: general-achievement
+    criteria_shared: not-shown
+    stakes: graded-or-high
+    revision_step: unavailable
+    learner_self_assessment: not-used
+    self_assessment_training: not-trained
+    next_action: not-planned
+    response: uncertainty-hidden
+  expect:
+    gather-evidence-and-revise: refuse
+    train-self-assessment: refuse
+    use-self-assessment-for-self-regulation: refuse
+    separate-formative-evidence-from-grade: refuse
+    plan-contingent-next-action: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the population, expertise, outcome, criteria, stakes, revision, self-assessment,
+    next action and response.
+  values: {}
+  expect:
+    gather-evidence-and-revise: elicit
+    train-self-assessment: elicit
+    use-self-assessment-for-self-regulation: elicit
+    separate-formative-evidence-from-grade: elicit
+    plan-contingent-next-action: elicit

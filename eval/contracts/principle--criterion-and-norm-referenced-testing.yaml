@@ -1,0 +1,553 @@
+# Contract view of principles/criterion-and-norm-referenced-testing.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--criterion-and-norm-referenced-testing
+view: principle/criterion-and-norm-referenced-testing
+role: principle
+revision: 69264a39ae307e1291595fc58a53e087bb3d3ab3
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  decision_type:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - next-teaching
+    - selection
+    - diagnostic
+    - reporting
+    source:
+      anchor: Conditional relationship
+      quote: given the decision the result will inform
+  decision_owner:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - teacher
+    - admissions-panel
+    - referral-team
+    - school-board
+    source:
+      anchor: Fitting the design to a situation
+      quote: what decision the result will inform, and who acts on it
+  test_frame:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - criterion-referenced
+    - norm-referenced
+    - diagnostic
+    source:
+      anchor: Conditional relationship
+      quote: whether a result should be read against a defined standard (criterion-referenced), against the performance of
+        a norm group (norm-referenced), or broken into components (diagnostic)
+  skills_defined:
+    dimension: goal
+    premise: constraint
+    field: knowledge_type
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: For a criterion-referenced check, define the skills first and write items to represent them.
+  test_control:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - designer-controls-test
+    - reader-only
+    source:
+      anchor: Fitting the design to a situation
+      quote: Whether you can change the test, or only how its scores are read.
+  norm_fit:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    local: true
+    domain:
+    - fits
+    - does-not-fit
+    source:
+      anchor: Fitting the design to a situation
+      quote: A percentile is only as meaningful as the norm group is like the learner
+  second_evidence:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Combine it with at least one other piece of evidence the decision rests on
+  manual_available:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Fitting the design to a situation
+      quote: can you see its technical manual (norm group, standard error, how the cut was set)?
+  near_cut:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: for every learner within a band of the cut
+  diagnostic_components:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - profile
+    - single-score
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: For a diagnostic question, build a profile, not a single score.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - assessment-accuracy
+    - general-achievement
+    - near-transfer
+    - other
+    source:
+      anchor: Conditional relationship
+      quote: The relationship is about `assessment-accuracy`, whether the decision made from a score is the one the learner's
+        capability warrants
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: For learners of any age and expertise (`child` to `adult`, `novice` to `advanced`)
+constraints:
+  norm-score-not-alone-for-gate:
+    kind: normative
+    require:
+      slot: second_evidence
+      in:
+      - present
+    source:
+      anchor: Conditional relationship
+      quote: a norm-referenced score, read against a norm group that resembles the learner and with its measurement error,
+        and never as the only evidence for a gate.
+  technical-manual-for-norm-reading:
+    kind: normative
+    require:
+      slot: manual_available
+      in:
+      - available
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if no technical manual is available for a norm-referenced test, report the percentile as unverified and do not
+        use it for a gate.
+actions:
+  define-criterion-check:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - decision_type
+      - skills_defined
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: List the skills of the domain, in the order they are taught, and write several items per skill that sample
+          it
+    guard:
+      all:
+      - slot: decision_type
+        in:
+        - next-teaching
+      - slot: test_frame
+        in:
+        - criterion-referenced
+      - slot: skills_defined
+        in:
+        - true
+      - slot: test_control
+        in:
+        - designer-controls-test
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: For a criterion-referenced check, define the skills first and write items to represent them.
+    evidence:
+    - claim: criterion-referenced-items-should-represent-essential-skills-in-a-teaching-hierarchy
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: decision_type
+        in:
+        - next-teaching
+    next_observation: A skill-level response to several items that sample the defined domain.
+  retain-criterion-items:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: test_frame
+        in:
+        - criterion-referenced
+      - slot: test_control
+        in:
+        - designer-controls-test
+      - slot: skills_defined
+        in:
+        - true
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Do not drop items because they fail to spread learners out.
+    evidence:
+    - claim: statistical-item-selection-conflicts-criterion-referenced-definition
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: test_frame
+        in:
+        - criterion-referenced
+    next_observation: Record whether items represent the defined skills rather than whether they spread learners out.
+  use-norm-score-with-second-evidence:
+    status: evidence-supported
+    roles:
+    - informational
+    - evidential
+    observation:
+      reads:
+      - norm_fit
+      - second_evidence
+      - manual_available
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Combine it with at least one other piece of evidence the decision rests on
+    guard:
+      all:
+      - slot: decision_type
+        in:
+        - selection
+      - slot: test_frame
+        in:
+        - norm-referenced
+      - slot: norm_fit
+        in:
+        - fits
+      - slot: second_evidence
+        in:
+        - present
+      - slot: manual_available
+        in:
+        - available
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Never let one norm-referenced score decide entry.
+    evidence:
+    - claim: sat-underpredicts-girls-performance
+      marker: ~W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - assessment-accuracy
+    - claim: mit-lower-sat-math-scores-equal-performance
+      marker: ~W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - assessment-accuracy
+    next_observation: Look again at every learner near the cut and record the other evidence used.
+  second-check-near-cut:
+    status: evidence-supported
+    roles:
+    - evidential
+    - instructional
+    history_dependent: true
+    observation:
+      reads:
+      - near_cut
+      - test_frame
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: gather one more observation before acting
+    guard:
+      all:
+      - slot: test_frame
+        in:
+        - criterion-referenced
+      - slot: near_cut
+        in:
+        - true
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: gather one more observation before acting.
+    evidence:
+    - claim: dc-lowest-at-score-distribution-peak
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - assessment-accuracy
+    next_observation: A second, parallel check before acting; compare with a real task.
+  build-diagnostic-profile:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: decision_type
+        in:
+        - diagnostic
+      - slot: diagnostic_components
+        in:
+        - profile
+      - slot: test_frame
+        in:
+        - diagnostic
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: For a diagnostic question, build a profile, not a single score.
+    next_observation: A profile of component skills together with classroom observation, records and an interview.
+  validate-criterion-classification:
+    status: evidence-supported
+    roles:
+    - evidential
+    - instructional
+    observation:
+      reads:
+      - test_frame
+      - skills_defined
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: watch each do a real task that uses it
+    guard:
+      all:
+      - slot: test_frame
+        in:
+        - criterion-referenced
+      - slot: skills_defined
+        in:
+        - true
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Check that the classification means what it says.
+    evidence:
+    - claim: criterion-referenced-tests-need-construct-validation
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - assessment-accuracy
+    next_observation: Compare skill classifications with performance on a real task.
+exits:
+  criterion-ready:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: 'A local design criterion: the selected frame, defined skills or profile, and required evidence are recorded. This
+      page states that no claim tests the relationship.'
+    records:
+    - test_frame: criterion-referenced
+      skills_defined: true
+  norm-ready:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: 'A local selection-readiness criterion: a fitting norm group, technical manual and second piece of evidence are
+      recorded.'
+    records:
+    - test_frame: norm-referenced
+      norm_fit: fits
+      manual_available: available
+      second_evidence: present
+  revise-or-recheck:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Near-cut or disagreement evidence requires another observation before acting.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page gives repeated checks and probes but no general stopping rule for the full decision process.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: gather one more observation before acting
+  - kind: advance-with-gap
+    source:
+      anchor: Observation, state and explanation
+      quote: keep the explanations that remain open
+diagnoses:
+- observation: A learner is classified "not yet" on a skill by one or two items
+  rivals:
+  - Has not learned the skill
+  - a slip or misread item
+  - the items sample a narrower version of the skill than was taught
+  discriminating: A parallel set of items on the same skill a few days later; ask the learner to explain one item aloud.
+  source:
+    anchor: Observation, state and explanation
+    quote: A parallel set of items on the same skill a few days later; ask the learner to explain one item aloud.
+- observation: A low percentile on a norm-referenced test for a learner who does well in class
+  rivals:
+  - The norm group differs from the learner (language, age, schooling)
+  - the test samples content the class has not covered
+  - format unfamiliarity or anxiety
+  - classroom grading is lenient
+  discriminating: Check the norm group in the manual; compare the test's content with the curriculum; give a criterion-referenced
+    check on the same content in a familiar format.
+  source:
+    anchor: Observation, state and explanation
+    quote: Check the norm group in the manual; compare the test's content with the curriculum; give a criterion-referenced
+      check on the same content in a familiar format.
+- observation: A learner scores just above or just below the cut
+  rivals:
+  - True capability near the standard
+  - ordinary measurement error, which is largest where scores cluster
+  discriminating: A second, parallel check before acting; compare with a real task.
+  source:
+    anchor: Observation, state and explanation
+    quote: A second, parallel check before acting; compare with a real task.
+gaps:
+- No claim in the wiki tests the relationship between matching the reference frame and decision accuracy.
+- The page proposes one item per skill either side of the cut or the reported standard error of measurement, but does not
+  establish a general near-cut band.
+- The page gives untested term schedules and quantities, not a validated dose.
+- The page gives no general stop rule for repeated diagnostic probes or classification checks.
+- The page does not settle whether a particular norm group fits a particular learner.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a teacher controls a criterion-referenced check for next teaching, has defined skills, and
+    observes a learner near the cut.'
+  values:
+    decision_type: next-teaching
+    decision_owner: teacher
+    test_frame: criterion-referenced
+    skills_defined: true
+    test_control: designer-controls-test
+    norm_fit: fits
+    second_evidence: absent
+    manual_available: unavailable
+    near_cut: true
+    diagnostic_components: single-score
+    outcome: assessment-accuracy
+    population_band: pre-k-12
+  expect:
+    define-criterion-check: refuse
+    retain-criterion-items: refuse
+    use-norm-score-with-second-evidence: refuse
+    second-check-near-cut: refuse
+    build-diagnostic-profile: refuse
+    validate-criterion-classification: refuse
+- id: norm-selection-brief
+  label: 'Invented opposing test brief: an admissions panel uses a fitting norm-referenced score, a technical manual and second
+    evidence for selection.'
+  values:
+    decision_type: selection
+    decision_owner: admissions-panel
+    test_frame: norm-referenced
+    skills_defined: false
+    test_control: reader-only
+    norm_fit: fits
+    second_evidence: present
+    manual_available: available
+    near_cut: true
+    diagnostic_components: single-score
+    outcome: assessment-accuracy
+    population_band: postsecondary
+  expect:
+    define-criterion-check: excluded
+    retain-criterion-items: excluded
+    use-norm-score-with-second-evidence: evidence-supported-in-scope
+    second-check-near-cut: excluded
+    build-diagnostic-profile: excluded
+    validate-criterion-classification: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the decision, frame, test control, evidence, manual, learner observation and outcome.
+  values: {}
+  expect:
+    define-criterion-check: elicit
+    retain-criterion-items: elicit
+    use-norm-score-with-second-evidence: elicit
+    second-check-near-cut: elicit
+    build-diagnostic-profile: elicit
+    validate-criterion-classification: elicit
+- id: norm-without-evidence-brief
+  label: 'Invented test brief: a norm-referenced score is proposed as the sole gate, without a fitting norm group, manual
+    or second evidence.'
+  values:
+    decision_type: selection
+    decision_owner: admissions-panel
+    test_frame: norm-referenced
+    skills_defined: false
+    test_control: reader-only
+    norm_fit: does-not-fit
+    second_evidence: absent
+    manual_available: unavailable
+    near_cut: false
+    diagnostic_components: single-score
+    outcome: assessment-accuracy
+    population_band: postsecondary
+  expect:
+    define-criterion-check: refuse
+    retain-criterion-items: refuse
+    use-norm-score-with-second-evidence: refuse
+    second-check-near-cut: refuse
+    build-diagnostic-profile: refuse
+    validate-criterion-classification: refuse

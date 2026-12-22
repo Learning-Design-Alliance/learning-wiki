@@ -1,0 +1,552 @@
+# Contract view of principles/exploration-tools-fast-hypothesis-testing.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--exploration-tools-fast-hypothesis-testing
+view: principle/exploration-tools-fast-hypothesis-testing
+role: principle
+revision: d9fe5b43d623b3c1fee74820a980b8134c196fe5
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: What the learner already knows about the system and the tool.
+  tool_familiarity:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - can-work-tool
+    - needs-familiarisation
+    source:
+      anchor: Fitting the design to a situation
+      quote: anyone new to the interface needs time with it first
+  guidance:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - guided
+    - unguided
+    source:
+      anchor: Conditional relationship
+      quote: the exploration is guided
+  tool_speed:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - seconds
+    - slower
+    source:
+      anchor: Conditional relationship
+      quote: when it returns the consequence of a learner's idea in seconds instead of hours
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - lab
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Setting is `online-self-paced`, no teacher present
+  goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - principle
+    - complex-skill
+    - metacognitive-strategy
+    - '?'
+    source:
+      anchor: Objective and learner-valued goal
+      quote: The designer's objective is usually an explanation of how the system behaves, and the inquiry skill of forming
+        and testing hypotheses
+  target_outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - conceptual-understanding
+    - near-transfer
+    - far-transfer
+    - delayed-retention
+    - skill-performance
+    source:
+      anchor: Conditional relationship
+      quote: The expected payoff is better `conceptual-understanding` of the system and better inquiry skill
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: claim only immediate understanding
+  learner_age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `child` (primary age)
+  cycle_budget:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - three-to-five-cycles
+    - other-or-unset
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: In a 15–20 minute round, expect three to five hypothesis–test cycles.
+  independent_check:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: then check without the tool
+  learner_valued_goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - elicited
+    - not-elicited
+    source:
+      anchor: Objective and learner-valued goal
+      quote: Elicit separately what the learner values.
+constraints:
+  guided-exploration:
+    kind: normative
+    require:
+      slot: guidance
+      in:
+      - guided
+    source:
+      anchor: Conditional relationship
+      quote: 'This holds **only when** three conditions are met: the exploration is guided'
+  usable_tool_for_target:
+    kind: feasibility
+    require:
+      slot: tool_familiarity
+      in:
+      - can-work-tool
+    source:
+      anchor: Conditional relationship
+      quote: the learner can already work the tool
+  independent_check-required:
+    kind: normative
+    require:
+      slot: independent_check
+      in:
+      - present
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: then check without the tool
+actions:
+  guided-fast-hypothesis-testing:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - guidance
+      - tool_speed
+      - tool_familiarity
+      - goal
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Open every round with a question and a written prediction.
+    guard:
+      all:
+      - slot: guidance
+        in:
+        - guided
+      - slot: tool_speed
+        in:
+        - seconds
+      - slot: tool_familiarity
+        in:
+        - can-work-tool
+      - slot: goal
+        in:
+        - concept
+        - principle
+        - complex-skill
+        - metacognitive-strategy
+    source:
+      anchor: Conditional relationship
+      quote: It lets them try more hypotheses, methods and strategies in the same time.
+    evidence:
+    - claim: guidance-improves-inquiry-learning-outcomes
+      marker: +M
+      anchor: Conditional relationship
+      contrast: causal
+      scope:
+        slot: target_outcome
+        in:
+        - conceptual-understanding
+    - claim: guidance-improves-inquiry-learning-activities
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: target_outcome
+        in:
+        - skill-performance
+    next_observation: Log the change, prediction, result and explanation for each cycle.
+  familiarise-before-content:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: tool_familiarity
+        in:
+        - needs-familiarisation
+      - slot: setting
+        in:
+        - classroom
+        - lab
+        - online-self-paced
+        - online-instructor-led
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Give learners time with the tool before the content task
+    evidence:
+    - claim: students-need-time-learn-technology-first
+      marker: ~W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: tool_familiarity
+        in:
+        - needs-familiarisation
+    next_observation: Produce one given result and record whether the learner can work the controls.
+  explicit-prediction-guidance:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    guard:
+      all:
+      - slot: guidance
+        in:
+        - guided
+      - slot: goal
+        in:
+        - concept
+        - principle
+        - complex-skill
+        - metacognitive-strategy
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Prediction-first as the form of guidance is an untested proposal
+    next_observation: Ask the learner to write what they will change, what they expect and why.
+  interpretation-and-canonical-connection:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: goal
+        in:
+        - concept
+        - principle
+      - slot: target_outcome
+        in:
+        - conceptual-understanding
+        - near-transfer
+        - far-transfer
+        - delayed-retention
+      - slot: guidance
+        in:
+        - guided
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Spend the time the tool saves on interpretation.
+    evidence:
+    - claim: lab-technology-gains-depend-on-active-engagement-pedagogy
+      marker: ~W
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: setting
+        in:
+        - lab
+        - classroom
+    - claim: real-time-data-collection-increases-modeling-physics-learning
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: target_outcome
+        in:
+        - conceptual-understanding
+    next_observation: Ask the learner to state a rule and explain where the group's rule fits or fails.
+  unaided-closing-check:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - independent_check
+      - target_outcome
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: each learner answers one new question unaided, away from the tool
+    guard:
+      all:
+      - slot: independent_check
+        in:
+        - present
+      - slot: guidance
+        in:
+        - guided
+      - slot: target_outcome
+        in:
+        - conceptual-understanding
+        - near-transfer
+        - far-transfer
+        - delayed-retention
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Close each round by connecting results to the canonical idea, then check without the tool.
+    next_observation: Record the learner's answer to one new question without the tool.
+  slower-guided-cycle:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: tool_speed
+        in:
+        - slower
+      - slot: guidance
+        in:
+        - guided
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: use the same guided cycle with a slower method and fewer, better-chosen tests
+    evidence:
+    - claim: guidance-improves-inquiry-learning-outcomes
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: target_outcome
+        in:
+        - conceptual-understanding
+        - skill-performance
+    next_observation: Record the prediction before each test and the interpretation after it.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Answered a new question unaided, away from the tool. This is a local check, not a mastery certificate.
+    records:
+    - independent_check: present
+      target_outcome: conceptual-understanding
+  continue-exploration:
+    kind: continue
+    asserts_criterion: false
+    note: Continue the guided hypothesis–test cycle.
+  no-fast-tool:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use the same guided cycle with a slower method and fewer, better-chosen tests.
+  unknown-result:
+    kind: unknown
+    asserts_criterion: false
+    note: The page distinguishes results achieved with the tool from what learners can explain or predict without it.
+loop:
+  budget_slot: cycle_budget
+  stops:
+  - kind: budget-or-consent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: In a 15–20 minute round, expect three to five hypothesis–test cycles.
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: each learner answers one new question unaided, away from the tool.
+  note: The number of cycles is an untested proposal; no general stopping threshold is established.
+diagnoses:
+- observation: Many rapid trials, no predictions, an empty log
+  rivals:
+  - Playing with the tool rather than testing
+  - does not know how to form a hypothesis
+  - the question is too open
+  discriminating: Stop and ask for one prediction for the next change; if they cannot give one, the question needs narrowing
+    or a modelled example of a prediction.
+  source:
+    anchor: Observation, state and explanation
+    quote: Stop and ask for one prediction for the next change; if they cannot give one, the question needs narrowing or a
+      modelled example of a prediction.
+- observation: Changes several variables at once and credits the wrong one
+  rivals:
+  - Does not yet hold the one-change-at-a-time strategy
+  - the interface makes several changes easy
+  - they are aiming for a target result rather than an explanation
+  discriminating: Ask which change caused the result; set a task where two simultaneous changes would give an ambiguous result
+    and see whether they notice.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask which change caused the result; set a task where two simultaneous changes would give an ambiguous result and
+      see whether they notice.
+- observation: Accurate rule with the tool, cannot answer an unaided question
+  rivals:
+  - The rule is tied to the screen
+  - the unaided question differs more than intended
+  - the canonical idea was not connected
+  discriminating: Give a matched unaided question with a diagram of the tool's display, then one without; ask them to explain
+    the rule in their own words.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a matched unaided question with a diagram of the tool's display, then one without; ask them to explain the
+      rule in their own words.
+gaps:
+- No claim in this wiki tests the speed of the cycle itself.
+- The number of cycles is an untested proposal.
+- The duration of familiarisation is an untested proposal.
+- The arc and its thresholds are untested proposals.
+- The present evidence establishes no number of cycles, no familiarisation time and no hand-over criterion.
+- No general cut score or delayed-retention threshold is stated.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: guided, seconds-fast exploration by learners who can work the tool, targeting conceptual understanding
+    with an unaided closing check.'
+  values:
+    expertise: novice
+    tool_familiarity: can-work-tool
+    guidance: guided
+    tool_speed: seconds
+    setting: classroom
+    goal: principle
+    target_outcome: conceptual-understanding
+    outcome_timing: immediate
+    independent_check: present
+    cycle_budget: three-to-five-cycles
+    learner_valued_goal: elicited
+  expect:
+    guided-fast-hypothesis-testing: evidence-supported-in-scope
+    familiarise-before-content: excluded
+    explicit-prediction-guidance: untested-default
+    interpretation-and-canonical-connection: evidence-supported-in-scope
+    unaided-closing-check: untested-default
+    slower-guided-cycle: excluded
+- id: unassisted-brief
+  label: 'Invented opposing test brief: novice learners explore a seconds-fast tool without guidance and the outcome is conceptual
+    understanding.'
+  values:
+    expertise: novice
+    tool_familiarity: can-work-tool
+    guidance: unguided
+    tool_speed: seconds
+    setting: classroom
+    goal: principle
+    target_outcome: conceptual-understanding
+    outcome_timing: immediate
+    independent_check: absent
+    cycle_budget: other-or-unset
+    learner_valued_goal: elicited
+  expect:
+    guided-fast-hypothesis-testing: refuse
+    familiarise-before-content: refuse
+    explicit-prediction-guidance: refuse
+    interpretation-and-canonical-connection: refuse
+    unaided-closing-check: refuse
+    slower-guided-cycle: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner's tool familiarity, guidance, speed, goal, outcome and closing check.
+  values: {}
+  expect:
+    guided-fast-hypothesis-testing: elicit
+    familiarise-before-content: elicit
+    explicit-prediction-guidance: elicit
+    interpretation-and-canonical-connection: elicit
+    unaided-closing-check: elicit
+    slower-guided-cycle: elicit
+- id: no-fast-tool-brief
+  label: 'Invented test brief: no fast computer tool is available, but a guided cycle and a conceptual-understanding outcome
+    are retained.'
+  values:
+    expertise: intermediate
+    tool_familiarity: can-work-tool
+    guidance: guided
+    tool_speed: slower
+    setting: lab
+    goal: concept
+    target_outcome: conceptual-understanding
+    outcome_timing: immediate
+    independent_check: present
+    cycle_budget: three-to-five-cycles
+    learner_valued_goal: elicited
+  expect:
+    guided-fast-hypothesis-testing: excluded
+    familiarise-before-content: excluded
+    explicit-prediction-guidance: untested-default
+    interpretation-and-canonical-connection: evidence-supported-in-scope
+    unaided-closing-check: untested-default
+    slower-guided-cycle: evidence-supported-in-scope

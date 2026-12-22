@@ -1,0 +1,660 @@
+# Contract view of principles/bullying-prevention-and-intervention.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--bullying-prevention-and-intervention
+view: principle/bullying-prevention-and-intervention
+role: principle
+revision: f90413e976641596fec46b68c0c442414244a687
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: For school-age learners (`child`, `adolescent`, `pre-k-12`) in a shared school setting
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: Primary or secondary age; in class, at recess, on the way home or online
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: 'in a shared school setting (`classroom` and the unstructured spaces around it: recess, corridors, buses, group
+        chats)'
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: over a `term-plus` horizon
+  reach:
+    dimension: conditions
+    premise: choice
+    field: setting
+    local: true
+    domain:
+    - one-class
+    - grade-band
+    - whole-school
+    - district
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Choose the scope as a school or a grade band, not one class
+  schoolwide_action:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - whole-school
+    - limited-classes
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if the school will not act schoolwide, run steps 4–6 in the classes you control
+  role_rehearsal:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - included
+    - omitted
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Teach and rehearse the bystander roles in class
+  reporting_routes:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - several-including-anonymous
+    - passive-only
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Open several reporting routes, including ones nobody else sees
+  cyber_context:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - in-school
+    - online
+    - mixed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Handle cyberbullying as its own case
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - motivation-affect
+    - persistence
+    - general-achievement
+    - other
+    source:
+      anchor: Fitting the design to a situation
+      quote: Fewer incidents recorded, fewer students reporting being bullied, less fear, more defending, better attendance
+        or graduation
+  reporter:
+    dimension: outcome
+    premise: choice
+    field: outcome_class
+    domain:
+    - standardized-achievement
+    - researcher-designed
+    - course-assessment
+    - self-report
+    - behavioural
+    - other
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: teacher ratings, student self-reports and incident records count different things
+  facilitator:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - trained
+    - untrained
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A restorative meeting between the two is possible only with a trained adult facilitator
+  target_agreement:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - free-agreement
+    - no-agreement
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: the target's free agreement
+  high_risk_group:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    local: true
+    domain:
+    - identified
+    - not-identified
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Teach learners at higher risk explicitly
+  move_criterion:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - names-roles-and-safe-move
+    - not-stated
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move a class on when most learners can name the roles in a new scenario and give a safe move without prompting
+  group_breakdown:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - separately-by-group
+    - pooled
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Each year, record student-reported bullying and fear of bullying, teacher-reported incidents and where they happened,
+        separately and by group
+entry:
+  all:
+  - slot: population_band
+    in:
+    - pre-k-12
+  - slot: duration
+    in:
+    - term-plus
+    - mixed
+actions:
+  adopt-schoolwide-climate-layer:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - reach
+      - age
+      - outcome
+      - reporter
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: track teacher-rated bullying and peer rejection each year against the expected rise
+    guard:
+      all:
+      - slot: reach
+        in:
+        - whole-school
+      - slot: age
+        in:
+        - child
+      - slot: outcome
+        in:
+        - other
+      - slot: reporter
+        in:
+        - behavioural
+    source:
+      anchor: Fitting the design to a situation
+      quote: Adopt a schoolwide positive behaviour framework as the climate layer, keep it for four years, and track teacher-rated
+        bullying and peer rejection each year against the expected rise
+    evidence:
+    - claim: swpbis-reduces-growth-teacher-reported-bullying
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: age
+          in:
+          - child
+        - slot: population_band
+          in:
+          - pre-k-12
+        - slot: reporter
+          in:
+          - behavioural
+    next_observation: Record teacher-rated bullying and peer rejection each year against the expected rise.
+  organise-supervised-recess:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - setting
+      - outcome
+      - reporter
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: record incidents by place and time
+    guard:
+      all:
+      - slot: setting
+        in:
+        - mixed
+      - slot: outcome
+        in:
+        - other
+      - slot: reporter
+        in:
+        - behavioural
+    source:
+      anchor: Fitting the design to a situation
+      quote: Organise recess with adult- or older-learner-led inclusive games and more adults outside; record incidents by
+        place and time
+    evidence:
+    - claim: playworks-reduced-teacher-reported-recess-bullying
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: reporter
+        in:
+        - behavioural
+    next_observation: Record incidents by place and time, including recess.
+  rehearse-defending-moves:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - role_rehearsal
+      - outcome
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: what learners choose and say in a rehearsed scenario
+    guard:
+      all:
+      - slot: role_rehearsal
+        in:
+        - included
+      - slot: age
+        in:
+        - child
+      - slot: outcome
+        in:
+        - motivation-affect
+    source:
+      anchor: Fitting the design to a situation
+      quote: Rehearse defending in role-play with comforting and getting help as options beside confronting; begin with fictional
+        or robot characters
+    evidence:
+    - claim: remind-increased-self-efficacy-for-defending
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        all:
+        - slot: age
+          in:
+          - child
+        - slot: outcome
+          in:
+          - motivation-affect
+    - claim: remind-qualitative-perspective-taking-themes
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: age
+        in:
+        - child
+    next_observation: Record what learners choose and say in a rehearsed scenario; do not treat this as actual bystander behaviour.
+  open-anonymous-reporting:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      slot: reporting_routes
+      in:
+      - several-including-anonymous
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A named adult in each grade, an anonymous written or online route, and a way for a bystander to report for someone
+        else
+    next_observation: Record who uses each reporting route and compare anonymous student-reported victimisation with incident
+      records.
+  apply-separate-protective-response:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - reporting_routes
+      - cyber_context
+      - target_agreement
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: Check in with the learner and family; refer to counselling; ask specifically about online contact.
+    guard:
+      slot: reporting_routes
+      in:
+      - several-including-anonymous
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Stop it; meet the target and the learner who bullied separately; record what happened and where; agree a safety
+        plan with the target
+    next_observation: Check in with the target after a week and after a month.
+  add-cyberbullying-routine:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      slot: cyber_context
+      in:
+      - online
+      - mixed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: help the target save evidence (screenshots with dates) before blocking; report to the platform
+    next_observation: Ask about online and off-site bullying in the survey; ask learners whether they would report now and
+      why.
+  restorative-meeting-with-safeguards:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: facilitator
+        in:
+        - trained
+      - slot: target_agreement
+        in:
+        - free-agreement
+    source:
+      anchor: Fitting the design to a situation
+      quote: use a restorative meeting only with a trained facilitator and the target's free agreement, and offer another
+        route
+    evidence:
+    - claim: rj-bullying-response-requires-trained-facilitators
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        all:
+        - slot: facilitator
+          in:
+          - trained
+        - slot: target_agreement
+          in:
+          - free-agreement
+    next_observation: Ask the target whether they remain uncomfortable facing the bully and offer another route.
+  teach-higher-risk-learners:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: high_risk_group
+        in:
+        - identified
+      - slot: population_band
+        in:
+        - pre-k-12
+    source:
+      anchor: Fitting the design to a situation
+      quote: Teach what bullying is, when and whom to tell, with frequent short conversations and agreed online rules with
+        the family
+    evidence:
+    - claim: iep-youth-bullying-suspension-engagement
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    - claim: asd-teens-cyberbullying-targets-missed-cues
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: cyber_context
+        in:
+        - online
+        - mixed
+    next_observation: Check in with learners directly rather than waiting for reports.
+  measure-separately-and-by-group:
+    status: untested
+    roles:
+    - informational
+    guard:
+      all:
+      - slot: group_breakdown
+        in:
+        - separately-by-group
+      - slot: outcome
+        in:
+        - other
+        - motivation-affect
+        - persistence
+        - general-achievement
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Each year, record student-reported bullying and fear of bullying, teacher-reported incidents and where they happened,
+        separately and by group
+    next_observation: Compare anonymous student-reported victimisation with incident records over the same period.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local instructional criterion, not evidence that bullying has fallen.
+    records:
+    - move_criterion: names-roles-and-safe-move
+  limited-reach:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Run steps 4–6 in the classes controlled by the designer and say the reach is smaller.
+  response-and-reporting-priority:
+    kind: alternate_route
+    asserts_criterion: false
+    note: If there is no time for a weekly series, keep the response and reporting steps before anything else.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  budget_slot: duration
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move a class on when most learners can name the roles in a new scenario and give a safe move without prompting
+  - kind: advance-with-gap
+    requires: record what learners choose and say in a rehearsed scenario
+    source:
+      anchor: Observation, state and explanation
+      quote: A learner who names the right defending move in class has shown what they say in that room, not what they do
+        on the bus.
+  note: The page gives an untested threshold for moving a class on, but no stopping rule for the whole schoolwide programme.
+diagnoses:
+- observation: Recorded incidents rise after the programme starts
+  rivals:
+  - more bullying
+  - more reporting because routes are open and trusted
+  - staff now count relational cases they used to ignore
+  discriminating: Compare anonymous student-reported victimisation with incident records over the same period; check which
+    reporting routes the new reports came through.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare anonymous student-reported victimisation with incident records over the same period; check which reporting
+      routes the new reports came through.
+- observation: Incidents fall, students' fear of bullying does not
+  rivals:
+  - bullying moved where adults do not see (online, off site)
+  - learners stopped reporting
+  - fear lags behaviour
+  discriminating: Ask about online and off-site bullying in the survey; ask learners whether they would report now and why.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask about online and off-site bullying in the survey; ask learners whether they would report now and why.
+- observation: Learners rehearse defending well but bystanders still do nothing
+  rivals:
+  - fear of retaliation
+  - the bully has high social status
+  - the move rehearsed does not fit the real setting
+  discriminating: Ask, privately, what stopped them; rehearse comforting and getting help, which carry less risk, and record
+    which moves learners later use.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask, privately, what stopped them; rehearse comforting and getting help, which carry less risk, and record which
+      moves learners later use.
+- observation: One group does not improve
+  rivals:
+  - bullying of that group is identity-based and the programme did not name it
+  - that group reports less
+  - different places
+  discriminating: Break counts down by group and place; ask learners in that group, in private, where and how it happens.
+  source:
+    anchor: Observation, state and explanation
+    quote: Break counts down by group and place; ask learners in that group, in private, where and how it happens.
+gaps:
+- No claim in the wiki tests a programme built around the participant roles against one aimed only at the bully–target pair.
+- No claim in the wiki tests a cyberbullying-specific response.
+- The present evidence establishes no dose for bystander sessions, no reporting design and no criterion for moving a class
+  on.
+- The page gives no whole-programme stopping rule or budget beyond the proposed multi-year horizons.
+- The page does not state a threshold for fewer incidents, less fear or more defending.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a whole-school primary programme over several years, with rehearsed defending, anonymous reporting,
+    behavioural teacher-rated outcomes and separate group counts.'
+  values:
+    age: child
+    population_band: pre-k-12
+    setting: mixed
+    duration: term-plus
+    reach: whole-school
+    schoolwide_action: whole-school
+    role_rehearsal: included
+    reporting_routes: several-including-anonymous
+    cyber_context: mixed
+    outcome: other
+    reporter: behavioural
+    facilitator: trained
+    target_agreement: free-agreement
+    high_risk_group: identified
+    group_breakdown: separately-by-group
+  expect:
+    adopt-schoolwide-climate-layer: evidence-supported-in-scope
+    organise-supervised-recess: evidence-supported-in-scope
+    rehearse-defending-moves: excluded
+    open-anonymous-reporting: untested-default
+    apply-separate-protective-response: untested-default
+    add-cyberbullying-routine: untested-default
+    restorative-meeting-with-safeguards: evidence-supported-in-scope
+    teach-higher-risk-learners: evidence-supported-in-scope
+    measure-separately-and-by-group: untested-default
+- id: opposing-brief
+  label: 'Invented opposing test case: a single-session adult-workplace intervention with no whole-school reach and a passive
+    reporting route.'
+  values:
+    age: adult
+    population_band: adult-workplace
+    setting: classroom
+    duration: single-session
+    reach: one-class
+    schoolwide_action: limited-classes
+    role_rehearsal: omitted
+    reporting_routes: passive-only
+    cyber_context: in-school
+    outcome: other
+    reporter: self-report
+    facilitator: untrained
+    target_agreement: no-agreement
+    high_risk_group: not-identified
+    group_breakdown: pooled
+  expect:
+    adopt-schoolwide-climate-layer: excluded
+    organise-supervised-recess: excluded
+    rehearse-defending-moves: excluded
+    open-anonymous-reporting: excluded
+    apply-separate-protective-response: excluded
+    add-cyberbullying-routine: excluded
+    restorative-meeting-with-safeguards: excluded
+    teach-higher-risk-learners: excluded
+    measure-separately-and-by-group: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner population, duration, reach, outcome and action conditions.
+  values: {}
+  expect:
+    adopt-schoolwide-climate-layer: elicit
+    organise-supervised-recess: elicit
+    rehearse-defending-moves: elicit
+    open-anonymous-reporting: elicit
+    apply-separate-protective-response: elicit
+    add-cyberbullying-routine: elicit
+    restorative-meeting-with-safeguards: elicit
+    teach-higher-risk-learners: elicit
+    measure-separately-and-by-group: elicit

@@ -1,0 +1,525 @@
+# Contract view of principles/annotating.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--annotating
+view: principle/annotating
+role: principle
+revision: 70f67ed7c44cb21d124bd4ee47fab3dbc4fbca45
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  reading_purpose:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - marked-content-recall
+    - whole-text-comprehension
+    - later-discussion-or-essay
+    source:
+      anchor: Fitting the design to a situation
+      quote: what the reading is for (recall of specific content, comprehension of the whole text, or a later discussion or
+        essay)
+  learner_population:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: who the readers are (school or university, and whether they know enough about the topic to judge what matters)
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: A reader with no criteria for what is relevant (`novice` for this text and task, whatever their general reading
+        level)
+  marker:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - learner
+    - instructor
+    source:
+      anchor: Fitting the design to a situation
+      quote: who will mark the text (the learner, or the instructor in prepared materials)
+  annotation_form:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    local: true
+    domain:
+    - highlighting
+    - underlining
+    - margin-codes
+    - notes
+    - questions
+    - summaries
+    source:
+      anchor: Conditional relationship
+      quote: highlighting or underlining, margin codes, notes, questions, summaries
+  follow_up_task:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - none
+    - marked-content-check
+    - whole-text-inference
+    - discussion-or-essay
+    source:
+      anchor: Conditional relationship
+      quote: The relationship is stated for a learner-made annotation with a follow-up use.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - conceptual-understanding
+    - near-transfer
+    source:
+      anchor: Evidence and qualifications
+      quote: Across these, outcomes are mostly immediate or short-delay tests of the passage read
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Conditional relationship
+      quote: The wiki's evidence here is for immediate or short-delay tests
+  text_difficulty:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    local: true
+    domain:
+    - manageable
+    - beyond-current-comprehension
+    source:
+      anchor: Observation, state and explanation
+      quote: text beyond current comprehension
+  prompt_status:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - prompted
+    - unprompted
+    source:
+      anchor: Observation, state and explanation
+      quote: Annotates well with prompts or codes, little without them
+  comprehension_probe:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - not-administered
+    - section-level
+    - whole-text
+    source:
+      anchor: Observation, state and explanation
+      quote: interpret the annotations against a separate probe of comprehension
+  annotation_quality:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - selective-elaborative
+    - copied-or-peripheral
+    - unknown
+    source:
+      anchor: Observation, state and explanation
+      quote: what was marked, how much, in what form, with what written content
+constraints:
+  separate-annotation-from-evidence:
+    kind: normative
+    require:
+      slot: comprehension_probe
+      in:
+      - section-level
+      - whole-text
+    source:
+      anchor: Objective and learner-valued goal
+      quote: the annotated page is not that evidence
+actions:
+  learner-highlighting-for-marked-recall:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: reading_purpose
+        in:
+        - marked-content-recall
+      - slot: marker
+        in:
+        - learner
+      - slot: timing
+        in:
+        - immediate
+        - delayed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learner highlighting can stay, but tell readers what the reading is for and check one marked page early; do not
+        expect it to help with understanding the whole text
+    evidence:
+    - claim: annotating-improves-learning
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+        - delayed-retention
+    next_observation: Check one marked page early and test items about marked content.
+  replace-highlighting-with-question-or-summary:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - reading_purpose
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: The goal is understanding the whole text, or making inferences across it
+    guard:
+      all:
+      - slot: reading_purpose
+        in:
+        - whole-text-comprehension
+      - slot: marker
+        in:
+        - learner
+    source:
+      anchor: Fitting the design to a situation
+      quote: Replace free highlighting with one written question or one-sentence summary per section, and teach question generation
+        first (model it, then practise it)
+    evidence:
+    - claim: self-questioning-improves-comprehension
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+    next_observation: Probe comprehension of the whole text or an inference across it.
+  supply-marked-text-for-school-learners:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: learner_population
+        in:
+        - pre-k-12
+      - slot: marker
+        in:
+        - instructor
+    source:
+      anchor: Fitting the design to a situation
+      quote: Supply the key sentences already marked, and add a task that uses them (answer, explain, or ask a question about
+        each)
+    evidence:
+    - claim: annotating-improves-learning
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: learner_population
+        in:
+        - pre-k-12
+    next_observation: Ask an answer, explanation or question about each marked sentence.
+  scaffold-novice-selection:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - novice
+      - slot: marker
+        in:
+        - learner
+    source:
+      anchor: Fitting the design to a situation
+      quote: Give the reading purpose and three to five margin codes (`?`, `claim`, `evidence`), mark the first paragraph
+        together, and check that the marks fall on the main claims before readers go on alone
+    next_observation: Check that the marks fall on the main claims before readers go on alone.
+  prompt-self-explanation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - annotation_quality
+      when: during
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: Prompt a short explanation at each section
+    guard:
+      all:
+      - slot: reading_purpose
+        in:
+        - whole-text-comprehension
+        - later-discussion-or-essay
+      - slot: prompt_status
+        in:
+        - prompted
+    source:
+      anchor: Fitting the design to a situation
+      quote: Prompt a short explanation at each section ("why does this follow?", "how does this connect to the last section?")
+        written in the margin, not a copied phrase
+    evidence:
+    - claim: self-explanation-improves-conceptual-understanding
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+        - conceptual-understanding
+    next_observation: Check comprehension or a later inference rather than counting annotations.
+  instructor-marked-signaling:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: marker
+        in:
+        - instructor
+      - slot: learner_population
+        in:
+        - postsecondary
+        - adult-workplace
+    source:
+      anchor: Fitting the design to a situation
+      quote: Mark only the content the outcomes and the test address; add headings and an overview; leave incidental detail
+        unmarked
+    evidence:
+    - claim: experimenter-underlining-effective-as-student-underlining
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+        - delayed-retention
+    - claim: signaling-principle-mayer-2008
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - near-transfer
+    next_observation: Check performance on the content the outcomes and the test address.
+  use-scaffolded-close-reading:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: learner_population
+        in:
+        - pre-k-12
+      - slot: learner_expertise
+        in:
+        - novice
+        - mixed
+      - slot: text_difficulty
+        in:
+        - beyond-current-comprehension
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Use a close-reading routine across several weeks: annotate a short text, reread it, answer text-dependent questions,
+        discuss'
+    evidence:
+    - claim: scaffolded-close-reading-improves-comprehension-for-struggling-readers
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: learner_population
+        in:
+        - pre-k-12
+    next_observation: Answer text-dependent questions and discuss after rereading.
+exits:
+  marked-content-checked:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Performance on marked content was checked; this is not evidence of whole-text comprehension.
+    records:
+    - follow_up_task: marked-content-check
+  whole-text-probed:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A separate whole-text or inference probe was administered; the annotated page alone is not the evidence.
+    records:
+    - comprehension_probe: whole-text
+  continue:
+    kind: continue
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page says to 'record every one' of the probes and that 'a single probe can shift confidence between explanations',
+    but gives no general stop rule for repeated probing.
+diagnoses:
+- observation: Most of the text is highlighted; few or no written notes
+  rivals:
+  - No criteria for relevance
+  - text too difficult to judge importance
+  - marking used as a sign of effort to be seen
+  discriminating: Ask the reader to name the three most important ideas and say why. Compare with a passage on a familiar
+    topic. Ask what they thought the marking was for.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the reader to name the three most important ideas and say why. Compare with a passage on a familiar topic.
+      Ask what they thought the marking was for.
+- observation: Marks fall on peripheral detail; main claims unmarked
+  rivals:
+  - Misreads the text's structure
+  - purpose of the reading unclear
+  - prior knowledge directs attention to familiar detail
+  discriminating: Give the reading purpose explicitly and re-observe on a matched passage. Probe structure separately (e.g.
+    "what is the author's main claim?").
+  source:
+    anchor: Observation, state and explanation
+    quote: Give the reading purpose explicitly and re-observe on a matched passage. Probe structure separately (e.g. "what
+      is the author's main claim?").
+- observation: Rich notes and questions, but weak performance on a later inference or writing task
+  rivals:
+  - Local understanding not integrated across the text
+  - notes never used afterwards
+  - the task demands something the notes did not target
+  discriminating: Compare a section-level probe with a whole-text inference item. Check whether the reader returned to the
+    notes during the follow-up task.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare a section-level probe with a whole-text inference item. Check whether the reader returned to the notes
+      during the follow-up task.
+- observation: Annotates well with prompts or codes, little without them
+  rivals:
+  - Prompt-dependent strategy
+  - prompts supplied the relevance judgement
+  - no reason to annotate when nothing follows
+  discriminating: Fade the prompts over matched texts and record what changes. Ask whether the reader annotates for their
+    own purposes outside class.
+  source:
+    anchor: Observation, state and explanation
+    quote: Fade the prompts over matched texts and record what changes. Ask whether the reader annotates for their own purposes
+      outside class.
+gaps:
+- The page leaves the threshold for a successful marked-content check unstated.
+- The page leaves the amount and duration of annotation practice unstated for most branches.
+- The page leaves the stopping rule for repeated probes unstated.
+- The page does not provide a direct comparison of learner-written elaborative annotations against reading or highlighting.
+- The page does not state whether annotations used in a later discussion or essay improve it.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a university reader highlights for immediate recall of marked content, with a learner-made
+    annotation and a marked-content check.'
+  values:
+    reading_purpose: marked-content-recall
+    learner_population: postsecondary
+    learner_expertise: intermediate
+    marker: learner
+    annotation_form: highlighting
+    follow_up_task: marked-content-check
+    outcome: immediate-performance
+    timing: immediate
+    text_difficulty: manageable
+    prompt_status: unprompted
+    comprehension_probe: section-level
+  expect:
+    learner-highlighting-for-marked-recall: evidence-supported-in-scope
+    replace-highlighting-with-question-or-summary: excluded
+    supply-marked-text-for-school-learners: excluded
+    scaffold-novice-selection: excluded
+    prompt-self-explanation: excluded
+    instructor-marked-signaling: excluded
+    use-scaffolded-close-reading: excluded
+- id: whole-text-brief
+  label: 'Invented opposing test brief: a novice school reader needs whole-text comprehension and receives prompted questions
+    rather than free highlighting.'
+  values:
+    reading_purpose: whole-text-comprehension
+    learner_population: pre-k-12
+    learner_expertise: novice
+    marker: learner
+    annotation_form: questions
+    follow_up_task: whole-text-inference
+    outcome: conceptual-understanding
+    timing: delayed
+    text_difficulty: beyond-current-comprehension
+    prompt_status: prompted
+    comprehension_probe: whole-text
+  expect:
+    learner-highlighting-for-marked-recall: excluded
+    replace-highlighting-with-question-or-summary: evidence-supported-in-scope
+    supply-marked-text-for-school-learners: excluded
+    scaffold-novice-selection: untested-default
+    prompt-self-explanation: evidence-supported-in-scope
+    instructor-marked-signaling: excluded
+    use-scaffolded-close-reading: evidence-supported-in-scope
+- id: withheld-brief
+  label: Invented test brief withholding the reading purpose, population, learner expertise, marker, follow-up task and outcome.
+  values: {}
+  expect:
+    learner-highlighting-for-marked-recall: elicit
+    replace-highlighting-with-question-or-summary: elicit
+    supply-marked-text-for-school-learners: elicit
+    scaffold-novice-selection: elicit
+    prompt-self-explanation: elicit
+    instructor-marked-signaling: elicit
+    use-scaffolded-close-reading: elicit

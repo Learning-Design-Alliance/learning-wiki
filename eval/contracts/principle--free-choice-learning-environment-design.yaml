@@ -1,0 +1,451 @@
+# Contract view of principles/free-choice-learning-environment-design.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--free-choice-learning-environment-design
+view: principle/free-choice-learning-environment-design
+role: principle
+revision: f576753bac3d168f94bafec4f03d62eef6fb83fa
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  attendance_pattern:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - one-off
+    - recurring
+    source:
+      anchor: Fitting the design to a situation
+      quote: A one-off museum visit, a weekly school block that learners must attend but may spend as they choose, and a hobby
+        community joined for years need different first loops and different arcs.
+  response_source:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - responsive-exhibit
+    - facilitator
+    - peers
+    - none
+    source:
+      anchor: Fitting the design to a situation
+      quote: What, if anything, responds to an attempt? A responsive exhibit, a facilitator, peers who know more, or nothing
+        at all.
+  outcome_needed:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - motivation-affect
+    - persistence
+    - conceptual-understanding
+    - near-transfer
+    - general-achievement
+    source:
+      anchor: Conditional relationship
+      quote: Learning of a particular target (`conceptual-understanding`, `near-transfer`) is a separate outcome
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - has-interest-and-knowledge
+    - neither-interest-nor-knowledge
+    source:
+      anchor: Conditional relationship
+      quote: a learner with neither may sample and leave
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `novice` in the topic, or have low confidence or low literacy
+  reward_condition:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - no-grade-or-expected-tangible-reward
+    - grade-or-expected-tangible-reward
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Attach no grade and no expected tangible reward to taking part; give information about what happened instead.
+  target_feedback:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - feedback-on-target-idea
+    - no-feedback-on-target-idea
+    source:
+      anchor: Conditional relationship
+      quote: it is expected only where the activity also gives feedback on the target idea, not from free exploration alone.
+  age_band:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `child` (primary age)
+entry:
+  all:
+  - slot: attendance_pattern
+    in:
+    - one-off
+    - recurring
+  - slot: response_source
+    in:
+    - responsive-exhibit
+    - facilitator
+    - peers
+    - none
+  - slot: outcome_needed
+    in:
+    - motivation-affect
+    - persistence
+    - conceptual-understanding
+    - near-transfer
+    - general-achievement
+  - slot: reward_condition
+    in:
+    - no-grade-or-expected-tangible-reward
+constraints:
+  open_environment:
+    kind: normative
+    require:
+      all:
+      - slot: reward_condition
+        in:
+        - no-grade-or-expected-tangible-reward
+    source:
+      anchor: Conditional relationship
+      quote: with no imposed curriculum, sequence or grade
+  learner_choice:
+    kind: normative
+    require:
+      all:
+      - slot: attendance_pattern
+        in:
+        - one-off
+        - recurring
+    source:
+      anchor: Conditional relationship
+      quote: the learner decides whether to come, what to do and how long to stay
+actions:
+  responsive-predict-show-explain:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - response_source
+      - outcome_needed
+      - target_feedback
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Where the outcome of a learner's action can be sensed or shown
+    guard:
+      all:
+      - slot: response_source
+        in:
+        - responsive-exhibit
+        - facilitator
+        - peers
+      - slot: outcome_needed
+        in:
+        - conceptual-understanding
+        - near-transfer
+      - slot: target_feedback
+        in:
+        - feedback-on-target-idea
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: ask for a prediction, show the result, and offer a short choice of explanations on contrasting cases that each
+        isolate one idea
+    evidence:
+    - claim: ai-mediated-feedback-in-hands-on-exhibits-improves-learning-and-engagement
+      marker: ~M
+      anchor: Evidence and qualifications
+      contrast: causal
+      scope:
+        slot: age_band
+        in:
+        - child
+    - claim: ai-mediated-feedback-in-hands-on-exhibits-improves-learning-and-engagement
+      marker: ~M
+      anchor: Evidence and qualifications
+      contrast: causal
+      scope:
+        slot: outcome_needed
+        in:
+        - conceptual-understanding
+        - near-transfer
+    next_observation: Ask for a prediction before the next attempt and compare what the learner can explain.
+  remove-grades-and-tangible-rewards:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: reward_condition
+        in:
+        - grade-or-expected-tangible-reward
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Attach no grade and no expected tangible reward to taking part; give information about what happened instead.
+    evidence:
+    - claim: rewards-undermine-intrinsic-motivation
+      marker: ~M
+      anchor: Evidence and qualifications
+      contrast: causal
+      scope:
+        slot: outcome_needed
+        in:
+        - persistence
+        - motivation-affect
+    - claim: grading-harms-maker-education-outcomes
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome_needed
+        in:
+        - motivation-affect
+    next_observation: Record voluntary engagement after the reward or grade is absent.
+  narrow-choice-for-novices:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - novice
+      - slot: learner_start
+        in:
+        - neither-interest-nor-knowledge
+    source:
+      anchor: Fitting the design to a situation
+      quote: narrow the choice to two or three challenges at first
+    evidence:
+    - claim: moderate-agency-better-learning-outcomes
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: learner_expertise
+        in:
+        - novice
+    - claim: connectivist-courses-student-agency-problems
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: learner_expertise
+        in:
+        - novice
+    next_observation: Note whether the learner moves up when a starter is offered.
+  preserve-self-extended-project:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - outcome_needed
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Treat extending, combining or changing a challenge as a sign the environment is working.
+    guard:
+      all:
+      - slot: attendance_pattern
+        in:
+        - recurring
+      - slot: outcome_needed
+        in:
+        - persistence
+        - motivation-affect
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Allow learners to leave the designed task, and make the tools for going further reachable.
+    evidence:
+    - claim: choice-rich-infrastructure-supports-productive-deviation-and-learning
+      marker: ~M
+      anchor: Evidence and qualifications
+      contrast: descriptive
+      scope:
+        slot: attendance_pattern
+        in:
+        - recurring
+    next_observation: Ask what the learner is trying to make and what they need next.
+  provide-wordless-first-action:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: attendance_pattern
+        in:
+        - one-off
+      - slot: learner_expertise
+        in:
+        - novice
+        - intermediate
+        - advanced
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Give every exhibit or challenge a first action that needs no reading and no prior knowledge, finishable in two
+        to five minutes
+    next_observation: Record whether the learner stops at the exhibit and where the hand goes first.
+exits:
+  voluntary-engagement-observed:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local engagement observation, not a claim of understanding.
+    records:
+    - outcome: persistence
+    - outcome: motivation-affect
+  target-understanding-unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: Dwell time is not understanding.
+  learner-departs:
+    kind: alternate_route
+    asserts_criterion: false
+  session-ends:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+    note: The page names no general dose or stopping threshold.
+loop:
+  nontermination_possible: true
+  note: The page describes repeated visits, levels and self-extended projects but does not state a general stop rule.
+  stops:
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A learner moves up a level when they have finished the current level's product without a facilitator's help.
+diagnoses:
+- observation: Leaves an exhibit within a minute
+  rivals:
+  - the first action was unclear
+  - the topic does not connect to anything they care about
+  - the group they came with moved on
+  discriminating: Watch where the hand goes first and whether they read; ask one visitor what they thought it was for; compare
+    dwell for visitors alone and in groups.
+  source:
+    anchor: Observation, state and explanation
+    quote: Watch where the hand goes first and whether they read; ask one visitor what they thought it was for; compare dwell
+      for visitors alone and in groups.
+- observation: Stays a long time but cannot say what happened or why
+  rivals:
+  - enjoying the action without noticing the idea
+  - the exhibit gives no feedback on the idea
+  - the explanation needs words they do not have
+  discriminating: Ask for a prediction before the next attempt; offer a choice of explanations rather than asking for one;
+    compare with a visitor who used the responsive version.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for a prediction before the next attempt; offer a choice of explanations rather than asking for one; compare
+      with a visitor who used the responsive version.
+- observation: Changes the challenge into something else entirely
+  rivals:
+  - a self-extended project
+  - avoidance of a hard step
+  - copying a friend
+  discriminating: Ask what they are trying to make and what they need next; check whether the new work uses the skills of
+    the original challenge plus new ones.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask what they are trying to make and what they need next; check whether the new work uses the skills of the original
+      challenge plus new ones.
+gaps:
+- No claim tests a free-choice environment as a whole against a structured or compulsory one.
+- The present evidence sets no dose for a studio block, no number of challenges and no threshold for moving up a level.
+- None measures delayed learning from a free-choice environment.
+- The responsive exhibit evidence is one study, one topic (structural stability); carrying it to other content is untested.
+- No general stop rule is stated for repeated visits, levels or self-extended projects.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a one-off museum visit for children seeking conceptual understanding, with a responsive exhibit,
+    target feedback and no grade or expected tangible reward.'
+  values:
+    attendance_pattern: one-off
+    response_source: responsive-exhibit
+    outcome_needed: conceptual-understanding
+    learner_start: has-interest-and-knowledge
+    learner_expertise: intermediate
+    reward_condition: no-grade-or-expected-tangible-reward
+    target_feedback: feedback-on-target-idea
+    age_band: child
+  expect:
+    responsive-predict-show-explain: evidence-supported-in-scope
+    remove-grades-and-tangible-rewards: excluded
+    narrow-choice-for-novices: excluded
+    preserve-self-extended-project: excluded
+    provide-wordless-first-action: untested-default
+- id: no-feedback-brief
+  label: 'Invented opposing test brief: a recurring ungraded school block where learners seek persistence, have no responsive
+    source and receive no feedback on the target idea.'
+  values:
+    attendance_pattern: recurring
+    response_source: none
+    outcome_needed: persistence
+    learner_start: has-interest-and-knowledge
+    learner_expertise: intermediate
+    reward_condition: no-grade-or-expected-tangible-reward
+    target_feedback: no-feedback-on-target-idea
+    age_band: adolescent
+  expect:
+    responsive-predict-show-explain: excluded
+    remove-grades-and-tangible-rewards: excluded
+    narrow-choice-for-novices: excluded
+    preserve-self-extended-project: extrapolated
+    provide-wordless-first-action: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the attendance pattern, response source, outcome, learner state, reward condition
+    and target feedback.
+  values: {}
+  expect:
+    responsive-predict-show-explain: elicit
+    remove-grades-and-tangible-rewards: elicit
+    narrow-choice-for-novices: elicit
+    preserve-self-extended-project: elicit
+    provide-wordless-first-action: elicit

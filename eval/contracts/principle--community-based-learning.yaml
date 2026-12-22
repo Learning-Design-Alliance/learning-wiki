@@ -1,0 +1,460 @@
+# Contract view of principles/community-based-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--community-based-learning
+view: principle/community-based-learning
+role: principle
+revision: 272cbc985a5edfba7b4583c883310ee7ca9d65cb
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - civic-commitment
+    - personal-growth
+    - course-content
+    source:
+      anchor: Fitting the design to a situation
+      quote: whether the outcome sought is civic commitment, personal growth, or course content
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: the learners' level (school or university)
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - classroom
+    - field
+    - classroom-plus-field
+    source:
+      anchor: Conditional relationship
+      quote: mostly in `postsecondary` and `adolescent` `classroom`-plus-field settings
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: over `days-weeks` or `term-plus`
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - complex-skill
+    - attitude-motivation
+    - principle
+    - concept
+    source:
+      anchor: Conditional relationship
+      quote: The relationship is proposed for `complex-skill` and `attitude-motivation` goals
+  content_link:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - explicit
+    - absent
+    source:
+      anchor: Conditional relationship
+      quote: the community work is explicitly tied to the course's concepts
+  reflection:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - guided
+    - free
+    - absent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Give guided prompts that ask learners to analyse the experience and connect it to the concepts, not only to describe
+        it.
+  relationship_support:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - supported
+    - unsupported
+    source:
+      anchor: Conditional relationship
+      quote: that relationships with partners and mentors are supported and monitored
+  partner_agreement:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - agreed
+    - not-agreed
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: who the community partner is and how the work is agreed with them
+  access:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - equitable
+    - inequitable
+    - unknown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Check that every learner can take part (time, transport, cost, safety, language)
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - civic-commitment
+    - personal-growth
+    - course-content
+    - reflection-quality
+    source:
+      anchor: Fitting the design to a situation
+      quote: whether the outcome sought is civic commitment, personal growth, or course content
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: What would revise this model?
+      quote: Civic attitudes, self-reported self-efficacy, the quality of reflection, content learning and later participation
+        in community life are separate claims.
+constraints:
+  equitable-participation:
+    kind: normative
+    require:
+      slot: access
+      in:
+      - equitable
+    source:
+      anchor: Conditional relationship
+      quote: and that participation is equitable
+  partner-agreement:
+    kind: normative
+    require:
+      slot: partner_agreement
+      in:
+      - agreed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Find a genuine need and agree the contribution with the partner.
+actions:
+  name-learning-object:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: content_link
+      in:
+      - explicit
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Name the learning object before the activity.
+    next_observation: Assess the concept use in a product or reflection against criteria.
+  guided-reflection:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - reflection
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: Give a guided prompt that names a concept and asks for analysis; separately, check the concept in a short low-stakes
+          item.
+    guard:
+      all:
+      - slot: reflection
+        in:
+        - guided
+      - slot: goal
+        in:
+        - course-content
+    source:
+      anchor: Fitting the design to a situation
+      quote: Give guided prompts that name a concept and ask for analysis, not free journals
+    evidence:
+    - claim: guided-reflection-yields-more-higher-order-paragraphs-than-free
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - reflection-quality
+    next_observation: Compare the next reflection's descriptive, analytic and integrative content.
+  support-relationships:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - relationship_support
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: record mentoring and partner contact
+    guard:
+      all:
+      - slot: relationship_support
+        in:
+        - supported
+      - slot: partner_agreement
+        in:
+        - agreed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Give learners a mentor or regular contact, and check how relationships with partners are going; act on conflict
+        early.
+    next_observation: Talk with learner and partner separately; check access conditions; see whether a changed role or added
+      mentoring changes participation.
+  add-peer-mentoring:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: relationship_support
+        in:
+        - unsupported
+      - slot: expertise
+        in:
+        - advanced
+        - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Assign trained peer mentors to service-learning students
+    evidence:
+    - claim: peer-mentoring-increases-civic-action-service-learning
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - civic-commitment
+    next_observation: Record mentoring and partner contact.
+  co-plan-with-partner:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: partner_agreement
+        in:
+        - not-agreed
+        - unknown
+      - slot: duration
+        in:
+        - days-weeks
+        - term-plus
+    source:
+      anchor: Fitting the design to a situation
+      quote: Co-plan the project with the partner, check the relationship during the term, and act on conflict early
+    evidence:
+    - claim: csl-co-planning-gives-community-partners-voice-in-project
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: partner_agreement
+        in:
+        - agreed
+        - not-agreed
+        - unknown
+    - claim: community-partner-conflict-negatively-correlates-social-justice
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - civic-commitment
+    next_observation: Ask each group (students, teachers, partner) separately what the activity is for; run a facilitated
+      joint discussion and see whether the framing changes.
+  separate-service-assessment:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: content_link
+        in:
+        - explicit
+      - slot: goal
+        in:
+        - course-content
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Assess the learning separately from the service.
+    next_observation: Score the concept use in a product or reflection against criteria.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The concept use is scored against local criteria; this is not evidence of content learning beyond that assessment.
+    records:
+    - content_link: explicit
+  continue:
+    kind: continue
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page describes repeated checking of relationships, access and reflection but names no attempt, time or cycle limit.
+diagnoses:
+- observation: Completes the service, reflections only describe what happened
+  rivals:
+  - No link to the concepts was made explicit
+  - free-form prompts invited description
+  - the learner does not yet hold the concepts to connect
+  discriminating: Give a guided prompt that names a concept and asks for analysis; separately, check the concept in a short
+    low-stakes item. Compare the next reflection.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a guided prompt that names a concept and asks for analysis; separately, check the concept in a short low-stakes
+      item. Compare the next reflection.
+- observation: Group's project settles on a narrow aim (e.g. making money) instead of the intended one
+  rivals:
+  - No conceptual anchor
+  - the narrow aim is easiest for students, teachers and partners to coordinate around
+  - the partner's goal genuinely differs from the course's
+  discriminating: Ask each group (students, teachers, partner) separately what the activity is for; run a facilitated joint
+    discussion and see whether the framing changes.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask each group (students, teachers, partner) separately what the activity is for; run a facilitated joint discussion
+      and see whether the framing changes.
+- observation: Reports higher civic attitudes or self-efficacy after the course
+  rivals:
+  - Change from the experience
+  - self-selection into a service course
+  - socially desirable answering
+  - mentor or partner relationship rather than the service itself
+  discriminating: Compare with a pretest and with a comparable course; ask for a behavioural indicator (later participation)
+    as well as a rating; record mentoring and partner contact.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare with a pretest and with a comparable course; ask for a behavioural indicator (later participation) as well
+      as a rating; record mentoring and partner contact.
+gaps:
+- No claim here tests its effect on content learning.
+- Content learning, transfer and delayed outcomes are not established here.
+- The page does not state how much community work is enough.
+- The page names no attempt, time or cycle limit for repeated observation and adaptation.
+- The designer's criteria and instrument are chosen locally.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a postsecondary course-content project over days-weeks with an explicit concept link, guided
+    reflection, supported relationships and an agreed partner.'
+  values:
+    goal: course-content
+    expertise: intermediate
+    setting: classroom-plus-field
+    duration: days-weeks
+    knowledge_type: complex-skill
+    content_link: explicit
+    reflection: guided
+    relationship_support: supported
+    partner_agreement: agreed
+    access: equitable
+    outcome: reflection-quality
+    horizon: immediate
+  expect:
+    name-learning-object: untested-default
+    guided-reflection: evidence-supported-in-scope
+    support-relationships: untested-default
+    add-peer-mentoring: excluded
+    co-plan-with-partner: excluded
+    separate-service-assessment: untested-default
+- id: civic-opposing-brief
+  label: 'Invented opposing test brief: a high-school civic-commitment project with free reflection, unsupported relationships
+    and an unagreed new partner.'
+  values:
+    goal: civic-commitment
+    expertise: novice
+    setting: classroom
+    duration: term-plus
+    knowledge_type: attitude-motivation
+    content_link: absent
+    reflection: free
+    relationship_support: unsupported
+    partner_agreement: not-agreed
+    access: equitable
+    outcome: civic-commitment
+    horizon: delayed
+  expect:
+    name-learning-object: refuse
+    guided-reflection: refuse
+    support-relationships: refuse
+    add-peer-mentoring: refuse
+    co-plan-with-partner: refuse
+    separate-service-assessment: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the goal, learner level, setting, duration, conditions, partner status, access and
+    outcome.
+  values: {}
+  expect:
+    name-learning-object: elicit
+    guided-reflection: elicit
+    support-relationships: elicit
+    add-peer-mentoring: elicit
+    co-plan-with-partner: elicit
+    separate-service-assessment: elicit

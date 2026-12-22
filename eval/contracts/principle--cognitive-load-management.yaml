@@ -1,0 +1,430 @@
+# Contract view of principles/cognitive-load-management.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--cognitive-load-management
+view: principle/cognitive-load-management
+role: principle
+revision: 733bc5acbfcea134e81c211d96c6185598c8320c
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - advanced
+    source:
+      anchor: Conditional relationship
+      quote: a novice on that task, whatever their standing in the wider domain
+  element_interactivity:
+    dimension: goal
+    premise: context
+    field: element_interactivity
+    domain:
+    - low
+    - high
+    source:
+      anchor: Conditional relationship
+      quote: material whose interacting elements must be processed together
+  goal_knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - procedure
+    - principle
+    - complex-skill
+    source:
+      anchor: Conditional relationship
+      quote: complex-skill, principle or multi-step procedure goals
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - near-transfer
+    - conceptual-understanding
+    source:
+      anchor: Conditional relationship
+      quote: performance, transfer or efficiency
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Conditional relationship
+      quote: whether the change holds at a delayed horizon
+  age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adult
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: the learners' age and language of instruction
+  support_state:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - present
+    - withdrawn
+    source:
+      anchor: Fitting the design to a situation
+      quote: Withdraw guidance step by step and check with an unsupported changed problem before removing it entirely
+  task_attemptability:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - whole-task-possible
+    - cannot-coordinate
+    source:
+      anchor: Fitting the design to a situation
+      quote: A rule-governed skill learners can attempt whole from the start
+constraints:
+  outcome-and-horizon-stated:
+    kind: normative
+    require:
+      all:
+      - slot: outcome
+        in:
+        - immediate-performance
+        - delayed-retention
+        - near-transfer
+        - conceptual-understanding
+      - slot: timing
+        in:
+        - immediate
+        - delayed
+    source:
+      anchor: Conditional relationship
+      quote: Managing load therefore means deciding, for a stated outcome and horizon, which demand to remove, which to defer
+        and which to keep.
+actions:
+  pretrain-components:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: element_interactivity
+        in:
+        - high
+      - slot: goal_knowledge_type
+        in:
+        - complex-skill
+        - principle
+        - procedure
+    source:
+      anchor: Fitting the design to a situation
+      quote: Start with a short primer that names the parts and what they do, then the main lesson
+    evidence:
+    - claim: pretraining-improves-transfer
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: expertise
+          in:
+          - novice
+        - slot: outcome
+          in:
+          - near-transfer
+    next_observation: Give a short primer naming the parts, then the same task; separately present the representation with
+      a familiar example.
+  isolate-parts-before-whole:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: element_interactivity
+        in:
+        - high
+      - slot: task_attemptability
+        in:
+        - cannot-coordinate
+    source:
+      anchor: Fitting the design to a situation
+      quote: Teach the interacting parts in isolation first, then combine them in the whole task
+    evidence:
+    - claim: part-task-practice-reduces-load-for-novices
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: expertise
+          in:
+          - novice
+        - slot: element_interactivity
+          in:
+          - high
+    next_observation: Give the whole task after the isolated parts and record whether the learner can coordinate them.
+  withdraw-guidance:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - support_state
+      - expertise
+      when: after
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: check with an unsupported changed problem before removing it entirely
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - advanced
+      - slot: support_state
+        in:
+        - present
+    source:
+      anchor: Fitting the design to a situation
+      quote: Withdraw guidance step by step and check with an unsupported changed problem before removing it entirely
+    evidence:
+    - claim: expertise-reversal-effect
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        all:
+        - slot: expertise
+          in:
+          - advanced
+        - slot: support_state
+          in:
+          - present
+    next_observation: Give an unsupported changed problem; if independent success holds, withdraw support provisionally and
+      re-check later.
+  restore-effort-for-delay:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: outcome
+        in:
+        - delayed-retention
+      - slot: timing
+        in:
+        - delayed
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Once the material is understood, reintroduce effort: spaced practice and retrieval quizzes, even though practice
+        gets harder'
+    evidence:
+    - claim: desirable-difficulties-enhance-learning
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        all:
+        - slot: outcome
+          in:
+          - delayed-retention
+        - slot: timing
+          in:
+          - delayed
+    next_observation: Read a delayed retrieval or spacing outcome, not the learning-phase effort alone.
+  full-complexity-from-start:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: task_attemptability
+        in:
+        - whole-task-possible
+      - slot: goal_knowledge_type
+        in:
+        - procedure
+      - slot: timing
+        in:
+        - delayed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Do not assume a gradual ramp of complexity is better; try full complexity from the start with a delayed check
+    evidence:
+    - claim: constantly-high-complexity-improves-posttest-performance
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        all:
+        - slot: goal_knowledge_type
+          in:
+          - procedure
+        - slot: timing
+          in:
+          - delayed
+    next_observation: Use a delayed check and compare time and trials with the gradual-complexity version.
+  sequence_withdrawal_and_restore:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+        - advanced
+      - slot: element_interactivity
+        in:
+        - high
+      - slot: outcome
+        in:
+        - delayed-retention
+        - near-transfer
+        - conceptual-understanding
+    source:
+      anchor: Conditional relationship
+      quote: the relationship as a whole stays untested here
+    next_observation: Check the stated outcome at the stated horizon after support withdrawal and effort restoration.
+exits:
+  changed-task-success:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Independent success on an unsupported changed problem. A local observation, not a mastery certificate.
+    records:
+    - support_state: withdrawn
+  delayed-probe:
+    kind: continue
+    asserts_criterion: false
+    note: Continue to the delayed or changed probe named by the design.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+  different-route:
+    kind: alternate_route
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page does not establish a threshold of expertise at which to remove support or an optimal amount of difficulty.
+diagnoses:
+- observation: Stalls at the start of a new topic, misusing its terms and asking what parts are called
+  rivals:
+  - Component vocabulary missing, so names and relations are being learned at once
+  - a representation the learner cannot read
+  - a language barrier unrelated to the topic
+  discriminating: Give a short primer naming the parts, then the same task; separately present the representation with a familiar
+    example.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a short primer naming the parts, then the same task; separately present the representation with a familiar
+      example.
+- observation: Fluent, error-free practice with heavy support, then poor on a delayed or changed task
+  rivals:
+  - Support removed the processing the outcome needed
+  - performance during learning mistaken for learning
+  - forgetting over the delay
+  discriminating: Compare an immediate and a delayed probe on the same items, and a changed item; then give a retrieval or
+    problem-first episode with feedback and see whether the delayed result changes.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare an immediate and a delayed probe on the same items, and a changed item; then give a retrieval or problem-first
+      episode with feedback and see whether the delayed result changes.
+- observation: Rates effort high and progresses slowly, yet improves across sessions
+  rivals:
+  - Genuinely high intrinsic demand for this learner, which is not by itself a problem
+  - extraneous demand from the presentation
+  - unfamiliar language
+  discriminating: Remove one avoidable demand while holding the task constant; if effort falls and progress rises, the demand
+    was avoidable.
+  source:
+    anchor: Observation, state and explanation
+    quote: Remove one avoidable demand (split sources, redundant text) while holding the task constant; if effort falls and
+      progress rises, the demand was avoidable.
+gaps:
+- The page does not establish a threshold of expertise at which to remove support.
+- The page does not establish an optimal amount of difficulty.
+- The page does not establish an ordering of load-management techniques.
+- The page does not establish that changes in load cause the gains they accompany.
+- No stop rule is stated for repeated support withdrawal and re-checking.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: novice learners face a high-interactivity complex procedure, the parts cannot yet be coordinated,
+    and the target is delayed retention.'
+  values:
+    expertise: novice
+    element_interactivity: high
+    goal_knowledge_type: procedure
+    outcome: delayed-retention
+    timing: delayed
+    task_attemptability: cannot-coordinate
+    support_state: present
+  expect:
+    pretrain-components: extrapolated
+    isolate-parts-before-whole: evidence-supported-in-scope
+    withdraw-guidance: excluded
+    restore-effort-for-delay: evidence-supported-in-scope
+    full-complexity-from-start: excluded
+    sequence_withdrawal_and_restore: untested-default
+- id: opposing-brief
+  label: 'Invented opposing test brief: advanced learners can attempt a whole procedural task, with an immediate performance
+    outcome and support already withdrawn.'
+  values:
+    expertise: advanced
+    element_interactivity: low
+    goal_knowledge_type: procedure
+    outcome: immediate-performance
+    timing: immediate
+    task_attemptability: whole-task-possible
+    support_state: withdrawn
+  expect:
+    pretrain-components: excluded
+    isolate-parts-before-whole: excluded
+    withdraw-guidance: excluded
+    restore-effort-for-delay: excluded
+    full-complexity-from-start: excluded
+    sequence_withdrawal_and_restore: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner expertise, task interactivity, goal, outcome, horizon and task attemptability.
+  values: {}
+  expect:
+    pretrain-components: elicit
+    isolate-parts-before-whole: elicit
+    withdraw-guidance: elicit
+    restore-effort-for-delay: elicit
+    full-complexity-from-start: elicit
+    sequence_withdrawal_and_restore: elicit

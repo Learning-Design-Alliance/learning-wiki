@@ -1,0 +1,439 @@
+# Contract view of principles/chunking.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--chunking
+view: principle/chunking
+role: principle
+revision: 3107f1f26942f702d0592dfd7e9c38948fb29a86
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: a novice on that task
+  element_interactivity:
+    dimension: goal
+    premise: context
+    field: element_interactivity
+    domain:
+    - low
+    - high
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: material high in element interactivity
+  material_type:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - transient
+    - static
+    source:
+      anchor: Fitting the design to a situation
+      quote: is the material transient (video, narrated animation, a live lecture) or static text?
+  pacing:
+    dimension: conditions
+    premise: choice
+    field: setting
+    local: true
+    domain:
+    - system-controlled
+    - learner-controlled
+    source:
+      anchor: Fitting the design to a situation
+      quote: who controls the pace, the system or the learner?
+  prior_knowledge:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    local: true
+    domain:
+    - low
+    - high
+    source:
+      anchor: Fitting the design to a situation
+      quote: how much do these learners already know about this task?
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - near-transfer
+    - delayed-retention
+    - cognitive-load
+    source:
+      anchor: Conditional relationship
+      quote: may improve immediate performance or near transfer
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Conditional relationship
+      quote: Whether the gain survives to delayed retention
+  goal_scope:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - unit
+    - whole-task
+    source:
+      anchor: Fitting the design to a situation
+      quote: The goal is the whole task, not each unit
+  session_time:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - tight
+    - flexible
+    source:
+      anchor: Fitting the design to a situation
+      quote: Session time is tight
+entry:
+  all:
+  - slot: expertise
+    in:
+    - novice
+  - slot: element_interactivity
+    in:
+    - high
+constraints:
+  conceptual-boundaries:
+    kind: normative
+    require:
+      slot: element_interactivity
+      in:
+      - high
+      - low
+    source:
+      anchor: Conditional relationship
+      quote: presenting the material in meaningful units with boundaries at conceptual breaks
+actions:
+  segment-transient-material:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - material_type
+      - expertise
+      - element_interactivity
+      when: before
+      reactive: false
+      source:
+        anchor: Observation, state and explanation
+        quote: 'Record what the learner does under stated conditions: the unit size and boundary placement used'
+    guard:
+      all:
+      - slot: material_type
+        in:
+        - transient
+      - slot: expertise
+        in:
+        - novice
+      - slot: element_interactivity
+        in:
+        - high
+    source:
+      anchor: Fitting the design to a situation
+      quote: Break it into segments at conceptual breaks, with a pause or a "continue" button between them
+    evidence:
+    - claim: segmenting-improves-multimedia-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: material_type
+        in:
+        - transient
+    - claim: segmenting-principle-mayer-2008
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: material_type
+        in:
+        - transient
+    next_observation: Record unit size, boundary placement, pacing control, representation, support, time and response mode.
+  segment-system-paced-material:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: material_type
+        in:
+        - transient
+      - slot: pacing
+        in:
+        - system-controlled
+    source:
+      anchor: Fitting the design to a situation
+      quote: Segment it; the segmenting effects were confirmed for system-paced segmentation
+    evidence:
+    - claim: segmenting-effects-confirmed-system-paced
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: pacing
+        in:
+        - system-controlled
+    next_observation: Check performance or near transfer after the segmented presentation.
+  budget-extra-time:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: session_time
+        in:
+        - tight
+      - slot: material_type
+        in:
+        - transient
+        - static
+    source:
+      anchor: Fitting the design to a situation
+      quote: Budget extra time for segmented material; segmenting lengthens learning time
+    evidence:
+    - claim: segmenting-increases-learning-time
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: session_time
+        in:
+        - tight
+    next_observation: Record learning time alongside the outcome.
+  lengthen-units-for-experienced-learners:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: prior_knowledge
+        in:
+        - high
+      - slot: expertise
+        in:
+        - advanced
+        - intermediate
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep segments for retention, but offer longer units or a skip option and check with a changed problem
+    evidence:
+    - claim: prior-knowledge-moderates-segmenting-retention
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: timing
+        in:
+        - delayed
+    - claim: segmentation-benefits-shrink-with-expertise
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: prior_knowledge
+        in:
+        - high
+    next_observation: Check with a changed problem.
+  recombine-whole-task:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    guard:
+      slot: goal_scope
+      in:
+      - whole-task
+    source:
+      anchor: Fitting the design to a situation
+      quote: After the units, add a task that uses them together, and check that whole performance at a delay
+    next_observation: Check whole-task performance at a delay.
+  group-memory-list:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: goal_scope
+        in:
+        - unit
+      - slot: expertise
+        in:
+        - novice
+        - intermediate
+    source:
+      anchor: Fitting the design to a situation
+      quote: Group the items into a few groups that mean something to these learners, rather than one long list
+    evidence:
+    - claim: chunking-reduces-working-memory-load
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - cognitive-load
+    next_observation: Ask the learner to name or explain each group and record recall for each.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Whole-task performance at the stated delay meets the local criterion; unit-by-unit success is not the objective.
+    records:
+    - goal_scope: whole-task
+      timing: delayed
+  continue:
+    kind: continue
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+  alternate:
+    kind: alternate_route
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The present evidence does not establish an ideal unit size or a fixed number of items per chunk, a rule for where
+    to place boundaries, or when to lengthen units as a learner progresses.
+diagnoses:
+- observation: Performs each unit correctly in isolation, but fails when the units must be used together
+  rivals:
+  - The relation joining units was never taught
+  - A boundary cut through a causal or procedural link
+  - Coordinating the units still exceeds what the learner can hold
+  discriminating: Give a recombination task that states the link between two adjacent units and one that does not; separately
+    move one boundary to a different conceptual break and record which change restores performance.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a recombination task that states the link between two adjacent units and one that does not; separately move
+      one boundary to a different conceptual break and record which change restores performance.
+- observation: Moves through grouped material quickly, skips the pauses, and performs as well as with continuous material
+  rivals:
+  - The learner already holds larger units, so the grouping is redundant
+  - Disengagement
+  - Pauses felt as interruptions
+  discriminating: Give an ungrouped changed problem or a larger unit; if independent success holds, lengthen units provisionally.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give an ungrouped changed problem or a larger unit; if independent success holds, lengthen units provisionally.
+- observation: Succeeds immediately after unit-by-unit study, fails a delayed whole-task test
+  rivals:
+  - Units learned separately but never integrated or retrieved together
+  - Forgetting unrelated to grouping
+  - The delayed test samples a different task
+  discriminating: Add a delayed test on the same items and a delayed recombination task; only a comparison against an ungrouped
+    version attributes the delayed result to the grouping.
+  source:
+    anchor: Observation, state and explanation
+    quote: Add a delayed test on the same items and a delayed recombination task; only a comparison against an ungrouped version
+      attributes the delayed result to the grouping.
+gaps:
+- No ideal unit size.
+- No fixed number of items per chunk.
+- No rule for where to place boundaries.
+- No rule for when to lengthen units as a learner progresses.
+- Whether the gain survives to delayed retention ... has to be stated for each design.
+- The page states that the goal is the whole task, not each unit, but does not provide a universal whole-task criterion.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a novice learner studies a high-element-interactivity narrated animation under system pacing,
+    with tight session time and a delayed whole-task goal.'
+  values:
+    expertise: novice
+    element_interactivity: high
+    material_type: transient
+    pacing: system-controlled
+    prior_knowledge: low
+    outcome: delayed-retention
+    timing: delayed
+    goal_scope: whole-task
+    session_time: tight
+  expect:
+    segment-transient-material: evidence-supported-in-scope
+    segment-system-paced-material: evidence-supported-in-scope
+    budget-extra-time: evidence-supported-in-scope
+    lengthen-units-for-experienced-learners: excluded
+    recombine-whole-task: untested-default
+    group-memory-list: excluded
+- id: static-opposing-brief
+  label: 'Invented opposing test brief: an advanced learner studies static material with low element interactivity and flexible
+    time.'
+  values:
+    expertise: advanced
+    element_interactivity: low
+    material_type: static
+    pacing: learner-controlled
+    prior_knowledge: high
+    outcome: immediate-performance
+    timing: immediate
+    goal_scope: unit
+    session_time: flexible
+  expect:
+    segment-transient-material: excluded
+    segment-system-paced-material: excluded
+    budget-extra-time: excluded
+    lengthen-units-for-experienced-learners: evidence-supported-in-scope
+    recombine-whole-task: excluded
+    group-memory-list: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, material type, pacing, outcome and goal.
+  values: {}
+  expect:
+    segment-transient-material: elicit
+    segment-system-paced-material: elicit
+    budget-extra-time: elicit
+    lengthen-units-for-experienced-learners: elicit
+    recombine-whole-task: elicit
+    group-memory-list: elicit
+criterion:
+  match:
+  - outcome
+  - timing
+  - goal_scope
+  values:
+    goal_scope:
+    - whole-task
+  source:
+    anchor: Objective and learner-valued goal
+    quote: plan where the units are recombined into the whole call, and check that whole performance at a stated delay.

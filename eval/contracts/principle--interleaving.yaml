@@ -1,0 +1,529 @@
+# Contract view of principles/interleaving.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--interleaving
+view: principle/interleaving
+role: principle
+revision: ce0cf7f76b7aef61ca1a9025f05b01fed45e8faa
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  target_choice:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - choose-among-kinds
+    - reproduce-one-kind
+    source:
+      anchor: Conditional relationship
+      quote: The evidence is about discriminating kinds and choosing among them.
+  material:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - visual-categories
+    - mathematical-problem-types
+    - expository-texts
+    - word-lists
+    - grammatical-forms
+    source:
+      anchor: Fitting the design to a situation
+      quote: what is the material? (visual categories, mathematical problem types, texts, word lists)
+  category_similarity:
+    dimension: goal
+    premise: context
+    field: element_interactivity
+    local: true
+    domain:
+    - confusable
+    - easy-to-tell-apart
+    source:
+      anchor: Conditional relationship
+      quote: Where the kinds are easy to tell apart, there is little for mixing to teach.
+  learner_expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `novice` on every kind and the kinds have not yet been met
+  learner_age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are children or adolescents
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners choose their own practice order (`online-self-paced`, homework, revision)
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - near-transfer
+    - delayed-retention
+    - immediate-performance
+    source:
+      anchor: Conditional relationship
+      quote: better later classification and problem choice (`near-transfer`, `delayed-retention`)
+  assessment_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Plan at least one delayed, mixed check (a week or more later; that classroom study found the advantage larger
+        at 30 days than at 1)
+  practice_order:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    local: true
+    domain:
+    - blocked
+    - interleaved
+    source:
+      anchor: Conditional relationship
+      quote: whether practice mixes kinds or keeps them apart
+  dose:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - specified
+    - unspecified
+    source:
+      anchor: Default design, while the dose is untested
+      quote: the numbers (how many blocked items, how much mixing, how many sessions) are untested choices
+  learner_preference:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - prefers-blocking
+    - prefers-interleaving
+    - unknown
+    source:
+      anchor: Objective and learner-valued goal
+      quote: Record that preference as an observation.
+constraints:
+  delayed-mixed-judgment:
+    kind: normative
+    require:
+      all:
+      - slot: assessment_timing
+        in:
+        - delayed
+      - slot: outcome
+        in:
+        - near-transfer
+        - delayed-retention
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Judge it on the delayed, mixed check, not on practice accuracy and not on learners' ratings of which practice
+        felt better.
+  confusable-condition:
+    kind: normative
+    require:
+      slot: category_similarity
+      in:
+      - confusable
+    source:
+      anchor: Conditional relationship
+      quote: When a learner must later decide *which* category an example belongs to, or *which* procedure a problem calls
+        for, and the candidate categories or problem types resemble one another
+actions:
+  keep-practice-blocked:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      any:
+      - slot: category_similarity
+        in:
+        - easy-to-tell-apart
+      - slot: material
+        in:
+        - expository-texts
+        - word-lists
+      - slot: target_choice
+        in:
+        - reproduce-one-kind
+    source:
+      anchor: Fitting the design to a situation
+      quote: Do not interleave passages to improve learning of the passages; keep each text whole
+    evidence:
+    - claim: interleaving-limited-for-math-texts-and-words
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: material
+        in:
+        - expository-texts
+        - word-lists
+    - claim: similarity-and-complexity-moderate-interleaving
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: category_similarity
+        in:
+        - easy-to-tell-apart
+    next_observation: A delayed mixed check of classification or problem choice.
+  interleave-visual-categories:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - target_choice
+      - category_similarity
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the dose is untested
+        quote: Check the condition first. List the categories or problem types the learner will have to tell apart.
+    guard:
+      all:
+      - slot: material
+        in:
+        - visual-categories
+      - slot: target_choice
+        in:
+        - choose-among-kinds
+      - slot: category_similarity
+        in:
+        - confusable
+    source:
+      anchor: Fitting the design to a situation
+      quote: Interleave from the first practice set after one or two examples of each; this is where the evidence is strongest
+    evidence:
+    - claim: interleaving-strongest-for-paintings-visual-materials
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: material
+        in:
+        - visual-categories
+    - claim: interleaving-improves-discrimination
+      marker: +S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: target_choice
+        in:
+        - choose-among-kinds
+    next_observation: A delayed mixed check using new examples.
+  interleave-mathematics:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - material
+      - target_choice
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: ask the learner to name the type before solving
+    guard:
+      all:
+      - slot: material
+        in:
+        - mathematical-problem-types
+      - slot: target_choice
+        in:
+        - choose-among-kinds
+      - slot: category_similarity
+        in:
+        - confusable
+    source:
+      anchor: Fitting the design to a situation
+      quote: Mix types in practice and homework once each has been taught; ask the learner to name the type before solving
+    evidence:
+    - claim: interleaved-practice-higher-math-test-scores
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: material
+        in:
+        - mathematical-problem-types
+    - claim: interleaving-improves-discrimination
+      marker: +S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: target_choice
+        in:
+        - choose-among-kinds
+    next_observation: Record the learner's named problem type and solution on a delayed mixed check.
+  interleave-grammatical-forms:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: material
+        in:
+        - grammatical-forms
+      - slot: target_choice
+        in:
+        - choose-among-kinds
+      - slot: category_similarity
+        in:
+        - confusable
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Treat as choosing among rules: mix the forms in practice once each has been met'
+    evidence:
+    - claim: interleaved-practice-improves-posttest-performance
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: material
+        in:
+        - grammatical-forms
+    next_observation: A delayed test of new forms.
+  introduce-then-mix:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - novice
+      - slot: category_similarity
+        in:
+        - confusable
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Introduce each kind on its own with two or three worked examples or items, so each is recognisable before it
+        has to be distinguished
+    next_observation: A mixed practice set after each kind has been met.
+  build-mixed-schedule:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+      - slot: practice_order
+        in:
+        - interleaved
+    source:
+      anchor: Fitting the design to a situation
+      quote: Build the mixing into the materials or the software; do not rely on learners to choose it
+    next_observation: Record the learner's order and a delayed mixed-check result.
+  delayed-mixed-check:
+    status: untested
+    roles:
+    - evidential
+    - instructional
+    observation:
+      reads:
+      - assessment_timing
+      - outcome
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the dose is untested
+        quote: Judge it on the delayed, mixed check
+    guard:
+      all:
+      - slot: assessment_timing
+        in:
+        - delayed
+      - slot: outcome
+        in:
+        - near-transfer
+        - delayed-retention
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Plan at least one delayed, mixed check
+    next_observation: Test with new examples of each kind, not the practised ones.
+exits:
+  delayed_check_complete:
+    kind: continue
+    asserts_criterion: false
+    note: The delayed mixed check has been recorded; the page does not specify a mastery threshold.
+  keep_blocked:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Practice remains blocked when the kinds are easy to tell apart or the material is not supported for interleaving.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  budget_slot: dose
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: What would revise this model?
+      quote: comparisons with comparable learners find no advantage for mixing on a delayed, mixed test where the kinds are
+        confusable
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Plan at least one delayed, mixed check
+  note: No dose or general stop rule is stated for repeated mixed practice.
+diagnoses:
+- observation: Accurate on blocked practice, many errors on a mixed set
+  rivals:
+  - Has learned each procedure but not when it applies
+  - the kinds were mixed before each was recognisable
+  - the mixed items also differ in surface features
+  discriminating: Ask the learner to name the kind of each mixed item before solving it; compare naming accuracy with solving
+    accuracy.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the learner to name the kind of each mixed item before solving it; compare naming accuracy with solving accuracy.
+- observation: Names the kind correctly but still solves wrongly
+  rivals:
+  - The choice is learned; the procedure itself is not
+  - the learner has not learned the relevant procedure
+  discriminating: Give a blocked item of that kind; if it also fails, the problem is the procedure, not discrimination.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a blocked item of that kind; if it also fails, the problem is the procedure, not discrimination.
+- observation: Prefers blocked practice and asks for it
+  rivals:
+  - Mixed practice feels slower and less successful
+  - The learner reads difficulty as failure
+  discriminating: Show the learner their own delayed mixed-check results under each kind of practice, if both were used.
+  source:
+    anchor: Observation, state and explanation
+    quote: Mixed practice feels slower and less successful; the learner reads difficulty as failure
+gaps:
+- 'No dose: the page states that how many blocked items, how much mixing and how many sessions are untested choices.'
+- No mastery threshold or sign-off cut score for the delayed mixed check.
+- The page does not provide a general stop rule for continued interleaved practice.
+- Carrying the size of the effect to other ages, other subjects or adults outside education is untested in the wiki.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: confusable visual categories, a later classification goal, adolescent learners, delayed retention
+    outcome, and interleaved practice.'
+  values:
+    target_choice: choose-among-kinds
+    material: visual-categories
+    category_similarity: confusable
+    learner_expertise: intermediate
+    learner_age: adolescent
+    setting: classroom
+    outcome: delayed-retention
+    assessment_timing: delayed
+    practice_order: interleaved
+    dose: unspecified
+  expect:
+    keep-practice-blocked: excluded
+    interleave-visual-categories: evidence-supported-in-scope
+    interleave-mathematics: excluded
+    interleave-grammatical-forms: excluded
+    introduce-then-mix: excluded
+    build-mixed-schedule: excluded
+    delayed-mixed-check: untested-default
+- id: blocked-material-brief
+  label: 'Invented opposing test brief: word-list learning with a reproduce-one-kind goal and an immediate performance outcome.'
+  values:
+    target_choice: reproduce-one-kind
+    material: word-lists
+    category_similarity: easy-to-tell-apart
+    learner_expertise: intermediate
+    learner_age: adult
+    setting: classroom
+    outcome: immediate-performance
+    assessment_timing: immediate
+    practice_order: blocked
+    dose: specified
+  expect:
+    keep-practice-blocked: refuse
+    interleave-visual-categories: refuse
+    interleave-mathematics: refuse
+    interleave-grammatical-forms: refuse
+    introduce-then-mix: refuse
+    build-mixed-schedule: refuse
+    delayed-mixed-check: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the material, goal, similarity, learner state, setting, outcome and assessment timing.
+  values: {}
+  expect:
+    keep-practice-blocked: elicit
+    interleave-visual-categories: elicit
+    interleave-mathematics: elicit
+    interleave-grammatical-forms: elicit
+    introduce-then-mix: elicit
+    build-mixed-schedule: elicit
+    delayed-mixed-check: elicit
+- id: self-paced-mathematics-brief
+  label: 'Invented test brief: confusable mathematical problem types in online self-paced practice, with a delayed near-transfer
+    check.'
+  values:
+    target_choice: choose-among-kinds
+    material: mathematical-problem-types
+    category_similarity: confusable
+    learner_expertise: advanced
+    learner_age: adult
+    setting: online-self-paced
+    outcome: near-transfer
+    assessment_timing: delayed
+    practice_order: interleaved
+    dose: specified
+  expect:
+    keep-practice-blocked: excluded
+    interleave-visual-categories: excluded
+    interleave-mathematics: evidence-supported-in-scope
+    interleave-grammatical-forms: excluded
+    introduce-then-mix: excluded
+    build-mixed-schedule: untested-default
+    delayed-mixed-check: untested-default

@@ -1,0 +1,558 @@
+# Contract view of principles/direct-instruction.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--direct-instruction
+view: principle/direct-instruction
+role: principle
+revision: 582f1ab9ec53ae1ea54c029f6eb43409915744c5
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  representative_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - can-start
+    - cannot-start
+    source:
+      anchor: Fitting the design to a situation
+      quote: can the learners begin a representative task before instruction?
+  goal_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - procedure
+    - concept
+    - principle
+    - complex-skill
+    source:
+      anchor: Fitting the design to a situation
+      quote: is the goal a procedure, or understanding and transfer?
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: how much the learner already knows about this task
+  age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: how old are the learners?
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - conceptual-understanding
+    - near-transfer
+    - far-transfer
+    - delayed-retention
+    source:
+      anchor: Objective and learner-valued goal
+      quote: fluent procedure, explanation, transfer and delayed retention need different evidence
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: Objective and learner-valued goal
+      quote: choose a representative task, the aids permitted, a local criterion and a horizon
+  learner_activity:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - built-in
+    - lecture-only
+    source:
+      anchor: Fitting the design to a situation
+      quote: Build learner activity (attempts, checks, discussion) into the explanation; explicit does not mean lecture alone
+  exploration_choice:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    local: true
+    domain:
+    - explicit-first
+    - problem-first
+    - guided-discovery
+    source:
+      anchor: Fitting the design to a situation
+      quote: Consider a short, designed problem attempt before the explanation, then teach the canonical method
+  local_criterion:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - stated
+    - missing
+    source:
+      anchor: Objective and learner-valued goal
+      quote: Choose a representative task, the aids permitted, a local criterion and a horizon
+entry:
+  all:
+  - slot: representative_start
+    in:
+    - cannot-start
+  - slot: local_criterion
+    in:
+    - stated
+  - slot: learner_activity
+    in:
+    - built-in
+constraints:
+  active-guidance:
+    kind: normative
+    require:
+      slot: learner_activity
+      in:
+      - built-in
+    source:
+      anchor: Conditional relationship
+      quote: '"Direct" means explicit and guided, not lecture without learner activity.'
+  defined-target:
+    kind: normative
+    require:
+      slot: local_criterion
+      in:
+      - stated
+    source:
+      anchor: Conditional relationship
+      quote: a procedure, concept or principle with a defined correct performance
+  aligned-observation:
+    kind: normative
+    require:
+      slot: horizon
+      in:
+      - immediate
+      - delayed
+    source:
+      anchor: Observation, state and explanation
+      quote: Decide which capability matters (an unaided procedure, an explanation, a changed problem, use at a delay) before
+        interpreting a response as readiness to fade support.
+actions:
+  explain-model-guide-check:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - representative_start
+      when: before
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: What can be observed is an attempt at a representative task, the reasoning given for it, the help that was
+          available and used, and the time taken.
+    guard:
+      all:
+      - slot: representative_start
+        in:
+        - cannot-start
+      - slot: goal_type
+        in:
+        - procedure
+        - concept
+        - principle
+        - complex-skill
+      - slot: expertise
+        in:
+        - novice
+        - intermediate
+        - mixed
+        - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Explain and model the method, then guide practice with checks and feedback; do not leave them to find the method
+        unaided
+    evidence:
+    - claim: minimal-guidance-less-effective-for-novices
+      marker: +S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    - claim: minimal-guidance-less-effective-for-novices
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    next_observation: Give a matched item with the model removed but the prompt kept, then one with both removed; ask why
+      a step is licensed.
+  guided-discovery:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: exploration_choice
+        in:
+        - guided-discovery
+      - slot: learner_activity
+        in:
+        - built-in
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Keep it, but guide it: feedback, worked examples, prompts and teacher-led steps inside the inquiry.'
+    evidence:
+    - claim: teacher-guided-inquiry-outperforms-student-led
+      marker: +S
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+        - near-transfer
+    - claim: enhanced-discovery-beats-other-instruction
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+        - near-transfer
+    next_observation: Record the learner's response, reasoning, help available and help used during the guided inquiry.
+  problem-first:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - goal_type
+      - age
+      - outcome
+      when: before
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: a short, designed problem attempt before the explanation
+    guard:
+      all:
+      - slot: exploration_choice
+        in:
+        - problem-first
+      - slot: goal_type
+        in:
+        - concept
+        - principle
+      - slot: age
+        in:
+        - adolescent
+        - adult
+        - mixed
+        - '?'
+      - slot: outcome
+        in:
+        - conceptual-understanding
+        - near-transfer
+        - far-transfer
+    source:
+      anchor: Fitting the design to a situation
+      quote: Consider a short, designed problem attempt before the explanation, then teach the canonical method
+    evidence:
+    - claim: productive-failure-improves-conceptual-learning
+      marker: ~S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+        - near-transfer
+        - far-transfer
+    next_observation: Record the attempt before instruction and then compare a changed problem with the canonical method.
+  fade-for-advanced:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - expertise
+      - representative_start
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: Succeeds unaided and is slower or less engaged when the full explanation is repeated
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - advanced
+      - slot: representative_start
+        in:
+        - can-start
+    source:
+      anchor: Fitting the design to a situation
+      quote: Shorten or skip the explanation for them and move to varied independent practice; full guidance can become redundant
+    evidence:
+    - claim: expertise-reversal-effect
+      marker: ~S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - advanced
+    - claim: guidance-advantage-recedes-with-high-prior-knowledge
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: expertise
+        in:
+        - advanced
+    next_observation: Offer a shorter or no-explanation version of a comparable item and compare accuracy and reasoning, not
+      engagement alone.
+  add-delayed-practice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: horizon
+        in:
+        - delayed
+      - slot: outcome
+        in:
+        - delayed-retention
+        - near-transfer
+        - far-transfer
+    source:
+      anchor: Fitting the design to a situation
+      quote: Add practice and review after the lesson and check at the delay
+    evidence:
+    - claim: instruction-positive-effect-peaks-then-diminishes
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: horizon
+        in:
+        - delayed
+    - claim: direct-instruction-advantages-vanish-long-term
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: horizon
+        in:
+        - delayed
+    next_observation: Re-test with a new item at the delay, and record what practice and exposure happened in between.
+  local-diagnostic-branch:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - representative_start
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: A probe can shift confidence among explanations; one contrast does not identify a cause
+    guard:
+      slot: representative_start
+      in:
+      - cannot-start
+    source:
+      anchor: Observation, state and explanation
+      quote: These rows are proposals for local observation, untested with learners.
+    next_observation: Ask for a first step on the same relation in a familiar and a changed representation, with an accessible
+      response mode, recording any hint.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local criterion is met for the chosen capability, representative task and horizon; the page does not establish
+      mastery or an individual forecast.
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue with guided practice, checks and feedback.
+  fade-support:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Move toward varied independent practice when the observed response supports shorter or no explanation.
+  delayed-check:
+    kind: continue
+    asserts_criterion: false
+    note: Check at the delay after practice and review.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: Record what remains unresolved rather than choosing the explanation whose name fits.
+loop:
+  nontermination_possible: true
+  note: The page describes repeated probes, practice, checks and re-testing but states no numerical dose or stop rule.
+diagnoses:
+- observation: Cannot begin a structured task before instruction
+  rivals:
+  - No applicable method
+  - method known but not recognised in this representation
+  - task wording or access blocks the attempt
+  discriminating: Ask for a first step on the same relation in a familiar and a changed representation, with an accessible
+    response mode, recording any hint.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for a first step on the same relation in a familiar and a changed representation, with an accessible response
+      mode, recording any hint.
+- observation: Follows the modelled steps during guided practice, fails an unaided item
+  rivals:
+  - Steps copied without the relation behind them
+  - reliance on the visible model or prompt
+  - the unaided item changed more than intended
+  discriminating: Give a matched item with the model removed but the prompt kept, then one with both removed; ask why a step
+    is licensed.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a matched item with the model removed but the prompt kept, then one with both removed; ask why a step is licensed.
+- observation: Correct procedure, cannot explain or apply it to a changed problem
+  rivals:
+  - Procedure learned without the concept
+  - the explanation task demands language the learner lacks
+  - transfer was never taught
+  discriminating: Compare a non-verbal application probe with a verbal explanation of the same relation, and a near with a
+    further transfer item.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare a non-verbal application probe with a verbal explanation of the same relation, and a near with a further
+      transfer item.
+gaps:
+- No numerical dose for explanation, modelling, guided practice, checks, feedback, practice or review.
+- No fading point or method for measuring when guidance becomes redundant.
+- No numerical forecast for an individual learner.
+- The evidence does not establish an optimal lesson script.
+- The present evidence does not establish a fading point.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a novice cannot start a structured procedure, the local criterion is stated, learner activity
+    is built in, and immediate procedural performance is checked.'
+  values:
+    representative_start: cannot-start
+    goal_type: procedure
+    expertise: novice
+    age: adult
+    outcome: immediate-performance
+    horizon: immediate
+    learner_activity: built-in
+    local_criterion: stated
+    exploration_choice: explicit-first
+  expect:
+    explain-model-guide-check: evidence-supported-in-scope
+    guided-discovery: excluded
+    problem-first: excluded
+    fade-for-advanced: excluded
+    add-delayed-practice: excluded
+    local-diagnostic-branch: untested-default
+- id: guided-discovery-brief
+  label: 'Invented opposing test brief: adult learners value conceptual understanding, choose guided discovery, and learner
+    activity is built in.'
+  values:
+    representative_start: can-start
+    goal_type: concept
+    expertise: intermediate
+    age: adult
+    outcome: conceptual-understanding
+    horizon: immediate
+    learner_activity: built-in
+    local_criterion: stated
+    exploration_choice: guided-discovery
+  expect:
+    guided-discovery: evidence-supported-in-scope
+    explain-model-guide-check: excluded
+    problem-first: excluded
+    fade-for-advanced: excluded
+    add-delayed-practice: excluded
+    local-diagnostic-branch: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner's starting response, goal, expertise, age, outcome, horizon and activity
+    conditions.
+  values: {}
+  expect:
+    explain-model-guide-check: elicit
+    guided-discovery: elicit
+    problem-first: elicit
+    fade-for-advanced: elicit
+    add-delayed-practice: elicit
+    local-diagnostic-branch: elicit
+- id: lecture-only-brief
+  label: 'Invented opposing test brief: the design is lecture-only rather than explicit instruction with learner activity.'
+  values:
+    representative_start: cannot-start
+    goal_type: procedure
+    expertise: novice
+    age: adult
+    outcome: immediate-performance
+    horizon: immediate
+    learner_activity: lecture-only
+    local_criterion: stated
+    exploration_choice: explicit-first
+  expect:
+    explain-model-guide-check: refuse
+    guided-discovery: refuse
+    problem-first: refuse
+    fade-for-advanced: refuse
+    add-delayed-practice: refuse
+    local-diagnostic-branch: refuse
+criterion:
+  match:
+  - outcome
+  - horizon
+  - local_criterion
+  source:
+    anchor: Objective and learner-valued goal
+    quote: Choose a representative task, the aids permitted, a local criterion and a horizon

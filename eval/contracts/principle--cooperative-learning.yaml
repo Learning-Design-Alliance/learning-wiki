@@ -1,0 +1,524 @@
+# Contract view of principles/cooperative-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--cooperative-learning
+view: principle/cooperative-learning
+role: principle
+revision: 405f6311e3d26aa02eba11d2e0fab1b5b3cd1ab8
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_stage:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    local: true
+    domain:
+    - primary
+    - secondary
+    - undergraduate
+    - adult
+    source:
+      anchor: Fitting the design to a situation
+      quote: the learners' stage (primary, secondary, undergraduate, adult)
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - one-session
+    - four-weeks-or-more
+    source:
+      anchor: Fitting the design to a situation
+      quote: how long the cooperative work runs (one session or four weeks or more)
+  goal_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - principle
+    - complex-skill
+    source:
+      anchor: Conditional relationship
+      quote: concepts, principles and complex skills more than verbal associations
+  structure:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - structured-interdependence-accountability
+    - grouping-alone
+    source:
+      anchor: Conditional relationship
+      quote: the expectation attaches to the structure (interdependence plus individual accountability)
+  individual_check:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - separately-assessed
+    - not-separately-assessed
+    source:
+      anchor: Conditional relationship
+      quote: each member's learning is assessed separately
+  group_grade:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - individual-results
+    - single-group-product
+    - no-group-grade
+    source:
+      anchor: Fitting the design to a situation
+      quote: how any group grade or recognition will be computed
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - workplace-clinical
+    source:
+      anchor: Conditional relationship
+      quote: Evidence is mostly from school and undergraduate classrooms
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - general-achievement
+    - skill-performance
+    - delayed-retention
+    - motivation-affect
+    source:
+      anchor: Conditional relationship
+      quote: individually measured achievement
+  outcome_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Conditional relationship
+      quote: at the end of multi-week programmes
+  task_capability:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - can-take-part
+    - cannot-take-part
+    source:
+      anchor: Conditional relationship
+      quote: learners of any age who can already take part in the target task
+  learner_goal:
+    dimension: valued-goal
+    premise: observation
+    field: valued_goal
+    local: true
+    domain:
+    - group-grade
+    - being-heard
+    - finishing-quickly
+    - individual-capability
+    source:
+      anchor: Objective and learner-valued goal
+      quote: A learner may value being heard, working with friends, finishing quickly or getting a good group grade
+entry:
+  all:
+  - slot: task_capability
+    in:
+    - can-take-part
+  - slot: structure
+    in:
+    - structured-interdependence-accountability
+  - slot: individual_check
+    in:
+    - separately-assessed
+constraints:
+  individual-accountability:
+    kind: normative
+    require:
+      slot: individual_check
+      in:
+      - separately-assessed
+    source:
+      anchor: Conditional relationship
+      quote: each member's learning is assessed separately
+  task-participation:
+    kind: feasibility
+    require:
+      slot: task_capability
+      in:
+      - can-take-part
+    source:
+      anchor: Conditional relationship
+      quote: learners of any age who can already take part in the target task
+actions:
+  use-individual-results-for-team-recognition:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: learner_stage
+        in:
+        - primary
+        - secondary
+      - slot: duration
+        in:
+        - four-weeks-or-more
+      - slot: outcome
+        in:
+        - general-achievement
+      - slot: group_grade
+        in:
+        - single-group-product
+        - no-group-grade
+    source:
+      anchor: Fitting the design to a situation
+      quote: Recognise teams by the sum or average of each member's individual quiz results, announced in advance, rather
+        than by a single group product
+    evidence:
+    - claim: cooperative-learning-group-rewards-and-individual-accountability
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: learner_stage
+          in:
+          - primary
+          - secondary
+        - slot: duration
+          in:
+          - four-weeks-or-more
+        - slot: outcome
+          in:
+          - general-achievement
+    next_observation: Record each member's individual quiz result and how the team recognition was computed.
+  structure-undergraduate-stem-groups:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: learner_stage
+        in:
+        - undergraduate
+      - slot: setting
+        in:
+        - classroom
+      - slot: outcome
+        in:
+        - general-achievement
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use structured small-group work in class sessions; expect a programme-level gain
+    evidence:
+    - claim: small-group-learning-improves-stem-achievement
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: learner_stage
+          in:
+          - undergraduate
+        - slot: setting
+          in:
+          - classroom
+        - slot: outcome
+          in:
+          - general-achievement
+    next_observation: Check each member's individual response after the group work and record the programme-level outcome.
+  check-individual-concept:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - individual_check
+      - outcome
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: 'Record what happens under stated conditions: the task, group size and composition, roles, how the reward or
+          grade was computed, the talk the group produced, and each member''s individual response afterwards.'
+    guard:
+      all:
+      - slot: goal_type
+        in:
+        - concept
+        - principle
+      - slot: individual_check
+        in:
+        - not-separately-assessed
+        - separately-assessed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Do not assume groups beat pair or individual work; check each learner's concept individually
+    evidence:
+    - claim: cooperative-learning-science-studies-mixed
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: goal_type
+        in:
+        - concept
+    next_observation: Compare each member's individual attempt on a task matched to the group task with one on a changed task.
+  use-roles-asynchronous:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+      - slot: individual_check
+        in:
+        - separately-assessed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use roles to organise the group's process, but do not expect roles or rewards to raise achievement; check each
+        member's posttest
+    evidence:
+    - claim: interdependence-type-no-achievement-effect-asynchronous
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: setting
+        in:
+        - online-self-paced
+    - claim: interdependence-type-shifts-interaction-nature
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: setting
+        in:
+        - online-self-paced
+    next_observation: Check each member's posttest and record the interaction produced by the roles.
+  use-brief-one-session-structure:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: duration
+        in:
+        - one-session
+      - slot: individual_check
+        in:
+        - separately-assessed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use a brief structure with individual answers before and after the group step; do not expect the multi-week effect
+    next_observation: Record individual answers before and after the group step.
+  use-structured-peer-tutoring:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: learner_stage
+        in:
+        - primary
+      - slot: goal_type
+        in:
+        - verbal-association
+        - procedure
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use structured peer tutoring with scripted roles rather than unstructured pairing
+    evidence:
+    - claim: peer-tutoring-improves-achievement
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: learner_stage
+        in:
+        - primary
+    - claim: structured-peer-tutoring-outperforms-unstructured
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: learner_stage
+        in:
+        - primary
+    next_observation: Check each learner's individual basic-skill performance after the scripted tutoring.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Individual achievement was checked at the stated outcome horizon. This is a local criterion, not a prediction that
+      every learner benefits.
+    records:
+    - individual_check: separately-assessed
+  continue:
+    kind: continue
+    asserts_criterion: false
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page names repeated observation and adaptation but gives no general stop rule for the cooperative-learning diagnostic
+    loop.
+diagnoses:
+- observation: Good group product, weak individual check for some members
+  rivals:
+  - Division of labour hid a member's gap
+  - the member understood during talk but cannot yet perform alone
+  - the individual check asks for something the group task did not
+  discriminating: Compare each member's individual attempt on a task matched to the group task with one on a changed task;
+    record who did which part of the product.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare each member's individual attempt on a task matched to the group task with one on a changed task; record
+      who did which part of the product.
+- observation: One member does most of the talking
+  rivals:
+  - Higher task-specific knowledge
+  - higher status in the group
+  - others are uncertain or excluded
+  - the task is divisible so others are working silently
+  discriminating: Ask each member privately to explain a step of the product; assign a rotating role and see whether participation
+    and individual responses change.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask each member privately to explain a step of the product; assign a rotating role and see whether participation
+      and individual responses change.
+- observation: Members reach a shared wrong answer
+  rivals:
+  - A shared misconception
+  - deference to a confident peer
+  - a reasonable reading of an ambiguous prompt
+  discriminating: Ask members individually, before and after discussion, for their answer and reasoning; compare answers in
+    a differently worded prompt.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask members individually, before and after discussion, for their answer and reasoning; compare answers in a differently
+      worded prompt.
+gaps:
+- The present evidence does not establish an optimal group size, composition or reward scheme.
+- The present evidence does not establish effects for adult workplace teams or online groups.
+- The page gives no general stop rule for repeated cooperative-learning diagnostic probes.
+- The page does not forecast a particular learner.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: secondary learners in a classroom work for four weeks or more on a general-achievement goal,
+    with structured interdependence, separate individual checks and a single group product grade.'
+  values:
+    learner_stage: secondary
+    duration: four-weeks-or-more
+    goal_type: concept
+    structure: structured-interdependence-accountability
+    individual_check: separately-assessed
+    group_grade: single-group-product
+    setting: classroom
+    outcome: general-achievement
+    outcome_horizon: delayed
+    task_capability: can-take-part
+  expect:
+    use-individual-results-for-team-recognition: evidence-supported-in-scope
+    structure-undergraduate-stem-groups: excluded
+    check-individual-concept: evidence-supported-in-scope
+    use-roles-asynchronous: excluded
+    use-brief-one-session-structure: excluded
+    use-structured-peer-tutoring: excluded
+- id: grouping-alone-brief
+  label: 'Invented opposing test brief: learners are grouped, but the plan has no separate individual assessment and uses
+    only a group product.'
+  values:
+    learner_stage: secondary
+    duration: four-weeks-or-more
+    goal_type: concept
+    structure: grouping-alone
+    individual_check: not-separately-assessed
+    group_grade: single-group-product
+    setting: classroom
+    outcome: general-achievement
+    outcome_horizon: delayed
+    task_capability: can-take-part
+  expect:
+    use-individual-results-for-team-recognition: refuse
+    structure-undergraduate-stem-groups: refuse
+    check-individual-concept: refuse
+    use-roles-asynchronous: refuse
+    use-brief-one-session-structure: refuse
+    use-structured-peer-tutoring: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner stage, duration, goal, structure, individual check, setting and outcome.
+  values: {}
+  expect:
+    use-individual-results-for-team-recognition: elicit
+    structure-undergraduate-stem-groups: elicit
+    check-individual-concept: elicit
+    use-roles-asynchronous: elicit
+    use-brief-one-session-structure: elicit
+    use-structured-peer-tutoring: elicit
+- id: one-session-brief
+  label: 'Invented test brief: learners can take part in a one-session classroom activity with individual answers before and
+    after a group step.'
+  values:
+    learner_stage: undergraduate
+    duration: one-session
+    goal_type: complex-skill
+    structure: structured-interdependence-accountability
+    individual_check: separately-assessed
+    group_grade: no-group-grade
+    setting: classroom
+    outcome: immediate-performance
+    outcome_horizon: immediate
+    task_capability: can-take-part
+  expect:
+    use-individual-results-for-team-recognition: refuse
+    structure-undergraduate-stem-groups: refuse
+    check-individual-concept: excluded
+    use-roles-asynchronous: excluded
+    use-brief-one-session-structure: untested-default
+    use-structured-peer-tutoring: excluded
+criterion:
+  match:
+  - outcome
+  - outcome_horizon
+  - individual_check
+  source:
+    anchor: What would revise this model?
+    quote: individually measured, independent outcomes

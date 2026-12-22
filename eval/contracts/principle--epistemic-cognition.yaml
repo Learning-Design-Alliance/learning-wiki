@@ -1,0 +1,460 @@
+# Contract view of principles/epistemic-cognition.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--epistemic-cognition
+view: principle/epistemic-cognition
+role: principle
+revision: a6a705ed2b69906c6eec29f00cce11b1e1ed4173
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  claim_kind:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - source-credibility
+    - study-methods
+    - argumentation
+    - mechanistic-explanation
+    - ai-output
+    source:
+      state: assumption
+      note: The page distinguishes procedure, principle and complex-skill as targeted knowledge, but does not define a `claim_kind`
+        variable or this domain; this projection names these local decision parameters from the page's examples.
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: The evidence recorded here concerns `adolescent` and `adult` learners
+  age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`child` learners (primary school)'
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - single-session
+    - several-lessons
+    - semester
+    - multi-year
+    source:
+      anchor: Fitting the design to a situation
+      quote: The recorded gains come from two to eight lessons or a semester; a single session produced modest, method-independent
+        gains.
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Conditional relationship
+      quote: Teaching these standards is associated with better judgments of the same kind of evidence, at an immediate posttest
+        and, in one small randomised pilot, five weeks later
+  target_defined:
+    dimension: goal
+    premise: constraint
+    field: knowledge_type
+    local: true
+    domain:
+    - specified
+    - unspecified
+    source:
+      anchor: Fitting the design to a situation
+      quote: Which kind of evidence the learner must judge.
+  response:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - sound-standard
+    - wrong-grounds
+    - opinion-only
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: The starting response that calls for this principle is a judgment made on the wrong grounds
+  outside_search:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - permitted
+    - unavailable
+    source:
+      anchor: Objective and learner-valued goal
+      quote: Choose the kind of claim, the representative material, whether outside searching is permitted, and the horizon
+entry:
+  all:
+  - slot: target_defined
+    in:
+    - specified
+  - slot: claim_kind
+    in:
+    - source-credibility
+    - study-methods
+    - argumentation
+    - mechanistic-explanation
+    - ai-output
+constraints:
+  target-specificity:
+    kind: normative
+    require:
+      slot: target_defined
+      in:
+      - specified
+    source:
+      anchor: Conditional relationship
+      quote: The gains are specific to the standard taught.
+  real-claim-anchoring:
+    kind: normative
+    require:
+      slot: target_defined
+      in:
+      - specified
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Anchor the work in real claims the learner must judge
+actions:
+  anchor-real-claims:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: target_defined
+      in:
+      - specified
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Anchor the work in real claims the learner must judge, not in discussion about knowledge in general
+    next_observation: A judgment on a real or realistic claim.
+  teach-specific-standard:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: target_defined
+        in:
+        - specified
+      - slot: claim_kind
+        in:
+        - source-credibility
+        - study-methods
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Name the kind of claim and its standard before teaching.
+    evidence:
+    - claim: civic-online-reasoning-instruction-improves-evaluation
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: claim_kind
+        in:
+        - source-credibility
+    - claim: collaborative-evidence-critique-shifts-students-toward-procedural-objectivity
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: claim_kind
+        in:
+        - study-methods
+    next_observation: A judgment applying the named standard to a new case.
+  model-and-practice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: claim_kind
+        in:
+        - source-credibility
+      - slot: duration
+        in:
+        - several-lessons
+        - semester
+        - multi-year
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Model the expert move, then have learners do it on new cases.
+    evidence:
+    - claim: civic-online-reasoning-instruction-improves-evaluation
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        all:
+        - slot: claim_kind
+          in:
+          - source-credibility
+        - slot: duration
+          in:
+          - several-lessons
+    next_observation: A learner checks a new source and records the reason for the judgment.
+  critique-contrasting-cases:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: claim_kind
+        in:
+        - study-methods
+        - mechanistic-explanation
+      - slot: age
+        in:
+        - child
+        - adolescent
+        - adult
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Contrast stronger and weaker justifications.
+    evidence:
+    - claim: critique-before-virtual-lab-inquiry-augments-scientific-literacy
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        all:
+        - slot: claim_kind
+          in:
+          - study-methods
+        - slot: age
+          in:
+          - adolescent
+    - claim: elementary-students-prefer-mechanistic-explanations
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: claim_kind
+          in:
+          - mechanistic-explanation
+        - slot: age
+          in:
+          - child
+    next_observation: The learner compares two cases and states which is better warranted and why.
+  require-justification:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - response
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: What can be observed is a judgment and the reason given for it
+    guard:
+      all:
+      - slot: claim_kind
+        in:
+        - argumentation
+        - study-methods
+      - slot: target_defined
+        in:
+        - specified
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Require a justification for every judgment
+    evidence:
+    - claim: argumentation-improves-reasoning
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: claim_kind
+        in:
+        - argumentation
+    next_observation: A new judgment with the claim, evidence, warrant and response to a counterargument.
+  delayed-same-kind-check:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - claim_kind
+      - horizon
+      - response
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Judge the design on new claims of the same kind, at a delay
+    guard:
+      all:
+      - slot: target_defined
+        in:
+        - specified
+      - slot: horizon
+        in:
+        - delayed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Judge the design on new claims of the same kind, at a delay
+    next_observation: A judgment on a new claim of the same kind, with the reason scored separately from the verdict.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A better judgment on a new claim of the taught kind at the stated horizon. It does not establish general epistemic
+      development.
+    records:
+    - claim_kind: same-as-taught
+      horizon: stated
+      response: reason-and-verdict-scored
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue teaching and practising the named standard.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page does not provide a settled interpretation of the observed judgment.
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page gives no general stop rule for repeated judging, feedback and rechecking; it says to 'Plan more than one
+    session' and to check judgments on new claims later.
+diagnoses:
+- observation: Trusts a page because it looks professional, has a logo or a familiar domain
+  rivals:
+  - has no other strategy
+  - knows to check elsewhere but is short of time or search skill
+  - does not know which outside sources are reliable
+  discriminating: Ask the learner to check one source with a search allowed and time given; if they still stay on the page,
+    teach the move; if they search but consult unreliable sites, teach reference sources.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the learner to check one source with a search allowed and time given; if they still stay on the page, teach
+      the move; if they search but consult unreliable sites, teach reference sources.
+- observation: Correct verdict on a study, justified by "it matches my experience"
+  rivals:
+  - personal coherence used as the standard
+  - knows the disciplinary standard but defaults to the familiar one
+  - the item did not require the standard
+  discriminating: Give a study whose finding conflicts with common experience but whose method is sound; record which reason
+    the learner gives.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a study whose finding conflicts with common experience but whose method is sound; record which reason the
+      learner gives.
+- observation: Applies disciplinary critique well, judges source credibility poorly
+  rivals:
+  - only the taught standard was learned
+  - the two require different knowledge
+  - the assessment for one was harder
+  discriminating: Assess both on matched material at the same time; treat them as separate targets unless both rise together.
+  source:
+    anchor: Observation, state and explanation
+    quote: Assess both on matched material at the same time; treat them as separate targets unless both rise together.
+gaps:
+- 'No optimal dose: the page states that the evidence comes from two to eight lessons or a semester but does not establish
+  a sufficient dose.'
+- 'No general transfer threshold: the page says the gains are specific to the standard taught.'
+- 'No outcome measure for epistemic beliefs: the page says no claim measures epistemic beliefs as an outcome of teaching.'
+- 'No durability beyond five weeks for evaluation skills: the page states that no claim reports a horizon beyond five weeks.'
+- No stop rule for repeated practice and rechecking.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: adolescent learners judge unfamiliar web sources across several lessons, with outside searching
+    permitted and a delayed same-kind check.'
+  values:
+    target_defined: specified
+    claim_kind: source-credibility
+    population_band: pre-k-12
+    age: adolescent
+    duration: several-lessons
+    horizon: delayed
+    outside_search: permitted
+    response: wrong-grounds
+  expect:
+    anchor-real-claims: untested-default
+    teach-specific-standard: evidence-supported-in-scope
+    model-and-practice: evidence-supported-in-scope
+    critique-contrasting-cases: excluded
+    require-justification: excluded
+    delayed-same-kind-check: untested-default
+- id: argumentation-brief
+  label: 'Invented opposing brief: adult learners write and argue cases with evidence over a semester, with an immediate check
+    and no web-source target.'
+  values:
+    target_defined: specified
+    claim_kind: argumentation
+    population_band: postsecondary
+    age: adult
+    duration: semester
+    horizon: immediate
+    outside_search: permitted
+    response: opinion-only
+  expect:
+    anchor-real-claims: untested-default
+    teach-specific-standard: excluded
+    model-and-practice: excluded
+    critique-contrasting-cases: excluded
+    require-justification: evidence-supported-in-scope
+    delayed-same-kind-check: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the claim kind, target, population, duration, horizon and learner response.
+  values: {}
+  expect:
+    anchor-real-claims: elicit
+    teach-specific-standard: elicit
+    model-and-practice: elicit
+    critique-contrasting-cases: elicit
+    require-justification: elicit
+    delayed-same-kind-check: elicit
+criterion:
+  match:
+  - claim_kind
+  - horizon
+  source:
+    anchor: Default design, while the relationship is untested
+    quote: Judge the design on new claims of the same kind, at a delay

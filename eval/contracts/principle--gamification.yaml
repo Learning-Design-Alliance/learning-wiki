@@ -1,0 +1,435 @@
+# Contract view of principles/gamification.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--gamification
+view: principle/gamification
+role: principle
+revision: 5fc21c2c590da554f6e810d5cb66abe137dda9fb
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  practice_sound:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - sound
+    - not-sound
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Start from practice that works without the game.
+  practice_repeated:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - repeated-many-times
+    - not-repeated-many-times
+    source:
+      anchor: Conditional relationship
+      quote: keeping going through practice they must repeat many times
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - general-achievement
+    - motivation-affect
+    - persistence
+    source:
+      anchor: Conditional relationship
+      quote: a small gain in what learners can do afterwards (`immediate-performance`, `general-achievement`)
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - procedure
+    - concept
+    - principle
+    - complex-skill
+    source:
+      anchor: Conditional relationship
+      quote: vocabulary and other `verbal-association` targets, fact fluency, a `procedure` drilled to accuracy, coding exercises
+  reward_basis:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - accuracy-improvement
+    - activity-completion
+    source:
+      anchor: Conditional relationship
+      quote: the layer rewards progress on the target (accuracy on new or harder items, improvement on the learner's own past)
+        rather than mere activity or completion
+  meaningful_choice:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Conditional relationship
+      quote: it leaves learners meaningful choice
+  decoration_alignment:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - content-tied
+    - irrelevant
+    source:
+      anchor: Conditional relationship
+      quote: its theme and decoration are tied to the content rather than added to entertain
+  score_visibility:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - private
+    - team
+    - public-individual
+    source:
+      anchor: Fitting the design to a situation
+      quote: Private progress, team scores and a public individual ranking are three different designs
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `novice`s, or the material is complex
+  later_measure:
+    dimension: outcome
+    premise: observation
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Judge the layer outside the game. Measure the capability on a task with no game around it, at the horizon the
+        objective sets
+entry:
+  all:
+  - slot: practice_sound
+    in:
+    - sound
+  - slot: practice_repeated
+    in:
+    - repeated-many-times
+constraints:
+  sound-practice:
+    kind: normative
+    require:
+      slot: practice_sound
+      in:
+      - sound
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: add the layer only to that
+  outside-game-measure:
+    kind: normative
+    require:
+      slot: later_measure
+      in:
+      - immediate
+      - delayed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Measure the capability on a task with no game around it
+actions:
+  add-game-layer-to-sound-practice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads: []
+      when: before
+      reactive: false
+      source:
+        anchor: Conditional relationship
+        quote: adding a game layer to ordinary instruction
+    guard:
+      all:
+      - slot: practice_sound
+        in:
+        - sound
+      - slot: practice_repeated
+        in:
+        - repeated-many-times
+      - slot: outcome
+        in:
+        - immediate-performance
+        - general-achievement
+      - slot: reward_basis
+        in:
+        - accuracy-improvement
+      - slot: meaningful_choice
+        in:
+        - present
+      - slot: decoration_alignment
+        in:
+        - content-tied
+    source:
+      anchor: Conditional relationship
+      quote: a game layer added to instruction that already works is expected to produce a **small gain in what learners can
+        do afterwards**
+    evidence:
+    - claim: gamification-has-small-positive-effects-on-learning-outcomes
+      marker: +M
+      anchor: Conditional relationship
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+        - general-achievement
+    next_observation: Measure the capability on a task with no game around it, at the horizon the objective sets.
+  reward-accuracy-and-improvement:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: reward_basis
+        in:
+        - accuracy-improvement
+      - slot: practice_sound
+        in:
+        - sound
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Give points for accuracy and improvement, not for activity.
+    next_observation: Correlate points with accuracy on new items; check what share of points came from already-mastered items.
+  pair-points-with-information:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: reward_basis
+        in:
+        - accuracy-improvement
+      - slot: practice_sound
+        in:
+        - sound
+    observation:
+      reads:
+      - reward_basis
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Pair every point with an informational sentence.
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 'Correct: you used the past tense because the action is finished'
+    evidence:
+    - claim: rewards-undermine-intrinsic-motivation
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: reward_basis
+        in:
+        - accuracy-improvement
+    - claim: feedback-praise-reduces-learning
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: learner_expertise
+        in:
+        - novice
+        - intermediate
+        - advanced
+        - mixed
+    next_observation: Record what was done well and whether the message refers to effort or strategy.
+  use-team-scores-from-individual-learning:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    guard:
+      all:
+      - slot: score_visibility
+        in:
+        - team
+      - slot: practice_sound
+        in:
+        - sound
+      - slot: outcome
+        in:
+        - general-achievement
+    observation:
+      reads:
+      - score_visibility
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: each member takes an individual quiz; the team score is the sum of members' improvement over their own previous
+          scores
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if scores are shared, share team scores built from each member's learning
+    evidence:
+    - claim: cooperative-learning-group-rewards-and-individual-accountability
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: score_visibility
+        in:
+        - team
+    - claim: cooperative-learning-higher-achievement-than-competitive-individualistic
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: score_visibility
+        in:
+        - team
+    next_observation: Record each member's individual quiz performance and the team's improvement score.
+  private-self-referenced-progress:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: score_visibility
+        in:
+        - private
+      - slot: meaningful_choice
+        in:
+        - present
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Show progress against the learner's own past (a personal best, a mastery map) as the default comparison.
+    next_observation: Record practice and the outside-game capability measure separately.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local criterion on the target outside the game; not a mastery certificate.
+    records:
+    - later_measure: immediate
+    - later_measure: delayed
+  continue_practice:
+    kind: continue
+    asserts_criterion: false
+  revise_layer:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Change the mechanic after recording which mechanics were used before the outcome was known.
+  unknown_outcome:
+    kind: unknown
+    asserts_criterion: false
+diagnoses:
+- observation: Points and levels rise; the outside test does not
+  rivals:
+  - Points can be earned without the target
+  - the items are misaligned with the test
+  - the gain is in the app's format only
+  discriminating: Correlate points with accuracy on new items; check what share of points came from already-mastered items;
+    give the test once in the app's format and once outside it.
+  source:
+    anchor: Observation, state and explanation
+    quote: Correlate points with accuracy on new items; check what share of points came from already-mastered items; give
+      the test once in the app's format and once outside it.
+- observation: Practice drops when points are removed, or after a few weeks
+  rivals:
+  - Rewards displaced interest the learner had
+  - novelty wore off
+  - the material became too hard or too easy
+  discriminating: Compare practice before, during and after the layer; check whether the drop began before removal; ask what
+    the learner did instead.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare practice before, during and after the layer; check whether the drop began before removal; ask what the
+      learner did instead.
+gaps:
+- 'No claim tests the conditional part: whether mechanics that reward mastery beat those that reward activity.'
+- The page gives an untested proposal of 10–20 minutes of gamified practice, three to five times a week, for at least four
+  weeks.
+- No claim follows a gamified course after the layer is removed.
+- The page does not specify a universal criterion for when a level or badge is passed; it says to set the criterion locally
+  and record it.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: sound repeated vocabulary practice, later capability outcome, accuracy-and-improvement rewards,
+    meaningful choice, content-tied decoration, and team scores.'
+  values:
+    practice_sound: sound
+    practice_repeated: repeated-many-times
+    outcome: general-achievement
+    knowledge_type: verbal-association
+    reward_basis: accuracy-improvement
+    meaningful_choice: present
+    decoration_alignment: content-tied
+    score_visibility: team
+    learner_expertise: intermediate
+    later_measure: delayed
+  expect:
+    add-game-layer-to-sound-practice: evidence-supported-in-scope
+    reward-accuracy-and-improvement: untested-default
+    pair-points-with-information: evidence-supported-in-scope
+    use-team-scores-from-individual-learning: extrapolated
+    private-self-referenced-progress: excluded
+- id: public-competition-brief
+  label: 'Invented opposing test brief: a sound repeated practice with public individual rankings and activity-based rewards.'
+  values:
+    practice_sound: sound
+    practice_repeated: repeated-many-times
+    outcome: general-achievement
+    knowledge_type: procedure
+    reward_basis: activity-completion
+    meaningful_choice: absent
+    decoration_alignment: content-tied
+    score_visibility: public-individual
+    learner_expertise: novice
+    later_measure: delayed
+  expect:
+    add-game-layer-to-sound-practice: excluded
+    reward-accuracy-and-improvement: excluded
+    pair-points-with-information: excluded
+    use-team-scores-from-individual-learning: excluded
+    private-self-referenced-progress: excluded
+- id: withheld-brief
+  label: Invented test brief withholding practice quality, practice repetition, outcome, reward basis, choice, decoration
+    and score visibility.
+  values: {}
+  expect:
+    add-game-layer-to-sound-practice: elicit
+    reward-accuracy-and-improvement: elicit
+    pair-points-with-information: elicit
+    use-team-scores-from-individual-learning: elicit
+    private-self-referenced-progress: elicit

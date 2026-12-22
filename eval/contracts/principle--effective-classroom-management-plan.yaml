@@ -1,0 +1,516 @@
+# Contract view of principles/effective-classroom-management-plan.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--effective-classroom-management-plan
+view: principle/effective-classroom-management-plan
+role: principle
+revision: d95fc2cd1826a71c0b1e414baa2e12954add814d
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  problem_scope:
+    dimension: diagnosis
+    premise: context
+    field: rival_explanations
+    local: true
+    domain:
+    - group-wide
+    - individual-recurring
+    - dangerous
+    source:
+      anchor: Conditional relationship
+      quote: on the problem being **group-wide or ordinary** (a single learner whose behavior keeps recurring despite a working
+        plan needs an individual assessment)
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - lab
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: For a group of learners in a shared space (a `classroom`, a workshop, a live online class)
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    source:
+      anchor: Conditional relationship
+      quote: The expected change is in disruptive behavior and engaged time over `days-weeks` to `term-plus`.
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Who the learners are and where they meet.
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      state: assumption
+      note: The page discusses a new or inexperienced teacher, but does not state a learner-state expertise distinction.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - disruptive-behavior
+    - engaged-time
+    - general-achievement
+    - fair-treatment
+    source:
+      anchor: Objective and learner-valued goal
+      quote: The teacher's or school's objective is usually fewer disruptions and more engaged time
+  plan_status:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - not-started
+    - taught-and-kept
+    - written-only
+    - drifting
+    source:
+      anchor: Conditional relationship
+      quote: The relationship is conditional on the plan being **taught and kept**, not only written
+  adult_visibility:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - can-see-and-reach
+    - cannot-see-whole-room
+    source:
+      anchor: Conditional relationship
+      quote: on the teacher being **able to see and reach every learner**
+  routines_taught:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: say why it exists, show it, have the class rehearse it, give feedback, and rehearse again the next day
+  cultural_check:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - done
+    - not-done
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Ask whether each redirection signal (a direct look, a raised voice, standing close, calling a name in public)
+        and each reward or consequence (public praise, competition, removal from the group) means the same to your learners
+        as it does to you, and widen the options where it does not.
+  external_control_fade:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - planned
+    - unplanned
+    source:
+      anchor: Conditional relationship
+      quote: teaching self-control, with any external controls planned to fade
+entry:
+  all:
+  - slot: setting
+    in:
+    - classroom
+    - lab
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+  - slot: adult_visibility
+    in:
+    - can-see-and-reach
+actions:
+  establish-universal-plan:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - problem_scope
+      - plan_status
+      - routines_taught
+      - adult_visibility
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Arrange the space so you can see every learner and reach any of them in a few steps
+    guard:
+      all:
+      - slot: problem_scope
+        in:
+        - group-wide
+      - slot: plan_status
+        in:
+        - not-started
+        - written-only
+        - drifting
+      - slot: adult_visibility
+        in:
+        - can-see-and-reach
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Planned, universal management against usual practice is supported
+    evidence:
+    - claim: universal-classroom-management-reduces-problem-behavior
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: Tally disruptions in two chosen lessons a week, or sample engagement (every five minutes, how many learners
+      are on task).
+  teach-and-rehearse-expectations:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - routines_taught
+      - plan_status
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Re-teach after holidays and whenever a routine starts to slip
+    guard:
+      all:
+      - slot: routines_taught
+        in:
+        - false
+      - slot: plan_status
+        in:
+        - not-started
+        - written-only
+        - drifting
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: teach the routines as you would teach content
+    evidence:
+    - claim: clear-behavior-expectations-strong-evidence-14-studies
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: Check whether the routine runs on one signal, without re-teaching, for two consecutive weeks.
+  greet-learners:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - population_band
+      - setting
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Greet each learner by name as they arrive, with something positive and personal, not a correction.
+    guard:
+      all:
+      - slot: population_band
+        in:
+        - pre-k-12
+      - slot: setting
+        in:
+        - classroom
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 'Every lesson: build the relationship deliberately.'
+    evidence:
+    - claim: positive-greetings-at-the-door-improve-engagement
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: Count positive contacts and corrections for a week.
+  begin-individual-assessment:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    guard:
+      slot: problem_scope
+      in:
+      - individual-recurring
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep the class plan; start an individual assessment of what triggers and keeps up each learner's behavior
+    next_observation: Observe what happens just before and just after the learner's behavior.
+  teach-self-monitoring:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - population_band
+      - outcome
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: let learners record their own on-task behavior at prompted moments
+    guard:
+      all:
+      - slot: population_band
+        in:
+        - pre-k-12
+      - slot: outcome
+        in:
+        - engaged-time
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Teach self-control, and plan the fade of every external control.
+    evidence:
+    - claim: self-monitoring-improves-on-task-behavior
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: Leave the group with a task and a self-recording sheet for ten minutes and compare with teacher-present
+      work.
+  check-cultural-meaning:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: cultural_check
+        in:
+        - not-done
+      - slot: plan_status
+        in:
+        - not-started
+        - taught-and-kept
+        - written-only
+        - drifting
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Check the plan against cultural differences before using it.
+    next_observation: Ask learners what a correction meant to them and compare corrections and consequences by group.
+  fade-external-controls:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: external_control_fade
+        in:
+        - unplanned
+      - slot: plan_status
+        in:
+        - taught-and-kept
+        - drifting
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: write down when it will be thinned and withdrawn
+    next_observation: Compare teacher-present work with work after the teacher leaves or steps back.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local criterion concerning disruptive behavior or engaged time; the page does not establish general achievement
+      or lasting self-control.
+    records:
+    - outcome: disruptive-behavior
+      duration: days-weeks
+      problem_scope: group-wide
+  individual_route:
+    kind: alternate_route
+    asserts_criterion: false
+    source:
+      anchor: Fitting the design to a situation
+      quote: One or two learners cause most incidents despite the plan
+  safety_first:
+    kind: alternate_route
+    asserts_criterion: false
+    source:
+      anchor: Fitting the design to a situation
+      quote: dangerous behavior needs a safety plan first
+  review_again:
+    kind: continue
+    asserts_criterion: false
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Review every two weeks against a simple record.
+loop:
+  budget_slot: duration
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move on from teaching a routine when it runs on one signal, without re-teaching, for two consecutive weeks
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: reopen it when the tally rises
+  - kind: budget-or-consent
+    source:
+      anchor: Fitting the design to a situation
+      quote: A fixed short time budget
+  note: The page describes review and progression, but does not state a general stop rule for the whole plan.
+diagnoses:
+- observation: Disruption clusters at the start of lessons and at transitions
+  rivals:
+  - Routines for entry and transitions were never taught or have slipped
+  - too much unstructured time
+  - a trigger outside the room (after break, after another lesson)
+  discriminating: Tally by time in the lesson for a week; re-teach the entry routine for three days and tally again; compare
+    lessons after break with others.
+  source:
+    anchor: Observation, state and explanation
+    quote: Tally by time in the lesson for a week; re-teach the entry routine for three days and tally again; compare lessons
+      after break with others.
+- observation: Rules are known (learners can recite them) but not followed
+  rivals:
+  - Rules were posted, not rehearsed
+  - consequences are applied inconsistently
+  - following them costs the learner something they value (face with peers)
+  discriminating: Watch whether the same act gets the same response each time; ask two or three learners privately what happens
+    when someone breaks a rule.
+  source:
+    anchor: Observation, state and explanation
+    quote: Watch whether the same act gets the same response each time; ask two or three learners privately what happens when
+      someone breaks a rule.
+- observation: Behavior improved, then slid back after a few weeks
+  rivals:
+  - Prompts and praise were thinned too fast
+  - routines were not re-taught after a break
+  - the teacher's responses drifted
+  discriminating: Check the record of the teacher's own responses against the plan; restore daily rehearsal for one week.
+  source:
+    anchor: Observation, state and explanation
+    quote: Check the record of the teacher's own responses against the plan; restore daily rehearsal for one week.
+gaps:
+- No claim tests the six-part plan or any of its traditions.
+- The present evidence establishes no best package.
+- The present evidence establishes no number of rules.
+- The present evidence establishes no length of the teaching period for routines.
+- The present evidence establishes no point at which supports can be faded.
+- A gain in `general-achievement` is not established by anything recorded here.
+- Neither is lasting self-control once external supports are withdrawn.
+- The page gives untested proposals for the exact quantities and schedules.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a K–12 classroom with group-wide disruption, a plan not yet started, routines not yet taught,
+    and a days-to-weeks behavior outcome.'
+  values:
+    problem_scope: group-wide
+    setting: classroom
+    duration: days-weeks
+    population_band: pre-k-12
+    outcome: disruptive-behavior
+    plan_status: not-started
+    adult_visibility: can-see-and-reach
+    routines_taught: false
+    cultural_check: not-done
+    external_control_fade: unplanned
+  expect:
+    establish-universal-plan: evidence-supported-in-scope
+    teach-and-rehearse-expectations: evidence-supported-in-scope
+    greet-learners: evidence-supported-in-scope
+    begin-individual-assessment: excluded
+    teach-self-monitoring: excluded
+    check-cultural-meaning: untested-default
+    fade-external-controls: excluded
+- id: individual-brief
+  label: 'Invented opposing test brief: one learner''s recurring behavior continues despite a working classroom plan.'
+  values:
+    problem_scope: individual-recurring
+    setting: classroom
+    duration: days-weeks
+    population_band: pre-k-12
+    outcome: disruptive-behavior
+    plan_status: taught-and-kept
+    adult_visibility: can-see-and-reach
+    routines_taught: true
+    cultural_check: done
+    external_control_fade: planned
+  expect:
+    establish-universal-plan: excluded
+    teach-and-rehearse-expectations: excluded
+    greet-learners: evidence-supported-in-scope
+    begin-individual-assessment: untested-default
+    teach-self-monitoring: excluded
+    check-cultural-meaning: excluded
+    fade-external-controls: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the problem scope, setting, duration, population, outcome, plan status and visibility.
+  values: {}
+  expect:
+    establish-universal-plan: elicit
+    teach-and-rehearse-expectations: elicit
+    greet-learners: elicit
+    begin-individual-assessment: elicit
+    teach-self-monitoring: elicit
+    check-cultural-meaning: elicit
+    fade-external-controls: elicit
+criterion:
+  match:
+  - outcome
+  - duration
+  - problem_scope
+  source:
+    anchor: Conditional relationship
+    quote: The expected change is in disruptive behavior and engaged time over `days-weeks` to `term-plus`.

@@ -1,0 +1,422 @@
+# Contract view of principles/heritage-language-maintenance.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--heritage-language-maintenance
+view: principle/heritage-language-maintenance
+role: principle
+revision: 97e27dc39337a3e7de25147be8725e64ad20e431
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Young `child` in pre-kindergarten or early care
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: adult learners in work settings (newcomers learning the workplace language)
+  decision:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - teach
+    - assess
+    - refer
+    - exit
+    source:
+      anchor: Fitting the design to a situation
+      quote: Placement, referral for a suspected disorder, exit from support and day-to-day teaching each need a different
+        move
+  heritage_literacy:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - oral-only
+    - conversational
+    - academic
+    source:
+      anchor: Conditional relationship
+      quote: the transfer argument needs academic, not only conversational, proficiency
+  staffing:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - bilingual-staff-available
+    - no-bilingual-staff
+    source:
+      anchor: Fitting the design to a situation
+      quote: A dual language programme needs bilingual teachers and enough learners sharing one language
+  school_language_support:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - continuing
+    - withdrawn
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Do not withdraw school-language support at the moment of transition
+  valued_goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - school-language-achievement
+    - heritage-language-maintenance
+    - both
+    source:
+      anchor: Objective and learner-valued goal
+      quote: Elicit separately what the learner and the family want from the heritage language
+constraints:
+  preserve-support:
+    kind: normative
+    require:
+      slot: valued_goal
+      in:
+      - heritage-language-maintenance
+      - both
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Tell families to keep using the heritage language at home; never advise switching to the school language
+actions:
+  assess-in-both-languages:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - decision
+      - heritage_literacy
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Assess in both languages before deciding on support, placement or referral
+    guard:
+      all:
+      - slot: decision
+        in:
+        - assess
+        - refer
+        - exit
+      - slot: heritage_literacy
+        in:
+        - oral-only
+        - conversational
+        - academic
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Give a content assessment (mathematics, a story retell) in the heritage language as well as the school language,
+        and do not read conversational fluency in the school language as academic proficiency.
+    evidence:
+    - claim: bilinguals-better-math-tested-in-spanish
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    - claim: conversational-fluency-misleading-proficiency-indicator
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: Compare the same content task in the heritage language and the school language.
+  advise-heritage-language-home-use:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: valued_goal
+        in:
+        - heritage-language-maintenance
+        - both
+      - slot: population_band
+        in:
+        - pre-k-12
+        - postsecondary
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Tell families to keep using the heritage language at home; never advise switching to the school language.
+    evidence:
+    - claim: spanish-home-use-does-not-limit-english-learning
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    - claim: l1-maintenance-supports-l2-without-cost
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: Record the learner's and family's goals for the heritage language and school language.
+  choose-dual-language-programme:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - staffing
+      - population_band
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Choose the strongest programme model the setting can staff.
+    guard:
+      all:
+      - slot: staffing
+        in:
+        - bilingual-staff-available
+      - slot: population_band
+        in:
+        - pre-k-12
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Where enough learners share a language and bilingual teachers exist, a dual language programme (both languages
+        used for content, enrolment balanced between speakers of each) is the default.
+    evidence:
+    - claim: dual-language-programs-improve-literacy-achievement
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    - claim: dual-language-literacy-null-for-english-learners
+      marker: ~W
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    - claim: dual-language-evidence-base-thin-two-of-122
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: Measure English learners' outcomes separately and log actual minutes per language each term.
+  develop-heritage-literacy:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: heritage_literacy
+        in:
+        - oral-only
+        - conversational
+      - slot: valued_goal
+        in:
+        - heritage-language-maintenance
+        - both
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Develop heritage-language literacy, not only talk.
+    next_observation: Observe reading and writing in the heritage language and compare it with performance in the school language.
+  maintain-transition-support:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - decision
+      - school_language_support
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: When a learner moves from a bilingual or support programme into mainstream classes, keep school-language academic
+          support
+    guard:
+      all:
+      - slot: decision
+        in:
+        - exit
+      - slot: school_language_support
+        in:
+        - continuing
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Do not withdraw school-language support at the moment of transition.
+    evidence:
+    - claim: early-exit-transitional-transition-unsupported-inappropriate
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+        - postsecondary
+    - claim: cl-teaching-in-language-students-understand-improves-learning
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: Check academic reading and writing in the school language after transition.
+exits:
+  continue:
+    kind: continue
+    asserts_criterion: false
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+  declined:
+    kind: decline
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The present evidence sets no dose of heritage-language instruction, no age at which to add the school language and
+    no exit criterion.
+diagnoses:
+- observation: Fluent in school-language conversation, weak on grade-level reading and writing
+  rivals:
+  - conversational proficiency ahead of academic proficiency
+  - gaps in content knowledge
+  - a reading difficulty
+  discriminating: Give the same content task in the heritage language and a matched grade-level school-language task; compare.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give the same content task in the heritage language and a matched grade-level school-language task; compare.
+- observation: Low scores in both languages
+  rivals:
+  - little schooling or input in either
+  - a disorder present in both
+  - tests in a variety or dialect the learner does not use
+  discriminating: Check schooling history and the language variety; teach a short new item and see how quickly it is learned
+    (a dynamic check).
+  source:
+    anchor: Observation, state and explanation
+    quote: Check schooling history and the language variety; teach a short new item and see how quickly it is learned (a dynamic
+      check).
+- observation: Strong heritage-language writing, weak school-language writing on the same topic
+  rivals:
+  - transfer has not happened yet
+  - school-language vocabulary missing
+  - different genre expectations
+  discriminating: Ask the learner to plan in the heritage language and draft in the school language with a glossary; compare
+    with an unplanned draft.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the learner to plan in the heritage language and draft in the school language with a glossary; compare with
+      an unplanned draft.
+gaps:
+- The present evidence sets no dose of heritage-language instruction.
+- The present evidence sets no age at which to add the school language.
+- The present evidence sets no exit criterion.
+- The minutes and frequencies are untested proposals.
+- No claim in the wiki compares learners who kept and developed a heritage language with comparable learners who did not,
+  on later school-language outcomes.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a pre-k-12 learner with academic heritage-language literacy, a placement decision, bilingual
+    staff and both language goals.'
+  values:
+    learner_age: child
+    population_band: pre-k-12
+    decision: assess
+    heritage_literacy: academic
+    staffing: bilingual-staff-available
+    school_language_support: continuing
+    valued_goal: both
+  expect:
+    assess-in-both-languages: evidence-supported-in-scope
+    advise-heritage-language-home-use: evidence-supported-in-scope
+    choose-dual-language-programme: evidence-supported-in-scope
+    develop-heritage-literacy: excluded
+    maintain-transition-support: excluded
+- id: opposing-brief
+  label: 'Invented opposing test brief: an adult workplace learner whose stated goal is school-language achievement only and
+    whose setting has no bilingual staff.'
+  values:
+    learner_age: adult
+    population_band: adult-workplace
+    decision: teach
+    heritage_literacy: conversational
+    staffing: no-bilingual-staff
+    school_language_support: withdrawn
+    valued_goal: school-language-achievement
+  expect:
+    assess-in-both-languages: refuse
+    advise-heritage-language-home-use: refuse
+    choose-dual-language-programme: refuse
+    develop-heritage-literacy: refuse
+    maintain-transition-support: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner context, decision, heritage-language literacy, staffing, support and
+    valued goal.
+  values: {}
+  expect:
+    assess-in-both-languages: elicit
+    advise-heritage-language-home-use: elicit
+    choose-dual-language-programme: elicit
+    develop-heritage-literacy: elicit
+    maintain-transition-support: elicit

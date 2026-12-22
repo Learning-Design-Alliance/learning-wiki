@@ -1,0 +1,535 @@
+# Contract view of principles/elaborative-reasoning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--elaborative-reasoning
+view: principle/elaborative-reasoning
+role: principle
+revision: 91e9d4321ac94f6231e9d8b384abfb3c7cd3c084
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: The observation that matters is the learner's starting response on this material (what they can say about it
+        now), not a label.
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - metacognitive-strategy
+    - attitude-motivation
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: mostly `verbal-association` and `concept` targets
+  prior_knowledge:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - relevant-accurate
+    - little-or-nothing
+    source:
+      anchor: Default design
+      quote: Before choosing elaboration, ask learners to write or say two or three things they know that relate to the topic
+  target_context:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    local: true
+    domain:
+    - facts-or-prose
+    - calculation-rule-or-procedure
+    source:
+      anchor: Fitting the design to a situation
+      quote: Facts and prose content suit why-prompts; a calculation, rule or procedure the learner cannot yet do needs an
+        explanation or worked example first
+  prompt_source:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - supplied
+    - self-generated
+    source:
+      anchor: Default design
+      quote: Let learners generate first, then show the expert's elaboration.
+  answer_quality:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - cause-or-link
+    - missing-circular-wrong
+    source:
+      anchor: Default design
+      quote: where many are missing, circular or wrong, give the explanatory link and add a worked answer.
+  time_budget:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - adequate
+    - limited
+    source:
+      anchor: Default design
+      quote: Budget the time and say it will feel harder.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - near-transfer
+    - far-transfer
+    - conceptual-understanding
+    - skill-performance
+    - learning-time
+    - cognitive-load
+    - motivation-affect
+    - persistence
+    - general-achievement
+    - assessment-accuracy
+    - other
+    source:
+      anchor: Objective and learner-valued goal
+      quote: The designer's objective is usually recall, recognition or explanation of specific content at a stated delay
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: Default design
+      quote: If retention matters, retest the key statements at a delay (a week or more) rather than inferring it from answers
+        during study
+  answer_checker:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Fitting the design to a situation
+      quote: Elaboration costs time, and its quality depends on someone or something checking answers when learners are novices.
+constraints:
+  relevant_prior_knowledge:
+    kind: normative
+    require:
+      slot: prior_knowledge
+      in:
+      - relevant-accurate
+    source:
+      anchor: Conditional relationship
+      quote: who holds **relevant and accurate prior knowledge of the topic**
+  appropriate_target:
+    kind: normative
+    require:
+      slot: target_context
+      in:
+      - facts-or-prose
+    source:
+      anchor: Default design
+      quote: For a calculation, rule or procedure learners cannot yet do, explain or show a worked example first.
+actions:
+  probe-prior-knowledge:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - prior_knowledge
+      when: before
+      reactive: true
+      source:
+        anchor: Default design
+        quote: ask learners to write or say two or three things they know that relate to the topic
+    guard:
+      all:
+      - slot: target_context
+        in:
+        - facts-or-prose
+      - slot: prior_knowledge
+        in:
+        - relevant-accurate
+        - little-or-nothing
+    source:
+      anchor: Default design
+      quote: The one-minute probe is an untested proposal.
+    next_observation: Record what the learner can say about the material now.
+  use-why-prompts-for-facts:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - prior_knowledge
+      - answer_quality
+      when: during
+      reactive: true
+      source:
+        anchor: Default design
+        quote: Have each learner answer, briefly, from what they know.
+    guard:
+      all:
+      - slot: prior_knowledge
+        in:
+        - relevant-accurate
+      - slot: target_context
+        in:
+        - facts-or-prose
+    source:
+      anchor: Default design
+      quote: Attach a why-prompt to specific statements, not to whole passages.
+    evidence:
+    - claim: elaborative-interrogation-improves-science-fact-learning
+      marker: +M
+      anchor: Default design
+      contrast: causal
+      scope:
+        all:
+        - slot: target_context
+          in:
+          - facts-or-prose
+        - slot: outcome
+          in:
+          - immediate-performance
+          - delayed-retention
+    - claim: elaborative-interrogation-improves-learning
+      marker: +M
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: target_context
+        in:
+        - facts-or-prose
+    next_observation: Retest the key statements at the intended delay.
+  explain-or-show-worked-example:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - knowledge_type
+      - expertise
+      when: before
+      reactive: true
+      source:
+        anchor: Default design
+        quote: For a calculation, rule or procedure learners cannot yet do, explain or show a worked example first.
+    guard:
+      all:
+      - slot: target_context
+        in:
+        - calculation-rule-or-procedure
+      - slot: expertise
+        in:
+        - novice
+    source:
+      anchor: Default design
+      quote: Put why-prompts on the steps of a worked example once the learner has seen one, rather than on a lesson the learner
+        is meeting cold
+    evidence:
+    - claim: elaborative-interrogation-lower-posttest-than-read-twice-posterior-probability
+      marker: -M
+      anchor: Default design
+      contrast: causal
+      scope:
+        all:
+        - slot: expertise
+          in:
+          - novice
+        - slot: target_context
+          in:
+          - calculation-rule-or-procedure
+        - slot: outcome
+          in:
+          - immediate-performance
+          - skill-performance
+    - claim: self-explanation-improves-conceptual-understanding
+      marker: +S
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: target_context
+        in:
+        - calculation-rule-or-procedure
+    next_observation: Ask for an explanation of a step after the learner has seen one.
+  generate-before-expert-elaboration:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - prompt_source
+      - answer_quality
+      when: during
+      reactive: true
+      source:
+        anchor: Default design
+        quote: Ask for the learner's own connection or example before showing the instructor's, so that both are used.
+    guard:
+      all:
+      - slot: prompt_source
+        in:
+        - self-generated
+      - slot: target_context
+        in:
+        - facts-or-prose
+    source:
+      anchor: Default design
+      quote: Let learners generate first, then show the expert's elaboration.
+    evidence:
+    - claim: self-generated-elaboration-improves-procedural-knowledge-accounting
+      marker: +M
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+        - immediate-performance
+    - claim: elaboration-strategy-affects-posttest-performance
+      marker: +M
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    next_observation: Compare the learner's connection or example with the instructor's elaboration.
+  model-and-monitor-answer-quality:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - answer_quality
+      when: during
+      reactive: true
+      source:
+        anchor: Default design
+        quote: While they work, read a sample of answers
+    guard:
+      all:
+      - slot: answer_checker
+        in:
+        - available
+      - slot: answer_quality
+        in:
+        - missing-circular-wrong
+    source:
+      anchor: Default design
+      quote: modelling and monitoring as a remedy is an untested proposal.
+    next_observation: Read a sample of answers and record whether it names a cause or link to known material.
+  budget-elaboration:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      slot: time_budget
+      in:
+      - adequate
+    source:
+      anchor: Default design
+      quote: Plan for elaboration to take roughly two to three times as long as reading the same material
+    evidence:
+    - claim: elaborative-interrogation-increases-difficulty-and-time-on-lesson
+      marker: ~M
+      anchor: Default design
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - learning-time
+        - cognitive-load
+    next_observation: Record time spent with the lesson and whether the learner rates it harder.
+exits:
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue elaborating and observe later recall or recognition.
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: 'A local criterion only: the target statement is recalled, recognised or explained at the stated horizon.'
+    records:
+    - outcome: immediate-performance
+    - outcome: delayed-retention
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use a different technique when the content is arbitrary or when a novice cannot yet do the calculation, rule or
+      procedure.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page does not establish a result when the relevant observation or later check is missing.
+loop:
+  nontermination_possible: true
+  note: The page gives progression proposals but no general stop rule for repeated elaboration and checking.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design
+      quote: If retention matters, retest the key statements at a delay (a week or more)
+  - kind: advance-with-gap
+    source:
+      anchor: Default design
+      quote: Move back to explanation or a worked example when most answers in a set are missing or wrong.
+diagnoses:
+- observation: Answers restate the fact ("because it is")
+  rivals:
+  - No relevant knowledge to draw on
+  - Does not understand what a why-answer is
+  - Low effort or time pressure
+  discriminating: Ask what they know about the topic in general; show one modelled answer and give one more prompt; compare
+    answers given with and without a time limit.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask what they know about the topic in general; show one modelled answer and give one more prompt; compare answers
+      given with and without a time limit.
+- observation: Good answers during study, poor recall a week later
+  rivals:
+  - Answers came from the text, not from the learner's own knowledge
+  - Little review
+  - Interference
+  discriminating: Retest with a new prompt at the delay; check whether answers repeated the text's own words.
+  source:
+    anchor: Observation, state and explanation
+    quote: Retest with a new prompt at the delay; check whether answers repeated the text's own words.
+- observation: Learner complains it is slow and hard
+  rivals:
+  - Elaboration is effortful and feels harder than reading
+  - The material is beyond them
+  discriminating: 'Compare their answer quality with their time: poor answers and long time suggest missing knowledge; good
+    answers and long time suggest normal cost.'
+  source:
+    anchor: Observation, state and explanation
+    quote: 'Compare their answer quality with their time: poor answers and long time suggest missing knowledge; good answers
+      and long time suggest normal cost.'
+gaps:
+- The page establishes no number of prompts.
+- The page establishes no answer-quality threshold.
+- The page establishes no general rule for when to move from supplied to self-generated prompts.
+- The one-minute probe is an untested proposal.
+- The within-session dose and the progression across sessions are untested proposals.
+- The page does not test elaboration across a whole course or term.
+- The page establishes no general delayed-retention rule beyond the reported studies' recognition tests.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an intermediate learner with relevant and accurate prior knowledge studies science facts, has
+    adequate time and an available answer checker, and delayed retention is the outcome.'
+  values:
+    expertise: intermediate
+    knowledge_type: verbal-association
+    prior_knowledge: relevant-accurate
+    target_context: facts-or-prose
+    prompt_source: self-generated
+    answer_quality: cause-or-link
+    time_budget: adequate
+    outcome: delayed-retention
+    timing: delayed
+    answer_checker: available
+  expect:
+    probe-prior-knowledge: untested-default
+    use-why-prompts-for-facts: evidence-supported-in-scope
+    explain-or-show-worked-example: excluded
+    generate-before-expert-elaboration: extrapolated
+    model-and-monitor-answer-quality: excluded
+    budget-elaboration: extrapolated
+- id: novice-procedure-brief
+  label: 'Invented opposing test brief: a novice learner is learning a probability calculation from a written lesson, with
+    adequate time and immediate performance as the outcome.'
+  values:
+    expertise: novice
+    knowledge_type: procedure
+    prior_knowledge: little-or-nothing
+    target_context: calculation-rule-or-procedure
+    prompt_source: supplied
+    answer_quality: missing-circular-wrong
+    time_budget: adequate
+    outcome: immediate-performance
+    timing: immediate
+    answer_checker: available
+  expect:
+    probe-prior-knowledge: refuse
+    use-why-prompts-for-facts: refuse
+    explain-or-show-worked-example: refuse
+    generate-before-expert-elaboration: refuse
+    model-and-monitor-answer-quality: refuse
+    budget-elaboration: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner's expertise, prior knowledge, target, prompt source, answer quality,
+    time budget, outcome and answer checker.
+  values: {}
+  expect:
+    probe-prior-knowledge: elicit
+    use-why-prompts-for-facts: elicit
+    explain-or-show-worked-example: elicit
+    generate-before-expert-elaboration: elicit
+    model-and-monitor-answer-quality: elicit
+    budget-elaboration: elicit
+- id: arbitrary-association-brief
+  label: 'Invented opposing test brief: a learner studies arbitrary labels with little meaningful material to connect to.'
+  values:
+    expertise: intermediate
+    knowledge_type: verbal-association
+    prior_knowledge: relevant-accurate
+    target_context: facts-or-prose
+    prompt_source: supplied
+    answer_quality: cause-or-link
+    time_budget: limited
+    outcome: immediate-performance
+    timing: immediate
+    answer_checker: unavailable
+  expect:
+    probe-prior-knowledge: untested-default
+    use-why-prompts-for-facts: evidence-supported-in-scope
+    explain-or-show-worked-example: excluded
+    generate-before-expert-elaboration: excluded
+    model-and-monitor-answer-quality: excluded
+    budget-elaboration: excluded

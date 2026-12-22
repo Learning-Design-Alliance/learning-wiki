@@ -1,0 +1,592 @@
+# Contract view of principles/engagement.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--engagement
+view: principle/engagement
+role: principle
+revision: c6c37da28a32c1249613fbf56a4135ceda08497e
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  participation:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - low
+    - not-low
+    source:
+      anchor: Conditional relationship
+      quote: For a learner whose observed participation in a task is low
+  low_participation_reason:
+    dimension: diagnosis
+    premise: observation
+    field: rival_explanations
+    local: true
+    domain:
+    - no-visible-reason
+    - doubt-success
+    - weak-relationship
+    - attention-difficulty
+    - too-hard
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: No visible reason, doubt about success, a weak relationship, an attention difficulty, or a task that is too hard
+        each call for a different move
+  age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `child` (primary age)
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: For a learner who is a `novice` on the task
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Setting is `online-self-paced`, no teacher present
+  teacher_presence:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Fitting the design to a situation
+      quote: Setting is `online-self-paced`, no teacher present
+  goal_knowledge:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - metacognitive-strategy
+    - attitude-motivation
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Goal is a `concept` or `principle`
+  target_alignment:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - aligned
+    - off-target
+    source:
+      anchor: Conditional relationship
+      quote: only when the task the learner is engaged in requires thinking with the target content
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - conceptual-understanding
+    - motivation-affect
+    - persistence
+    - general-achievement
+    source:
+      anchor: Fitting the design to a situation
+      quote: On-task time, interest, completion, voluntary return and learning of the target are separate outcomes
+  observation_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: in the near term
+  reward_use:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - none
+    - tangible-for-participation
+    - informational-feedback
+    - gamification
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Do not pay learners for doing a task they already find interesting
+  material_relevance:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - target-carrying
+    - interesting-irrelevant
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Use hooks only if they carry the target
+constraints:
+  target-thinking:
+    kind: normative
+    require:
+      slot: target_alignment
+      in:
+      - aligned
+    source:
+      anchor: Conditional relationship
+      quote: only when the task the learner is engaged in requires thinking with the target content
+actions:
+  personal-positive-contact:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - participation
+      - age
+      - teacher_presence
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: Who can see participation, and how often
+    guard:
+      all:
+      - slot: participation
+        in:
+        - low
+      - slot: teacher_presence
+        in:
+        - present
+      - slot: age
+        in:
+        - adolescent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Open every session with a brief personal, positive contact
+    evidence:
+    - claim: positive-greetings-at-the-door-improve-engagement
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: age
+        in:
+        - adolescent
+    next_observation: Record observed academic engaged time and disruption.
+  make-task-reason-visible:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: participation
+        in:
+        - low
+      - slot: low_participation_reason
+        in:
+        - no-visible-reason
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Make the reason for the task visible, and let learners make the connection themselves
+    evidence:
+    - claim: task-value-increases-motivation-and-engagement
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - motivation-affect
+        - persistence
+    next_observation: Record whether the learner connects today's material to something they want.
+  set-process-goal:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: participation
+        in:
+        - low
+      - slot: expertise
+        in:
+        - novice
+      - slot: low_participation_reason
+        in:
+        - doubt-success
+        - too-hard
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Set a goal that is challenging but reachable, about the process for beginners
+    evidence:
+    - claim: process-goals-outperform-outcome-goals-for-novices
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    next_observation: Observe whether the learner carries out the named steps.
+  make-target-thinking-task:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - target_alignment
+      - goal_knowledge
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Ask learners to respond, decide, explain, predict or compare
+    guard:
+      all:
+      - slot: target_alignment
+        in:
+        - aligned
+      - slot: goal_knowledge
+        in:
+        - concept
+        - principle
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Make the task require thinking with the target, not only activity
+    evidence:
+    - claim: constructive-learning-beats-active-passive
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: goal_knowledge
+        in:
+        - concept
+        - principle
+    next_observation: Use an explanation or prediction probe of the target.
+  self-monitoring:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - participation
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: a cued self-record (a tone or prompt every few minutes, "was I on task?")
+    guard:
+      all:
+      - slot: participation
+        in:
+        - low
+      - slot: low_participation_reason
+        in:
+        - attention-difficulty
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Make progress visible, and let learners record it
+    evidence:
+    - claim: self-monitoring-improves-on-task-behavior
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - motivation-affect
+    next_observation: Compare spot checks of on-task behaviour during work blocks.
+  remove-irrelevant-hook:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: material_relevance
+        in:
+        - interesting-irrelevant
+      - slot: goal_knowledge
+        in:
+        - concept
+        - principle
+        - complex-skill
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: cut or move to the end anything whose job is only to entertain
+    evidence:
+    - claim: seductive-details-effect
+      marker: -M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+        - immediate-performance
+    next_observation: Compare the learning probe with and without the attractive feature.
+  avoid-tangible-reward:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: reward_use
+        in:
+        - tangible-for-participation
+      - slot: outcome
+        in:
+        - persistence
+        - motivation-affect
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Do not pay learners for doing a task they already find interesting
+    evidence:
+    - claim: rewards-undermine-intrinsic-motivation
+      marker: ~S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - persistence
+        - motivation-affect
+    next_observation: Record voluntary return after the reward is removed.
+  self-paced-replacement:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+      - slot: teacher_presence
+        in:
+        - absent
+    source:
+      anchor: Fitting the design to a situation
+      quote: Replace the greeting with a named welcome and first-minute check-in; build a visible progress record and automatic
+        learning checks
+    next_observation: Track return days and a learning probe, not only clicks.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The indicator has held at the level set in step 1 and the probe has not fallen; this is a local criterion, not evidence
+      that engagement causes learning.
+    records:
+    - target_alignment: aligned
+  probe-no-learning:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Change the task rather than the engagement supports when the probe shows no learning while engagement is high.
+  support-reinstated:
+    kind: continue
+    asserts_criterion: false
+    note: Reinstate the support if the indicator drops for two sessions running.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: withdraw a support when the indicator has held at the level set in step 1 for three consecutive sessions and
+        the probe has not fallen
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: reinstate it if the indicator drops for two sessions running
+  note: The page gives thresholds for withdrawing and reinstating supports, but no final stop rule for the broader engagement-support
+    cycle.
+diagnoses:
+- observation: On task and enjoying it, but the learning probe does not move
+  rivals:
+  - the task can be done without thinking with the target
+  - attention went to an attractive but irrelevant feature
+  - the probe is not aligned to the task
+  discriminating: Ask the learner to explain what the task showed; remove the attractive feature for one session and compare
+    the probe; check that the probe asks for what the task practised.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the learner to explain what the task showed; remove the attractive feature for one session and compare the
+      probe; check that the probe asks for what the task practised.
+- observation: Does not start, or stops after the first attempt
+  rivals:
+  - does not believe success is possible
+  - does not see why the task matters
+  - the task is too hard
+  - does not understand the instructions
+  discriminating: Give an easier first item and see whether the learner then continues; ask what the task is for; ask the
+    learner to restate the instructions.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give an easier first item and see whether the learner then continues; ask what the task is for; ask the learner
+      to restate the instructions.
+- observation: Participates only when points or prizes are on offer
+  rivals:
+  - the reward is the reason for taking part
+  - the task has no other visible purpose
+  - the learner doubts they can succeed without the reward's structure
+  discriminating: Remove the reward for one optional task and record voluntary return; ask what the learner would do with
+    the time instead.
+  source:
+    anchor: Observation, state and explanation
+    quote: Remove the reward for one optional task and record voluntary return; ask what the learner would do with the time
+      instead.
+gaps:
+- The page does not establish how much engagement is enough.
+- The page does not establish how long a raised level lasts.
+- The page does not show that engagement causes learning.
+- The page labels the numbers for indicators, block lengths and thresholds as illustrative or untested proposals.
+- No final stop rule is stated for the broader engagement-support cycle.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an adolescent classroom learner with low participation, a reachable task, a visible reason,
+    aligned conceptual work, and no tangible reward.'
+  values:
+    participation: low
+    low_participation_reason: no-visible-reason
+    age: adolescent
+    expertise: intermediate
+    setting: classroom
+    teacher_presence: present
+    goal_knowledge: concept
+    target_alignment: aligned
+    outcome: conceptual-understanding
+    observation_horizon: immediate
+    reward_use: none
+    material_relevance: target-carrying
+  expect:
+    personal-positive-contact: evidence-supported-in-scope
+    make-task-reason-visible: extrapolated
+    set-process-goal: excluded
+    make-target-thinking-task: evidence-supported-in-scope
+    self-monitoring: excluded
+    remove-irrelevant-hook: excluded
+    avoid-tangible-reward: excluded
+    self-paced-replacement: excluded
+- id: off-target-brief
+  label: 'Invented opposing test brief: a learner is highly engaged by an interesting but irrelevant activity, while the intended
+    learning task is off-target.'
+  values:
+    participation: low
+    low_participation_reason: no-visible-reason
+    age: adolescent
+    expertise: novice
+    setting: classroom
+    teacher_presence: present
+    goal_knowledge: concept
+    target_alignment: off-target
+    outcome: conceptual-understanding
+    observation_horizon: immediate
+    reward_use: tangible-for-participation
+    material_relevance: interesting-irrelevant
+  expect:
+    personal-positive-contact: refuse
+    make-task-reason-visible: refuse
+    set-process-goal: refuse
+    make-target-thinking-task: refuse
+    self-monitoring: refuse
+    remove-irrelevant-hook: refuse
+    avoid-tangible-reward: refuse
+    self-paced-replacement: refuse
+- id: online-brief
+  label: 'Invented test brief: a self-paced online learner with low participation, no teacher present, aligned target work,
+    and an immediate performance outcome.'
+  values:
+    participation: low
+    low_participation_reason: no-visible-reason
+    age: adult
+    expertise: intermediate
+    setting: online-self-paced
+    teacher_presence: absent
+    goal_knowledge: procedure
+    target_alignment: aligned
+    outcome: immediate-performance
+    observation_horizon: immediate
+    reward_use: none
+    material_relevance: target-carrying
+  expect:
+    personal-positive-contact: excluded
+    make-task-reason-visible: extrapolated
+    set-process-goal: excluded
+    make-target-thinking-task: excluded
+    self-monitoring: excluded
+    remove-irrelevant-hook: excluded
+    avoid-tangible-reward: excluded
+    self-paced-replacement: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, setting, goal, target alignment, outcome and reward arrangement.
+  values: {}
+  expect:
+    personal-positive-contact: elicit
+    make-task-reason-visible: elicit
+    set-process-goal: elicit
+    make-target-thinking-task: elicit
+    self-monitoring: elicit
+    remove-irrelevant-hook: elicit
+    avoid-tangible-reward: elicit
+    self-paced-replacement: elicit

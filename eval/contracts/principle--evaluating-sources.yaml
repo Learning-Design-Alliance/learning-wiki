@@ -1,0 +1,525 @@
+# Contract view of principles/evaluating-sources.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--evaluating-sources
+view: principle/evaluating-sources
+role: principle
+revision: 5b7e7c0e889da4c951bd9caa9615a95ebf00f22c
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - adolescent
+    - adult
+    source:
+      anchor: Conditional relationship
+      quote: For an `adolescent` or `adult` learner
+  learner_expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - advanced
+    source:
+      anchor: Conditional relationship
+      quote: who is a `novice` at judging unfamiliar sources
+  source_kind:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    local: true
+    domain:
+    - unfamiliar-web-source
+    - research-article
+    - primary-document
+    source:
+      anchor: Conditional relationship
+      quote: new, unfamiliar sites
+  starting_response:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - on-page-cues
+    - off-page-search
+    source:
+      anchor: Conditional relationship
+      quote: whose starting response is to judge a web page by its own features
+  web_access:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - open-web
+    - no-open-web
+    source:
+      anchor: Conditional relationship
+      quote: whether the learner has open web access
+  sessions:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - one-session
+    - several-lessons
+    source:
+      anchor: Fitting the design to a situation
+      quote: The tested doses are two to eight lessons
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - near-transfer
+    - immediate-performance
+    - delayed-retention
+    source:
+      anchor: Conditional relationship
+      quote: '`near-transfer`, a `procedure` applied with judgment'
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Conditional relationship
+      quote: The gain has been measured at an immediate posttest and, in one small randomised pilot, five weeks later
+  response_task:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - new-unfamiliar-source
+    - repeated-source
+    source:
+      anchor: Default design
+      quote: give unseen sources and score both the verdict and whether the reason rests on outside evidence
+  reason_required:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - required
+    - not-required
+    source:
+      anchor: Default design
+      quote: a verdict without a reason does not count
+  weakness_observed:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - identified
+    - unknown
+    source:
+      anchor: Default design
+      quote: Read the reasons, not only the verdicts
+  criterion:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - verdict-and-reason
+    - verdict-only
+    source:
+      anchor: Default design
+      quote: when the reasons, not only the verdicts, are right
+  outside_evidence:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Objective and learner-valued goal
+      quote: can say whether to trust it and why, on outside evidence
+  assessment_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    local: true
+    domain:
+    - up-to-five-weeks
+    - beyond-five-weeks
+    source:
+      anchor: What would revise this model?
+      quote: The evidence here reaches the first two, for web sources, at horizons up to five weeks
+entry:
+  all:
+  - slot: source_kind
+    in:
+    - unfamiliar-web-source
+  - slot: learner_age
+    in:
+    - adolescent
+    - adult
+  - slot: learner_expertise
+    in:
+    - novice
+  - slot: web_access
+    in:
+    - open-web
+constraints:
+  source-scope:
+    kind: normative
+    require:
+      slot: source_kind
+      in:
+      - unfamiliar-web-source
+    source:
+      anchor: Conditional relationship
+      quote: the same instruction helps judge research articles, policy documents or a primary source with no outside coverage
+actions:
+  teach-off-page-move:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: false
+    observation:
+      reads:
+      - starting_response
+      when: before
+      reactive: false
+      source:
+        anchor: Default design
+        quote: This records the starting response and makes the problem visible
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - novice
+      - slot: starting_response
+        in:
+        - on-page-cues
+      - slot: source_kind
+        in:
+        - unfamiliar-web-source
+      - slot: web_access
+        in:
+        - open-web
+    source:
+      anchor: Default design
+      quote: Model, thinking aloud, opening a new tab and searching the source's name
+    evidence:
+    - claim: civic-online-reasoning-instruction-improves-evaluation
+      marker: +M
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - near-transfer
+    next_observation: Record whether the learner searches what independent sources say about who is behind the source before
+      deciding.
+  one-session-off-page:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: sessions
+        in:
+        - one-session
+      - slot: source_kind
+        in:
+        - unfamiliar-web-source
+    source:
+      anchor: Default design
+      quote: with one session only (a library visit), teach step 2 and one practice round, expect modest gains, and say so
+    evidence:
+    - claim: checklist-evaluation-ineffective-online
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    next_observation: Give one practice round and record the later task the course teacher will follow up.
+  practise-live-sources:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: sessions
+        in:
+        - several-lessons
+      - slot: source_kind
+        in:
+        - unfamiliar-web-source
+    source:
+      anchor: Default design
+      quote: Pairs or individuals judge new sites tied to a question the class is working on
+    next_observation: Record the verdict, the reason, and what outside sources the learner opened.
+  require-reason:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: reason_required
+        in:
+        - required
+      - slot: source_kind
+        in:
+        - unfamiliar-web-source
+    source:
+      anchor: Default design
+      quote: The learner writes what they found off the page, who is behind the source, and why that warrants trust or not
+    evidence:
+    - claim: self-explanation-improves-conceptual-understanding
+      marker: +S
+      anchor: Evidence and qualifications
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    next_observation: Score whether the reason rests on outside evidence.
+  coach-observed-weakness:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - weakness_observed
+      - outside_evidence
+      when: after
+      reactive: true
+      source:
+        anchor: Default design
+        quote: a learner who stayed on the page needs the move modelled again
+    guard:
+      all:
+      - slot: weakness_observed
+        in:
+        - identified
+      - slot: source_kind
+        in:
+        - unfamiliar-web-source
+    source:
+      anchor: Default design
+      quote: Give the least help that gets the next attempt right
+    evidence:
+    - claim: contingent-scaffolding-improves-learning
+      marker: +M
+      anchor: Evidence and qualifications
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - near-transfer
+    next_observation: Read the reasons on the next attempt and record whether the learner stayed on the page, searched, and
+      which outside sources they opened.
+  use-offline-packet:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: web_access
+        in:
+        - no-open-web
+      - slot: source_kind
+        in:
+        - unfamiliar-web-source
+    source:
+      anchor: Default design
+      quote: without open web access, supply a packet of outside documents about each source
+    next_observation: Record which outside documents the learner used before deciding.
+  fade-for-off-page-learner:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: starting_response
+        in:
+        - off-page-search
+      - slot: learner_expertise
+        in:
+        - advanced
+    source:
+      anchor: Default design
+      quote: a learner who already does this on the first-lesson judgment skips to step 8
+    evidence:
+    - claim: expertise-reversal-effect
+      marker: ~M
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: learner_expertise
+        in:
+        - advanced
+    next_observation: Give harder cases and record the reasons.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Correct verdicts with an off-page reason on three consecutive unfamiliar sources; a local criterion, not a general
+      source-evaluation certificate.
+    records:
+    - criterion: verdict-and-reason
+      response_task: new-unfamiliar-source
+      outside_evidence: present
+  delayed-check:
+    kind: continue
+    asserts_criterion: false
+    note: Check later on new sources.
+  out-of-scope:
+    kind: alternate_route
+    asserts_criterion: false
+    note: For research articles, teach the standards for judging a study separately.
+  unknown-result:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page describes repeated practice, coaching and later checking but gives no general stop rule for the instructional
+    cycle.
+diagnoses:
+- observation: Trusts a site because it looks professional or has a `.org` domain
+  rivals:
+  - knows no other method
+  - knows to search but did not have the time
+  - the topic agrees with what they believe
+  discriminating: Allow time and search, and give a site with the same look whose conclusion the learner disagrees with; if
+    they search only then, the issue is motivated, not lack of method.
+  source:
+    anchor: Observation, state and explanation
+    quote: Allow time and search, and give a site with the same look whose conclusion the learner disagrees with; if they
+      search only then, the issue is motivated, not lack of method.
+- observation: Leaves the page, then trusts what an unreliable site says about it
+  rivals:
+  - does not know which outside sources are reliable for this topic
+  - took the first search result
+  discriminating: Ask which of three outside sources they would rely on and why; if they cannot rank them, teach reference
+    sources for the topic.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask which of three outside sources they would rely on and why; if they cannot rank them, teach reference sources
+      for the topic.
+- observation: Correct verdicts in class, back to on-page judgments in their own assignments
+  rivals:
+  - the move is tied to the class task
+  - it costs time when the stakes feel low
+  - the assignment did not ask for it
+  discriminating: Check the sources and reasons in a later assignment without prompting, then with one prompt; compare.
+  source:
+    anchor: Observation, state and explanation
+    quote: Check the sources and reasons in a later assignment without prompting, then with one prompt; compare.
+gaps:
+- 'No optimal dose: the page states, "It establishes no optimal dose".'
+- 'No effect size: the page states, "None reports an effect size for source-evaluation teaching".'
+- 'No evidence beyond five weeks: the page states, "none follows learners beyond five weeks".'
+- No general stop rule for the repeated instructional cycle.
+- No claim tests the same instruction for research articles, primary documents or curated databases.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an adolescent novice judges unfamiliar web sources with on-page cues, has open web access,
+    receives several lessons, and is assessed on delayed new-source verdicts and reasons.'
+  values:
+    learner_age: adolescent
+    learner_expertise: novice
+    source_kind: unfamiliar-web-source
+    starting_response: on-page-cues
+    web_access: open-web
+    sessions: several-lessons
+    outcome: near-transfer
+    horizon: delayed
+    response_task: new-unfamiliar-source
+    reason_required: required
+    weakness_observed: identified
+    criterion: verdict-and-reason
+    outside_evidence: present
+    assessment_horizon: up-to-five-weeks
+  expect:
+    teach-off-page-move: evidence-supported-in-scope
+    one-session-off-page: excluded
+    practise-live-sources: untested-default
+    require-reason: extrapolated
+    coach-observed-weakness: extrapolated
+    use-offline-packet: excluded
+    fade-for-off-page-learner: excluded
+- id: advanced-opposing-brief
+  label: 'Invented opposing test brief: an advanced learner already searches off the page before judging an unfamiliar web
+    source.'
+  values:
+    learner_age: adult
+    learner_expertise: advanced
+    source_kind: unfamiliar-web-source
+    starting_response: off-page-search
+    web_access: open-web
+    sessions: several-lessons
+    outcome: near-transfer
+    horizon: delayed
+    response_task: new-unfamiliar-source
+    reason_required: required
+    weakness_observed: unknown
+    criterion: verdict-and-reason
+    outside_evidence: present
+    assessment_horizon: up-to-five-weeks
+  expect:
+    teach-off-page-move: excluded
+    one-session-off-page: excluded
+    practise-live-sources: untested-default
+    require-reason: extrapolated
+    coach-observed-weakness: excluded
+    use-offline-packet: excluded
+    fade-for-off-page-learner: evidence-supported-in-scope
+- id: withheld-brief
+  label: Invented test brief withholding the learner, source, starting response, access, session count, outcome and observed
+    weakness.
+  values: {}
+  expect:
+    teach-off-page-move: elicit
+    one-session-off-page: elicit
+    practise-live-sources: elicit
+    require-reason: elicit
+    coach-observed-weakness: elicit
+    use-offline-packet: elicit
+    fade-for-off-page-learner: elicit
+criterion:
+  match:
+  - source_kind
+  - response_task
+  - criterion
+  source:
+    anchor: Default design
+    quote: score both the verdict and whether the reason rests on outside evidence

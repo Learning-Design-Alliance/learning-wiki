@@ -1,0 +1,652 @@
+# Contract view of principles/active-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--active-learning
+view: principle/active-learning
+role: principle
+revision: 43ba10de0c23bd613bd4a4921d38f3e1451bf77e
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: Learners with little prior knowledge of the target (`novice`) are not expected to benefit from activity that
+        leaves them to discover the essential content unaided.
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: The best-recorded case is undergraduate STEM courses (`postsecondary`, `classroom`, `term-plus`)
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - lab
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: The best-recorded case is undergraduate STEM courses (`postsecondary`, `classroom`, `term-plus`)
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: The horizon recorded is the end of a course
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - general-achievement
+    - conceptual-understanding
+    - immediate-performance
+    - delayed-retention
+    - far-transfer
+    - other
+    source:
+      anchor: Conditional relationship
+      quote: course exams and concept inventories (`course-assessment`, `general-achievement`, `conceptual-understanding`)
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: The horizon recorded is the end of a course; durable retention and far transfer are not established here.
+  activity_share:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - low
+    - high
+    - unspecified
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Ask for four facts when the brief omits them: **how much new the topic is to these learners**, **what share
+        of class time can be given to activity**'
+  engagement:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - passive
+    - active
+    - constructive
+    - interactive
+    source:
+      anchor: Conditional relationship
+      quote: 'The kind of engagement matters: generating beyond the material is predicted to help more than merely manipulating
+        it'
+  guidance:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - unguided
+    - guided
+    - explicit-instruction
+    source:
+      anchor: Fitting the design to a situation
+      quote: Give a worked example or short explanation before the task, and scaffolds and feedback during it; do not leave
+        learners to discover the key content unaided
+  comparison:
+    dimension: design-variable
+    premise: choice
+    field: comparison
+    local: true
+    domain:
+    - traditional-lecturing
+    - active-learning
+    - other
+    source:
+      anchor: Conditional relationship
+      quote: active-learning sections compared against traditional lecturing
+  class_size:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - small
+    - large
+    - unspecified
+    source:
+      anchor: Fitting the design to a situation
+      quote: The class is a large lecture (well over 50 students)
+  features_held_constant:
+    dimension: assignment
+    premise: constraint
+    field: assignment
+    local: true
+    domain:
+    - 'yes'
+    - 'no'
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: Record every feature that changed with the format (quizzes, homework, home study time, instructor) and hold what
+        you can constant
+  learner_goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - clear-expert-explanation
+    - application
+    - exam-passing
+    - uncertain
+    source:
+      anchor: Objective and learner-valued goal
+      quote: Ask what the learner wants from the session and why, separately from the designer's objective.
+actions:
+  replace_part_of_lecture:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - expertise
+      - population_band
+      - setting
+      - duration
+      - outcome
+      - comparison
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: Replace part of each lecture with tasks learners do in class (questions, problems, predictions, explanations)
+          with feedback on what they produce
+    guard:
+      all:
+      - slot: comparison
+        in:
+        - traditional-lecturing
+      - slot: population_band
+        in:
+        - postsecondary
+      - slot: setting
+        in:
+        - classroom
+      - slot: duration
+        in:
+        - term-plus
+      - slot: outcome
+        in:
+        - general-achievement
+        - conceptual-understanding
+      - slot: guidance
+        in:
+        - guided
+        - explicit-instruction
+    source:
+      anchor: Fitting the design to a situation
+      quote: Replace part of each lecture with tasks learners do in class (questions, problems, predictions, explanations)
+        with feedback on what they produce; expect higher exam scores and fewer failing grades on average
+    evidence:
+    - claim: active-learning-improves-exam-performance
+      marker: +S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: population_band
+          in:
+          - postsecondary
+        - slot: setting
+          in:
+          - classroom
+        - slot: duration
+          in:
+          - term-plus
+        - slot: outcome
+          in:
+          - general-achievement
+          - conceptual-understanding
+    - claim: lecturing-increases-stem-failure-rates
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: population_band
+          in:
+          - postsecondary
+        - slot: outcome
+          in:
+          - general-achievement
+    next_observation: what they could do afterwards on an independent probe
+  high_intensity_structured_activity:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: activity_share
+        in:
+        - high
+      - slot: expertise
+        in:
+        - novice
+        - intermediate
+        - advanced
+        - mixed
+      - slot: outcome
+        in:
+        - general-achievement
+    source:
+      anchor: Fitting the design to a situation
+      quote: Make the activity high-intensity and highly structured (regular graded preparation and in-class work every session),
+        a large share of class time, not an occasional break in lecture
+    evidence:
+    - claim: active-learning-narrows-achievement-gaps
+      marker: +S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: outcome
+          in:
+          - general-achievement
+        - slot: activity_share
+          in:
+          - high
+    - claim: high-intensity-active-learning-narrows-gaps
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: outcome
+          in:
+          - general-achievement
+        - slot: activity_share
+          in:
+          - high
+    next_observation: track the gap per section
+  use_generative_engagement:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - engagement
+      - outcome
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: whether they produce an explanation, a prediction, a solution or a comparison
+    guard:
+      all:
+      - slot: engagement
+        in:
+        - constructive
+        - interactive
+      - slot: outcome
+        in:
+        - conceptual-understanding
+    source:
+      anchor: Fitting the design to a situation
+      quote: Prefer tasks that make learners generate beyond the material (explain, predict, compare, justify) and, in pairs,
+        build on each other's ideas
+    evidence:
+    - claim: self-explanation-improves-conceptual-understanding
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: outcome
+          in:
+          - conceptual-understanding
+    - claim: constructive-learning-beats-active-passive
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        all:
+        - slot: engagement
+          in:
+          - constructive
+          - interactive
+    next_observation: Ask for an individual explanation on a matched item immediately after the task
+  support_novices:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: guidance
+        in:
+        - guided
+        - explicit-instruction
+    source:
+      anchor: Fitting the design to a situation
+      quote: Give a worked example or short explanation before the task, and scaffolds and feedback during it
+    evidence:
+    - claim: minimal-guidance-less-effective-for-novices
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: expertise
+          in:
+          - novice
+    next_observation: Success after the example points to missing knowledge or load
+  preserve_interactivity_online:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+        - online-instructor-led
+      - slot: engagement
+        in:
+        - active
+        - constructive
+        - interactive
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep the learners' activity at least as interactive as what the video replaces
+    evidence:
+    - claim: video-benefit-depends-on-relative-interactivity
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        all:
+        - slot: setting
+          in:
+          - online-self-paced
+          - online-instructor-led
+    next_observation: a question that needs an answer, discussion, co-viewing with a peer
+  hold_features_constant:
+    status: evidence-supported
+    roles:
+    - evidential
+    - informational
+    guard:
+      all:
+      - slot: features_held_constant
+        in:
+        - 'yes'
+      - slot: comparison
+        in:
+        - traditional-lecturing
+        - active-learning
+    source:
+      anchor: Fitting the design to a situation
+      quote: Record every feature that changed with the format (quizzes, homework, home study time, instructor) and hold what
+        you can constant
+    evidence:
+    - claim: most-comparisons-differ-on-multiple-features
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        all:
+        - slot: features_held_constant
+          in:
+          - 'yes'
+          - 'no'
+    next_observation: Record every feature that changed with the format
+  choose_structured_large_class_format:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: class_size
+        in:
+        - large
+      - slot: setting
+        in:
+        - classroom
+    source:
+      anchor: Fitting the design to a situation
+      quote: Still convert time to activity, using formats that scale (individual responses, pair discussion, polls)
+    evidence:
+    - claim: active-learning-strongest-small-classes
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        all:
+        - slot: class_size
+          in:
+          - large
+    next_observation: individual responses, pair discussion, polls
+  probe_and_adapt:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - engagement
+      - guidance
+      - outcome
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: Record what a learner does **with a stated task under stated conditions**
+    guard:
+      all:
+      - slot: outcome
+        in:
+        - general-achievement
+        - conceptual-understanding
+        - immediate-performance
+      - slot: guidance
+        in:
+        - guided
+        - explicit-instruction
+    source:
+      anchor: Observation, state and explanation
+      quote: These probes can shift confidence among explanations; one contrast does not identify a cause, and a probe is
+        itself a learning event.
+    next_observation: Compare self-report with an independent probe on the same content
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A course-end outcome on an aligned independent probe; not a forecast for one learner.
+    source:
+      anchor: Conditional relationship
+      quote: This is a bounded expectation for groups under stated conditions, not a forecast for one learner.
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue the active task and observation loop.
+    source:
+      anchor: Observation, state and explanation
+      quote: These probes can shift confidence among explanations
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page states that one contrast does not identify a cause.
+    source:
+      anchor: Observation, state and explanation
+      quote: one contrast does not identify a cause
+loop:
+  nontermination_possible: true
+  note: The page gives probes and adaptation but no general attempt or time limit.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Observation, state and explanation
+      quote: what they could do afterwards on an independent probe
+  - kind: no-decision-change
+    source:
+      anchor: Observation, state and explanation
+      quote: continued failure with clear instructions points elsewhere
+diagnoses:
+- observation: Completes the activity sheet or group task, but cannot explain or apply the idea on an individual probe
+  rivals:
+  - The task could be completed without thinking with the content (busywork)
+  - a peer did the work
+  - the learner understood during the task but did not retain it
+  discriminating: Ask for an individual explanation on a matched item immediately after the task, and record who produced
+    each part of the group output.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for an individual explanation on a matched item immediately after the task, and record who produced each part
+      of the group output.
+- observation: Stalls or produces mostly wrong output on a generative task
+  rivals:
+  - Missing prior knowledge needed to generate anything useful (`novice`)
+  - task demand too high for working memory
+  - unclear task instructions
+  discriminating: Give a short worked example or explanation of the same relation, then a matched generative task.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a short worked example or explanation of the same relation, then a matched generative task.
+- observation: Section scores rise after a switch to an active-learning format
+  rivals:
+  - The activities
+  - extra quizzes, homework or preparation time that came with the new format
+  - a different instructor or exam
+  discriminating: Record every feature that changed with the format, including home time and assessments.
+  source:
+    anchor: Observation, state and explanation
+    quote: Record every feature that changed with the format, including home time and assessments.
+gaps:
+- The present evidence does not establish an optimal share of active class time.
+- The present evidence does not establish a best activity type.
+- The present evidence does not establish an effect for any individual learner.
+- Durable retention and far transfer are not established here.
+- The page does not provide a general stop rule for the observation and adaptation loop.
+- The page records only one associational study for school-age learners and none that compares an active-learning course with
+  lecture for them.
+briefs:
+- id: full-brief
+  label: 'Invented test case: a postsecondary classroom term course replacing lecture with guided active tasks, assessed on
+    course-end conceptual understanding.'
+  values:
+    expertise: intermediate
+    population_band: postsecondary
+    setting: classroom
+    duration: term-plus
+    outcome: conceptual-understanding
+    outcome_timing: delayed
+    activity_share: high
+    engagement: constructive
+    guidance: guided
+    comparison: traditional-lecturing
+    class_size: small
+    features_held_constant: 'yes'
+    learner_goal: application
+  expect:
+    replace_part_of_lecture: evidence-supported-in-scope
+    high_intensity_structured_activity: excluded
+    use_generative_engagement: evidence-supported-in-scope
+    support_novices: excluded
+    preserve_interactivity_online: excluded
+    hold_features_constant: evidence-supported-in-scope
+    choose_structured_large_class_format: excluded
+    probe_and_adapt: untested-default
+- id: opposing-brief
+  label: 'Invented opposing test case: a primary-school online course focused on information recall, with unguided activity
+    and no traditional-lecture comparison.'
+  values:
+    expertise: novice
+    population_band: pre-k-12
+    setting: online-self-paced
+    duration: days-weeks
+    outcome: immediate-performance
+    outcome_timing: immediate
+    activity_share: low
+    engagement: active
+    guidance: unguided
+    comparison: other
+    class_size: unspecified
+    features_held_constant: unknown
+    learner_goal: clear-expert-explanation
+  expect:
+    replace_part_of_lecture: excluded
+    high_intensity_structured_activity: excluded
+    use_generative_engagement: excluded
+    support_novices: excluded
+    preserve_interactivity_online: evidence-supported-in-scope
+    hold_features_constant: excluded
+    choose_structured_large_class_format: excluded
+    probe_and_adapt: excluded
+- id: withheld-brief
+  label: Invented test case withholding the learner state, setting, outcome, activity share, guidance, comparison and other
+    design facts.
+  values: {}
+  expect:
+    replace_part_of_lecture: elicit
+    high_intensity_structured_activity: elicit
+    use_generative_engagement: elicit
+    support_novices: elicit
+    preserve_interactivity_online: elicit
+    hold_features_constant: elicit
+    choose_structured_large_class_format: elicit
+    probe_and_adapt: elicit

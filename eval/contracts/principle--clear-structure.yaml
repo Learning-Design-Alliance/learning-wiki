@@ -1,0 +1,463 @@
+# Contract view of principles/clear-structure.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--clear-structure
+view: principle/clear-structure
+role: principle
+revision: 0539e2c9c4589729ea05a470c5ac00a37567839a
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: a `novice` for that material, not for the domain
+  material_familiarity:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - unfamiliar
+    - familiar
+    source:
+      anchor: Conditional relationship
+      quote: For a learner meeting unfamiliar material without an organization of their own for it
+  goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - recall
+    - explain-relations
+    - use-in-task
+    - navigation
+    source:
+      anchor: Objective and learner-valued goal
+      quote: finding one's way through a course, recalling the main ideas, explaining how they relate and using them in a
+        task each call for different evidence
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - near-transfer
+    - far-transfer
+    - conceptual-understanding
+    source:
+      anchor: Conditional relationship
+      quote: 'Whether a structure helps depends on four things: whether its organization matches the content and the task
+        the learner will later face, the learner''s prior knowledge (added signals harmed high-knowledge learners in one field
+        study), how complex the material is, and the outcome measured.'
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - lab
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`online-self-paced`, and the learners'' problem is finding what is due'
+  structure_match:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - matched
+    - mismatched
+    source:
+      anchor: Fitting the design to a situation
+      quote: The task learners will face is organized differently from the content (by procedure rather than by history, say)
+  course_navigation:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - course-navigation
+    - material-learning
+    source:
+      anchor: Fitting the design to a situation
+      quote: The claims cover signals and organizers within materials; none tests course-level agendas or progress markers.
+  criterion_defined:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - defined
+    - missing
+    source:
+      anchor: Objective and learner-valued goal
+      quote: Record both aims, and test each against its own observation
+constraints:
+  aligned-outcome:
+    kind: normative
+    require:
+      slot: course_navigation
+      in:
+      - material-learning
+    source:
+      anchor: What would revise this model?
+      quote: A gain on an immediate test, a change in what is recalled, delayed retention, transfer to a task with a different
+        structure, and ease of navigation are separate claims.
+  preserve-comparator:
+    kind: normative
+    require:
+      slot: criterion_defined
+      in:
+      - defined
+    source:
+      anchor: Evidence and qualifications
+      quote: Keep the treatment and comparator when carrying these findings over
+actions:
+  add-signals-and-preview:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - expertise
+      - material_familiarity
+      - goal
+      - outcome
+      when: before
+      reactive: false
+      source:
+        anchor: Observation, state and explanation
+        quote: Record what the learner does **with this material under stated conditions**, not a trait such as "disorganized"
+          or "needs structure".
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: material_familiarity
+        in:
+        - unfamiliar
+      - slot: outcome
+        in:
+        - immediate-performance
+        - conceptual-understanding
+      - slot: course_navigation
+        in:
+        - material-learning
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Add signals: headings, a short preview, a summary, and cues that point to the critical elements and how they
+        connect'
+    evidence:
+    - claim: clear-structure-improves-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    - claim: signaling-improves-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    next_observation: A short recall or explanation probe on the same material.
+  keep-signals-light:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - expertise
+      - material_familiarity
+      - outcome
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: Keep signals light, or let learners turn cues off
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - advanced
+      - slot: material_familiarity
+        in:
+        - familiar
+      - slot: outcome
+        in:
+        - immediate-performance
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep signals light, or let learners turn cues off
+    evidence:
+    - claim: signaling-improves-learning
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - advanced
+    next_observation: Compare the cued and uncued versions on a short prior-knowledge probe.
+  cue-the-critical-object:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - goal
+      - outcome
+      - material_familiarity
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: Signal and visually cue that element (an arrow as well as a highlight), and keep the number of objects on screen
+          low; expect learners to notice less elsewhere
+    guard:
+      all:
+      - slot: goal
+        in:
+        - use-in-task
+      - slot: outcome
+        in:
+        - immediate-performance
+      - slot: material_familiarity
+        in:
+        - unfamiliar
+    source:
+      anchor: Fitting the design to a situation
+      quote: Signal and visually cue that element (an arrow as well as a highlight), and keep the number of objects on screen
+        low; expect learners to notice less elsewhere
+    evidence:
+    - claim: signalled-and-cued-object-change-most-detected
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    - claim: cueing-outcompetes-signalling-alone-for-attention
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    next_observation: Record detection of the signalled and cued element and detection elsewhere.
+  match-organization-to-task:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - structure_match
+      - outcome
+      when: before
+      reactive: false
+      source:
+        anchor: Observation, state and explanation
+        quote: Probe with tasks whose structure matches and does not match the organizer, as close in content as possible.
+    guard:
+      all:
+      - slot: structure_match
+        in:
+        - matched
+      - slot: outcome
+        in:
+        - immediate-performance
+        - conceptual-understanding
+    source:
+      anchor: Fitting the design to a situation
+      quote: Organize the material, or the organizer, around the structure of the task it must serve
+    evidence:
+    - claim: organization-task-match-determines-benefit
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: structure_match
+        in:
+        - matched
+    next_observation: Probe with tasks whose structure matches and does not match the organizer, as close in content as possible.
+  give-module-map:
+    status: untested
+    roles:
+    - instructional
+    observation:
+      reads:
+      - setting
+      - goal
+      - course_navigation
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: Give a module map and weekly checklists, and test navigation separately from learning
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+      - slot: goal
+        in:
+        - navigation
+      - slot: course_navigation
+        in:
+        - course-navigation
+    source:
+      anchor: Fitting the design to a situation
+      quote: Give a module map and weekly checklists, and test navigation separately from learning
+    next_observation: Record navigation errors and questions about logistics separately from learning performance.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: An aligned local outcome was observed; the page states that separate outcomes are separate claims.
+    records:
+    - criterion_defined: defined
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The page does not establish a general threshold or an optimal amount of structure.
+diagnoses:
+- observation: Recalls many isolated details but not how they relate
+  rivals:
+  - No organization offered
+  - organization offered but not noticed
+  - material too complex for the time given
+  - the test rewards details
+  discriminating: Ask for a sketch or ordering of the main ideas before and after adding signals, on the same material and
+    test.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for a sketch or ordering of the main ideas before and after adding signals, on the same material and test.
+- observation: Learner with prior knowledge does worse, or slows down, when cues are added
+  rivals:
+  - Cues redundant with an organization they already hold
+  - cues add material to process
+  - cues conflict with their own organization
+  discriminating: Compare the cued and uncued versions on a short prior-knowledge probe. Let the learner turn cues off and
+    record what changes.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare the cued and uncued versions on a short prior-knowledge probe. Let the learner turn cues off and record
+      what changes.
+- observation: Follows the given outline or organizer but cannot use the content in a later task
+  rivals:
+  - The organizer's structure does not match the task's structure
+  - the outline was followed without being understood
+  - the task needs a different organization
+  discriminating: Probe with tasks whose structure matches and does not match the organizer, as close in content as possible.
+  source:
+    anchor: Observation, state and explanation
+    quote: Probe with tasks whose structure matches and does not match the organizer, as close in content as possible.
+gaps:
+- The page does not establish an optimal amount of structure.
+- The page does not establish a fading rule as expertise grows.
+- The page leaves course-level agendas, consistent interface conventions and visible progress markers untested.
+- The page does not establish effects at `delayed-retention`, `far-transfer` or course-level navigation horizons.
+- The page does not provide a general threshold for deciding that a learner has enough organization.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a novice meets unfamiliar multimedia material, the goal is immediate learning, the organization
+    matches the task, and the outcome is material learning.'
+  values:
+    expertise: novice
+    material_familiarity: unfamiliar
+    goal: explain-relations
+    outcome: immediate-performance
+    setting: classroom
+    structure_match: matched
+    course_navigation: material-learning
+    criterion_defined: defined
+  expect:
+    add-signals-and-preview: evidence-supported-in-scope
+    keep-signals-light: excluded
+    cue-the-critical-object: excluded
+    match-organization-to-task: evidence-supported-in-scope
+    give-module-map: excluded
+- id: opposing-brief
+  label: 'Invented opposing test brief: an advanced learner already knows the material and receives cues while working toward
+    an immediate performance outcome.'
+  values:
+    expertise: advanced
+    material_familiarity: familiar
+    goal: explain-relations
+    outcome: immediate-performance
+    setting: classroom
+    structure_match: mismatched
+    course_navigation: material-learning
+    criterion_defined: defined
+  expect:
+    add-signals-and-preview: excluded
+    keep-signals-light: evidence-supported-in-scope
+    cue-the-critical-object: excluded
+    match-organization-to-task: excluded
+    give-module-map: excluded
+- id: navigation-brief
+  label: 'Invented test brief: an online-self-paced learner wants to find what is due, and course navigation rather than material
+    learning is the outcome.'
+  values:
+    expertise: novice
+    material_familiarity: unfamiliar
+    goal: navigation
+    outcome: immediate-performance
+    setting: online-self-paced
+    structure_match: matched
+    course_navigation: course-navigation
+    criterion_defined: defined
+  expect:
+    add-signals-and-preview: refuse
+    keep-signals-light: refuse
+    cue-the-critical-object: refuse
+    match-organization-to-task: refuse
+    give-module-map: refuse
+- id: withheld-brief
+  label: Invented test brief withholding learner expertise, familiarity, goal, outcome, setting, structure match and course-navigation
+    aim.
+  values: {}
+  expect:
+    add-signals-and-preview: elicit
+    keep-signals-light: elicit
+    cue-the-critical-object: elicit
+    match-organization-to-task: elicit
+    give-module-map: elicit

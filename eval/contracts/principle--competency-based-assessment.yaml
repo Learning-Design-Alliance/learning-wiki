@@ -1,0 +1,451 @@
+# Contract view of principles/competency-based-assessment.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--competency-based-assessment
+view: principle/competency-based-assessment
+role: principle
+revision: 191985684fa441b80ea2de2d0abcbd0ec3753e2b
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    source:
+      anchor: Conditional relationship
+      quote: most of all for `complex-skill` goals in `workplace-clinical` settings
+  task_representation:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - representative
+    - proxy
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Choose a task that elicits the competence itself, not a correlate of it.
+  threshold:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - stated
+    - missing
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Write the threshold down, and set it by a stated procedure.
+  assessor_agreement:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - calibrated
+    - inconsistent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Calibrate assessors and check their agreement before relying on a judgement.
+  assessor_count:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - one
+    - several
+    source:
+      anchor: Fitting the design to a situation
+      quote: how many assessors score each performance
+  assessor_type:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - human
+    - ai
+    source:
+      anchor: Fitting the design to a situation
+      quote: AI will score responses
+  reassessment:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - allowed
+    - not-allowed
+    source:
+      anchor: Fitting the design to a situation
+      quote: whether reassessment is allowed
+  judgement_decides:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - feedback
+    - progression
+    - credential
+    source:
+      anchor: Fitting the design to a situation
+      quote: what the judgement decides (feedback, progression, a credential)
+  learner_objective:
+    dimension: valued-goal
+    premise: observation
+    field: valued_goal
+    local: true
+    domain:
+    - credential
+    - capability
+    - confidence
+    - completion
+    source:
+      anchor: Objective and learner-valued goal
+      quote: 'Elicit separately what the learner wants from the assessment: a credential for a job, recognition of experience
+        they already have, confidence that they can do the work unsupervised, or simply to finish.'
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - general-achievement
+    - skill-performance
+    - assessment-accuracy
+    source:
+      state: assumption
+      note: The page names later examination performance (`general-achievement`) and separate assessment-related claims, but
+        does not define one outcome variable with the projection's full domain of general-achievement, skill-performance and
+        assessment-accuracy.
+  outcome_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A "demonstrated" today is not evidence of `delayed-retention` or of performance in the learner's later setting.
+  support_status:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - none
+    - supported
+    - unknown
+    source:
+      anchor: Observation, state and explanation
+      quote: Meets threshold only with support (prompts, a checklist, a partner)
+actions:
+  specify-observable-performance:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: task_representation
+        in:
+        - proxy
+      - slot: threshold
+        in:
+        - missing
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: State each competency as an observable performance under stated conditions (task, aids, time, setting), specific
+        enough that two assessors would agree on what counts.
+    next_observation: Record the task, aids, time and setting, then check whether two assessors would agree on what counts.
+  calibrate-assessors:
+    status: evidence-supported
+    roles:
+    - evidential
+    - informational
+    observation:
+      reads:
+      - assessor_count
+      - assessor_agreement
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Calibrate assessors and check their agreement before relying on a judgement.
+    guard:
+      all:
+      - slot: assessor_count
+        in:
+        - several
+      - slot: assessor_agreement
+        in:
+        - inconsistent
+    source:
+      anchor: Fitting the design to a situation
+      quote: Calibrate them on common samples and check their spread before relying on a judgement; raters on one scale differed
+        in severity
+    evidence:
+    - claim: raters-differed-severity-mfrm
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: assessor_count
+        in:
+        - several
+    - claim: engineering-rubric-low-scoring-reliability
+      marker: -W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: assessor_count
+        in:
+        - several
+    next_observation: Have assessors score shared anchor samples and inspect their spread.
+  allow-comparable-reassessment:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - reassessment
+      - support_status
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Allow reassessment after correction, on a comparable but changed task
+    guard:
+      all:
+      - slot: judgement_decides
+        in:
+        - progression
+      - slot: reassessment
+        in:
+        - allowed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Allow reassessment after correction on a comparable but changed task
+    evidence:
+    - claim: mastery-learning-improves-outcomes
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - general-achievement
+    next_observation: Reassess after correction on a comparable but changed task, recording the aids allowed, the attempt
+      number, the assessor and the horizon.
+  make-ai-conditions-explicit:
+    status: evidence-supported
+    roles:
+    - informational
+    - evidential
+    observation:
+      reads:
+      - assessor_type
+      - threshold
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: Write the required conditions into the rubric explicitly
+    guard:
+      all:
+      - slot: assessor_type
+        in:
+        - ai
+      - slot: threshold
+        in:
+        - stated
+    source:
+      anchor: Fitting the design to a situation
+      quote: Write the required conditions into the rubric explicitly, keep human review of borderline and high-stakes decisions,
+        and check agreement with human scorers
+    evidence:
+    - claim: explicit-rubric-conditions-reduce-ai-disagreement
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: assessor_type
+        in:
+        - ai
+    next_observation: Check agreement with human scorers, including borderline and high-stakes decisions.
+  share-criteria-and-self-assessment:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: judgement_decides
+        in:
+        - feedback
+      - slot: learner_objective
+        in:
+        - capability
+    source:
+      anchor: Fitting the design to a situation
+      quote: Share the criteria with an exemplar before the attempt and have learners self-assess a draft against them
+    evidence:
+    - claim: rubrics-improve-student-work
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    next_observation: Have the learner self-assess a draft against the criteria before the attempt.
+exits:
+  demonstrated:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local judgement after a representative task, explicit threshold and calibrated assessors; it is not evidence of
+      delayed retention or later-setting performance.
+    records:
+    - task_representation: representative
+      threshold: stated
+      assessor_agreement: calibrated
+  not-yet:
+    kind: continue
+    asserts_criterion: false
+    note: The judgement is recorded as "not yet" and leads to correction and another comparable attempt.
+    records:
+    - task_representation: representative
+      threshold: stated
+  progression-decision:
+    kind: alternate_route
+    asserts_criterion: false
+    note: The judgement may support a decision about whether to advance, but the page does not prescribe the local progression
+      rule.
+  certification-decision:
+    kind: alternate_route
+    asserts_criterion: false
+    note: The judgement may support a decision about whether to certify, but a credential must name the outcome it predicts.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: Record what remains unresolved rather than recording "competent" or "not yet" alone.
+loop:
+  nontermination_possible: true
+  note: The page says "Allow reassessment after correction, on a comparable but changed task" but states no attempt or time
+    limit for repeated reassessment.
+diagnoses:
+- observation: Below threshold on a performance task, but explains the steps correctly
+  rivals:
+  - Capability not yet integrated under task conditions
+  - the task adds demands the competency does not include (time, equipment, language)
+  - assessor severity
+  discriminating: Re-score the same performance with a second, calibrated assessor; give a component probe and a whole task
+    with the extraneous demand removed; record which steps failed.
+  source:
+    anchor: Observation, state and explanation
+    quote: Re-score the same performance with a second, calibrated assessor; give a component probe and a whole task with
+      the extraneous demand removed; record which steps failed.
+- observation: Meets threshold on one attempt, fails a comparable task later
+  rivals:
+  - Narrow task sampled only part of the competency
+  - forgetting
+  - first task resembled practice items
+  - first assessor lenient
+  discriminating: Compare the two tasks' demands; check the first score against a second assessor; re-probe at a stated delay
+    on a changed task.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare the two tasks' demands; check the first score against a second assessor; re-probe at a stated delay on
+      a changed task.
+- observation: Meets threshold only with support (prompts, a checklist, a partner)
+  rivals:
+  - Capability is developing and shows only when assisted
+  - support carries part of the performance
+  - the competency as written includes the support
+  discriminating: Decide whether the support belongs to the competency; vary the support while holding the task constant;
+    reassess unaided after a stated interval.
+  source:
+    anchor: Observation, state and explanation
+    quote: Decide whether the support belongs to the competency; vary the support while holding the task constant; reassess
+      unaided after a stated interval.
+gaps:
+- No page-stated threshold value or universal threshold-setting procedure for a given decision.
+- No page-stated amount of calibration that produces acceptable assessor agreement.
+- No page-stated attempt or time limit for reassessment.
+- No claim on this page tests criterion-referenced competency judgements against norm-referenced grading or seat-time credit.
+- The page does not establish whether competency judgements transfer across settings.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a representative complex-skill task with a stated threshold, several inconsistent assessors,
+    progression as the decision, reassessment allowed, and general-achievement as the outcome.'
+  values:
+    knowledge_type: complex-skill
+    task_representation: representative
+    threshold: stated
+    assessor_agreement: inconsistent
+    assessor_count: several
+    assessor_type: human
+    reassessment: allowed
+    judgement_decides: progression
+    learner_objective: capability
+    outcome: general-achievement
+    outcome_horizon: immediate
+    support_status: none
+  expect:
+    specify-observable-performance: excluded
+    calibrate-assessors: evidence-supported-in-scope
+    allow-comparable-reassessment: extrapolated
+    make-ai-conditions-explicit: excluded
+    share-criteria-and-self-assessment: excluded
+- id: ai-brief
+  label: 'Invented opposing test brief: an AI scorer uses a stated rubric for feedback, with a representative procedure task,
+    calibrated human comparison scores, and skill-performance as the outcome.'
+  values:
+    knowledge_type: procedure
+    task_representation: representative
+    threshold: stated
+    assessor_agreement: calibrated
+    assessor_count: several
+    assessor_type: ai
+    reassessment: not-allowed
+    judgement_decides: feedback
+    learner_objective: capability
+    outcome: skill-performance
+    outcome_horizon: immediate
+    support_status: none
+  expect:
+    specify-observable-performance: excluded
+    calibrate-assessors: excluded
+    allow-comparable-reassessment: excluded
+    make-ai-conditions-explicit: evidence-supported-in-scope
+    share-criteria-and-self-assessment: evidence-supported-in-scope
+- id: withheld-brief
+  label: Invented test brief withholding the task representation, threshold, assessor agreement, reassessment policy and decision.
+  values: {}
+  expect:
+    specify-observable-performance: elicit
+    calibrate-assessors: elicit
+    allow-comparable-reassessment: elicit
+    make-ai-conditions-explicit: elicit
+    share-criteria-and-self-assessment: elicit

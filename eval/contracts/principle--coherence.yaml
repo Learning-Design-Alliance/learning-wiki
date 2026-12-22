@@ -1,0 +1,453 @@
+# Contract view of principles/coherence.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--coherence
+view: principle/coherence
+role: principle
+revision: 808457de2261a526879f1ecd206864e155eb3af7
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  goal_defined:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - defined
+    - missing
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Write one sentence saying what the learner should be able to explain or do afterwards, and list the parts of
+        the content that sentence needs.
+  added_material_role:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - needed-for-goal
+    - interesting-but-irrelevant
+    source:
+      anchor: Fitting the design to a situation
+      quote: does the added material carry anything the learning goal needs, or is it there to engage
+  material_type:
+    dimension: design-variable
+    premise: context
+    field: variable
+    local: true
+    domain:
+    - text
+    - picture
+    - sound
+    - clip
+    - animation
+    - music
+    source:
+      anchor: Default design, while the dose is untested
+      quote: For each block of text, picture, sound, clip and animation, ask whether the goal needs it.
+  replacement_available:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Replace rather than only delete where a picture is wanted.
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners have middle or high prior knowledge of the content
+  complexity:
+    dimension: goal
+    premise: context
+    field: element_interactivity
+    domain:
+    - low
+    - high
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: how many interacting parts the explanation has
+  pacing:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - system-paced
+    - learner-paced
+    source:
+      anchor: Fitting the design to a situation
+      quote: who controls the pace
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - comprehension
+    - recall
+    - transfer
+    - liking
+    - mood
+    - situational-interest
+    source:
+      anchor: Conditional relationship
+      quote: The evidence is on comprehension, recall of main ideas and transfer
+  outcome_timing:
+    dimension: outcome
+    premise: context
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Evidence and qualifications
+      quote: The d = 0.97 is one research group's short lab lessons with immediate transfer tests
+  learner_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are children or young adolescents (`primary`, `secondary`)
+actions:
+  cut-irrelevant-material:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - goal_defined
+      - added_material_role
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: if this were removed, what could the learner no longer explain?
+    guard:
+      all:
+      - slot: goal_defined
+        in:
+        - defined
+      - slot: added_material_role
+        in:
+        - interesting-but-irrelevant
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Cut background music, decorative photographs, tangential anecdotes and fun facts, and extra clips that do not
+        carry the explanation.
+    evidence:
+    - claim: coherence-principle-irrelevant-material-hurts-learning
+      marker: +S
+      anchor: Default design, while the dose is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - comprehension
+        - recall
+        - transfer
+    - claim: seductive-details-effect
+      marker: ~S
+      anchor: Default design, while the dose is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - comprehension
+        - recall
+        - transfer
+    next_observation: Judge it on the brief's own assessment of understanding, comparing explanation quality, not on how much
+      learners liked the version.
+  replace-decorative-picture:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - material_type
+      - added_material_role
+      - replacement_available
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the dose is untested
+        quote: Swap a decorative image for one that shows the relation being explained
+    guard:
+      all:
+      - slot: material_type
+        in:
+        - picture
+      - slot: added_material_role
+        in:
+        - interesting-but-irrelevant
+      - slot: replacement_available
+        in:
+        - available
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Swap a decorative image for one that shows the relation being explained
+    evidence:
+    - claim: decorative-images-distract-from-math-problems
+      marker: +W
+      anchor: Default design, while the dose is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - comprehension
+        - transfer
+    - claim: seductive-details-effect
+      marker: ~S
+      anchor: Default design, while the dose is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - comprehension
+        - transfer
+    next_observation: Compare explanation quality, not only effort or time; ask what they missed.
+  cut-experienced-learner-support:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - expertise
+      - added_material_role
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the dose is untested
+        quote: support they no longer need, including explanatory text added to a diagram, becomes extraneous in its turn;
+          cut it
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - advanced
+      - slot: added_material_role
+        in:
+        - interesting-but-irrelevant
+    source:
+      anchor: Default design, while the dose is untested
+      quote: support they no longer need, including explanatory text added to a diagram, becomes extraneous in its turn; cut
+        it
+    evidence:
+    - claim: expertise-reversal-effect
+      marker: ~M
+      anchor: Default design, while the dose is untested
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - advanced
+    - claim: expertise-reversal-split-attention-redundancy-review
+      marker: ~M
+      anchor: Default design, while the dose is untested
+      contrast: descriptive
+      scope:
+        slot: expertise
+        in:
+        - advanced
+    next_observation: Check transfer before and after.
+  apply-audit-to-novice-complex-material:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - expertise
+      - complexity
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: Learners are `novice` on the content, and the explanation has many interacting parts
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: complexity
+        in:
+        - high
+    source:
+      anchor: Fitting the design to a situation
+      quote: Apply the audit at full strength, and expect it to matter most here
+    evidence:
+    - claim: design-principle-effects-moderated-by-pacing-and-complexity
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: complexity
+        in:
+        - high
+    - claim: expertise-reversal-effect
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    next_observation: Ask what they have studied before and how many interacting parts the explanation has.
+  place-interest-outside-core:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: added_material_role
+        in:
+        - interesting-but-irrelevant
+      - slot: goal_defined
+        in:
+        - defined
+    source:
+      anchor: Default design, while the dose is untested
+      quote: If a story or hook is wanted, place it before or after the core explanation, not interleaved with it. (untested
+        proposal)
+    next_observation: Compare explanation quality on a changed case, not liking.
+  keep-audit-lower-priority:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: complexity
+        in:
+        - low
+      - slot: material_type
+        in:
+        - picture
+    source:
+      anchor: Fitting the design to a situation
+      quote: Give the audit lower priority; a decorative picture on a simple page costs little
+    next_observation: Check complexity and prior knowledge; use a transfer question before concluding.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local understanding judgment based on the brief's own assessment; not a general claim about liking or learning.
+  continue:
+    kind: continue
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page labels the timings and the progression proposals untested and names no stop rule for the audit-and-revise
+    process.
+diagnoses:
+- observation: Learners like the embellished version and explain the mechanism no better
+  rivals:
+  - Interest and mood rose without informing
+  - The added material drew attention from the explanation
+  discriminating: Remove the addition and compare explanation quality on a changed case, not liking.
+  source:
+    anchor: Observation, state and explanation
+    quote: Remove the addition and compare explanation quality on a changed case, not liking.
+- observation: No difference between versions
+  rivals:
+  - The material was simple
+  - The learners were already experienced
+  - The addition was ignored
+  discriminating: Check complexity and prior knowledge; use a transfer question before concluding.
+  source:
+    anchor: Observation, state and explanation
+    quote: Check complexity and prior knowledge; use a transfer question before concluding.
+gaps:
+- 'No lesson length or schedule: the page says, "none sets a lesson length or a schedule."'
+- 'No coherence-only delayed-outcome test: "No claim in the wiki tests coherence alone with delayed outcomes".'
+- 'No tested dose for the proposed segment length: "untested proposal for the length".'
+- 'No tested placement rule for interest material: "placement untested".'
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a defined explanation for novice learners with high-complexity content, system-paced delivery,
+    irrelevant music, and transfer as the outcome.'
+  values:
+    goal_defined: defined
+    added_material_role: interesting-but-irrelevant
+    material_type: music
+    replacement_available: unavailable
+    expertise: novice
+    complexity: high
+    pacing: system-paced
+    outcome: transfer
+    outcome_timing: immediate
+    learner_band: postsecondary
+  expect:
+    cut-irrelevant-material: evidence-supported-in-scope
+    replace-decorative-picture: excluded
+    cut-experienced-learner-support: excluded
+    apply-audit-to-novice-complex-material: evidence-supported-in-scope
+    place-interest-outside-core: untested-default
+    keep-audit-lower-priority: excluded
+- id: advanced-learner-brief
+  label: 'Invented opposing test brief: an advanced learner with middle or high prior knowledge, a picture added to an explanation,
+    and transfer checked.'
+  values:
+    goal_defined: defined
+    added_material_role: interesting-but-irrelevant
+    material_type: picture
+    replacement_available: available
+    expertise: advanced
+    complexity: low
+    pacing: learner-paced
+    outcome: transfer
+    outcome_timing: immediate
+    learner_band: postsecondary
+  expect:
+    cut-irrelevant-material: evidence-supported-in-scope
+    replace-decorative-picture: evidence-supported-in-scope
+    cut-experienced-learner-support: evidence-supported-in-scope
+    apply-audit-to-novice-complex-material: excluded
+    place-interest-outside-core: untested-default
+    keep-audit-lower-priority: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the goal, material role, learner expertise, complexity, pacing and outcome.
+  values: {}
+  expect:
+    cut-irrelevant-material: elicit
+    replace-decorative-picture: elicit
+    cut-experienced-learner-support: elicit
+    apply-audit-to-novice-complex-material: elicit
+    place-interest-outside-core: elicit
+    keep-audit-lower-priority: elicit

@@ -1,0 +1,496 @@
+# Contract view of principles/minimize-student-frustration-in-feedback.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--minimize-student-frustration-in-feedback
+view: principle/minimize-student-frustration-in-feedback
+role: principle
+revision: 21b34f67bad12ecddb83f3a72f09115f9bce0e2d
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  writing_level:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: on the learner's writing level
+  learner_age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `child` (primary age)
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: grade 8–11 English classes
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - complex-skill
+    - concept
+    - procedure
+    - principle
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: most often a student writer working on a `complex-skill` product
+  routine_familiarity:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - known
+    - unknown
+    - not-known
+    source:
+      anchor: Fitting the design to a situation
+      quote: Whether the learner already knows the feedback routine and its terms
+  feedback_sources:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - one
+    - several
+    source:
+      anchor: Fitting the design to a situation
+      quote: How many sources of feedback reach the learner at once, and in what form
+  next_draft:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Conditional relationship
+      quote: whether the next draft actually uses the comments
+  tool_feedback:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    domain:
+    - technology-tool
+    - other
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Introduce an automated feedback tool with guided instruction, and filter it for less advanced writers.
+  comment_volume:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - few-priorities
+    - exhaustive
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Limit each round to two or three priorities for this draft
+  comment_form:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - complete-sentence
+    - cryptic
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Write every comment as a full sentence or detailed phrase
+  comment_legibility:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - legible
+    - illegible
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Make every comment legible.
+  learner_confidence:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    local: true
+    domain:
+    - low
+    - not-low
+    source:
+      anchor: Fitting the design to a situation
+      quote: The learner's writing level and confidence.
+constraints:
+  comments-must-be-usable:
+    kind: normative
+    require:
+      slot: comment_legibility
+      in:
+      - legible
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Make every comment legible.
+  next-draft-required:
+    kind: feasibility
+    require:
+      slot: next_draft
+      in:
+      - available
+    source:
+      anchor: Conditional relationship
+      quote: whether the next draft actually uses the comments
+actions:
+  explain-feedback-routine:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - routine_familiarity
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: 'If unstated, ask: have these learners had comments from this teacher or tool before, and could they say what
+          each mark means?'
+    guard:
+      slot: routine_familiarity
+      in:
+      - unknown
+      - not-known
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Explain your feedback routine before the first commented draft.
+    next_observation: Ask the learner to say what each mark means before revision.
+  write-actionable-comments:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - complex-skill
+      - slot: comment_form
+        in:
+        - complete-sentence
+    observation:
+      reads:
+      - comment_form
+      when: during
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Write every comment as a full sentence or detailed phrase that names the feature, points to where it is, and
+          says what to try.
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Write every comment as a full sentence or detailed phrase that names the feature, points to where it is, and
+        says what to try.
+    evidence:
+    - claim: feedback-most-effective-at-task-and-process-levels
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: knowledge_type
+        in:
+        - complex-skill
+    - claim: ai-feedback-higher-perceived-quality-value
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: comment_form
+        in:
+        - complete-sentence
+    next_observation: Record which comments the learner acted on in the next draft.
+  limit-feedback-priorities:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: comment_volume
+        in:
+        - few-priorities
+      - slot: next_draft
+        in:
+        - available
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Limit each round to two or three priorities for this draft, plus one specific strength.
+    next_observation: Ask which priority the learner will act on first.
+  make-comments-legible:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      slot: comment_legibility
+      in:
+      - legible
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Type comments, or write in print large enough to read without guessing; put each comment next to the text it
+        refers to.
+    next_observation: Ask the learner to read the comment aloud.
+  reconcile-feedback-sources:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - feedback_sources
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: When comments come from several sources (teacher, peers, a tool), reconcile them in that summary and say which
+          to act on where they disagree.
+    guard:
+      slot: feedback_sources
+      in:
+      - several
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: When comments come from several sources (teacher, peers, a tool), reconcile them in that summary and say which
+        to act on where they disagree.
+    evidence:
+    - claim: feedback-source-discrepancies-cause-confusion
+      marker: ~W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: feedback_sources
+        in:
+        - several
+    next_observation: Ask which source the learner believed and why.
+  guide-and-filter-automated-feedback:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: tool_feedback
+        in:
+        - technology-tool
+      - slot: writing_level
+        in:
+        - novice
+        - intermediate
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Introduce an automated feedback tool with guided instruction, and filter it for less advanced writers.
+    evidence:
+    - claim: students-need-guidance-ecree-feedback-advanced-writers
+      marker: ~W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: writing_level
+        in:
+        - novice
+        - intermediate
+    - claim: some-students-struggled-automated-feedback-use
+      marker: ~W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: tool_feedback
+        in:
+        - technology-tool
+    next_observation: Ask which part of the tool's output the learner read first.
+  check-understanding-before-revision:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - next_draft
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Ask each learner to write, under the summary, the one change they will make first, in their own words
+    guard:
+      slot: next_draft
+      in:
+      - available
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Check that the comment was understood, in two minutes, before revision starts.
+    next_observation: Record the learner's first intended change and any comment they cannot act on.
+exits:
+  understood-and-ready:
+    kind: continue
+    asserts_criterion: false
+    note: The learner has written the one change they will make first.
+    records:
+    - next_draft: available
+      comment_form: complete-sentence
+      comment_legibility: legible
+  revised-draft:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: 'A local criterion: the learner acts on comments in the next draft, not a claim about later writing quality.'
+    records:
+    - next_draft: available
+  no-next-draft:
+    kind: alternate_route
+    asserts_criterion: false
+    note: The page describes a next draft as the intended use of comments, but does not specify an alternative when no later
+      draft exists.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page names repeated drafts and checks but gives no general stop rule for the feedback-and-revision loop.
+diagnoses:
+- observation: The next draft changes nothing a comment pointed to
+  rivals:
+  - The comments were not understood
+  - There were too many to choose from
+  - The learner understood but did not know how to make the change
+  - The learner disagreed
+  discriminating: Ask the learner to say what one comment asks for, and to show the change on one sentence with you; compare
+    a draft returned with two comments with one returned with all.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the learner to say what one comment asks for, and to show the change on one sentence with you; compare a draft
+      returned with two comments with one returned with all.
+- observation: Asks "what does this mean?" about several marks
+  rivals:
+  - The code or term was never taught
+  - Handwriting is illegible
+  - The comment is a single word or a "?"
+  discriminating: Check the comment against the key; ask the learner to read the comment aloud.
+  source:
+    anchor: Observation, state and explanation
+    quote: Check the comment against the key; ask the learner to read the comment aloud.
+- observation: Visibly upset or stops revising after reading comments
+  rivals:
+  - Volume
+  - Tone read as a judgement of the person
+  - The learner's investment in the piece
+  - A source disagreement left them unsure what to do
+  discriminating: Ask which comment they would act on first; return a draft with the summary only and see whether they start.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask which comment they would act on first; return a draft with the summary only and see whether they start.
+gaps:
+- No claim in the wiki tests this relationship directly.
+- The present evidence establishes no number of comments, no wording rule and no effect of an explained feedback routine on
+  revisions.
+- The page gives no general stop rule for the feedback-and-revision loop.
+- The page does not state a threshold for frustration, understanding, or successful use of comments.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an intermediate university writer receives complete-sentence comments from several sources,
+    has a next draft, and uses a tool.'
+  values:
+    writing_level: intermediate
+    learner_age: adult
+    population_band: postsecondary
+    knowledge_type: complex-skill
+    routine_familiarity: not-known
+    feedback_sources: several
+    next_draft: available
+    tool_feedback: technology-tool
+    comment_volume: few-priorities
+    comment_form: complete-sentence
+    comment_legibility: legible
+    learner_confidence: low
+  expect:
+    explain-feedback-routine: untested-default
+    write-actionable-comments: evidence-supported-in-scope
+    limit-feedback-priorities: untested-default
+    make-comments-legible: untested-default
+    reconcile-feedback-sources: extrapolated
+    guide-and-filter-automated-feedback: evidence-supported-in-scope
+    check-understanding-before-revision: untested-default
+- id: exhaustive-feedback-brief
+  label: 'Invented opposing test brief: an advanced adult writer receives exhaustive comments from one source, has no tool
+    feedback, and has a next draft.'
+  values:
+    writing_level: advanced
+    learner_age: adult
+    population_band: adult-workplace
+    knowledge_type: complex-skill
+    routine_familiarity: known
+    feedback_sources: one
+    next_draft: available
+    tool_feedback: other
+    comment_volume: exhaustive
+    comment_form: cryptic
+    comment_legibility: illegible
+    learner_confidence: not-low
+  expect:
+    explain-feedback-routine: refuse
+    write-actionable-comments: refuse
+    limit-feedback-priorities: refuse
+    make-comments-legible: refuse
+    reconcile-feedback-sources: refuse
+    guide-and-filter-automated-feedback: refuse
+    check-understanding-before-revision: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner level, routine familiarity, feedback sources, draft availability, comment
+    form, and tool status.
+  values: {}
+  expect:
+    explain-feedback-routine: elicit
+    write-actionable-comments: elicit
+    limit-feedback-priorities: elicit
+    make-comments-legible: elicit
+    reconcile-feedback-sources: elicit
+    guide-and-filter-automated-feedback: elicit
+    check-understanding-before-revision: elicit

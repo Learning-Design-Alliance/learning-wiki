@@ -1,0 +1,509 @@
+# Contract view of principles/game-based-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--game-based-learning
+view: principle/game-based-learning
+role: principle
+revision: 3f80674cdd97f0828b4a00d127fcb40fae72e264
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  capability_status:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - not-yet-reached
+    - reached
+    source:
+      anchor: Conditional relationship
+      quote: For a learner who has not yet reached a stated capability
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - attitude-motivation
+    source:
+      anchor: Fitting the design to a situation
+      quote: The goal is a `concept`, `principle` or `complex-skill`
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are preschool or early-primary `child`ren
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `novice` on the target task
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`online-self-paced`, no teacher present'
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    source:
+      anchor: Fitting the design to a situation
+      quote: Time is a `single-session`
+  target_move:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - carries-target-reasoning
+    - shortcut-possible
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: make the winning move require it
+  modelling:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - shown
+    - not-shown
+    source:
+      anchor: Conditional relationship
+      quote: a learner without a usable strategy is shown one (a model, a worked example, an adult naming what happens)
+  outside_game_task:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Conditional relationship
+      quote: play is followed by a task that asks for the same reasoning without the game
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - near-transfer
+    - motivation-affect
+    - persistence
+    source:
+      anchor: Conditional relationship
+      quote: The expected change is in `immediate-performance` and, where it has been tested, `delayed-retention` and `near-transfer`
+  sessions:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - one-session
+    - more-than-one-session
+    source:
+      anchor: Conditional relationship
+      quote: the game is played over **more than one session**
+  instruction_relation:
+    dimension: design-variable
+    premise: choice
+    field: comparison
+    local: true
+    domain:
+    - inside-course
+    - standalone
+    source:
+      anchor: Conditional relationship
+      quote: it is **part of a course of instruction** rather than the whole of it
+  comparison:
+    dimension: design-variable
+    premise: context
+    field: comparison
+    local: true
+    domain:
+    - passive-or-none
+    - active-non-game
+    source:
+      anchor: Conditional relationship
+      quote: The expectation is against no instruction or passive instruction
+  player_configuration:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - single-noncompetitive
+    - competitive
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: let them play individually by default
+constraints:
+  outside_game_measure:
+    kind: normative
+    require:
+      slot: outside_game_task
+      in:
+      - present
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Judge the design outside the game
+  course_context:
+    kind: normative
+    require:
+      slot: instruction_relation
+      in:
+      - inside-course
+    source:
+      anchor: Conditional relationship
+      quote: it is **part of a course of instruction** rather than the whole of it
+actions:
+  align-winning-move:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: capability_status
+        in:
+        - not-yet-reached
+      - slot: target_move
+        in:
+        - carries-target-reasoning
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Name the capability, then make the winning move require it.
+    evidence: []
+    next_observation: Compare the outside-game task with the moves the game requires.
+  show-model-before-play:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: modelling
+        in:
+        - shown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Show a novice the strategy before or between rounds.
+    evidence:
+    - claim: worked-examples-improve-problem-solving-strategy-transfer-in-a-puzzle-game
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    - claim: value-added-augmented-designs-benefit-learning
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+        - intermediate
+        - advanced
+        - mixed
+    next_observation: See whether the next unaided attempts change after one or two worked examples or a modelled round.
+  multi-session-course-play:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: sessions
+        in:
+        - more-than-one-session
+      - slot: instruction_relation
+        in:
+        - inside-course
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Spread play over several sessions and leave the game open between them.
+    evidence:
+    - claim: multiple-sessions-benefit-single-session-null
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: sessions
+        in:
+        - more-than-one-session
+    - claim: simulation-games-as-supplement-not-standalone
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: instruction_relation
+        in:
+        - inside-course
+    next_observation: Record the dose given and performance on the outside-game task.
+  debrief-and-transfer:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: outside_game_task
+        in:
+        - present
+      - slot: instruction_relation
+        in:
+        - inside-course
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Put the game inside instruction, and debrief after play.
+    evidence: []
+    next_observation: Ask learners to state the rule or strategy, why it worked and where it would fail, then apply it to
+      one task with no game around it.
+  single-noncompetitive-play:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      slot: player_configuration
+      in:
+      - single-noncompetitive
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: let them play individually by default
+    evidence:
+    - claim: single-noncompetitive-play-largest-effects
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: player_configuration
+        in:
+        - single-noncompetitive
+    next_observation: Record whether competition was absent and judge performance outside the game.
+  judge-outside-game:
+    status: untested
+    roles:
+    - informational
+    - evidential
+    observation:
+      reads:
+      - outside_game_task
+      - outcome
+      when: after
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Judge the design outside the game
+    guard:
+      all:
+      - slot: outside_game_task
+        in:
+        - present
+      - slot: outcome
+        in:
+        - immediate-performance
+        - delayed-retention
+        - near-transfer
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A game score or completion rate is not the outcome.
+    evidence: []
+    next_observation: Measure the aligned task at the horizon the objective sets and record enjoyment separately.
+exits:
+  outside_game_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The aligned outside-game task improves at the stated horizon; this is not evidence that enjoyment or game score
+      is the capability.
+    records:
+    - outside_game_task: present
+      outcome: immediate-performance
+  continue_play:
+    kind: continue
+    asserts_criterion: false
+  active-comparison:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Against active non-game instruction, the page reports no advantage for the game.
+  no-outside-game-measure:
+    kind: unknown
+    asserts_criterion: false
+  time-or-session-limit:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+loop:
+  budget_slot: sessions
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: move on when the learner succeeds at the outside-game task in step 7
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Record the dose given.
+  note: The proposed arc describes later sessions and moving on after the outside-game task; it does not state a general maximum
+    number of sessions.
+diagnoses:
+- observation: Wins levels, fails the same idea outside the game
+  rivals:
+  - The game can be won by a shortcut that bypasses the target reasoning
+  - knowledge tied to the game's representation
+  - the outside task is unfamiliar in format
+  discriminating: Ask the learner to explain the winning move; give the outside task once in the game's representation and
+    once without it.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the learner to explain the winning move; give the outside task once in the game's representation and once without
+      it.
+- observation: Enjoys the game, little gain on the test
+  rivals:
+  - The mechanic does not demand the target reasoning
+  - play displaced practice time
+  - the test is misaligned with what the game trains
+  discriminating: Compare the test items with the moves the game requires; record time on the target move against total play
+    time.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare the test items with the moves the game requires; record time on the target move against total play time.
+- observation: Many failed attempts, no improvement across them
+  rivals:
+  - No strategy to learn from consequences (novice)
+  - feedback says only "wrong"
+  - controls or reading load are the barrier
+  discriminating: Show one worked example or modelled round and see whether the next attempts change; replay with simplified
+    controls or text read aloud.
+  source:
+    anchor: Observation, state and explanation
+    quote: Show one worked example or modelled round and see whether the next attempts change; replay with simplified controls
+      or text read aloud.
+- observation: Improves after the game and a debrief
+  rivals:
+  - Gain from play
+  - from the debrief
+  - from added time on the topic
+  - from the adult's talk
+  discriminating: Keep all exposures recorded. Only a comparison holding time and talk constant can credit the game.
+  source:
+    anchor: Observation, state and explanation
+    quote: Keep all exposures recorded. Only a comparison holding time and talk constant can credit the game.
+gaps:
+- The page does not state a general dose or maximum number of sessions; it gives a tested child dose of four 15–20 minute
+  sessions over two weeks.
+- The page does not state a universal outside-game cut score.
+- The proposed arc is labelled untested as a whole.
+- The page states that effects vary widely and does not forecast the result for one new game.
+- The page does not establish which features of other games matter.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a novice learner has not reached the capability; the winning move carries the target reasoning,
+    modelling is shown, play occurs over several sessions inside a course, and an aligned outside-game task measures near
+    transfer.'
+  values:
+    capability_status: not-yet-reached
+    expertise: novice
+    target_move: carries-target-reasoning
+    modelling: shown
+    sessions: more-than-one-session
+    instruction_relation: inside-course
+    outside_game_task: present
+    outcome: near-transfer
+    population_band: postsecondary
+    player_configuration: single-noncompetitive
+  expect:
+    align-winning-move: untested-default
+    show-model-before-play: evidence-supported-in-scope
+    multi-session-course-play: evidence-supported-in-scope
+    debrief-and-transfer: untested-default
+    single-noncompetitive-play: evidence-supported-in-scope
+    judge-outside-game: untested-default
+- id: active-comparison-brief
+  label: 'Invented opposing test brief: the game would replace active non-game teaching of the same content, with single-session
+    play and no outside-game task.'
+  values:
+    capability_status: not-yet-reached
+    expertise: intermediate
+    target_move: carries-target-reasoning
+    modelling: not-shown
+    sessions: one-session
+    instruction_relation: standalone
+    outside_game_task: absent
+    outcome: immediate-performance
+    comparison: active-non-game
+    player_configuration: competitive
+  expect:
+    align-winning-move: refuse
+    show-model-before-play: refuse
+    multi-session-course-play: refuse
+    debrief-and-transfer: refuse
+    single-noncompetitive-play: refuse
+    judge-outside-game: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, game mechanic, modelling, session structure, course relation and
+    outside-game measure.
+  values: {}
+  expect:
+    align-winning-move: elicit
+    show-model-before-play: elicit
+    multi-session-course-play: elicit
+    debrief-and-transfer: elicit
+    single-noncompetitive-play: elicit
+    judge-outside-game: elicit
+criterion:
+  match:
+  - target_move
+  - outside_game_task
+  - outcome
+  source:
+    anchor: Default design, while the relationship is untested
+    quote: Judge the design outside the game, on an aligned task at the horizon the objective sets

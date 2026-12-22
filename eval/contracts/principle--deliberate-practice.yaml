@@ -1,0 +1,514 @@
+# Contract view of principles/deliberate-practice.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--deliberate-practice
+view: principle/deliberate-practice
+role: principle
+revision: 60671776798165d34b6abbeaa1f4adb0c3a5ee34
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: a `novice` needs a model and guided practice first
+  whole_task_unaided:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - can-perform
+    - cannot-perform
+    source:
+      anchor: Conditional relationship
+      quote: 'This page owns **targeted refinement practice**: what to do once a learner can already carry out a task, at
+        least roughly and unaided, but has stopped improving on some part of it.'
+  plateau:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - plateaued
+    - improving
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: has stopped improving on some part of it
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - procedure
+    - complex-skill
+    - verbal-association
+    - concept
+    source:
+      anchor: Fitting the design to a situation
+      quote: Goal is a `procedure` or psychomotor skill in `workplace-clinical` training
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - workplace-clinical
+    - classroom
+    - online-self-paced
+    - lab
+    source:
+      anchor: Fitting the design to a situation
+      quote: Setting is `online-self-paced`, no coach present
+  standard:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - stated
+    - missing
+    source:
+      anchor: Conditional relationship
+      quote: an **evaluable standard**
+  feedback_source:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - coach
+    - simulator-or-device
+    - rubric-or-exemplar
+    - none
+    source:
+      anchor: Conditional relationship
+      quote: a **source of feedback** that can see each attempt
+  component:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - diagnosed
+    - undiagnosed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Choose one component to work on.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - skill-performance
+    - near-transfer
+    - delayed-retention
+    - immediate-performance
+    source:
+      anchor: Conditional relationship
+      quote: improve performance of the whole task (`skill-performance`, `near-transfer`)
+  learner_value:
+    dimension: valued-goal
+    premise: observation
+    field: valued_goal
+    local: true
+    domain:
+    - elicited
+    - not-elicited
+    source:
+      anchor: Objective and learner-valued goal
+      quote: Elicit separately what the learner wants from getting better
+entry:
+  all:
+  - slot: expertise
+    in:
+    - intermediate
+    - advanced
+  - slot: whole_task_unaided
+    in:
+    - can-perform
+  - slot: plateau
+    in:
+    - plateaued
+  - slot: standard
+    in:
+    - stated
+  - slot: feedback_source
+    in:
+    - coach
+    - simulator-or-device
+    - rubric-or-exemplar
+constraints:
+  evaluable-standard:
+    kind: normative
+    require:
+      slot: standard
+      in:
+      - stated
+    source:
+      anchor: Conditional relationship
+      quote: an **evaluable standard**
+  unaided-performance:
+    kind: feasibility
+    require:
+      slot: whole_task_unaided
+      in:
+      - can-perform
+    source:
+      anchor: Conditional relationship
+      quote: 'This page owns **targeted refinement practice**: what to do once a learner can already carry out a task, at
+        least roughly and unaided, but has stopped improving on some part of it.'
+  no-standard-route:
+    kind: normative
+    require:
+      slot: standard
+      in:
+      - stated
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if no standard can be stated, the first job is to build one (exemplars at several levels), not to practice.
+actions:
+  targeted-component-refinement:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - whole_task_unaided
+      - plateau
+      - component
+      - standard
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Start from a scored whole-task attempt.
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - intermediate
+        - advanced
+      - slot: whole_task_unaided
+        in:
+        - can-perform
+      - slot: plateau
+        in:
+        - plateaued
+      - slot: standard
+        in:
+        - stated
+      - slot: component
+        in:
+        - diagnosed
+    source:
+      anchor: Conditional relationship
+      quote: working on one diagnosed component of the performance
+    evidence:
+    - claim: simulation-based-education-with-deliberate-practice-improves-clinical-outcomes
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        all:
+        - slot: setting
+          in:
+          - workplace-clinical
+        - slot: knowledge_type
+          in:
+          - procedure
+        - slot: outcome
+          in:
+          - skill-performance
+    next_observation: Score the next whole-task attempt against the same rubric as the baseline.
+  guided-practice-first:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      any:
+      - slot: expertise
+        in:
+        - novice
+      - slot: whole_task_unaided
+        in:
+        - cannot-perform
+    source:
+      anchor: Conditional relationship
+      quote: a `novice` needs a model and guided practice first
+    next_observation: Check whether the learner can perform the whole task once now, unaided.
+  build-standard:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      slot: standard
+      in:
+      - missing
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if no standard can be stated, the first job is to build one (exemplars at several levels), not to practice.
+    next_observation: Compare the learner's attempt with exemplars at several levels and state the criterion.
+  feedback-on-attempt:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - feedback_source
+      - standard
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Judge every attempt against the standard, and give feedback about the task before the next attempt.
+    guard:
+      all:
+      - slot: standard
+        in:
+        - stated
+      - slot: feedback_source
+        in:
+        - coach
+        - simulator-or-device
+        - rubric-or-exemplar
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Say which part of the attempt met the standard, which did not, and what to change
+    evidence:
+    - claim: feedback-improves-learning
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        all:
+        - slot: standard
+          in:
+          - stated
+        - slot: outcome
+          in:
+          - skill-performance
+          - immediate-performance
+    next_observation: Record what the learner said they would change and whether the next attempt changed.
+  self-monitoring-error-log:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - standard
+      - component
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: After each attempt the learner records which criterion they missed and what they tried
+    guard:
+      all:
+      - slot: standard
+        in:
+        - stated
+      - slot: component
+        in:
+        - diagnosed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Have the learner keep an error log.
+    evidence:
+    - claim: self-monitoring-improves-self-regulation
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        all:
+        - slot: outcome
+          in:
+          - skill-performance
+          - near-transfer
+    next_observation: At the end of the session, read the log for a pattern.
+  spaced-component-revisit:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: component
+        in:
+        - diagnosed
+      - slot: outcome
+        in:
+        - delayed-retention
+        - skill-performance
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Revisit finished components at intervals rather than dropping them
+    evidence:
+    - claim: spaced-practice-improves-retention
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        all:
+        - slot: outcome
+          in:
+          - delayed-retention
+          - skill-performance
+    next_observation: Re-score the finished component at a later check.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A component met the stated standard in two consecutive unaided whole-task sessions and again at a check about a
+      week later.
+    records:
+    - standard: stated
+      whole_task_unaided: can-perform
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue repeated attempts with adjustment.
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use guided practice first when the learner cannot yet perform the whole task unaided.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page leaves the interpretation open when observations do not separate rival explanations.
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A component is done when it meets the standard in the whole-task attempt in two consecutive sessions, unaided,
+        and again at a check about a week later.
+  note: The page specifies a local criterion but leaves no general limit for attempts or sessions.
+diagnoses:
+- observation: Drill scores rise, whole-task scores on that component do not
+  rivals:
+  - The drill isolated the component too far from its use
+  - attention in the whole task goes elsewhere
+  - the rubric scores the two differently
+  discriminating: Score the component in a whole-task attempt with a reminder to attend to it, and one without; compare the
+    rubric line used in drill and in whole task.
+  source:
+    anchor: Observation, state and explanation
+    quote: Score the component in a whole-task attempt with a reminder to attend to it, and one without; compare the rubric
+      line used in drill and in whole task.
+- observation: Same error on attempt after attempt
+  rivals:
+  - The feedback was not understood
+  - the learner cannot see the difference between their attempt and the standard
+  - the component is too far beyond current performance
+  discriminating: Ask the learner to point to the difference between their attempt and an exemplar; give a simpler item on
+    the same component; check what they said they would change.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the learner to point to the difference between their attempt and an exemplar; give a simpler item on the same
+      component; check what they said they would change.
+- observation: Plateau after early gains
+  rivals:
+  - The standard has been met and the component is done
+  - the drill has become too easy
+  - fatigue or loss of effort
+  - a different component now limits the whole task
+  discriminating: Re-score the whole task against the baseline rubric; raise the drill difficulty for one round; look in the
+    log for a new recurring error.
+  source:
+    anchor: Observation, state and explanation
+    quote: Re-score the whole task against the baseline rubric; raise the drill difficulty for one round; look in the log
+      for a new recurring error.
+gaps:
+- The page establishes no session length, number of attempts, success rate during practice or criterion for moving on.
+- The thresholds of two consecutive sessions and a check about a week later are untested proposals.
+- The page does not test targeted component practice against whole-task repetition at equal time.
+- The page states that no claim in the wiki tests this relationship in schooling.
+- The page does not specify a general stopping rule when a learner does not meet the local criterion.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an intermediate clinical learner can perform the procedure unaided but has plateaued on a diagnosed
+    component, with a stated standard and simulator feedback.'
+  values:
+    expertise: intermediate
+    whole_task_unaided: can-perform
+    plateau: plateaued
+    knowledge_type: procedure
+    setting: workplace-clinical
+    standard: stated
+    feedback_source: simulator-or-device
+    component: diagnosed
+    outcome: skill-performance
+  expect:
+    targeted-component-refinement: extrapolated
+    guided-practice-first: excluded
+    build-standard: excluded
+    feedback-on-attempt: evidence-supported-in-scope
+    self-monitoring-error-log: evidence-supported-in-scope
+    spaced-component-revisit: evidence-supported-in-scope
+- id: novice-opposing-brief
+  label: 'Invented opposing test brief: a novice learner cannot yet perform the whole task unaided and needs a model before
+    component refinement.'
+  values:
+    expertise: novice
+    whole_task_unaided: cannot-perform
+    plateau: improving
+    knowledge_type: procedure
+    setting: classroom
+    standard: stated
+    feedback_source: coach
+    component: undiagnosed
+    outcome: skill-performance
+  expect:
+    targeted-component-refinement: refuse
+    guided-practice-first: refuse
+    build-standard: refuse
+    feedback-on-attempt: refuse
+    self-monitoring-error-log: refuse
+    spaced-component-revisit: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner's expertise, unaided performance, plateau, standard, feedback source
+    and component diagnosis.
+  values: {}
+  expect:
+    targeted-component-refinement: elicit
+    guided-practice-first: elicit
+    build-standard: elicit
+    feedback-on-attempt: elicit
+    self-monitoring-error-log: elicit
+    spaced-component-revisit: elicit
+criterion:
+  match:
+  - standard
+  - outcome
+  - expertise
+  source:
+    anchor: Default design, while the relationship is untested
+    quote: A component is done when it meets the standard in the whole-task attempt in two consecutive sessions, unaided,
+      and again at a check about a week later.

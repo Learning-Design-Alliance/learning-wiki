@@ -1,0 +1,620 @@
+# Contract view of principles/knowledge-organization.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--knowledge-organization
+view: principle/knowledge-organization
+role: principle
+revision: 800472638b37a41b20aa414069df33741c0d9f17
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: a `novice` on this material
+  learner_starting_organization:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - isolated-facts
+    - organization-of-own
+    - cannot-use-organization
+    source:
+      anchor: Fitting the design to a situation
+      quote: How the learner holds the topic now
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - concept
+    - principle
+    - verbal-association
+    - procedure
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: '`concept` and `principle` targets'
+  task_demand:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - integrative
+    - single-detail
+    - mixed
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: name three things learners must do with this topic afterwards, unaided, and when
+  relational_structure:
+    dimension: goal
+    premise: context
+    field: element_interactivity
+    local: true
+    domain:
+    - relational
+    - independent-list
+    source:
+      anchor: Fitting the design to a situation
+      quote: Causes, hierarchies, principles and developments have it; a list of independent items does not
+  organization_match:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - matched-to-task
+    - not-matched-to-task
+    source:
+      anchor: Conditional relationship
+      quote: An organization helps the tasks it was built for
+  assessment_tasks:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - integrative-only
+    - detail-only
+    - both
+    source:
+      anchor: Default design
+      quote: Check learning with at least one task that needs several parts together and one that needs a single detail
+  learner_ability:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    local: true
+    domain:
+    - low
+    - medium
+    - high
+    source:
+      anchor: Evidence and qualifications
+      quote: low-ability subjects showed no difference between treatments, medium-ability hierarchical subjects did better
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`online-self-paced`, no teacher present'
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Objective and learner-valued goal
+      quote: at a stated delay
+  valued_goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - pass-detail-test
+    - understand-topic
+    - use-in-job
+    source:
+      anchor: Objective and learner-valued goal
+      quote: to pass a test of facts, to make sense of something that has confused them, to use it in a job
+  frame_status:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - complete
+    - partial
+    - blank
+    source:
+      anchor: Default design
+      quote: sessions 3–4, a partial frame
+entry:
+  all:
+  - slot: task_demand
+    in:
+    - integrative
+    - mixed
+  - slot: relational_structure
+    in:
+    - relational
+  - slot: organization_match
+    in:
+    - matched-to-task
+constraints:
+  task_known_before_top_level:
+    kind: normative
+    require:
+      slot: task_demand
+      in:
+      - integrative
+      - single-detail
+      - mixed
+    source:
+      anchor: Default design
+      quote: if the tasks learners will face are unknown, ask before choosing a top level
+  no_hierarchy_for_independent_list:
+    kind: normative
+    require:
+      slot: relational_structure
+      in:
+      - relational
+    source:
+      anchor: Default design
+      quote: if the content really is a list of independent items (vocabulary, isolated facts), use retrieval practice on
+        the items and do not impose a hierarchy
+actions:
+  choose-task-matched-organization:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - task_demand
+      - knowledge_type
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: The organization should be built for those tasks
+    guard:
+      all:
+      - slot: task_demand
+        in:
+        - integrative
+        - mixed
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+      - slot: relational_structure
+        in:
+        - relational
+    source:
+      anchor: Default design
+      quote: Put at the top of the organization the ideas those tasks turn on
+    evidence:
+    - claim: organization-task-match-determines-benefit
+      marker: +M
+      anchor: Default design
+      contrast: causal
+      scope:
+        all:
+        - slot: task_demand
+          in:
+          - integrative
+          - mixed
+        - slot: organization_match
+          in:
+          - matched-to-task
+    next_observation: Give a task that needs several parts together and compare it with a task that needs a single detail.
+  explicit-sort-and-mark:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_starting_organization
+      - frame_status
+      when: during
+      reactive: true
+      source:
+        anchor: Default design
+        quote: Give a chart of the organization and a set of items (facts, examples, terms) to sort into it
+    guard:
+      all:
+      - slot: frame_status
+        in:
+        - complete
+        - partial
+      - slot: relational_structure
+        in:
+        - relational
+    source:
+      anchor: Default design
+      quote: Have learners place items into the organization, not just summarize it
+    evidence:
+    - claim: strong-acquisition-tasks-improve-internalization
+      marker: +M
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: task_demand
+        in:
+        - integrative
+        - mixed
+    next_observation: Record how the learner sorts items, marks levels and labels links.
+  explain-links:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_starting_organization
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: which links they can explain
+    guard:
+      all:
+      - slot: relational_structure
+        in:
+        - relational
+      - slot: task_demand
+        in:
+        - integrative
+        - mixed
+    source:
+      anchor: Default design
+      quote: Ask for the links in words
+    evidence:
+    - claim: self-explanation-improves-conceptual-understanding
+      marker: +S
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: outcome_timing
+        in:
+        - immediate
+    next_observation: Ask why one item sits under another or what would change if that changed.
+  closed-book-rebuild:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - frame_status
+      - learner_starting_organization
+      when: after
+      reactive: true
+      source:
+        anchor: Default design
+        quote: Close the materials; learners sketch the top two levels and as much below as they can
+    guard:
+      all:
+      - slot: relational_structure
+        in:
+        - relational
+      - slot: task_demand
+        in:
+        - integrative
+        - mixed
+      - slot: outcome_timing
+        in:
+        - delayed
+        - immediate
+    source:
+      anchor: Default design
+      quote: Then have learners rebuild it from memory (5 minutes), and check
+    evidence:
+    - claim: closed-book-versions-of-quizzes-and-concept-maps-outperform-open-book-versions
+      marker: +M
+      anchor: Default design
+      contrast: descriptive
+      scope:
+        slot: outcome_timing
+        in:
+        - delayed
+    next_observation: Compare the rebuild with the reference and fix gaps.
+  use-retrieval-for-independent-items:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: relational_structure
+        in:
+        - independent-list
+      - slot: task_demand
+        in:
+        - single-detail
+    source:
+      anchor: Default design
+      quote: use retrieval practice on the items and do not impose a hierarchy
+    evidence:
+    - claim: no-organization-effect-on-local-tasks
+      marker: ~M
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: assessment_tasks
+        in:
+        - detail-only
+    next_observation: Check recall of the individual items.
+  give-organization-to-novices:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - novice
+      - slot: learner_starting_organization
+        in:
+        - isolated-facts
+      - slot: relational_structure
+        in:
+        - relational
+    source:
+      anchor: Fitting the design to a situation
+      quote: Give the organization complete at first, with sorting tasks
+    evidence:
+    - claim: hierarchical-organization-improves-complex-task-performance
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: task_demand
+          in:
+          - integrative
+          - mixed
+        - slot: organization_match
+          in:
+          - matched-to-task
+    next_observation: Check whether the learner can rebuild the top level from memory.
+  skip-given-organization-for-advanced-learners:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - advanced
+      - slot: learner_starting_organization
+        in:
+        - organization-of-own
+    source:
+      anchor: Fitting the design to a situation
+      quote: Skip the given organization; ask them to rebuild it from memory
+    evidence:
+    - claim: expertise-reversal-effect
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: learner_expertise
+        in:
+        - advanced
+    next_observation: Ask the learner to draw their own first, then compare the two on a task each should serve.
+  repeat-frame-across-sessions:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    guard:
+      all:
+      - slot: outcome_timing
+        in:
+        - delayed
+      - slot: relational_structure
+        in:
+        - relational
+    source:
+      anchor: Default design
+      quote: Return to the same frame as detail is added
+    next_observation: Record the later rebuild and the new material placed in the organization.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The page's local progression criterion is met; it is not a general mastery claim.
+    records:
+    - frame_status: partial
+  use-alternate-retrieval-route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use retrieval practice on independent items rather than impose a hierarchy.
+  unknown-task:
+    kind: unknown
+    asserts_criterion: false
+    note: The task learners will face has not been specified.
+  no-organization-benefit:
+    kind: alternate_route
+    asserts_criterion: false
+    note: The page does not expect improvement on tasks that need only one detail at a time.
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design
+      quote: Move a learner on when they can rebuild the top two levels from memory and explain two of three links they are
+        asked about
+  note: The present evidence establishes no number of levels, no session dose and no criterion for moving on.
+diagnoses:
+- observation: Recalls many details but cannot say how they relate
+  rivals:
+  - No organization taught
+  - one taught but never used by the learner
+  - the test rewards details only
+  discriminating: Ask for a sketch of the main ideas from memory; give one task that needs two parts together and compare.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for a sketch of the main ideas from memory; give one task that needs two parts together and compare.
+- observation: Rebuilds the organization correctly but fails problems that need it
+  rivals:
+  - The organization learned is not the one the task needs (mismatch)
+  - learned as a picture without its meaning
+  - the problem needs a procedure not yet practised
+  discriminating: Ask which branch the problem belongs to and why; give a problem matched to the organization taught and one
+    matched to another.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask which branch the problem belongs to and why; give a problem matched to the organization taught and one matched
+      to another.
+- observation: Sorts items correctly with the chart in view, fails to rebuild it from memory
+  rivals:
+  - Copying rather than holding
+  - too many items or levels at once
+  discriminating: Shrink to the top level only and rebuild again; compare with a rebuild after a day.
+  source:
+    anchor: Observation, state and explanation
+    quote: Shrink to the top level only and rebuild again; compare with a rebuild after a day.
+- observation: Learner with prior knowledge resists or ignores the given organization
+  rivals:
+  - They hold a different, possibly valid organization
+  - the given one is redundant for them
+  - it conflicts with a misconception
+  discriminating: Ask them to draw their own first, then compare the two on a task each should serve.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask them to draw their own first, then compare the two on a task each should serve.
+gaps:
+- 'The page leaves unstated a session dose: the durations are untested proposals.'
+- The page leaves unstated a validated threshold for moving on; its rebuild criterion is local guidance.
+- The page leaves unstated how to fade a given organization across sessions.
+- The page leaves unstated whether causal chains, sequences or comparison matrices behave like hierarchies.
+- The page leaves unstated a course-long organization effect.
+- The direct test used physics students, and the page states that no claim tests other kinds of organization.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: novice learners with isolated facts, relational concept content, integrative tasks, a matched
+    organization, and a delayed outcome.'
+  values:
+    learner_expertise: novice
+    learner_starting_organization: isolated-facts
+    knowledge_type: concept
+    task_demand: integrative
+    relational_structure: relational
+    organization_match: matched-to-task
+    assessment_tasks: both
+    learner_ability: medium
+    setting: classroom
+    outcome_timing: delayed
+    valued_goal: understand-topic
+    frame_status: complete
+  expect:
+    choose-task-matched-organization: evidence-supported-in-scope
+    explicit-sort-and-mark: evidence-supported-in-scope
+    explain-links: extrapolated
+    closed-book-rebuild: extrapolated
+    use-retrieval-for-independent-items: excluded
+    give-organization-to-novices: evidence-supported-in-scope
+    skip-given-organization-for-advanced-learners: excluded
+    repeat-frame-across-sessions: untested-default
+- id: advanced-opposing-brief
+  label: 'Invented opposing test brief: advanced learners already state an organization unaided.'
+  values:
+    learner_expertise: advanced
+    learner_starting_organization: organization-of-own
+    knowledge_type: concept
+    task_demand: integrative
+    relational_structure: relational
+    organization_match: matched-to-task
+    assessment_tasks: both
+    learner_ability: high
+    setting: classroom
+    outcome_timing: delayed
+    valued_goal: understand-topic
+    frame_status: blank
+  expect:
+    skip-given-organization-for-advanced-learners: evidence-supported-in-scope
+    give-organization-to-novices: excluded
+    choose-task-matched-organization: evidence-supported-in-scope
+    closed-book-rebuild: extrapolated
+    explicit-sort-and-mark: excluded
+- id: independent-items-brief
+  label: 'Invented opposing test brief: isolated facts and single-detail tasks with no relational structure.'
+  values:
+    learner_expertise: novice
+    learner_starting_organization: isolated-facts
+    knowledge_type: verbal-association
+    task_demand: single-detail
+    relational_structure: independent-list
+    organization_match: not-matched-to-task
+    assessment_tasks: detail-only
+    learner_ability: low
+    setting: classroom
+    outcome_timing: immediate
+    valued_goal: pass-detail-test
+    frame_status: complete
+  expect:
+    use-retrieval-for-independent-items: refuse
+    choose-task-matched-organization: refuse
+    give-organization-to-novices: refuse
+    closed-book-rebuild: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, task, content structure, organization match, assessment and timing.
+  values: {}
+  expect:
+    choose-task-matched-organization: elicit
+    explicit-sort-and-mark: elicit
+    explain-links: elicit
+    closed-book-rebuild: elicit
+    use-retrieval-for-independent-items: elicit
+    give-organization-to-novices: elicit
+    skip-given-organization-for-advanced-learners: elicit
+    repeat-frame-across-sessions: elicit
+criterion:
+  match:
+  - task_demand
+  - assessment_tasks
+  - outcome_timing
+  source:
+    anchor: Default design
+    quote: Move a learner on when they can rebuild the top two levels from memory and explain two of three links they are
+      asked about

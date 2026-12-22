@@ -1,0 +1,510 @@
+# Contract view of principles/culturally-responsive-classroom-norms.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--culturally-responsive-classroom-norms
+view: principle/culturally-responsive-classroom-norms
+role: principle
+revision: dbf73089205e0009ed798c893c31a714853055c3
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  norms_differ:
+    dimension: diagnosis
+    premise: context
+    field: rival_explanations
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Conditional relationship
+      quote: For learners whose norms differ from the classroom's
+  learner_age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: It is proposed for `child`, `adolescent` and `adult` learners
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - classroom
+    - online-instructor-led
+    - adult-workplace
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: in `classroom`, `online-instructor-led` and `adult-workplace` settings
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - days-weeks
+    - term-plus
+    - single-session
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: over `days-weeks` to `term-plus`
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - assessment-accuracy
+    - motivation-affect
+    - persistence
+    - behavioural
+    - general-achievement
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: The expected changes are in how accurately classroom questioning and participation show what a learner knows
+        (`assessment-accuracy`), in participation and engagement (`motivation-affect`, `persistence`), and in disciplinary
+        exclusion (`behavioural`).
+  norms_observed:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - measured
+    - unmeasured
+    source:
+      anchor: Fitting the design to a situation
+      quote: What the classroom's own norms are, measured.
+  alienation:
+    dimension: diagnosis
+    premise: observation
+    field: rival_explanations
+    local: true
+    domain:
+    - unfamiliar-convention
+    - oppositional-identity
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: Whether the issue is an unfamiliar convention or alienation from schooling.
+  policy_conflict:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - none
+    - present
+    source:
+      anchor: Conditional relationship
+      quote: the school's own policies not contradicting the classroom's
+  wait_time:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - at-least-three-seconds
+    - less-than-three-seconds
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Wait at least three seconds after every question
+  response_mode:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - all-student
+    - single-public
+    - private-or-paired
+    source:
+      anchor: Conditional relationship
+      quote: widening the norms so more than one way of taking part counts
+  cooperation:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    local: true
+    domain:
+    - cooperative-option
+    - competitive-or-individual-only
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Offer cooperative structures beside individual and competitive ones
+  conduct_observation:
+    dimension: diagnosis
+    premise: observation
+    field: discriminating_observation
+    local: true
+    domain:
+    - recorded-before-judgement
+    - judged-first
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: record what you saw before you name it as disrespect, indifference or defiance
+  participation_visible:
+    dimension: diagnosis
+    premise: observation
+    field: discriminating_observation
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Conditional relationship
+      quote: on the teacher being able to see who is and is not taking part
+  criterion_observed:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - improved
+    - not-improved
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A learner "moves on" from a supported mode when they choose the public one unprompted on two or three occasions.
+constraints:
+  no-policy-conflict:
+    kind: normative
+    require:
+      slot: policy_conflict
+      in:
+      - none
+    source:
+      anchor: Conditional relationship
+      quote: the school's own policies not contradicting the classroom's
+actions:
+  audit-classroom-norms:
+    status: untested
+    roles:
+    - informational
+    - evidential
+    guard:
+      slot: norms_observed
+      in:
+      - unmeasured
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Record or have a colleague observe 20 minutes of one ordinary lesson and count
+    next_observation: Count seconds of silence, public questions, who was called on, who volunteered, and who was corrected.
+  wait-at-least-three-seconds:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - wait_time
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Do not rephrase, answer yourself or call on someone else inside that time.
+    guard:
+      slot: wait_time
+      in:
+      - at-least-three-seconds
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Wait at least three seconds after every question, and again after a learner pauses mid-answer.
+    evidence:
+    - claim: increasing-wait-time-improves-response-quality
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - assessment-accuracy
+    - claim: questioning-strategies-improve-learning
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - assessment-accuracy
+    next_observation: Record the length and quality of responses after the pause.
+  use-all-student-response:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - response_mode
+      - participation_visible
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: use a mode where every learner responds without standing out
+    guard:
+      all:
+      - slot: response_mode
+        in:
+        - all-student
+        - private-or-paired
+      - slot: participation_visible
+        in:
+        - true
+        - false
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Let everyone answer before anyone answers in public.
+    next_observation: Compare written, paired or polled answers with later public participation.
+  teach-conventions-explicitly:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      slot: norms_differ
+      in:
+      - true
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Teach the classroom's conventions explicitly, early, and with reasons.
+    next_observation: Ask learners to explain how turns, help, copying, eye contact and silence work in this class.
+  offer-cooperative-option:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - cooperation
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: with individual accountability built in
+    guard:
+      slot: cooperation
+      in:
+      - cooperative-option
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: For each unit, give at least one task where a small group works toward a shared goal
+    evidence:
+    - claim: cooperative-learning-improves-achievement
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - general-achievement
+    - claim: cooperative-learning-group-rewards-and-individual-accountability
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - general-achievement
+    next_observation: Assess each member's learning and record participation in the shared task.
+  read-before-react:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - conduct_observation
+      - alienation
+      when: before
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: Record the observation before naming the state
+    guard:
+      slot: conduct_observation
+      in:
+      - recorded-before-judgement
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Read before you react to conduct.
+    evidence:
+    - claim: brief-intervention-empathic-discipline-cuts-suspensions
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - behavioural
+    next_observation: Ask privately and briefly what happened, then use the lowest-profile correction that will do.
+  separate-alienation-route:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      slot: alienation
+      in:
+      - oppositional-identity
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Build one sustained adult relationship, keep expectations high and explicit, and involve people the learner respects.
+    next_observation: Look for settings where the learner engages, and ask who in school they respect.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The learner chooses the public mode unprompted on two or three occasions; this is a local participation criterion,
+      not evidence that the culturally responsive relationship was established.
+    records:
+    - criterion_observed: improved
+  continue:
+    kind: continue
+    asserts_criterion: false
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A learner "moves on" from a supported mode when they choose the public one unprompted on two or three occasions.
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: where one group is under-represented in answering or over-represented in correction, change the response mode
+        or the management move, not the learner.
+  note: The page gives a term arc and a local moving-on condition, but does not state a general stop rule for the full design.
+diagnoses:
+- observation: Silent when asked a question in front of the class
+  rivals:
+  - Does not know
+  - knows but expects a longer pause
+  - is avoiding standing out
+  - finds a test question odd or exposing
+  discriminating: Wait longer, then ask for a written or paired answer to the same question; compare.
+  source:
+    anchor: Observation, state and explanation
+    quote: Wait longer, then ask for a written or paired answer to the same question; compare.
+- observation: Looks away while being spoken to or corrected
+  rivals:
+  - Indifference
+  - a convention that looking down shows respect
+  - Embarrassment
+  discriminating: Ask privately afterwards what they heard and what they think; watch the same learner with other adults.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask privately afterwards what they heard and what they think; watch the same learner with other adults.
+- observation: Says school is not for them, or works against doing well
+  rivals:
+  - Ordinary disengagement
+  - an oppositional identity toward schooling
+  discriminating: Look for settings where the learner does engage, and ask who in school they respect.
+  source:
+    anchor: Observation, state and explanation
+    quote: Look for settings where the learner does engage, and ask who in school they respect.
+gaps:
+- No claim in the wiki tests this relationship.
+- The weeks, shares and thresholds are untested proposals.
+- The page does not state a general stop rule for the full design.
+- No claim establishes a gain in `general-achievement` from changing norms.
+- No cited claim tests whether widening norms changes outcomes for learners whose norms differ from the classroom's.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: adolescent classroom learners whose norms differ, classroom norms audited, behavioural outcome,
+    three-second wait time, cooperative option and recorded conduct observations.'
+  values:
+    norms_differ: true
+    learner_age: adolescent
+    setting: classroom
+    duration: term-plus
+    outcome: behavioural
+    norms_observed: measured
+    alienation: unfamiliar-convention
+    policy_conflict: none
+    wait_time: at-least-three-seconds
+    response_mode: all-student
+    cooperation: cooperative-option
+    conduct_observation: recorded-before-judgement
+    participation_visible: true
+  expect:
+    audit-classroom-norms: excluded
+    wait-at-least-three-seconds: extrapolated
+    use-all-student-response: untested-default
+    teach-conventions-explicitly: untested-default
+    offer-cooperative-option: extrapolated
+    read-before-react: extrapolated
+    separate-alienation-route: excluded
+- id: opposing-brief
+  label: 'Invented opposing test brief: adult-workplace learners with no stated norm difference, competitive-only activity,
+    less than three seconds of wait time, and conduct judged before observation.'
+  values:
+    norms_differ: false
+    learner_age: adult
+    setting: adult-workplace
+    duration: days-weeks
+    outcome: general-achievement
+    norms_observed: measured
+    alienation: unknown
+    policy_conflict: present
+    wait_time: less-than-three-seconds
+    response_mode: single-public
+    cooperation: competitive-or-individual-only
+    conduct_observation: judged-first
+    participation_visible: false
+  expect:
+    audit-classroom-norms: refuse
+    wait-at-least-three-seconds: refuse
+    use-all-student-response: refuse
+    teach-conventions-explicitly: refuse
+    offer-cooperative-option: refuse
+    read-before-react: refuse
+    separate-alienation-route: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner context, norms, outcome, design choices and observations.
+  values: {}
+  expect:
+    audit-classroom-norms: elicit
+    wait-at-least-three-seconds: elicit
+    use-all-student-response: elicit
+    teach-conventions-explicitly: elicit
+    offer-cooperative-option: elicit
+    read-before-react: elicit
+    separate-alienation-route: elicit
+criterion:
+  match:
+  - outcome
+  - response_mode
+  - criterion_observed
+  source:
+    anchor: Default design, while the relationship is untested
+    quote: A learner "moves on" from a supported mode when they choose the public one unprompted on two or three occasions.

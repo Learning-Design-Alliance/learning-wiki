@@ -1,0 +1,496 @@
+# Contract view of principles/check-ins.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--check-ins
+view: principle/check-ins
+role: principle
+revision: f5a14a5f0c6f8c9efa1d5ff4ad080f182302e94a
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  check_topic:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - understanding
+    - confidence
+    - workload
+    - wellbeing
+    source:
+      anchor: Fitting the design to a situation
+      quote: what the check-in asks about (understanding, confidence, workload, wellbeing)
+  response_channel:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - public
+    - private
+    source:
+      anchor: Fitting the design to a situation
+      quote: whether answers are public or private
+  follow_through:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - actionable
+    - none
+    source:
+      anchor: Conditional relationship
+      quote: A check-in that changes nothing has no route to an effect in this model.
+  task_response_available:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Fitting the design to a situation
+      quote: Follow the rating with one short unassisted task on the same content
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are new to the subject
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: For learners of any expertise or age, in classroom, online-instructor-led or workplace settings
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Evidence and qualifications
+      quote: In one-to-one long-division tutoring of fourth and fifth graders
+  teacher_response:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - individualized
+    - group-only
+    - none
+    source:
+      anchor: Fitting the design to a situation
+      quote: The teacher can respond to individuals (tutoring, small groups)
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - later-performance
+    - persistence
+    - motivation-affect
+    - self-report-accuracy
+    source:
+      anchor: What would revise this model?
+      quote: An immediate change in what learners report, a change in engagement, later performance, and persistence are separate
+        outcomes
+entry:
+  all:
+  - slot: follow_through
+    in:
+    - actionable
+constraints:
+  actionable-follow-through:
+    kind: normative
+    require:
+      slot: follow_through
+      in:
+      - actionable
+    source:
+      anchor: Conditional relationship
+      quote: A report can change the next activity (clarify, regroup, slow down, offer support)
+actions:
+  check-understanding-with-task:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - check_topic
+      - task_response_available
+      when: after
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: Follow the rating with one short unassisted task on the same content; act on the task, not on the rating alone
+    guard:
+      all:
+      - slot: check_topic
+        in:
+        - understanding
+      - slot: task_response_available
+        in:
+        - available
+    source:
+      anchor: Fitting the design to a situation
+      quote: Follow the rating with one short unassisted task on the same content; act on the task, not on the rating alone
+    evidence:
+    - claim: fluent-illusions-mislead-self-assessment
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - self-report-accuracy
+    - claim: prior-knowledge-needed-for-accurate-self-assessment
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - self-report-accuracy
+    next_observation: Ask for a short unassisted application of the same capability, preferably after a delay.
+  model-self-assessment:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - novice
+      - slot: check_topic
+        in:
+        - understanding
+        - confidence
+    source:
+      anchor: Fitting the design to a situation
+      quote: show a modelled example of judging one's own work before relying on the check-in
+    evidence:
+    - claim: self-assessment-accuracy-is-low-without-training
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: population_band
+          in:
+          - pre-k-12
+        - slot: outcome
+          in:
+          - self-report-accuracy
+    next_observation: Repeat the task on a new case and ask privately what the rating meant.
+  contingent-support:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - check_topic
+      - task_response_available
+      - teacher_response
+      when: after
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: Change the help given in the next activity according to the report and the task response, and record what was
+          given
+    guard:
+      all:
+      - slot: teacher_response
+        in:
+        - individualized
+      - slot: task_response_available
+        in:
+        - available
+    source:
+      anchor: Fitting the design to a situation
+      quote: Change the help given in the next activity according to the report and the task response, and record what was
+        given
+    evidence:
+    - claim: contingent-scaffolding-improves-learning
+      marker: ~M
+      anchor: Evidence and qualifications
+      contrast: descriptive
+      scope:
+        all:
+        - slot: population_band
+          in:
+          - pre-k-12
+        - slot: setting
+          in:
+          - classroom
+        - slot: outcome
+          in:
+          - later-performance
+    next_observation: Record what support was actually given and when.
+  correct-confident-error:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - check_topic
+      - task_response_available
+      when: after
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: A learner reports high confidence and then answers wrongly
+    guard:
+      all:
+      - slot: check_topic
+        in:
+        - confidence
+        - understanding
+      - slot: task_response_available
+        in:
+        - available
+    source:
+      anchor: Fitting the design to a situation
+      quote: Correct the answer straight away and explain it; confident errors corrected this way are well remembered
+    evidence:
+    - claim: high-confidence-errors-improve-retention
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - later-performance
+    next_observation: Ask for a short unassisted application of the same capability, preferably after a delay.
+  private-wellbeing-follow-up:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: check_topic
+        in:
+        - wellbeing
+      - slot: response_channel
+        in:
+        - private
+      - slot: teacher_response
+        in:
+        - individualized
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use a brief private or anonymous form, read daily, and follow up individually with learners who report difficulty
+    evidence:
+    - claim: forms-sel-checkins-anonymity
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - motivation-affect
+    - claim: student-self-assessments-valuable-development-information
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - self-report-accuracy
+    next_observation: Ask privately what the request was for before attributing a later gain to it.
+  self-monitoring-prompt:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      slot: setting
+      in:
+      - online-self-paced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Turn the check-in into a self-monitoring prompt against a stated goal, with a suggested next step for each answer
+    evidence:
+    - claim: self-monitoring-improves-self-regulation
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - persistence
+    next_observation: Ask for a later report against the stated goal and the suggested next step.
+exits:
+  acted_on_report:
+    kind: continue
+    asserts_criterion: false
+    note: The report is followed by a changed next activity.
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local performance observation at the stated task and horizon; the page does not establish mastery.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The present evidence does not establish an effective check-in frequency, prompt or format, or any benefit for belonging
+    from check-ins.
+diagnoses:
+- observation: High confidence, then errors on the task
+  rivals:
+  - Fluency or familiarity mistaken for mastery
+  - a confident misconception
+  - the prompt asked about a different capability from the task
+  discriminating: Ask for a short unassisted application of the same capability, preferably after a delay. Compare which items
+    carry confident errors with what was taught most fluently.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for a short unassisted application of the same capability, preferably after a delay. Compare which items carry
+      confident errors with what was taught most fluently.
+- observation: '"Fine" or no response, every time'
+  rivals:
+  - Genuinely no difficulty
+  - the channel feels unsafe or public
+  - past reports changed nothing
+  - disengagement
+  discriminating: Offer a private or anonymous channel and see whether reports change. Act visibly on one report and see whether
+    later reports become more specific. Compare with task performance and attendance.
+  source:
+    anchor: Observation, state and explanation
+    quote: Offer a private or anonymous channel and see whether reports change. Act visibly on one report and see whether
+      later reports become more specific. Compare with task performance and attendance.
+- observation: A request for help that the next session's performance does not reflect
+  rivals:
+  - Help was given and worked
+  - the learner improved without it
+  - the request was about something other than the task (time, wellbeing)
+  discriminating: Record what support was actually given and when. Ask what the request was for before attributing a later
+    gain to it.
+  source:
+    anchor: Observation, state and explanation
+    quote: Record what support was actually given and when. Ask what the request was for before attributing a later gain to
+      it.
+gaps:
+- No effective check-in frequency is established.
+- No effective prompt or format is established.
+- No comparison tests a check-in routine as such.
+- No claim here establishes a benefit for belonging from check-ins.
+- The present evidence does not establish an effective check-in frequency, prompt or format, or any benefit for belonging
+  from check-ins.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a novice classroom learner reports understanding, completes an unassisted task, and receives
+    individualized follow-through.'
+  values:
+    check_topic: understanding
+    response_channel: private
+    follow_through: actionable
+    task_response_available: available
+    learner_expertise: novice
+    setting: classroom
+    population_band: pre-k-12
+    teacher_response: individualized
+    outcome: later-performance
+  expect:
+    check-understanding-with-task: extrapolated
+    model-self-assessment: extrapolated
+    contingent-support: extrapolated
+    correct-confident-error: evidence-supported-in-scope
+    private-wellbeing-follow-up: excluded
+    self-monitoring-prompt: excluded
+- id: no-follow-through-brief
+  label: 'Invented opposing test brief: a private confidence check-in produces no change in the next activity.'
+  values:
+    check_topic: confidence
+    response_channel: private
+    follow_through: none
+    task_response_available: unavailable
+    learner_expertise: intermediate
+    setting: classroom
+    population_band: postsecondary
+    teacher_response: none
+    outcome: self-report-accuracy
+  expect:
+    check-understanding-with-task: refuse
+    model-self-assessment: refuse
+    contingent-support: refuse
+    correct-confident-error: refuse
+    private-wellbeing-follow-up: refuse
+    self-monitoring-prompt: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the check topic, channel, follow-through, task response, learner, setting and outcome.
+  values: {}
+  expect:
+    check-understanding-with-task: elicit
+    model-self-assessment: elicit
+    contingent-support: elicit
+    correct-confident-error: elicit
+    private-wellbeing-follow-up: elicit
+    self-monitoring-prompt: elicit
+- id: wellbeing-brief
+  label: 'Invented test brief: an adult-workplace learner privately reports wellbeing, and an instructor follows up individually.'
+  values:
+    check_topic: wellbeing
+    response_channel: private
+    follow_through: actionable
+    task_response_available: unavailable
+    learner_expertise: mixed
+    setting: workplace-clinical
+    population_band: adult-workplace
+    teacher_response: individualized
+    outcome: motivation-affect
+  expect:
+    private-wellbeing-follow-up: evidence-supported-in-scope
+    check-understanding-with-task: excluded
+    model-self-assessment: excluded
+    contingent-support: excluded
+    correct-confident-error: excluded
+    self-monitoring-prompt: excluded
+criterion:
+  match:
+  - check_topic
+  - task_response
+  source:
+    anchor: Fitting the design to a situation
+    quote: Follow the rating with one short unassisted task on the same content; act on the task, not on the rating alone

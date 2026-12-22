@@ -1,0 +1,442 @@
+# Contract view of principles/inquiry-based-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--inquiry-based-learning
+view: principle/inquiry-based-learning
+role: principle
+revision: fa0c01262fc425fbf153acab52a88032a6fed6c6
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are novices on the target relation or on the inquiry move
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: the outcome chosen (conceptual, procedural, inquiry skill, far transfer)
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - conceptual-understanding
+    - near-transfer
+    - far-transfer
+    - skill-performance
+    - delayed-retention
+    source:
+      anchor: Objective and learner-valued goal
+      quote: conceptual understanding, transfer, inquiry skill and the quality of the final explanation are different claims
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - mixed
+    - workplace-clinical
+    source:
+      anchor: Fitting the design to a situation
+      quote: The inquiry runs in a simulation or online (`online-self-paced`)
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Evidence and qualifications
+      quote: a mixed-methods synthesis of 138 studies (1984–2002) of `pre-k-12` science
+  guidance:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - low
+    - medium
+    - high
+    source:
+      anchor: Conditional relationship
+      quote: how much guidance is given and when (prompts, feedback, modelling, teacher-led explanation)
+  instruction_order:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - before
+    - after
+    - before-and-after
+    source:
+      anchor: Fitting the design to a situation
+      quote: will instruction come before the investigation or after it?
+  target_defined:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - defined
+    - missing
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Name the target before the question.
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Conditional relationship
+      quote: and the horizon
+actions:
+  teach-or-model-for-novices:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: guidance
+        in:
+        - low
+        - medium
+    source:
+      anchor: Fitting the design to a situation
+      quote: Teach or model the relation and the move before or alongside the investigation; do not leave essential content
+        to be discovered unaided.
+    evidence:
+    - claim: minimal-guidance-less-effective-for-novices
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    next_observation: Probe the key relation and the key inquiry move after teaching or modelling.
+  lower-guidance-for-expertise:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - advanced
+      - slot: guidance
+        in:
+        - medium
+        - high
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Lower the guidance: fewer prompts, no full worked solutions, a more open question; check on an unprompted task
+        that the moves really are secure first'
+    evidence:
+    - claim: worked-examples-less-effective-with-expertise
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: expertise
+        in:
+        - advanced
+    next_observation: Check on an unprompted task that the moves really are secure.
+  add-guidance-to-open-inquiry:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: guidance
+        in:
+        - low
+      - slot: setting
+        in:
+        - classroom
+        - online-self-paced
+        - online-instructor-led
+    source:
+      anchor: Fitting the design to a situation
+      quote: Add guidance (process prompts, structured steps, feedback, teacher-led explanation phases) while keeping the
+        question with the learners
+    evidence:
+    - claim: guidance-improves-inquiry-learning-outcomes
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+        - near-transfer
+        - far-transfer
+        - skill-performance
+    - claim: guidance-improves-inquiry-performance-success
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    next_observation: Observe the prompts, feedback and explanation phases used during the investigation.
+  guided-school-science:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: population_band
+        in:
+        - pre-k-12
+      - slot: setting
+        in:
+        - classroom
+      - slot: outcome
+        in:
+        - conceptual-understanding
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use guided inquiry with teacher-led phases and a synthesis that ties findings to the canonical idea
+    evidence:
+    - claim: inquiry-based-teaching-improves-science-achievement
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    - claim: teacher-guided-inquiry-outperforms-student-led
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: Assess conceptual understanding after the synthesis.
+  problem-first-followed-by-instruction:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: instruction_order
+        in:
+        - after
+        - before-and-after
+      - slot: outcome
+        in:
+        - conceptual-understanding
+        - near-transfer
+    source:
+      anchor: Fitting the design to a situation
+      quote: Follow the investigation with instruction that builds on what learners produced
+    evidence:
+    - claim: productive-failure-improves-conceptual-learning
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+        - near-transfer
+    next_observation: Record what learners produced before the instruction that follows.
+  default-inquiry-sequence:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: target_defined
+        in:
+        - defined
+      - slot: guidance
+        in:
+        - medium
+        - high
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Each step is a design proposal; the evidence for it is stated beside it, and no claim here tests the sequence
+        as a whole.
+    next_observation: Check what each learner can already do, and teach what is missing.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A learner demonstrates the selected outcome on the representative instrument at the stated horizon. This is a local
+      criterion, not a general inquiry claim.
+    records:
+    - outcome: conceptual-understanding
+      horizon: delayed
+      target_defined: defined
+  continue:
+    kind: continue
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The evidence recorded here establishes no optimal amount or form of guidance, no readiness threshold for open inquiry
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Judge the design on separate outcomes
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Withdraw guidance as learners show they can make the moves unaided
+diagnoses:
+- observation: Designs a comparison that changes several things at once
+  rivals:
+  - Missing the control-of-variables procedure
+  - holds the idea but is overloaded by the apparatus or the setting
+  - does not see the question as needing a comparison
+  discriminating: Ask the learner to judge a ready-made fair and unfair comparison (evaluation, not production); if they judge
+    correctly, reduce the apparatus demand rather than reteaching the idea.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the learner to judge a ready-made fair and unfair comparison (evaluation, not production); if they judge correctly,
+      reduce the apparatus demand rather than reteaching the idea.
+- observation: Records data accurately, but the conclusion restates a prior belief
+  rivals:
+  - No working standard for what counts as evidence
+  - a misconception resistant to one investigation
+  - the data did not discriminate between the ideas
+  discriminating: Ask what result would have changed their mind; check whether the data, as collected, could distinguish their
+    belief from the canonical one.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask what result would have changed their mind; check whether the data, as collected, could distinguish their belief
+      from the canonical one.
+- observation: Completes every guided step correctly, cannot explain or apply the idea to a new case
+  rivals:
+  - The prompts carried the reasoning (compliance, not inquiry)
+  - the idea is held but the learner lacks the language to explain it
+  - the new case differs in more than surface features
+  discriminating: Pose a changed-context question without prompts, allow an accessible response mode, and score near and far
+    transfer separately.
+  source:
+    anchor: Observation, state and explanation
+    quote: Pose a changed-context question without prompts, allow an accessible response mode, and score near and far transfer
+      separately.
+gaps:
+- The evidence recorded here establishes no optimal amount or form of guidance.
+- The evidence recorded here establishes no readiness threshold for open inquiry.
+- No claim in the wiki reports a delayed-retention outcome for inquiry.
+- The page leaves the exact comparator, learners' prior knowledge and the horizon for each study unstated in many underlying
+  studies.
+- The dose of the proposed progression from heavy guidance to prompts only and then an unprompted investigation is not established.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a pre-k-12 classroom inquiry for conceptual understanding with novice learners, low guidance,
+    and instruction after the investigation.'
+  values:
+    expertise: novice
+    knowledge_type: concept
+    outcome: conceptual-understanding
+    setting: classroom
+    population_band: pre-k-12
+    guidance: low
+    instruction_order: after
+    target_defined: defined
+    horizon: delayed
+  expect:
+    teach-or-model-for-novices: evidence-supported-in-scope
+    lower-guidance-for-expertise: excluded
+    add-guidance-to-open-inquiry: evidence-supported-in-scope
+    guided-school-science: evidence-supported-in-scope
+    problem-first-followed-by-instruction: evidence-supported-in-scope
+    default-inquiry-sequence: excluded
+- id: advanced-open-inquiry-brief
+  label: 'Invented opposing test brief: an advanced learner in a classroom inquiry, with high guidance and a near-transfer
+    outcome.'
+  values:
+    expertise: advanced
+    knowledge_type: concept
+    outcome: near-transfer
+    setting: classroom
+    population_band: postsecondary
+    guidance: high
+    instruction_order: before
+    target_defined: defined
+    horizon: immediate
+  expect:
+    teach-or-model-for-novices: excluded
+    lower-guidance-for-expertise: evidence-supported-in-scope
+    add-guidance-to-open-inquiry: excluded
+    guided-school-science: excluded
+    problem-first-followed-by-instruction: excluded
+    default-inquiry-sequence: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the learner expertise, outcome, setting, guidance, instruction order and target.
+  values: {}
+  expect:
+    teach-or-model-for-novices: elicit
+    lower-guidance-for-expertise: elicit
+    add-guidance-to-open-inquiry: elicit
+    guided-school-science: elicit
+    problem-first-followed-by-instruction: elicit
+    default-inquiry-sequence: elicit
+criterion:
+  match:
+  - outcome
+  - horizon
+  - target_defined
+  source:
+    anchor: Objective and learner-valued goal
+    quote: Choose a representative instrument, criterion, permitted resources and horizon for each outcome that matters

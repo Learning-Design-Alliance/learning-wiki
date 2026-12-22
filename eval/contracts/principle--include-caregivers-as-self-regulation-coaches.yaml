@@ -1,0 +1,477 @@
+# Contract view of principles/include-caregivers-as-self-regulation-coaches.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--include-caregivers-as-self-regulation-coaches
+view: principle/include-caregivers-as-self-regulation-coaches
+role: principle
+revision: ecc9850bd17e00f1d20682c5f66da30fbe684d0a
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: For an `adolescent` or young `adult` (roughly 14 to 25, the brief's range)
+  goal_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - metacognitive-strategy
+    - attitude-motivation
+    - complex-skill
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: a `metacognitive-strategy` and `attitude-motivation` target
+  adult_available:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - available-and-able
+    - unavailable-or-unable
+    source:
+      anchor: Fitting the design to a situation
+      quote: Which adult is present when the young person needs to regulate, and whether that adult is available and able.
+  learner_agrees:
+    dimension: valued-goal
+    premise: observation
+    field: valued_goal
+    local: true
+    domain:
+    - agrees
+    - does-not-agree
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: have they agreed to the adults being involved?
+  adult_role:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - parent-or-carer
+    - teacher
+    - mentor
+    - supervisor
+    - programme-facilitator
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 'name the one adult who is there most often and can respond in the moment: a parent or carer, a subject teacher,
+        a mentor, a supervisor.'
+  coaching_mode:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - rehearsal-and-feedback
+    - information-only
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Coach the co-regulation moves by rehearsal, not by handout.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - home
+    - classroom
+    - workplace
+    - programme
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: For each setting where the young person needs to regulate (home, class, a workplace or programme)
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - skill-performance
+    - general-achievement
+    - motivation-affect
+    - other
+    source:
+      anchor: Conditional relationship
+      quote: The outcomes in question are the young person's observed or reported regulation and conduct
+  outcome_class:
+    dimension: outcome
+    premise: choice
+    field: outcome_class
+    domain:
+    - behavioural
+    - self-report
+    - course-assessment
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: (`behavioural`, `self-report`)
+  support_arc:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - single-session
+    - weeks-with-thinning-support
+    - ongoing-booster
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Run the adult component alongside the youth programme, over weeks, with support thinning.
+  adult_use_report:
+    dimension: outcome
+    premise: observation
+    field: outcome_class
+    local: true
+    domain:
+    - reported-use
+    - no-reported-use
+    - unknown
+    source:
+      anchor: Observation, state and explanation
+      quote: an adult's account of an incident (what happened, what they did, what the young person did next)
+  young_person_response:
+    dimension: outcome
+    premise: observation
+    field: outcome_class
+    local: true
+    domain:
+    - helpful
+    - controlling
+    - unknown
+    source:
+      anchor: Observation, state and explanation
+      quote: the young person's own report of whether the adult helped
+entry:
+  all:
+  - slot: learner_age
+    in:
+    - adolescent
+    - adult
+  - slot: goal_type
+    in:
+    - metacognitive-strategy
+    - attitude-motivation
+  - slot: learner_agrees
+    in:
+    - agrees
+constraints:
+  learner-consent:
+    kind: normative
+    require:
+      slot: learner_agrees
+      in:
+      - agrees
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if the young person does not want a given adult involved, choose another (step 1) rather than proceed.
+actions:
+  choose-present-adult:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: learner_age
+        in:
+        - adolescent
+        - adult
+      - slot: adult_available
+        in:
+        - available-and-able
+      - slot: learner_agrees
+        in:
+        - agrees
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Choose the adults by where the skill must be used.
+    next_observation: Record which adult is present in the setting where the young person needs to regulate and whether the
+      young person agrees.
+  support-adult-own-regulation:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: support_arc
+      in:
+      - single-session
+      - weeks-with-thinning-support
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Start with the adult's own regulation.
+    next_observation: Ask the adult to name an early sign of stress, practise one short pause routine and write a plan for
+      the hardest moment.
+  coached-co-regulation-rehearsal:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - adult_use_report
+      - young_person_response
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: the adult reports one incident, what they did and what the young person did
+    guard:
+      all:
+      - slot: coaching_mode
+        in:
+        - rehearsal-and-feedback
+      - slot: learner_age
+        in:
+        - adolescent
+        - adult
+      - slot: learner_agrees
+        in:
+        - agrees
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 'For each move: the coach demonstrates, the adult rehearses it in a role-play of a real recent situation, gets
+        feedback, and plans one use before the next session.'
+    evidence:
+    - claim: parent-coaching-outperforms-information-only
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: learner_age
+        in:
+        - child
+    next_observation: Record one incident, what the adult did, what the young person did next, and whether the young person
+      reports that the adult helped.
+  information-only-adult-support:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      slot: coaching_mode
+      in:
+      - information-only
+    source:
+      anchor: What would revise this model?
+      quote: If information-only adult components (a handout, an evening talk) match coached ones for adults of adolescents,
+        the rehearsal step is a preference, not a requirement
+    next_observation: Check whether the adult can describe and use the move without rehearsal, and record the young person's
+      response.
+  hand-control-back:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - adult_use_report
+      - young_person_response
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: the adult cues less and asks more
+    guard:
+      all:
+      - slot: learner_age
+        in:
+        - adolescent
+        - adult
+      - slot: adult_use_report
+        in:
+        - reported-use
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Hand control back to the young person.
+    next_observation: Record what the young person does when the adult asks rather than cues, and ask the young person privately
+      what helps.
+  thin-support:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - adult_use_report
+      when: after
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: when they report using the move in most of the opportunities they log over two weeks
+    guard:
+      all:
+      - slot: support_arc
+        in:
+        - weeks-with-thinning-support
+        - ongoing-booster
+      - slot: adult_use_report
+        in:
+        - reported-use
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move an adult to the thinner support when they report using the move in most of the opportunities they log over
+        two weeks and can describe what the young person did next.
+    next_observation: Review the adult's two-week log and ask what the young person did next after the reported uses.
+exits:
+  consent-declined:
+    kind: decline
+    asserts_criterion: false
+    note: Choose another adult rather than proceed when the young person does not want a given adult involved.
+  adult-unavailable:
+    kind: alternate_route
+    asserts_criterion: false
+    note: If no adult can be reached for weeks 3–12, keep steps 2–4 as a single session and expect less.
+  continued-support:
+    kind: continue
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: Adult knowledge, adult practice, the young person's regulation with the adult present, without the adult, and in
+      the setting the young person values are separate claims.
+loop:
+  nontermination_possible: true
+  note: The page describes support continuing with boosters but gives no general stop rule.
+  stops:
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move an adult to the thinner support when they report using the move in most of the opportunities they log over
+        two weeks and can describe what the young person did next.
+diagnoses:
+- observation: Adults attend and report knowing more, but incidents do not change
+  rivals:
+  - Knowledge without practice
+  - the adults are not present at the moments that matter
+  - the moves are used but too late
+  discriminating: Ask for one incident in detail and rehearse it; check who was present in recent incidents; compare logged
+    uses with incident times.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for one incident in detail and rehearse it; check who was present in recent incidents; compare logged uses
+      with incident times.
+- observation: The adult reports using the moves; the young person says the adult "nags"
+  rivals:
+  - Moves delivered as control rather than coaching
+  - the young person's age or wishes call for less adult cueing
+  - the adult's own stress shows
+  discriminating: Ask the young person privately what helps and what does not; have the adult switch from telling to asking
+    for a week and compare.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the young person privately what helps and what does not; have the adult switch from telling to asking for a
+      week and compare.
+- observation: The young person regulates well with the adult present and not without
+  rivals:
+  - Skill carried by the adult's cues
+  - no hand-over planned
+  discriminating: Plan a week in which the adult asks rather than cues, and record what the young person does unprompted.
+  source:
+    anchor: Observation, state and explanation
+    quote: Plan a week in which the adult asks rather than cues, and record what the young person does unprompted.
+gaps:
+- No claim in this wiki tests the recommendation as such.
+- No dose for the adult component is established.
+- The page gives no general stop rule for the ongoing booster loop.
+- The page states that the present evidence establishes none of the separate claims for 14–25-year-olds.
+- The page does not provide a threshold for what counts as improved regulation, conduct or transfer.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an adolescent self-regulation programme with an available teacher, learner agreement, rehearsal
+    and feedback, and observed conduct as the outcome.'
+  values:
+    learner_age: adolescent
+    goal_type: metacognitive-strategy
+    adult_available: available-and-able
+    learner_agrees: agrees
+    adult_role: teacher
+    coaching_mode: rehearsal-and-feedback
+    setting: classroom
+    outcome: skill-performance
+    outcome_class: behavioural
+    support_arc: weeks-with-thinning-support
+    adult_use_report: reported-use
+  expect:
+    choose-present-adult: untested-default
+    support-adult-own-regulation: untested-default
+    coached-co-regulation-rehearsal: extrapolated
+    information-only-adult-support: excluded
+    hand-control-back: untested-default
+    thin-support: untested-default
+- id: no-rehearsal-brief
+  label: 'Invented opposing test brief: a young-adult workplace programme uses information only, with an available supervisor
+    and learner agreement.'
+  values:
+    learner_age: adult
+    goal_type: attitude-motivation
+    adult_available: available-and-able
+    learner_agrees: agrees
+    adult_role: supervisor
+    coaching_mode: information-only
+    setting: workplace
+    outcome: motivation-affect
+    outcome_class: self-report
+    support_arc: single-session
+  expect:
+    choose-present-adult: untested-default
+    support-adult-own-regulation: untested-default
+    coached-co-regulation-rehearsal: excluded
+    information-only-adult-support: untested-default
+    hand-control-back: elicit
+    thin-support: excluded
+- id: no-consent-brief
+  label: 'Invented opposing test brief: the young person does not agree to the named adult''s involvement.'
+  values:
+    learner_age: adolescent
+    goal_type: metacognitive-strategy
+    adult_available: available-and-able
+    learner_agrees: does-not-agree
+    adult_role: parent-or-carer
+    coaching_mode: rehearsal-and-feedback
+    setting: home
+    support_arc: weeks-with-thinning-support
+  expect:
+    choose-present-adult: refuse
+    support-adult-own-regulation: refuse
+    coached-co-regulation-rehearsal: refuse
+    information-only-adult-support: refuse
+    hand-control-back: refuse
+    thin-support: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner age, goal, adult availability, learner agreement, coaching mode and support
+    arc.
+  values: {}
+  expect:
+    choose-present-adult: elicit
+    support-adult-own-regulation: elicit
+    coached-co-regulation-rehearsal: elicit
+    information-only-adult-support: elicit
+    hand-control-back: elicit
+    thin-support: elicit

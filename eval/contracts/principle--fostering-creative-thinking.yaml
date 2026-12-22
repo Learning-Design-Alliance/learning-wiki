@@ -1,0 +1,452 @@
+# Contract view of principles/fostering-creative-thinking.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--fostering-creative-thinking
+view: principle/fostering-creative-thinking
+role: principle
+revision: 4515974d641325ed4392614a5ec11edb0248a5b7
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `novice` in the content
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `child` (primary age)
+  creative_goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - idea-generation
+    - product-creation
+    source:
+      anchor: Objective and learner-valued goal
+      quote: The designer's objective is usually stated as a capability
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - skill-performance
+    - motivation-affect
+    - persistence
+    - near-transfer
+    - delayed-retention
+    source:
+      anchor: Conditional relationship
+      quote: to yield more and more varied ideas during the activity (`skill-performance`, measured as fluency and originality)
+  evaluation_during_generation:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - expected
+    - absent
+    source:
+      anchor: Conditional relationship
+      quote: on whether evaluation is expected during the activity
+  reward_contingency:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - none
+    - participation
+    - idea-production
+    source:
+      anchor: Conditional relationship
+      quote: on what any reward is contingent on
+  ai_available:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Fitting the design to a situation
+      quote: What help is available while generating
+  later_help:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Fitting the design to a situation
+      quote: will they have them when it counts?
+  prompt_type:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - many-answers
+    - single-answer
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Pose an open prompt with many acceptable answers.
+  learner_response:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - few-ideas
+    - many-ideas
+    source:
+      anchor: Observation, state and explanation
+      quote: What can be observed is what a learner produces under stated conditions
+constraints:
+  protected-generation:
+    kind: normative
+    require:
+      slot: evaluation_during_generation
+      in:
+      - absent
+    source:
+      anchor: Conditional relationship
+      quote: The claim is that they should not occupy the same minutes as generation.
+  no-grading-generation:
+    kind: normative
+    require:
+      slot: reward_contingency
+      in:
+      - none
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: do not grade the ideas produced in a generation session.
+actions:
+  teach-content-first:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: expertise
+      in:
+      - novice
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Teach the content first, then play with it.
+    next_observation: Ask learners to name several features or uses of the objects involved.
+  explicit-strategy-instruction:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - intermediate
+        - advanced
+      - slot: prompt_type
+        in:
+        - many-answers
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Before the first such prompt in a unit, teach the generating strategies explicitly
+    evidence:
+    - claim: strategy-instruction-improves-divergent-thinking
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: Have learners check their own lists against the strategies.
+  open-prompt-generation:
+    status: untested
+    roles:
+    - instructional
+    observation:
+      reads:
+      - prompt_type
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: What can be observed is what a learner produces under stated conditions
+    guard:
+      slot: prompt_type
+      in:
+      - many-answers
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Give 5–8 minutes of individual, silent generation with a goal of quantity
+    next_observation: Record the number of ideas, how many distinct categories they fall into, and how far each is from the
+      commonest answers in the group.
+  protect-generation-from-evaluation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: evaluation_during_generation
+        in:
+        - absent
+      - slot: creative_goal
+        in:
+        - idea-generation
+        - product-creation
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Keep judging out of the generating minutes.
+    evidence:
+    - claim: anonymity-mitigates-evaluation-apprehension
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+        - motivation-affect
+    - claim: grading-harms-maker-education-outcomes
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+        - motivation-affect
+    next_observation: Compare output in anonymous and named rounds on matched prompts.
+  think-first-before-ai:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: ai_available
+        in:
+        - available
+      - slot: later_help
+        in:
+        - unavailable
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Own ideas before AI.
+    evidence:
+    - claim: regulated-ai-outperforms-independent-originality
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - near-transfer
+    - claim: chatgpt-free-use-originality-gains-vanish-unassisted
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - near-transfer
+    next_observation: Judge readiness on a later task done without the tool.
+  gap-before-choosing:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    guard:
+      slot: creative_goal
+      in:
+      - product-creation
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Where learners must pick their own best idea, put a short unrelated task (another activity, a break) between
+        generating and choosing
+    evidence:
+    - claim: unconscious-thought-improves-most-creative-idea-selection-exp1
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    - claim: unconscious-thought-improves-most-and-least-creative-selection-exp2
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    next_observation: Ask for the choice again after an unrelated activity.
+  reward-for-ideas:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      slot: reward_contingency
+      in:
+      - idea-production
+    source:
+      anchor: Fitting the design to a situation
+      quote: if a reward is kept, tie it to producing ideas and expect a higher count during the session, not lasting interest
+    evidence:
+    - claim: concrete-reward-increases-mean-ideational-fluency
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    next_observation: Offer the activity again as a free choice with no reward and record who takes it up.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A later unaided task or a locally defined creative-performance criterion; no claim in the wiki tests the relationship
+      as a whole.
+    records:
+    - later_help: unavailable
+  continue-generation:
+    kind: continue
+    asserts_criterion: false
+  alternate-route:
+    kind: alternate_route
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page gives untested quantities and proposals but no general stop rule for repeated generation, convergence and
+    observation.
+diagnoses:
+- observation: Very few ideas
+  rivals:
+  - Little knowledge of the objects
+  - fear of being judged
+  - unused to open tasks and waiting for the right answer
+  - tired or disengaged
+  discriminating: Repeat with an everyday object and anonymous collection; if output rises, knowledge or fear was the limit,
+    not willingness.
+  source:
+    anchor: Observation, state and explanation
+    quote: Repeat with an everyday object and anonymous collection; if output rises, knowledge or fear was the limit, not
+      willingness.
+- observation: Many ideas, all variants of one use or one category
+  rivals:
+  - Functional fixedness or a set framing
+  - the prompt's wording suggests one category
+  discriminating: Ask what they assumed the object or rule is for, then count categories in a second round.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask what they assumed the object or rule is for, then count categories in a second round.
+- observation: Highly original work with AI, ordinary work without it
+  rivals:
+  - The tool supplied the novelty
+  - the learner has not built the habit of generating first
+  discriminating: Give a matched task without the tool after a think-first round.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a matched task without the tool after a think-first round.
+gaps:
+- No claim in the wiki tests this relationship as a whole.
+- The minutes in the open-prompt proposal are untested.
+- The page gives no general stop rule for repeated generation and convergence.
+- None measures creative output months later.
+- The delay between AI-assisted and unassisted tasks is not stated on the claim pages.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: intermediate secondary learners use many-answer prompts without evaluation during generation;
+    AI is available but later readiness is unaided.'
+  values:
+    expertise: intermediate
+    population_band: pre-k-12
+    creative_goal: idea-generation
+    outcome: near-transfer
+    evaluation_during_generation: absent
+    reward_contingency: none
+    ai_available: available
+    later_help: unavailable
+    prompt_type: many-answers
+  expect:
+    teach-content-first: excluded
+    explicit-strategy-instruction: evidence-supported-in-scope
+    open-prompt-generation: untested-default
+    protect-generation-from-evaluation: extrapolated
+    think-first-before-ai: evidence-supported-in-scope
+    gap-before-choosing: excluded
+    reward-for-ideas: excluded
+- id: evaluated-rewarded-brief
+  label: 'Invented opposing test brief: novice children generate ideas while evaluation is expected and rewards are contingent
+    on producing ideas.'
+  values:
+    expertise: novice
+    population_band: pre-k-12
+    creative_goal: idea-generation
+    outcome: skill-performance
+    evaluation_during_generation: expected
+    reward_contingency: idea-production
+    ai_available: unavailable
+    later_help: available
+    prompt_type: many-answers
+  expect:
+    teach-content-first: refuse
+    explicit-strategy-instruction: refuse
+    open-prompt-generation: refuse
+    protect-generation-from-evaluation: refuse
+    think-first-before-ai: refuse
+    gap-before-choosing: refuse
+    reward-for-ideas: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, goal, outcome, evaluation, reward, help and prompt conditions.
+  values: {}
+  expect:
+    teach-content-first: elicit
+    explicit-strategy-instruction: elicit
+    open-prompt-generation: elicit
+    protect-generation-from-evaluation: elicit
+    think-first-before-ai: elicit
+    gap-before-choosing: elicit
+    reward-for-ideas: elicit

@@ -1,0 +1,536 @@
+# Contract view of principles/intermediate-difficulty.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--intermediate-difficulty
+view: principle/intermediate-difficulty
+role: principle
+revision: 627c886ebaf6e48d9f77e2d5d847eea1dfe5c8b3
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  current_level_known:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - known
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: how will the learner's current level be known (a pretest, performance on recent tasks, their own judgement)?
+  prior_response:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    local: true
+    domain:
+    - can-respond
+    - cannot-respond
+    source:
+      anchor: Conditional relationship
+      quote: helps only when the learner has the knowledge to respond to it
+  recent_performance:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - consistent-success
+    - repeated-failure
+    - mixed
+    source:
+      anchor: Default design, while the target level is untested
+      quote: step up after consistent success, step down after repeated failure
+  difficulty_setter:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - system
+    - teacher
+    - learner
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'who sets the difficulty: the system, the teacher, or the learner?'
+  adaptation_size:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - small
+    - large
+    source:
+      anchor: Fitting the design to a situation
+      quote: Make the adjustment large enough to be felt
+  target_success_rate:
+    dimension: outcome
+    premise: choice
+    field: score_range
+    local: true
+    domain:
+    - chosen
+    - not-chosen
+    source:
+      anchor: Default design, while the target level is untested
+      quote: 'Target success rate: untested.'
+  goal_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Fitting the design to a situation
+      quote: is the goal retention and transfer later, or performance during practice?
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - near-transfer
+    source:
+      anchor: Conditional relationship
+      quote: Desirable difficulties make practice feel harder and slower now for better retention later
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are in lower-track schools or have weaker learning profiles
+  learner_interest:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    local: true
+    domain:
+    - low-interest
+    - not-low-interest
+    source:
+      anchor: Fitting the design to a situation
+      quote: Vocational students with low interest in the subject
+  learner_choice:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - chooses-easiest
+    - chooses-intermediate-or-harder
+    source:
+      anchor: Observation, state and explanation
+      quote: Chooses the easiest option when given a choice
+constraints:
+  learner-can-respond:
+    kind: normative
+    require:
+      slot: prior_response
+      in:
+      - can-respond
+    source:
+      anchor: Default design, while the target level is untested
+      quote: do not raise difficulty by removing support from learners who cannot yet answer
+actions:
+  adapt-to-recent-performance:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - recent_performance
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the target level is untested
+        quote: Choose the next task from recent performance
+    guard:
+      all:
+      - slot: difficulty_setter
+        in:
+        - system
+        - teacher
+      - slot: recent_performance
+        in:
+        - consistent-success
+        - repeated-failure
+      - slot: current_level_known
+        in:
+        - known
+    source:
+      anchor: Fitting the design to a situation
+      quote: Adapt difficulty to recent correctness, and expect it to narrow the spread of correctness across learners
+    evidence:
+    - claim: adaptation-balances-outcome-variance-across-learners
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    next_observation: Record performance at a stated difficulty with the support given.
+  adapt-for-lower-track-learners:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: population_band
+        in:
+        - pre-k-12
+      - slot: difficulty_setter
+        in:
+        - system
+        - teacher
+    source:
+      anchor: Fitting the design to a situation
+      quote: Adaptive task difficulty is more likely to pay off for them than for the whole class
+    evidence:
+    - claim: adaptive-task-difficulty-benefits-nonacademic-track
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    - claim: adaptive-task-difficulty-benefits-unfavorable-profile
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: Judge it on learning, not only on in-practice correctness.
+  use-desirable-difficulties-for-retention:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: goal_horizon
+        in:
+        - delayed
+      - slot: outcome
+        in:
+        - delayed-retention
+      - slot: prior_response
+        in:
+        - can-respond
+    source:
+      anchor: Fitting the design to a situation
+      quote: Add desirable difficulties (retrieval practice, spacing) even though practice feels harder
+    evidence:
+    - claim: desirable-difficulties-enhance-learning
+      marker: +S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - delayed-retention
+    - claim: desirable-difficulty-enhances-long-term-retention
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - delayed-retention
+    next_observation: Compare a delayed test with the practice record before lowering difficulty.
+  support-before-difficulty:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: prior_response
+        in:
+        - cannot-respond
+      - slot: difficulty_setter
+        in:
+        - system
+        - teacher
+    source:
+      anchor: Fitting the design to a situation
+      quote: Give more support first; a difficulty becomes undesirable when the learner cannot respond successfully
+    evidence:
+    - claim: desirable-difficulties-depend-on-prior-learning
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - delayed-retention
+    next_observation: A check of the prerequisite
+  make-adaptation-large-enough:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: adaptation_size
+        in:
+        - small
+      - slot: difficulty_setter
+        in:
+        - system
+        - teacher
+    source:
+      anchor: Fitting the design to a situation
+      quote: Make the adjustment large enough to be felt; minor adaptations had no motivational effect
+    evidence:
+    - claim: difficulty-adaptation-strength-threshold-boundary-condition
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    - claim: difficulty-adaptation-perceived-difficulty-changes
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    next_observation: Ask how hard learners find the task or measure their motivation.
+  choose-current-level:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      slot: current_level_known
+      in:
+      - unknown
+    source:
+      anchor: Default design, while the target level is untested
+      quote: Find the current level before practice. A short pretest or the first few tasks at varied difficulty. Untested
+        as a procedure
+    next_observation: A short pretest or the first few tasks at varied difficulty.
+  set-untested-success-rate:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: target_success_rate
+      in:
+      - not-chosen
+    source:
+      anchor: Default design, while the target level is untested
+      quote: 'Target success rate: untested. The claims here give no rate'
+    next_observation: Judge the chosen rate against the learners' delayed results.
+  leave-progression-control-to-learner:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_choice
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: Chooses the easiest option when given a choice
+    guard:
+      all:
+      - slot: difficulty_setter
+        in:
+        - learner
+      - slot: outcome
+        in:
+        - near-transfer
+    source:
+      anchor: Fitting the design to a situation
+      quote: Leave some control of progression to the learner; system-controlled adaptation does not necessarily yield more
+        transfer
+    evidence:
+    - claim: system-control-not-superior-transfer
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - near-transfer
+    next_observation: Ask what they expect to happen at the harder level; offer an intermediate step.
+exits:
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Progression continues while the target level is being adjusted.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The page does not state a success-rate threshold or a number of tasks.
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page gives no stop rule for the sequence of adapting difficulty across sessions; target success rate and number
+    of tasks are untested.
+diagnoses:
+- observation: Near-perfect and fast on every task
+  rivals:
+  - Tasks too easy
+  - already mastered
+  - tasks testing recall of the examples
+  discriminating: An unsupported changed task one step harder
+  source:
+    anchor: Observation, state and explanation
+    quote: An unsupported changed task one step harder
+- observation: Repeated failures, long pauses or quitting
+  rivals:
+  - Too hard
+  - missing prerequisite
+  - anxiety
+  - disengagement
+  discriminating: A step down in difficulty with the same content, and a check of the prerequisite
+  source:
+    anchor: Observation, state and explanation
+    quote: A step down in difficulty with the same content, and a check of the prerequisite
+- observation: Slow and error-prone in practice, better at a delayed test
+  rivals:
+  - A desirable difficulty working as intended
+  - another explanation not elicited by the page
+  discriminating: Compare a delayed test with the practice record before lowering difficulty
+  source:
+    state: assumption
+    note: 'The page''s table lists only "A desirable difficulty working as intended" as the plausible explanation for this
+      observation; the second rival is not elicited by the page. The page says: "Slow and error-prone in practice, better
+      at a delayed test".'
+- observation: Chooses the easiest option when given a choice
+  rivals:
+  - Anxiety or avoidance
+  - low interest
+  - accurate self-assessment
+  discriminating: Ask what they expect to happen at the harder level; offer an intermediate step
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask what they expect to happen at the harder level; offer an intermediate step
+gaps:
+- 'No target success rate: the page says, "Target success rate: untested."'
+- 'No number of tasks: the page says, "none tests a target success rate or a number of tasks".'
+- 'No direct comparison of intermediate difficulty with fixed easy and fixed hard tasks: "None compares intermediate difficulty
+  with fixed easy and fixed hard tasks directly".'
+- 'No tested threshold for when a learner can respond: "not a tested threshold".'
+- No stop rule for progression across sessions; the schedule is "Untested as a schedule".
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a postsecondary learner can respond, recent performance shows consistent success, the system
+    adapts difficulty, and delayed retention is the outcome.'
+  values:
+    current_level_known: known
+    prior_response: can-respond
+    recent_performance: consistent-success
+    difficulty_setter: system
+    adaptation_size: large
+    target_success_rate: chosen
+    goal_horizon: delayed
+    outcome: delayed-retention
+    population_band: postsecondary
+    learner_interest: not-low-interest
+    learner_choice: chooses-intermediate-or-harder
+  expect:
+    adapt-to-recent-performance: extrapolated
+    adapt-for-lower-track-learners: excluded
+    use-desirable-difficulties-for-retention: evidence-supported-in-scope
+    support-before-difficulty: excluded
+    make-adaptation-large-enough: excluded
+    choose-current-level: excluded
+    set-untested-success-rate: excluded
+    leave-progression-control-to-learner: excluded
+- id: opposing-brief
+  label: 'Invented opposing test brief: a young primary mathematics learner has repeated failures and cannot yet respond to
+    the difficulty.'
+  values:
+    current_level_known: known
+    prior_response: cannot-respond
+    recent_performance: repeated-failure
+    difficulty_setter: system
+    adaptation_size: small
+    target_success_rate: chosen
+    goal_horizon: immediate
+    outcome: immediate-performance
+    population_band: pre-k-12
+    learner_interest: not-low-interest
+    learner_choice: chooses-easiest
+  expect:
+    adapt-to-recent-performance: refuse
+    adapt-for-lower-track-learners: refuse
+    use-desirable-difficulties-for-retention: refuse
+    support-before-difficulty: refuse
+    make-adaptation-large-enough: refuse
+    choose-current-level: refuse
+    set-untested-success-rate: refuse
+    leave-progression-control-to-learner: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner's current level, response capacity, recent performance, difficulty setter,
+    goal horizon and outcome.
+  values: {}
+  expect:
+    adapt-to-recent-performance: elicit
+    adapt-for-lower-track-learners: elicit
+    use-desirable-difficulties-for-retention: elicit
+    support-before-difficulty: elicit
+    make-adaptation-large-enough: elicit
+    choose-current-level: elicit
+    set-untested-success-rate: elicit
+    leave-progression-control-to-learner: elicit
+- id: self-controlled-transfer-brief
+  label: 'Invented test brief: a learner chooses task difficulty in self-paced practice and the goal is transfer.'
+  values:
+    current_level_known: known
+    prior_response: can-respond
+    recent_performance: mixed
+    difficulty_setter: learner
+    adaptation_size: large
+    target_success_rate: chosen
+    goal_horizon: delayed
+    outcome: near-transfer
+    population_band: adult-workplace
+    learner_interest: not-low-interest
+    learner_choice: chooses-easiest
+  expect:
+    adapt-to-recent-performance: excluded
+    adapt-for-lower-track-learners: excluded
+    use-desirable-difficulties-for-retention: excluded
+    support-before-difficulty: excluded
+    make-adaptation-large-enough: excluded
+    choose-current-level: excluded
+    set-untested-success-rate: excluded
+    leave-progression-control-to-learner: evidence-supported-in-scope

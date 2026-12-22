@@ -1,0 +1,416 @@
+# Contract view of principles/flipped-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--flipped-learning
+view: principle/flipped-learning
+role: principle
+revision: 42a4a39a1fffe310fceb68ef8e3c82339e4340ab
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: a `novice` facing material with many interacting parts may need the explanation live
+  first_exposure_location:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    local: true
+    domain:
+    - before-live-session
+    - during-live-session
+    source:
+      anchor: Conditional relationship
+      quote: where the learner's first exposure to new material happens
+  preparation_happens:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - happens
+    - does-not-happen
+    source:
+      anchor: Conditional relationship
+      quote: Preparation actually happens
+  material_self_explanatory:
+    dimension: goal
+    premise: context
+    field: element_interactivity
+    domain:
+    - low
+    - high
+    source:
+      anchor: Conditional relationship
+      quote: The pre-class material can be understood without a teacher
+  live_use:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - application-with-feedback
+    - exposition
+    - review
+    source:
+      anchor: Conditional relationship
+      quote: The live time is used for application with feedback
+  learner_access:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - reachable
+    - not-reachable
+    source:
+      anchor: Conditional relationship
+      quote: Learners can reach the material
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: undergraduates in a health-professions programme
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - general-achievement
+    - conceptual-understanding
+    - delayed-retention
+    - learning-time
+    source:
+      anchor: Conditional relationship
+      quote: better course outcomes (`course-assessment`, `general-achievement`, `conceptual-understanding`)
+  preparation_time:
+    dimension: conditions
+    premise: observation
+    field: duration
+    local: true
+    domain:
+    - within-budget
+    - above-budget
+    source:
+      anchor: Default design
+      quote: keep total home time near what the course asked before the flip
+constraints:
+  reachable-material:
+    kind: normative
+    require:
+      slot: learner_access
+      in:
+      - reachable
+    source:
+      anchor: Conditional relationship
+      quote: Learners can reach the material (device, connection, time and a place to study outside class).
+  self-followable-first-exposure:
+    kind: normative
+    require:
+      slot: material_self_explanatory
+      in:
+      - low
+    source:
+      anchor: Conditional relationship
+      quote: The pre-class material can be understood without a teacher
+actions:
+  move-first-exposure-before-session:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - intermediate
+        - advanced
+        - mixed
+      - slot: material_self_explanatory
+        in:
+        - low
+      - slot: preparation_happens
+        in:
+        - happens
+      - slot: live_use
+        in:
+        - application-with-feedback
+      - slot: learner_access
+        in:
+        - reachable
+    source:
+      anchor: Conditional relationship
+      quote: moving that first exposure before the live session and spending the freed session on application with feedback
+    evidence:
+    - claim: flipped-classroom-improves-academic-performance-hpe
+      marker: +M
+      anchor: Conditional relationship
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    - claim: flipped-classroom-performance-sensitivity-imputed-data
+      marker: +M
+      anchor: Conditional relationship
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    next_observation: Record preparation, the opening-check response, application work and the unaided exit item.
+  use-live-application-with-feedback:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: live_use
+        in:
+        - application-with-feedback
+      - slot: preparation_happens
+        in:
+        - happens
+    source:
+      anchor: Default design
+      quote: Spend most of the live session on application with feedback.
+    evidence:
+    - claim: active-learning-improves-exam-performance
+      marker: +S
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - general-achievement
+        - conceptual-understanding
+    - claim: ptfc-beats-cfc-conceptual-understanding
+      marker: +M
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+    next_observation: Collect what each learner or group produces and give a cue first, then a hint, then a demonstration
+      of the step.
+  opening-preparation-check:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - preparation_happens
+      when: during
+      reactive: true
+      source:
+        anchor: Default design
+        quote: Open each live session with a short individual check on the pre-class material
+    guard:
+      all:
+      - slot: preparation_happens
+        in:
+        - happens
+        - does-not-happen
+      - slot: live_use
+        in:
+        - application-with-feedback
+    source:
+      anchor: Default design
+      quote: Make the preparation visibly matter, and check it at the start.
+    evidence:
+    - claim: classroom-quizzing-improves-exam-performance-across-grades-and-content
+      marker: +M
+      anchor: Default design
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - general-achievement
+    - claim: pretesting-enhances-learning
+      marker: +M
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - delayed-retention
+    next_observation: Use the check results to start the first task and clarify only what the check shows.
+  keep-home-time-within-budget:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    guard:
+      slot: preparation_time
+      in:
+      - above-budget
+    source:
+      anchor: Default design
+      quote: Count the home time and keep it within budget.
+    next_observation: Record the minutes the pre-class work takes and compare total home time with what the course asked before
+      the flip.
+  in-class-flip:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: preparation_happens
+        in:
+        - does-not-happen
+      - slot: learner_access
+        in:
+        - not-reachable
+    source:
+      anchor: Default design
+      quote: give the first 10–15 minutes of the session to the pre-class material in class
+    next_observation: Check understanding of the material introduced in class before application.
+exits:
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue to application and feedback.
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: An unaided exit item met the local criterion; this is not a mastery claim.
+    records:
+    - preparation_happens: happens
+      live_use: application-with-feedback
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use the in-class route when preparation cannot be assumed.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page says that 'Prepared', 'engaged', 'self-regulating' and 'understands' are inferences.
+loop:
+  nontermination_possible: true
+  note: The page describes an arc across sessions but gives no general stop rule for the flipped-learning cycle.
+diagnoses:
+- observation: Many learners arrive without having done the pre-class work
+  rivals:
+  - No time or access
+  - previous sessions did not use the preparation
+  - the material is too long or too hard
+  - they expect the teacher to re-teach it
+  discriminating: Check completion by learner against access and schedules; ask, privately, why; see whether completion rises
+    after a session visibly built on the preparation.
+  source:
+    anchor: Observation, state and explanation
+    quote: Check completion by learner against access and schedules; ask, privately, why; see whether completion rises after
+      a session visibly built on the preparation.
+- observation: Learners watched the video but fail the opening check
+  rivals:
+  - The video did not teach enough for learners to follow alone
+  - the check asks for more than the video showed
+  - learners watched without attending
+  discriminating: Ask one learner to explain the first step aloud; compare check scores of those who answered the embedded
+    questions with those who skipped them.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask one learner to explain the first step aloud; compare check scores of those who answered the embedded questions
+      with those who skipped them.
+- observation: Pass the opening check, but stall on the application task
+  rivals:
+  - The gap is in applying, not knowing
+  - the task jumps too far beyond the material
+  - group work hides who can do it
+  discriminating: Give a closer intermediate item with a hint; record who produced each part of the group's work.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a closer intermediate item with a hint; record who produced each part of the group's work.
+- observation: Exit items are fine, but course exam scores do not move
+  rivals:
+  - The exit items are closer to the session than the exam
+  - the exam measures something the sessions do not practise
+  - too little application time
+  discriminating: Compare exit items with exam items for alignment; record the minutes of application in each session.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare exit items with exam items for alignment; record the minutes of application in each session.
+gaps:
+- No claim here tests flipped learning with home time held equal.
+- The horizon recorded in the evidence is the end of a course; durable retention is not established here.
+- The minutes are an untested proposal.
+- The arc and its thresholds are untested proposals.
+- The page gives no general stop rule for the flipped-learning cycle.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: intermediate postsecondary learners can prepare, the material is self-followable, live time
+    is application with feedback, and home time is within budget.'
+  values:
+    learner_expertise: intermediate
+    first_exposure_location: before-live-session
+    preparation_happens: happens
+    material_self_explanatory: low
+    live_use: application-with-feedback
+    learner_access: reachable
+    population_band: postsecondary
+    outcome: general-achievement
+    preparation_time: within-budget
+  expect:
+    move-first-exposure-before-session: evidence-supported-in-scope
+    use-live-application-with-feedback: evidence-supported-in-scope
+    opening-preparation-check: evidence-supported-in-scope
+    keep-home-time-within-budget: excluded
+    in-class-flip: excluded
+- id: opposing-brief
+  label: 'Invented opposing test brief: novice learners face highly interactive material, preparation does not happen, and
+    the live session is exposition.'
+  values:
+    learner_expertise: novice
+    first_exposure_location: during-live-session
+    preparation_happens: does-not-happen
+    material_self_explanatory: high
+    live_use: exposition
+    learner_access: reachable
+    population_band: postsecondary
+    outcome: general-achievement
+    preparation_time: above-budget
+  expect:
+    move-first-exposure-before-session: refuse
+    use-live-application-with-feedback: refuse
+    opening-preparation-check: refuse
+    keep-home-time-within-budget: refuse
+    in-class-flip: refuse
+- id: withheld-brief
+  label: Invented test brief withholding preparation, material difficulty, live use, access, population and outcome.
+  values: {}
+  expect:
+    move-first-exposure-before-session: elicit
+    use-live-application-with-feedback: elicit
+    opening-preparation-check: elicit
+    keep-home-time-within-budget: elicit
+    in-class-flip: elicit

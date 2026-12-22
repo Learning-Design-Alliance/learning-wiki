@@ -1,0 +1,575 @@
+# Contract view of principles/mnemonic-device.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--mnemonic-device
+view: principle/mnemonic-device
+role: principle
+revision: 5b81e006b10e7f18e7e8ec396f4306906ad02871
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  target_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    source:
+      anchor: Conditional relationship
+      quote: the factual layer under a `concept` or `procedure`
+  material_structure:
+    dimension: goal
+    premise: context
+    field: element_interactivity
+    local: true
+    domain:
+    - arbitrary
+    - meaningful-structure
+    source:
+      anchor: Conditional relationship
+      quote: whether the material is really arbitrary to this learner
+  learner_expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: a `novice` on that content
+  disability_status:
+    dimension: learner-state
+    premise: context
+    field: learner_start
+    local: true
+    domain:
+    - mild-disability
+    - no-identified-disability
+    source:
+      anchor: Conditional relationship
+      quote: students with learning and behaviour problems and mild disabilities
+  cue_knowledge:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - knows-cue-words
+    - does-not-know-cue-words
+    source:
+      anchor: Conditional relationship
+      quote: whether the learner knows the words and images the cue is built from
+  recall_state:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - unreliable
+    - reliable
+    source:
+      anchor: Conditional relationship
+      quote: who cannot yet retrieve it reliably
+  intended_outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - conceptual-understanding
+    - far-transfer
+    - skill-performance
+    source:
+      anchor: Conditional relationship
+      quote: The expected gain is in recall.
+  cue_source:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - supplied
+    - learner-made
+    source:
+      anchor: Default design
+      quote: Supply the mnemonic early; let learners build their own later.
+  retrieval_prompt:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - cue
+    - item-prompt
+    source:
+      anchor: Default design
+      quote: Practise recall from the cue, then without it.
+  spaced_review:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - across-sessions
+    - single-session
+    source:
+      anchor: Default design
+      quote: Bring the items back across sessions.
+  task_use:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - uses-items
+    - does-not-use-items
+    source:
+      anchor: Default design
+      quote: Use the items in a task that needs them.
+  time_budget:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Fitting the design to a situation
+      quote: How much time there is, and what else could use it.
+constraints:
+  recall_target-required:
+    kind: normative
+    require:
+      slot: target_type
+      in:
+      - verbal-association
+      - concept
+      - procedure
+    source:
+      anchor: Default design
+      quote: Use one for content the learner must recall that has no meaningful structure for them yet
+  understanding-boundary:
+    kind: normative
+    require:
+      slot: intended_outcome
+      in:
+      - immediate-performance
+      - delayed-retention
+      - skill-performance
+    source:
+      anchor: Conditional relationship
+      quote: It is not expected to produce understanding of how the items relate, or transfer
+  cue-meaning-mapping:
+    kind: normative
+    require:
+      slot: cue_knowledge
+      in:
+      - knows-cue-words
+    source:
+      anchor: Default design
+      quote: say which part of the cue stands for which item
+actions:
+  teach-supplied-mnemonic:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - target_type
+      - material_structure
+      - learner_expertise
+      - disability_status
+      - recall_state
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: Use supplied mnemonics (keyword images, letter strategies) taught explicitly, with cued and uncued recall each
+          session
+    guard:
+      all:
+      - slot: target_type
+        in:
+        - verbal-association
+        - concept
+        - procedure
+      - slot: material_structure
+        in:
+        - arbitrary
+      - slot: learner_expertise
+        in:
+        - novice
+      - slot: disability_status
+        in:
+        - mild-disability
+      - slot: recall_state
+        in:
+        - unreliable
+    source:
+      anchor: Default design
+      quote: 'Evidence: mnemonic instruction improved recall of facts and word meanings for students with mild disabilities'
+    evidence:
+    - claim: mnemonic-instruction-improves-recall-for-students-with-disabilities
+      marker: +S
+      anchor: Default design
+      contrast: causal
+      scope:
+        all:
+        - slot: disability_status
+          in:
+          - mild-disability
+        - slot: intended_outcome
+          in:
+          - immediate-performance
+    next_observation: Ask the learner to unpack the cue once and then recall the items from the cue.
+  skip-for-reliable-learner:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    observation:
+      reads:
+      - recall_state
+      - material_structure
+      - learner_expertise
+      when: before
+      reactive: true
+      source:
+        anchor: Default design
+        quote: if the learner already recalls the items, skip the mnemonic and go to spaced retrieval and use.
+    guard:
+      all:
+      - slot: recall_state
+        in:
+        - reliable
+      - slot: material_structure
+        in:
+        - arbitrary
+        - meaningful-structure
+    source:
+      anchor: Default design
+      quote: if the learner already recalls the items, skip the mnemonic and go to spaced retrieval and use.
+    next_observation: Give a spaced retrieval prompt and observe use of the items.
+  teach-reason-before-cue:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: material_structure
+        in:
+        - meaningful-structure
+      - slot: intended_outcome
+        in:
+        - conceptual-understanding
+        - far-transfer
+    source:
+      anchor: Default design
+      quote: Where the order or grouping follows from a reason the learner can understand, teach the reason first.
+    next_observation: Ask the learner to explain the reason behind the order or grouping.
+  practise-cued-then-uncued-recall:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - retrieval_prompt
+      - cue_knowledge
+      - recall_state
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: which cue or prompt was shown, which items came back and in what order
+    guard:
+      all:
+      - slot: recall_state
+        in:
+        - unreliable
+      - slot: cue_knowledge
+        in:
+        - knows-cue-words
+      - slot: retrieval_prompt
+        in:
+        - cue
+        - item-prompt
+    source:
+      anchor: Default design
+      quote: give the cue, ask for the items; then give the item prompt (the term), ask for the meaning with no cue shown
+    next_observation: Record recall with the cue and recall with the item prompt separately.
+  space-recall-reviews:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: spaced_review
+        in:
+        - across-sessions
+      - slot: intended_outcome
+        in:
+        - delayed-retention
+    source:
+      anchor: Default design
+      quote: Bring the items back across sessions.
+    evidence:
+    - claim: spaced-practice-improves-retention
+      marker: +S
+      anchor: Default design
+      contrast: causal
+      scope:
+        all:
+        - slot: intended_outcome
+          in:
+          - delayed-retention
+        - slot: spaced_review
+          in:
+          - across-sessions
+    next_observation: Use the item prompt at a later review and record whether the learner recalls without the cue.
+  use-items-in-task:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: task_use
+        in:
+        - uses-items
+      - slot: intended_outcome
+        in:
+        - skill-performance
+        - conceptual-understanding
+        - far-transfer
+    source:
+      anchor: Default design
+      quote: set a task in which the recalled items must be used
+    next_observation: Observe whether the learner uses the recalled items correctly in a changed task.
+  retire-cue-after-spaced-success:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - retrieval_prompt
+      - spaced_review
+      - recall_state
+      when: after
+      reactive: true
+      source:
+        anchor: Default design
+        quote: When the learner recalls an item without the cue on two consecutive spaced reviews, stop prompting the cue
+    guard:
+      all:
+      - slot: spaced_review
+        in:
+        - across-sessions
+      - slot: retrieval_prompt
+        in:
+        - item-prompt
+      - slot: recall_state
+        in:
+        - reliable
+    source:
+      anchor: Default design
+      quote: stop prompting the cue; keep it available as a fallback
+    next_observation: Check recall with the item prompt while keeping the cue available as a fallback.
+exits:
+  recalled_without_cue:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local criterion for cue retirement, not understanding or transfer.
+    records:
+    - retrieval_prompt: item-prompt
+      spaced_review: across-sessions
+      recall_state: reliable
+  recall_with_cue_only:
+    kind: continue
+    asserts_criterion: false
+    note: Cue-supported recall does not establish recall without the cue.
+  use_without_understanding:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Recall is present, but the learner needs teaching of the relation or use.
+  time_unavailable:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+    note: The page states that mnemonic construction costs time that retrieval practice could use; no local allocation is
+      supplied.
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page gives review points and a two-review cue-retirement proposal, but states that it establishes no schedule
+    and no criterion for retiring a cue.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design
+      quote: When the learner recalls an item without the cue on two consecutive spaced reviews, stop prompting the cue
+  - kind: advance-with-gap
+    source:
+      anchor: Default design
+      quote: A learner moves on from a set when they recall it without the cue on two spaced reviews and use it correctly
+        in a task.
+diagnoses:
+- observation: Recites the acrostic or cue but cannot name the items
+  rivals:
+  - The cue was learned without its mapping
+  - The learner does not know the words the items stand for
+  discriminating: Ask what each letter or image stands for, one by one; give the items in the wrong order and ask them to
+    fix it.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask what each letter or image stands for, one by one; give the items in the wrong order and ask them to fix it.
+- observation: Recalls the items with the cue, not with the item prompt alone
+  rivals:
+  - Recall still runs through the cue
+  - Too few uncued recall attempts
+  discriminating: Give two spaced uncued attempts and compare; record whether the learner reaches for the cue.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give two spaced uncued attempts and compare; record whether the learner reaches for the cue.
+- observation: Recalls the items but uses them wrongly in a task
+  rivals:
+  - Recall without understanding
+  - The cue oversimplified the procedure
+  - The task differs from the practised form
+  discriminating: Ask why the steps go in that order; give a case where the cue's simplification gives the wrong answer.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask why the steps go in that order; give a case where the cue's simplification gives the wrong answer.
+- observation: Good recall in the session, little a week later
+  rivals:
+  - Too little spaced retrieval
+  - Interference from similar lists
+  - The mnemonic effect was short-lived
+  discriminating: Re-test at the delay with the item prompt, and record all practice in between.
+  source:
+    anchor: Observation, state and explanation
+    quote: Re-test at the delay with the item prompt, and record all practice in between.
+gaps:
+- The page establishes no number of items per mnemonic.
+- The page establishes no schedule.
+- The page establishes no criterion for retiring a cue.
+- The sequence below, teacher-supplied against learner-made mnemonics, and retention beyond a few weeks are not tested.
+- The page does not state a dose or threshold for deciding when a mnemonic is better than retrieval practice.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a novice learner with mild disability must recall arbitrary unfamiliar terms, cannot yet retrieve
+    them reliably, knows the cue words, and will receive spaced delayed recall.'
+  values:
+    target_type: verbal-association
+    material_structure: arbitrary
+    learner_expertise: novice
+    disability_status: mild-disability
+    cue_knowledge: knows-cue-words
+    recall_state: unreliable
+    intended_outcome: delayed-retention
+    cue_source: supplied
+    retrieval_prompt: cue
+    spaced_review: across-sessions
+    task_use: uses-items
+    time_budget: available
+  expect:
+    teach-supplied-mnemonic: extrapolated
+    skip-for-reliable-learner: excluded
+    teach-reason-before-cue: excluded
+    practise-cued-then-uncued-recall: untested-default
+    space-recall-reviews: evidence-supported-in-scope
+    use-items-in-task: excluded
+    retire-cue-after-spaced-success: excluded
+- id: advanced-opposing-brief
+  label: 'Invented opposing test brief: an advanced learner already recalls meaningful content reliably and the goal is conceptual
+    understanding.'
+  values:
+    target_type: concept
+    material_structure: meaningful-structure
+    learner_expertise: advanced
+    disability_status: no-identified-disability
+    cue_knowledge: knows-cue-words
+    recall_state: reliable
+    intended_outcome: conceptual-understanding
+    cue_source: learner-made
+    retrieval_prompt: item-prompt
+    spaced_review: across-sessions
+    task_use: uses-items
+    time_budget: available
+  expect:
+    teach-supplied-mnemonic: refuse
+    skip-for-reliable-learner: refuse
+    teach-reason-before-cue: refuse
+    practise-cued-then-uncued-recall: refuse
+    space-recall-reviews: refuse
+    use-items-in-task: refuse
+    retire-cue-after-spaced-success: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the target, material structure, learner state, cue knowledge, outcome and review
+    schedule.
+  values: {}
+  expect:
+    teach-supplied-mnemonic: elicit
+    skip-for-reliable-learner: elicit
+    teach-reason-before-cue: elicit
+    practise-cued-then-uncued-recall: elicit
+    space-recall-reviews: elicit
+    use-items-in-task: elicit
+    retire-cue-after-spaced-success: elicit
+- id: transfer-brief
+  label: 'Invented test brief: a novice learner must understand a principle and transfer it to a changed case rather than
+    memorise arbitrary labels.'
+  values:
+    target_type: principle
+    material_structure: meaningful-structure
+    learner_expertise: novice
+    disability_status: no-identified-disability
+    cue_knowledge: knows-cue-words
+    recall_state: unreliable
+    intended_outcome: far-transfer
+    cue_source: supplied
+    retrieval_prompt: item-prompt
+    spaced_review: across-sessions
+    task_use: uses-items
+    time_budget: available
+  expect:
+    teach-supplied-mnemonic: refuse
+    skip-for-reliable-learner: refuse
+    teach-reason-before-cue: refuse
+    practise-cued-then-uncued-recall: refuse
+    space-recall-reviews: refuse
+    use-items-in-task: refuse
+    retire-cue-after-spaced-success: refuse
+criterion:
+  match:
+  - target_type
+  - intended_outcome
+  - task_use
+  source:
+    anchor: Objective and learner-valued goal
+    quote: The designer's objective is usually recall of particular items, with or without a cue, at a stated delay, and their
+      use in a task.

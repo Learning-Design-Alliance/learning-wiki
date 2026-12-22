@@ -1,0 +1,461 @@
+# Contract view of principles/developing-your-cultural-awareness.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--developing-your-cultural-awareness
+view: principle/developing-your-cultural-awareness
+role: principle
+revision: 57bb11c82b5484eabcffe9ea980c1cf3cbe9d4cc
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_population:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: The learners here are usually educators (`adult`, often `postsecondary` or `adult-workplace`)
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - attitude-motivation
+    - metacognitive-strategy
+    - principle
+    - complex-skill
+    source:
+      anchor: Conditional relationship
+      quote: the knowledge type is mainly `attitude-motivation` and professional judgement, with a `metacognitive-strategy`
+        part
+  decision_type:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - discipline-referrals
+    - participation
+    - materials
+    - expectations-grading
+    source:
+      anchor: Fitting the design to a situation
+      quote: Which decision the awareness must change. Discipline and referrals, who speaks and is praised, materials and
+        examples, grading and expectations, and relations with families call for different evidence and different changes.
+  evidence_mode:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - scenario
+    - external-evidence
+    - self-report-only
+    source:
+      anchor: Conditional relationship
+      quote: whether the reflection is tied to **external evidence** rather than self-report alone
+  external_evidence:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Fitting the design to a situation
+      quote: What outside evidence about the educator's own practice exists or can be collected.
+  changed_decision:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - shown
+    - not-shown
+    source:
+      anchor: Conditional relationship
+      quote: whether it ends in a **changed decision** that can be seen in the next round, rather than in self-description
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    source:
+      anchor: Conditional relationship
+      quote: whether it is **sustained** (one workshop against a cycle repeated over a term or a year)
+  policy_alignment:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - aligned
+    - overrides-change
+    source:
+      anchor: Conditional relationship
+      quote: whether the institution's policies point the same way as the change
+  starting_state:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    local: true
+    domain:
+    - defensive
+    - open
+    - no-data
+    source:
+      anchor: Conditional relationship
+      quote: an educator who is defensive, who feels accused, or who has had no chance to see their own data is in a different
+        place from one who already asks these questions
+constraints:
+  external-evidence-before-self-report:
+    kind: normative
+    require:
+      slot: external_evidence
+      in:
+      - available
+    source:
+      anchor: Fitting the design to a situation
+      quote: Without it the cycle runs on self-report, which is the weakest part of the design.
+  changed-decision-required:
+    kind: normative
+    require:
+      slot: changed_decision
+      in:
+      - shown
+    source:
+      anchor: Conditional relationship
+      quote: whether it ends in a **changed decision** that can be seen in the next round, rather than in self-description
+actions:
+  scenario-interpretation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - decision_type
+      - starting_state
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: ask each educator, privately, what they notice, how they read it and what they would do
+    guard:
+      all:
+      - slot: evidence_mode
+        in:
+        - scenario
+      - slot: decision_type
+        in:
+        - discipline-referrals
+        - participation
+        - materials
+        - expectations-grading
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Start from a scenario, not from the educator's own classroom
+    evidence:
+    - claim: roster-justice-topics-track-avoidant-aware-mindsets
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: evidence_mode
+        in:
+        - scenario
+    - claim: coach-wright-topics-track-asset-deficit-mindsets
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: evidence_mode
+        in:
+        - scenario
+    next_observation: Compare readings in the group.
+  collect-external-evidence:
+    status: untested
+    roles:
+    - evidential
+    - informational
+    observation:
+      reads:
+      - external_evidence
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Collect external evidence about the educator's own practice before discussing it
+    guard:
+      all:
+      - slot: external_evidence
+        in:
+        - available
+      - slot: duration
+        in:
+        - days-weeks
+        - term-plus
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Use one instrument chosen for a decision that matters here
+    next_observation: A peer's tally, participation counts from classroom analytics, a sample of referral or grading decisions,
+      or short anonymous learner feedback.
+  empathic-discipline-reframe:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: decision_type
+        in:
+        - discipline-referrals
+      - slot: learner_population
+        in:
+        - pre-k-12
+      - slot: duration
+        in:
+        - single-session
+    source:
+      anchor: Fitting the design to a situation
+      quote: Start with a reading of misbehaviour as a moment to keep the relationship
+    evidence:
+    - claim: brief-intervention-empathic-discipline-cuts-suspensions
+      marker: ~S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: decision_type
+          in:
+          - discipline-referrals
+        - slot: learner_population
+          in:
+          - pre-k-12
+        - slot: duration
+          in:
+          - single-session
+    next_observation: track referrals or suspensions by group each term
+  name-assumption:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - external_evidence
+      - starting_state
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Each educator brings their tally, says what pattern they see, and states the assumption that would produce
+          it
+    guard:
+      all:
+      - slot: external_evidence
+        in:
+        - available
+      - slot: starting_state
+        in:
+        - open
+        - no-data
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Name the assumption the evidence points to, in a non-judgemental group
+    next_observation: the assumption that would produce the observed pattern
+  change-one-decision:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - external_evidence
+      - changed_decision
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: with the evidence that will show whether it happened
+    guard:
+      all:
+      - slot: external_evidence
+        in:
+        - available
+      - slot: changed_decision
+        in:
+        - shown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Turn each insight into one changed decision
+    next_observation: Check the change in the next round of evidence.
+  repeat-cycle:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - duration
+      - changed_decision
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Check the change in the next round of evidence
+    guard:
+      all:
+      - slot: duration
+        in:
+        - term-plus
+      - slot: changed_decision
+        in:
+        - shown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Repeat the cycle across a term or a year, not as a single workshop.
+    next_observation: Re-run the same tally or the same scenario and compare.
+exits:
+  changed-in-evidence:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The changed decision shows in the evidence; this is not evidence of a whole cultural-awareness effect.
+    records:
+    - changed_decision: shown
+  continue-cycle:
+    kind: continue
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+  policy-overridden:
+    kind: alternate_route
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A change counts when it shows in the evidence, not when the educator reports it.
+  note: The page proposes a recurring cycle across a term or a year and gives a default arc, but does not state a mandatory
+    stop rule.
+diagnoses:
+- observation: Educator says they treat all learners the same; the tally shows uneven calls or corrections
+  rivals:
+  - An unnoticed pattern
+  - A real difference in who volunteers that the educator follows
+  - A lesson unlike the usual one
+  discriminating: Ask the educator to predict the tally before seeing it; repeat the tally in two more lessons and record
+    who volunteered and who was chosen.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the educator to predict the tally before seeing it; repeat the tally in two more lessons and record who volunteered
+      and who was chosen.
+- observation: A changed decision shows in the tally, but learners' feedback does not change
+  rivals:
+  - Learners have not noticed yet
+  - The change is not the one that matters to them
+  - The instrument cannot detect it
+  discriminating: Ask learners what would show them the change; re-check after a few more weeks.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask learners what would show them the change; re-check after a few more weeks.
+- observation: Scenario answers change after a session, practice does not
+  rivals:
+  - Learned what the facilitator wants to hear
+  - The scenario is unlike the educator's classes
+  - No time to apply
+  discriminating: Use a new scenario drawn from the educator's own setting and compare with a tally from a real lesson.
+  source:
+    anchor: Observation, state and explanation
+    quote: Use a new scenario drawn from the educator's own setting and compare with a tally from a real lesson.
+gaps:
+- No claim tests this relationship as a whole.
+- The present evidence establishes no number of cycles.
+- The present evidence establishes no instrument as best.
+- The present evidence establishes no effect of cultural-awareness development on learners' achievement.
+- No stop rule is stated for the recurring cycle.
+- The doses are untested proposals.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an adult-workplace educator uses external evidence to change a participation decision across
+    a term.'
+  values:
+    learner_population: adult-workplace
+    knowledge_type: metacognitive-strategy
+    decision_type: participation
+    evidence_mode: external-evidence
+    external_evidence: available
+    changed_decision: shown
+    duration: term-plus
+    policy_alignment: aligned
+    starting_state: open
+  expect:
+    scenario-interpretation: excluded
+    collect-external-evidence: untested-default
+    empathic-discipline-reframe: excluded
+    name-assumption: untested-default
+    change-one-decision: untested-default
+    repeat-cycle: untested-default
+- id: discipline-opposing-brief
+  label: 'Invented opposing test brief: a pre-k-12 discipline decision is addressed in one session with a scenario and no
+    sustained cycle.'
+  values:
+    learner_population: pre-k-12
+    knowledge_type: attitude-motivation
+    decision_type: discipline-referrals
+    evidence_mode: scenario
+    external_evidence: unavailable
+    changed_decision: not-shown
+    duration: single-session
+    policy_alignment: aligned
+    starting_state: defensive
+  expect:
+    scenario-interpretation: refuse
+    collect-external-evidence: refuse
+    empathic-discipline-reframe: refuse
+    name-assumption: refuse
+    change-one-decision: refuse
+    repeat-cycle: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner population, decision, evidence, change, duration and policy context.
+  values: {}
+  expect:
+    scenario-interpretation: elicit
+    collect-external-evidence: elicit
+    empathic-discipline-reframe: elicit
+    name-assumption: elicit
+    change-one-decision: elicit
+    repeat-cycle: elicit
+criterion:
+  match:
+  - changed_decision
+  - external_evidence
+  source:
+    anchor: Conditional relationship
+    quote: whether it ends in a **changed decision** that can be seen in the next round, rather than in self-description

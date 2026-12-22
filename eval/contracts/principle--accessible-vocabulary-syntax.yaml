@@ -1,0 +1,569 @@
+# Contract view of principles/accessible-vocabulary-syntax.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--accessible-vocabulary-syntax
+view: principle/accessible-vocabulary-syntax
+role: principle
+revision: a72392a58ef88e781593d510d13f92d7dd129c50
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  objective_language:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - target-language
+    - incidental-language
+    source:
+      anchor: Objective and learner-valued goal
+      quote: The designer's objective names which language belongs to the capability (terms and structures the learner must
+        eventually read, write or say) and which is incidental and may be removed.
+  failure_source:
+    dimension: diagnosis
+    premise: observation
+    field: rival_explanations
+    local: true
+    domain:
+    - language
+    - concept
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: where the failure may come from the wording rather than the concept
+  language_proficiency:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    local: true
+    domain:
+    - beginning
+    - developing
+    - proficient
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: the learners' proficiency in the language of instruction
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Evidence and qualifications
+      quote: students with reading difficulties gained most on custom measures
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - workplace-clinical
+    - online-self-paced
+    - online-instructor-led
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Beginning second-language learners, live teaching
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - conceptual-understanding
+    - general-achievement
+    source:
+      anchor: Conditional relationship
+      quote: The expected change is in comprehension of the taught material
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Conditional relationship
+      quote: at an immediate horizon
+  measure_alignment:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - taught-words
+    - untaught-texts
+    - authentic-text
+    - standardized-comprehension
+    source:
+      anchor: Evidence and qualifications
+      quote: Teaching word meanings improved comprehension of passages containing the taught words
+  support_state:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - present
+    - withdrawn
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Use supports that bridge, then withdraw them.
+  disciplinary_terms:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - required
+    - not-required
+    source:
+      anchor: Fitting the design to a situation
+      quote: The material depends on a set of disciplinary terms
+  content_text:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    local: true
+    domain:
+    - content-text
+    - no-content-text
+    source:
+      anchor: Fitting the design to a situation
+      quote: A content text (science, say) must be read as written
+  wording_comparison:
+    dimension: assignment
+    premise: choice
+    field: design
+    local: true
+    domain:
+    - as-written-and-simplified
+    - single-version
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Give the same items in two versions, as written and with the non-target wording simplified, and compare each
+        learner's scores.
+actions:
+  teach-essential-terms:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - disciplinary_terms
+      - failure_source
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Teach the essential terms explicitly, a small set at a time
+    guard:
+      all:
+      - slot: disciplinary_terms
+        in:
+        - required
+      - slot: objective_language
+        in:
+        - target-language
+    source:
+      anchor: Fitting the design to a situation
+      quote: Teach those words explicitly, a few at a time, with examples and non-examples, and test comprehension on texts
+        that use them
+    evidence:
+    - claim: vocabulary-instruction-improves-comprehension
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        all:
+        - slot: measure_alignment
+          in:
+          - taught-words
+        - slot: outcome
+          in:
+          - immediate-performance
+        - slot: population_band
+          in:
+          - pre-k-12
+    next_observation: Test comprehension on texts that use the taught words.
+  add-embedded-aids:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - content_text
+      - failure_source
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: Add embedded aids alongside the original text
+    guard:
+      all:
+      - slot: content_text
+        in:
+        - content-text
+      - slot: objective_language
+        in:
+        - target-language
+    source:
+      anchor: Fitting the design to a situation
+      quote: Add embedded aids alongside the original text (a running commentary on key concepts and terms, questions), instead
+        of rewriting it
+    evidence:
+    - claim: embedded-aids-improve-reading-comprehension
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: population_band
+          in:
+          - pre-k-12
+        - slot: outcome
+          in:
+          - immediate-performance
+    next_observation: Record comprehension on the original text with the embedded aids.
+  simplify-non-target-wording:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - failure_source
+      - wording_comparison
+      when: before
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: Give the same items as written and with non-target wording simplified, and compare the scores before deciding
+    guard:
+      all:
+      - slot: failure_source
+        in:
+        - language
+      - slot: objective_language
+        in:
+        - incidental-language
+    source:
+      anchor: Fitting the design to a situation
+      quote: Simplify the non-mathematical wording (sentence length, nested clauses, unfamiliar everyday words) and keep the
+        mathematics unchanged
+    evidence:
+    - claim: linguistic-simplification-improves-math-performance
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        all:
+        - slot: outcome
+          in:
+          - immediate-performance
+        - slot: population_band
+          in:
+          - pre-k-12
+    next_observation: Compare each learner's scores on the as-written and simplified versions.
+  reword-unfamiliar-context:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - failure_source
+      when: before
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: Reword them into familiar contexts, or clarify the unfamiliar words before problem solving
+    guard:
+      all:
+      - slot: failure_source
+        in:
+        - language
+      - slot: content_text
+        in:
+        - content-text
+    source:
+      anchor: Fitting the design to a situation
+      quote: Reword them into familiar contexts, or clarify the unfamiliar words before problem solving
+    evidence:
+    - claim: unfamiliar-contexts-distract-from-mathematics
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    next_observation: Observe performance after the unfamiliar words have been clarified.
+  interactionally-adjust-input:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - language_proficiency
+      - failure_source
+      when: during
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: Adjust language in response to what learners show they do not understand
+    guard:
+      all:
+      - slot: language_proficiency
+        in:
+        - beginning
+      - slot: setting
+        in:
+        - classroom
+    source:
+      anchor: Fitting the design to a situation
+      quote: Adjust language in response to what learners show they do not understand, rather than only pre-simplifying
+    evidence:
+    - claim: interactionally-modified-input-aids-comprehension-not-retention
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        all:
+        - slot: language_proficiency
+          in:
+          - beginning
+        - slot: setting
+          in:
+          - classroom
+        - slot: outcome
+          in:
+          - immediate-performance
+    - claim: negotiation-benefit-limited-lower-ability-learners
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: language_proficiency
+        in:
+        - beginning
+    next_observation: Check comprehension now, not retention of the structures.
+  diagnose-before-simplifying:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    guard:
+      all:
+      - slot: failure_source
+        in:
+        - unknown
+      - slot: wording_comparison
+        in:
+        - as-written-and-simplified
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Diagnose before simplifying.
+    next_observation: Compare each learner's scores on the two versions before deciding.
+  withdraw-supports:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - support_state
+      - measure_alignment
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: checking each learner on unsupported items before removing a support
+    guard:
+      all:
+      - slot: support_state
+        in:
+        - present
+      - slot: measure_alignment
+        in:
+        - authentic-text
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move back to the authentic wording on a planned schedule
+    next_observation: Check each learner on unsupported authentic items.
+exits:
+  authentic-wording-criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local criterion on authentic wording at the objective's horizon; it is not evidence of transfer or delayed retention.
+    records:
+    - measure_alignment: authentic-text
+      horizon: immediate
+  immediate-comprehension-only:
+    kind: continue
+    asserts_criterion: false
+    note: Immediate comprehension does not settle untaught texts, authentic disciplinary language or delayed retention.
+  unresolved-language-source:
+    kind: unknown
+    asserts_criterion: false
+  alternate-authentic-route:
+    kind: alternate_route
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The present evidence does not establish how much to simplify, which syntactic features matter, or when to withdraw
+    supports.
+diagnoses:
+- observation: Fails a written item, answers correctly when it is rephrased orally
+  rivals:
+  - wording or syntax barrier
+  - decoding or reading-fluency limit
+  - the rephrasing leaked the answer
+  discriminating: Rephrase with the same terms but simpler syntax, then the same syntax with terms glossed, and keep the content
+    demand constant; note whether the rephrasing named the answer.
+  source:
+    anchor: Observation, state and explanation
+    quote: Rephrase with the same terms but simpler syntax, then the same syntax with terms glossed, and keep the content
+      demand constant; note whether the rephrasing named the answer.
+- observation: Comprehends the simplified text, fails the authentic one
+  rivals:
+  - simplification removed language the objective includes
+  - untaught vocabulary in the authentic text
+  - topic familiarity differs between the two
+  discriminating: Compare which words or structures in the authentic text are new, and test a passage that differs from the
+    simplified one only in those.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare which words or structures in the authentic text are new, and test a passage that differs from the simplified
+      one only in those.
+- observation: Improves after glossaries, frames and re-teaching
+  rivals:
+  - gain from the language supports
+  - added time on the topic
+  - repeated probes
+  discriminating: Keep all exposures recorded. Only a comparison that holds time and topic constant can attribute the gain
+    to the supports.
+  source:
+    anchor: Observation, state and explanation
+    quote: Keep all exposures recorded. Only a comparison that holds time and topic constant can attribute the gain to the
+      supports.
+gaps:
+- 'No claim in the wiki tests this relationship as stated: none compares a text simplified in vocabulary and syntax, with
+  content held constant, against the original, on comprehension and transfer.'
+- The present evidence does not establish how much to simplify, which syntactic features matter, or when to withdraw supports.
+- No stop rule or withdrawal dose is stated for the planned schedule.
+- No threshold is stated for what counts as a large gap between the two versions.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an English learner with a language-related failure on incidental wording, a content text, an
+    immediate comprehension outcome and supports present.'
+  values:
+    objective_language: incidental-language
+    failure_source: language
+    language_proficiency: developing
+    population_band: pre-k-12
+    setting: classroom
+    outcome: immediate-performance
+    horizon: immediate
+    measure_alignment: taught-words
+    support_state: present
+    disciplinary_terms: required
+    content_text: content-text
+    wording_comparison: as-written-and-simplified
+  expect:
+    teach-essential-terms: excluded
+    add-embedded-aids: excluded
+    simplify-non-target-wording: evidence-supported-in-scope
+    reword-unfamiliar-context: evidence-supported-in-scope
+    interactionally-adjust-input: excluded
+    diagnose-before-simplifying: excluded
+    withdraw-supports: excluded
+- id: opposing-brief
+  label: 'Invented opposing test brief: the objective includes the difficult language, the failure is conceptual, and the
+    target is delayed retention on authentic text.'
+  values:
+    objective_language: target-language
+    failure_source: concept
+    language_proficiency: proficient
+    population_band: postsecondary
+    setting: classroom
+    outcome: delayed-retention
+    horizon: delayed
+    measure_alignment: authentic-text
+    support_state: present
+    disciplinary_terms: required
+    content_text: content-text
+    wording_comparison: single-version
+  expect:
+    teach-essential-terms: extrapolated
+    add-embedded-aids: extrapolated
+    simplify-non-target-wording: excluded
+    reword-unfamiliar-context: excluded
+    interactionally-adjust-input: excluded
+    diagnose-before-simplifying: excluded
+    withdraw-supports: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the objective language, failure source, proficiency, setting, outcome and support
+    state.
+  values: {}
+  expect:
+    teach-essential-terms: elicit
+    add-embedded-aids: elicit
+    simplify-non-target-wording: elicit
+    reword-unfamiliar-context: elicit
+    interactionally-adjust-input: elicit
+    diagnose-before-simplifying: elicit
+    withdraw-supports: elicit
+- id: no-language-barrier-brief
+  label: 'Invented opposing test brief: the learner''s response is attributed to the concept rather than language, with no
+    comparison planned.'
+  values:
+    objective_language: incidental-language
+    failure_source: concept
+    language_proficiency: developing
+    population_band: adult-workplace
+    setting: workplace-clinical
+    outcome: immediate-performance
+    horizon: immediate
+    measure_alignment: authentic-text
+    support_state: withdrawn
+    disciplinary_terms: required
+    content_text: content-text
+    wording_comparison: single-version
+  expect:
+    teach-essential-terms: excluded
+    add-embedded-aids: excluded
+    simplify-non-target-wording: excluded
+    reword-unfamiliar-context: excluded
+    interactionally-adjust-input: excluded
+    diagnose-before-simplifying: excluded
+    withdraw-supports: excluded
+criterion:
+  match:
+  - objective_language
+  - horizon
+  - measure_alignment
+  source:
+    anchor: Default design, while the relationship is untested
+    quote: Judge the design on the authentic wording, at the horizon the objective sets.

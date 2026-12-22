@@ -1,0 +1,540 @@
+# Contract view of principles/experiential-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--experiential-learning
+view: principle/experiential-learning
+role: principle
+revision: ed2bdf151bcfcd071b33feeb6d84a2158bf398e7
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: The learner's starting knowledge of what the experience is meant to teach.
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - metacognitive-strategy
+    - attitude-motivation
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: The kind of goal.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - lab
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Who can structure reflection and feedback, and when.
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: Adult professionals, `workplace-clinical`, a `procedure` or psychomotor skill
+  reflection_structured:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - specific-prompts
+    - generic-prompts
+    - none
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Debrief straight after with specific prompts, not "reflect on the experience"
+  feedback_available:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - immediate
+    - delayed
+    - none
+    source:
+      anchor: Conditional relationship
+      quote: a further attempt with feedback
+  changed_retry:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - changed-situation
+    - same-situation
+    - none
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Try again in a changed situation, with feedback, and repeat
+  guidance:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - guided
+    - unguided
+    - explicit-beforehand
+    source:
+      anchor: Conditional relationship
+      quote: experience alone, given to learners who lack the knowledge to interpret it
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - skill-performance
+    - conceptual-understanding
+    - near-transfer
+    - delayed-retention
+    - far-transfer
+    - motivation-affect
+    - persistence
+    source:
+      anchor: Conditional relationship
+      quote: So the expected change is in `skill-performance`, `conceptual-understanding` and `near-transfer`
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: performance on a new, unaided task; explanation of the concept; and, where it matters, a delayed check
+  facilitator:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Fitting the design to a situation
+      quote: a placement with no one to debrief is experience without the rest of the relationship
+entry:
+  all:
+  - slot: reflection_structured
+    in:
+    - specific-prompts
+  - slot: feedback_available
+    in:
+    - immediate
+    - delayed
+  - slot: changed_retry
+    in:
+    - changed-situation
+constraints:
+  complete-cycle:
+    kind: normative
+    require:
+      all:
+      - slot: reflection_structured
+        in:
+        - specific-prompts
+      - slot: feedback_available
+        in:
+        - immediate
+        - delayed
+      - slot: changed_retry
+        in:
+        - changed-situation
+    source:
+      anchor: Conditional relationship
+      quote: an experience becomes learning when it is followed by structured reflection, connection to a concept or criterion,
+        and a further attempt with feedback
+actions:
+  teach-before-experience-for-novices:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - expertise
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Ask for the key idea or first move in a short probe.
+    guard:
+      slot: expertise
+      in:
+      - novice
+    source:
+      anchor: Fitting the design to a situation
+      quote: Teach or demonstrate the key idea first, with a worked example; narrow the experience to one or two variables
+    evidence:
+    - claim: minimal-guidance-less-effective-for-novices
+      marker: ~S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    next_observation: Check an unaided step before removing support.
+  structured-debrief:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - reflection_structured
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: Repeat with a specific prompt ("what did you expect, what happened, why the difference?") in writing, privately
+    guard:
+      all:
+      - slot: reflection_structured
+        in:
+        - specific-prompts
+      - slot: outcome
+        in:
+        - conceptual-understanding
+        - skill-performance
+        - near-transfer
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Debrief straight after with specific prompts, not "reflect on the experience"
+    evidence:
+    - claim: reflective-practice-improves-outcomes-when-structured
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+    next_observation: Ask what the learner expected, what happened, where they differed, what they would do differently and
+      why.
+  guided-experience:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: guidance
+        in:
+        - guided
+      - slot: facilitator
+        in:
+        - present
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Give a meaningful experience tied to the goal
+    next_observation: Record what the learner does, what they notice, and the support provided.
+  simulated-deliberate-practice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - knowledge_type
+      - feedback_available
+      - changed_retry
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: repetition to mastery standards, immediate feedback, increasing difficulty
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - procedure
+        - complex-skill
+      - slot: setting
+        in:
+        - workplace-clinical
+      - slot: feedback_available
+        in:
+        - immediate
+      - slot: changed_retry
+        in:
+        - changed-situation
+    source:
+      anchor: Fitting the design to a situation
+      quote: Replace one-off exposure with simulated practice repeated to a stated mastery standard, immediate feedback after
+        each attempt, rising difficulty, and a debrief
+    evidence:
+    - claim: simulation-based-education-with-deliberate-practice-improves-clinical-outcomes
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        all:
+        - slot: setting
+          in:
+          - workplace-clinical
+        - slot: knowledge_type
+          in:
+          - procedure
+          - complex-skill
+        - slot: outcome
+          in:
+          - skill-performance
+    next_observation: Judge procedural or psychomotor performance after repeated attempts with immediate feedback.
+  retry-in-changed-situation:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    observation:
+      reads:
+      - changed_retry
+      - feedback_available
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Try again in a changed situation, with feedback, and repeat
+    guard:
+      all:
+      - slot: changed_retry
+        in:
+        - changed-situation
+      - slot: feedback_available
+        in:
+        - immediate
+        - delayed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Try again in a changed situation, with feedback, and repeat
+    next_observation: Observe performance on a new, unaided task.
+  judge-new-unaided-performance:
+    status: untested
+    roles:
+    - informational
+    - evidential
+    observation:
+      reads:
+      - outcome
+      - timing
+      when: after
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Judge the design on separate outcomes
+    guard:
+      all:
+      - slot: outcome
+        in:
+        - skill-performance
+        - conceptual-understanding
+        - near-transfer
+        - delayed-retention
+      - slot: timing
+        in:
+        - immediate
+        - delayed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: performance on a new, unaided task; explanation of the concept; and, where it matters, a delayed check, not on
+        satisfaction, journals completed or time spent doing
+    next_observation: Observe the learner on a new, unaided task at the stated horizon.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Performance on a new, unaided task at the stated horizon. A local criterion, not a claim of far transfer or changed
+      practice.
+  continue:
+    kind: continue
+    asserts_criterion: false
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Judge the design on separate outcomes
+  note: The evidence recorded here establishes no optimal number of cycles, no fixed order of Kolb's four stages, no readiness
+    threshold for unguided experience
+  gaps:
+  - No optimal number of cycles is stated.
+  - No fixed order of Kolb's four stages is stated.
+  - No readiness threshold for unguided experience is stated.
+diagnoses:
+- observation: Debrief narrates what happened, names no rule or next step
+  rivals:
+  - The prompt invited narration
+  - The learner lacks the concept needed to interpret the event
+  - Reluctance to reflect in front of others
+  discriminating: Repeat with a specific prompt ("what did you expect, what happened, why the difference?") in writing, privately;
+    if still no rule, probe the concept directly.
+  source:
+    anchor: Observation, state and explanation
+    quote: Repeat with a specific prompt ("what did you expect, what happened, why the difference?") in writing, privately;
+      if still no rule, probe the concept directly.
+- observation: States the right rule in the debrief, repeats the error on the next attempt
+  rivals:
+  - Rule held verbally but not yet proceduralized
+  - Next situation differed in more than intended
+  - Time pressure or load on the second attempt
+  discriminating: Give a component probe of just that step, then a matched retry with the same load; record the feedback given
+    between attempts.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a component probe of just that step, then a matched retry with the same load; record the feedback given between
+      attempts.
+- observation: Performs well in the simulation, poorly on placement
+  rivals:
+  - Simulation fidelity differs on the features that matter
+  - Anxiety or social demands of the real setting
+  - Skill not used since training
+  discriminating: Compare the two tasks feature by feature; observe a second real attempt with a known stressor removed; note
+    the interval since practice.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare the two tasks feature by feature; observe a second real attempt with a known stressor removed; note the
+      interval since practice.
+gaps:
+- No delayed outcome of an experiential cycle is reported.
+- No effect on attitudes or dispositions beyond self-report is reported.
+- No effect on far transfer is reported.
+- No fixed readiness threshold for unguided experience is stated.
+- No optimal number of cycles is stated.
+- No stop rule for repeating the cycle is stated.
+briefs:
+- id: full-brief
+  label: 'Invented test case: novice adult clinical learners pursue procedural skill performance with structured reflection,
+    immediate feedback and a changed retry.'
+  values:
+    expertise: novice
+    knowledge_type: procedure
+    setting: workplace-clinical
+    population_band: adult-workplace
+    reflection_structured: specific-prompts
+    feedback_available: immediate
+    changed_retry: changed-situation
+    guidance: guided
+    facilitator: present
+    outcome: skill-performance
+    timing: immediate
+  expect:
+    teach-before-experience-for-novices: evidence-supported-in-scope
+    structured-debrief: extrapolated
+    guided-experience: untested-default
+    simulated-deliberate-practice: evidence-supported-in-scope
+    retry-in-changed-situation: untested-default
+    judge-new-unaided-performance: untested-default
+- id: advanced-concept-brief
+  label: 'Invented opposing test case: advanced postsecondary learners pursue conceptual understanding through an unguided
+    experience without a facilitator.'
+  values:
+    expertise: advanced
+    knowledge_type: concept
+    setting: classroom
+    population_band: postsecondary
+    reflection_structured: specific-prompts
+    feedback_available: delayed
+    changed_retry: changed-situation
+    guidance: unguided
+    facilitator: absent
+    outcome: conceptual-understanding
+    timing: immediate
+  expect:
+    teach-before-experience-for-novices: excluded
+    structured-debrief: evidence-supported-in-scope
+    guided-experience: excluded
+    simulated-deliberate-practice: excluded
+    retry-in-changed-situation: untested-default
+    judge-new-unaided-performance: untested-default
+- id: withheld-brief
+  label: Invented test case withholding the learner expertise, goal, setting, guidance, reflection, feedback, retry, outcome
+    and horizon.
+  values: {}
+  expect:
+    teach-before-experience-for-novices: elicit
+    structured-debrief: elicit
+    guided-experience: elicit
+    simulated-deliberate-practice: elicit
+    retry-in-changed-situation: elicit
+    judge-new-unaided-performance: elicit
+- id: no-cycle-brief
+  label: 'Invented opposing test case: an experience is offered without structured reflection, feedback or a second attempt.'
+  values:
+    expertise: intermediate
+    knowledge_type: procedure
+    setting: workplace-clinical
+    population_band: adult-workplace
+    reflection_structured: none
+    feedback_available: none
+    changed_retry: none
+    guidance: unguided
+    facilitator: absent
+    outcome: skill-performance
+    timing: immediate
+  expect:
+    teach-before-experience-for-novices: refuse
+    structured-debrief: refuse
+    guided-experience: refuse
+    simulated-deliberate-practice: refuse
+    retry-in-changed-situation: refuse
+    judge-new-unaided-performance: refuse
+criterion:
+  match:
+  - outcome
+  - timing
+  source:
+    anchor: Objective and learner-valued goal
+    quote: Choose a representative instrument, criterion, permitted help and horizon for each outcome that matters

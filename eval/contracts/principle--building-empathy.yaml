@@ -1,0 +1,490 @@
+# Contract view of principles/building-empathy.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--building-empathy
+view: principle/building-empathy
+role: principle
+revision: 319f5bb0e1b3fe4cc1f4c4d3a87865a7859d1f4b
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  target_outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - attitudes
+    - behaviour
+    - perspective-inference
+    - empathy-concern
+    source:
+      anchor: Fitting the design to a situation
+      quote: which outcome is meant (concern for a person, accurate reading of someone's view, attitudes towards a group,
+        or conduct)
+  target_group:
+    dimension: valued-goal
+    premise: context
+    field: valued_goal
+    local: true
+    domain:
+    - person
+    - group
+    source:
+      anchor: Fitting the design to a situation
+      quote: who the other person or group is
+  stigma:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    local: true
+    domain:
+    - high
+    - not-high
+    source:
+      anchor: Conditional relationship
+      quote: how stigmatized that group is for these learners
+  dose:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    source:
+      anchor: Fitting the design to a situation
+      quote: how much time there is (one activity or a programme over weeks)
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: the wiki's evidence comes from adults in laboratories, students in grades 4–6 in classrooms, and undergraduates
+        in experiential programmes
+  learner_age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: 'Learners: any age (`child` to `adult`)'
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Conditional relationship
+      quote: the horizon (immediately after the activity, weeks later, or in later conduct)
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Setting is `online-self-paced`
+  perspective_prompt:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Conditional relationship
+      quote: a prompt to take that perspective
+  comparison:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Conditional relationship
+      quote: a chance to compare one's own reading with what the other person says
+  behaviour_measure:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - separate
+    - absent
+    source:
+      anchor: Fitting the design to a situation
+      quote: measure the behaviour separately from attitude ratings
+  later_measure:
+    dimension: outcome
+    premise: choice
+    field: timing
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Fitting the design to a situation
+      quote: re-measure later if you can
+constraints:
+  separate-understanding-from-agreement:
+    kind: normative
+    require:
+      slot: perspective_prompt
+      in:
+      - present
+    source:
+      anchor: Fitting the design to a situation
+      quote: Separate understanding from agreement
+actions:
+  sustained-school-attitude-programme:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: target_outcome
+        in:
+        - attitudes
+      - slot: target_group
+        in:
+        - group
+      - slot: dose
+        in:
+        - days-weeks
+        - term-plus
+      - slot: population_band
+        in:
+        - pre-k-12
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Run a programme over several weeks: first-person accounts from members of the group, each followed by a discussion
+        of their perspective and of how much the group varies; measure attitudes again weeks later'
+    evidence:
+    - claim: building-empathy-improves-intergroup-attitudes
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: target_outcome
+          in:
+          - attitudes
+        - slot: population_band
+          in:
+          - pre-k-12
+        - slot: dose
+          in:
+          - days-weeks
+          - term-plus
+        - slot: horizon
+          in:
+          - delayed
+    next_observation: Measure attitudes again weeks later.
+  single-session-perspective-activity:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - perspective_prompt
+      - comparison
+      when: during
+      reactive: true
+      source:
+        anchor: Conditional relationship
+        quote: a chance to compare one's own reading with what the other person says
+    guard:
+      all:
+      - slot: dose
+        in:
+        - single-session
+      - slot: perspective_prompt
+        in:
+        - present
+      - slot: comparison
+        in:
+        - present
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use one concrete account, a prompt to take the person's perspective, and a comparison of readings; do not promise
+        lasting attitude change, and re-measure later if you can
+    evidence:
+    - claim: building-empathy-improves-intergroup-attitudes
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: dose
+          in:
+          - single-session
+        - slot: horizon
+          in:
+          - immediate
+          - delayed
+    next_observation: Re-measure later if you can.
+  structured-contact-for-behaviour:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: target_outcome
+        in:
+        - behaviour
+      - slot: behaviour_measure
+        in:
+        - separate
+      - slot: target_group
+        in:
+        - group
+    source:
+      anchor: Fitting the design to a situation
+      quote: Add a real, structured contact opportunity with the group, and measure the behaviour separately from attitude
+        ratings
+    evidence:
+    - claim: building-empathy-improves-intergroup-attitudes
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: target_outcome
+          in:
+          - behaviour
+        - slot: behaviour_measure
+          in:
+          - separate
+    - claim: diverse-schools-social-and-civic-benefits
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: target_outcome
+        in:
+        - behaviour
+    next_observation: Record the behaviour separately from attitude ratings.
+  supported-early-childhood-play:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: learner_age
+        in:
+        - child
+      - slot: population_band
+        in:
+        - pre-k-12
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use role-play and pretend play with adult support, inside a sequenced social-emotional curriculum, rather than
+        discussion of perspectives
+    evidence:
+    - claim: sel-programs-improve-social-emotional-skills
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: learner_age
+          in:
+          - child
+        - slot: population_band
+          in:
+          - pre-k-12
+    - claim: pretend-play-facilitates-perspective-taking-abstract-thought
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: learner_age
+        in:
+        - child
+    next_observation: Observe social-emotional skills and perspective-taking.
+  online-recorded-account:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: setting
+      in:
+      - online-self-paced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use recorded first-person accounts, a written summary of the speaker's view that the learner checks against the
+        speaker's own words, and a private before-and-after rating
+    next_observation: Compare the learner's written summary with the speaker's own words and collect the private before-and-after
+      rating.
+  charged-topic-two-stage-response:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: target_outcome
+        in:
+        - attitudes
+        - perspective-inference
+      - slot: perspective_prompt
+        in:
+        - present
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Separate understanding from agreement: the learner first summarises the other view in terms its holder would
+        accept, and only then states their own position'
+    next_observation: Record the summary before the learner states their own position.
+exits:
+  measured-later:
+    kind: continue
+    asserts_criterion: false
+    note: The page separates immediate change in a rating, delayed change in attitude, more accurate inference, and changed
+      behaviour.
+  local-attitude-criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local attitude criterion only; it is not a general empathy or behaviour claim.
+    records:
+    - target_outcome: attitudes
+      horizon: delayed
+      later_measure: present
+  alternate-route:
+    kind: alternate_route
+    asserts_criterion: false
+  unknown-outcome:
+    kind: unknown
+    asserts_criterion: false
+diagnoses:
+- observation: Learner summarises another person's view accurately but rejects it with hostility
+  rivals:
+  - understanding without concern
+  - identity threat raised by the activity
+  - disagreement on substance that accurate perspective-taking does not remove
+  discriminating: Ask the learner to say what the other person would object to in their summary, and separately what they
+    themselves disagree with; repeat with a less threatening topic.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the learner to say what the other person would object to in their summary, and separately what they themselves
+      disagree with; repeat with a less threatening topic.
+- observation: Learner reports more warmth towards a group right after a narrative, with no later change in conduct
+  rivals:
+  - short-lived state change
+  - demand from an activity whose aim is obvious
+  - attitude change that does not reach behaviour
+  discriminating: Re-measure at a delay with a measure not tied to the activity, and record an optional behavioural choice
+    (as Weiss et al. 2023 did with contact registration).
+  source:
+    anchor: Observation, state and explanation
+    quote: Re-measure at a delay with a measure not tied to the activity, and record an optional behavioural choice (as Weiss
+      et al. 2023 did with contact registration).
+- observation: Learner attributes feelings to a character or interviewee that the account does not support
+  rivals:
+  - projection of own perspective
+  - stereotype filling the gaps
+  - too little information in the account
+  discriminating: Ask what in the account supports each attribution; give a second account from the same person and see whether
+    the learner revises.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask what in the account supports each attribution; give a second account from the same person and see whether the
+      learner revises.
+gaps:
+- The page does not establish which activity type, dose or facilitation produces durable change.
+- The page does not say how the relationship differs by age.
+- The page does not provide a general instructional relationship testing empathy-building as stated.
+- The page does not specify a universal criterion or stop rule for judging empathy-building.
+- The page says interviews, journaling and listening rounds are not tested as such.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a primary-school group-attitude programme over several weeks with delayed measurement and a
+    separate behaviour measure.'
+  values:
+    target_outcome: attitudes
+    target_group: group
+    stigma: not-high
+    dose: days-weeks
+    population_band: pre-k-12
+    learner_age: child
+    horizon: delayed
+    setting: classroom
+    perspective_prompt: present
+    comparison: present
+    behaviour_measure: separate
+    later_measure: present
+  expect:
+    sustained-school-attitude-programme: evidence-supported-in-scope
+    single-session-perspective-activity: excluded
+    structured-contact-for-behaviour: excluded
+    supported-early-childhood-play: evidence-supported-in-scope
+    online-recorded-account: excluded
+    charged-topic-two-stage-response: untested-default
+- id: behaviour-brief
+  label: 'Invented opposing test brief: the goal is contact or inclusion behaviour, with structured contact and behaviour
+    measured separately.'
+  values:
+    target_outcome: behaviour
+    target_group: group
+    stigma: high
+    dose: single-session
+    population_band: postsecondary
+    learner_age: adult
+    horizon: delayed
+    setting: classroom
+    perspective_prompt: present
+    comparison: present
+    behaviour_measure: separate
+    later_measure: present
+  expect:
+    sustained-school-attitude-programme: excluded
+    single-session-perspective-activity: evidence-supported-in-scope
+    structured-contact-for-behaviour: evidence-supported-in-scope
+    supported-early-childhood-play: excluded
+    online-recorded-account: excluded
+    charged-topic-two-stage-response: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the outcome, target, dose, learners, setting, measures and activity details.
+  values: {}
+  expect:
+    sustained-school-attitude-programme: elicit
+    single-session-perspective-activity: elicit
+    structured-contact-for-behaviour: elicit
+    supported-early-childhood-play: elicit
+    online-recorded-account: elicit
+    charged-topic-two-stage-response: elicit

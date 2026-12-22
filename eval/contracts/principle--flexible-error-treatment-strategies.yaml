@@ -1,0 +1,510 @@
+# Contract view of principles/flexible-error-treatment-strategies.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--flexible-error-treatment-strategies
+view: principle/flexible-error-treatment-strategies
+role: principle
+revision: d9952f2947176fc8a21eeb00d78d05d440105cd1
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  activity_objective:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - form-focused-accuracy
+    - meaning-focused-communication
+    source:
+      anchor: Conditional relationship
+      quote: form-focused work (practicing a target structure) or meaning-focused work (talking or writing to get something
+        across)
+  learner_expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Where the learner can likely fix the error with a nudge (intermediate or above, the form has been taught)
+  affective_state:
+    dimension: learner-state
+    premise: observation
+    field: age
+    local: true
+    domain:
+    - anxious-or-embarrassed
+    - willing-to-speak
+    source:
+      anchor: Fitting the design to a situation
+      quote: How the learner takes correction, and in front of whom
+  target_taught:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - taught
+    - not-taught
+    source:
+      anchor: Fitting the design to a situation
+      quote: has this form been taught, and when prompted, can the learner correct it?
+  error_scope:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - global-blocks-meaning
+    - local-does-not-block-meaning
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: the split between errors that block meaning (global) and errors in one element of a sentence (local)
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: a week or two later, their unprompted use of it in free speech or writing
+  correction_effective:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - working
+    - not-working
+    - unknown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Check whether the treatment is working, and change it if not.
+  correction_channel:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - public
+    - private-or-written
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: correct privately or in writing rather than in front of the group
+  target_form:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - named-form
+    - unspecified-form
+    source:
+      anchor: Objective and learner-valued goal
+      quote: accuracy on named forms in unprompted use at a stated horizon
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: adult professionals using the language at work (`adult-workplace`)
+constraints:
+  objective-before-treatment:
+    kind: normative
+    require:
+      slot: activity_objective
+      in:
+      - form-focused-accuracy
+      - meaning-focused-communication
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Name the activity's objective before it starts, and set the correction policy from it.
+actions:
+  match-policy-to-objective:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - activity_objective
+      - error_scope
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: In a form-focused activity (practicing a target structure), correct errors in the target form as they happen.
+    guard:
+      slot: activity_objective
+      in:
+      - form-focused-accuracy
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: In a form-focused activity (practicing a target structure), correct errors in the target form as they happen.
+    next_observation: Watch the learner's next attempts and, a week or two later, their unprompted use of it in free speech
+      or writing.
+  defer-local-errors-in-meaning-work:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - activity_objective
+      - error_scope
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Interrupt only for errors that stop the message getting through, and note the rest for later.
+    guard:
+      all:
+      - slot: activity_objective
+        in:
+        - meaning-focused-communication
+      - slot: error_scope
+        in:
+        - local-does-not-block-meaning
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Interrupt only for errors that stop the message getting through, and note the rest for later.
+    next_observation: Collect errors while learners talk or write, then spend about five minutes at the end on the two or
+      three errors that were commonest or blocked meaning.
+  corrective-feedback:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - target_form
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: What can be observed is a learner's utterance or text under stated conditions, the treatment given
+    guard:
+      all:
+      - slot: target_form
+        in:
+        - named-form
+      - slot: correction_effective
+        in:
+        - working
+        - unknown
+    source:
+      anchor: Evidence and qualifications
+      quote: Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on
+        delayed tests
+    evidence:
+    - claim: corrective-feedback-effect-on-l2-development-is-significant-and-durable
+      marker: +S
+      anchor: Evidence and qualifications
+      contrast: causal
+      scope:
+        all:
+        - slot: horizon
+          in:
+          - immediate
+          - delayed
+        - slot: population_band
+          in:
+          - pre-k-12
+          - postsecondary
+          - adult-workplace
+          - mixed
+          - unknown
+    next_observation: Watch the learner's next attempts and, a week or two later, their unprompted use of it in free speech
+      or writing.
+  prompt-or-explicit-correction:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - learner_expertise
+      - target_taught
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Where the learner can likely fix the error with a nudge (intermediate or above, the form has been taught),
+          use a prompt
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - intermediate
+        - advanced
+      - slot: target_taught
+        in:
+        - taught
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: in classroom studies prompts and explicit correction had larger effects than recasts
+    evidence:
+    - claim: recasts-supported-but-effectiveness-varies
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: learner_expertise
+        in:
+        - intermediate
+        - advanced
+    next_observation: Prompt first; give the correct form only if the prompt fails.
+  give-form-and-rule:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - learner_expertise
+      - target_taught
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Where the learner lacks the form (`novice` for it, low proficiency, little practice reading feedback), give
+          the correct form and a one-line rule explanation.
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - novice
+      - slot: target_taught
+        in:
+        - not-taught
+        - taught
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: give the correct form and a one-line rule explanation
+    evidence:
+    - claim: cf-type-explicit-short-term-differences
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: horizon
+        in:
+        - immediate
+    next_observation: Ask for a revised version and observe a new sentence using the form.
+  protect-willingness-to-speak:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      slot: affective_state
+      in:
+      - anxious-or-embarrassed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Protect the learner's willingness to speak.
+    next_observation: Switch that learner to private or written correction and compare their participation over the next sessions.
+  recheck-at-delay:
+    status: evidence-supported
+    roles:
+    - evidential
+    - informational
+    observation:
+      reads:
+      - horizon
+      - correction_effective
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Do not judge a form of correction by the next attempt alone
+    guard:
+      slot: horizon
+      in:
+      - delayed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: a week or two later, their unprompted use of it in free speech or writing
+    evidence:
+    - claim: recasts-more-enduring-than-metalinguistic-feedback
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: horizon
+        in:
+        - delayed
+    next_observation: Check the form in unprompted use at the delay and record all practice and correction in between.
+  move-up-support-ladder:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    guard:
+      slot: correction_effective
+      in:
+      - not-working
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If a form is still wrong in free use after three or four corrections, move it up the support ladder
+    next_observation: Observe whether the form remains wrong in free use after the changed support.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Correct unprompted use at the stated horizon; the page says accuracy at immediate and delayed tests and unprompted
+      use are separate claims.
+    records:
+    - target_form: named-form
+      horizon: delayed
+      correction_effective: working
+  continue:
+    kind: continue
+    asserts_criterion: false
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page gives a correction loop and untested thresholds, but does not state a general stop rule for repeated correction.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: watch the learner's next attempts and, a week or two later, their unprompted use of it
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If a form is still wrong in free use after three or four corrections, move it up the support ladder
+  budget_slot: correction_effective
+diagnoses:
+- observation: Repeats the correct form after a recast, then makes the same error in the next activity
+  rivals:
+  - The recast was heard as agreement, not correction
+  - The form is not yet known
+  - A slip under communicative pressure
+  discriminating: Prompt instead of recasting next time and see whether the learner can correct it; give a short untimed item
+    on the form.
+  source:
+    anchor: Observation, state and explanation
+    quote: Prompt instead of recasting next time and see whether the learner can correct it; give a short untimed item on
+      the form.
+- observation: Stops speaking, or gives shorter answers, after being corrected in front of others
+  rivals:
+  - Face threat or anxiety
+  - Not understanding what was corrected
+  - Disagreement with the correction
+  discriminating: Switch that learner to private or written correction and compare their participation over the next sessions;
+    ask privately what they took from the correction.
+  source:
+    anchor: Observation, state and explanation
+    quote: Switch that learner to private or written correction and compare their participation over the next sessions; ask
+      privately what they took from the correction.
+- observation: Correct at the end of the lesson, wrong a week later
+  rivals:
+  - Little consolidation
+  - The correction's effect was short-lived
+  - Interference from new forms
+  discriminating: Check the form in unprompted use at the delay and record all practice and correction in between.
+  source:
+    anchor: Observation, state and explanation
+    quote: Check the form in unprompted use at the delay and record all practice and correction in between.
+gaps:
+- No claim in the wiki tests matching treatment to learners, objectives or affect against a fixed policy.
+- The correction-slot length and the count of errors treated are untested proposals.
+- The page gives no criterion for when an error is 'fossilized'.
+- No general stop rule is stated for repeated correction.
+- The page does not establish whether correction lowers participation.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an intermediate learner in form-focused accuracy work on a taught named form, with a delayed
+    horizon and no stated correction failure.'
+  values:
+    activity_objective: form-focused-accuracy
+    learner_expertise: intermediate
+    affective_state: willing-to-speak
+    target_taught: taught
+    error_scope: global-blocks-meaning
+    horizon: delayed
+    correction_effective: unknown
+    correction_channel: private-or-written
+    target_form: named-form
+    population_band: postsecondary
+  expect:
+    match-policy-to-objective: untested-default
+    defer-local-errors-in-meaning-work: excluded
+    corrective-feedback: evidence-supported-in-scope
+    prompt-or-explicit-correction: evidence-supported-in-scope
+    give-form-and-rule: excluded
+    protect-willingness-to-speak: excluded
+    recheck-at-delay: evidence-supported-in-scope
+    move-up-support-ladder: excluded
+- id: opposing-brief
+  label: 'Invented opposing test brief: a novice learner in meaning-focused communication with local errors, an immediate
+    horizon and an anxious affective state.'
+  values:
+    activity_objective: meaning-focused-communication
+    learner_expertise: novice
+    affective_state: anxious-or-embarrassed
+    target_taught: not-taught
+    error_scope: local-does-not-block-meaning
+    horizon: immediate
+    correction_effective: not-working
+    correction_channel: public
+    target_form: unspecified-form
+    population_band: adult-workplace
+  expect:
+    match-policy-to-objective: excluded
+    defer-local-errors-in-meaning-work: untested-default
+    corrective-feedback: excluded
+    prompt-or-explicit-correction: excluded
+    give-form-and-rule: evidence-supported-in-scope
+    protect-willingness-to-speak: untested-default
+    recheck-at-delay: excluded
+    move-up-support-ladder: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the activity objective, learner competence, affect, target status, error scope, horizon
+    and correction effectiveness.
+  values: {}
+  expect:
+    match-policy-to-objective: elicit
+    defer-local-errors-in-meaning-work: elicit
+    corrective-feedback: elicit
+    prompt-or-explicit-correction: elicit
+    give-form-and-rule: elicit
+    protect-willingness-to-speak: elicit
+    recheck-at-delay: elicit
+    move-up-support-ladder: elicit

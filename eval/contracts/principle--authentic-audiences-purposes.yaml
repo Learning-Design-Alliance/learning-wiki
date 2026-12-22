@@ -1,0 +1,577 @@
+# Contract view of principles/authentic-audiences-purposes.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--authentic-audiences-purposes
+view: principle/authentic-audiences-purposes
+role: principle
+revision: 44cfa6d40d09007680a0aa1ece5ce6d4b8b3ad32
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `novice` writers who write as if for the teacher
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: A capstone or end-of-programme course in higher education
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - complex-skill
+    - concept
+    - principle
+    - procedure
+    - '?'
+    - verbal-association
+    source:
+      anchor: Conditional relationship
+      quote: The relationship is expected for communicative tasks (`complex-skill`)
+  audience:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - teacher-only
+    - external-reader
+    - partner
+    - public
+    source:
+      anchor: Fitting the design to a situation
+      quote: who will actually receive the work and respond to it
+  audience_credibility:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - credible
+    - nominal
+    source:
+      anchor: Conditional relationship
+      quote: the audience is credible to the learner
+  criteria:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - explicit
+    - absent
+    source:
+      anchor: Conditional relationship
+      quote: criteria say what a strong product looks like for that audience
+  revision_time:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Conditional relationship
+      quote: there is time for feedback and revision
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - conceptual-understanding
+    - skill-performance
+    - general-achievement
+    - persistence
+    source:
+      anchor: Fitting the design to a situation
+      quote: what outcome matters (the quality of the product, or content learning measured apart from it)
+  exposure_choice:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - public
+    - small-known
+    - private-option
+    source:
+      anchor: Fitting the design to a situation
+      quote: offer an anonymous or private option with the same reader-facing task
+  response_state:
+    dimension: diagnosis
+    premise: observation
+    field: discriminating_observation
+    local: true
+    domain:
+    - careful-writing
+    - polished-low-substance
+    - public-withdrawal
+    - audience-ignored
+    - deep-engagement
+    source:
+      anchor: Observation, state and explanation
+      quote: What can be observed is a product and the process around it
+constraints:
+  credible-audience:
+    kind: normative
+    require:
+      slot: audience_credibility
+      in:
+      - credible
+    source:
+      anchor: Conditional relationship
+      quote: the audience is credible to the learner
+  explicit-criteria:
+    kind: normative
+    require:
+      slot: criteria
+      in:
+      - explicit
+    source:
+      anchor: Conditional relationship
+      quote: criteria say what a strong product looks like for that audience
+  revision-opportunity:
+    kind: normative
+    require:
+      slot: revision_time
+      in:
+      - available
+    source:
+      anchor: Conditional relationship
+      quote: there is time for feedback and revision
+actions:
+  address-real-outside-readers:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - complex-skill
+      - slot: audience
+        in:
+        - teacher-only
+      - slot: audience_credibility
+        in:
+        - credible
+    source:
+      anchor: Fitting the design to a situation
+      quote: Address the piece to real outside readers on the same topic (a class in another school, a partner group) who
+        will reply; keep the teacher's grade as a separate check
+    evidence:
+    - claim: authentic-audiences-improve-student-work
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    next_observation: Hold topic, time and order constant across the two audiences, and ask the learner what each piece was
+      for.
+  teach-a-real-audience:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: outcome
+        in:
+        - conceptual-understanding
+      - slot: audience
+        in:
+        - external-reader
+        - partner
+        - public
+    source:
+      anchor: Fitting the design to a situation
+      quote: Have learners prepare to explain the material to a real audience of peers and then teach it with questions, rather
+        than only produce a product
+    evidence:
+    - claim: learning-by-teaching-improves-tutor-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+    next_observation: Check the tutor's domain knowledge after preparing and teaching.
+  keep-reflection-private:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - complex-skill
+      - slot: audience
+        in:
+        - public
+      - slot: exposure_choice
+        in:
+        - private-option
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep the analytic reflection private; make a shorter public post optional or a separate task
+    evidence:
+    - claim: public-vs-private-reflection-mixed
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    next_observation: Compare the analytic or integrative content of private and public reflection.
+  add-audience-analysis:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - novice
+      - slot: knowledge_type
+        in:
+        - complex-skill
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Add an audience-analysis step before drafting: who will read it, what they already know, and therefore what
+        background must be given'
+    evidence:
+    - claim: audience-prior-knowledge-determines-information-density
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: knowledge_type
+        in:
+        - complex-skill
+    - claim: skilled-writers-audience-awareness
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: learner_expertise
+        in:
+        - novice
+    next_observation: Ask who the reader is and what background the reader needs.
+  peer-feedback-revision:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: audience
+        in:
+        - partner
+      - slot: revision_time
+        in:
+        - available
+      - slot: criteria
+        in:
+        - explicit
+    source:
+      anchor: Fitting the design to a situation
+      quote: Give peers the criteria and a structured feedback form, and require a revision in response before the final audience
+        sees the work
+    evidence:
+    - claim: peer-feedback-improves-writing
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    next_observation: Check the revised work against the criteria before the final audience sees it.
+  draft-response-revision:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: revision_time
+        in:
+        - available
+      - slot: criteria
+        in:
+        - explicit
+    source:
+      anchor: Fitting the design to a situation
+      quote: Build at least one draft, response and revision cycle before sharing; publish criteria that say what a strong
+        product looks like for this audience
+    evidence:
+    - claim: process-writing-improves-writing-quality
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    - claim: rubrics-improve-student-work
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    next_observation: Score the product against criteria that say what a strong product looks like for this audience.
+  explicit-teaching-for-struggling-writers:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: learner_expertise
+      in:
+      - novice
+    source:
+      anchor: Fitting the design to a situation
+      quote: Do not rely on the audience and the process cycle alone; add explicit teaching of planning and revising
+    next_observation: Compare planning and revising performance after explicit teaching.
+  small-or-private-audience:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: exposure_choice
+        in:
+        - small-known
+        - private-option
+      - slot: audience
+        in:
+        - public
+        - external-reader
+        - partner
+    source:
+      anchor: Fitting the design to a situation
+      quote: Start with a small, known audience (one partner class, a closed group) and offer an anonymous or private option
+        with the same reader-facing task; obtain consent before anything is public
+    next_observation: See whether participation and quality change with a smaller or private audience.
+  score-substance-and-presentation-separately:
+    status: untested
+    roles:
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: response_state
+        in:
+        - polished-low-substance
+      - slot: criteria
+        in:
+        - explicit
+    source:
+      anchor: Observation, state and explanation
+      quote: Score substance and presentation separately against the criteria; probe the content knowledge in a low-stakes,
+        private check.
+    next_observation: Probe the content knowledge in a low-stakes, private check.
+exits:
+  product-quality-observed:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A product-quality observation at the task's stated horizon; it is not content learning, persistence, or later transfer.
+    records:
+    - outcome: immediate-performance
+  content-learning-checked-separately:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Content learning is measured apart from the product.
+  participation-withdrawn:
+    kind: decline
+    asserts_criterion: false
+    note: The learner avoids, delays or withdraws from public sharing.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page asks for drafts, responses and revision but does not state a general stop rule or attempt limit.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: What would revise this model?
+      quote: A product-quality gain, content learning, persistence and later transfer to real communication are separate claims
+  - kind: budget-or-consent
+    source:
+      anchor: Fitting the design to a situation
+      quote: obtain consent before anything is public
+diagnoses:
+- observation: Writes more carefully for an outside reader than for the teacher
+  rivals:
+  - Changed conception of the task's purpose
+  - more effort because the work is seen
+  - more time or a more familiar topic in that condition
+  discriminating: Hold topic, time and order constant across the two audiences, and ask the learner what each piece was for.
+  source:
+    anchor: Observation, state and explanation
+    quote: Hold topic, time and order constant across the two audiences (as the within-subjects comparisons did), and ask
+      the learner what each piece was for.
+- observation: Product is polished but says little
+  rivals:
+  - Audience raised the stakes on presentation rather than substance
+  - criteria rewarded polish
+  - learner lacks the content to say more
+  discriminating: Score substance and presentation separately against the criteria; probe the content knowledge in a low-stakes,
+    private check.
+  source:
+    anchor: Observation, state and explanation
+    quote: Score substance and presentation separately against the criteria; probe the content knowledge in a low-stakes,
+      private check.
+- observation: Avoids, delays or withdraws from public sharing
+  rivals:
+  - Anxiety about exposure
+  - low confidence in the work
+  - the audience is not one the learner wants
+  - a privacy or consent concern
+  discriminating: Offer a smaller or private audience with the same reader-facing task and see whether participation and quality
+    change; ask directly about the audience.
+  source:
+    anchor: Observation, state and explanation
+    quote: Offer a smaller or private audience with the same reader-facing task and see whether participation and quality
+      change; ask directly about the audience.
+- observation: Ignores the audience's needs
+  rivals:
+  - Audience is nominal and the learner knows it
+  - learner cannot yet estimate a reader's knowledge
+  - the grade still governs the task
+  discriminating: Ask who the reader is and what they need; check whether the audience actually responds; run an explicit
+    audience-analysis step and compare the next draft.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask who the reader is and what they need; check whether the audience actually responds; run an explicit audience-analysis
+      step and compare the next draft.
+gaps:
+- No effect size is recorded for the two within-subject comparisons.
+- The evidence does not say how long any change lasts.
+- No claim here compares a real audience with a simulated one.
+- No claim here tests the effect on content learning measured apart from the product.
+- The page does not state a general dose, threshold, or stop rule for drafts and revision.
+- The anxiety and fake-authenticity constraints remain expectations, not findings.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a novice writer produces a complex-skill product for credible external readers, with explicit
+    criteria and time for revision; product quality is the outcome.'
+  values:
+    learner_expertise: novice
+    population_band: postsecondary
+    knowledge_type: complex-skill
+    audience: external-reader
+    audience_credibility: credible
+    criteria: explicit
+    revision_time: available
+    outcome: immediate-performance
+    exposure_choice: small-known
+    response_state: careful-writing
+  expect:
+    address-real-outside-readers: excluded
+    teach-a-real-audience: excluded
+    keep-reflection-private: excluded
+    add-audience-analysis: evidence-supported-in-scope
+    peer-feedback-revision: excluded
+    draft-response-revision: evidence-supported-in-scope
+    explicit-teaching-for-struggling-writers: untested-default
+    small-or-private-audience: untested-default
+    score-substance-and-presentation-separately: excluded
+- id: opposing-brief
+  label: 'Invented opposing test brief: reflective writing is public, the audience is nominal, and there is no revision time.'
+  values:
+    learner_expertise: intermediate
+    knowledge_type: complex-skill
+    audience: public
+    audience_credibility: nominal
+    criteria: absent
+    revision_time: unavailable
+    outcome: immediate-performance
+    exposure_choice: public
+    response_state: public-withdrawal
+  expect:
+    address-real-outside-readers: refuse
+    teach-a-real-audience: refuse
+    keep-reflection-private: refuse
+    add-audience-analysis: refuse
+    peer-feedback-revision: refuse
+    draft-response-revision: refuse
+    explicit-teaching-for-struggling-writers: refuse
+    small-or-private-audience: refuse
+    score-substance-and-presentation-separately: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the audience, learner expertise, audience credibility, criteria, revision time and
+    outcome.
+  values: {}
+  expect:
+    address-real-outside-readers: elicit
+    teach-a-real-audience: elicit
+    keep-reflection-private: elicit
+    add-audience-analysis: elicit
+    peer-feedback-revision: elicit
+    draft-response-revision: elicit
+    explicit-teaching-for-struggling-writers: elicit
+    small-or-private-audience: elicit
+    score-substance-and-presentation-separately: elicit
+- id: no-credible-audience-brief
+  label: Invented test brief where the audience is nominal and the hard audience condition fails.
+  values:
+    learner_expertise: intermediate
+    knowledge_type: complex-skill
+    audience: external-reader
+    audience_credibility: nominal
+    criteria: explicit
+    revision_time: available
+    outcome: immediate-performance
+    exposure_choice: small-known
+    response_state: audience-ignored
+  expect:
+    address-real-outside-readers: refuse
+    teach-a-real-audience: refuse
+    keep-reflection-private: refuse
+    add-audience-analysis: refuse
+    peer-feedback-revision: refuse
+    draft-response-revision: refuse
+    explicit-teaching-for-struggling-writers: refuse
+    small-or-private-audience: refuse
+    score-substance-and-presentation-separately: refuse

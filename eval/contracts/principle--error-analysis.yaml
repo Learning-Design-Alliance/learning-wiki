@@ -1,0 +1,533 @@
+# Contract view of principles/error-analysis.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--error-analysis
+view: principle/error-analysis
+role: principle
+revision: ccd3260adfefa73244f67e89c2d529b10c2b7b7b
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  correct_model:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - can-follow-correct-solution
+    - cannot-follow-correct-solution
+    source:
+      anchor: Fitting the design to a situation
+      quote: Whether the learner can already follow a correct solution of this kind.
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - principle
+    - complex-skill
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'The kind of goal: recall of facts, or understanding of a concept or principle.'
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`novice`: no correct model of this task yet'
+  age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`child` (primary school)'
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`online-self-paced`, no teacher present'
+  objective_stated:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - stated
+    - unstated
+    source:
+      anchor: Objective and learner-valued goal
+      quote: Name the outcome before choosing the activity
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - conceptual-understanding
+    - delayed-retention
+    - immediate-performance
+    - skill-performance
+    source:
+      anchor: Objective and learner-valued goal
+      quote: correct recall of an item, a changed misconception shown on new problems, or fewer errors of one type in real
+        work
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Conditional relationship
+      quote: at least on an immediate test
+  confidence:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - high
+    - low
+    - unknown
+    source:
+      anchor: Observation, state and explanation
+      quote: the learner's stated confidence
+  confusion:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - rising
+    - not-rising
+    - unknown
+    source:
+      anchor: Observation, state and explanation
+      quote: Many errors in a row, rising confusion, then stops
+  error_visibility:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - private
+    - public
+    source:
+      anchor: Fitting the design to a situation
+      quote: the setting's tolerance of visible error
+constraints:
+  objective-before-activity:
+    kind: normative
+    require:
+      slot: objective_stated
+      in:
+      - stated
+    source:
+      anchor: Objective and learner-valued goal
+      quote: Name the outcome before choosing the activity
+  correct-model-before-errors:
+    kind: feasibility
+    require:
+      slot: correct_model
+      in:
+      - can-follow-correct-solution
+    source:
+      anchor: Fitting the design to a situation
+      quote: Error analysis presupposes a correct model to compare against; without one, an incorrect example has nothing
+        to be contrasted with.
+actions:
+  establish-correct-model:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: correct_model
+        in:
+        - cannot-follow-correct-solution
+      - slot: expertise
+        in:
+        - novice
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Before showing errors, the learner should be able to follow at least one correct solution of the same kind
+    next_observation: Ask whether the learner can solve or explain one standard item of this kind unaided.
+  compare-incorrect-correct-examples:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - correct_model
+      - knowledge_type
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Show the incorrect solution beside a correct one
+    guard:
+      all:
+      - slot: correct_model
+        in:
+        - can-follow-correct-solution
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Show the incorrect solution beside a correct one, of the same problem or a matched one, and ask the learner to
+        compare them.
+    evidence:
+    - claim: erroneous-examples-build-conceptual-knowledge
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        all:
+        - slot: knowledge_type
+          in:
+          - concept
+        - slot: age
+          in:
+          - child
+        - slot: outcome
+          in:
+          - conceptual-understanding
+        - slot: timing
+          in:
+          - immediate
+    next_observation: Give a changed problem with no example in view and ask the learner to state the rule they used.
+  prompt-error-explanation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - knowledge_type
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Prompt the learner to explain why the incorrect step is wrong and how to fix it
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+      - slot: correct_model
+        in:
+        - can-follow-correct-solution
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: with a "why" prompt rather than only "find the mistake"
+    evidence:
+    - claim: self-explanation-improves-conceptual-understanding
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        all:
+        - slot: knowledge_type
+          in:
+          - concept
+        - slot: outcome
+          in:
+          - conceptual-understanding
+    next_observation: Ask the learner to explain the correction before reshowing it.
+  corrective-feedback-after-retrieval:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - knowledge_type
+      - confidence
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: Record the item, the confidence, the correction given and the later response
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - verbal-association
+      - slot: outcome
+        in:
+        - delayed-retention
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Always supply the correct answer after an error, and on multiple-choice practice always give feedback, so the
+        chosen wrong answer is not learned.
+    evidence:
+    - claim: feedback-enhances-retrieval-practice
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        all:
+        - slot: knowledge_type
+          in:
+          - verbal-association
+        - slot: outcome
+          in:
+          - delayed-retention
+    - claim: feedback-after-multiple-choice-tests-halves-lure-intrusions
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        all:
+        - slot: knowledge_type
+          in:
+          - verbal-association
+        - slot: outcome
+          in:
+          - delayed-retention
+    next_observation: Probe with a reworded item and ask the learner to explain the correction before reshowing it.
+  prioritize-confident-errors:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - confidence
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Ask for a confidence rating before revealing the answer
+    guard:
+      all:
+      - slot: confidence
+        in:
+        - high
+      - slot: outcome
+        in:
+        - delayed-retention
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: spend correction time on confident errors first
+    evidence:
+    - claim: high-confidence-errors-improve-retention
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        all:
+        - slot: confidence
+          in:
+          - high
+        - slot: outcome
+          in:
+          - delayed-retention
+    next_observation: Check the confidence recorded at the time and probe with a reworded item.
+  switch-to-worked-example:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    observation:
+      reads:
+      - confusion
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Watch for strings of errors with confusion
+    guard:
+      all:
+      - slot: confusion
+        in:
+        - rising
+      - slot: setting
+        in:
+        - online-self-paced
+        - classroom
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: switch to a correct worked example when you see one
+    next_observation: Offer a correct worked example and see whether attempts resume.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A changed misconception shown on new problems, or another locally stated outcome at its stated horizon; not a general
+      learning claim.
+  continue:
+    kind: continue
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The present evidence does not establish how many erroneous examples to use, when in a unit to introduce them, or that
+    error analysis works the same for children, adults and professionals.
+diagnoses:
+- observation: Spots the error in a peer's example, then makes the same error on their own problem
+  rivals:
+  - Recognition without production
+  - matched surface features of the example rather than the principle
+  - the example's error was not the learner's misconception
+  discriminating: Give a changed problem with no example in view; ask the learner to state the rule they used; compare with
+    an error built on a different misconception.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a changed problem with no example in view; ask the learner to state the rule they used; compare with an error
+      built on a different misconception.
+- observation: Corrects an error at once, repeats it a week later
+  rivals:
+  - Correction held only briefly
+  - the original guess was low-confidence, not a belief
+  - later material interfered
+  - the correction was copied, not understood
+  discriminating: Check the confidence recorded at the time; probe with a reworded item; ask the learner to explain the correction
+    before reshowing it.
+  source:
+    anchor: Observation, state and explanation
+    quote: Check the confidence recorded at the time; probe with a reworded item; ask the learner to explain the correction
+      before reshowing it.
+- observation: Many errors in a row, rising confusion, then stops
+  rivals:
+  - Task beyond current knowledge
+  - public or graded error is threatening
+  - productive struggle that needs a consolidation step
+  discriminating: Offer a correct worked example and see whether attempts resume; move the analysis to private or ungraded;
+    ask how the learner feels about being wrong here.
+  source:
+    anchor: Observation, state and explanation
+    quote: Offer a correct worked example and see whether attempts resume; move the analysis to private or ungraded; ask how
+      the learner feels about being wrong here.
+gaps:
+- 'No tested threshold for switching to a correct worked example: "A threshold (for example, three wrong attempts in a row
+  on the same item type) is an untested local choice."'
+- 'No dose: "The present evidence does not establish how many erroneous examples to use".'
+- 'No tested timing for conceptual outcomes: "Neither expectation has been tested here at a delayed horizon for conceptual
+  outcomes".'
+- 'No general scope across settings and populations: "None tests error analysis in writing, clinical practice, adult professional
+  training or at a delayed conceptual horizon."'
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a child learner who can follow a correct mathematics solution, with a conceptual-understanding
+    objective at an immediate horizon.'
+  values:
+    correct_model: can-follow-correct-solution
+    knowledge_type: concept
+    expertise: intermediate
+    age: child
+    setting: classroom
+    objective_stated: stated
+    outcome: conceptual-understanding
+    timing: immediate
+    confidence: high
+    confusion: not-rising
+    error_visibility: private
+  expect:
+    establish-correct-model: excluded
+    compare-incorrect-correct-examples: evidence-supported-in-scope
+    prompt-error-explanation: evidence-supported-in-scope
+    corrective-feedback-after-retrieval: excluded
+    prioritize-confident-errors: excluded
+    switch-to-worked-example: excluded
+- id: verbal-association-brief
+  label: 'Invented opposing test brief: an adult learner recalling word pairs with a delayed-retention objective and a high-confidence
+    error.'
+  values:
+    correct_model: can-follow-correct-solution
+    knowledge_type: verbal-association
+    expertise: intermediate
+    age: adult
+    setting: online-self-paced
+    objective_stated: stated
+    outcome: delayed-retention
+    timing: delayed
+    confidence: high
+    confusion: not-rising
+    error_visibility: private
+  expect:
+    establish-correct-model: excluded
+    compare-incorrect-correct-examples: excluded
+    prompt-error-explanation: excluded
+    corrective-feedback-after-retrieval: evidence-supported-in-scope
+    prioritize-confident-errors: evidence-supported-in-scope
+    switch-to-worked-example: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner's correct model, goal, setting, objective, outcome, timing, confidence
+    and confusion.
+  values: {}
+  expect:
+    establish-correct-model: elicit
+    compare-incorrect-correct-examples: elicit
+    prompt-error-explanation: elicit
+    corrective-feedback-after-retrieval: elicit
+    prioritize-confident-errors: elicit
+    switch-to-worked-example: elicit
+- id: novice-brief
+  label: 'Invented opposing test brief: a novice learner cannot yet follow a correct solution and has an unstated objective.'
+  values:
+    correct_model: cannot-follow-correct-solution
+    knowledge_type: concept
+    expertise: novice
+    age: child
+    setting: classroom
+    objective_stated: unstated
+    outcome: conceptual-understanding
+    timing: immediate
+    confidence: unknown
+    confusion: unknown
+    error_visibility: public
+  expect:
+    establish-correct-model: refuse
+    compare-incorrect-correct-examples: refuse
+    prompt-error-explanation: refuse
+    corrective-feedback-after-retrieval: refuse
+    prioritize-confident-errors: refuse
+    switch-to-worked-example: refuse
+criterion:
+  match:
+  - knowledge_type
+  - outcome
+  - timing
+  source:
+    anchor: Objective and learner-valued goal
+    quote: 'The designer''s objective fixes what the error analysis is for: correct recall of an item, a changed misconception
+      shown on new problems, or fewer errors of one type in real work, each at a stated horizon.'

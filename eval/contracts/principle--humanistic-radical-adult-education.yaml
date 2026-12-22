@@ -1,0 +1,551 @@
+# Contract view of principles/humanistic-radical-adult-education.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--humanistic-radical-adult-education
+view: principle/humanistic-radical-adult-education
+role: principle
+revision: 9227a08115ea28bbffe088e553a34ad096b72693
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - adult
+    - adolescent
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: For `adult` learners (and, carried from the studies below, `adolescent` learners)
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: the setting is a `classroom` or community group
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: over `days-weeks` or `term-plus`
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - principle
+    - attitude-motivation
+    - concept
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: The knowledge type is mostly `attitude-motivation` and `principle`
+  learner_choice:
+    dimension: valued-goal
+    premise: context
+    field: valued_goal
+    local: true
+    domain:
+    - voluntary
+    - mandatory
+    source:
+      anchor: Fitting the design to a situation
+      quote: A voluntary community course can make social questioning its goal; a mandatory workplace or credentialing course
+        has a set target
+  directly_affected:
+    dimension: diagnosis
+    premise: context
+    field: rival_explanations
+    local: true
+    domain:
+    - some
+    - none
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: is anyone here directly affected by the issues we will discuss
+  safety_to_speak:
+    dimension: diagnosis
+    premise: context
+    field: discriminating_observation
+    local: true
+    domain:
+    - safe
+    - unsafe
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: on how safe it is in this group to voice a minority or personal view
+  facilitator_capacity:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - sufficient
+    - scarce
+    source:
+      anchor: Fitting the design to a situation
+      quote: How much time and facilitation there is
+  social_questioning:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - central
+    - optional
+    source:
+      anchor: Fitting the design to a situation
+      quote: use the humanistic part (views heard and answered, sources with more than one position) inside it; make social
+        questioning and any action optional and ungraded
+  discussion_basis:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - source-and-written-stance
+    - frequency-alone
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Tie each discussion to a source and a written stance rather than adding more open discussion time
+  action_choice:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - learner-decided
+    - required
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Let action be the learner's decision
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - motivation-affect
+    - conceptual-understanding
+    - persistence
+    - other
+    source:
+      anchor: Conditional relationship
+      quote: learners' sense of themselves as contributors whose thinking counts (`motivation-affect`, self-reported empowerment
+        or peer validation)
+  observation_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      state: assumption
+      note: The page does not state an observation horizon or timing values for this slot; this projection names them as a
+        local decision parameter.
+constraints:
+  learner_choice_and_action:
+    kind: normative
+    require:
+      slot: action_choice
+      in:
+      - learner-decided
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Offer, without requiring, a product addressed to people outside the class
+  no_required_position:
+    kind: normative
+    require:
+      slot: action_choice
+      in:
+      - learner-decided
+    source:
+      anchor: Fitting the design to a situation
+      quote: make social questioning and any action optional and ungraded
+actions:
+  establish_disagreement_is_welcome:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: learner_age
+        in:
+        - adult
+        - adolescent
+      - slot: safety_to_speak
+        in:
+        - safe
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Open by establishing that disagreement is welcome and how it will be handled
+    next_observation: Record each learner's questions and what they want from the course.
+  reading_talking_writing_cycle:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - directly_affected
+      - safety_to_speak
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: What can be observed is what learners say and write under stated conditions
+    guard:
+      all:
+      - slot: discussion_basis
+        in:
+        - source-and-written-stance
+      - slot: setting
+        in:
+        - classroom
+      - slot: duration
+        in:
+        - days-weeks
+        - term-plus
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Run each session as starting point, source, discussion, written stance
+    evidence:
+    - claim: positioning-personal-experience-as-epistemic-resource-supports-critical-orientation-expansion
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: learner_age
+        in:
+        - adolescent
+        setting:
+        - classroom
+        duration:
+        - term-plus
+    - claim: critical-speculative-design-supports-critical-consciousness-in-science
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: learner_age
+        in:
+        - adolescent
+        setting:
+        - classroom
+        duration:
+        - days-weeks
+        - term-plus
+    next_observation: Ask for a stance on a new issue the course did not cover.
+  do_not_count_frequency_alone:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      slot: discussion_basis
+      in:
+      - frequency-alone
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Do not count on frequency of discussion alone.
+    evidence:
+    - claim: immigration-discussion-null-critical-consciousness
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: learner_age
+        in:
+        - adolescent
+        outcome:
+        - conceptual-understanding
+    - claim: gsa-collective-discussion-null-group-level
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: learner_age
+        in:
+        - adolescent
+        outcome:
+        - conceptual-understanding
+    next_observation: Record the source and written stance attached to each discussion.
+  hand_over_questions:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    guard:
+      all:
+      - slot: learner_choice
+        in:
+        - voluntary
+      - slot: social_questioning
+        in:
+        - central
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Hand over the choice of questions across the term.
+    next_observation: Check whether the written stance has named a cause beyond individual choice in two sessions running.
+  offer_learner_decided_action:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: action_choice
+        in:
+        - learner-decided
+      - slot: outcome
+        in:
+        - other
+        - motivation-affect
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Let action be the learner's decision, and let some work outlive the course
+    evidence:
+    - claim: renewable-assignments-economic-justice
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - other
+    - claim: service-learning-and-in-class-civic-learning-strongest-predictors-civic-commitment
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: learner_age
+        in:
+        - adolescent
+        outcome:
+        - other
+    next_observation: Ask whether the learner wants to act and how; do not treat absence of action as absence of learning.
+  keep_steering_log:
+    status: evidence-supported
+    roles:
+    - informational
+    - evidential
+    observation:
+      reads:
+      - safety_to_speak
+      when: after
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: After each session, note where the educator pushed a view, closed a line of discussion or rewarded agreement.
+    guard:
+      all:
+      - slot: facilitator_capacity
+        in:
+        - sufficient
+      - slot: safety_to_speak
+        in:
+        - safe
+        - unsafe
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Keep a log of when the educator steered.
+    evidence:
+    - claim: narrative-genres-may-disempower-while-claiming-empowerment
+      marker: ~W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - motivation-affect
+    next_observation: Review the steering log at mid-term with the group.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A new stance on an issue the course did not cover, with the learner explaining what evidence would change their
+      view. This is a local observation, not evidence of becoming fully human.
+    records:
+    - discussion_basis: source-and-written-stance
+      outcome: conceptual-understanding
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: If the educator cannot or will not have their own view challenged, use the humanistic part with sources chosen to
+      present more than one position.
+  declined:
+    kind: decline
+    asserts_criterion: false
+    note: Action is optional and ungraded.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: A probe is itself a prompt to think and changes what it measures.
+loop:
+  nontermination_possible: true
+  note: The page gives session numbers for the proposed arc but does not state a general stop rule for the observation and
+    adaptation cycle.
+  stops:
+  - kind: budget-or-consent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: final two or three sessions
+diagnoses:
+- observation: Written stances shift to systemic explanations over the term
+  rivals:
+  - real change in understanding
+  - learning the educator's preferred vocabulary
+  - the sources chosen made one account easy
+  discriminating: Ask for a stance on a new issue the course did not cover, from a source the educator did not choose; ask
+    what evidence would change their view.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for a stance on a new issue the course did not cover, from a source the educator did not choose; ask what evidence
+      would change their view.
+- observation: A learner stops speaking in discussion after the first few sessions
+  rivals:
+  - their view was answered harshly or not at all
+  - the issue touches them and sharing feels unsafe
+  - they prefer to think in writing
+  discriminating: Read their private stances; offer a paired or written route; ask privately, with no pressure to explain.
+  source:
+    anchor: Observation, state and explanation
+    quote: Read their private stances; offer a paired or written route; ask privately, with no pressure to explain.
+- observation: A learner always agrees with the educator
+  rivals:
+  - genuine agreement
+  - reading the educator's position as the graded answer
+  - low confidence
+  discriminating: Present a sourced position the educator disagrees with and ask for the strongest case for it; check the
+    steering log.
+  source:
+    anchor: Observation, state and explanation
+    quote: Present a sourced position the educator disagrees with and ask for the strongest case for it; check the steering
+      log.
+gaps:
+- No dose, no session length and no sequence for any of the claims.
+- No comparison of a humanistic or radical approach with the same content taught with an authoritative account.
+- No measure of ethical development or 'becoming fully human'.
+- The default assumes an adult course of about ten to twelve weekly sessions of 90 minutes, identified as an untested proposal.
+- The page states that a learner is ready to frame a question after naming a cause beyond individual choice in two sessions
+  running, but identifies the criterion as an untested proposal.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: adult learners in a voluntary classroom course over a term, using source-and-written-stance
+    discussions, with learner-decided action and conceptual understanding as the outcome.'
+  values:
+    learner_age: adult
+    setting: classroom
+    duration: term-plus
+    knowledge_type: principle
+    learner_choice: voluntary
+    directly_affected: some
+    safety_to_speak: safe
+    facilitator_capacity: sufficient
+    social_questioning: central
+    discussion_basis: source-and-written-stance
+    action_choice: learner-decided
+    outcome: conceptual-understanding
+  expect:
+    establish_disagreement_is_welcome: untested-default
+    reading_talking_writing_cycle: extrapolated
+    do_not_count_frequency_alone: excluded
+    hand_over_questions: untested-default
+    offer_learner_decided_action: excluded
+    keep_steering_log: extrapolated
+- id: opposing-brief
+  label: 'Invented opposing test brief: a mandatory workplace course with a set target, frequency-alone discussion, required
+    action and scarce facilitation.'
+  values:
+    learner_age: adult
+    setting: workplace-clinical
+    duration: days-weeks
+    knowledge_type: attitude-motivation
+    learner_choice: mandatory
+    directly_affected: unknown
+    safety_to_speak: unknown
+    facilitator_capacity: scarce
+    social_questioning: optional
+    discussion_basis: frequency-alone
+    action_choice: required
+    outcome: persistence
+  expect:
+    establish_disagreement_is_welcome: refuse
+    reading_talking_writing_cycle: refuse
+    do_not_count_frequency_alone: refuse
+    hand_over_questions: refuse
+    offer_learner_decided_action: refuse
+    keep_steering_log: refuse
+- id: adolescent-brief
+  label: 'Invented test brief: adolescent learners in a classroom over a term, with source-and-written-stance discussion and
+    conceptual understanding as the outcome.'
+  values:
+    learner_age: adolescent
+    setting: classroom
+    duration: term-plus
+    knowledge_type: principle
+    learner_choice: voluntary
+    directly_affected: none
+    safety_to_speak: safe
+    facilitator_capacity: sufficient
+    social_questioning: central
+    discussion_basis: source-and-written-stance
+    action_choice: learner-decided
+    outcome: conceptual-understanding
+  expect:
+    establish_disagreement_is_welcome: untested-default
+    reading_talking_writing_cycle: evidence-supported-in-scope
+    do_not_count_frequency_alone: excluded
+    hand_over_questions: untested-default
+    offer_learner_decided_action: excluded
+    keep_steering_log: extrapolated
+- id: withheld-brief
+  label: Invented test brief withholding the learner population, setting, duration, learner choice, discussion basis, action
+    choice and outcome.
+  values: {}
+  expect:
+    establish_disagreement_is_welcome: elicit
+    reading_talking_writing_cycle: elicit
+    do_not_count_frequency_alone: elicit
+    hand_over_questions: elicit
+    offer_learner_decided_action: elicit
+    keep_steering_log: elicit
+criterion:
+  match:
+  - learner_age
+  - setting
+  - duration
+  - outcome
+  source:
+    anchor: Evidence and qualifications
+    quote: The claims below bear on parts of the relationship.

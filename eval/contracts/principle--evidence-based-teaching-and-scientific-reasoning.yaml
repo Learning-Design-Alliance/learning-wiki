@@ -1,0 +1,500 @@
+# Contract view of principles/evidence-based-teaching-and-scientific-reasoning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--evidence-based-teaching-and-scientific-reasoning
+view: principle/evidence-based-teaching-and-scientific-reasoning
+role: principle
+revision: dc6a834184cab5aa79d119708c68267c5beaf28d
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  decision_actor:
+    dimension: learner-state
+    premise: context
+    field: learner_start
+    local: true
+    domain:
+    - teacher
+    - designer
+    - school-leader
+    - purchaser
+    source:
+      anchor: Conditional relationship
+      quote: a teacher, designer, school leader or purchaser adopts a teaching approach, programme or product for other people's
+        learners
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: an adult, usually a novice at reading research
+  age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Name the learners (age, stage, starting point)
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - near-transfer
+    - skill-performance
+    - persistence
+    - general-achievement
+    - other
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: the outcome that would count (an aligned test, a skill observed on a task, attendance, completion)
+  horizon:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - end-of-unit
+    - end-of-year
+    - year-later
+    - one-term
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: the horizon (end of unit, end of year, a year later)
+  comparison_status:
+    dimension: assignment
+    premise: observation
+    field: assignment
+    domain:
+    - randomized
+    - credible-quasi-experiment
+    - weak-quasi-experiment
+    - non-experimental
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: whether a usable comparison exists for this kind of approach and these learners
+  comparison_available:
+    dimension: assignment
+    premise: observation
+    field: design
+    local: true
+    domain:
+    - 'yes'
+    - 'no'
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Look for a comparison that could have come out otherwise
+  goal_alignment:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - aligned
+    - not-aligned
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: whether the outcome the evidence measured is the one the decision is about
+  claim_falsifiable:
+    dimension: diagnosis
+    premise: choice
+    field: rival_explanations
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If no possible classroom result could, it is not a claim about what works, however confidently held; do not adopt
+        on it.
+  evidence_case_against:
+    dimension: diagnosis
+    premise: observation
+    field: rival_explanations
+    local: true
+    domain:
+    - sought
+    - not-sought
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Make the case against before deciding
+  local_trial_record:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - recorded
+    - missing
+    source:
+      anchor: Conditional relationship
+      quote: adopt it as a recorded local trial rather than as settled practice
+  learner_population:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: adult basic education, literacy, ESOL
+  product_choice:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - 'yes'
+    - 'no'
+    source:
+      anchor: Fitting the design to a situation
+      quote: The choice is an ed-tech product or app
+constraints:
+  falsifiable-claim:
+    kind: normative
+    require:
+      slot: claim_falsifiable
+      in:
+      - true
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If no possible classroom result could, it is not a claim about what works, however confidently held; do not adopt
+        on it.
+actions:
+  state-decision-and-outcome:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: decision_actor
+        in:
+        - teacher
+        - designer
+        - school-leader
+        - purchaser
+      - slot: horizon
+        in:
+        - end-of-unit
+        - end-of-year
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Name the learners (age, stage, starting point), the outcome that would count
+    next_observation: Record the learners, outcome and horizon for the decision.
+  seek-usable-comparison:
+    status: evidence-supported
+    roles:
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: comparison_available
+        in:
+        - 'yes'
+      - slot: goal_alignment
+        in:
+        - aligned
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Look for a comparison that could have come out otherwise
+    evidence:
+    - claim: math-expressions-saxon-outperform-investigations-sfaw-first-grade
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        all:
+        - slot: learner_population
+          in:
+          - pre-k-12
+        - slot: age
+          in:
+          - child
+        - slot: outcome
+          in:
+          - general-achievement
+    next_observation: Record what was compared, how groups were formed, what was measured and when.
+  make-case-against:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      slot: evidence_case_against
+      in:
+      - not-sought
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Ask one person, ideally from outside the group that already agrees, to argue that the approach will not work
+        here
+    evidence:
+    - claim: considering-the-opposite-reduces-bias
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: evidence_case_against
+        in:
+        - not-sought
+    next_observation: Record the case against and three reasons the opposite conclusion could be right.
+  adopt-as-local-trial:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    guard:
+      slot: comparison_available
+      in:
+      - 'no'
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Where no rigorous comparison exists, adopt as a trial, not as practice
+    next_observation: Record the outcome, the date, the comparison arrangement and what result would mean dropping it.
+  interpret-null-or-gain:
+    status: evidence-supported
+    roles:
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: comparison_status
+        in:
+        - randomized
+        - credible-quasi-experiment
+        - weak-quasi-experiment
+        - non-experimental
+      - slot: goal_alignment
+        in:
+        - aligned
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 'A null result may reflect weak implementation, too few learners, an outcome the approach did not target or too
+        short a horizon, not only an approach that does not work: check each before dropping it'
+    evidence:
+    - claim: null-results-may-reflect-poor-implementation
+      marker: ~W
+      anchor: Claims
+      contrast: descriptive
+      scope:
+        slot: comparison_status
+        in:
+        - randomized
+        - credible-quasi-experiment
+        - weak-quasi-experiment
+        - non-experimental
+    next_observation: Check implementation, number of learners, outcome alignment, horizon and how groups were formed.
+  reject-type-matching:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      slot: comparison_available
+      in:
+      - 'no'
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Before adopting an approach that classifies learners (learning styles, multiple intelligences) and changes instruction
+        by type, require research that tests the classification against outcomes
+    evidence:
+    - claim: learning-styles-matching-does-not-improve-learning
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: learner_population
+        in:
+        - pre-k-12
+    - claim: mi-lacks-empirical-theory-testing
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: learner_population
+        in:
+        - pre-k-12
+    next_observation: Check whether the classification was tested against outcomes before classroom-wide use.
+  verify-ai-or-vendor-claims:
+    status: evidence-supported
+    roles:
+    - informational
+    - evidential
+    guard:
+      slot: product_choice
+      in:
+      - 'yes'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Ask the vendor for a third-party study and who paid for it
+    evidence:
+    - claim: trust-not-equivalent-to-ai-accuracy
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: product_choice
+        in:
+        - 'yes'
+    next_observation: Check a sample of the source's statements against an authoritative source before relying on it.
+exits:
+  comparison-supported:
+    kind: continue
+    asserts_criterion: false
+    note: A comparison has been recorded; the page does not establish that the decision rule improves learner outcomes.
+  local-trial:
+    kind: alternate_route
+    asserts_criterion: false
+    note: No rigorous comparison exists, so the approach is treated as a recorded local trial.
+  decline-untested:
+    kind: decline
+    asserts_criterion: false
+    note: An approach without a falsifiable claim is not adopted on that basis.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  budget_slot: horizon
+  stops:
+  - kind: budget-or-consent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Write down before starting the outcome, the date, and what result would mean dropping it.
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Read a null or a gain before acting on it
+  note: The page gives local-trial review and dropping guidance but does not specify a universal trial dose or threshold.
+diagnoses:
+- observation: It worked brilliantly in my class
+  rivals:
+  - a real effect
+  - a good class or a good term
+  - only the successes were remembered
+  - novelty
+  discriminating: Ask for the classes where it was not used or did not work, and the outcome measured; propose a one-term
+    comparison and see whether they accept the dropping rule.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for the classes where it was not used or did not work, and the outcome measured; propose a one-term comparison
+      and see whether they accept the dropping rule.
+- observation: Rejects a study whose result conflicts with their experience
+  rivals:
+  - the study's learners or outcome really differ
+  - confirmation bias
+  - the study is weak
+  discriminating: Ask what result in a study of their own learners would change their mind; if none would, the disagreement
+    is not about evidence.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask what result in a study of their own learners would change their mind; if none would, the disagreement is not
+      about evidence.
+- observation: Drops an approach after one null study
+  rivals:
+  - a real null
+  - weak implementation
+  - too few learners
+  - misaligned outcome
+  discriminating: Check the study's implementation and outcome against their own setting before deciding.
+  source:
+    anchor: Observation, state and explanation
+    quote: Check the study's implementation and outcome against their own setting before deciding.
+gaps:
+- The page leaves unstated a threshold of evidence required before adoption.
+- The page leaves unstated a minimum size for a local trial.
+- The page leaves unstated a universal stop rule for a local trial.
+- The page does not test whether teachers or designers who decide this way produce better learner outcomes.
+- The page leaves the dose and quantities of the default steps as untested proposals unless a claim is cited.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a teacher choosing a child-focused approach with an aligned outcome, a usable randomized comparison,
+    and a case against not yet sought.'
+  values:
+    decision_actor: teacher
+    expertise: novice
+    age: child
+    outcome: general-achievement
+    horizon: end-of-year
+    comparison_status: randomized
+    comparison_available: 'yes'
+    goal_alignment: aligned
+    claim_falsifiable: true
+    evidence_case_against: not-sought
+    learner_population: pre-k-12
+    product_choice: 'no'
+  expect:
+    state-decision-and-outcome: untested-default
+    seek-usable-comparison: evidence-supported-in-scope
+    make-case-against: evidence-supported-in-scope
+    adopt-as-local-trial: excluded
+    interpret-null-or-gain: evidence-supported-in-scope
+    reject-type-matching: excluded
+    verify-ai-or-vendor-claims: excluded
+- id: no-comparison-brief
+  label: 'Invented opposing test brief: an adult-workplace purchaser has no rigorous comparison and must use a local trial.'
+  values:
+    decision_actor: purchaser
+    expertise: intermediate
+    age: adult
+    outcome: skill-performance
+    horizon: one-term
+    comparison_status: unknown
+    comparison_available: 'no'
+    goal_alignment: aligned
+    claim_falsifiable: true
+    evidence_case_against: sought
+    learner_population: adult-workplace
+    product_choice: 'yes'
+  expect:
+    state-decision-and-outcome: excluded
+    seek-usable-comparison: excluded
+    make-case-against: excluded
+    adopt-as-local-trial: untested-default
+    interpret-null-or-gain: excluded
+    reject-type-matching: extrapolated
+    verify-ai-or-vendor-claims: evidence-supported-in-scope
+- id: withheld-brief
+  label: Invented test brief withholding the decision actor, learner context, outcome, comparison, alignment, claim status,
+    case against and product status.
+  values: {}
+  expect:
+    state-decision-and-outcome: elicit
+    seek-usable-comparison: elicit
+    make-case-against: elicit
+    adopt-as-local-trial: elicit
+    interpret-null-or-gain: elicit
+    reject-type-matching: elicit
+    verify-ai-or-vendor-claims: elicit

@@ -1,0 +1,473 @@
+# Contract view of principles/cognitive-activation.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--cognitive-activation
+view: principle/cognitive-activation
+role: principle
+revision: f8d86efb205267183c8640f328024710f4d709a3
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  goal_knowledge:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - principle
+    - procedure
+    - verbal-association
+    source:
+      anchor: Conditional relationship
+      quote: For a learner working toward a `concept` or `principle`
+  learner_expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: The learner must have enough knowledge of the relation to generate something correct
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - conceptual-understanding
+    - near-transfer
+    - immediate-performance
+    - delayed-retention
+    source:
+      anchor: Conditional relationship
+      quote: is expected to improve `conceptual-understanding` and `near-transfer`
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: The best-recorded outcomes are immediate tests (`immediate-performance`)
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - workplace-clinical
+    - lab
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`online-self-paced`, no teacher present'
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    source:
+      anchor: Fitting the design to a situation
+      quote: One session only (`single-session`)
+  support:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - supported
+    - unsupported
+    source:
+      anchor: Conditional relationship
+      quote: the challenge has to be supported
+  task_kind:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    domain:
+    - self-explanation
+    - case-comparison
+    - prompts
+    - guided-discovery
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Choose one activating task per relation
+  output_demand:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - beyond-material
+    - copying-or-recall
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: could a learner finish this by copying, highlighting, locating a sentence or recalling a phrase?
+  changed_case_probe:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - planned
+    - not-planned
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: plan a delayed, changed item if retention matters
+constraints:
+  concept-or-principle:
+    kind: normative
+    require:
+      slot: goal_knowledge
+      in:
+      - concept
+      - principle
+    source:
+      anchor: Conditional relationship
+      quote: For a learner working toward a `concept` or `principle`
+  supported-challenge:
+    kind: normative
+    require:
+      slot: support
+      in:
+      - supported
+    source:
+      anchor: Conditional relationship
+      quote: the challenge has to be supported
+actions:
+  explain-with-guidance:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - learner_expertise
+      - output_demand
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: Record what a learner produces **for a stated task under stated conditions**
+    guard:
+      all:
+      - slot: goal_knowledge
+        in:
+        - concept
+        - principle
+      - slot: learner_expertise
+        in:
+        - novice
+        - intermediate
+      - slot: support
+        in:
+        - supported
+      - slot: task_kind
+        in:
+        - self-explanation
+        - prompts
+      - slot: output_demand
+        in:
+        - beyond-material
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: For learners new to the relation, explain or show it first. One worked example or a short explanation before
+        any generative task.
+    evidence:
+    - claim: self-explanation-improves-conceptual-understanding
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: goal_knowledge
+          in:
+          - concept
+          - principle
+        - slot: outcome
+          in:
+          - conceptual-understanding
+        - slot: outcome_timing
+          in:
+          - immediate
+    - claim: minimal-guidance-less-effective-for-novices
+      marker: ~S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: learner_expertise
+        in:
+        - novice
+    next_observation: A changed-case probe immediately and again later.
+  compare-contrasting-cases:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - task_kind
+      - output_demand
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: what the learner then does on an independent probe of a changed case
+    guard:
+      all:
+      - slot: goal_knowledge
+        in:
+        - concept
+        - principle
+        - procedure
+      - slot: task_kind
+        in:
+        - case-comparison
+      - slot: output_demand
+        in:
+        - beyond-material
+      - slot: support
+        in:
+        - supported
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: two cases that differ on the target feature, side by side on one page
+    evidence:
+    - claim: comparing-contrasting-cases-improves-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: outcome_timing
+          in:
+          - immediate
+        - slot: goal_knowledge
+          in:
+          - concept
+          - principle
+    - claim: comparing-contrasting-cases-improves-learning
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: goal_knowledge
+        in:
+        - procedure
+    next_observation: A changed-case probe at the horizon the objective sets.
+  advanced-unfamiliar-case:
+    status: untested
+    roles:
+    - instructional
+    observation:
+      reads:
+      - learner_expertise
+      when: before
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: 'If unstated, ask: can they solve or explain a routine case of this, unaided, today?'
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - advanced
+      - slot: goal_knowledge
+        in:
+        - concept
+        - principle
+        - procedure
+      - slot: output_demand
+        in:
+        - beyond-material
+    source:
+      anchor: Fitting the design to a situation
+      quote: Drop the opening example and step-by-step prompts; give an unfamiliar case to explain
+    next_observation: Record the explanation or comparison and what the learner does on an independent probe of a changed
+      case.
+  revise-shallow-task:
+    status: untested
+    roles:
+    - instructional
+    observation:
+      reads:
+      - output_demand
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Check the task's output, not its activity.
+    guard:
+      all:
+      - slot: output_demand
+        in:
+        - copying-or-recall
+      - slot: goal_knowledge
+        in:
+        - concept
+        - principle
+        - procedure
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: rewrite it so the output has to go beyond the material
+    next_observation: Check whether the revised output requires an explanation, comparison, prediction or justification.
+  delayed-changed-probe:
+    status: untested
+    roles:
+    - evidential
+    - instructional
+    observation:
+      reads:
+      - changed_case_probe
+      - outcome_timing
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Judge on the probe from step 1, at the horizon the objective sets.
+    guard:
+      all:
+      - slot: outcome_timing
+        in:
+        - delayed
+      - slot: changed_case_probe
+        in:
+        - planned
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: plan a delayed, changed item if retention matters
+    next_observation: A delayed, changed item.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local probe result, not a claim that the learner has durable understanding.
+    records:
+    - output_demand: beyond-material
+      changed_case_probe: planned
+  continue:
+    kind: continue
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page gives no general attempt or time limit for repeated probes and revisions.
+diagnoses:
+- observation: Stalls or abandons a comparison or explanation task
+  rivals:
+  - Missing prior knowledge (`novice`)
+  - Too many elements to hold at once
+  - Unclear instructions
+  discriminating: Give a worked example of the same relation and a matched task; separately, reduce the cases to one differing
+    feature.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a worked example of the same relation and a matched task; separately, reduce the cases to one differing feature.
+- observation: Generates confidently, but the output is wrong
+  rivals:
+  - A misconception the task has surfaced
+  - A correct idea poorly expressed
+  - Attention to the wrong feature
+  discriminating: Ask for a prediction on a case the wrong and the right idea decide differently, give corrective feedback,
+    re-probe on a new case.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for a prediction on a case the wrong and the right idea decide differently, give corrective feedback, re-probe
+      on a new case.
+- observation: Answers the task correctly but cannot explain or apply the relation on a changed case
+  rivals:
+  - The task could be completed without the relation
+  - Understanding during the task that was not retained
+  - The probe changed more than the relation
+  discriminating: Ask whether the task's answer was present in the material; give a changed-case probe immediately and again
+    later.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask whether the task's answer was present in the material; give a changed-case probe immediately and again later.
+gaps:
+- The present evidence does not establish how much challenge is optimal.
+- The present evidence does not establish which kind of activating task is best for a given goal.
+- The present evidence does not establish an effect for any individual learner.
+- The page gives no general attempt or time limit for repeated probes and revisions.
+- The page does not state a universal cut score for conceptual understanding or near transfer.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: learners working toward a concept, intermediate expertise, supported self-explanation, immediate
+    conceptual-understanding outcome.'
+  values:
+    goal_knowledge: concept
+    learner_expertise: intermediate
+    outcome: conceptual-understanding
+    outcome_timing: immediate
+    support: supported
+    task_kind: self-explanation
+    output_demand: beyond-material
+    changed_case_probe: planned
+  expect:
+    explain-with-guidance: extrapolated
+    compare-contrasting-cases: excluded
+    advanced-unfamiliar-case: excluded
+    revise-shallow-task: excluded
+    delayed-changed-probe: excluded
+- id: advanced-opposing-brief
+  label: 'Invented opposing test brief: an advanced learner works toward a principle and receives an unfamiliar supported
+    comparison task.'
+  values:
+    goal_knowledge: principle
+    learner_expertise: advanced
+    outcome: near-transfer
+    outcome_timing: immediate
+    support: supported
+    task_kind: case-comparison
+    output_demand: beyond-material
+    changed_case_probe: planned
+  expect:
+    explain-with-guidance: excluded
+    compare-contrasting-cases: evidence-supported-in-scope
+    advanced-unfamiliar-case: untested-default
+    revise-shallow-task: excluded
+    delayed-changed-probe: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the goal, learner expertise, support, task, output demand and outcome.
+  values: {}
+  expect:
+    explain-with-guidance: elicit
+    compare-contrasting-cases: elicit
+    advanced-unfamiliar-case: elicit
+    revise-shallow-task: elicit
+    delayed-changed-probe: elicit
+criterion:
+  match:
+  - goal_knowledge
+  - outcome
+  - outcome_timing
+  - changed_case_probe
+  source:
+    anchor: Default design, while the relationship is untested
+    quote: Judge on the probe from step 1, at the horizon the objective sets.
