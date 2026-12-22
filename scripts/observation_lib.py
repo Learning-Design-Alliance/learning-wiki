@@ -90,6 +90,7 @@ against the first, by something that weighs it. It does not become it here.
 
 from __future__ import annotations
 
+import os
 import re
 import sys
 import unicodedata
@@ -1487,18 +1488,31 @@ def _validate_result(o, where, family) -> list:
 EVIDENCE_HEADING_RE = re.compile(r"^### (.+)$", re.M)
 
 
+_ANCHOR_CACHE: dict = {}   # claim path -> ((mtime_ns, size, inode), anchors)
+
+
 def claim_evidence_anchors() -> dict:
-    """{claim-slug: {anchor-slug, ...}} from every claim page's `## Evidence`."""
+    """{claim-slug: {anchor-slug, ...}} from every claim page's `## Evidence`.
+
+    Always reflects the files as they are now: each page is stat'ed on every call and re-read when
+    its mtime, size or inode changed (as check_citations.load_all_citations does). An ingest calls
+    this once per source, over every claim in the wiki."""
     sys.path.insert(0, str(Path(__file__).parent))
     import okf_lib as ok
     index = {}
-    for path in sorted((WIKI_ROOT / "claims").glob("*.md")):
-        if path.stem == "index":
-            continue
-        body = ok.split_frontmatter(path.read_text(encoding="utf-8"))[1]
-        section = ok.get_section(body, "Evidence") or ""
-        index[path.stem] = {ok.slugify(h.group(1).strip())
-                            for h in EVIDENCE_HEADING_RE.finditer(section)}
+    entries = sorted((e for e in os.scandir(WIKI_ROOT / "claims")
+                      if e.name.endswith(".md") and e.name != "index.md"), key=lambda e: e.name)
+    for e in entries:
+        st = e.stat()
+        sig = (st.st_mtime_ns, st.st_size, st.st_ino)
+        hit = _ANCHOR_CACHE.get(e.path)
+        if hit is None or hit[0] != sig:
+            body = ok.split_frontmatter(Path(e.path).read_text(encoding="utf-8"))[1]
+            section = ok.get_section(body, "Evidence") or ""
+            hit = (sig, {ok.slugify(h.group(1).strip())
+                         for h in EVIDENCE_HEADING_RE.finditer(section)})
+            _ANCHOR_CACHE[e.path] = hit
+        index[e.name[:-3]] = set(hit[1])
     return index
 
 

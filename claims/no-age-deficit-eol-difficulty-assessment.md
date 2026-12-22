@@ -54,3 +54,4 @@ Experiment 1 Goodman-Kruskal gamma correlations of EOLs with normative difficult
 - [Presentation format (sequential vs. simultaneous) does not reliably affect EOL accuracy](presentation-format-no-effect-on-eol-accuracy.md) — a narrower finding that bears on this claim
 - [JOL resolution (relative accuracy) did not differ between younger and older adults](jol-resolution-no-age-difference.md) — related
 - [EOL judgments are highly accurate when items vary widely in difficulty within a list, but poorly accurate when variation is small](eol-accuracy-depends-on-within-list-difficulty-variability.md) — related
+- [Older adults exhibited negative self-stereotyping, rating the website easy-to-use for themselves but not for other seniors](negative-self-stereotyping-seniors-usability-ratings.md) — related

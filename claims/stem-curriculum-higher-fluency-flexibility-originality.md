@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-22
 sources:
   - id: rana-y-khalil-2023
     resource: "https://doi.org/10.3390/educsci13121195"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i2`–`i3`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i2` Students in the STEM-based group scored significantly higher on TTCT fluency than students in the non-STEM-based group (partial η2 = 0.041). [→ Rana Y. Khalil 2023](#rana-y-khalil-2023)
@@ -47,7 +48,7 @@ Rana Y. Khalil, Hassan Tairab, Ahmad Qablan, Khaleel Alarabi, Yousef Mansour (20
 
 `q2 · i2` · `causal · r2`
 
-Univariate follow-ups to a two-way MANOVA comparing STEM-based and traditional physics groups showed the experimental and control groups differed on fluency ("p = 0.048 partial η2 = 0.041") and flexibility ("partial η2 = 0.065"); Bonferroni post-hoc tests showed the STEM-based group scored significantly higher on both.
+Univariate follow-ups to a two-way MANOVA comparing STEM-based and traditional physics groups showed the experimental and control groups differed on fluency ("p = 0.048 partial η2 = 0.041") and flexibility ("partial η2 = 0.065"); Bonferroni post-hoc tests showed the STEM-based group scored significantly higher on both. The F values printed in the text are the table's mean squares; its F for fluency is 3.908 and for flexibility 6.360.
 
 > "the results of the experimental and control groups of students on the fluency test are statistically different. F (1, 5.021) = 5.021, p = 0.048 partial η2 = 0.041; flexibility, F (1, 6.771) = 6.771, p = 0.013, partial η2 = 0.065"
 
@@ -67,7 +68,7 @@ Univariate follow-up in the same two-way MANOVA showed a large group difference 
 ## Related Claims
 - [Student gender had no significant impact on any of the four TTCT creative-thinking measures](no-gender-effect-creative-thinking-stem.md) — related
 - [Grade level influenced TTCT fluency, elaboration, and originality but not flexibility among the studied physics students](grade-level-effects-ttct-fluency-elaboration-originality.md) — related
-- [The curriculum effect interacted with grade level for fluency and elaboration but not for flexibility or originality](treatment-grade-interaction-fluency-elaboration.md) — related
+- The curriculum effect interacted with grade level for fluency and elaboration but not for flexibility or originality — related
 - [A STEM-based curriculum did not significantly change TTCT elaboration relative to a traditional curriculum](stem-curriculum-no-elaboration-gain.md) — related
 - [Instruction method had a significant multivariate effect on creative thinking across the four TTCT metrics](stem-treatment-omnibus-manova-creative-thinking.md) — a broader claim this one bears on
 - [CREACT groups outperformed control groups on all four TTCT subcomponents (fluency, flexibility, originality, elaboration)](creact-between-group-subcomponents-significant.md) — related

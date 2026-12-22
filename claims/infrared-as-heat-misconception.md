@@ -53,3 +53,4 @@ Qualitative analysis of Survey 1 open-ended responses found students described t
 - [Only 49% of Boyacá secondary students correctly order the electromagnetic spectrum regions by wavelength, and methods for studying stellar chemical composition are unclear to most](boyaca-students-em-spectrum-stellar-methods-weak.md) — related
 - [Students and teachers commonly believe all radiation is harmful, associating it with nuclear energy and danger](all-radiation-believed-harmful.md) — related
 - [Students believe all medical imaging techniques emit harmful radiation, including ultrasounds](ultrasounds-believed-harmful-radiation.md) — related
+- [The Samsung Odyssey+ showed the least heat development inside the HMD among the three finalist devices](odyssey-plus-least-heat-development.md) — related

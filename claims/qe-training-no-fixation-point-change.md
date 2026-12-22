@@ -53,3 +53,4 @@ Repeated-measures ANOVA on the "total number of fixation points" during pressure
 - [Quiet eye training reduced self-assessed pressure when putting under pressure](qe-training-reduces-self-assessed-pressure.md) — related
 - [Quiet eye training reduced state anxiety when putting under pressure](qe-training-reduces-state-anxiety.md) — related
 - [Total viewing duration of the test display showed no significant group or condition effects](cl-no-total-viewing-duration-group-differences.md) — related
+- [Expert golfers showed fewer but longer visual fixations in a virtual green-reading task](expert-golfers-fewer-longer-fixations-green-reading.md) — related

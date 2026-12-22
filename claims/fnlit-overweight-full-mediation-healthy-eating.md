@@ -49,3 +49,4 @@ SEM Model 1 (Fig. 4, Table 2) in the same 803-student cross-sectional study repo
 - [SES was directly and positively related to FNLIT and to overweight/obesity in students](ses-direct-fnlit-overweight.md) — related
 - [Interactive Food and Nutrition Literacy protected against unhealthy eating behaviors and Food Choice Literacy predicted healthy eating behaviors, fully mediating demographic factors](ifnl-fcl-skill-subscale-effects-eating-behavior.md) — related
 - [SES predicted academic achievement partially through Food Label Literacy and negatively through food insecurity](ses-academic-achievement-fll-food-insecurity-mediation.md) — related
+- [University students showed low prior knowledge of obesity facts and of fat, sugar and calorie content, but fairly good knowledge of healthy eating choices](low-pre-knowledge-obesity-nutrition-students.md) — related

@@ -83,3 +83,7 @@ Usability study (RQ3) with N=50 Prolific participants who used the UI for 10 min
 - [All modalities met usability expectations, but Game-VR incurred the highest cognitive workload while remaining within tolerable limits](vr-workload-usability-tradeoff.md) — related
 - [Adding scratch-off interaction to LLM scaffolding did not increase perceived workload and the interface was rated highly usable](interactive-scaffolding-no-workload-increase.md) — related
 - [Usability testing with the System Usability Scale rated Termbot at an average score of 83.25, which the authors interpret as user satisfaction](termbot-sus-usability-83-25.md) — related
+- [Stressjam receives a high usability rating on the System Usability Scale](stressjam-high-sus-usability.md) — related
+- [VLEYE receives an average SUS score of about 85.67, corresponding to an adjective rating of about Excellent](vleye-sus-score-85-67-excellent.md) — related
+- [System usability was high overall but significantly lower with the omnidirectional treadmill than with the gamepad](vronsite-sus-lower-with-treadmill.md) — related
+- [Users showed a good level of attitude toward the e-learning environment, indicating satisfaction](positive-attitudes-e-learning-satisfaction.md) — related

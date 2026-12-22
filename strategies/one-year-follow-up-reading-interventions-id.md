@@ -46,6 +46,7 @@ The included studies reported no long-term effects on reading, and the only stud
 ## Related Strategies
 
 - [Include long-term follow-up assessments of outcomes and mechanisms in intervention studies to enable a model-based theory of persistence and fadeout](long-term-followup-and-mechanism-assessments.md)
+- [Develop companion design outputs in a range of media and formats, and run long-term follow-up studies to measure adherence](companion-outputs-and-long-term-adherence-studies.md)
 
 ## Examples
 -

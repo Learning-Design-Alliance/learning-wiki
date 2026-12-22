@@ -25,7 +25,8 @@ Vitamin Program is an internet-based curriculum-aligned educational software ser
 ### Claims
 
 ## Related Products and Programmes
--
+
+- [Education Informatics Network (EBA) social learning portal](education-informatics-network-eba-social-learning-portal.md)
 
 ## Key Sources
 - Deniz KAYA, Cenk KESAN, Dilek IZGIOL. (2013). THE EFFECT OF INTERNET-BASED EDUCATION ON STUDENT SUCCESS IN TEACHING OF 8TH GRADE TRIANGLES SUBJECT. Turkish Online Journal of Distance Education-TOJDE, Volume: 14 Number: 1 Article 17. http://www.vitaminegitim.com

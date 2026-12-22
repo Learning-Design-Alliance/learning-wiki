@@ -92,3 +92,4 @@ Descriptive results from the attitude items (A1–A5) of the cross-sectional que
 - [Most experimental-group students judged the combined virtual-and-real teaching method effective for understanding microbiological testing and clinical thinking](combined-method-perceived-effective-clinical-thinking.md) — related
 - [Experimental-group students responded positively to the self-built Vibrio cholerae virtual simulation experiment in end-of-term questionnaires](vibrio-cholerae-virtual-simulation-positive-questionnaire.md) — related
 - [Residents reported high satisfaction with the virtual laboratory platform, with most agreeing the content was systematic, interest-stimulating, and supportive of autonomous learning](virtual-lab-high-satisfaction-survey.md) — related
+- [Field-trial participants were generally satisfied but most had difficulty recovering from problems or mistakes](field-trial-satisfaction-recovery-difficulty.md) — related

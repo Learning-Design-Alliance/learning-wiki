@@ -48,3 +48,4 @@ Regression analysis of 130 children relating heart rate measures from PE lessons
 - [Minimum heart rate during physical education is inversely associated with visual scanning and number sequencing (cognitive flexibility) subdomains](min-hr-inverse-cognitive-flexibility-subdomains.md) — related
 - [Heart rate measures during physical education show no clear associations with executive function despite slight associations with academic performance](hr-pe-no-clear-executive-function-association.md) — reports the opposite
 - [HRV improvement predicts academic grades, working memory, and self-pressure, but not Stroop cognitive flexibility](hrv-predicts-grades-memory-not-stroop.md) — related
+- [VR presence improved windsurfing pumping performance across force, heart rate and cadence](vr-presence-improved-windsurfing-pumping-performance.md) — related

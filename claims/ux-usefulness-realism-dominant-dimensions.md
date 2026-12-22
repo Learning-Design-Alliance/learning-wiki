@@ -58,3 +58,4 @@ Review synthesis of UX survey findings across 13 studies assessing UX: usefulnes
 - [Skills decay occurred across most participant categories but was not significant for providers with less than one year of work experience, and more-experienced providers decayed more](experience-pattern-skills-decay-one-year.md) — related
 - [Students' top perceived advantage of AR was clearer, more intuitive and vivid presentation (56.14%)](ar-obgy-top-advantage-vividness.md) — related
 - [Individual response scoring is the dominant scoring approach for DT response quality dimensions](irs-dominant-dt-scoring.md) — related
+- [Children's UX descriptions with tablet and math application split into pragmatic aspects (functionality, technical, ease of use) and hedonic experiences (enjoyable, exciting, confusing, upsetting)](children-ux-pragmatic-hedonic-categorisation.md) — related

@@ -51,3 +51,4 @@ Gender comparison within the same pre-post study of 92 students (37 males, 55 fe
 - [Science process skills post-test scores did not differ significantly by gender in either the guided-inquiry or the traditional instruction group](no-gender-difference-in-sps-posttest.md) — related
 - [In the e-textbook control group, neither gender showed a significant pre-to-post improvement and post-test scores did not differ by gender](etextbook-gender-differences-non-significant.md) — related
 - [TmL scores of engineering candidates did not differ significantly by gender before or after the intervention](no-gender-difference-tml-engineering-candidates.md) — related
+- [The significant pre-to-post accuracy gain held for male, female, British and international students alike](accuracy-gain-across-gender-and-nationality-subgroups.md) — related

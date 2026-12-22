@@ -43,6 +43,7 @@ The article presents a pedagogical framework (PF) developed within the Europe-wi
 ## Related Designs
 
 - [Four key pedagogical approaches (constructivist, blended, collaborative, active learning) derived from user requirements](unite-four-pedagogical-approaches.md)
+- [Europe-wide e-learning platform integrating state-of-the-art technologies into 14 schools' curricula](europe-wide-elearning-platform-14-schools.md)
 
 ## Examples
 -

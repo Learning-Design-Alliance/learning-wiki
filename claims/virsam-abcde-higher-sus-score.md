@@ -9,6 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-22
 sources:
   - id: berg-helen-2020
     resource: "https://doi.org/10.1186/s12909-020-02030-7"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q3`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Mean SUS score was 79.7 (Grade A-) in VR versus 73.3 (Grade B-) in traditional practice, an absolute difference of 6.4% points, p < 0.001. [→ Berg Helen 2020](#berg-helen-2020)
@@ -51,3 +52,4 @@ Usability secondary outcome from the randomized controlled trial questionnaire. 
 - [VR students more often correctly observed respiratory frequency than traditional-practice students, while other individual ABCDE observations were similar](vr-respiratory-frequency-observation-advantage.md) — related
 - [The slideshow condition received higher usability (SUS) ratings than the VR application despite both scoring above the usability benchmark](slideshow-higher-sus-than-vr.md) — related
 - [System Usability Scale scores were similar for group practice in VR and with physical equipment](sus-similar-vr-tp-group-practice.md) — reports the opposite
+- [Students rate the AVARES virtual world with embodied agents as more usable and a better learning experience (SUS 79 vs 72)](sus-usability-higher-with-agents.md) — related

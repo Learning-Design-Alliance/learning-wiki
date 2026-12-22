@@ -34,6 +34,7 @@ The review assembles a taxonomy of eye-tracking-derived terminology with operati
 - [Quantitative motion-capture and eye-tracking analysis of medical skill proficiency](quantitative-motion-capture-and-eye-tracking-analysis-of-medical-skill-proficiency.md)
 - [Network-analytic modeling of eye-gaze scanpaths as multi-edge directed graphs](network-analytic-modeling-of-eye-gaze-scanpaths-as-multi-edge-directed-graphs.md)
 - [Automated multimodal assessment of attention-related processes during learning](automated-multimodal-assessment-of-attention-related-processes-during-learning.md)
+- [Smith-Waterman scan-path alignment method for assessing analytical reasoning](smith-waterman-scan-path-alignment-method-for-assessing-analytical-reasoning.md)
 
 ## Key Sources
 - Natto Osama, Hardman Jonathan G., McLeod Graeme, Hewson David W. (2026). Eye-tracking technology applied to regional anaesthesia task performance, safety and skill acquisition: a scoping review. British Journal of Anaesthesia. https://doi.org/10.1016/j.bja.2026.04.068

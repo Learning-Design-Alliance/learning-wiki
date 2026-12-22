@@ -79,3 +79,4 @@ The final questionnaire item asked Class 2019 students about their future teachi
 - [Most blended learning participants were satisfied with online materials, but few interacted with other students' online postings](bl-satisfaction-high-online-interaction-low.md) — related
 - [Student satisfaction does not differ overall between flipped and online-only instruction, but in-class-preferring students are less satisfied with online-only instruction](satisfaction-no-difference-except-in-class-learners.md) — related
 - [Students suggested a hybrid online-offline teaching format and higher-fidelity simulators to improve the course](student-suggestions-hybrid-teaching-fidelity.md) — related
+- [Field-trial participants were generally satisfied but most had difficulty recovering from problems or mistakes](field-trial-satisfaction-recovery-difficulty.md) — related

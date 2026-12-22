@@ -71,3 +71,4 @@ Same eye-tracking analysis during Observe items (Table V): the visit-duration ef
 - [No statistically significant differences in mean fixation duration across areas of interest, despite large differences in total fixation duration](no-mean-fixation-duration-differences-aois.md) — related
 - [Top-performing course learners visited significantly more course items on average than the remaining participants, visiting more than 92% of items on average.](openhpi-quantum-mooc-top-performers-visited-more-items.md) — related
 - [Eye-tracking AOI ratios reveal substantial individual differences in engagement with GenAI materials](aoi-ratio-individual-differences-genai.md) — related
+- [Fixation duration average significantly differentiated the tasks, with the highest value for task MATH1](fixation-duration-differentiates-tasks.md) — related

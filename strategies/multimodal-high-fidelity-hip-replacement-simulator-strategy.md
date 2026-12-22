@@ -48,6 +48,7 @@ The review recommends that future orthopaedic simulator development be multimoda
 ## Related Strategies
 
 - [Add tactile/haptic feedback channels (vibration, force, thermal, vibrotactile pulsation cues) to simulation training, potentially integrated with existing AR/VR settings](haptic-feedback-simulation-strategy.md)
+- [Combine eye tracking and haptic feedback when producing multimodal learning-based serious games](combine-eye-tracking-haptics-serious-game-production.md)
 
 ## Examples
 -

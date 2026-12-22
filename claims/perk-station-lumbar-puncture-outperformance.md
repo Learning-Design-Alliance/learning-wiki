@@ -49,3 +49,4 @@ Review narrates a study of twenty-four neurosurgical residents randomly assigned
 - [No statistically significant difference in procedural performance between VR and slideshow lecture groups](vr-slideshow-similar-procedural-performance-usg-lp.md) — related
 - [Simulation-trained students performed lumbar punctures faster than bedside-trained students, though the difference was not statistically significant](ar-simulation-shorter-procedure-duration.md) — related
 - [After MR simulator training, correct angle and direction of the puncture needle improved from 22/40 to 35/40 (p = 0.0001).](mr-training-improved-needle-angle-direction.md) — related
+- [Visual-haptic (WYFIWIF) training improves dyadic needle manipulation performance compared with paper-instruction and visual-only training](vh-training-improves-needle-manipulation-performance.md) — related

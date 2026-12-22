@@ -1,6 +1,6 @@
 ---
 type: claim
-title: "Control group students without narrative instruction tended to imitate famous designers' works instead of generating original concepts"
+title: "Some control group students without narrative instruction solved design problems by imitating famous designers' works"
 description: "Control group students without narrative instruction tended to imitate famous designers' works instead of generating original concepts"
 id: control-students-imitated-famous-designers-works
 status: review
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: weak
 newest_evidence: 2017
+source_checked: 2026-12-22
 sources:
   - id: chao-ming-yang-tzu-fan-hsu-2017
     resource: "https://doi.org/10.5430/ijhe.v6n2p188"
@@ -20,11 +21,11 @@ sources:
     rigour: 1
 ---
 
-# Control group students without narrative instruction tended to imitate famous designers' works instead of generating original concepts
+# Some control group students without narrative instruction solved design problems by imitating famous designers' works
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` In-depth interviews revealed that some control group participants, lacking ways to find topics, convert visual symbols, or arrange colors, solved problems by imitating famous designers or internationally awarded works. [→ Chao-Ming Yang & Tzu-Fan Hsu 2017](#chao-ming-yang-tzu-fan-hsu-2017)

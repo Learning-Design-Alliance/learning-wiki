@@ -54,3 +54,4 @@ Repeated-measures comparison across six weekly offline VSTES sessions (two-way A
 - [Procedural checklist scores improve over the sessions with similar plateauing, and all steps except the timed basket catch are accomplished](checklist-scores-improve-plateau-steps-mastered.md) — related
 - [The median percentage of clinical performance scores significantly increased in the third practice (p = 0.03) and then remained unchanged](clinical-performance-increased-third-practice.md) — related
 - [Student compliance with weekly online self-tests decreased over the course of the test sequence](online-self-test-compliance-declines-over-time.md) — related
+- [Scan-path alignment score decreases across failed attempts, tracking deviation from the reference reasoning sequence](alignment-score-decreases-across-attempts.md) — related

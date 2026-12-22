@@ -53,6 +53,7 @@ The authors propose that cardiology training programs help novices develop targe
 - [Use eye tracking and neurophysiological measures to assess expertise and human factors in simulated medical emergencies](eye-tracking-assessment-simulated-emergencies.md)
 - [Use gaze-based network metrics for real-time self-assessment feedback and personalized learning interventions in visual tasks](gaze-network-metrics-self-assessment-feedback-strategy.md)
 - [Teach novices where to look in clinical circumstances and use Eye Movement Modelling Examples rather than instructing faster looking](teach-where-to-look-emme.md)
+- [Use differences in visual behavior to identify potential ECG interpretation failures and feed them back to practitioners in training scenarios](eye-tracking-feedback-ecg-training-scenarios.md)
 
 ## Examples
 -

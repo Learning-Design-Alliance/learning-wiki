@@ -27,7 +27,8 @@ ENGAGE is a Unity-based game learning environment that teaches computational thi
 - [Situated, task-based and game-based learning were the most used strategies in VR/AR-supported K-12 STEM learning](../claims/situated-task-game-based-top-vr-ar-strategies.md) [+W]
 
 ## Related Products and Programmes
--
+
+- [Think and Shoot](think-and-shoot.md)
 
 ## Key Sources
 - Akram, B., Mott, B., Min, W., Boyer, K. E., Wiebe, E., & Lester, J. (2017). Improving Stealth Assessment in Game-based Learning with LSTM-based Analytics. https://scholar.google.com/scholar?q=Improving+Stealth+Assessment+in+Game-based+Learning+with+LSTM-based+Analytics

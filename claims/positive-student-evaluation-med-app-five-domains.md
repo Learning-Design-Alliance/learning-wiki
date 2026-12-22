@@ -51,3 +51,7 @@ A 25-question questionnaire across five domains (satisfaction, efficiency, learn
 - [Subjects reported high satisfaction with the computer-based mapping training](high-satisfaction-concept-map-training.md) — related
 - [Students in the CBL multimodal imaging group reported higher learning interest, study ability, clinical thinking and case analysis ability than traditional-group students](cbl-multimodal-higher-subjective-evaluations.md) — related
 - [Students positively perceived MDSL on acceptance, effectiveness, and comparison with TDSL, with mean Likert scores above 4](mdsl-positive-student-perceptions.md) — related
+- [The evaluated Blackboard system achieved an overall usability score of 343 out of 500, which students considered usable](blackboard-overall-usability-score-343.md) — related
+- [mBRAILLE met the five usability criteria of learnability, memorability, efficiency, error, and satisfaction in a first-stage evaluation with VI children and teachers](mbraille-meets-five-usability-criteria.md) — related
+- [Effectiveness, efficiency, learnability, and user satisfaction are the top four usability dimensions used in evaluating m-learning apps for children](top-four-usability-dimensions-children-mlearning.md) — related
+- [Usability evaluation of children's m-learning apps is prominent only during the implementation phase of development](usability-evaluation-implementation-phase-only.md) — related

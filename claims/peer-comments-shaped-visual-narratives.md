@@ -9,6 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2017
+source_checked: 2026-12-22
 sources:
   - id: ying-cao-2017
     resource: "https://doi.org/10.48550/arXiv.1707.00175"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` A peer's suggestion during small-group sharing led Mengdi to change how she drew her charge characters, from encircled signs to little people. [→ Ying Cao 2017](#ying-cao-2017)

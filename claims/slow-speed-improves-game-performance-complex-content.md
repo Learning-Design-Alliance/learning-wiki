@@ -51,3 +51,4 @@ Game performance test on a basketball half-court immediately after learning, in 
 - [The speed × content complexity interaction is significant for all three outcome measures (mental effort, game performance, learning efficiency)](speed-complexity-interaction-omnibus.md) — related
 - [Students reported that videos and 3D animations facilitated conceptual understanding via concretization, pausing, slowing down, replaying, and enlarging features](video-animation-features-student-perspectives.md) — related
 - [FastPerson video summarization halves viewing time with no significant quiz-score loss versus normal playback](fastperson-halves-viewing-time-no-quiz-loss.md) — related
+- [VR tactical training showed shorter hesitation time than tablet-based training but no statistical test was reported](vr-vs-tablet-basketball-tactics-null.md) — related

@@ -47,3 +47,4 @@ Integration of the online-form descriptive statistics (N = 31) with interview an
 ## Related Claims
 - [Students rate the AISP chatbot highly usable, with robotic conversational style the most common concern](aisp-cortex-usability-cuq-findings.md) — related
 - [In a pilot with 31 second-year medical students, 90% reported that Medifeeding was educationally beneficial and the overall rating averaged 4.13/5](medifeeding-pilot-90-percent-educational-benefit.md) — related
+- [Student usability findings for EBA differ from earlier teacher-based findings, with students reaching videos, presentations and images easily where teachers reported difficulty](eba-student-teacher-usability-differences.md) — related

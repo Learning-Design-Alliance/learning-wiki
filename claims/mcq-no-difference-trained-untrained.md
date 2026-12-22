@@ -46,3 +46,4 @@ MCQ analysis in the randomized controlled study; medians were 71.4% (trained) vs
 
 ## Related Claims
 - [Between-group difference in BLS knowledge gain is not statistically significant, with a numerically higher gain in the video group](bls-video-vs-simulation-knowledge-gain-no-difference.md) — related
+- [Pre-session MCQ knowledge scores did not differ significantly between the VR and conventional groups](vr360-pre-mcqs-no-difference.md) — related

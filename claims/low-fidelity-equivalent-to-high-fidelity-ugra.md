@@ -67,3 +67,4 @@ The review reports a study (Friedman et al.) of epidural catheter placement in a
 - [RCT evidence comparing cadaveric with low-fidelity simulation is mixed: two RCTs favour cadaveric, one shows equivalence, one favours the bench model](cadaveric-vs-low-fidelity-simulation-mixed.md) — related
 - [Fidelity findings are mixed: one study found no significant difference between low-fidelity (€14) and high-fidelity (€2600) model groups, while nursing evidence favours fidelity for technical skills only](model-fidelity-nts-outcomes-mixed.md) — related
 - [VR training produces statistically comparable performance outcomes to phantom head training in minimally invasive endodontics (no significant main effect of training method)](vr-comparable-phantom-head-training-endodontics.md) — related
+- [No statistically significant differences in placement error were found between the two trials](no-trial-difference-placement-error.md) — related

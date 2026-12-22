@@ -57,3 +57,4 @@ Linear regression of demographic factors on follow-up exam scores (Table 4). The
 - [Men perform considerably better than women in the physics and mathematics parts of the admission test](men-outperform-women-physics-mathematics-admission.md) — related
 - [In-person superiority varied by subgroup: significant for men, participants over 31, bachelor-level education, and 4+ years of experience, but not significant for women, younger participants, or less-experienced providers](in-person-advantage-subgroup-pattern.md) — related
 - [Post-test scientific-writing knowledge differences by gender and age were not statistically significant in the gamified platform study](no-gender-age-differences-writing-knowledge-gains.md) — reports the opposite
+- [Satisfaction with the VR experience differed significantly by gender, with female students reporting higher satisfaction than male students](vr360-satisfaction-gender-difference.md) — related

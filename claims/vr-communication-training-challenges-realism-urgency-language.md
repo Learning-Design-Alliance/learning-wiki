@@ -86,3 +86,5 @@ The review's thematic synthesis of challenges across the included studies identi
 - [Students' perceptions of the simulated learning environment cluster into three positive themes (preparation for professional practice, exposure to different body types, positive challenge) and two negative themes (lack of feedback, stressful situation)](sp-perceptions-five-themes.md) — related
 - [An immersive first-person simulated MCI experience differs from abstract learning methods such as didactics and tabletop exercises](immersive-first-person-mci-simulation.md) — related
 - [The written format of the AI simulation is perceived as facilitating reflection while simultaneously reducing realism](written-format-reflection-realism-tradeoff.md) — related
+- [Clunky, unnatural controls and displays in virtual worlds reduce students' opportunity to immerse themselves and focus on experiential learning](clunky-vw-controls-reduce-immersion.md) — related
+- [Insufficient integration between virtual and real-life tools causes users to prefer the No VR option](insufficient-vr-integration-prefers-no-vr.md) — related

@@ -52,3 +52,4 @@ Item-level paired t-tests reported in Table 1 for the 37 students: the 'I feel c
 - [In one pre-post study, STAI-6 anxiety scores fell from pre-test to post-test in the medical sector but did not significantly change in the nursing sector; self-reported readiness to identify and manage neurological emergencies rose from pre-test to post-test in both sectors](sbme-anxiety-reduction-medical-not-nursing-sector.md) — related
 - [Confidence increases significantly after high-fidelity simulation in both sessions](confidence-increases-after-high-fidelity-simulation.md) — related
 - [Practical STEM workshops significantly increase positive emotions and decrease negative emotions towards STEM in trainee primary teachers](stem-workshops-improve-trainee-teacher-emotions.md) — related
+- [Each VR training session increased momentary relaxation from pre-session to post-session, equally across sessions](vr-biofeedback-game-sessions-increase-momentary-relaxation.md) — related

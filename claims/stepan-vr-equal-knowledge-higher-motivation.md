@@ -90,3 +90,4 @@ Randomised controlled study with 66 medical students (33 per group) comparing a 
 - [Medical students using the schistosomiasis VR simulation gained significantly more knowledge than lecture students on the immediate post-intervention test](simulation-higher-post-intervention-knowledge.md) — reports the opposite
 - [A 3D presentation of drug-receptor interactions significantly enhanced students' understanding compared with conventional 2D graphics in an included randomized controlled trial](3d-drug-receptor-presentation-enhanced-understanding.md) — reports the opposite
 - [AR-assisted learning produced higher performance in learning complex motor skills than video-and-textbook instruction in physical education](ar-assisted-learning-complex-motor-skills.md) — related
+- [VR and 2-D videos have similar effects on short-term retention, with VR providing no extra retention performance](vr-2d-video-similar-short-term-retention.md) — related

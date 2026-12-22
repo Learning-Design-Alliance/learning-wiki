@@ -66,6 +66,6 @@ Same model's role model x baseline interaction: the decrease was "more pronounce
 
 ## Related Claims
 - [Incoming students' creationist reasoning, evolution knowledge, and perceived conflict were intercorrelated in the first week of class](incoming-evolution-constructs-correlate-week-one.md) — related
-- [A religious-scientist role-model instructor increased students' knowledge and perceived relevance of evolution](role-model-instructor-increases-evolution-knowledge-relevance.md) — related
+- [Students in sections taught by a religious-scientist role model reported higher knowledge and perceived relevance of evolution](role-model-instructor-increases-evolution-knowledge-relevance.md) — related
 - [A religious-scientist role-model instructor reduced students' perceived conflict between evolution and their worldview](role-model-instructor-reduces-perceived-conflict.md) — related
 - [A Catholic biologist guest visit halved the number of introductory biology students perceiving a conflict between evolution and religion](religious-biologist-guest-halves-perceived-conflict.md) — related

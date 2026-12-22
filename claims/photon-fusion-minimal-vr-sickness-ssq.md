@@ -9,7 +9,6 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-10-30
 sources:
   - id: iwai-wataru-2026
     resource: "https://doi.org/10.48550/arxiv.2606.10325"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-10-30 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` SSQ total score was 12.88, indicating a minimal level of VR sickness; nausea averaged 3.18 while oculomotor averaged 17.69 and disorientation 10.83. [→ Iwai Wataru 2026](#iwai-wataru-2026)
@@ -75,3 +74,5 @@ SSQ administered after the lab session; Table I reports nausea 3.18 (SD 4.77), o
 - [Across HMD studies, the highest pooled SSQ subscale score is disorientation, followed by oculomotor and nausea, differing from the motion-sickness symptom profile](vr-sickness-symptom-profile-disorientation-highest.md) — related
 - [Simulation sickness scores did not differ between AR and manikin simulations](simulation-sickness-no-difference.md) — related
 - [External factors including usability, cyber sickness, prior experience, and individual differences moderate IVR learning](external-factors-moderate-ivr-learning.md) — related
+- [VR sickness was minimal and unchanged by training (pretest and posttest means both 0.44)](vr-sickness-minimal-unchanged.md) — related
+- [Fully immersive enriched-environment VR cognitive training is feasible and usable for patients with mild cognitive impairment and mild dementia, with high satisfaction among specialists and patients](vr-cognitive-training-feasible-mci-dementia.md) — a broader claim this one bears on

@@ -72,3 +72,4 @@ PANAS negative-affect subscale across measurement points and days in the same RM
 - Affective-motivational stability is higher before learning than after learning — related
 - [Novice tutors experience more subjective stress than senior tutors, and sonography tutors more than AaLplus tutors](novice-and-sonography-tutors-more-stressed.md) — reports the opposite
 - [Students' emotions vary before, during and after simulation, unfolding in a rollercoaster from negatively to positively loaded across the session](emotional-rollercoaster-during-simulation.md) — related
+- [Across both training conditions, positive affect increased and negative affect decreased from before to after instruction](positive-affect-increased-negative-decreased-after-instruction.md) — related

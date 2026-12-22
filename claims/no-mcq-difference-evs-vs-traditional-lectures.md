@@ -73,3 +73,4 @@ Delayed on-line testing 8–12 weeks after lectures in the same randomised trial
 - [Students' performance in the previous year's final examination is the strongest predictor of MCQ performance in the trial](prior-exam-performance-predicts-lecture-mcq.md) — related
 - [Individual and group reflection produce similar short-term MCQ scores in large lecture-based groups](ir-gr-similar-short-term-retention-large-lectures.md) — related
 - [Tutorial learning gains occurred regardless of whether the tutorial included the electronic voting system](tutorial-gains-regardless-of-evs.md) — related
+- [Pre-session MCQ knowledge scores did not differ significantly between the VR and conventional groups](vr360-pre-mcqs-no-difference.md) — related

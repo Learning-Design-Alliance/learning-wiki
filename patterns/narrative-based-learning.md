@@ -105,7 +105,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Narrative theory instruction improved students' thematic concept scores for poster design](../claims/narrative-theory-improved-thematic-concept-scores.md) [+M]
 - [Narrative theory instruction improved students' image creativity scores for poster design](../claims/narrative-theory-improved-image-creativity-scores.md) [+M]
 - [Narrative theory instruction improved students' visual aesthetic scores for poster design](../claims/narrative-theory-improved-visual-aesthetic-scores.md) [+M]
-- [Control group students without narrative instruction tended to imitate famous designers' works instead of generating original concepts](../claims/control-students-imitated-famous-designers-works.md) [+W]
+- [Some control group students without narrative instruction solved design problems by imitating famous designers' works](../claims/control-students-imitated-famous-designers-works.md) [+W]
 - [Treatment contributed most to posttest scores under narrative feedback (about 85.5%), with similar contributions for realistic video (69.47%) and e-learning modules (69.23%)](../claims/treatment-contribution-to-posttest-scores.md) [~M]
 - [Interviewed ODST students attributed improved comprehension and persistence to multimodal scaffolds and narrative features, while control students described audio-only tasks as fast, monotonous, and discouraging](../claims/odst-interview-perception-themes.md) [+M]
 - [Students reported that the narrated cases created a perception of reality and supported learning the story organization](../claims/mobile-vp-qualitative-realism-story-organization.md) [+M]

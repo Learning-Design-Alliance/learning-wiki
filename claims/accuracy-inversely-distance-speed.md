@@ -47,3 +47,4 @@ Pre/post mixed-factor ANOVA in the virtual range experiment. The text reports ac
 ## Related Claims
 - [MT-ITS training was especially effective for distant (250m) moving targets](mt-its-especially-effective-distant-targets.md) — related
 - [MT-ITS training produced significantly stronger pre-to-post gains in shooting accuracy and aiming-lead reduction than standard training](mt-its-training-gains-exceed-standard-training.md) — related
+- [Aim Assist guidance in a VR shooting serious game significantly improves hits scored, and the effect persists into a guided-free testing phase](aim-assist-improves-hits-persists-testing.md) — related

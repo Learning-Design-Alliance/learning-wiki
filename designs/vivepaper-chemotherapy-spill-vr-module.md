@@ -54,6 +54,7 @@ A course-specific immersive VR training module delivered through the VIVEPAPER p
 ## Related Designs
 
 - [45-minute immersive VR training based on TeamSTEPPS principles with pre- and postdebriefing](immersive-vr-teamstepps-surgical-training.md)
+- [Fully immersive VR interface system with HTC Vive head-mounted display and custom hand motion tracking module](immersive-vr-hand-tracking-cognitive-training-system.md)
 
 ## Examples
 -

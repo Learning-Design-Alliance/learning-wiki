@@ -51,6 +51,7 @@ The toolkit recommends seven methodologies it has used to design LER technologie
 - [Make research methods inclusive by engaging studied populations as co-constructors of knowledge, including adapting EEG research for all hair types](inclusive-research-methods-populations-as-co-constructors.md)
 - [Participatory design sessions with educators to gather usability feedback on educational robot prototypes](participatory-design-educator-usability-sessions.md)
 - [Use a two-phase pre-usability testing method (requirements gathering then questionnaire ranking) before developing a mobile collaborative learning application](two-phase-pre-usability-testing-strategy.md)
+- [Apply rigorous usability testing during the design process of any e-learning resource](usability-testing-during-e-learning-design.md)
 
 ## Examples
 -

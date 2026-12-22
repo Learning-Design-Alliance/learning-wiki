@@ -51,3 +51,4 @@ In the crossover questionnaire study, presence was measured with a 17-question i
 - [Viewing 360° scenarios through a head-mounted display generated high presence that elicited emotional awareness and engagement perceived as supporting learning](vr-hmd-presence-elicits-emotional-awareness-learning.md) — related
 - [High-immersion VR produced significantly higher enjoyment than video instruction, with a medium effect size](vr-higher-enjoyment-than-video.md) — related
 - [NRP trainees report significantly higher perceived usefulness for a VR simulation than for 360-degree NRP training videos](vr-nrp-higher-usefulness-than-360-video.md) — related
+- [Semi-immersive VR elicited better goalkeeping responses than video simulation](semi-immersive-vr-better-than-video-goalkeeping.md) — related

@@ -54,3 +54,4 @@ Background assertion from the literature review, attributed to Land (2000) and L
 - [The AI's nonjudgmental conversational tone and adaptive prompting fostered risk-taking and productive struggle in a psychologically safe environment](nonjudgmental-ai-tone-risk-taking.md) — related
 - [Metacognitive Strategies Improve Learning](metacognitive-strategies-improve-learning.md) — related
 - [Errors in clinical reasoning arise from 4 primary areas: inadequate knowledge, flawed data gathering, faulty data processing, or impaired metacognition](clinical-reasoning-errors-four-areas.md) — related
+- [The review reports that cognitive processes involved in learning and training are enhanced under immersive virtual environments](immersive-vr-enhances-learning-cognitive-processes.md) — related

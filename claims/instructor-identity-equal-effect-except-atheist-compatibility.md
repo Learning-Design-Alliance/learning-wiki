@@ -73,4 +73,4 @@ Pairwise comparisons of estimated marginal means within the same models showed "
 - [A reconciliation module increased evolution acceptance at five of eight religiously affiliated institutions, with gains varying across I-SEA subscales](reconciliation-module-evolution-acceptance-gains.md) — related
 - [A Catholic biologist guest visit halved the number of introductory biology students perceiving a conflict between evolution and religion](religious-biologist-guest-halves-perceived-conflict.md) — related
 - [Religious identity and religious service attendance are associated with lower acceptance of evolution](religious-students-lower-evolution-acceptance.md) — related
-- [A religious-scientist role-model instructor increased students' knowledge and perceived relevance of evolution](role-model-instructor-increases-evolution-knowledge-relevance.md) — related
+- [Students in sections taught by a religious-scientist role model reported higher knowledge and perceived relevance of evolution](role-model-instructor-increases-evolution-knowledge-relevance.md) — related

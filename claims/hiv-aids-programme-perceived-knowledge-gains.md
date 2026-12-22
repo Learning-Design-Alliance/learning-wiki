@@ -8,6 +8,7 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-08
 evidence_strength: moderate
+source_checked: 2026-12-22
 sources:
   - id: ngcobo-2019
     title: Ngcobo 2019
@@ -27,7 +28,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 associational `r1`, 1 design `r2` · `q2`
-> **Currency** · no dated study recorded · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · no dated study recorded · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students self-reported perceived HIV knowledge gains across topics: prevention strategies (n = 118, 88.4%), transmission (n = 116, 87.5%), diagnosis (n = 109, 81.8%), and other topics, with a mean perceived knowledge score of 74.4%. [→ Ngcobo 2019](#ngcobo-2019)

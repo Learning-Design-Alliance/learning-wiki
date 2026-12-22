@@ -59,3 +59,4 @@ Secondary outcome measured with the unweighted NASA-TLX completed immediately af
 - [Mental demand, temporal demand, and effort were significantly lower with the AI teammate, while frustration did not differ significantly](ai-teammate-lower-workload-except-frustration.md) — related
 - [Contrastive learning imposes the highest mental demand of all conditions while maintaining high trust and the lowest reported frustration](contrastive-learning-high-effort-low-frustration.md) — related
 - [AR telestration reduces subjective workload and stress during laparoscopic training (NASA-TLX)](ar-telestration-reduces-subjective-workload.md) — related
+- [Training and navigation with the omnidirectional treadmill imposed significantly higher task load than the gamepad](treadmill-higher-task-load-than-gamepad.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-22
 sources:
   - id: bortolotti-alessandro-2025
     resource: "https://doi.org/10.1111/anec.70082"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Experts exhibited fewer fixations per ECG than residents (67.68 ± 25.74 vs. 143.66 ± 29.89; p < 0.001), consistent across all levels of ECG complexity. [→ Bortolotti Alessandro 2025](#bortolotti-alessandro-2025)
@@ -61,3 +62,7 @@ Eye-tracking analysis (Tobii Pro Glasses 2) of the eight-participant pilot showe
 - [Visual search time generally decreases with increasing levels of expertise in radiological image viewing, though some studies found no significant difference](search-time-decreases-with-expertise-radiology.md) — related
 - [Across multiple expertise levels, increasing expertise correlates with reduced fixation counts and fewer diversions of vision away from the ultrasound screen during block performance](expertise-gradient-reduced-fixation-counts.md) — related
 - [Expert regional anaesthesia practitioners show more efficient gaze behaviour, with fewer and longer fixations on key areas of interest, than novices in simulated procedures](experts-fewer-longer-fixations-regional-anaesthesia.md) — possibly the same claim (merge candidate)
+- [Clinicians show large individual differences in ECG scanpaths, indicating differing visual search strategies likely resulting from differential training, clinical role and expertise](ecg-scanpath-individual-strategy-differences.md) — related
+- [Expert golfers showed fewer but longer visual fixations in a virtual green-reading task](expert-golfers-fewer-longer-fixations-green-reading.md) — related
+- [Correct and incorrect ECG interpreters differ significantly in fixation duration only for lead I, with most other leads showing no significant difference](lead-i-fixation-duration-group-difference.md) — related
+- [Correct interpreters dwell longer on the diagnostically salient leads (V1, V2) of the anterolateral STEMI ECG, while incorrect interpreters dwell mostly on the less useful lead aVL](correct-group-dwell-salient-leads-stemi.md) — related

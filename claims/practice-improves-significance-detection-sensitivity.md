@@ -68,3 +68,4 @@ In the repeat-attempt analysis, Lower n specificity significantly decreased (OR=
 - [Adding visual aids such as a best-fit line or lowess smooth increases the probability a relationship is called significant regardless of its actual significance](visual-aids-shift-significance-perception.md) — related
 - [Reducing the number of plotted data points significantly decreases sensitivity and increases specificity, while 200-point plots significantly drop specificity with no significant sensitivity change](sample-size-effects-on-significance-classification.md) — related
 - [After up-front instruction, students start practice at about 65% correct and need about seven opportunities per knowledge component to reach 80%](practice-opportunities-needed-after-verbal-instruction.md) — related
+- [Scan-path alignment score decreases across failed attempts, tracking deviation from the reference reasoning sequence](alignment-score-decreases-across-attempts.md) — related

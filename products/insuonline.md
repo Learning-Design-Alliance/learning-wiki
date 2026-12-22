@@ -30,7 +30,8 @@ InsuOnline is a Unity-based 3D serious game developed by Diehl and colleagues fo
 - [Common diabetes-care gaps extend beyond physician knowledge to skills, attitudes, behaviours and context](../claims/diabetes-gaps-beyond-knowledge-domain.md) [+W]
 
 ## Related Products and Programmes
--
+
+- [Amnesia](amnesia.md)
 
 ## Key Sources
 - Diehl LA, Souza RM, Gordan PA, Esteves RZ, Coelho ICM. (2017). InsuOnline, an Electronic Game for Medical Education on Insulin Therapy: A Randomized Controlled Trial With Primary Care Physicians. Journal of Medical Internet Research. https://doi.org/10.2196/jmir.6944

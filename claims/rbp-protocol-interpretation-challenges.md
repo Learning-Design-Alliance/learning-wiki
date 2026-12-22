@@ -51,3 +51,4 @@ From training observations and Table I of interpretation challenges: professiona
 - Student drawings alone can mislead teachers about students' knowledge; accompanying text or discussion can turn a carelessly drawn sketch into a correct answer — related
 - [Subjective effort ratings are affected by invalid cues and only weakly valid as cues to judged learning outcomes](effort-ratings-invalid-cues-weak-validity.md) — related
 - [Expert teachers' classroom perception appears knowledge-driven while novices' appears image-driven, guided by salient visual features](knowledge-driven-vs-image-driven-classroom-perception.md) — a broader claim this one bears on
+- [Participants who trained with immersive virtual humans performed significantly better on south Indian cultural conversational protocols than participants who studied from a written guide, by blind subjective evaluation](virtual-humans-beat-written-guide-cultural-protocols.md) — related

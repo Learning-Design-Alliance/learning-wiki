@@ -9,6 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-22
 sources:
   - id: byungsoo-kim-2018
     resource: "https://doi.org/10.48550/arXiv.2009.08976"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In an A/B test allocating 9,442 users to page design A and 9,722 to page design B, design B increased conversion rate by 11.07%, ARPU by 10.29%, total profit by 12.57% and free questions consumed by 7.19% over design A. [→ Byungsoo Kim 2018](#byungsoo-kim-2018)

@@ -13,7 +13,7 @@ generated:
 # Digital Tools
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 181 claims (104 for, 65 mixed, 12 against) · 151 studies (65 causal, 25 review, 18 design, 16 associational, 14 quant-synthesis, 7 theoretical, 6 qualitative), `q1`–`q4` · 20 of 151 report an effect size · 180 claims rest on one study
+> **Evidence** · 182 claims (105 for, 65 mixed, 12 against) · 152 studies (66 causal, 25 review, 18 design, 16 associational, 14 quant-synthesis, 7 theoretical, 6 qualitative), `q1`–`q4` · 20 of 152 report an effect size · 181 claims rest on one study
 
 ## Description
 Digital tools are the element in which learners use software, platforms, or digital applications to create, collaborate, practice, or receive feedback. They are useful when a tool meaningfully extends what learners can do.
@@ -222,6 +222,7 @@ Digital tools are the element in which learners use software, platforms, or digi
 - [The digitally assisted cohort scored lower on the official total OSPE score than the conventional cohort (median 25.5 vs 30.0 points)](../claims/digital-assessment-lower-ospe-scores-onlay.md) [-M] — attached 2026-12-17 from Hahn Tobias et al. (2026), which proposed "prepCheck digital preparation analysis used for voluntary formative self-assessment and examination scoring"; tests this page's relationship.
 - [AI-assisted platform training was followed by a substantial pre-to-post diagnostic score gain in the experimental resident group (P = 0.002, Cohen’s d=-1.44)](../claims/ai-platform-breast-ultrasound-experimental-gain.md) [+W] — attached 2026-12-17 from Wu Shuang et al. (2026), which proposed "AI-assisted breast ultrasound teaching platform (vision encoder + visual resampling module + LLM report generation)".
 - [Residents reported that the AI software facilitated learning, enhanced pattern recognition and clinical reasoning, and was an effective tool](../claims/resident-satisfaction-ai-ultrasound-platform.md) [+W] — attached 2026-12-17 from Wu Shuang et al. (2026), which proposed "AI-assisted breast ultrasound teaching platform (vision encoder + visual resampling module + LLM report generation)".
+- [Consumer-technology headset displays can improve learners' immersion in virtual-world learning activities](../claims/consumer-headset-improves-vw-immersion.md) [+W] — attached 2026-12-22 from Torsten Reiners et al. (2014), which proposed "Consumer headset display allowing perspective change with a flick of the head in virtual environments".
 
 ## The evidence by question
 - *Does putting instruction on a digital medium change learning by itself, or only through the method, time and teaching it carries?* [Media comparison studies produce uninterpretable "no significant difference" findings.](../claims/media-comparison-studies-produce-uninterpretable-results.md) [+M]

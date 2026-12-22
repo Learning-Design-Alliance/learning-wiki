@@ -50,3 +50,4 @@ Independent-samples t-test on total study duration: "a significant difference be
 - [In Experiment 1, voluntarily chosen think-aloud elaboration trials received higher understanding, interest, and liking ratings and took longer processing time than low-effort trials](chosen-effort-higher-evaluations-experiment1.md) — related
 - [Solving problems with graphs increased mental effort, shown by a higher proportion of silence in think-aloud data](graphs-increase-mental-effort-silence.md) — related
 - [Think-aloud self-monitoring did not interact with task complexity in its effect on problem-solving performance](no-interaction-self-monitoring-task-complexity-performance.md) — related
+- [PEP interface time decreased by 18.5% between the two think-aloud trials](pep-interface-time-reduced-18-5-percent.md) — reports the opposite

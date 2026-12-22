@@ -29,7 +29,8 @@ Quipper School is a web-based learning-management platform operated by Quipper t
 - [Satisfaction motivation did not differ significantly between OER blended learning and face-to-face classroom learning](../claims/oer-blended-quipper-satisfaction-null.md) [~W]
 
 ## Related Products and Programmes
--
+
+- [SCeLE](scele.md)
 
 ## Key Sources
 - Sulisworo, D., Sulistiyo, E. N., & Akhsan, R. N. (2017). The motivation impact of open educational resources utilization on physics learning using Quipper School app. Turkish Online Journal of Distance Education-TOJDE, 18(4), Article 9. https://tojde.anadolu.edu.tr

@@ -49,3 +49,4 @@ Table 3 compiles respondents' self-assessed conviction of HIT dependency, groupe
 - [Hospital administrators report that practice and on-the-job experience, not dedicated study, are the foundations on which their HIT competencies are built](ha-competencies-built-through-practice-experience.md) — related
 - [Hospital administrators face both controllable challenges (cost, data security, EMR implementation) and uncontrollable challenges (technology and management acceptance) in using HIT](ha-hit-challenges-controllable-uncontrollable.md) — related
 - [Policies and procedures were the most frequently focused HIT competency area among hospital administrators (63%), followed by risk and compliance (48%)](policies-procedures-top-ha-competency-focus.md) — related
+- [Changing, digitalised working life requires new and modified competences that education must respond to](industry-4-0-competence-requirements-education.md) — a broader claim this one bears on

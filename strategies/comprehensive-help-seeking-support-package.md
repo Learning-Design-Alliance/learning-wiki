@@ -38,7 +38,7 @@ Study 2's Help condition packaged three supports: the Help Tutor's immediate fee
 
 ## Claims
 
-- [Improved help-seeking skills transfer to new domain content after the metacognitive support is no longer in effect, but only after extended support across two units](../claims/help-seeking-transfer-after-extended-support.md) [+M]
+- [After two units with a help-seeking tutor, students read hints longer and judged help-seeking dilemmas better once support ended, but their lower hint use was only marginal](../claims/help-seeking-transfer-after-extended-support.md) [+M]
 - [Immediate metacognitive feedback on help-seeking errors improves students' help-seeking behavior while learning with a tutoring system](../claims/metacognitive-feedback-improves-help-seeking-behavior.md) [+M]
 - [Comprehensive help-seeking support in Study 2 reduced faulty hint requests and hint levels while in effect](../claims/study2-comprehensive-support-reduces-hint-errors.md) [+M]
 - [Metacognitive help-seeking feedback did not improve domain-level learning gains in either study](../claims/help-seeking-feedback-no-domain-gain.md) [-M]

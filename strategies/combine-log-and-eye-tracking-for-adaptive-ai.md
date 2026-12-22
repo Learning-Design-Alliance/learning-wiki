@@ -43,7 +43,9 @@ The authors recommend complementing behavioral log data with eye-tracking measur
 - [Certain multimodal data combinations improve predictive model performance, with audio plus eye-tracking data most effective in one K–8 study](../claims/mmla-k8-modality-combinations-prediction.md) [+M]
 
 ## Related Strategies
-- 
+
+- [Combine eye tracking and haptic feedback when producing multimodal learning-based serious games](combine-eye-tracking-haptics-serious-game-production.md)
+- [Use gaze-interactive instructions with pupil logging for early testing and effort analysis of instructional materials](gaze-pupil-logging-instruction-testing-strategy.md)
 
 ## Examples
 -

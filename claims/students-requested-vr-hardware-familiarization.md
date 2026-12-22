@@ -49,3 +49,4 @@ Qualitative triangulation of student comments with questionnaire findings in the
 - [Teachers identified cost, bulky headsets, Wi-Fi connectivity, and technical issues as key challenges to integrating VR into ML2 teaching](vr-challenges-cost-headsets-wifi.md) — related
 - [Virtual labs increase confidence but cannot fully replace hands-on experimental learning](virtual-labs-cannot-replace-hands-on-learning.md) — related
 - [Students integrating QR-code AR into their learning reported no technical issues, attributed to alpha-generation technology familiarity](qr-code-ar-no-technical-issues-alpha-generation.md) — related
+- [Most students perceived VR positively for medical education despite low prior familiarity and experience with it](vr360-positive-perceptions-low-familiarity.md) — related

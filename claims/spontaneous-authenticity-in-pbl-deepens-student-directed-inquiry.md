@@ -86,3 +86,4 @@ This is a single, deeply documented case study (Portraiture methodology, which p
 - [Students' science fair topic choices are responsive to their context, as shown by time- and region-linked topics such as dengue disease and Covid-19](student-topic-choice-responsive-to-context.md) — a narrower finding that bears on this claim
 - [Integrated STEAM inquiries engaging students in empathetic problem solving provided the most transformative learning experiences](empathetic-problem-solving-most-transformative.md) — related
 - [An inquiry-based final project strengthens first graders' self-efficacy for real-world problem solving and their inquiry-oriented learning mindset](inquiry-final-project-real-world-inquiry-mindset.md) — related
+- [Collaboration between real-world and mirror-world participants emerged spontaneously in the hybrid learning activity](spontaneous-collaboration-hybrid-space.md) — related

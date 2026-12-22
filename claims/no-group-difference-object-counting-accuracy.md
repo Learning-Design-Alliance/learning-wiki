@@ -52,3 +52,4 @@ Mixed-design ANOVAs on object counting and creation task accuracy with hearing s
 - [In object counting, deaf and hearing children make similar attention and principle errors, but deaf children make more number-string errors](deaf-more-number-string-errors-object-counting.md) — related
 - [Deaf children's abstract-counting errors reflect the rule-bound base-5 structure of Belgian French Sign Language: they stop at production-rule boundaries and make fewer omission errors than hearing children](sign-language-structure-shapes-counting-errors.md) — related
 - [Cross-cultural evidence: adults without a counting system fail to develop exact representations of numbers beyond 3 or 4 despite a normal ANS](counting-system-needed-for-exact-numbers-cross-cultural.md) — related
+- [Deaf children took longer than hearing children on travel and object construction tasks on both platforms](deaf-children-slower-smile-tasks.md) — related

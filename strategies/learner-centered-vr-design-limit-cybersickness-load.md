@@ -53,6 +53,8 @@ The article recommends designing VR educational experiences around human- and le
 - [Prioritize enjoyment and usability when selecting and implementing VR anatomy software, including pre-session practice and technical support](prioritize-enjoyment-usability-vr-anatomy-implementation.md)
 - [Simplify novel-technique controls and support teachers when deploying role-play and immersive tools in lectures](simplify-role-play-controls-support-teachers-immersive-lecturing.md)
 - [Use teleportation locomotion in VR training to minimise cybersickness and keep frames per second steady](teleportation-locomotion-reduce-cybersickness-strategy.md)
+- [Allow free hand movements with a wearable tracking module instead of stiff hand-held controllers when designing VR for elderly users with cognitive impairment](free-hand-movement-vr-design-strategy.md)
+- [Use VR-based cognitive training to improve adherence and interest in elderly people with cognitive impairment, with more naturalistic target-selection interfaces](vr-training-adherence-cognitive-impairment.md)
 
 ## Examples
 -

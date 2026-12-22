@@ -361,6 +361,10 @@ def run_retractions(only_pages: "set | None", workers: int, max_age: int = 90) -
         if rec.get("status") == "not-found":
             # A DOI on a page that no registry knows reads as verified and leads nowhere:
             # find the real one (title, first author and year must agree) or take it off.
+            # Crossref and DataCite hold only their own: doi.org knows every agency's (Airiti, mEDRA).
+            import doi_resolver
+            if doi_resolver.handle_registered(d):
+                continue
             f = {"check": "dead-doi", "what": f"{d} is registered at neither Crossref nor DataCite", "text": d}
             rows.append({"kind": "retractions", "source": f"doi:{d}", "title": "", "pages": sorted(pages),
                          "severity": "high", **f, "key": fkey(f"doi:{d}", f)})

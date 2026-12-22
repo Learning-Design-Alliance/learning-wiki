@@ -67,3 +67,4 @@ Logistic regression on satisfaction dichotomised between Likert score 4 and 3, f
 - [Medical students' perceived usefulness of online learning is positively correlated with their familiarity with online learning modes, with a medium familiarity difference between PU groups](pu-familiarity-correlation-medical-students.md) — related
 - [The association between perceived usefulness and perceptions of online education is weaker for students in higher learning phases](pu-learning-phase-interaction.md) — related
 - [Perceived ease of use and perceived usefulness both positively affect student satisfaction in blended medical imaging learning](peu-pu-positive-effect-satisfaction-blended-imaging.md) — related
+- [Most students perceived VR positively for medical education despite low prior familiarity and experience with it](vr360-positive-perceptions-low-familiarity.md) — related

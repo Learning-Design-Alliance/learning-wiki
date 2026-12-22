@@ -48,3 +48,4 @@ Experiment 1 training-time ANOVA with 60 participants; the same null-interaction
 - [Prior knowledge and worked-example type (full vs completion) interact significantly on self-reported germane cognitive load, but not on intrinsic or extraneous load](prior-knowledge-by-worked-example-type-interaction-on-germane-load.md) — related
 - [Increasing Intrinsic Load lengthens VR assembly training time and raises perceived workload without degrading retention-test accuracy](intrinsic-load-training-time-workload-not-retention-vr-assembly.md) — related
 - [Adaptive (performance-contingent) training shortens total VR assembly training time by about 5 minutes without increasing workload or impairing retention accuracy](adaptive-training-shortens-training-time-preserves-retention.md) — related
+- [A gaze-interactive assembly instruction was immediately usable by most children in a real-world store setting](gaze-instruction-immediately-usable-children.md) — related

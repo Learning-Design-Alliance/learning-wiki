@@ -76,3 +76,4 @@ Primary outcome domains B and E in the within-participants comparison of 20 stud
 - [Technical skills scores after VR-based training were slightly lower than after conventional training, attributed to reduced skills-practice time](vr-group-technical-skills-slightly-lower.md) — reports the opposite
 - [Usability was comparable between modalities, and most participants enjoyed the simulation and believed it could enhance their study materials](usability-and-attitudes-survey-results.md) — related
 - [Virtual technologies improved dental education outcomes in a majority of reviewed studies and were positively perceived by participants](vr-improves-dental-education-outcomes-review.md) — reports the opposite
+- [End-of-workshop evaluation scores did not differ between the VR and conventional groups](vr360-workshop-evaluation-no-difference.md) — related

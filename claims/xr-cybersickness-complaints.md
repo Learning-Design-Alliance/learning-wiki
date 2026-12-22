@@ -54,3 +54,4 @@ In this RCT, XR-group participants completed a cybersickness questionnaire; "Mod
 - [Remote AR headset use imposes minimal reported ergonomic burden and no adverse events in neonatal resuscitation simulation](remote-ar-simulation-ergonomics-adverse-events.md) — related
 - [AR-based anatomy learning is associated with fewer adverse health symptoms overall than traditional learning, except for blurred vision](ar-fewer-adverse-symptoms-except-blurred-vision.md) — related
 - [Mobile phone VR welding training produced cybersickness levels close to the high-end Oculus Quest](mobile-vr-cybersickness-comparable-oculus-quest.md) — related
+- [Users found the HTC Vive Pro slightly more comfortable than the Samsung Odyssey+ and Oculus Rift S, reporting the fewest discomfort complaints](vive-pro-slightly-more-comfortable-fewest-discomfort-reports.md) — related

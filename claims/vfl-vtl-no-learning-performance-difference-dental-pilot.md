@@ -54,3 +54,4 @@ Crossover clustered randomized pilot trial of 32 fourth-year dental students; Ma
 - [First-year clinical medical students show no statistically significant difference in multiple choice recall after video podcasts versus matched live lectures](video-podcast-recall-equals-live-lecture-rct.md) — related
 - [PB-ARS as a lecture adjunct shows no statistically significant effect on short-term retention of orthodontic knowledge in male undergraduate dental students](pb-ars-no-significant-short-term-retention.md) — related
 - [Flipped classroom shows increased short-term summative test scores compared to traditional classroom, but long-term effects are insignificant](flipped-classroom-short-term-score-gains-long-term-insignificant.md) — reports the opposite
+- [VR and 2-D videos have similar effects on short-term retention, with VR providing no extra retention performance](vr-2d-video-similar-short-term-retention.md) — related

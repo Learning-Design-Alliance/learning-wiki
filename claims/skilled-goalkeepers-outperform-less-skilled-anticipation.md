@@ -50,3 +50,4 @@ Mixed-design ANOVA on correct-response accuracy for 24 male goalkeepers (12 skil
 - [Skilled goalkeepers maintain accuracy using hip-region information alone to predict direction, while less-skilled keepers fall to chance at early occlusion points](hip-region-direction-skilled-above-chance.md) — related
 - [Later temporal occlusion points yield higher anticipation accuracy, but the effect is weaker for height judgements](temporal-occlusion-later-points-higher-accuracy.md) — related
 - [Skill group, temporal and spatial occlusion interact: skilled keepers lose little accuracy from hip-only occlusion at ball contact while less-skilled keepers lose much more](three-way-occlusion-interaction-expertise.md) — related
+- [Semi-immersive VR elicited better goalkeeping responses than video simulation](semi-immersive-vr-better-than-video-goalkeeping.md) — related

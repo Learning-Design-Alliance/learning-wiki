@@ -48,3 +48,4 @@ The review reports, citing Bayro et al. (2022) and Sun et al. (2022), studies co
 - [Measures of presence, enjoyment, entitativity, and realism increased over a 10-week networked-VR course, suggesting XRCL advantages may grow as participants adapt](xrcl-advantages-increase-with-adaptation.md) — related
 - [A meta-analysis reported a mean effect size advantage of 0.41 for collaborative learning prototypes in immersive versus non-immersive approaches](xrcl-meta-analysis-effect-041.md) — related
 - [Students characterized their VR experience through a feeling of taking part in conversations, showing co-presence with the people in the film during collaborative reflection](feeling-of-taking-part-in-vr-conversations.md) — related
+- [Visual-haptic training increases felt copresence and mutual understanding but not presence, enjoyment or perceived common achievement](vh-training-increases-copresence-mutual-understanding.md) — related

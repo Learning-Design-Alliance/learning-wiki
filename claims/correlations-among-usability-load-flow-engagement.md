@@ -52,3 +52,5 @@ Pearson correlation analysis (Table 2, Figure 2 heatmap) among the four core con
 - [Lower extraneous cognitive load is associated with greater flow experience, and greater flow with higher learning engagement](load-flow-engagement-associations-nursing-simulation.md) — related
 - [Subjective cognitive load is negatively correlated with achievement scores in nursing digital learning](negative-correlation-cognitive-load-achievement.md) — related
 - [Flow state assessed by the short flow state scale is positively correlated with intrinsic motivation in surgical novices](flow-state-positive-correlation-intrinsic-motivation.md) — related
+- [Flow, experience consequence, engagement, and usability influence technology adoption in the modified model](four-components-influence-technology-adoption.md) — related
+- [Skill influences flow, which influences emotion; skill also influences experience consequence and usability](skill-flow-emotion-usability-relations.md) — related

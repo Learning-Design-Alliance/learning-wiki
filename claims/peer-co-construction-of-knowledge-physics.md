@@ -54,3 +54,4 @@ The column reports, citing Singh's 2005 peer-interaction study, that group work 
 - [Peer discussion of an estimation problem narrows the distribution of student answers](peer-discussion-narrows-estimation-answer-spread.md) — a narrower finding that bears on this claim
 - [Groups performed considerably better than control individuals on the second administration of the same problems](groups-outperform-individuals-second-administration.md) — a narrower finding that bears on this claim
 - [Individuals who had been in groups performed better on the third administration than individuals who had not, indicating positive group-to-individual transfer](group-to-individual-transfer-third-administration.md) — a narrower finding that bears on this claim
+- [Physical manipulatives provide assistance in all social modes of learning: individual, pairs, small groups and teacher up front](tui-manipulatives-assist-all-social-modes.md) — related

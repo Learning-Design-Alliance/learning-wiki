@@ -106,3 +106,5 @@ The article reports eye-tracking research (Wolff et al. 2016) showing novices' s
 - [Highlighting a feature by drawing a line in the dirt establishes a figure that becomes a public event guiding others' perception](highlighting-line-in-dirt-public-event.md) — related
 - [Expert-level driving skill is dependent on a vast body of knowledge and driven by top-down information, not just reactive tracking](expert-driving-top-down-knowledge-driven.md) — a narrower finding that bears on this claim
 - [Higher noticing accuracy is positively associated with the share of fixations on students](noticing-accuracy-fixation-share-association.md) — related
+- [Assessors giving higher versus lower scores exhibit different eye movement patterns, with the higher scorers' fixations matching experts on the best-designed site and lower scorers' fixations matching experts on the worst-designed site](score-level-differentiates-eye-movement-patterns.md) — related
+- [Experts read honest kinematic signals of opponents while novices attend to deceptive movements](experts-honest-signals-novices-deceptive-movements.md) — related

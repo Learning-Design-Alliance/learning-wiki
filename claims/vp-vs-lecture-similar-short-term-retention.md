@@ -53,3 +53,4 @@ Randomized trial in which 170 volunteers, stratified for student/resident and ge
 - [Key feature-based instruction on multiple short virtual patient cases shows no statistically significant advantage over systematic instruction on few long cases for clinical reasoning skills](kf-vs-systematic-vp-instruction-no-significant-difference.md) — related
 - [Complex spinal manipulation skills decline significantly within at least 6 months regardless of instructional method](spinal-manipulation-skills-decline-six-months.md) — related
 - [Short-term knowledge gains after VR-based emergency training with automated feedback were comparable to those after a video seminar](vr-shortterm-gains-comparable-video.md) — related
+- [VR and 2-D videos have similar effects on short-term retention, with VR providing no extra retention performance](vr-2d-video-similar-short-term-retention.md) — related

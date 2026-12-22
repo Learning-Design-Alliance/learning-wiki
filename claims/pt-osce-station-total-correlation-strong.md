@@ -55,3 +55,4 @@ Random effects meta-analysis of correlations between individual station scores a
 - [A significant positive correlation exists between OSCE performance and self-reported knowledge and skill levels](osce-correlates-self-reported-competence.md) — related
 - [The OSCE total score correlates moderately with the post-course knowledge test (r = 0.38), supporting combined use of OSCE and MCQ](osce-total-score-correlates-with-knowledge-test.md) — related
 - [Individual total scores from two peer-assessed OSCE stations are not reliable enough for consequential decisions about learners, regardless of agreement between examiners](two-station-osce-total-scores-insufficient-reliability.md) — related
+- [Change in quantitative performance and change in skill quality were strongly positively correlated (r = .74)](quantitative-quality-change-correlation.md) — related

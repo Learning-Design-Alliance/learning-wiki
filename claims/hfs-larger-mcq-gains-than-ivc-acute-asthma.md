@@ -54,3 +54,4 @@ Randomized controlled study of 69 final-year medical students randomized to HFS 
 - [HF and LF simulation training produce equivalent gains in theoretical ALS knowledge in fourth-year medical students](hf-lf-simulation-equivalent-knowledge-gains.md) — related
 - [Nursing student groups whose education included vSim showed larger knowledge gains than the HFS-only group in pediatric asthma care](vsim-groups-larger-knowledge-gains-than-hfs-only-asthma.md) — related
 - [No significant performance differences between the asthma and COPD scenarios, and no within-scenario change across the two encounters](asthma-copd-scenario-null-differences.md) — related
+- [Pre-session MCQ knowledge scores did not differ significantly between the VR and conventional groups](vr360-pre-mcqs-no-difference.md) — related

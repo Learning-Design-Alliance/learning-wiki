@@ -74,3 +74,4 @@ Table 3 paired results: female pre-test mean 31.0 (SD 12.3) vs male 37.0 (SD 19.
 - [A forced mid-semester transition to online teaching produced no appreciable drop in FCI normalized gain (G = 0.24) for first-year mechanics students](forced-online-transition-no-gain-loss-fci.md) — related
 - [No statistically significant difference between male and female students in FCI pre-test % correct or %nDM means](fci-pretest-gender-no-significant-difference.md) — related
 - [The 2020 cohort showed a significantly higher mean %nDM than the 2021 and 2022 cohorts on the FCI pre-test](fci-ndm-2020-cohort-significantly-higher.md) — related
+- [The significant pre-to-post accuracy gain held for male, female, British and international students alike](accuracy-gain-across-gender-and-nationality-subgroups.md) — reports the opposite

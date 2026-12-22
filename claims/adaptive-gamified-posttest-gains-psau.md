@@ -69,3 +69,4 @@ Cohen's d for the pre-to-post change in each group of the same pilot. The experi
 - [LMS process indicators documented adaptive engagement during the eight-week intervention, with most experimental students reaching mastery by unit end](lms-process-indicators-pilot.md) — related
 - [Students in the gamified condition attained significantly higher calculus learning gains than control students (d = 0.84)](leaderboard-gamification-higher-calculus-learning-performance.md) — related
 - [A significant time-by-group interaction in repeated-measures ANOVA indicated the AI group improved more substantially than the control group](ai-grammar-anova-time-group-interaction.md) — related
+- [A significant time × group interaction on quantitative performance shows VR training's improvement exceeded the control group's](vr-table-tennis-time-group-interaction.md) — related

@@ -50,3 +50,4 @@ Quasi-experimental ANOVA on the attitude scale; 64% of pupils giving a final rem
 - [Pupils gave lower scores in the anonymous CRT condition than in the card-raising condition](crt-condition-lower-scores.md) — related
 - [Anonymous CRT peer assessment shows lower criterion-related validity but acceptable face validity compared with card raising](crt-validity-mixed-criterion-face.md) — related
 - [Peer assessment procedure factors: group assessees and non-random matching lower agreement, while voluntary participation, non-anonymity, and scores-plus-comments raise it](peer-assessment-procedure-factors-agreement.md) — related
+- [Undergraduate students with a visual learning style hold highly positive attitudes toward and understanding of peer assessment](visual-style-students-positive-peer-assessment-attitudes.md) — related

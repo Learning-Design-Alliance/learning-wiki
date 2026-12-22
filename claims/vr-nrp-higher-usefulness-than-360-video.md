@@ -50,3 +50,4 @@ In the randomized controlled crossover study of N=30 NRP trainees comparing the 
 - [VR simulation users reported higher self-confidence in specific NRP skills: proper mask placement and newborn response evaluation](vr-nrp-higher-confidence-nrp-skills.md) — related
 - [The VR simulation produced a significantly increased feeling of presence compared with 360-degree NRP video](vr-nrp-higher-presence-than-360-video.md) — related
 - [Immediate and specific feedback in immersive VR significantly improved EFL learners' performance compared to no such feedback](immediate-specific-feedback-immersive-vr-improves-performance.md) — related
+- [Semi-immersive VR elicited better goalkeeping responses than video simulation](semi-immersive-vr-better-than-video-goalkeeping.md) — related

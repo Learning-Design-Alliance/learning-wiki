@@ -55,3 +55,4 @@ Qualitative video study in an introductory electricity and magnetism course at a
 - [Students' collective understanding during a physics tutorial alternates repeatedly between two distinct interpretations of tickertape distance rather than changing once](student-understanding-alternates-between-local-coherences-tickertape.md) — related
 - [Consonant interactions are not necessarily better than dissonant interactions for group work](consonant-not-necessarily-better.md) — related
 - [Informing Mode: one student explains while others listen or ask clarifying questions, with consonant and consensual character](informing-mode-consensual-consensual.md) — a narrower finding that bears on this claim
+- [Physical manipulatives provide assistance in all social modes of learning: individual, pairs, small groups and teacher up front](tui-manipulatives-assist-all-social-modes.md) — related

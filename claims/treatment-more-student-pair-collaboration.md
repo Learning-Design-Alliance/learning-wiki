@@ -52,3 +52,4 @@ Pairwise comparison in the physical grouping domain from the POP-coded RCT obser
 - [Teacher-guided whole-class discussions show more contextualization, explanatory questions, and abstract concepts than student dyad discussions](whole-class-more-contextualization-than-dyads.md) — related
 - [In an RCT, VPD+VMC treatment teachers differed significantly from control teachers in observed time allocation across five of six POP observation domains](vpd-vmc-rct-time-allocation-differences.md) — a broader claim this one bears on
 - [Classroom observations revealed uneven adherence to training, with repetition and chorus reading still dominating classes](observations-uneven-adherence-chorus-reading.md) — related
+- [Physical manipulatives provide assistance in all social modes of learning: individual, pairs, small groups and teacher up front](tui-manipulatives-assist-all-social-modes.md) — related

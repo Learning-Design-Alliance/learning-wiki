@@ -47,7 +47,7 @@ A nursing-education framework developed by Jeffries and the National League for 
 - [Simulation problem-based learning produced significantly greater post-intervention gains in self-confidence, learner satisfaction, and critical thinking than demonstration among nursing students](../claims/spbl-greater-gains-than-demonstration-pap-smear.md) [+M]
 - [Self-efficacy in clinical performance showed a statistically significant group-by-time interaction favoring the hybrid simulation training group](../claims/hybrid-sim-self-efficacy-interaction.md) [+M]
 - [Cultural competence scores differed significantly between the hybrid simulation group and the control group](../claims/hybrid-sim-cultural-competence-gain.md) [+M]
-- [Rescue skills rose significantly from pre-test to post-test among novice critical care nurses in the experimental group after OSCE-based simulation training (d = .34)](../claims/simulation-skills-gain-novice-critical-care-nurses.md) [~M]
+- [Rescue skills rose slightly from pre-test to post-test among novice critical care nurses after OSCE-based simulation training (d = .34), a gain the printed t does not show to be significant](../claims/simulation-skills-gain-novice-critical-care-nurses.md) [~M]
 - [OSCE-based simulation training significantly improved rescue confidence of novice critical care nurses within the experimental group (d = .40)](../claims/simulation-confidence-gain-novice-critical-care-nurses.md) [~M]
 
 ## Related Products and Programmes

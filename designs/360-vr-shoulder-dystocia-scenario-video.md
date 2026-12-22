@@ -48,7 +48,8 @@ An immersive 360°-VR scenario developed to explore all obstetrical maneuvers ne
 3. **Observe the HELP-RER sequence** (demonstrate): [Demonstration](../elements/demonstration.md). The video walks learners through the HELP-RER maneuver sequence, including the Gaskin and Wood maneuvers.
 
 ## Related Designs
-- 
+
+- [360° VR video workshop with pre-briefing and debriefing for communication and collaboration skills](vr360-communication-workshop-element.md)
 
 ## Examples
 -

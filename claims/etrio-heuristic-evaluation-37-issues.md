@@ -47,3 +47,6 @@ Heuristic evaluation by the researchers against Nielsen-recognized usability pri
 ## Related Claims
 - [Heuristic evaluation by a human factors engineer identified no critical usability issues but several major or moderate issues, which were addressed through simulator refinement](dka-simulator-usability-testing.md) — a narrower finding that bears on this claim
 - [Patients and carers rated the eTRIO-pc module's usability as good, with a mean System Usability Scale score of 78](etrio-pc-sus-78.md) — related
+- [Heuristic Evaluation by one usability expert identified 28 interface problems in the VULMS e-learning system](heuristic-evaluation-28-interface-problems-vulms.md) — related
+- [Severity ratings were highest for help and documentation (median 4) and error recovery heuristics (median 3), with several heuristics showing majority-major violations](pemt-severity-help-documentation-highest.md) — related
+- [Match between system and real world and consistency and standards were the two most frequently violated heuristics, together accounting for 57% of violations](pemt-most-violated-heuristics-match-consistency.md) — related

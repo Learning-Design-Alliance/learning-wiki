@@ -69,6 +69,6 @@ Same model's role model × baseline interaction: the reduction was "more pronoun
 - [Incoming students' creationist reasoning, evolution knowledge, and perceived conflict were intercorrelated in the first week of class](incoming-evolution-constructs-correlate-week-one.md) — related
 - [Conflict-reducing practices were equally effective with Christian and non-religious instructors, except non-religious instructors more effectively increased perceived compatibility among atheist students](instructor-identity-equal-effect-except-atheist-compatibility.md) — related
 - [Without a role-model instructor, students with low baseline perceived conflict showed increased conflict by semester's end](no-role-model-increases-conflict-low-baseline.md) — related
-- [A religious-scientist role-model instructor increased students' knowledge and perceived relevance of evolution](role-model-instructor-increases-evolution-knowledge-relevance.md) — related
+- [Students in sections taught by a religious-scientist role model reported higher knowledge and perceived relevance of evolution](role-model-instructor-increases-evolution-knowledge-relevance.md) — related
 - [A religious-scientist role-model instructor reduced students' creationist reasoning over a semester of introductory biology](role-model-instructor-reduces-creationist-reasoning.md) — related
 - [A Catholic biologist guest visit halved the number of introductory biology students perceiving a conflict between evolution and religion](religious-biologist-guest-halves-perceived-conflict.md) — related

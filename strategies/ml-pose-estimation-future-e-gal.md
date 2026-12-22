@@ -48,6 +48,7 @@ The article's future-work recommendations for gesture-aided e-learning platforms
 - [Integrate increasing and varied information sources, including wearables and ambient intelligence devices, into learner models](integrate-varied-sources-into-learner-models.md)
 - [Enhance VR-based simulation debriefing with automated checklists, multiplayer platforms, and hybrid feedback approaches](vr-simulation-feedback-enhancement-strategy.md)
 - [Use AI-automated gesture annotation to enable real-time feedback and mastery learning in surgical training](ai-automated-gesture-annotation-realtime-feedback.md)
+- [Allow free hand movements with a wearable tracking module instead of stiff hand-held controllers when designing VR for elderly users with cognitive impairment](free-hand-movement-vr-design-strategy.md)
 
 ## Examples
 -

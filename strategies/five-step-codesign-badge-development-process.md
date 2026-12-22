@@ -50,6 +50,8 @@ The report details a repeatable recipe for co-designing evaluation criteria: "Di
 - [Use a train-the-trainer faculty development model with rapid-cycle quality improvement and participatory design to implement a longitudinal teamwork curriculum](train-the-trainer-participatory-qi-strategy.md)
 - [Participatory, V-model systems-engineering design process with end-user engagement](participatory-v-model-simulation-design.md)
 - [Iterative simulation design cycle with think-aloud student interviews before classroom use](phet-interview-driven-design-cycle.md)
+- [Sequence usability evaluation from designer criteria through expert test to user test](designer-expert-user-usability-sequence.md)
+- [Use a questionnaire-based survey of actual student users to gather educational-website usability data](questionnaire-survey-usability-data-strategy.md)
 
 ## Examples
 -

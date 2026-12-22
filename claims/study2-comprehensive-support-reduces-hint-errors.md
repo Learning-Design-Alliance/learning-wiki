@@ -85,7 +85,7 @@ Study 2 timing: no difference before first hint; hint reading 6 vs. 5 seconds in
 
 ## Related Claims
 - [Metacognitive help-seeking feedback did not improve domain-level learning gains in either study](help-seeking-feedback-no-domain-gain.md) — related
-- [Improved help-seeking skills transfer to new domain content after the metacognitive support is no longer in effect, but only after extended support across two units](help-seeking-transfer-after-extended-support.md) — related
+- [After two units with a help-seeking tutor, students read hints longer and judged help-seeking dilemmas better once support ended, but their lower hint use was only marginal](help-seeking-transfer-after-extended-support.md) — related
 - [Metacognitive feedback did not reduce help avoidance or improve performance on paper-based help-seeking measures in Study 1](help-tutor-no-effect-avoidance-paper-measures.md) — related
 - [Immediate metacognitive feedback on help-seeking errors improves students' help-seeking behavior while learning with a tutoring system](metacognitive-feedback-improves-help-seeking-behavior.md) — a broader claim this one bears on
 - [Feedback on help seeking produced a lasting improvement in how deliberately students used on-demand help, even after feedback was removed](help-tutor-feedback-lasting-help-seeking-improvement.md) — related

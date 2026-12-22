@@ -76,3 +76,5 @@ SUS questionnaire administered after the one-hour lab session with 10 participan
 - [The tangible Engineering Toolkit was rated significantly more usable than Mixed Reality on the System Usability Scale, d = 1.58](et-higher-usability-than-mr.md) — related
 - [Intervention-group participants rated the game positively on experience and usability (SUS total 71.5, SD=5.92; high positive affect, flow and immersion; PAESIS α=0.74)](reverie-user-experience-sus-geq-paesis.md) — related
 - [Usability testing with the System Usability Scale rated Termbot at an average score of 83.25, which the authors interpret as user satisfaction](termbot-sus-usability-83-25.md) — related
+- [CodeSaya's SUS rating corresponds to grade B (Good), indicating the site meets usability criteria](codesaya-sus-grade-b-good-usability-criteria.md) — related
+- [The CodeSaya programming learning site scored 72.1 on the SUS among familiar users and 70 among unfamiliar users](codesaya-sus-scores-familiar-unfamiliar.md) — related

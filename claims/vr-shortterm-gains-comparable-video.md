@@ -67,3 +67,4 @@ Gain analysis in the same trial: "To account for previous knowledge, short-term 
 - [VR-based emergency training with automated feedback yielded significantly better 30-day knowledge retention than an equal-duration video seminar](vr-longterm-retention-advantage-emergency-training.md) — related
 - [Students rated the VR format as significantly more effective for learning than the video seminar](vr-higher-estimated-learning-success-ratings.md) — related
 - [Medical students and residents show no significant difference in short-term knowledge retention (Test 1) between Virtual Patient training and a video-recorded lecture on a spinal trauma case](vp-vs-lecture-similar-short-term-retention.md) — related
+- [VR and 2-D videos have similar effects on short-term retention, with VR providing no extra retention performance](vr-2d-video-similar-short-term-retention.md) — possibly the same claim (merge candidate)

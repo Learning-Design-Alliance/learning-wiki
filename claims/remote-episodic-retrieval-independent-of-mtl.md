@@ -49,3 +49,4 @@ Remember–know test of remote autobiographical memory in patients with hippocam
 
 ## Related Claims
 - [Amnesic patients show greater impairment on associative than item recognition, consistent with a selective recollection deficit](amnesics-associative-worse-than-item-recognition.md) — related
+- [Life events encoded from an out-of-body perspective are recollected more poorly than events encoded from an in-body perspective](out-of-body-encoding-poorer-recollection.md) — related

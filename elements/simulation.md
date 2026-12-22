@@ -14,7 +14,7 @@ generated:
 # Simulation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 782 claims (550 for, 204 mixed, 28 against) · 508 studies (248 causal, 95 design, 83 review, 39 quant-synthesis, 22 associational, 18 qualitative, 3 theoretical), `q1`–`q4` · 76 of 508 report an effect size · 768 claims rest on one study
+> **Evidence** · 784 claims (551 for, 204 mixed, 29 against) · 510 studies (250 causal, 95 design, 83 review, 39 quant-synthesis, 22 associational, 18 qualitative, 3 theoretical), `q1`–`q4` · 76 of 510 report an effect size · 770 claims rest on one study
 
 ## Description
 A simulation is an interactive model of a real or hypothetical system — physical, biological, economic, social, or procedural — in which learners take actions, observe the consequences, and adjust their approach. Unlike a [Demonstration](demonstration.md), which presents expert performance for observation, a simulation makes the learner the actor, embedding practice inside a simplified environment where errors are safe and consequences are visible.
@@ -849,6 +849,8 @@ Simulations support learning by making system dynamics explorable: learners buil
 - [Bag-mask ventilation technique scores improved significantly after simulation training and remained above baseline at 12 months](../claims/cl-bag-mask-ventilation-gain-retained-12-months.md) [+W] — attached 2026-12-17 from Ben Turkia Héla et al. (2026), which proposed "Four-step procedural simulation BLS training program with a 15-point criterion skills checklist".
 - [In a randomized controlled trial, residents trained on the virtual laboratory platform achieved higher total composite scores than residents receiving traditional instruction](../claims/virtual-lab-higher-total-score-rct.md) [+M] — attached 2026-12-17 from Zhao Dan et al. (2026), which proposed "Five-subspecialty immersive virtual laboratory platform for standardized residency training in clinical laboratory medicine"; tests this page's relationship.
 - [Following brief simulation training with formalin-embalmed cadaver knees, 21 of 24 first-year PA students passed an objective ultrasound-guided knee arthrocentesis skills assessment, with successful participants averaging 2.25 attempts and 121.8 seconds.](../claims/cadaver-knee-arthrocentesis-skill-performance.md) [+W] — attached 2026-12-17 from Lundgreen Mason Nena et al. (2026), which proposed "Formalin-embalmed cadaver knee with artificially created effusion as an ultrasound-guided arthrocentesis simulation model".
+- [Participants who trained with immersive virtual humans performed significantly better on south Indian cultural conversational protocols than participants who studied from a written guide, by blind subjective evaluation](../claims/virtual-humans-beat-written-guide-cultural-protocols.md) [+W] — attached 2026-12-22 from Sabarish V. Babu et al. (2011), which proposed "Immersive virtual human training system for south Indian cultural conversational protocols"; tests this page's relationship.
+- [Clunky, unnatural controls and displays in virtual worlds reduce students' opportunity to immerse themselves and focus on experiential learning](../claims/clunky-vw-controls-reduce-immersion.md) [-W] — attached 2026-12-22 from Torsten Reiners et al. (2014), which proposed "3D virtual-world replicas of real business environments as authentic learning activities for higher education".
 
 ## Design Decisions
 <!-- Decision section (2026-09-30 pilot): drafted from the linked claim pages only; every choice

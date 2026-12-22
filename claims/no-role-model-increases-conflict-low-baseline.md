@@ -47,4 +47,4 @@ Model-based change analysis in the same quasi-experiment: without a role-model i
 
 ## Related Claims
 - [A religious-scientist role-model instructor reduced students' perceived conflict between evolution and their worldview](role-model-instructor-reduces-perceived-conflict.md) — related
-- [A religious-scientist role-model instructor increased students' knowledge and perceived relevance of evolution](role-model-instructor-increases-evolution-knowledge-relevance.md) — related
+- [Students in sections taught by a religious-scientist role model reported higher knowledge and perceived relevance of evolution](role-model-instructor-increases-evolution-knowledge-relevance.md) — related

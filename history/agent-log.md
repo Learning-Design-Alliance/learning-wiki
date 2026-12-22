@@ -5,6 +5,26 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-22 · HCI sweep, batch 1; queue ordered by kind of evidence; slow steps and DOI bugs fixed
+
+The maintainer approved the HCI sweep (671 queued sources). Batch `j-scrhci-1`: 120 taken, 82 fetched, 81 ingested,
+354 claims written (334 after the sort and merges), 25 designs, 39 products, 58 strategies.
+
+- **The queue is ordered now** (`scripts/sweep/rank_hci.py`). About a third of this batch was one-off usability testing
+  of a single site, which seldom changes a design decision. Two models sort each source by what its abstract reports
+  (votes in `eval/screening/openalex-hci-learning-kinds.ndjson`, agreeing on 589 of 667): learning studies and
+  syntheses go first, single-product evaluations last. Nothing is excluded; whether to read the tail is the maintainer's call.
+- **Slow steps.** The citation gate loaded every citation in the wiki three times a page, each source re-read every
+  claim's anchors, and the study-table step listed the claims folder 13,000 times. Each now does it once or not at all,
+  with the same output. A batch passed two hours before; it was finished with `--post-only --verified`.
+- **DOI bugs.** Names with letters Unicode does not decompose (Yildirim, printed with a dotless i) never matched, so the
+  gate stripped a correct DOI: the only one of 97 past strips with that cause. A link pattern cut DOIs at their first
+  parenthesis and doubled the ending on 10 pages. DOIs registered with Airiti, mEDRA and others are now checked
+  against that agency's own record instead of being called dead.
+- **Findings settled.** 11 load-bearing failures (10 pages reworded, 1 dismissed), 12 sources with a high-severity
+  statistic (3 confirmed) and 5 study-design flags. One claim was removed: a group by grade interaction with a sum of
+  squares of 0.000 had been read as "partial eta squared 0.991", which is its p value.
+
 ## 2026-12-23 · HCI layer: scope rule, pilot, universe; 75 load-bearing failures fixed
 
 The maintainer asked whether interface and interaction design belongs in the wiki, then for a pilot and a

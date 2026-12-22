@@ -57,3 +57,4 @@ Summary of the three-experiment program: 54, 43, and 51 eight-year-old children 
 - For very young children, more abstract vocabulary terms such as afloat, haste, mellow, noticeable, outward and skill are relatively more difficult, while more concrete terms such as dungeon, envelope, eyelash, nerve, plumbing, pork and snip are learned earlier. — related
 - [Gesture-enacted L2 vocabulary learning yields significantly better memory and more sustained retention than non-gesture learning, lasting 2–6 months](gesture-learning-sustained-l2-retention.md) — related
 - [Pictures of an object or act aid foreign vocabulary learning when the criterion is writing the words](pictures-aid-foreign-vocabulary-learning.md) — related
+- [M-learning apps enhance and enrich children's learning experiences](mlearning-apps-enhance-children-learning-experiences.md) — related

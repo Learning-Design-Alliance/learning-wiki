@@ -51,3 +51,6 @@ Benchmark comparison of the ESNPNSD UEQ results against the standard UEQ benchma
 - [In 3D mode, RiNeo MR showed good to excellent SUS usability and UEQ scores above 1 on all scales, with a trend toward residents rating attractiveness higher (p = 0.067)](rineo-3d-usability-user-experience.md) — related
 - [Achievement and gender significantly affect pre-service teachers' UEQ ratings of Jupyter, with large effects on Attractiveness, Novelty and gender differences in Novelty](achievement-gender-factors-ueq-jupyter.md) — related
 - [Pre-service physics teachers rate Jupyter best on Novelty and Efficiency and weakest on Perspicuity and Attractiveness in UEQ benchmarks](ueq-benchmark-jupyter-novelty-best-perspicuity-weakest.md) — reports the opposite
+- [No significant differences between computer-based and mobile-based assessment on UEQ perspicuity, efficiency, dependability and stimulation](cba-mba-ueq-pragmatic-scales-no-difference.md) — related
+- [Students rated the mobile-based assessment significantly higher than the computer-based assessment on UEQ novelty](mba-higher-novelty-ueq.md) — related
+- [Overall system usability did not differ significantly between computer-based and mobile-based summative assessment, with both scoring high on the SUS](cba-mba-sus-no-significant-difference.md) — related

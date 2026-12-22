@@ -60,3 +60,4 @@ The guide's research-summary section reports, without citing specific studies, s
 - [In the performance phase, AI tools helped learners organize tasks and supported metacognitive monitoring, but sometimes inaccurately reflected tasks and lacked in-depth responses](ai-performance-phase-benefits-and-drawbacks.md) — related
 - [Students report a dilemma between reflection being unforceable and the need for some curricular obligation, since without obligation they would opt for graded familiar learning](obligation-without-coercion-mentoring-participation.md) — related
 - [Struggling students expressed cognitive dissonance, overestimated their performance, and finished with an illusion of competence](genai-illusion-of-competence.md) — related
+- [Students believed SetPad would be effective in a classroom, though some worried about tool dependence](setpad-classroom-perceptions.md) — a narrower finding that bears on this claim

@@ -46,3 +46,4 @@ Model 3 of the pre-registered multilevel analysis, with a composite communicatio
 
 ## Related Claims
 - [Event-level mean fixation duration and pupil diameter positively predict student-rated teamwork quality in nursing simulations](fixation-pupil-predict-teamwork-quality.md) — related
+- [Fixation duration ratio, number of fixation ratio, and pupil diameter ratio are negatively correlated with learner boredom](eye-metrics-negatively-correlated-boredom.md) — related

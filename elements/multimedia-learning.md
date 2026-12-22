@@ -13,7 +13,7 @@ generated:
 # Multimedia Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 65 claims (44 for, 21 mixed) · 60 studies (33 causal, 8 review, 6 quant-synthesis, 6 associational, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 15 of 60 report an effect size · 60 claims rest on one study
+> **Evidence** · 68 claims (46 for, 22 mixed) · 63 studies (34 causal, 8 review, 6 quant-synthesis, 6 associational, 5 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 15 of 63 report an effect size · 61 claims rest on one study
 
 ## Description
 Multimedia learning is the element in which learners engage with coordinated combinations of words, visuals, audio, animation, or interactive media. It is useful when multiple representations clarify structure, process, or relationship more effectively than a single mode alone.
@@ -106,6 +106,9 @@ Multimedia learning is the element in which learners engage with coordinated com
 - [Online learning with STEM-based media produced better final-test mathematics ability than ordinary online learning among vocational high school students](../claims/stem-media-online-math-ability-vhs.md) [+W] — attached 2026-12-11 from Rohendi et al. (2023), which proposed "STEM-based animation media for vocational online mathematics learning"; tests this page's relationship.
 - [STEM-based media benefited lower- and middle-ability vocational students in online mathematics learning, while upper-ability students scored better with ordinary online learning](../claims/stem-media-benefit-lower-middle-groups.md) [~W] — attached 2026-12-11 from Rohendi et al. (2023), which proposed "STEM-based animation media for vocational online mathematics learning"; tests this page's relationship.
 - [Concurrent presentation outperformed successive large-bites presentation on retention, transfer, and matching in two multimedia learning experiments](../claims/concurrent-outperforms-large-bites-multimedia.md) [+W] — attached 2026-12-12 from Mayer et al. (1999), which proposed "Computer-supported multimedia learning environment with narrated animations and retention, transfer, and matching tests"; tests this page's relationship.
+- [VR and 2-D videos have similar effects on short-term retention, with VR providing no extra retention performance](../claims/vr-2d-video-similar-short-term-retention.md) [~W] — attached 2026-12-22 from Yildirim et al. (2019), which proposed "Virtual reality as computer-mediated 3-D environments with interactive real-life visuals".
+- [A tailored user-centred motion graphics significantly increased university students' correct answers about obesity and nutrition from pre-test to post-test](../claims/motion-graphics-improves-obesity-information-accuracy.md) [+M] — attached 2026-12-22 from Lonsdale et al. (2018), which proposed "The 'Your weight matters' motion graphics on obesity prevention for university students"; tests this page's relationship.
+- [Most participants rated the tailored motion graphics as engaging and clear (89%-91%) and helpful (73%-89%), with encouragement to live healthily the lowest-rated outcome (64%)](../claims/student-opinion-motion-graphics-engaging-clear.md) [+M] — attached 2026-12-22 from Lonsdale et al. (2018), which proposed "The 'Your weight matters' motion graphics on obesity prevention for university students".
 
 ## The evidence by question
 

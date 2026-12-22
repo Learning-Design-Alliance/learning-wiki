@@ -13,7 +13,7 @@ generated:
 # Access
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 153 claims (114 show a difference, 26 mixed, 13 no difference) · 118 studies (41 associational, 19 causal, 19 review, 18 design, 11 qualitative, 7 theoretical, 3 quant-synthesis), `q1`–`q4` · 7 of 118 report an effect size · 148 claims rest on one study
+> **Evidence** · 154 claims (115 show a difference, 26 mixed, 13 no difference) · 119 studies (41 associational, 20 causal, 19 review, 18 design, 11 qualitative, 7 theoretical, 3 quant-synthesis), `q1`–`q4` · 7 of 119 report an effect size · 149 claims rest on one study
 
 ## Description
 Whether a learner can perceive and operate the material at all: device, bandwidth, screen reader, captions, motor demands. Distinct from [digital literacy](digital-literacy.md), which is whether they can *drive* it. Access is binary in a way the other dimensions are not — a design that cannot be perceived does not teach less, it teaches nothing — which is why it is checked rather than optimised.
@@ -205,6 +205,7 @@ Whether a learner can perceive and operate the material at all: device, bandwidt
 - [Older hearing-impaired listeners showed much smaller generalisation gains than younger normally hearing listeners on untrained word recognition](../claims/cbat-generalisation-smaller-older-hearing-impaired.md) [+W] — learners who differ on it differ in outcomes
 - [Personal device access is the strongest differentiator of digital reading behaviors](../claims/device-access-differentiates-digital-reading-behaviors.md) [+M] — learners who differ on it differ in outcomes
 - [Captions benefit D/deaf and hearing children equally, with no interaction between hearing status and captioning](../claims/captions-benefit-deaf-and-hearing-children-equally.md) [-M] — an instructional effect differs with it
+- [Deaf children took longer than hearing children on travel and object construction tasks on both platforms](../claims/deaf-children-slower-smile-tasks.md) [+W] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 

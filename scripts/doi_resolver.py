@@ -98,7 +98,11 @@ def load_cache() -> dict:
 
 def save_cache(cache: dict) -> None:
     CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
-    CACHE_PATH.write_text(json.dumps(cache, indent=2, sort_keys=True), encoding="utf-8")
+    # Replaced in one step, so a batch extracting beside another batch's post-ingest steps never
+    # reads half a file; an entry lost to the other's save is only looked up again.
+    tmp = CACHE_PATH.with_name(f"{CACHE_PATH.name}.{os.getpid()}.tmp")
+    tmp.write_text(json.dumps(cache, indent=2, sort_keys=True), encoding="utf-8")
+    os.replace(tmp, CACHE_PATH)
 
 
 def _is_stale(entry: dict) -> bool:
@@ -139,6 +143,9 @@ def resolve_doi(doi: str) -> dict:
         datacite = resolve_datacite(doi)
         if datacite is not None:
             return datacite
+        other = resolve_other_agency(doi)
+        if other is not None:
+            return other
         return {"doi": doi, "resolved": False, "title": None,
                 "registry": None, "checked_at": today}
     resp.raise_for_status()
@@ -225,6 +232,37 @@ def resolve_datacite(doi: str):
         "title": titles[0] if titles else None,
         "journal": None, "volume": None, "issue": None,
         "first_page": None, "pages": None,
+        "checked_at": date.today().isoformat(),
+    }
+
+
+def resolve_other_agency(doi: str):
+    """A DOI neither Crossref nor DataCite holds may be registered with another agency (Airiti, mEDRA,
+    JaLC): ask doi.org for the agency's own record. Returns a resolve_doi()-shaped record, or None when
+    there is none or it lacks a title, an author or a year. Such a DOI counts only when its record can
+    pass the same title, first-author and year check (maintainer, 2026-11-22), so a record that cannot
+    be checked is not returned. Only what identifies the work is taken, as for DataCite."""
+    import urllib.parse
+    import requests
+    url = "https://doi.org/" + urllib.parse.quote(doi, safe="/")
+    try:
+        compliance.guard(url)
+        resp = requests.get(url, headers={"User-Agent": compliance.USER_AGENT,
+                                          "Accept": "application/vnd.citationstyles.csl+json"}, timeout=15)
+        if resp.status_code != 200:
+            return None
+        rec = resp.json()
+        authors = [a.get("family") or (a.get("literal") or "").split()[-1] for a in rec.get("author") or []]
+        year = int(rec["issued"]["date-parts"][0][0])
+        title = html.unescape(rec["title"])
+    except Exception:
+        return None
+    if not title or not authors or not authors[0]:
+        return None
+    return {
+        "doi": doi, "resolved": True, "registry": "other",
+        "title": title, "authors": authors, "year": year, "type": rec.get("type"),
+        "journal": None, "volume": None, "issue": None, "first_page": None, "pages": None,
         "checked_at": date.today().isoformat(),
     }
 

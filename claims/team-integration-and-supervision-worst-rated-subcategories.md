@@ -49,3 +49,4 @@ Descriptive subcategory ratings from the 304-student survey: "the worst two rate
 - [Students' interest in the medical field correlates very strongly with their ratings of team integration and supervision](field-interest-strongly-correlates-with-training-ratings.md) — related
 - [Clinical training in Austria, especially Vienna, is rated worse by medical students than training in other European locations](vienna-clinical-training-rated-worse-than-abroad.md) — possibly the same claim (merge candidate)
 - [Students rated the clinical learning environment's Satisfaction subcategory at only 41.6% agreement, with Individualization the lowest-rated CLEI subcategory](clei-clinical-learning-environment-ratings-tanzanian-referral-hospitals.md) — related
+- [Information relevancy is the highest-weighted usability subcategory and student-student communication the lowest](relevancy-highest-student-communication-lowest-subcategory.md) — related

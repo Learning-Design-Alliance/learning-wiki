@@ -52,3 +52,4 @@ Experiment 1: 98 right-handed undergraduates randomly assigned to a cued-recall 
 - [No significant association exists between intervening-task performance and post-rest motor gain in any experiment](no-association-declarative-performance-motor-gain.md) — related
 - [Reactive inhibition builds within trials during motor sequence practice, appearing as slower responses later in each trial](reactive-inhibition-builds-within-motor-trials.md) — related
 - [Children perform the finger-tapping task more slowly than adults and show a smaller improvement across training trials](children-slower-smaller-training-improvement-tapping.md) — related
+- [A single VR session produced no change in finger tapping in either hand, and no significant right-left difference before or after training](vr-single-session-finger-tapping-no-change.md) — related

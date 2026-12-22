@@ -58,3 +58,4 @@ Repeated-measures ANOVA across baseline, post-intervention, and one-month retent
 - [Despite decay, novices' lung isolation skill scores were significantly above pre-training baseline at 2 months in a single-group pre-post study](partial-skill-retention-above-baseline-two-months.md) — related
 - [Executive function gains from the intervention were partially retained one month later despite significant reduction](ef-gains-partially-retained-one-month.md) — related
 - [Knowledge was significantly retained three weeks after intervention, with no significant difference in retention between the three groups](vr-video-equal-knowledge-retention-ets.md) — related
+- [Increased practice trials did not increase skill retention: physically trained participants showed greater skill decay after two weeks despite superior training performance](practice-trials-no-retention-gain-pe-decay.md) — related

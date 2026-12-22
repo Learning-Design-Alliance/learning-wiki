@@ -45,7 +45,8 @@ The article's methodological recommendation for designers is to study how people
 - [Recurring functional/conceptual spaces (personal space, shared work area, conclusions, discard) emerged in every interaction, and pairs resisted re-designating designated spaces](../claims/functional-conceptual-workspace-spaces.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Mapping cognitive processes (attention, perception, memory) to interface design implications](cognitive-process-to-interface-mapping-strategy.md)
 
 ## Examples
 -

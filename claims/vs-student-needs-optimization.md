@@ -74,3 +74,4 @@ Synthesized case-optimization finding; one student suggested a ward environment 
 - [First-year residents describe VR simulation as a safe and flexible learning tool for training in emergency care](residents-perceive-vr-safe-flexible-emergency-care.md) — related
 - [Nursing students want VR-based simulation to offer difficulty-phased scenarios, immediate game-like feedback, emergency and rare cases, and communication practice](student-needs-vr-simulation-scenarios-feedback-communication.md) — related
 - [Competent and proficient nurses report a theory–practice gap and advocate contextualized interactive teaching based on real clinical cases](competent-nurses-contextualized-interactive-teaching.md) — related
+- [Health-related VR applications warrant greater usability testing focus than nonhealth applications because their user base is diverse and may have special needs](health-vr-needs-heightened-usability-testing.md) — related

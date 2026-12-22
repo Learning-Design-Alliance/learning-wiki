@@ -47,3 +47,4 @@ UEQ (26 questions, six scales, rescaled from -3 to +3) administered after each p
 ## Related Claims
 - [User Experience Questionnaire evaluations did not differ significantly between the EyelearnMR and control groups](no-ueq-difference-between-arms.md) — related
 - [AR-based instructions significantly reduce error counts compared with conventional instructions during the more complex second ECMO cannulation training procedure](ar-instructions-fewer-errors-complex-ecmo-procedure.md) — related
+- [Students rated the mobile-based assessment significantly higher than the computer-based assessment on UEQ attractiveness](mba-higher-attractiveness-ueq.md) — related

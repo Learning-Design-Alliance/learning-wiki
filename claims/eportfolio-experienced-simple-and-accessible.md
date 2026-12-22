@@ -55,3 +55,4 @@ Qualitative arm: semi-structured interviews with six registrars and five supervi
 - [Participants reported that the e-portfolio improved monitoring of registrars' progress and supported more frequent registrar–supervisor interaction throughout the year.](eportfolio-improved-progress-monitoring.md) — related
 - [Registrar quarterly portfolio entries increased non-significantly from paper to e-portfolio, while supervisor quarterly entries decreased significantly in quarters 1, 2 and 3.](eportfolio-registrar-supervisor-entry-frequency.md) — related
 - [Students found the vocabulary wiki usable, simple, and easy-to-use during the wiki-based vocabulary course](wiki-vocabulary-usable-easy.md) — related
+- [Easy navigation and comfort are the strongest usability indicators for the e-learning website](easy-navigation-comfort-strongest-elearning-indicators.md) — related

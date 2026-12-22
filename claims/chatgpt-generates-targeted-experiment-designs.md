@@ -13,7 +13,7 @@ recheck_by: 2027
 sources:
   - id: kotsis-2024
     resource: "https://doi.org/10.59324/ejceel.2024.2(2).07"
-    title: "Kotsis, K. T. (2024). Correcting Students' Misconceptions in Physics Using Experiments Designed by ChatGPT. European Journal of Contemporary Education and E-Learning, 2(2), 83-100. https://doi.org/10.59324/ejceel.2024.2(2).07).07"
+    title: "Kotsis, K. T. (2024). Correcting Students' Misconceptions in Physics Using Experiments Designed by ChatGPT. European Journal of Contemporary Education and E-Learning, 2(2), 83-100. https://doi.org/10.59324/ejceel.2024.2(2).07"
     author: Kotsis, K. T.
     q: 1
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Kotsis 2024
 
-Kotsis, K. T. (2024). Correcting Students' Misconceptions in Physics Using Experiments Designed by ChatGPT. European Journal of Contemporary Education and E-Learning, 2(2), 83-100. https://doi.org/10.59324/ejceel.2024.2(2).07).07
+Kotsis, K. T. (2024). Correcting Students' Misconceptions in Physics Using Experiments Designed by ChatGPT. European Journal of Contemporary Education and E-Learning, 2(2), 83-100. https://doi.org/10.59324/ejceel.2024.2(2).07
 
 `q1 · i?` · `design · r1`
 

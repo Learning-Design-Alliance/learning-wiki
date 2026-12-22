@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Implicit genre-based teaching method was better than the self-study instruction method for move structure employment.
+title: "The author concludes that implicit genre-based teaching beat self-study for writing classified ads, from descriptive differences only"
 description: Implicit genre-based teaching method was better than the self-study instruction method for move structure employment.
 id: implicit-better-than-self-study-move-structure
 status: review
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Implicit genre-based teaching method was better than the self-study instruction method for move structure employment.
+# The author concludes that implicit genre-based teaching beat self-study for writing classified ads, from descriptive differences only
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Lexical and discourse features were also found in the control group post-classified ads, proving implicit genre-based teaching was better than self-study instruction. [→ Khodabandeh 2016](#khodabandeh-2016)
+`q1 i?` Lexical and discourse features also appeared in the implicit group's post-test ads, and the author concludes that implicit genre-based teaching was better than self-study; no direct test between the two groups is reported. [→ Khodabandeh 2016](#khodabandeh-2016)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Khodabandeh, F. (2016). Comparing the Effects of Four Instructional Treatments o
 
 `q1 · i?` · `causal · r2`
 
-Discussion-section interpretation of the implicit group (N=18) results, attributed by the author to alignment with Yeganeh et al. (2013). The average abbreviation errors per post-test paper was 3 for implicit versus 7 for self-study, showing implicit genre instruction enhanced move structure employment.
+Discussion-section interpretation of the implicit group (N=18) results, attributed by the author to alignment with Yeganeh et al. (2013). The average abbreviation errors per post-test paper was 3 for implicit versus 7 for self-study, a descriptive difference in a lexical feature rather than in move structure. The only between-group significance test covers all four groups together.
 
 > "Although the control group was not exposed to the explicit instruction, results show that lexical and discourse features were also found in the control group post- classified ads and it proves that the implicit genre-based teaching method was better than the self -study instruction method and it is in line with Yeganeh et al’s study (2013) who showed that implicit genre instruction did enhance students’ employment of move structure."
 

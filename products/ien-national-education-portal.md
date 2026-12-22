@@ -29,6 +29,7 @@ iEN is a Saudi Ministry of Education education portal that provides students, te
 ## Related Products and Programmes
 
 - [iEN portal](ien-portal.md)
+- [Education Informatics Network (EBA) social learning portal](education-informatics-network-eba-social-learning-portal.md)
 
 ## Key Sources
 - AlNajdi, S.M. (2022). The effectiveness of using augmented reality (AR) to enhance student performance: using quick response (QR) codes in student textbooks in the Saudi education system. Education Tech Research Dev, 70, 1105–1124. https://doi.org/10.1007/s11423-022-10100-4

@@ -54,3 +54,4 @@ Controlled experiment with 77 subjects assigned to four retention-interval condi
 - [A night of sleep improves auditory declarative memory in early adolescents, with a 20.6% advantage in paired-associate recall over an equal interval without sleep](sleep-improves-declarative-memory-adolescents.md) — related
 - [Sleep shortly after learning stabilizes declarative memories, slowing the rate of forgetting during subsequent wakefulness](sleep-stabilizes-memories-against-wake.md) — related
 - [Failure in the Point task cannot be attributed to forgetting the hiding location, as memory-test retrieval was high across groups.](point-task-failure-not-memory-failure.md) — related
+- [Place cells active during virtual navigation are reactivated during subsequent episodic recall of items tied to those locations](virtual-navigation-place-cell-reinstatement-retrieval.md) — related

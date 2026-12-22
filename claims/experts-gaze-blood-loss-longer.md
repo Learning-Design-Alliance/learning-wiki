@@ -52,3 +52,4 @@ Post-hoc analysis of the Group × ROI interaction on mean fixation duration (F (
 - [Experts fixate on abnormalities faster and make more fixations than less proficient observers, while total fixation duration shows no significant expert-level differences](experts-fixate-faster-on-abnormalities.md) — related
 - [Expert regional anaesthesia practitioners show more efficient gaze behaviour, with fewer and longer fixations on key areas of interest, than novices in simulated procedures](experts-fewer-longer-fixations-regional-anaesthesia.md) — related
 - [Translation of eye tracking from simulation to clinical regional anaesthesia practice remains extremely limited, with only one study touching patient care and none collecting intra-procedural patient gaze data](eye-tracking-simulation-to-bedside-gap.md) — related
+- [Expert golfers showed fewer but longer visual fixations in a virtual green-reading task](expert-golfers-fewer-longer-fixations-green-reading.md) — related

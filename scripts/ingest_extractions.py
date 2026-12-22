@@ -700,7 +700,7 @@ def build_study_record(record: dict, written: list, actor: str,
         return None, None, ["no evidence citation to name the source by"]
     # gate_citations reports each removal as "<page>: <doi> (<status>)".
     dois = {m.group(1) for r in (removed_dois or [])
-            for m in [re.search(r"(10\.\d{4,9}/[^\s()]+)", str(r))] if m}
+            for m in [re.search(r"(10\.\d{4,9}/(?:\([^\s()]*\)|[^\s()])+)", str(r))] if m}
     for doi in dois:
         # The citation gate stripped this DOI from the pages because it
         # resolved to the wrong paper; the record must not carry it back in.

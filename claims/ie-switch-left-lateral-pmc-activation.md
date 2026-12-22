@@ -47,3 +47,4 @@ ROI-based fMRI second-level analysis contrasting focus-minus-REST conditions bet
 ## Related Claims
 - [Switching from a trained external to an unfamiliar internal focus of attention elicits activation of the left primary somatosensory cortex and bilaterally in the dorsal inferior parietal lobule](ei-switch-s1-ipl-activation.md) — related
 - [In the internally trained group, errors were higher in the second-run external-focus condition than in the first-run internal-focus condition in a single-group pre-post comparison](internal-group-more-errors-after-switch.md) — related
+- [A single VR session produced no change in finger tapping in either hand, and no significant right-left difference before or after training](vr-single-session-finger-tapping-no-change.md) — related

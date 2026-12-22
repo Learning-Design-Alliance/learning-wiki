@@ -58,10 +58,12 @@ Signaling — headings, previews, pointer words, and emphasis — reliably impro
 5. Close sections with brief summaries that restate position in the hierarchy, and keep the full outline visible (sidebar, agenda slide) throughout.
 
 ## Related Strategies
+
 - [Chunking](../principles/chunking.md) — the unit-sizing decision that makes a structure usable in working memory
 - [Advance Organizers](../elements/advance-organizers.md) — the "before" half of structure presentation
 - [Headings and Highlight Strategy](headings-and-highlight-strategy-variant.md) — the "during" half: local signaling within the material
 - [Document Outline Tool](document-outline-tool.md) — persistent structural navigation for long documents
+- [Apply Webcredible content-writing recommendations (clear language, one idea per paragraph, front-loaded content, descriptive sub-headings and links, lists, left-aligned text) to improve website readability](webcredible-content-readability-recommendations.md)
 
 ## Examples
 - **[Khan Academy](https://www.khanacademy.org)** — unit → lesson → exercise hierarchy with persistent progress navigation, so learners always know where they are in the structure.

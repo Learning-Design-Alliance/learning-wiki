@@ -9,6 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-22
 sources:
   - id: sabine-schlag-2024
     resource: "https://doi.org/10.1007/s11251-024-09681-9"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Both complexity and profundity ratings differed significantly between text and video, with the video rated simpler (d = 1.96) and more superficial (d = 1.00). [→ Sabine Schlag 2024](#sabine-schlag-2024)
@@ -37,7 +38,7 @@ Sabine Schlag, Sabine Glock. (2024). The roles that students' ethnicity and achi
 
 `q3 · i3` · `causal · r2`
 
-Manipulation-check ratings by the 177 Study 2 participants on the text and video with identical content. The text was rated more complex (M = 4.71) and profound (M = 4.61); the video simpler (M = 2.92) and more superficial (M = 3.40).
+Manipulation-check ratings by Study 2 participants (177 took part; the paired t tests have 171 degrees of freedom, so 172 ratings) on the text and video with identical content. The text was rated more complex (M = 4.71) and profound (M = 4.61); the video simpler (M = 2.92) and more superficial (M = 3.40).
 
 > "both rating scales – (a) simple (1) to complex (7) and (b) superficial (1) to profound (7) – differed significantly between the text and video, (a) t(171) = 15.187, p < .001, d = 1.96; (b) t(171) = 9.875, p < .001, d = 1.00."
 

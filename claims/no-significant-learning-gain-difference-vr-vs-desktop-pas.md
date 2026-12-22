@@ -52,3 +52,4 @@ Between-group comparison in the same randomized experiment: summed pre-post diff
 - [Vocabulary score gain did not vary significantly between VR lessons](score-gain-no-variance-between-lessons.md) — related
 - [Learning outcomes and usability did not differ between supervised in-person and remote take-home study modalities](scratch-quantum-modalities-no-difference.md) — related
 - [University students learn equally well from a desktop virtual reality science simulation completed at home as from the same simulation completed in a supervised classroom](simulation-learning-equivalent-home-classroom.md) — related
+- [Embodied pedagogical agents improve students' post-test performance in a 3D virtual world (GroupB 8.090 vs GroupA 6.750, p = 0.000)](embodied-agents-improve-virtual-world-post-test-performance.md) — related

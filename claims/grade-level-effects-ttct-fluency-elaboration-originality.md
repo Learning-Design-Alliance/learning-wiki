@@ -83,7 +83,7 @@ The same univariate tests found no statistically significant grade difference on
 
 
 ## Related Claims
-- [The curriculum effect interacted with grade level for fluency and elaboration but not for flexibility or originality](treatment-grade-interaction-fluency-elaboration.md) — related
+- The curriculum effect interacted with grade level for fluency and elaboration but not for flexibility or originality — related
 - [Student gender had no significant impact on any of the four TTCT creative-thinking measures](no-gender-effect-creative-thinking-stem.md) — related
 - [A STEM-based physics curriculum produced significantly higher TTCT fluency, flexibility, and originality than a traditional curriculum in UAE high-school students](stem-curriculum-higher-fluency-flexibility-originality.md) — related
 - [A STEM-based curriculum did not significantly change TTCT elaboration relative to a traditional curriculum](stem-curriculum-no-elaboration-gain.md) — related

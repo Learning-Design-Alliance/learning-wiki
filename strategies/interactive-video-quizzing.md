@@ -76,6 +76,7 @@ Embedded questions work primarily as retrieval practice: answering a question ab
 - [Optional age-calibrated multiple-choice quizzes with explanations at the end of each game level](optional-age-calibrated-quiz-strategy.md)
 - [Generate post-lecture quiz questions targeting the lecture sections where individual learners paid least attention](attention-aware-post-lecture-quiz-strategy.md)
 - [Build active engagement into MOOCs through frequent prompts to answer, comment, and interact](active-engagement-in-mooc-design.md)
+- [Use VLEYE to compare which video lecture elements (pointer overlays, instructor face) engage and maintain learner attention](vleye-compare-video-lecture-elements-strategy.md)
 
 ## Examples
 - **[Edpuzzle](https://edpuzzle.com)** — teachers overlay multiple-choice and open-ended questions on existing videos and track per-student watch and response data.

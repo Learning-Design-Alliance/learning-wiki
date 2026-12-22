@@ -55,3 +55,4 @@ Simulator study in which six beginners and five experts each performed diagnosti
 - [The AI-personalized group was associated with larger HRV improvement than standardized and control groups (HRV d = 1.13)](ai-personalized-hrv-improvement.md) — related
 - [Brief didactic BTSF mental skills training did not change EM residents' objective stress measures (HRV, heart rate) during a simulated resuscitation](hrv-hr-no-difference-btsf-em-residents.md) — related
 - [Higher task error rate relates to higher heart rate variability during achievement tasks](task-error-rate-higher-hrv.md) — related
+- [Heart rate and HRV parameters (RMSSD, VLF) differed significantly between baseline resting and all active shooting difficulty levels](hr-hrv-baseline-versus-shooting-difficulties.md) — related

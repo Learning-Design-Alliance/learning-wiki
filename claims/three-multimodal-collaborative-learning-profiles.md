@@ -53,3 +53,4 @@ Cluster analysis of 48 teams reduced to 32 (children aged 9 to 12) in the JUSThi
 - [In open-ended constructivist activities, task success or failure is not a reliable indicator of learning, so learner models based only on performance risk misjudging learners](performance-not-indicator-learning-open-ended.md) — possibly the same claim (merge candidate)
 - [Identical overt behaviors can reflect different engagement modes: a video-watching example](identical-overt-behavior-different-modes.md) — related
 - [Teachers predominantly integrated tinkering into language, expression and storytelling rather than science, despite a science-centred resource library](teachers-prefer-humanities-integration-of-tinkering.md) — related
+- [Computer supported collaborative learning is provided in the physical presence of learners manipulating on the same tabletop device](cscl-shared-tabletop-physical-presence.md) — related

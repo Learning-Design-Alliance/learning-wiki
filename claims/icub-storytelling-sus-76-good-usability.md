@@ -69,3 +69,5 @@ Post-interaction usability assessment in the validation experiment: 26 adults we
 - [Learners rated the e-GAL reference implementation Acceptable and Good with a median and mean SUS score of 75](sus-75-acceptable-gesture-platform.md) — related
 - [The storytelling feature received the highest agreement among the system components evaluated](storytelling-feature-highest-agreement.md) — related
 - [Usability testing with the System Usability Scale rated Termbot at an average score of 83.25, which the authors interpret as user satisfaction](termbot-sus-usability-83-25.md) — related
+- [The perceived usability of the evaluated LMSs (eClass and Moodle) is at a satisfactory level, with a mean SUS score of 76.27](lms-perceived-usability-satisfactory-mean-sus-76-27.md) — related
+- [Users showed a good level of attitude toward the e-learning environment, indicating satisfaction](positive-attitudes-e-learning-satisfaction.md) — related

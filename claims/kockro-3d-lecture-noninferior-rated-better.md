@@ -146,3 +146,5 @@ Randomised study of 169 second-year medical students comparing a stereoscopicall
 - [Overall anatomical knowledge posttest scores did not differ significantly between the stereoscopic 3D AR, monoscopic 3D desktop, and 2D anatomical atlas conditions](ar-stereoscopic-overall-posttest-similar-to-controls.md) — related
 - [Medical students taught with 3D animations plus surgical videos outperformed video-only peers in topographical understanding by 16% (p<0.0001).](3d-animation-topographical-understanding-gain.md) — related
 - [Students who viewed the 3D animations found the interactive multimedia teaching methods a valuable supplement to conventional surgical videos.](3d-animation-valued-as-supplement.md) — related
+- [Fourth-year medical students taught with 360° VR videos scored significantly higher on post-session MCQs than students taught by interactive lecture](vr360-post-mcqs-higher-than-lecture.md) — related
+- [Pre-session MCQ knowledge scores did not differ significantly between the VR and conventional groups](vr360-pre-mcqs-no-difference.md) — related

@@ -60,10 +60,11 @@ def _claim_aliases() -> dict:
 
 
 def resolve(prefix: str) -> str:
+    # An exact slug always wins, and nearly every member is one: test for it before listing the
+    # folder, which holds 100,000 pages (13,000 listings a batch took 20 minutes, 2026-12-22).
+    if (WIKI_ROOT / "claims" / f"{prefix}.md").exists():
+        return prefix
     hits = [p.stem for p in (WIKI_ROOT / "claims").glob(f"{prefix}*.md")]
-    exact = [h for h in hits if h == prefix]
-    if exact:
-        return exact[0]
     if not hits:
         # A member merged into another claim since the spec was written answers to its old slug
         # as an alias; follow it rather than failing the table on every merge.

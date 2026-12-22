@@ -60,6 +60,7 @@ Papert saw computers as giving children unprecedented power to explore what he c
 - [Own It, Learn It, Share It framework for student-centered learning](../designs/own-it-learn-it-share-it-framework.md)
 - [Broaden the design space of educational technologies for makerspaces beyond technical skill support](../strategies/makerspace-edtech-design-directions-strategy.md)
 - [Use embodied modeling activities to prepare and deepen agent-based programming, with perspective-taking across agent types](../strategies/embodied-modeling-before-agent-based-programming.md)
+- [Design gamified constructionism scenarios in virtual worlds where students diagnose and repair simulated malfunctions](../strategies/gamified-constructionism-repair-scenarios-virtual-worlds.md)
 
 ## Key Sources
 - Papert, S. (1980). *Mindstorms: Children, computers, and powerful ideas*. Basic Books.

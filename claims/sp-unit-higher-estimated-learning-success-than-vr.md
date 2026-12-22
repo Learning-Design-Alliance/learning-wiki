@@ -51,3 +51,4 @@ Mixed ANOVA of questionnaire data from 50 medical students in a within-subjects 
 - [Students reported significantly higher motivation during the standardized patient unit than during the VR unit](sp-unit-higher-motivation-than-vr.md) — related
 - [A majority of students (81.4%) preferred the standardized patient unit, most often citing insufficient speech recognition](students-prefer-standardized-patient-unit.md) — related
 - [Conventional training received significantly higher ratings for perceived realism and immersion than VR-based training (r=0.774)](conventional-training-higher-realism-immersion.md) — related
+- [Participants preferred the VR condition over the paper condition despite the VR task being more difficult](vr-preferred-over-paper-mci-dementia.md) — reports the opposite

@@ -130,6 +130,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [5E-based inquiry curriculum design with embedded formative assessment](../designs/stemscopes-5e-inquiry-design.md)
 - [5E instructional model structure (Engage, Explore, Explain, Elaborate, Evaluate) as the organizing lesson pattern](../designs/twig-science-5e-lesson-structure.md)
 - [Van Hiele's five sequential phases of learning: inquiry, guided orientation, explication, free orientation, and integration](../designs/van-hiele-five-phases-learning.md)
+- [5E-adapted e-learning environment for the Scientific Research Methods course](../designs/5e-adapted-srm-e-learning-environment.md)
 
 ## Key Sources
 - Greg Ashman & Slava Kalyuga & John Sweller. (2020). Problem-solving or Explicit Instruction: Which Should Go First When Element Interactivity Is High? Educational Psychology Review. https://doi.org/10.1007/s10648-019-09500-5

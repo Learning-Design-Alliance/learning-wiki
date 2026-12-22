@@ -42,6 +42,7 @@ To fix 'bumpy' text that does not flow, the guide teaches that 'In the English l
 - [Write with a Transition Handout](write_with_a_transition_handout.md)
 - [Structure paragraphs around an explicit topic sentence, with three to seven sentences each](topic-sentence-paragraph-structure-strategy.md)
 - [Draft the introduction through a six-step funnel from big picture to study preview](six-step-introduction-funnel-strategy.md)
+- [Apply Webcredible content-writing recommendations (clear language, one idea per paragraph, front-loaded content, descriptive sub-headings and links, lists, left-aligned text) to improve website readability](webcredible-content-readability-recommendations.md)
 
 ## Examples
 -

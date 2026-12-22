@@ -47,3 +47,4 @@ Multilevel model (Model 1) on 268 participant-defined events from 25 nursing stu
 ## Related Claims
 - [Increased pupil diameter positively predicts student-rated communication effectiveness during simulation events](pupil-diameter-predicts-communication.md) — related
 - [In the Tubes task, larger average pupil diameter of the nondominant eye and higher rate of saccade are associated with lower RAS simulator performance](pupil-diameter-saccade-rate-lower-tubes-performance.md) — related
+- [Fixation duration ratio, number of fixation ratio, and pupil diameter ratio are negatively correlated with learner boredom](eye-metrics-negatively-correlated-boredom.md) — related

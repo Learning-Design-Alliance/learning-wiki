@@ -22,7 +22,9 @@ from urllib.parse import urlparse
 
 from . import validator
 
-_URL = re.compile(r"https?://[^\s)\]>]+", re.I)
+# Balanced parentheses belong to the link: a DOI such as 10.30191/ets.201804_21(2).0024 was cut at
+# its first ")" and the catalogue URL put in front of the rest, "...(2).0024).0024" (2026-12-22).
+_URL = re.compile(r"https?://(?:\([^\s()]*\)|[^\s()\]>])+", re.I)
 _WORD = re.compile(r"[a-z0-9]+")
 _STOP = {"a", "an", "the", "of", "and", "in", "on", "for", "to", "with", "by", "at", "from", "as", "is", "vs"}
 

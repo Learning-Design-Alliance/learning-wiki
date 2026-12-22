@@ -1,0 +1,49 @@
+---
+type: claim
+title: "By release 3, unacceptable task results dropped to zero (100% decrease from release 2) and 73% of participants rated Shake Hand as very easy"
+description: "By release 3, unacceptable task results dropped to zero (100% decrease from release 2) and 73% of participants rated Shake Hand as very easy"
+id: shake-hand-release3-usability-outcomes
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-22
+evidence_strength: moderate
+newest_evidence: 2019
+sources:
+  - id: reem-alnanih-2019
+    resource: "https://doi.org/10.30534/ijatcse/2019/111852019"
+    title: "Reem Alnanih, Nadia Bahatheg, Melad Alamri, Rana Algizani. (2019). Mobile-D Approach-based Persona for Designing User Interface. International Journal of Advanced Trends in Computer Science and Engineering, 8(5). https://doi.org/10.30534/ijatcse/2019/111852019"
+    author: Reem Alnanih, Nadia Bahatheg, Melad Alamri, Rana Algizani
+    q: 2
+    i: "?"
+    kind: design
+    rigour: 3
+---
+
+# By release 3, unacceptable task results dropped to zero (100% decrease from release 2) and 73% of participants rated Shake Hand as very easy
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · design `r3` · `q2`
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` Release 3 usability testing showed a 100% decrease in unacceptable results for the compared task and a 25% increase in subjective ease, with 73% of participants overall rating the application very easy and 27% easy. [→ Reem Alnanih 2019](#reem-alnanih-2019)
+
+## Evidence
+
+### Reem Alnanih 2019
+
+Reem Alnanih, Nadia Bahatheg, Melad Alamri, Rana Algizani. (2019). Mobile-D Approach-based Persona for Designing User Interface. International Journal of Advanced Trends in Computer Science and Engineering, 8(5). https://doi.org/10.30534/ijatcse/2019/111852019
+
+`q2 · i?` · `design · r3`
+
+Usability testing of release 3 with five faculty members and five students, comparing the service-request task (release 2 task 2 vs release 3 task 5). The printed measures show "Decrease percentage = (10 – 0) /10 *100 = 100%" and a 25% subjective increase.
+
+> "Decrease percentage = (10 – 0) /10 *100 = 100% Subjective Measure Increase percentage = (10 – 8) /8 *100 = 25%"
+
+## Discussion
+
+
+## Related Claims
+- [Release 1 usability testing identified lack of clarity of the edit button as the cause of task failures and unacceptable completion times](shake-hand-release1-edit-button-problem.md) — related
+- [Iterative usability testing showed a 77.78% decrease in unacceptable task performance and a 150% increase in subjective ease from release 1 to release 2 of Shake Hand](shake-hand-release1-to-2-usability-improvement.md) — related

@@ -56,3 +56,4 @@ Linear mixed-effects modelling of 31,950 fixations with participants and videos 
 - [Displaying peer attention regions reduces inattention and confusion durations during online video learning](peer-attention-reduces-inattention-confusion.md) — related
 - [Experimental induction of expertise produced only a small-to-medium, non-significant difference on the learning test (d = 0.31)](induced-expertise-partially-successful.md) — related
 - [Expert regional anaesthesia practitioners show more efficient gaze behaviour, with fewer and longer fixations on key areas of interest, than novices in simulated procedures](experts-fewer-longer-fixations-regional-anaesthesia.md) — reports the opposite
+- [Expert golfers showed fewer but longer visual fixations in a virtual green-reading task](expert-golfers-fewer-longer-fixations-green-reading.md) — related

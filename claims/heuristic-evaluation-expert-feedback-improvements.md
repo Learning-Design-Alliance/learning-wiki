@@ -9,6 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: weak
 newest_evidence: 2015
+source_checked: 2026-12-22
 sources:
   - id: garcía-de-diego-laura-2015
     resource: "https://doi.org/10.1371/journal.pone.0126345"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In the first-phase heuristic evaluation, 8 nutrition experts appreciated the software's user-friendly interface, usefulness and practicality, but requested new clinical assessment tools and changes to screen format, programming and writing. [→ García de Diego Laura 2015](#garcia-de-diego-laura-2015)
@@ -51,3 +52,8 @@ First-phase heuristic evaluation with 8 health professionals recruited for nutri
 - [The extensive metadata schema presentation in OLabX's interface invited users to explore filtering of resources](olabx-metadata-schema-invites-filtering.md) — related
 - [Expert reviewers attributed OLabX usability weaknesses to standard ease-of-use provisions rather than core OLabX functionality](olabx-weaknesses-ease-of-use-not-core.md) — related
 - [The authors report that a user-friendly nano-visualization program can acquaint high-school students with nanotechnology](nano-visualization-acquaints-high-school-students.md) — related
+- [Heuristic evaluation identifies interactive learning, assessment and feedback, and quality of learning content as areas needing improvement in the e-learning system](nigerian-elearning-weaknesses-interactive-assessment-feedback.md) — related
+- [Interface changes based on the heuristic evaluation added user feedback, an exit option, and a help mechanism](pemt-revision-feedback-exit-help.md) — related
+- [Heuristic evaluation was effective in the number and nature of problems identified in a web-based learning application by a complementary team of experienced experts](he-effective-wbl-problem-identification.md) — related
+- [Heuristic Evaluation by one usability expert identified 28 interface problems in the VULMS e-learning system](heuristic-evaluation-28-interface-problems-vulms.md) — related
+- [The authors report that the user-based heuristic evaluation method is an easier and more cost-effective way to evaluate the usability of educational websites](heuristic-evaluation-cost-effective-educational-websites.md) — related

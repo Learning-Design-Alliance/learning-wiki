@@ -65,3 +65,4 @@ Inductive content analysis of four online focus group interviews, each about 60 
 - [Focus group participants valued decision making as integral to science and none took a positivist position](focus-groups-decision-making-integral.md) — related
 - [Focus groups identified drug administration, patient identification, infection transmission and fall prevention as necessary knowledge and skills prior to clinical preceptorship](focus-group-patient-safety-preceptorship-needs.md) — related
 - [Students rated the final VP application purpose-appropriate and user-friendly but expected a higher level of AI-supported application](vp-validation-user-friendly-purpose-appropriate.md) — related
+- [Heuristic evaluation identifies interactive learning, assessment and feedback, and quality of learning content as areas needing improvement in the e-learning system](nigerian-elearning-weaknesses-interactive-assessment-feedback.md) — related

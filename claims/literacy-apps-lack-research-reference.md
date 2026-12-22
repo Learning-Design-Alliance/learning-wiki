@@ -78,3 +78,4 @@ The report cites, without reproducing the study's design, a 2015 Joan Ganz Coone
 - [Most surveyed ed tech developers report their products are informed by research, but purchasers struggle to evaluate that research](developers-report-research-informed-products.md) — related
 - [Most popular EdTech products lack research evidence of positive learning impact](edtech-products-lack-evidence-base.md) — related
 - An audit of popular open-source NLP training datasets found over 70 percent had no data licenses and roughly half of the licenses present were incorrect — related
+- [Some m-learning apps for children do not adequately support the learning process](some-mlearning-apps-inadequately-support-learning.md) — a broader claim this one bears on

@@ -77,3 +77,4 @@ Criterion-validity analysis of CM 1 courses at CU Boulder, where each class took
 - [The CCMI is a difficult assessment: mean score 49.0% with first-year graduate students averaging 74.5%](ccmi-difficult-assessment.md) — related
 - [CCMI scores cannot yet be straightforwardly compared across partner institutions due to low enrollment and course-content differences](ccmi-partner-institution-limitations.md) — related
 - [CLCI posttest and follow-up scores correlate more strongly with students' physics grades (r = –.42) than pretest scores (r = –.24)](clci-grades-correlation-criterion-validity.md) — related
+- [Change in quantitative performance and change in skill quality were strongly positively correlated (r = .74)](quantitative-quality-change-correlation.md) — related

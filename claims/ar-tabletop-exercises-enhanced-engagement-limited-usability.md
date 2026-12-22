@@ -53,3 +53,4 @@ Mixed-method pilot study (Ahayalimudin et al. 2025, Malaysia) of an AR-based tab
 - [Immersive VR training was acceptable and usable, but cybersickness affected nearly half of participants](vr-training-acceptable-usable-cybersickness.md) — related
 - [A comic-book and augmented-reality didactic sequence for Newton's laws shows good acceptance among adolescents and favors advances in concept learning and application to everyday events](comics-ar-newton-laws-acceptance-learning.md) — related
 - [An immersive first-person simulated MCI experience differs from abstract learning methods such as didactics and tabletop exercises](immersive-first-person-mci-simulation.md) — related
+- [Mirror-world participants in a hybrid learning environment reported stronger engagement and immersion than real-world participants in a qualitative usability study](mirror-world-greater-engagement-hybrid-learning.md) — related

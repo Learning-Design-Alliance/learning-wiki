@@ -69,7 +69,7 @@ Wilcoxon signed-rank tests on the same 72 participants' pre- and post-classified
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Implicit genre-based teaching method was better than the self-study instruction method for move structure employment.](implicit-better-than-self-study-move-structure.md) — related
+- [The author concludes that implicit genre-based teaching beat self-study for writing classified ads, from descriptive differences only](implicit-better-than-self-study-move-structure.md) — related
 - [No-instruction (self-study) is insufficient for L2 students learning classified ad features without instruction.](self-study-no-instruction-insufficient-classified-ads.md) — a narrower finding that bears on this claim
 - [Pre-test analysis showed participants across all four groups had inadequate knowledge of English classified ads rules, writing simple sentences instead of omitting articles, conjunctions, prepositions, verbs, and pronouns.](pretest-inadequate-classified-ads-rules.md) — a narrower finding that bears on this claim
 - [High-explicitness rule-oriented instruction outperforms implicit instruction or no instruction](rule-oriented-explicit-outperforms-implicit.md) — a broader claim this one bears on

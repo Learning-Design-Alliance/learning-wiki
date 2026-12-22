@@ -70,3 +70,4 @@ The review reports Triona and Klahr's study comparing physical versus virtual ma
 - [Multi-modal representations created during collaboration act as metaphors that shape joint reasoning and meaning making](multimodal-representations-as-metaphors-joint-reasoning.md) — related
 - [Physically or imaginatively manipulating objects during reading improves children's reading comprehension](moved-by-reading-object-manipulation-comprehension.md) — possibly the same claim (merge candidate)
 - The assumption that observing functioning systems aids understanding was tested by comparing wiring-board manipulation with trainee-drawn schematics — a narrower finding that bears on this claim
+- [Tangible user interfaces' physical manipulatives enhance passage between physical and virtual representations, providing a transition between stages in the reasoning process](tui-manipulatives-physical-virtual-representation-passage.md) — related

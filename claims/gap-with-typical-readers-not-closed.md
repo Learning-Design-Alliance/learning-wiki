@@ -9,6 +9,7 @@ generated:
   at: 2026-12-13
 evidence_strength: moderate
 newest_evidence: 2010
+source_checked: 2026-12-22
 recheck_by: 2015
 sources:
   - id: vaughn-2010
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2015**: baselines and conditions change
+> **Currency** · newest study 2010 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2015**: baselines and conditions change
 
 ## Subclaims
 `q3 i?` Median effect size differences favoring typical readers over Tier 2 students were d = −0.95 at pretest and d = −0.94 at posttest. [→ Vaughn 2010](#vaughn-2010)
@@ -38,7 +39,7 @@ Vaughn, S., Cirino, P. T., Wanzek, J., Wexler, J., Fletcher, J. M., Denton, C. D
 
 `q3 · i?` · `causal · r2`
 
-Comparison of the 249 typical readers with the Tier 2 group across pretest and posttest in the randomized trial: typical students outperformed Tier 2 students on all measures, with nearly identical median effect sizes at both time points.
+Comparison of the 249 typical readers with the Tier 2 group across pretest and posttest: the typical readers were a benchmark group, not randomized. Typical students outperformed Tier 2 students on all measures, with nearly identical median effect sizes at both time points.
 
 > "Table 2 shows that typical students outperformed those who received Tier 2 intervention on all measures, and similarly so at pretest (median d —0.95) and posttest (median d = −0.94)."
 

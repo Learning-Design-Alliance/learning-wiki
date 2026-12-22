@@ -10,7 +10,7 @@ generated:
 sources:
   - id: kotsis-2024
     resource: "https://doi.org/10.59324/ejceel.2024.2(2).07"
-    title: "Kotsis, K. T. (2024). Correcting Students' Misconceptions in Physics Using Experiments Designed by ChatGPT. European Journal of Contemporary Education and E-Learning, 2(2), 83-100. https://doi.org/10.59324/ejceel.2024.2(2).07).07"
+    title: "Kotsis, K. T. (2024). Correcting Students' Misconceptions in Physics Using Experiments Designed by ChatGPT. European Journal of Contemporary Education and E-Learning, 2(2), 83-100. https://doi.org/10.59324/ejceel.2024.2(2).07"
     author: Kotsis, K. T
 ---
 
@@ -55,4 +55,4 @@ The article proposes a concrete teaching recipe: students or teachers converse w
 -
 
 ## Key Sources
-- Kotsis, K. T. (2024). Correcting Students' Misconceptions in Physics Using Experiments Designed by ChatGPT. European Journal of Contemporary Education and E-Learning, 2(2), 83-100. https://doi.org/10.59324/ejceel.2024.2(2).07).07
+- Kotsis, K. T. (2024). Correcting Students' Misconceptions in Physics Using Experiments Designed by ChatGPT. European Journal of Contemporary Education and E-Learning, 2(2), 83-100. https://doi.org/10.59324/ejceel.2024.2(2).07

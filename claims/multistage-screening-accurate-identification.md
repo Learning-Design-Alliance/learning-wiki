@@ -9,7 +9,7 @@ generated:
   at: 2026-12-13
 evidence_strength: moderate
 newest_evidence: 2012
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: fuchs-lynn-s-2012
     resource: "https://doi.org/10.1177/0022219412442150"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2012 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Recent studies document that a second stage of screening contributes to accurate identification of first-grade students who require supplemental reading intervention and third-grade students who require mathematics intervention. [→ Fuchs Lynn S. 2012](#fuchs-lynn-s-2012)

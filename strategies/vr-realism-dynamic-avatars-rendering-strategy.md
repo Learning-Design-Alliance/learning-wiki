@@ -47,6 +47,7 @@ Based on user feedback and the literature, the authors recommend enhancing reali
 
 - [Design virtual simulations with ease-of-use features, haptic technology, moderate immersion, and postscenario feedback](vs-design-features-strategy.md)
 - [Prioritize exaggerated, easy-to-read avatar emotional expressions over lifelike realism in communication-training avatars](favor-expressive-over-lifelike-avatar-expressions.md)
+- [Use 3D virtual worlds as distance education environments to provide rich social presence](use-3d-virtual-worlds-distance-education-social-presence.md)
 
 ## Examples
 -

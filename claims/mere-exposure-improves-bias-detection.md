@@ -49,3 +49,4 @@ Experiment 1 simple effects: the untrained control group, which received identic
 - [Both Human-annotated and AI-generated bias labels improve news consumers' correct detection of media bias compared to an untrained control group](human-ai-bias-labels-improve-bias-detection.md) — related
 - [Human-label training produces higher accuracy than AI-label training during the training phase, and remains superior to control in the test phase](human-labels-outperform-ai-training.md) — related
 - [Politicized phrase labels decrease sentence-level bias detection accuracy but help participants identify the more biased of two training articles](politicized-labels-reduce-detection.md) — related
+- [Control participants' scores rose substantially from pre-test to post-test without any training](control-group-improved-without-training.md) — related

@@ -48,3 +48,4 @@ Regression on follow-up performance (FLS Peg Transfer and Precision Cutting, 2D 
 - [On testing of pre-practiced tasks, viewing mode and assembly manual dexterity — not psychological variables — best predict performance](assembly-dexterity-predicts-test-score.md) — related
 - [During laparoscopic skills training, psychological flexibility, perceived task demands, and bimanual manual dexterity predict training repetitions beyond viewing mode](psych-flexibility-predicts-training-repetitions.md) — related
 - [Higher psychological flexibility and bimanual dexterity predict lower (better) total training scores, while higher perceived demands predict higher (worse) scores](psych-flexibility-predicts-training-score.md) — related
+- [Children spent roughly half of the assembly task time attending to the instruction display](view-time-half-of-assembly-task.md) — related

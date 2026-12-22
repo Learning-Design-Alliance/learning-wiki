@@ -44,7 +44,8 @@ The authors recommend leveraging ongoing AIED work on discourse analytics, refle
 - [Learning is not an a priori shared goal of stakeholders in informal workplace learning settings, which undermines trust in data collection for learning](../claims/learning-non-shared-goal-workplace.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Use discourse analysis of trainees' observational reflections as a method for studying teacher-trainees' technology experiences](discourse-analysis-of-trainee-reflective-observations.md)
 
 ## Examples
 -

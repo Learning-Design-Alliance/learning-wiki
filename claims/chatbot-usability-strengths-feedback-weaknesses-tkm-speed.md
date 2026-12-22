@@ -72,3 +72,4 @@ Same within-group usability survey: scoring speed and TKM terminology understand
 - [Students in the SML+AI group viewed the environment as usable and adopted ChatGPT as a study companion, but criticized its medical terminology, inconsistent answers, and the manipulatives' content depth](student-perceptions-ai-virtual-manipulative-anatomy.md) — related
 - [OSCE- and CPX-based teaching and evaluation were successfully installed for traditional medicine education with high student satisfaction](osce-cpx-installed-high-satisfaction-traditional-medicine.md) — related
 - [Nursing students who practiced with Termbot scored significantly higher on a medical terminology posttest than students using traditional learning methods](termbot-posttest-outperformed-traditional.md) — related
+- [Field-trial participants were generally satisfied but most had difficulty recovering from problems or mistakes](field-trial-satisfaction-recovery-difficulty.md) — related

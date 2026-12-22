@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-22
 sources:
   - id: sjarif-dr-2016
     resource: "https://doi.org/10.1186/s12909-016-0705-2"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a quasi-experimental comparison of two rotation groups, a linear mixed effect model over the three measurements was significant (p < 0.001); the intervention group scored higher at post-test (61.65 vs 57.83) and at the 3-month retention test (62.96 vs 59.21) but lower at pre-test (23.68 vs 27.78). [→ Sjarif DR 2016](#sjarif-dr-2016)

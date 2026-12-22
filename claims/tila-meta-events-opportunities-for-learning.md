@@ -49,3 +49,4 @@ In the TILA OpenSim project, the authors interpret the time spent on non-task ac
 - [Pupils felt comfortable carrying out discussion tasks in the 3D virtual environment and did not prefer to carry them out face-to-face, despite technological problems with sound](tila-opensim-comfort-despite-sound-problems.md) — related
 - [Teachers with ownership adapted the VCL easily while teachers lacking ownership reduced the problem to a cookbook approach](vcl-ownership-versus-cookbook-approach.md) — related
 - [Telecollaboration with peers across borders had an additional motivational effect on pupils beyond appreciation of the virtual-world tasks themselves](tila-telecollaboration-additional-motivational-effect.md) — related
+- [Users described the 3D virtual world as warm, interesting and flexible, and felt active and sociable within it](3d-virtual-world-warm-interesting-flexible-sociable.md) — related

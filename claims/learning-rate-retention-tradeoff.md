@@ -85,3 +85,4 @@ The review reports, citing Smith, Ghazizadeh and Shadmehr (2006), evidence from 
 - [Accuracy gains from repeated reading generalize and maintain less well than rate and comprehension gains, and increasing rate may trade off against accuracy](rr-accuracy-generalization-tradeoff.md) — a narrower finding that bears on this claim
 - [High variability in training exemplars and context slows initial learning but yields more accurate retention and greater transfer to new stimuli](training-variability-slows-acquisition-improves-retention.md) — related
 - [Fluency (processing speed) is a pervasive but often non-predictive cue that misleads monitoring](fluency-non-predictive-cue.md) — related
+- [Heat maps suggest students who complete a task more slowly focus on different screen points for longer, indicating cognitive effort](eba-heatmap-slow-completers-focus-longer.md) — related

@@ -82,6 +82,7 @@ VR's core pedagogical value is safe, repeatable practice of procedural and spati
 - [Split-testing format: embodied interaction versus 3D video demonstration within the same VR environment](within-vr-split-testing-format.md)
 - [Use interactive VR molecular manipulation to generate seeds for automated sampling searches and to let experts express 3d biomolecular intuition collaboratively](vr-seeds-for-automated-molecular-sampling.md)
 - [Use accurate simulations as tools for students to actively explore variable–outcome relationships with repeated testing and immediate feedback, rather than single prescribed runs](simulation-active-exploration-immediate-feedback-strategy.md)
+- [Teach cultural conversational protocols through immersive virtual human interaction with interactive feedback, assessed by enactment before videos of real people](virtual-human-interactive-feedback-cultural-training-strategy.md)
 
 ## Examples
 - **Osso VR** (https://ossovr.com) — surgical rehearsal platform; randomized studies showed orthopedic trainees using it outperformed conventionally trained peers on assessed procedure performance [+M]

@@ -55,5 +55,5 @@ MANOVA of the four TTCT metrics with instruction method (STEM-based vs non-STEM-
 - [Multivariate analysis confirmed a significant overall group effect, and all outcome variables correlated positively in both groups](ai-ibi-multivariate-group-effect-positive-correlations.md) — related
 - [CREATE meta-creative pedagogy produces a significant omnibus intervention effect on creative thinking components simultaneously in elementary students](create-omnibus-immediate-effect-creative-thinking.md) — a broader claim this one bears on
 - [A STEM-based physics curriculum produced significantly higher TTCT fluency, flexibility, and originality than a traditional curriculum in UAE high-school students](stem-curriculum-higher-fluency-flexibility-originality.md) — a narrower finding that bears on this claim
-- [The curriculum effect interacted with grade level for fluency and elaboration but not for flexibility or originality](treatment-grade-interaction-fluency-elaboration.md) — related
+- The curriculum effect interacted with grade level for fluency and elaboration but not for flexibility or originality — related
 - [MANOVA confirmed PBL had a significant positive impact across multiple learning outcomes, with moderate effect sizes observed](pbl-physics-manova-significant-across-outcomes.md) — related

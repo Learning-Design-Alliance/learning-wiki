@@ -80,3 +80,4 @@ Same correlational analysis, CLM extraneous subscale against QCM: "extraneous co
 - [A partial overlap exists between the motivational subdimension probability of success and a cognitive load measure](probability-of-success-overlaps-cognitive-load.md) — related
 - [Adaptive training reduces extraneous load but increases intrinsic load, so cognitive-load effects diverge by subscale](adaptive-training-load-subscales-diverge.md) — related
 - [Presence showed a dual role in the SRL IVR condition, negatively predicting both extraneous cognitive load interaction and germane cognitive load](presence-dual-role-srl-ivr-cognitive-load.md) — related
+- [Perceived usability problems produced relatively high extraneous cognitive load, reducing the positive effect of presence on training effectiveness](usability-problems-high-extraneous-cognitive-load.md) — related

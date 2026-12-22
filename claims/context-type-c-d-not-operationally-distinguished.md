@@ -48,3 +48,4 @@ Descriptive audit of the snapshot's context-type fields. All 1,189 Type A record
 ## Related Claims
 - [The axiom dataset is work-local: 1,448 of 1,455 axioms map to exactly one work](axiom-dataset-work-local-sparse-reuse.md) — related
 - [Instructor co-designed tagging transforms raw LMS log data into structured event data reflecting course design and temporal context](clickstream-tagging-transforms-logs-into-contextualized-events.md) — related
+- [Era and Region facets confused users and were removed before full launch](era-region-facets-confused-users.md) — related
