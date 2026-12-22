@@ -57,3 +57,5 @@ GEE model predicting positive valence monitoring duration from physiological syn
 - [During-simulation physiological synchrony is positively correlated with team leaders' CRM performance scores (preliminary, 9 teams)](ps-correlates-leader-crm-performance.md) — related
 - [Physiological synchrony is detectable among medical resident teams both before and during CRM simulation training, exceeding surrogate-data chance levels](ps-detected-pre-and-during-crm-simulation.md) — related
 - [In Scenario B, higher group-level physiological synchrony is associated with lower collaboration performance satisfaction ratings](group-synchrony-lower-collaboration-satisfaction-scenario-b.md) — related
+- [Correlations between performance metrics and arousal were not statistically significant, though participants with lower EDA arousal showed better performance improvements](lower-arousal-better-motor-improvement.md) — related
+- [Participants in the VR condition showed on average less physiological arousal during training than those in the physical condition](vr-training-lower-physiological-arousal.md) — related

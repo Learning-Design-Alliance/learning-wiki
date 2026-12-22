@@ -71,3 +71,4 @@ In the same RHOME-VR between-subjects study, presence measured with Witmer and S
 - [An experimental user study was carried out to measure user experience (UX) in immersive virtual learning environments in higher education](ux-user-study-immersive-vle.md) — related
 - [VR technologies can intensify students' learning experiences toward more immersive and engaging involvement in the learning process in higher education](vr-intensifies-immersive-engaging-learning.md) — a broader claim this one bears on
 - [Engagement influences presence and immersion, with no correlation between presence and immersion](engagement-influences-presence-and-immersion.md) — related
+- [Users judge interaction with Oculus Touch controllers in VR significantly more natural than mouse-and-keyboard interaction on desktop](vr-interaction-more-natural-than-desktop.md) — related

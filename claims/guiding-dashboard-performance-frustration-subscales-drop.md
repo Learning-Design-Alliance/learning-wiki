@@ -56,3 +56,4 @@ In the same quasi-experiment, RTLX subscale analyses showed "performance (how ac
 - [The alerting & guiding dashboard did not increase teacher coregulation more than the mirroring dashboard (H3 not supported); mirroring increased intervention rates (non-significant) while guiding-condition interventions were rare and mostly coregulation strategies](guiding-dashboard-did-not-increase-coregulation.md) — related
 - [Effort is higher with the app while frustration is higher without it, with no overall workload difference](app-effort-higher-frustration-higher-without.md) — related
 - [Contrastive learning imposes the highest mental demand of all conditions while maintaining high trust and the lowest reported frustration](contrastive-learning-high-effort-low-frustration.md) — related
+- [Controller-VR training produces lower perceived workload than Free-Hand-VR training](controller-vr-lower-workload.md) — related

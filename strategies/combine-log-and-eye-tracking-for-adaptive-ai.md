@@ -46,6 +46,7 @@ The authors recommend complementing behavioral log data with eye-tracking measur
 
 - [Combine eye tracking and haptic feedback when producing multimodal learning-based serious games](combine-eye-tracking-haptics-serious-game-production.md)
 - [Use gaze-interactive instructions with pupil logging for early testing and effort analysis of instructional materials](gaze-pupil-logging-instruction-testing-strategy.md)
+- [Combine eye tracking with other biosensors and pursue fatigue, engagement and adaptive-model research directions](gaze-plus-biosensor-future-directions.md)
 
 ## Examples
 -

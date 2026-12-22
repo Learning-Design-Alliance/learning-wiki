@@ -56,3 +56,4 @@ The article asserts, in its framing of the study's context, that VR technologies
 - [Thematic analysis of open-ended feedback identified desires for greater scenario realism (36% of responses), more practice opportunities (23%), and improved technological infrastructure](qualitative-themes-scenario-realism-practice-infrastructure.md) — related
 - [Consumer-technology headset displays can improve learners' immersion in virtual-world learning activities](consumer-headset-improves-vw-immersion.md) — a narrower finding that bears on this claim
 - [An experimental user study was carried out to measure user experience (UX) in immersive virtual learning environments in higher education](ux-user-study-immersive-vle.md) — a narrower finding that bears on this claim
+- [AI-integrated VR can adapt the learning environment in real time to personalize support and challenges](ai-adaptive-vr-personalization.md) — related

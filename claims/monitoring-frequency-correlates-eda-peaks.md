@@ -53,3 +53,4 @@ Correlational analysis contrasted individual EDA peak counts (detected at minimu
 - [Phasic, not tonic, EDA correlates with cognitive stress in a reported diver study](phasic-eda-correlates-cognitive-stress.md) — related
 - [The frequency of arousal episodes during an exam significantly correlated with exam grade (r = 0.66, p = 0.02).](eda-arousal-episodes-exam-grade-correlation.md) — related
 - [In one included study, no clear alignment was found between collaborative monitoring events and physiological synchrony](no-alignment-monitoring-physiological-synchrony.md) — related
+- [Correlations between performance metrics and arousal were not statistically significant, though participants with lower EDA arousal showed better performance improvements](lower-arousal-better-motor-improvement.md) — related

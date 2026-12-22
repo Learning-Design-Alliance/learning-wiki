@@ -13,7 +13,7 @@ generated:
 # Digital Literacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 121 claims (90 show a difference, 16 mixed, 15 no difference) · 94 studies (25 associational, 23 causal, 15 qualitative, 12 review, 9 design, 5 quant-synthesis, 5 theoretical), `q1`–`q4` · 15 of 94 report an effect size · 117 claims rest on one study
+> **Evidence** · 122 claims (91 show a difference, 16 mixed, 15 no difference) · 95 studies (25 associational, 24 causal, 15 qualitative, 12 review, 9 design, 5 quant-synthesis, 5 theoretical), `q1`–`q4` · 15 of 95 report an effect size · 118 claims rest on one study
 
 ## Description
 Whether a learner can *operate* the interface — distinct from [access](access.md), which is whether they can load it at all. It covers navigation, file handling, knowing what is clickable, and the confidence to explore without fear of breaking something. Every course here is delivered digitally, so this is never out of scope, and it is the dimension most often assumed away: a designer fluent in the interface cannot see it.
@@ -156,6 +156,7 @@ Whether a learner can *operate* the interface — distinct from [access](access.
 - [AI hallucinations, digital literacy gaps, and cultural biases underscored risks of over-reliance and superficial engagement](../claims/gai-risks-over-reliance-superficial-engagement.md) [+W] — learners who differ on it differ in outcomes
 - [Master's students with elementary baseline digital skills showed the largest competence gains](../claims/elementary-baseline-students-largest-dc-gains.md) [+M] — learners who differ on it differ in outcomes
 - [Five-Step Model instruction is associated with higher digital health literacy (Hedges' g = 1.02), with all DHLI components significant after Holm adjustment](../claims/five-step-model-higher-digital-health-literacy.md) [+M] — measured as an outcome of the instruction studied
+- [Higher ICT competence and craft competence were significantly associated with highly positive post-lesson emotions](../claims/competences-significant-emotion-clusters.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Do learners who differ in digital literacy differ in learning, engagement and later outcomes?* [Digital skills gaps span demographic groups and shape e-learning, job performance, and earnings](../claims/digital-literacy-gaps-span-demographics.md) [+M]

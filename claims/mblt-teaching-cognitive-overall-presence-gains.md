@@ -88,3 +88,4 @@ Independent-samples t-test on overall CoI presence: "the experimental group (M =
 - [Social presence did not differ significantly between metaverse-based and traditional vocabulary classes](mblt-social-presence-not-significant.md) — related
 - [High school L2 learners reported an overall moderate engagement with the metaverse environment, with the Reward Factor dimension yielding a mean of 3.77](mblt-user-engagement-descriptive-profile.md) — related
 - [Metaverse-based vocabulary lessons showed significantly higher delayed retention than traditional instruction on a test taken 25 days after the post-test](mblt-vocabulary-retention-advantage.md) — related
+- [Metaverse-enhanced learning produced 19.5% higher knowledge retention one month after course completion](metaverse-19-5-percent-knowledge-retention.md) — related

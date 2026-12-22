@@ -67,3 +67,4 @@ In its drawbacks and challenges section, the review states that web-based simula
 - [Uneven access to electricity, internet connectivity, and affordable devices constrains generative AI adoption in LMIC education, as illustrated by reported Honduran school infrastructure deficits](lmic-infrastructure-deficits-constrain-ai-adoption.md) — related
 - [Digital inequity during online-only teaching risks widening gaps of inequality for less affluent students](digital-divide-widens-inequality-online-crisis.md) — related
 - [Simulated encounters with older adults of different ages raise students' awareness of individualized needs, including the digital divide](sp-awareness-real-world-geriatric-challenges.md) — related
+- [Metaverse adoption in education and finance faces challenges including cybersecurity, legislation needs, and digital divide issues](metaverse-challenges-cybersecurity-digital-divide.md) — related

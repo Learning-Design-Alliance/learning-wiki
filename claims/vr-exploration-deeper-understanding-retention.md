@@ -76,3 +76,4 @@ In the same focus group analysis, students contrasted case-based learning where 
 - [Group interviews found that films kept students' attention better than lecture and helped them remember the concepts illustrated in the films](student-interviews-films-aid-attention-and-memory.md) — related
 - [Nursing students' bioscience knowledge learned through remembering and understanding fades quickly and is difficult to apply in care practice](bioscience-knowledge-remembering-fades-care-practice-gap.md) — reports the opposite
 - [Students reported that video was a more effective learning tool because they could remember what they saw and could stop, start and rewind it](video-stop-rewind-perceived-effectiveness.md) — related
+- [Participants wanted more interaction with the 360° environment and perceived teacher presence as crucial when a skill is new or difficult](360-vle-interaction-and-teacher-presence-needs.md) — related

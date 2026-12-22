@@ -13,7 +13,7 @@ generated:
 # Multimedia Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 68 claims (46 for, 22 mixed) · 63 studies (34 causal, 8 review, 6 quant-synthesis, 6 associational, 5 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 15 of 63 report an effect size · 61 claims rest on one study
+> **Evidence** · 74 claims (51 for, 23 mixed) · 67 studies (38 causal, 8 review, 6 quant-synthesis, 6 associational, 5 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 16 of 67 report an effect size · 67 claims rest on one study
 
 ## Description
 Multimedia learning is the element in which learners engage with coordinated combinations of words, visuals, audio, animation, or interactive media. It is useful when multiple representations clarify structure, process, or relationship more effectively than a single mode alone.
@@ -109,6 +109,12 @@ Multimedia learning is the element in which learners engage with coordinated com
 - [VR and 2-D videos have similar effects on short-term retention, with VR providing no extra retention performance](../claims/vr-2d-video-similar-short-term-retention.md) [~W] — attached 2026-12-22 from Yildirim et al. (2019), which proposed "Virtual reality as computer-mediated 3-D environments with interactive real-life visuals".
 - [A tailored user-centred motion graphics significantly increased university students' correct answers about obesity and nutrition from pre-test to post-test](../claims/motion-graphics-improves-obesity-information-accuracy.md) [+M] — attached 2026-12-22 from Lonsdale et al. (2018), which proposed "The 'Your weight matters' motion graphics on obesity prevention for university students"; tests this page's relationship.
 - [Most participants rated the tailored motion graphics as engaging and clear (89%-91%) and helpful (73%-89%), with encouragement to live healthily the lowest-rated outcome (64%)](../claims/student-opinion-motion-graphics-engaging-clear.md) [+M] — attached 2026-12-22 from Lonsdale et al. (2018), which proposed "The 'Your weight matters' motion graphics on obesity prevention for university students".
+- [Learning with the SV-IVR system did not significantly change students' cognitive load compared with conventional technology-supported learning](../claims/sv-ivr-no-cognitive-load-difference.md) [~W] — attached 2026-12-22 from Wei-Long Wu et al. (2021), which proposed "Landscape architecture SV-IVR learning system built on the EduVenture VR platform"; tests this page's relationship.
+- [Students learning with the multisensory SV-IVR system achieved significantly higher post-test academic performance than students taught with traditional methods](../claims/sv-ivr-higher-learning-achievement.md) [+M] — attached 2026-12-22 from Weilong Wu et al. (2022), which proposed "Multisensory SV-IVR landscape architecture conservation learning system"; tests this page's relationship.
+- [Students using the multisensory SV-IVR system demonstrated significantly better flow experience than students taught with traditional methods](../claims/sv-ivr-higher-flow-experience.md) [+M] — attached 2026-12-22 from Weilong Wu et al. (2022), which proposed "Multisensory SV-IVR landscape architecture conservation learning system".
+- [Students using the multisensory SV-IVR system showed significantly better learning attitudes than students taught with traditional methods](../claims/sv-ivr-better-learning-attitudes.md) [+M] — attached 2026-12-22 from Weilong Wu et al. (2022), which proposed "Multisensory SV-IVR landscape architecture conservation learning system".
+- [Using virtual reality in 6th-grade cell-topic teaching has a significant effect on students' academic achievement, per the authors' conclusion](../claims/vr-cell-topic-significant-achievement-effect.md) [+W] — attached 2026-12-22 from Sarıoğlu et al. (2020), which proposed "Researcher-adapted virtual reality applications for the 6th-grade cell topic".
+- [Focus group participants reported the virtual tour felt game-like and immersive and helped them understand the manufacturing process](../claims/vt-focus-group-motivation-immersion-comprehension.md) [+W] — attached 2026-12-22 from Mónica Hernández-Campos et al. (2023), which proposed "Virtual Tour application of a car-seat assembly line built in Unity 3D".
 
 ## The evidence by question
 

@@ -108,3 +108,4 @@ Negative-perceptions sub-theme from thematic analysis of interviews with 10 trai
 - [The article identifies inconsistent, potentially inaccurate ChatGPT answers and overreliance as challenges that may hinder critical thinking and communication skills](chatgpt-inconsistent-answers-overreliance-challenges.md) — related
 - [Nursing students' top reported generative AI barriers are information accuracy, variable output quality, and medical terminology misunderstanding](ai-barriers-accuracy-terminology-nursing.md) — related
 - [Assessment across five prespecified AI-concern domains identifies no major concerns except student-reported preparation time burden](custom-gpt-concern-domains-time-burden.md) — related
+- [Metaverse adoption in education and finance faces challenges including cybersecurity, legislation needs, and digital divide issues](metaverse-challenges-cybersecurity-digital-divide.md) — related

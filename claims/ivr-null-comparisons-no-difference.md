@@ -71,3 +71,4 @@ The review reports this null finding for neuroanatomy learning, adding that the 
 - [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
 - [AR and 2D methods boosted knowledge similarly, but the 3D AR method drew greater satisfaction and student preference (Lopez et al.)](lopez-ar-similar-knowledge-higher-satisfaction.md) — related
 - [HMDs increase motivation and enjoyment but do not improve anatomy knowledge test performance versus textbooks](hmd-anatomy-motivation-no-knowledge-gain.md) — a narrower finding that bears on this claim
+- [No significant difference in anxiety between HMD VR and desktop VR groups, and both report low anxiety](no-anxiety-difference-between-vr-interfaces.md) — related

@@ -53,3 +53,4 @@ Self-reported technical and comfort items from the VR 360° experience survey co
 - [Cybersickness (dizziness and headaches) occurs more frequently with VR or image-rich MR than with standard MR, favouring MR and shorter, well-designed HMD sessions](cybersickness-more-frequent-vr-than-standard-mr.md) — a broader claim this one bears on
 - [The mixed reality device was well tolerated, with most participants reporting no symptoms](mr-device-well-tolerated-few-adverse-events.md) — reports the opposite
 - [Five of 20 midwives reported mild cybersickness after VR training, resolving within 5 minutes without any participant stopping the session](virgid-mild-cybersickness-five-midwives-transient.md) — related
+- [Qualitative feedback showed the 360° VR module was fun but caused mild dizziness, while the 2D module was easy to follow but tedious](qualitative-feedback-vr-fun-dizziness-2d-tedious.md) — related

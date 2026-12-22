@@ -44,6 +44,7 @@ The brief recommends continuous training covering equitable practice evaluation,
 - [CEO Forum recommendations: prepare and certify teachers for technology integration across pre-service, licensure, and in-service career stages](ceoforum-teacher-tech-integration-recommendations.md)
 - [Implement preventative measures: student awareness programs and regular professional development training for educators](chatbot-preventative-measures-strategy.md)
 - [Provide in-service training, workshops, seminars and conferences on ICT utilization for teachers](in-service-ict-training-for-teachers.md)
+- [Organize in-service teacher training seminars to increase classroom use of VR as a training tool](vr-in-service-teacher-training-seminars.md)
 
 ## Examples
 -

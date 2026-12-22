@@ -53,3 +53,4 @@ Tolerability questionnaire completed immediately after training by the mixed rea
 - [VR use in anatomy learning can cause adverse effects and disorientation for some learners](vr-anatomy-adverse-effects-cybersickness.md) — related
 - [Remote AR headset use imposes minimal reported ergonomic burden and no adverse events in neonatal resuscitation simulation](remote-ar-simulation-ergonomics-adverse-events.md) — related
 - [A majority of students experienced side effects such as dizziness, headache or nausea while viewing the 360° VR video](360-vr-video-side-effects-nausea-dizziness.md) — reports the opposite
+- [Qualitative feedback showed the 360° VR module was fun but caused mild dizziness, while the 2D module was easy to follow but tedious](qualitative-feedback-vr-fun-dizziness-2d-tedious.md) — related

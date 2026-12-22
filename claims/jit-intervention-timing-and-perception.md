@@ -67,3 +67,4 @@ Course-end survey of 1,257 students on intervention helpfulness; "a large share 
 - [RFC just-in-time interventions significantly increase the rate of Requests for Comments by students in a programming MOOC](rfc-intervention-increases-help-requests-mooc.md) — related
 - [Home study behavior relates to recovery and study ability: more daily breaks predict higher study ability, while breaks and longer uninterrupted study stretches predict lower psychological detachment](home-study-breaks-detachment-study-ability.md) — related
 - [Just-in-time interventions had no significant effects on course dropout rates or scores](jit-interventions-no-effect-scores-dropout.md) — related
+- [A quarter of students reported learning the VR tool itself as a takeaway, and most cited personal factors rather than VR when sessions were unhelpful](vr-as-lesson-in-itself.md) — related

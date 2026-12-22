@@ -84,3 +84,6 @@ Post-task questionnaire with 25 items (21 Likert-scale) completed by 30 students
 - [Students, teachers, and one parent rated CICO highly acceptable, with an overall mean of 5.6 out of 6](cico-high-social-validity.md) — related
 - [Students reported highly positive attitudes toward chatbot-assisted learning, rating speaking confidence and ease of use highest](positive-student-attitudes-chatbot-efl.md) — related
 - [First-year students evaluated the DETerminator learning experience positively, with interest in learning mathematics averaging 3.64 and enjoyment of mathematics 3.26 on a 5-point scale](determinant-gbl-student-attitudes-questionnaire.md) — related
+- [Formative evaluation shows high technology acceptance for the virtual ecological system (mean 4.09, alpha 0.81)](formative-evaluation-high-acceptance-vr-frog-system.md) — related
+- [Experiments and questionnaires were the dominant evaluation methods for ILEs, with evaluations showing improved performance and engagement but usability issues](ile-review-evaluation-methods-outcomes.md) — a broader claim this one bears on
+- [Learners report high satisfaction with the VR system, highest for cognitive ease of use and user satisfaction](vr-relativity-system-high-satisfaction.md) — related

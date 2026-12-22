@@ -18,7 +18,7 @@ sources:
 # Information Processing Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 183 claims (114 for, 67 mixed, 2 against) · 120 studies (60 causal, 30 associational, 18 review, 6 quant-synthesis, 4 theoretical, 2 design), `q1`–`q4` · 26 of 120 report an effect size · 178 claims rest on one study
+> **Evidence** · 184 claims (115 for, 67 mixed, 2 against) · 121 studies (61 causal, 30 associational, 18 review, 6 quant-synthesis, 4 theoretical, 2 design), `q1`–`q4` · 27 of 121 report an effect size · 179 claims rest on one study
 
 ## Description
 Information Processing Theory treats learning as the movement and transformation of information through attention, working memory, encoding, storage, and retrieval. In broad terms, the theory asks what learners notice, how much they can actively process at once, how they organize new information, and how it becomes retrievable later.
@@ -247,6 +247,7 @@ Information processing models are often criticized as overly linear and serial, 
 - [The variance shared between WMC and attention-control tasks, rather than WMC's memory-related variance, drives the WMC–comprehension correlation](../claims/wmc-attention-shared-variance-drives-comprehension-link.md) [+W] — attached 2026-12-14 from McVay Jennifer C. (2012), which proposed "Executive-attention theory of WMC with the Control Failures × Concerns view of mind wandering".
 - [An executive-attention factor (variance common to WMC and attention-control tasks) predicts comprehension both directly and indirectly through mind wandering](../claims/executive-attention-factor-predicts-comprehension-via-tut.md) [+W] — attached 2026-12-14 from McVay Jennifer C. (2012), which proposed "Executive-attention theory of WMC with the Control Failures × Concerns view of mind wandering".
 - [Surface memory for sentences is found only on an immediate test, textbase memory decreases with delay but remains above zero after four days, and situational memory stays high independent of delay](../claims/differential-decay-surface-textbase-situation-memory.md) [+W] — attached 2026-12-14 from Kintsch et al. (1990), which proposed "Three levels of discourse representation: surface, textbase, and situation model"; tests this page's relationship.
+- [Students in a VR lab with a 3D yellow arrow attentional guidance mechanism report lower cognitive load than students in an otherwise identical VR lab without it](../claims/vr-attentional-guidance-lower-cognitive-load.md) [+M] — attached 2026-12-22 from Pingping Wen et al. (2024), which proposed "Biased competition theory as an account of attentional guidance in VR learning environments".
 
 ## The evidence by question
 - *How large should a unit be, and does grouping static material help?* [Chunking reduces working memory load by grouping information into fewer, more meaningful units.](../claims/chunking-reduces-working-memory-load.md) [+S]

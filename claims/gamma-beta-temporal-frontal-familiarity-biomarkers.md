@@ -61,3 +61,4 @@ Interpretability analysis of the 4-class Random Forest (feature importances) and
 - [The most discriminative EEG features for classroom design lie in theta and alpha band power over centro-parietal and frontal regions, with altered centro-parietal-to-frontal information transfer](theta-alpha-centroparietal-frontal-eeg-design-features.md) — related
 - [The authors treat the alpha signal as the attention signal and other signals as noise](alpha-signal-as-attention-signal.md) — related
 - [Gamma-band EEG activity during dialogue differs by channel: teacher-dialogue students show stronger gamma at F3, F4, C3 and C4, while ChatGPT-dialogue students show significantly higher gamma at P4 and POz](chatgpt-dialogue-gamma-activity-channel-pattern.md) — related
+- [VR-based language learning significantly increases EFL learners' cognitive absorption measured by EEG alpha/beta ratio](vr-increases-efl-cognitive-absorption-eeg.md) — related

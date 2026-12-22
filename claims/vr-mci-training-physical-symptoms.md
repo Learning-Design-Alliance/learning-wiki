@@ -64,3 +64,5 @@ Summative content analysis of open-ended questionnaire answers on physical sympt
 - [Five of 20 midwives reported mild cybersickness after VR training, resolving within 5 minutes without any participant stopping the session](virgid-mild-cybersickness-five-midwives-transient.md) — related
 - [VR firearms training was generally well tolerated, though several officers exceeded simulator sickness thresholds](simulator-sickness-ssq-thresholds-exceeded.md) — related
 - [No participants reported headaches, dizziness, or other motion sickness after the fully immersive VR session](vr-session-no-motion-sickness-reported.md) — related
+- [Qualitative feedback showed the 360° VR module was fun but caused mild dizziness, while the 2D module was easy to follow but tedious](qualitative-feedback-vr-fun-dizziness-2d-tedious.md) — related
+- [Cybersickness decreased significantly over time for novice firefighters but not for experts, and individual susceptibility to cybersickness varied widely, with one participant terminating participation](vr-cybersickness-novice-decrease-expert-increase.md) — related

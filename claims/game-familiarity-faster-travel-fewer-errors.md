@@ -53,3 +53,4 @@ Correlational analysis within the 21-child user study: familiarity with video ga
 - [Girls took longer than boys on object construction, and deaf girls made the most errors](gender-effects-smile-tasks.md) — related
 - [Non-primed search travel in the SMILE game took longer on the desktop than in the immersive FLEX](non-primed-travel-slower-desktop-smile.md) — related
 - [Primed search travel time did not differ between the FLEX and desktop platforms](primed-travel-no-platform-difference.md) — related
+- [VR users complete the autonomous assembly assignment significantly faster and with fewer errors than desktop users](vr-faster-fewer-errors-assignment.md) — related

@@ -50,3 +50,4 @@ Secondary outcome of the multicenter RCT, with AEs defined per the ESGE guidelin
 - [The training program did not change vacuum extraction rates, cesarean section rates, or Weighted Adverse Outcome Scores](no-change-secondary-obstetric-outcomes.md) — related
 - [Virtual endoscopy simulator training shows no statistically significant difference in total procedure time for colonoscopy (SMD 0.00, 95% CI −0.99–0.99, P=1.00)](no-colonoscopy-procedure-time-difference.md) — related
 - [No adverse events or patient-related procedural complications occurred in either training group during live TEE training and assessment](no-adverse-events-during-live-tee-training-assessment.md) — related
+- [No adverse events were reported for either VR or physician-led education in the trial](no-adverse-events-vr-education.md) — a narrower finding that bears on this claim

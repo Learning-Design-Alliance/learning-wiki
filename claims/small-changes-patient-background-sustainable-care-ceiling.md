@@ -50,3 +50,4 @@ Paired pre-post analysis (n = 111) of two high-baseline Likert items; the patien
 - [The programme effect was smaller in the single state-subsidised school than in the public schools, plausibly due to a ceiling effect](smaller-programme-effect-state-subsidised-school.md) — related
 - [Communication and interprofessional skills showed the smallest self-efficacy improvements after SBE, possibly due to a ceiling effect](sbe-smallest-gains-communication-interprofessional-skills.md) — related
 - [The co-taught session is associated with a large immediate self-reported increase in students' understanding of the community-based integrated care system](cotught-session-cbics-understanding-gain.md) — related
+- [VR dangerous goods training produced no significant pre- to post-training knowledge gain, likely due to a ceiling effect from participants' already high pre-training knowledge](vr-training-no-knowledge-gain-ceiling.md) — related

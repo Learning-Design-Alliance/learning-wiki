@@ -57,3 +57,4 @@ Blinded randomized controlled trial of 17 randomized residents (8 IVR, 8 control
 - [No between-group difference in thyroid examination performance after video access, with both groups performing at a uniformly high standard](no-video-effect-thyroid-examination.md) — related
 - [HMD VR training yielded higher OSATS scores and lower error rates than instructional video preparation for reverse shoulder arthroplasty in senior residents (review reports, citing Lohre et al.)](vr-rsa-osats-superiority-lohre-rct.md) — related
 - [Immersive virtual reality and simulation-based education outperformed standard video in the studies that compared them](vr-outperforms-standard-video-surgical-skills.md) — related
+- [Learning special relativity with a VR space-exploration system yields higher achievement than learning with physics textbooks](vr-spacecraft-relativity-higher-achievement-than-textbook.md) — a narrower finding that bears on this claim

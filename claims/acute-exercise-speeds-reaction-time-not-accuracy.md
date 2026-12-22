@@ -62,3 +62,4 @@ Experimental study by Ellemberg and St. Louis Deschenes of typically developing 
 - [A single bout of aerobic exercise improved response accuracy and increased P3 amplitude relative to seated rest in preadolescent children](acute-exercise-p3-accuracy-flanker-hillman-2009b.md) — related
 - [P3 amplitude was not modulated by either fitness or a single bout of aerobic exercise in children](p3-not-modulated-fitness-single-bout-stroth-2009.md) — related
 - [Physical fitness and physical activity are positively associated with children's cognitive functioning, with an Evidence Category rating of B](pa-fitness-positive-association-child-cognition-category-b.md) — a broader claim this one bears on
+- [VR reaction training does not improve cognitive-task accuracy beyond a general learning effect](vrrt-no-accuracy-benefit.md) — related

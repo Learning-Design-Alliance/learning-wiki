@@ -53,3 +53,4 @@ Authors' interpretation in the discussion, not a tested result: no social-skills
 ## Related Claims
 - [Peer tutoring benefits extend to the tutors themselves, including confidence, autonomy, leadership, teamwork, and empowerment](peer-tutor-role-benefits-to-tutors.md) — related
 - [Playful embodied robot sessions sustained young children's attention well beyond the planned session length, and children voluntarily invited peers into one-on-one play](robot-extended-attention-voluntary-collaboration.md) — related
+- [VR supported willingness to communicate, learner autonomy, and cultural awareness in the reviewed studies](vr-wtc-autonomy-cultural-awareness.md) — related

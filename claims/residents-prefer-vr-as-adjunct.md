@@ -78,3 +78,4 @@ Reverse preference question from the same survey: conventional methods remained 
 - [VR simulation is not effective as a replacement for conventional endoscopy teaching](vr-sbt-not-a-replacement-for-conventional-teaching.md) — related
 - [Midwives valued face-to-face training as essential for learning about NIPT, with e-learning seen as a useful adjunct rather than a replacement](face-to-face-nipt-training-preferred.md) — a narrower finding that bears on this claim
 - [Digital tools show a larger effect when used in addition to other instruction methods rather than as a substitute (descriptive)](supplemental-use-larger-effect-descriptive.md) — related
+- [Treatment satisfaction was higher with the VR adjunct at 3 months but not at 6 months, and willingness to recommend did not differ](vr-adjunct-satisfaction-three-months-only.md) — related

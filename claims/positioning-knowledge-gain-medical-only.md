@@ -49,3 +49,4 @@ Chi-squared tests on pre/post positioning knowledge. Medical students improved s
 - [Integrating the AMA BPM Essentials module significantly improves healthcare students' BPM knowledge and self-reported confidence](ama-bpm-module-improves-student-knowledge-confidence.md) — a broader claim this one bears on
 - [Both cohorts show significant gains in understanding proper BPM techniques (p < 0.001)](bpm-technique-knowledge-gains.md) — related
 - [Both cohorts significantly improve ability to identify factors influencing BPM accuracy (medical p = 0.002; PA p = 0.035)](bpm-factor-identification-gains.md) — related
+- [VR dangerous goods training produced no significant pre- to post-training knowledge gain, likely due to a ceiling effect from participants' already high pre-training knowledge](vr-training-no-knowledge-gain-ceiling.md) — related

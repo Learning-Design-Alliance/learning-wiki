@@ -88,3 +88,4 @@ Between-group comparison of permanence-test means (experimental 74.74, control 6
 - [The program's effects were permanent: experimental-group scores continued to improve significantly between posttest and the three-week monitoring test](mcep-effects-permanent-monitoring-test.md) — related
 - [Delayed posttests 10 weeks after the interventions showed participants maintained their listening and vocabulary ability](delayed-posttests-retention-10-weeks.md) — related
 - [Knowledge retention four weeks post-intervention was sustained and superior for the AI-enhanced instruction group](ai-enhanced-instruction-knowledge-retention.md) — related
+- [Practical examination performance declines significantly from posttest to two-week follow-up while written performance is retained](practical-skill-declines-two-week-follow-up.md) — related

@@ -51,3 +51,4 @@ Self-report questionnaire completed by the experimental group after assessment, 
 - [Students reported that pre-lab simulations improved conceptual understanding and confidence before physical experiments](openphys-understanding-confidence-gains.md) — related
 - [Students rated digital storytelling positively but a minority of the experimental group did not prefer it over standard teaching](eds-student-perceptions-economics-mixed.md) — related
 - [Experimental-group students responded positively to the self-built Vibrio cholerae virtual simulation experiment in end-of-term questionnaires](vibrio-cholerae-virtual-simulation-positive-questionnaire.md) — related
+- [Students rate their information access, learning ability, and attitudes through FVR as high to very high](fvr-information-learning-attitude-ratings.md) — related

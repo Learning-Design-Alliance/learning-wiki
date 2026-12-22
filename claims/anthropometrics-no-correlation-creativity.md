@@ -52,3 +52,4 @@ Null bivariate correlation results (Table 2) of the cross-sectional study. The a
 - [Vigorous physical activity is positively and significantly correlated with fluency, originality, flexibility and overall creativity in 10–11-year-old children](vigorous-activity-correlates-divergent-thinking.md) — related
 - [Light and moderate physical activity and sedentary behavior show no significant relationship with any creativity component or overall creativity](light-moderate-sedentary-no-creativity-relationship.md) — related
 - [TCT-DP creativity scores increase with age group, and adolescents are the most sedentary](tct-dp-increases-with-age.md) — related
+- [Age does not predict negative affect change in a sample of 18–40-year-olds](age-no-negative-affect-change-relation.md) — related

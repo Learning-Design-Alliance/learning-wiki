@@ -53,3 +53,4 @@ Within-subjects study (N=11) with a Preparedness Questionnaire after each sessio
 - [Passive immersive VR viewing produces no advantage over video instructions in judgments of learning or memory (Experiment 2)](immersive-vr-no-advantage-exp2.md) — reports the opposite
 - [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
 - [High-immersion VR produced significantly higher enjoyment than video instruction, with a medium effect size](vr-higher-enjoyment-than-video.md) — related
+- [Immersive stereoscopic VR produced stronger learning gains than an equally interactive 2D flatscreen version of Cellverse](stereoscopic-vr-beats-2d-equally-interactive.md) — related

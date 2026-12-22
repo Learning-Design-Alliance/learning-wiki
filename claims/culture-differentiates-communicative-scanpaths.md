@@ -71,3 +71,4 @@ Communicative-gaze dual-IV comparisons in the same sample. Within-culture simila
 - [Teacher scanpaths are more similar within expertise levels than across expertise once culture is controlled, for both attentional and communicative gaze](expertise-differentiates-teacher-scanpaths.md) — related
 - [Expert teachers begin gaze sequences with student fixation and return to students throughout, whereas Hong Kong experts intersperse student scans that UK experts never use](expert-scanpaths-student-fixation-recycling.md) — related
 - [Culture did not predict any attentional gaze proportions, but Hong Kong teachers looked more at teacher materials and UK teachers more at non-instructional regions during communicative gaze](culture-predicts-communicative-gaze-only.md) — related
+- [Culture influences communication priorities of teachers observed with eye tracking](culture-influences-teacher-gaze-communication.md) — related

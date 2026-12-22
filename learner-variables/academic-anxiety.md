@@ -13,7 +13,7 @@ generated:
 # Academic Anxiety
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 380 claims (252 show a difference, 67 mixed, 61 no difference) · 244 studies (86 causal, 86 associational, 31 review, 16 quant-synthesis, 9 design, 8 qualitative, 8 theoretical), `q1`–`q4` · 61 of 244 report an effect size · 368 claims rest on one study
+> **Evidence** · 381 claims (252 show a difference, 68 mixed, 61 no difference) · 245 studies (86 causal, 86 associational, 32 review, 16 quant-synthesis, 9 design, 8 qualitative, 8 theoretical), `q1`–`q4` · 61 of 245 report an effect size · 369 claims rest on one study
 
 ## Description
 Academic anxiety is fear or tension aroused by a subject or by being evaluated in it. The research mostly studies three forms: mathematics anxiety, test anxiety and foreign-language anxiety, each measured with self-report scales. Anxiety predicts lower performance, partly because worry takes up [working memory](working-memory.md); it moderates instructional effects (timed or high-stakes formats hurt anxious learners more); and it is an outcome that some designs reduce, such as low-stakes practice testing and expressive writing before an exam. It is a narrower case of [affect regulation](affect-regulation.md).
@@ -435,6 +435,7 @@ Academic anxiety is fear or tension aroused by a subject or by being evaluated i
 - [Mathematics anxiety is more closely related to test anxiety than to academic performance, but is not reducible to test or general anxiety](../claims/math-anxiety-related-to-test-anxiety-not-reducible.md) [+M] — learners who differ on it differ in outcomes
 - [The affective dimension of mathematics anxiety is more strongly negatively correlated with mathematics achievement than the cognitive dimension in school students](../claims/affective-dimension-more-negative-achievement-correlation.md) [+M] — learners who differ on it differ in outcomes
 - [Trait math anxiety correlates negatively with achievement and competence beliefs, while state math anxiety shows no significant correlation with achievement](../claims/trait-state-anxiety-achievement-correlations.md) [~M] — learners who differ on it differ in outcomes
+- [VR shows potential to decrease language learning anxiety, particularly public speaking anxiety, though students in one reviewed study felt anxious using it](../claims/vr-decreases-language-anxiety-public-speaking.md) [~M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Do learners with higher anxiety about a subject or a test achieve less in it?* [Math anxiety has a small-to-moderate negative correlation with math achievement (r = −.28) in a meta-analysis of correlations from 223 studies](../claims/math-anxiety-degrades-performance.md) [+M]

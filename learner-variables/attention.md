@@ -13,7 +13,7 @@ generated:
 # Attention
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 294 claims (187 show a difference, 63 mixed, 44 no difference) · 219 studies (90 causal, 46 associational, 38 review, 18 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 49 of 219 report an effect size · 282 claims rest on one study
+> **Evidence** · 303 claims (193 show a difference, 65 mixed, 45 no difference) · 223 studies (94 causal, 46 associational, 38 review, 18 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 50 of 223 report an effect size · 291 claims rest on one study
 
 ## Description
 How long a learner can sustain focus, and how readily something else takes it. Distinct from [working memory](working-memory.md): attention governs what *reaches* the store, capacity governs what it holds. It converts into segment length, distractor design, and how much a page may hold in one uninterrupted run. The design lever is mostly subtractive — the strongest findings here are about what to remove [-M].
@@ -341,6 +341,15 @@ How long a learner can sustain focus, and how readily something else takes it. D
 - [Mind wandering partially mediates the relationship between WMC and reading comprehension](../claims/mind-wandering-partially-mediates-wmc-comprehension.md) [+M] — learners who differ on it differ in outcomes
 - [The variance shared between WMC and attention-control tasks, rather than WMC's memory-related variance, drives the WMC–comprehension correlation](../claims/wmc-attention-shared-variance-drives-comprehension-link.md) [+M] — learners who differ on it differ in outcomes
 - [Within-task mind-wandering rates correlate negatively with task performance, and participants are less accurate immediately after reporting TUTs](../claims/tut-rates-correlate-with-task-performance.md) [+M] — learners who differ on it differ in outcomes
+- [Both experimental programs significantly reduce reaction time on sport-relevant selective attention questions while the control group does not](../claims/vr-and-typical-training-reduce-rt-relevant-questions.md) [+M] — measured as an outcome of the instruction studied
+- [K-means clustering found inconsistent relationships between attention/engagement levels and score improvement, with lower attention or engagement sometimes associated with larger gains](../claims/kmeans-attention-engagement-improvement-inconsistent.md) [~M] — learners who differ on it differ in outcomes
+- [No significant difference between VR and APT training effectiveness on divided attention](../claims/no-group-difference-divided-attention.md) [-M] — measured as an outcome of the instruction studied
+- [Students report distraction from learning objectives when exploring VR museums without guidance](../claims/vr-uncontrolled-exploration-distracts-from-objectives.md) [~W] — measured as an outcome of the instruction studied
+- [VR attention training improves elementary students' overall attention more than computerized APT after two weeks of training](../claims/vr-attention-training-beats-apt-overall.md) [+M] — measured as an outcome of the instruction studied
+- [VR training improved alternating attention more than computerized APT](../claims/vr-improves-alternating-attention-more-than-apt.md) [+M] — measured as an outcome of the instruction studied
+- [VR training improved selective attention more than computerized APT](../claims/vr-improves-selective-attention-more-than-apt.md) [+M] — measured as an outcome of the instruction studied
+- [VR training improved sustained attention more than computerized APT](../claims/vr-improves-sustained-attention-more-than-apt.md) [+M] — measured as an outcome of the instruction studied
+- [VR training significantly improved focused attention while computerized APT did not](../claims/vr-improves-focused-attention-apt-does-not.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does making material more interesting with details that do not carry the target cost learning?* [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](../claims/seductive-details-effect.md) [+S]

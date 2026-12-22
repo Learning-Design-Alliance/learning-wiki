@@ -67,3 +67,4 @@ Same subject-area moderator analysis; positive but smaller effect sizes were pri
 - [The effect of immersive virtual reality on academic achievement was highest at secondary school (d = 0.617), university (d = 0.612) and high school (d = 0.502)](immersive-vr-effect-size-grade-level-moderator.md) — related
 - [Science-related subject areas (mathematics, science, medical science) show larger effects than programming technology and other fields](subject-area-moderates-cps-critical-thinking-effects.md) — related
 - [Immersive virtual reality environments had a positive, medium effect (d = 0.526) on students' academic achievement](immersive-vr-medium-positive-effect-academic-achievement.md) — related
+- [Most reviewed immersive learning experiences used VR (57.1%), with AR next (33.3%) and MR rare (4.8%), concentrated in STEM fields](ile-review-vr-dominant-stem.md) — related

@@ -82,3 +82,4 @@ Delayed posttest administered 2 weeks after the first session to 14 of the initi
 - [Vocabulary meaning scores declined significantly from immediate to delayed post-test in both input groups](vocabulary-meaning-declines-week-both-input-modes.md) — related
 - [Long-term knowledge gain did not differ between groups, and neither group showed significant knowledge loss after the study period](no-kt2-difference-no-knowledge-loss-copd-zambia.md) — related
 - [Feedback from the materials improved performance and gains persisted at posttests](tudge-study2-feedback-improves-retention.md) — related
+- [Anatomy knowledge acquired in C-IVAL is retained over two months, with no significant drop from immediate to delayed post-test](c-ival-two-month-retention.md) — related

@@ -85,3 +85,4 @@ The authors' fine-motor argument: game-style VR's controller interaction "does n
 ## Related Claims
 - [All modalities met usability expectations, but Game-VR incurred the highest cognitive workload while remaining within tolerable limits](vr-workload-usability-tradeoff.md) — related
 - [Immersive lessons show a small effect size advantage over less immersive technology, but increased presence does not necessarily lead to more learning](immersive-lessons-small-advantage-presence-not-sufficient.md) — a broader claim this one bears on
+- [Immersive VR training is as good as, or slightly better than, physical training for improving buzz-wire fine motor task performance](vr-buzzwire-training-as-effective-as-physical.md) — related

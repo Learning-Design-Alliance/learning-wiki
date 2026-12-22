@@ -53,3 +53,4 @@ Systematic review (PRISMA) of articles published 2002 to mid-2017 comparing digi
 - [Prior meta-analytic evidence indicates 3D visualization technology yields superior anatomical knowledge and satisfaction compared to 2D materials](3dvt-meta-analysis-superior-knowledge-satisfaction.md) — related
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [VR-based medical education with interactive 3D visualization enhances spatial comprehension of anatomy](vr-3d-visualization-enhances-anatomical-spatial-comprehension.md) — related
+- [Meta-analysis finds a low to moderate, statistically non-significant mean effect (Hedge's g = 0.31) of high-immersion VR activities on post-compulsory students' learning performance](vr-high-immersion-post-compulsory-pooled-effect-g031.md) — related

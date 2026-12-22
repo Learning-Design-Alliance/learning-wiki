@@ -59,6 +59,7 @@ The article's discussion derives design recommendations from its subgroup and li
 - [Add tactile/haptic feedback channels (vibration, force, thermal, vibrotactile pulsation cues) to simulation training, potentially integrated with existing AR/VR settings](haptic-feedback-simulation-strategy.md)
 - [Provide postscenario feedback that lets learners review errors, rationales, and expert responses](postscenario-feedback-review-errors-rationales.md)
 - [Extend simulation-enhanced PBL with digital virtual simulation, 3D-printed skeletal models and intelligent assessment systems](digital-3d-printing-intelligent-orthopedic-simulation-strategy.md)
+- [Next step: add interaction with the trained tool inside the virtual environment and link it to the ongoing story](add-in-vr-tool-interaction-to-story-training.md)
 
 ## Examples
 -

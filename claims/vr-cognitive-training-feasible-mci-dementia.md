@@ -69,3 +69,5 @@ Self-report feasibility questionnaire from 11 patients with mild cognitive impai
 - [Patients with MCI and dementia report high satisfaction, interest, security and low discomfort, anxiety and fatigue in both VR and paper attention-task conditions](vr-attention-task-acceptable-mci-dementia.md) — related
 - [Participants preferred the VR condition over the paper condition despite the VR task being more difficult](vr-preferred-over-paper-mci-dementia.md) — related
 - [VR sickness in the system is minimal overall (SSQ total 12.88), with nausea lowest and oculomotor symptoms most significant](photon-fusion-minimal-vr-sickness-ssq.md) — a narrower finding that bears on this claim
+- [Short-term immersive VR cognitive training is highly feasible and engaging for patients with mood or psychosis-spectrum disorders](vr-cognitive-training-high-feasibility-md-psd.md) — related
+- [Students reported high learning satisfaction with the immersive VR experience across fondness, motivation, and resistance dimensions](vr-learning-satisfaction-high-hardware-course.md) — related

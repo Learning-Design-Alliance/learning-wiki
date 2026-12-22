@@ -42,6 +42,7 @@ The report's program lessons recommend that teachers using emerging technologies
 - [Build teacher media skills and classroom media facilities through training, resource centres and equipment provision](teacher-media-training-and-facilities-strategy.md)
 - [Support less digitally savvy learners with targeted digital scaffolding and add collaborative activities to AI-enhanced microlearning](digital-scaffolding-and-peer-interaction-microlearning.md)
 - [Pilot-test media format before adopting mobile social learning technologies, and log time-on-viewing in future studies](pilot-media-format-and-time-on-viewing-strategy.md)
+- [Implement 360°-video VFTs with dedicated camera equipment, instructional-design expertise, and adequate design time](vft-360v-implementation-requirements-strategy.md)
 
 ## Examples
 - [360 Filmmakers Challenge](../products/360-filmmakers-challenge.md)

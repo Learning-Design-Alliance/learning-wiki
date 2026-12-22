@@ -52,3 +52,4 @@ Omnibus multivariate tests using Pillai's trace: Germany time × condition V = .
 - [Repeated measures ANOVA shows significant time-of-testing effect and significant time-by-group interaction on word-problem scores](time-by-group-interaction-problem-solving-plan.md) — related
 - [In the UK study, students using the combined ITS & ELE condition showed significant conceptual learning gains while the ITS-only condition did not](uk-combination-conceptual-gains.md) — related
 - [FSI produced significant differences on individual fraction outcome measures except fraction comparisons](fsi-significant-individual-measures-except-comparisons.md) — related
+- [A significant Time × Group interaction exists for written examination scores but not for practical examination scores](time-group-interaction-written-exam-only.md) — related

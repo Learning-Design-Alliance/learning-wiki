@@ -157,3 +157,4 @@ Thematic analysis of qualitative data from 11 studies (focus groups, think-aloud
 - [Competent and proficient nurses report a theory–practice gap and advocate contextualized interactive teaching based on real clinical cases](competent-nurses-contextualized-interactive-teaching.md) — related
 - [Qualitative findings identify a gap between theoretical instruction and clinical practice, with students seeking experiential and simulation-based learning](cl-theory-practice-gap-qualitative-pi.md) — related
 - [Feedback separated from ASSESSMENT, as in coaching clearly distinguished from evaluation, fosters psychological safety and openness about weaknesses](feedback-without-assessment-fosters-psychological-safety.md) — related
+- [High-school students perceived VR public-speaking training as more useful and beneficial for their future oral presentations than classroom rehearsal](students-rate-vr-training-more-useful.md) — related

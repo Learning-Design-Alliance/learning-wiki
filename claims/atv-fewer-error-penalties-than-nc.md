@@ -55,3 +55,4 @@ Error-penalty comparison during the real task: the article reports 9 RO particip
 - [AR training is consistently associated with reduced procedural errors across all studies measuring that outcome](ar-reduces-procedural-errors.md) — related
 - [Open-ended VR training produced non-significant positive trends on real machining performance: higher completion rate (75% vs 64%), fewer weighted errors, and less time on task than classroom instruction](open-ended-vr-better-psychomotor-trends.md) — related
 - [The VR BLS training group received fewer checklist penalty points, indicating better overall BLS performance, than the web-based control group](vr-bls-training-better-overall-bls-performance.md) — related
+- [VR users complete the autonomous assembly assignment significantly faster and with fewer errors than desktop users](vr-faster-fewer-errors-assignment.md) — related

@@ -53,3 +53,4 @@ Thematic analysis (NVivo 11) of open questionnaire responses from the MR group i
 - [Immersion in VR increases learner presence and minimizes distractions but can create extraneous cognitive load that detracts from learning objectives](vr-immersion-balance-extraneous-load.md) — a broader claim this one bears on
 - [Psychometric abilities relate to learning outcomes differently by tool: attention correlates with nominal scores in the text-only group and spatial short-term memory with spatial scores in the MR group](psychometric-abilities-correlate-differentially-by-tool.md) — related
 - [Open-ended responses identified four themes, with bolded words reported as helpful and pictures as distracting for both textbook types](open-ended-textbook-perception-themes.md) — related
+- [A quarter of students reported learning the VR tool itself as a takeaway, and most cited personal factors rather than VR when sessions were unhelpful](vr-as-lesson-in-itself.md) — related

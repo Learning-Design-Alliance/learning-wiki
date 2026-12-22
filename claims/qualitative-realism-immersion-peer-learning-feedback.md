@@ -88,3 +88,4 @@ Qualitative arm: written responses to open questions after training were coded a
 - [Simulation-based medical education is an experiential-learning method that builds pediatric trainees' technical and non-technical skills through realistic, well-controlled scenarios with corrective feedback](sbme-experiential-learning-pediatrics.md) — a broader claim this one bears on
 - [Students perceived the clinical simulation training as a safe environment to focus on and accept feelings](simulation-safe-environment-perception-ipv.md) — related
 - [Real or simulated clinical contexts enabled safe experiential learning of pharmacotherapy skills](simulated-clinical-contexts-experiential-pharmacology.md) — related
+- [AR/VR hand hygiene training triggers the learning mechanisms of repeated practice, task realism, feedback and reminding, and interactivity](ar-vr-learning-mechanisms-hand-hygiene.md) — related

@@ -53,3 +53,4 @@ Repeated measures GLM on the importance of creating a safe learning environment.
 - [The programme effect was smaller in the single state-subsidised school than in the public schools, plausibly due to a ceiling effect](smaller-programme-effect-state-subsidised-school.md) — related
 - [Within the Simulation Group only the Importance subscale reached significance, with Interest and Usefulness non-significant, probably due to a ceiling effect](simulation-importance-subscale-significant-ceiling.md) — related
 - [Items on patient background and sustainable care showed only small pre-post changes, likely due to ceiling effects from high baseline ratings](small-changes-patient-background-sustainable-care-ceiling.md) — related
+- [VR dangerous goods training produced no significant pre- to post-training knowledge gain, likely due to a ceiling effect from participants' already high pre-training knowledge](vr-training-no-knowledge-gain-ceiling.md) — related

@@ -59,3 +59,4 @@ Survey of 10 anatomy educators at Curtin University using the validated System U
 - [Ease of use of the individual exercise assignment tool was rated slightly below the scale mean, suggesting students perceived it as rather complicated](ease-of-use-below-scale-mean.md) — related
 - [The tangible Engineering Toolkit was rated significantly more usable than Mixed Reality on the System Usability Scale, d = 1.58](et-higher-usability-than-mr.md) — related
 - [Stressjam receives a high usability rating on the System Usability Scale](stressjam-high-sus-usability.md) — related
+- [vIS receives a higher average SUS usability score (76) than 2D video (72) and text manual (62)](vis-sus-score-76-higher-than-comparisons.md) — related

@@ -47,6 +47,7 @@ The article recommends that institutions adopt the BIM+VR strategy to provide ri
 ## Related Strategies
 
 - [Prioritize layered models for budget-limited institutions and reserve VR simulators for advanced individualized training](budget-tiered-simulation-tool-selection.md)
+- [Use VR ecological simulations to replace or supplement travel to real habitats for environmental education](vr-simulation-replaces-habitat-trips-environmental-education.md)
 
 ## Examples
 -

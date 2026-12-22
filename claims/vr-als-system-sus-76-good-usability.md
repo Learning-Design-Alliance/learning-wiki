@@ -60,3 +60,4 @@ Standardized SUS questionnaire administered to the 101 participants (Fig. 4 dist
 - [CBT Trainer achieved excellent usability with a mean System Usability Scale score of 82.2](cbt-trainer-sus-excellent-usability.md) — related
 - [Stressjam receives a high usability rating on the System Usability Scale](stressjam-high-sus-usability.md) — related
 - [The perceived usability of the evaluated LMSs (eClass and Moodle) is at a satisfactory level, with a mean SUS score of 76.27](lms-perceived-usability-satisfactory-mean-sus-76-27.md) — related
+- [vIS receives a higher average SUS usability score (76) than 2D video (72) and text manual (62)](vis-sus-score-76-higher-than-comparisons.md) — related

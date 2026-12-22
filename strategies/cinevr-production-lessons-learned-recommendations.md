@@ -43,7 +43,8 @@ The article's Textbox 1 summarizes recommendations for each production step. For
 - [Developing a cineVR-based trauma training curriculum using real patient-care scenarios at an academic medical center is feasible](../claims/cinevr-trauma-curriculum-feasible.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Implement 360°-video VFTs with dedicated camera equipment, instructional-design expertise, and adequate design time](vft-360v-implementation-requirements-strategy.md)
 
 ## Examples
 -

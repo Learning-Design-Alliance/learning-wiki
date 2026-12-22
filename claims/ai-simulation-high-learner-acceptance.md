@@ -84,3 +84,4 @@ Synthesis of acceptance evidence from 8 studies using standardized instruments (
 - [Students rate the AVARES virtual world with embodied agents as more usable and a better learning experience (SUS 79 vs 72)](sus-usability-higher-with-agents.md) — a narrower finding that bears on this claim
 - [Final BeatHealth system rated 78.6 on SUS after three-month field trials with 37 PwPD](final-system-sus-78-6-field-trials.md) — a narrower finding that bears on this claim
 - [Users showed a good level of attitude toward the e-learning environment, indicating satisfaction](positive-attitudes-e-learning-satisfaction.md) — related
+- [vIS receives a higher average SUS usability score (76) than 2D video (72) and text manual (62)](vis-sus-score-76-higher-than-comparisons.md) — related

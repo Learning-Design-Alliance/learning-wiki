@@ -49,3 +49,4 @@ Theoretical motivation stated in the abstract and introduction: guided tours of 
 - Follow-up qualitative content analysis found no negative comments about the VR in a classroom instructional setting and nine suggestions for additions that would add visual and navigational complexity — related
 - [Thematic analysis identified immersion as the dominant theme, with teachers reporting VR could remove physical barriers and provide authentic practice settings for ML2](vr-themes-immersion-barriers-tours.md) — related
 - [Indy is designed to target four spatial navigation skills: landmark navigation, map reading, map-to-space conversion, and communicating route information](indy-targets-four-navigation-skills.md) — related
+- [Focus group participants reported the virtual tour felt game-like and immersive and helped them understand the manufacturing process](vt-focus-group-motivation-immersion-comprehension.md) — related

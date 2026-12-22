@@ -60,3 +60,4 @@ The review reports that "students also experienced technical challenges, interne
 - [Web-SPs and telesimulation face constraints in technological accessibility, internet stability, user confidence, and digital literacy](web-sp-technical-and-literacy-constraints.md) — possibly the same claim (merge candidate)
 - [Interview participants experienced the e-portfolio as simple, accessible and user-friendly, improving on the paper portfolio.](eportfolio-experienced-simple-and-accessible.md) — reports the opposite
 - [Digital training was hampered by technical challenges including poor connectivity, app loading failures, and navigation difficulty](technical-challenges-digital-training-pilot.md) — possibly the same claim (merge candidate)
+- [Implementation of AR/VR training in care homes depends on managerial support, physical space, screen size, Internet reliability, and headset fit](ar-vr-care-home-implementation-considerations.md) — related

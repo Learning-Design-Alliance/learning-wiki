@@ -109,6 +109,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Direct Instruction](../patterns/direct-instruction.md): the content is explained first and then practised. Here learners commit to a prediction first, and explanation follows the reveal.
 
 ## Examples
+
 - [Classroom footprinting activity sequence: guided discussion, preliminary thermodynamic calculation, hands-on boiling measurement, and scope reflection](../designs/classroom-footprinting-activity-sequence.md)
 - [Dyad composition pairing low-scoring with higher-scoring students to maximize peer conflicts, combined with POE simulation tasks](../designs/dyad-pairing-maximize-peer-conflicts-poe.md)
 - [Experimenting and Discussion (ED) learning package](../designs/ed-learning-package.md)
@@ -131,6 +132,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Tufts minimal-instruction pendulum lab (Galileo challenge and meaning-making session)](../designs/tufts-minimal-instruction-pendulum-lab.md)
 - [Detective scaffolding framework: a three-phase instructional sequence grounded in ICAP, productive failure, anchored instruction, and Evidence-Centred Design](../designs/detective-scaffolding-three-phase-framework.md)
 - [Student-designed jerry-can emptying experiments as atypical experiments verifying theoretical emptying-time results](../designs/jerry-can-emptying-atypical-experiment.md)
+- [Implement POE inquiry cycles through cardboard VR exploration tasks, worksheets, and group discussion](../strategies/poe-cardboard-vr-inquiry-strategy.md)
 
 ## Key Sources
 - Brod, G., Holstein, E., Weindorf, L., Colantonio, J., Bonawitz, E. & Theobald, M. (2025). Do it yourself: discerning the effects of self-directed activity on conceptual learning. npj Science of Learning. https://doi.org/10.1038/s41539-025-00364-9

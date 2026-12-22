@@ -47,3 +47,4 @@ Questionnaire within the 27-user multi-user study; 11 participants wore glasses 
 ## Related Claims
 - [Users mounted and adjusted the Samsung Odyssey+ about twice as fast as the other two HMDs](odyssey-plus-fastest-hmd-mounting-time.md) — related
 - [Users found the HTC Vive Pro slightly more comfortable than the Samsung Odyssey+ and Oculus Rift S, reporting the fewest discomfort complaints](vive-pro-slightly-more-comfortable-fewest-discomfort-reports.md) — related
+- [Students report technical and comfort difficulties with VR head-mounted displays, including for glasses wearers](vr-headset-setup-difficulties-librarian-students.md) — related

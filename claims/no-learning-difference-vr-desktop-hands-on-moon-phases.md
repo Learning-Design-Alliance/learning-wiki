@@ -80,3 +80,5 @@ Between-condition comparison of post-test scores in a randomized pre-post study 
 - [Immersive VR assembly training produced significantly higher delayed post-test scores than desktop virtual and physical assembly training among novices](vr-assembly-training-higher-posttest.md) — reports the opposite
 - [Immediate factual knowledge gains are media-equivalent across immersive VR, desktop VR, and control conditions](immediate-factual-learning-media-equivalent.md) — related
 - [University students learn equally well from a desktop virtual reality science simulation completed at home as from the same simulation completed in a supervised classroom](simulation-learning-equivalent-home-classroom.md) — related
+- [No significant differences between the three teaching methodologies on information-recall questions](no-recall-difference-three-methodologies.md) — related
+- [VR serious game students show significantly better delayed post-test academic performance than the webcam lecture group; the desktop group does not differ significantly from the lecture group](vr-game-better-posttest-than-lecture.md) — related

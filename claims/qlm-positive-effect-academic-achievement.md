@@ -50,3 +50,4 @@ Discussion section of the meta-synthesis, reviewing the studies examined. The au
 - The authors conclude educational software and computer-assisted instruction contribute to a significant increase of educational efficiency — related
 - [The study concludes that ICT tools/models help teachers teach effectively compared with traditional/conventional teaching methods](ict-tools-more-effective-than-conventional-methods.md) — related
 - [Students reported that ABSL activities helped them understand subjects better, learn permanently, become more active, and increased their interest and attitudes towards social studies](absl-student-views-positive-outcomes.md) — related
+- [VR use in education in Türkiye contributes to students' academic achievement, motivation, permanent learning, class attitude, participation, positive thought, thinking skills and encouragement](vr-turkiye-learning-benefits.md) — related

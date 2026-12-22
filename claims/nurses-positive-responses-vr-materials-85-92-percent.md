@@ -60,3 +60,4 @@ Post-training satisfaction items (Table 1 questions 5–7) in the pilot study of
 - [BFP students reported high satisfaction and retention: 94% perceived learning useful skills, 98% would recommend the program, and 98% of 196 students completed both quarters](bfp-satisfaction-retention.md) — related
 - [Patients' satisfaction with nursing students' health education rose from 16.22% to 71.62% after the program](patient-satisfaction-rose-16-to-72-percent.md) — related
 - [Most students perceived VR positively for medical education despite low prior familiarity and experience with it](vr360-positive-perceptions-low-familiarity.md) — related
+- [Students in the VR group strongly agree that VR helped them learn and understand 3D vectors, with agreement between 82 and 97% across learning-tool items](vr-learning-tool-perceptions.md) — related

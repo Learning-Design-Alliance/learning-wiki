@@ -62,3 +62,4 @@ The editorial's summary of the Pifarre and Kleine Staarman study, positioned in 
 - [Developing multiple pathways for laboratory investigation expands the learning of all participants in a physics lab program](multiple-pathways-expand-lab-learning.md) — related
 - [The group's talk shifts from cumulative talk to exploratory talk as differences between teachers' open-inquiry approaches are accepted and a consensus goal emerges](cumulative-to-exploratory-talk-shift.md) — related
 - [Unscripted dialogic peer-feedback dialogues in iteration 2 were brief, topic-shifting, dominated by positive evaluative statements, and lacked depth and collaborative improvement talk](dialogic-pf-dialogues-lack-depth-critical-engagement.md) — related
+- [VR enables collaborative learning through shared virtual spaces regardless of physical location](vr-shared-virtual-space-collaboration.md) — related

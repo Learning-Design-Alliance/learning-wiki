@@ -55,3 +55,5 @@ The review reports Sankaranarayanan et al. (2018), an I-VR training study for em
 - [In surgical education studies, ExR-HMD training was superior or at least advantageous in one skill aspect compared to traditional methods in 21 of 24 skills-assessment studies](exr-hmd-skills-superior-21-of-24.md) — related
 - [IVR shows a clear advantage over teacher-based instruction and analog media, particularly for acquiring declarative knowledge](ivr-outperforms-analog-media-declarative-knowledge.md) — related
 - [Evidence on the added value of higher immersion and on VR superiority over conventional training is inconsistent](inconsistent-evidence-immersion-and-vr-superiority.md) — reports the opposite
+- [IVR's primary benefits in higher education include enhanced skill acquisition, experiences, and learning outcomes](ivr-enhanced-skill-acquisition-experiences-outcomes.md) — a broader claim this one bears on
+- [Motor skill acquisition on the SVIPT occurs at a similar rate in HMD-VR and conventional screen environments](svipt-acquisition-similar-rate-hmd-vr-screen.md) — related

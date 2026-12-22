@@ -62,3 +62,5 @@ Secondary outcome of the feasibility RCT, NASA TLX completed after the video and
 - [All modalities met usability expectations, but Game-VR incurred the highest cognitive workload while remaining within tolerable limits](vr-workload-usability-tradeoff.md) — related
 - [VR game-based learning imposed lower perceived cognitive load than the Web platform on both mental effort and mental load](vr-dgbl-lower-cognitive-load-than-web.md) — related
 - [Training and navigation with the omnidirectional treadmill imposed significantly higher task load than the gamepad](treadmill-higher-task-load-than-gamepad.md) — related
+- [IVR-based 3D modeling reduced students' cognitive load, including both mental load and mental effort, compared with CVR-based 3D modeling](ivr-3d-modeling-reduces-cognitive-load.md) — related
+- [Subjective cognitive load rose above reference values after video learning but did not differ between the 360° VR and 2D video groups](subjective-cognitive-load-comparable-between-modules.md) — related

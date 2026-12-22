@@ -57,3 +57,4 @@ GEE models testing tonic EDA slope, %REC, %DET, and ADL as predictors of equalit
 - [Physiological synchrony during collaborative interaction shows initial positive correlations with collaboration quality, task performance, and learning gains](physiological-synchrony-collaboration-quality-correlation.md) — related
 - [During-simulation physiological synchrony is positively correlated with team leaders' CRM performance scores (preliminary, 9 teams)](ps-correlates-leader-crm-performance.md) — related
 - [Phasic, not tonic, EDA correlates with cognitive stress in a reported diver study](phasic-eda-correlates-cognitive-stress.md) — related
+- [Correlations between performance metrics and arousal were not statistically significant, though participants with lower EDA arousal showed better performance improvements](lower-arousal-better-motor-improvement.md) — related

@@ -80,3 +80,4 @@ Primary outcome domain C in the within-participants comparison of 20 students; W
 - [An immersive VR PCNL simulator outperformed conventional VR in ratings but did not differ from a porcine physical model](immersive-vr-pcnl-vs-porcine-ratings.md) — reports the opposite
 - [Physically trained participants rated the training task significantly easier and the training environment significantly easier to use than virtually trained participants, with no difference in perceived realism or helpfulness](exit-ratings-difficulty-ease-use.md) — reports the opposite
 - [End-of-workshop evaluation scores did not differ between the VR and conventional groups](vr360-workshop-evaluation-no-difference.md) — related
+- [Students playing the serious game (VR or desktop) report significantly higher satisfaction and learning beliefs than students receiving a webcam-based conventional lecture, with VR highest](vr-serious-game-higher-satisfaction-than-lecture.md) — related

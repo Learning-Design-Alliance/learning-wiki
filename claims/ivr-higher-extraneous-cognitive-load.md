@@ -49,3 +49,4 @@ The review synthesizes multiple studies (including Makransky et al. 2019b; Meyer
 - [Presence showed a dual role in the SRL IVR condition, negatively predicting both extraneous cognitive load interaction and germane cognitive load](presence-dual-role-srl-ivr-cognitive-load.md) — reports the opposite
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — related
 - [Prior single-exposure IVR studies show mixed cognitive outcomes: affective gains without cognitive benefits (Parong & Mayer) and short-lived retention gains (Christopoulos)](ivr-single-exposure-mixed-cognitive-outcomes.md) — related
+- [The VRLE's design scored in hypothesized CAMIL affordance ranges, with embodied learning unexpectedly high and unrelated to knowledge test results](vrle-design-camil-affordance-scores.md) — reports the opposite

@@ -79,3 +79,4 @@ The editor's observational assessment of methodological trends over the last dec
 - [Log-data analytics (LA/EDM) offer unobtrusive SRL measurement that can co-occur with interventions, unlike obtrusive self-reports](la-edm-unobtrusive-srl-measurement.md) — related
 - [Temporal alignment of multimodal data is the key step in data fusion](mmla-temporal-alignment-key-fusion-step.md) — related
 - [Combining task-oriented eye tracking with a subsequent questionnaire yields tangible indications of test users' search patterns and their appraisal of usability and web design](eye-tracking-survey-yields-search-pattern-indications.md) — related
+- [Eye tracking is more suitable than think-aloud for usability testing with low-literacy users, who show distinctive gaze behaviours](eye-tracking-low-literacy-usability.md) — related

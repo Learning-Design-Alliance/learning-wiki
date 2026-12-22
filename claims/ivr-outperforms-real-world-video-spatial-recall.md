@@ -58,3 +58,10 @@ One-way ANOVA on delayed layout-sketch recall scores of 26 participants (7 real-
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [IVR shows a clear advantage over teacher-based instruction and analog media, particularly for acquiring declarative knowledge](ivr-outperforms-analog-media-declarative-knowledge.md) — related
 - [Real-world learning yielded lower placement error than HMD learning, which in turn yielded lower error than desktop learning](real-world-hmd-desktop-placement-error-ordering.md) — reports the opposite
+- [In a switching-replications experiment with third-grade pupils, 360°-video virtual field trips produced consistently higher content-recall increases than regular-video VFTs, significant in only one quarter](360v-higher-content-recall-gains-one-quarter-significant.md) — related
+- [FVR-based cultural learning produces significantly higher cultural literacy than video learning media in elementary students](fvr-improves-cultural-literacy-vs-video.md) — related
+- [Media immersiveness does not significantly affect cued recall, though immersive conditions show a trend of more low scores](immersiveness-no-cued-recall-difference.md) — related
+- [IVR presentation did not outperform desktop VR on semantic knowledge acquisition in a randomized experiment with a virtual Sistine Chapel environment](ivr-no-advantage-semantic-knowledge.md) — related
+- [IVR presentation did not outperform desktop VR on spatial knowledge acquisition despite more accurate spatial representation](ivr-no-advantage-spatial-knowledge.md) — related
+- [Narrow overlay field of view does not significantly impair two-day transfer of spatial memory to an equivalent real-world scenario](small-ofov-no-transfer-effect-two-days.md) — related
+- [Construction students learning via a virtual field trip scored higher on a one-week-delayed knowledge quiz than students learning via an actual field trip](vft-quiz-scores-higher-than-aft.md) — related

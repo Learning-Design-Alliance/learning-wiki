@@ -50,3 +50,4 @@ Time-on-task reporting from the pilot RCT's VR training sessions. The article pr
 - [Time to complete the VR chest tube simulation decreases progressively across four trials (14.7 to 5.3 minutes)](vr-simulation-learning-curve-time-decrease.md) — related
 - [Mild, transient cybersickness occurs in a minority of novices using 3D VR video acclimatisation](3d-vr-mild-transient-cybersickness.md) — related
 - [VR sessions are about 21 minutes shorter and US $103.68 less expensive per single-learner session than HFS, with savings amplifying at scale](vr-acls-time-cost-savings.md) — related
+- [Cybersickness decreased significantly over time for novice firefighters but not for experts, and individual susceptibility to cybersickness varied widely, with one participant terminating participation](vr-cybersickness-novice-decrease-expert-increase.md) — related

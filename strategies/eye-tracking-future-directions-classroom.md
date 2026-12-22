@@ -45,6 +45,9 @@ The author identifies three future trends: widening focus from individual eye mo
 
 - [Complement outcome measures with continuous process measures to assess social effects and enable adaptive pedagogical agents](process-measures-for-adaptive-pedagogical-agents.md)
 - [Collect qualitative data on learners' experiment-design decisions and actions to understand the processes underlying scaffold effects](qualitative-data-on-experiment-design-decisions.md)
+- [Five application directions for eye tracking in elementary science education research](eye-tracking-elementary-science-applications.md)
+- [Combine eye tracking with other biosensors and pursue fatigue, engagement and adaptive-model research directions](gaze-plus-biosensor-future-directions.md)
+- [Explore multimodal signal combinations to capture less-represented competency dimensions](multimodal-signals-for-underassessed-dimensions.md)
 
 ## Examples
 -

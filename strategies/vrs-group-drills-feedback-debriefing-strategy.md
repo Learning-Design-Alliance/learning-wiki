@@ -63,6 +63,8 @@ The article's VRS session recipe combines collaborative drills with structured r
 - [Include debriefing sessions run by qualified facilitators in team training to stimulate reflective learning](debriefing-qualified-facilitators-team-training-strategy.md)
 - [Structured inquiry session sequence: introduction, questioning, investigation, presentations, and synthesis](inquiry-session-sequence-questioning-investigation-presentation-synthesis.md)
 - [Enabling practices for remote facilitation: pre-briefing technical checks, technology orientation, rehearsal, and on-site support](remote-facilitation-enabling-practices.md)
+- [Use VR for physics topics in which visualization is essential, and keep sessions around 30–60 minutes](vr-for-visualization-essential-topics-strategy.md)
+- [Pair VR scenario training with structured group and panel discussions to consolidate learning](vr-training-with-group-panel-discussions.md)
 
 ## Examples
 -

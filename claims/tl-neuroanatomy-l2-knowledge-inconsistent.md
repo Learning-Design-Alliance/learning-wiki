@@ -56,3 +56,4 @@ Narrative synthesis across the nine included RCTs assessing Kirkpatrick Level 2 
 - [Greatest VDT performance gains were observed in musculoskeletal and neuroanatomy modules](vdt-greatest-gains-msk-neuroanatomy.md) — related
 - [Video review improves knowledge and skills outcomes (Kirkpatrick level 2), with mixed findings across studies](video-review-kirkpatrick-level-2-knowledge-skills.md) — related
 - [Preceding worked-example demonstrations increase knowledge gains in technology-enhanced learning of sectional anatomy among novice medical students](worked-example-demonstrations-increase-sectional-anatomy-knowledge-gains.md) — related
+- [Review reports a multi-year VR biology study showing increased engagement, motivation, and significantly improved test scores](vr-biology-multi-year-engagement-test-scores.md) — related

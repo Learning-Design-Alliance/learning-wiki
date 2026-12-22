@@ -49,3 +49,5 @@ Meta-analysis pooling SSQ subscale means across 38 experiments reporting subscal
 - [Pooled total SSQ scores across all HMD content types were relatively high (M = 28.00) relative to recommended cut-off scores, and the mean dropout rate due to VR sickness was 15.6%](pooled-ssq-high-dropout-15-6-percent.md) — related
 - [VR sickness in the system is minimal overall (SSQ total 12.88), with nausea lowest and oculomotor symptoms most significant](photon-fusion-minimal-vr-sickness-ssq.md) — related
 - [Locomotion type significantly influences VR sickness: controller-based movement yields the highest total SSQ means and physically walking the lowest](locomotion-type-vr-sickness-walking-lowest.md) — related
+- [Players reported spatial unawareness and disorientation in VR, with Explorers more likely to experience it](spatial-unawareness-in-vr-explorers.md) — related
+- [Simulator sickness onset tracked fast camera movement, beginning in the 4th minute and peaking in the 8th minute of the 360° video](ss-onset-tracks-fast-movement.md) — related

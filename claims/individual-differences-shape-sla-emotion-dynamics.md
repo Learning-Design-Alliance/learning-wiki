@@ -53,3 +53,4 @@ Narrative review reporting an empirical finding attributed to Resnik and Dewaele
 - [Positive psychological traits and emotions are significantly and positively correlated with SL/FL learning performance and can predict it](pp-positively-correlated-with-language-performance.md) — related
 - [Health sciences students experience emotional intelligence as self-awareness and emotional regulation that develops over time rather than as an innate trait](ei-self-awareness-regulation-developmental-qualitative.md) — related
 - [High trait EI individuals forecast emotions more accurately, select situations effectively, and tend to confront rather than avoid adversity when confrontation brings long-term benefits](trait-ei-situation-selection-confront-avoid.md) — related
+- [VR supported willingness to communicate, learner autonomy, and cultural awareness in the reviewed studies](vr-wtc-autonomy-cultural-awareness.md) — related

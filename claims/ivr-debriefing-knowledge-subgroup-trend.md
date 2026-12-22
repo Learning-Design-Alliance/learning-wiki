@@ -47,3 +47,4 @@ Subgroup analysis of the knowledge-acquisition meta-analysis stratified by debri
 ## Related Claims
 - [Face-to-face and non-face-to-face formats both improve attitudes, but virtual formats show inconsistent outcomes](virtual-dementia-learning-inconsistent-outcomes.md) — related
 - [IVR simulation significantly improves nursing students' knowledge acquisition with a small-to-medium effect](ivr-improves-nursing-knowledge-acquisition.md) — a broader claim this one bears on
+- [Debriefing significantly moderates the effect of IVR experience on behavioral performance but not on knowledge acquisition](debriefing-moderates-ivr-behavior-not-knowledge.md) — related

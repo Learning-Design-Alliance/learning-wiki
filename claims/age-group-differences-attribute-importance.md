@@ -52,3 +52,4 @@ MANOVA across five age categories (Wilk's Lambda = .89, F(44, 4963.95) = 3.58, p
 - [Practitioner type shapes attribute importance: small animal practitioners rate communication and empathy higher, equine practitioners rate sound judgment and critical thinking higher](practitioner-type-differences-attribute-importance.md) — related
 - [Veterinary stakeholders rank ethical behaviour, sound judgment, communication, and critical and creative thinking as the top four personal characteristics for admissions selection](top-four-admissions-characteristics-veterinary.md) — related
 - [Patient satisfaction differs significantly by patient age and gender but not by monthly income or residence](patient-satisfaction-differs-by-age-gender-not-income-residence.md) — related
+- [Low knowledge responders are more often older and female, but report equal satisfaction](older-women-low-responders.md) — related

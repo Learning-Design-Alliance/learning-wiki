@@ -66,7 +66,7 @@ sources:
 # Signaling Principle
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 42 claims (24 for, 17 mixed, 1 against) · 36 studies (17 causal, 11 review, 5 quant-synthesis, 2 qualitative, 1 theoretical), `q1`–`q4` · 10 of 36 report an effect size · 38 claims rest on one study
+> **Evidence** · 45 claims (25 for, 19 mixed, 1 against) · 38 studies (19 causal, 11 review, 5 quant-synthesis, 2 qualitative, 1 theoretical), `q1`–`q4` · 12 of 38 report an effect size · 41 claims rest on one study
 
 ## Conditional relationship
 
@@ -182,6 +182,9 @@ Each question below links a general claim that gathers the studies behind it int
 - [Audio input enhancement produces a significant short-term advantage over conventional instruction in EFL learners' knowledge of English intensifiers](../claims/audio-input-enhancement-improves-intensifier-posttest.md) [+W] — attached 2026-11-01 from Negari et al. (2018), which proposed "Use audio input enhancement to draw EFL learners' attention to target grammatical structures, but pair it with deeper processing for long-term retention"; tests this page's relationship.
 - [Standard captions were top-ranked for comprehension and entertainment, while timed keyword highlights were top-ranked only for learning](../claims/standard-captions-top-ranked-comprehension-entertainment.md) [+W] — attached 2026-11-19 from Fiona Draxler et al. (2023), which proposed "Select caption keywords conservatively and keep full captions so that unhighlighted unknown words remain visible"; tests this page's relationship.
 - [A modest but consistent minority of students (about 16%) spontaneously described the color-coding schemes as helpful, and about 27% found color in physics contexts helpful without describing color-coding](../claims/minority-describe-color-coding-helpful.md) [+W] — attached 2026-11-20 from Brianna S. Dillon Thomas et al. (2021), which proposed "Use color strategically beyond aesthetics to link representations and prioritize mathematical expressions, drawing explicit attention to the scheme".
+- [Students in a VR lab with a 3D yellow arrow attentional guidance mechanism report lower cognitive load than students in an otherwise identical VR lab without it](../claims/vr-attentional-guidance-lower-cognitive-load.md) [+W] — attached 2026-12-22 from Pingping Wen et al. (2024), which proposed "Supplement VR labs with attentional guidance stimuli to reduce cognitive load and improve academic performance"; tests this page's relationship.
+- [In an IVR laboratory, signaling and prior knowledge interact significantly on cognitive load, with signals reducing load for low-prior-knowledge learners and increasing it for high-prior-knowledge learners (expertise reversal)](../claims/ivr-signaling-prior-knowledge-cognitive-load-interaction.md) [~M] — attached 2026-12-22 from Han J et al. (2023), which proposed "Tailor signaling in IVR laboratories to learners' prior knowledge: provide text annotations and color-change signals for low-prior-knowledge learners and only necessary signals for high-prior-knowledge learners"; tests this page's relationship.
+- [Signaling has no significant main effect on cognitive load, intrinsic motivation, or learning performance in an IVR laboratory](../claims/ivr-signaling-no-main-effect.md) [~M] — attached 2026-12-22 from Han J et al. (2023), which proposed "Tailor signaling in IVR laboratories to learners' prior knowledge: provide text annotations and color-change signals for low-prior-knowledge learners and only necessary signals for high-prior-knowledge learners".
 
 ## Objective and learner-valued goal
 

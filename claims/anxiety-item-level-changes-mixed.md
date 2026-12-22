@@ -53,3 +53,4 @@ Item-level paired t-tests reported in Table 1 for the 37 students: the 'I feel c
 - [Confidence increases significantly after high-fidelity simulation in both sessions](confidence-increases-after-high-fidelity-simulation.md) — related
 - [Practical STEM workshops significantly increase positive emotions and decrease negative emotions towards STEM in trainee primary teachers](stem-workshops-improve-trainee-teacher-emotions.md) — related
 - [Each VR training session increased momentary relaxation from pre-session to post-session, equally across sessions](vr-biofeedback-game-sessions-increase-momentary-relaxation.md) — related
+- [Three sessions of public-speaking practice, in VR or alone in a classroom, significantly reduce high-school students' self-assessed anxiety at post-training](vr-or-classroom-practice-reduces-speaking-anxiety.md) — related

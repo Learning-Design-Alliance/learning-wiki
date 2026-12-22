@@ -66,3 +66,4 @@ The review's motivation-dimension synthesis of Lee and Park (2020): social inter
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — related
 - [In EERs, autonomy, competence, and relatedness are each supported by specific design features per self-determination theory](eer-sdt-needs-design-features.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
+- [GRS-VR raises both intrinsic and extrinsic learning motivation relative to conventional VR](grs-vr-raises-learning-motivation.md) — related

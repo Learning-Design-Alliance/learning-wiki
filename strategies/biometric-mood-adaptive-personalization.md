@@ -44,6 +44,7 @@ The paper proposes incorporating sensory data that can "measure and quantify one
 - [Measure online learners' attentional states by integrating multimodal sensing with retrospective recall and thought probes](multimodal-attention-probe-retrospective-recall-strategy.md)
 - [Expand research methodologies to monitor learning processes during multimedia instruction](expand-methodologies-monitor-multimedia-learning-processes.md)
 - [Prioritize transparency, ethical guidelines, and researcher-educator collaboration when conducting K–8 MMLA research](mmla-k8-transparency-ethics-strategy.md)
+- [Use arousal and training performance data to design adaptive VR training systems](arousal-performance-data-adaptive-vr-training.md)
 
 ## Examples
 -

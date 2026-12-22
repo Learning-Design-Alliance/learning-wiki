@@ -53,3 +53,4 @@ NASA-TLX workload ratings from the 44-participant experiment; the t-test "did no
 - [Cognitive load did not differ significantly between chatbot conditions, with trends toward lower performance and effort scores in the ChatGPT condition](cognitive-load-no-difference-chatbot-conditions.md) — related
 - [Perceived cognitive load did not differ between facilitator-guided and self-guided debriefing groups](no-cognitive-load-difference-debriefing.md) — related
 - [No significant difference in cognitive workload between novices and experienced participants across NASA-TLX domains](no-nasa-tlx-difference-novice-experienced.md) — related
+- [Participants in the VR condition reported increased self-efficacy and immersion, with marginally significant differences in presence and temporal demand](vr-condition-self-efficacy-immersion-gains.md) — related

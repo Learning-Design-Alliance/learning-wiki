@@ -55,3 +55,4 @@ UEQ-S data from both conditions of the quantitative study (44 participants). The
 - [Immersive VR yields higher user experience, technology acceptance, and presence than desktop VR and slideshow controls in the RHOME-VR study](ivr-higher-ux-acceptance-presence-rhome-vr.md) — related
 - [Slideshow control participants outperformed both VR conditions on spatial learning tasks in RHOME-VR](rhome-vr-spatial-control-outperformed.md) — related
 - [Children's UX descriptions with tablet and math application split into pragmatic aspects (functionality, technical, ease of use) and hedonic experiences (enjoyable, exciting, confusing, upsetting)](children-ux-pragmatic-hedonic-categorisation.md) — related
+- [The virtual tour received significantly higher user experience ratings than traditional material on all UEQ subscales and performed above the benchmark](vt-higher-user-experience-ueq-all-subscales.md) — related

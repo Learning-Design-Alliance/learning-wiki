@@ -78,3 +78,4 @@ Two-item NASA-TLX workload assessment in the same study. The authors conclude th
 - [Students rated Orthotrainer as usable (mean SUS 77.62) and reported high online learning readiness](orthotrainer-sus-and-olrs-favourable.md) — reports the opposite
 - [Platform usability was rated high marginal (SUS 64.04) with no age-group difference, and chatbot usability was poor for older adults](epa-coach-usability-sus-cuq-ratings.md) — related
 - [Flex receives lower usability ratings and higher frustration and mental demand than dVRK and laparoscopy](flex-lower-usability-higher-workload.md) — related
+- [vIS receives a higher average SUS usability score (76) than 2D video (72) and text manual (62)](vis-sus-score-76-higher-than-comparisons.md) — related

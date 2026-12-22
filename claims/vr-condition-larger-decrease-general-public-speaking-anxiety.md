@@ -48,3 +48,4 @@ This evidence is the study's longitudinal between-condition comparison of genera
 - [Pupils in the SpeakApp-Kids! condition reported lower state anxiety during the actual presentation than the control condition.](vr-condition-lower-state-anxiety-actual-presentation.md) — related
 - [Repeated brief VR exposures reduced state anxiety during the first two practice sessions.](vr-practice-sessions-reduce-state-anxiety.md) — related
 - [Public speaking anxiety is associated with poorer judged speech performance only among individuals low in attentional control](attentional-control-buffers-speech-anxiety-performance.md) — related
+- [High-school students perceived VR public-speaking training as more useful and beneficial for their future oral presentations than classroom rehearsal](students-rate-vr-training-more-useful.md) — related
