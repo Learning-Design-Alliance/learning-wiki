@@ -6,8 +6,8 @@ description: Fading is the element in which instructional support is deliberatel
 canonical: true
 status: review
 generated:
-  by: codex/unspecified
-  at: 2026-04-08
+  by: "process:article-ingest"
+  at: 2026-12-22
 sources:
   - id: renkl-2002
     title: "Renkl, A., Atkinson, R. K., Maier, U. H., & Staley, R. (2002). From example study to problem solving: Smooth transitions help learning. *Instructional Science, 30*(4), 293-308"
@@ -50,6 +50,7 @@ Fading is the element in which instructional support is deliberately reduced as 
 - [Perceived cognitive load did not differ significantly across instructional conditions and did not moderate the fading effect](../claims/cognitive-load-no-condition-differences.md) [~W] — attached 2026-11-05 from Miller‐Cotto et al. (2026), which proposed "ASSISTments-delivered faded worked example homework unit on surface area and volume"; tests this page's relationship.
 - [Adaptively fading worked-out examples yields higher delayed transfer than fixed fading or pure tutored problem solving in a lab study](../claims/adaptive-fading-lab-delayed-transfer-advantage.md) [+M] — attached 2026-12-12 from Ron J. C. M. Salden et al. (2009), which proposed "Example-enhanced Cognitive Tutor with adaptive fading of worked-out steps"; tests this page's relationship.
 - [In the classroom study, adaptive fading beat pure problem solving on the delayed posttest, but its advantage over fixed fading was not significant](../claims/adaptive-fading-classroom-delayed-transfer-mixed.md) [~M] — attached 2026-12-12 from Ron J. C. M. Salden et al. (2009), which proposed "Example-enhanced Cognitive Tutor with adaptive fading of worked-out steps"; tests this page's relationship.
+- [In one circuit-analysis lesson, learners with low prior knowledge did better on same-structure problems with slow fading of worked steps, and learners with high prior knowledge did better with fast fading or none](../claims/fading-pace-effect-depends-on-prior-knowledge.md) [~M]
 
 ## Related Elements
 - [Demonstration](demonstration.md)

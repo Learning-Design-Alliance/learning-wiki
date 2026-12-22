@@ -3,8 +3,8 @@ type: claim
 title: Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.
 status: review
 generated:
-  by: codex/unspecified
-  at: 2026-04-07
+  by: "process:article-ingest"
+  at: 2026-12-22
 sources:
   - id: kalyuga-et-al-2003
     resource: "https://doi.org/10.1207/s15326985ep3801_4"
@@ -24,6 +24,15 @@ sources:
     n: N/A (abstract only; per-experiment n not stated in the text read)
     kind: causal
     rigour: "?"
+  - id: reisslein-et-al-2007
+    resource: "https://doi.org/10.1002/j.2168-9830.2007.tb00914.x"
+    title: "Reisslein, J., Sullivan, H., & Reisslein, M. (2007). Learner achievement and attitudes under different paces of transitioning to independent problem solving. *Journal of Engineering Education, 96*(1), 45–56. [doi:10.1002/j.2168-9830.2007.tb00914.x](https://doi.org/10.1002/j.2168-9830.2007.tb00914.x)"
+    author: "Reisslein, J., Sullivan, H., & Reisslein, M."
+    q: 3
+    i: "?"
+    n: 235
+    kind: causal
+    rigour: 2
   - id: obikwelu-2013
     resource: "https://www.ejel.org"
     title: "Obikwelu, C, Read, J, and Sim, G. (2013). Children’s Problem-Solving in Serious Games: The “Fine-Tuning System (FTS)” Elaborated. *The Electronic Journal of e-Learning, 11*(1). No Crossref record was found for this article (title search, 2026-10-05); the link formerly given was the journal's homepage, https://www.ejel.org, which is not a citation of it."
@@ -57,8 +66,8 @@ newest_evidence: 2021
 # Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 5 studies · 3 review `r2`, 1 causal `r?`, 1 theoretical `r2` · `q1`–`q3`
-> **Currency** · newest study 2021 · 2 of 5 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 6 studies · 3 review `r2`, 2 causal `r2`, 1 theoretical `r2` · `q1`–`q3`
+> **Currency** · newest study 2021 · 2 of 6 entries checked against their sources (automated) · not reviewed by a person
 
 The expertise reversal effect describes a recurring pattern in instructional research: scaffolds, explanations, and worked examples that reduce cognitive load for novices lose value once learners have already internalized the underlying schema.
 
@@ -73,6 +82,8 @@ The expertise reversal effect describes a recurring pattern in instructional res
 `q3 i?` In three experiments teaching electrical trainees to read circuit diagrams, novice trainees learned better from diagrams with integrated explanatory text, but as trainees gained experience the best format shifted to a diagram with the text eliminated, and the most experienced trainees performed significantly better with text removed than with it present. [→ Kalyuga et al. 1998](#kalyuga-et-al-1998)
 
 `q1 i?` A conceptual paper on serious games restates, citing Kalyuga et al. (2003), that additional text is redundant for experts and has negative rather than positive effects, and argues that instructional design should be tailored to learners' level of experience; it presents no new data. [→ Obikwelu 2013](#obikwelu-2013)
+`q3 i?` In a circuit-analysis lesson, students with high prior knowledge scored lower on same-structure problems when worked steps were faded slowly than when they were faded fast or left out; students with low prior knowledge showed the opposite. [→ Reisslein et al. 2007](#reisslein-et-al-2007)
+
 <!-- deprecated (2026-10-05, read as a finding of the paper itself): Providing additional text is redundant for experts and has negative rather than positive effects, demonstrating the expertise reversal effect; the authors conclude instructional design should be tailored to learners' level of experience. -->
 
 `q2 i?` Instructional methods that benefit novices can become unnecessary or detrimental for advanced learners, as a full or partial reversal. [→ Slava Kalyuga 2010](#slava-kalyuga-2010)
@@ -118,6 +129,18 @@ Kalyuga, S., Chandler, P., & Sweller, J. (1998). Levels of expertise and instruc
 `q3 · peer-reviewed experiment (three studies)` · `i? · no effect size reported in the read text (differences described as "significantly better," no d/F/p values available in the abstract)` · `n=N/A (abstract only; per-experiment n not stated in the text read)` · `causal · r?`
 
 Three experiments with trainees learning to read electrical/circuit diagrams compared a diagram with text physically integrated onto it against a diagram-only format with the (redundant) text eliminated. For less experienced trainees, the integrated diagram-plus-text format worked best — a diagram alone was not intelligible to them. As trainees' domain experience increased across the three experiments, the best-performing format shifted, and the most experienced group performed better with the diagram-only format than with the integrated text present, replicating the split-attention benefit for novices with a redundancy-driven reversal for experts. Only the abstract was available for this entry (see provenance); the numeric effect sizes are not asserted here because they were not present in the text read.
+
+### Reisslein et al. 2007
+
+Reisslein, J., Sullivan, H., & Reisslein, M. (2007). Learner achievement and attitudes under different paces of transitioning to independent problem solving. *Journal of Engineering Education, 96*(1), 45–56. [doi:10.1002/j.2168-9830.2007.tb00914.x](https://doi.org/10.1002/j.2168-9830.2007.tb00914.x)
+
+`q3 · peer-reviewed randomised experiment, not pre-registered` · `i? · no effect size printed for the interaction or the pace comparisons` · `n=235` · `causal · r2`
+
+235 engineering freshmen at a large US university (mean age 20.07) were blocked into three levels of prior knowledge by a 12-point pretest (low: 4 or less, n = 58; medium: 5 to 9, n = 111; high: 10 or more, n = 66; the cuts were one standard deviation either side of the mean) and randomly assigned to one of three paces in a computer lesson on resistance in parallel circuits. All learners solved 12 steps themselves. With immediate transition they went from the overview straight to four [problems](../elements/practice.md) with no worked steps; with fast [fading](../elements/fading.md) they saw six problems with 6 worked steps in all; with slow fading, eight problems with 12 worked steps. The posttest followed the lesson in the same session. The items the authors call "retention" had the structure of the practised problems with new surface features (maximum 19); the transfer items had a different structure (maximum 13).
+
+On the same-structure items, pace interacted with prior knowledge, F(4,226) = 4.74, p = .001. Learners with low prior knowledge scored higher with slow fading (M = 17.00) than with fast fading (13.80) or immediate transition (13.68), p = .02 for both. Learners with high prior knowledge scored higher with fast fading (18.86) or immediate transition (18.64) than with slow fading (16.91), p = .01 and .03. No difference between paces was detected for the medium group. There was no overall effect of pace, and no significant interaction on transfer (F(4,226) = 1.52, p = .20) or on the conceptual items. Practice time did not differ between paces.
+
+Pace and amount of support are confounded here, and the test was immediate: see [the claim on fading pace](fading-pace-effect-depends-on-prior-knowledge.md).
 
 ### Obikwelu 2013
 
@@ -326,3 +349,4 @@ Open questions include how finely expertise must be measured (domain-specific vs
 - [Prior knowledge moderates how regulation agency and scaffolding affect comprehension, replicating an expertise reversal pattern](prior-knowledge-moderates-scaffolding-comprehension.md) — a narrower finding that bears on this claim
 - [Instructional support that reduces extraneous load for novices can increase extraneous load for more proficient learners (expertise reversal effect), so support should fade gradually](expertise-reversal-support-should-fade.md) — a narrower finding that bears on this claim
 - [Methods for novice learners need to differ from methods for more advanced learners (guidance-fading effect)](guidance-fading-effect-expertise-reversal.md) — possibly the same claim (merge candidate)
+- [In one circuit-analysis lesson, learners with low prior knowledge did better on same-structure problems with slow fading of worked steps, and learners with high prior knowledge did better with fast fading or none](fading-pace-effect-depends-on-prior-knowledge.md) — a narrower finding that bears on this claim

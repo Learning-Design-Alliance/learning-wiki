@@ -7,7 +7,7 @@ canonical: true
 status: review
 generated:
   by: "process:article-ingest"
-  at: 2026-11-05
+  at: 2026-12-22
 ---
 
 # Prior Knowledge
@@ -421,6 +421,7 @@ The Learner Variability Navigator's Core Academic Literacies factor belongs here
 - [Instructional support that reduces extraneous load for novices can increase extraneous load for more proficient learners (expertise reversal effect), so support should fade gradually](../claims/expertise-reversal-support-should-fade.md) [+M] — an instructional effect differs with it
 - [Instructional support effective for low prior knowledge learners can be less effective or detrimental for high prior knowledge learners (expertise reversal)](../claims/expertise-reversal-prior-knowledge-simulation-support.md) [+M] — an instructional effect differs with it
 - [Across multiple expertise levels, increasing expertise correlates with reduced fixation counts and fewer diversions of vision away from the ultrasound screen during block performance](../claims/expertise-gradient-reduced-fixation-counts.md) [+M] — learners who differ on it differ in outcomes
+- [In one circuit-analysis lesson, learners with low prior knowledge did better on same-structure problems with slow fading of worked steps, and learners with high prior knowledge did better with fast fading or none](../claims/fading-pace-effect-depends-on-prior-knowledge.md) [+M] — an instructional effect differs with it
 
 ## The evidence by question
 - *Does knowing more beforehand mean learning more from the instruction?* [Prior Knowledge Determines New Learning](../claims/prior-knowledge-determines-new-learning.md) [+M]
