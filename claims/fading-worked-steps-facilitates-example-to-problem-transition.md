@@ -5,11 +5,10 @@ description: Successively fading out worked solution steps is effective for faci
 id: fading-worked-steps-facilitates-example-to-problem-transition
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-13
+  by: "process:article-ingest"
+  at: 2026-12-22
 evidence_strength: moderate
-newest_evidence: 2004
-source_checked: 2026-10-15
+newest_evidence: 2006
 sources:
   - id: renkl-2004
     resource: "https://doi.org/10.1023/B:TRUC.0000021815.74806.f6"
@@ -19,16 +18,26 @@ sources:
     i: "?"
     kind: causal
     rigour: "?"
+  - id: reisslein-et-al-2006
+    resource: "https://doi.org/10.1016/j.learninstruc.2006.02.008"
+    title: "Reisslein, J., Atkinson, R. K., Seeling, P., & Reisslein, M. (2006). Encountering the expertise reversal effect with a computer-based environment on electrical circuit analysis. *Learning and Instruction, 16*(2), 92–103. [doi:10.1016/j.learninstruc.2006.02.008](https://doi.org/10.1016/j.learninstruc.2006.02.008)"
+    author: "Reisslein, J., Atkinson, R. K., Seeling, P., & Reisslein, M."
+    q: 3
+    i: "?"
+    n: 185
+    kind: causal
+    rigour: 2
 ---
 
 # Successively fading out worked solution steps is effective for facilitating the transition from learning from worked examples to problem solving, compared to example-problem pairs
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q2`
-> **Currency** · newest study 2004 · checked against its sources 2026-10-15 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 2 studies · 2 causal `r2` · `q2`–`q3` · n=185
+> **Currency** · newest study 2006 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Successively fading out worked solution steps is effective in facilitating the transition from learning from worked examples in earlier stages of skill acquisition to problem solving in later stages, in comparison to the traditional method of employing example-problem pairs. [→ Renkl 2004](#renkl-2004)
+`q3 i?` In a circuit-analysis module, backward fading was not detectably better than example–problem pairs on immediate near or far transfer, contrary to the authors' prediction. [→ Reisslein et al. 2006](#reisslein-et-al-2006)
 
 ## Evidence
 
@@ -41,6 +50,16 @@ Renkl, A., Atkinson, R.K. & Große, C.S. (2004). How Fading Worked Solution Step
 The article's abstract states the central finding of the two computer-based experiments: fading worked solution steps is "effective to successivelyfade out worked solution steps" relative to the traditional example-problem pairs method used in cognitive-load research. No effect size is printed in the available text.
 
 > "In order to facilitate the transition fromlearning from worked examples in earlier stagesof skill acquisition to problem solving inlater stages, it is effective to successivelyfade out worked solution steps – in comparisonto the traditional method of employingexample-problem pairs"
+
+### Reisslein et al. 2006
+
+Reisslein, J., Atkinson, R. K., Seeling, P., & Reisslein, M. (2006). Encountering the expertise reversal effect with a computer-based environment on electrical circuit analysis. *Learning and Instruction, 16*(2), 92–103. [doi:10.1016/j.learninstruc.2006.02.008](https://doi.org/10.1016/j.learninstruc.2006.02.008)
+
+`q3 · peer-reviewed randomised experiment, not pre-registered` · `i? · no overall difference detected; no effect size printed for the instructional procedure` · `n=185` · `causal · r2`
+
+185 students in introductory engineering courses at a US university (mean age 20.77) were blocked by a circuits pretest (high: 7 or more of 12; low: below 7) and randomly assigned to one of three orderings in a single computer session on series and parallel resistance: [worked example](../elements/worked-examples.md) then [problem](../elements/practice.md), problem then example, or [backward fading](../elements/fading.md) of worked steps. Every condition had eight items and 12 steps for the learner to solve. The paper posttest came straight after the lesson, with four near-transfer problems (same structure, new surface features) and four far-transfer problems (different structure), each set scored out of 12.
+
+The authors predicted that fading would beat example–problem pairs. Totals for fading and for example–problem pairs were 11.32 (SD 1.58) and 11.39 (1.33) on near transfer, and 5.94 (4.48) and 7.28 (4.74) on far transfer; the three-way comparison was not significant on either (F(2,179) = .06 and 2.28, both p > .05), and time in the module did not differ. Equivalence was not tested.
 
 ## Studies bearing on this claim
 
@@ -58,6 +77,7 @@ The article's abstract states the central finding of the two computer-based expe
 
 ## Discussion
 
+**Not replicated in one circuit-analysis study.** Reisslein et al. (2006) contrast their null result with earlier studies in elementary probability, which found an advantage for backward fading on near and far transfer without more study time. They suggest that fading may have happened too quickly for learners with low prior knowledge, which their study did not test. Near-transfer scores were close to the maximum in every condition.
 
 ## Related Claims
 - [Backward fading and principle prompts supported transfer in probability learning](fading-and-principle-prompts-improve-probability-transfer.md) — a narrower finding that bears on this claim

@@ -5,11 +5,10 @@ description: The effectiveness of instructional techniques and procedures intera
 id: expertise-reversal-prior-knowledge-interaction
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-13
+  by: "process:article-ingest"
+  at: 2026-12-22
 evidence_strength: weak
 newest_evidence: 2007
-source_checked: 2026-10-13
 sources:
   - id: kalyuga-2007
     resource: "https://doi.org/10.1007/s10648-007-9054-3"
@@ -19,16 +18,27 @@ sources:
     i: "?"
     kind: review
     rigour: "?"
+  - id: reisslein-et-al-2006
+    resource: "https://doi.org/10.1016/j.learninstruc.2006.02.008"
+    title: "Reisslein, J., Atkinson, R. K., Seeling, P., & Reisslein, M. (2006). Encountering the expertise reversal effect with a computer-based environment on electrical circuit analysis. *Learning and Instruction, 16*(2), 92–103. [doi:10.1016/j.learninstruc.2006.02.008](https://doi.org/10.1016/j.learninstruc.2006.02.008)"
+    author: "Reisslein, J., Atkinson, R. K., Seeling, P., & Reisslein, M."
+    q: 3
+    i: "?"
+    n: 185
+    kind: causal
+    rigour: 2
 ---
 
 # The effectiveness of instructional techniques and procedures interacts with levels of learner prior knowledge, a pattern known as the expertise reversal effect
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r?` · `q2`
-> **Currency** · newest study 2007 · checked against its sources 2026-10-13 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 2 studies · 1 causal `r2`, 1 review `r?` · `q2`–`q3` · n=185
+> **Currency** · newest study 2007 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The interaction between learner prior knowledge levels and the effectiveness of different instructional techniques has been intensively investigated within a cognitive load framework since the mid-90s and is known as the expertise reversal effect. [→ Kalyuga 2007](#kalyuga-2007)
+`q3 i?` In a randomised comparison of three ways to order circuit-analysis worked examples and problems, ordering interacted with prior knowledge on immediate near-transfer problems, where scores were close to the maximum, but not on far-transfer problems; ordering had no main effect on either. [→ Reisslein et al. 2006](#reisslein-et-al-2006)
+`q3 i?` In the same study, students with high prior knowledge outscored those with low prior knowledge in the problem-first condition; no such gap was detected in the example-first or fading conditions. The orderings were not tested against each other within a prior-knowledge group. [→ Reisslein et al. 2006](#reisslein-et-al-2006)
 
 ## Evidence
 
@@ -42,7 +52,21 @@ Narrative review of the expertise reversal literature. The review states that in
 
 > "The interactions between levels of learner prior knowledge and effectiveness of different instructional techniques and procedures have been intensively investigated within a cognitive load framework since mid-90s. This line of research has become known as the expertise reversal effect."
 
+### Reisslein et al. 2006
+
+Reisslein, J., Atkinson, R. K., Seeling, P., & Reisslein, M. (2006). Encountering the expertise reversal effect with a computer-based environment on electrical circuit analysis. *Learning and Instruction, 16*(2), 92–103. [doi:10.1016/j.learninstruc.2006.02.008](https://doi.org/10.1016/j.learninstruc.2006.02.008)
+
+`q3 · peer-reviewed randomised experiment, not pre-registered` · `i? · no effect size printed for the interaction` · `n=185` · `causal · r2`
+
+185 students in introductory engineering courses at a US university (mean age 20.77) were blocked by a circuits pretest (high: 7 or more of 12; low: below 7) and randomly assigned to one of three orderings in a single computer session on series and parallel resistance: [worked example](../elements/worked-examples.md) then [problem](../elements/practice.md), problem then example, or [backward fading](../elements/fading.md) of worked steps. Every condition had eight items and 12 steps for the learner to solve. The paper posttest came straight after the lesson, with four near-transfer problems (same structure, new surface features) and four far-transfer problems (different structure), each set scored out of 12.
+
+Ordering had no main effect on near transfer (F(2,179) = .06) or far transfer (F(2,179) = 2.28), both p > .05. Ordering and prior knowledge interacted on near transfer, F(2,179) = 3.24, p < .05, and the interaction held with pretest score as a covariate, F(2,178) = 3.19, p < .05. There was none on far transfer, F(2,179) = .15. Near-transfer means (SD), low then high prior knowledge: example first 11.52 (1.06) and 11.25 (1.60); problem first 10.76 (2.33) and 11.84 (.52); fading 10.93 (2.08) and 11.67 (.82).
+
+The follow-up tests compared high with low prior knowledge inside each ordering. The difference was significant only for problem first, F(1,59) = 6.63, printed as p < .01; for example first, F(1,59) = .60, and for fading, F(1,61) = 3.50, both p > .05.
+
 ## Discussion
+
+**What the 2006 circuit study does and does not show.** Reisslein et al. (2006) support an interaction, on one of two outcomes, in a sample whose near-transfer mean was 11.35 of 12. The authors' abstract says low-knowledge learners benefited most from example–problem pairs and high-knowledge learners from problem–example pairs. Those are readings of the pattern of means: the reported follow-up tests compare the two knowledge groups within each ordering, so they do not establish which ordering is better for either group. The authors themselves describe the low scores of low-knowledge students under fading, and the absence of the pattern on far transfer, as unexplained. There was no delayed test.
 
 ## Learner Variables
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — moderator: an instructional effect differs with it
