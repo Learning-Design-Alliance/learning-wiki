@@ -72,3 +72,4 @@ Mental load dimension (five items, Cronbach's alpha .88) of the same post-task q
 - [Students who teach a ChatGPT teachable agent in natural language achieve greater knowledge gains than students who learn the same material from online videos](chatgpt-teachable-agent-knowledge-gains.md) — related
 - [IVR-based 3D modeling reduced students' cognitive load, including both mental load and mental effort, compared with CVR-based 3D modeling](ivr-3d-modeling-reduces-cognitive-load.md) — related
 - [IVR-based social studies lessons lowered both Mental Load and Mental Effort dimensions of cognitive load relative to conventional teaching](ivr-lower-mental-load-and-effort.md) — related
+- [Mobile AI-powered ChatGPT post-lesson review reduces students' cognitive load](chatgpt-mobile-review-cognitive-load-reduction.md) — related

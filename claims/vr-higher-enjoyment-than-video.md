@@ -70,3 +70,7 @@ MANCOVA in the same randomized experiment (N = 91) using five enjoyment items fr
 - [Both video modules produced significantly positive learning experiences on all AttrakDiff2 scales, with no significant differences between the 360° VR and 2D video groups](attrakdiff2-positive-experience-both-modules.md) — related
 - [No significant differences among DC, DR, VI, and VE conditions on engagement, enjoyment, user experience, or memory performance](no-significant-differences-four-cvr-control-conditions.md) — reports the opposite
 - [VR learning produced higher reported situational interest than textbook learning](vr-higher-situational-interest-firefighter-training.md) — related
+- [Interactive immersive VR teaching outperforms no-interaction VR and traditional video on students' sense of experience and emotion (immersion, empathy, presence)](interactive-vr-outperforms-video-on-experience-emotion.md) — related
+- [Students reported higher perceived enjoyment in the minimalistic VR environment than in the authentic environment, with no difference in perceived value](minimalistic-vr-higher-enjoyment.md) — related
+- [VR immersion did not improve poem memorization; the control group scored significantly higher overall](vr-no-memorization-advantage.md) — related
+- [Immersive VR instruction produces significantly higher academic achievement than PhET-simulation-and-video instruction in 11th-grade chemistry](vr-raises-academic-achievement-reaction-rates.md) — related

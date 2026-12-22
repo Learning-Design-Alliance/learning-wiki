@@ -48,3 +48,4 @@ Bonferroni-adjusted pairwise comparisons in the 3×3 mixed ANOVA (n = 80 analyse
 - [Emotional empathy, but not presence, predicts retention of intercultural sensitivity three weeks after VR exposure](empathy-predicts-iss-retention.md) — related
 - [A one-hour VR exposure significantly enhances intercultural sensitivity immediately after exposure, in both within-subject and between-subject comparisons](vr-exposure-enhances-intercultural-sensitivity.md) — related
 - [Knowledge scores decrease significantly four weeks after VR training but remain significantly higher than before training across all knowledge categories](vr-lv-knowledge-retention-four-weeks.md) — related
+- [VR-trained participants retain more knowledge after four weeks (89%) than traditionally trained participants (72%)](vr-training-knowledge-retention-four-weeks.md) — related

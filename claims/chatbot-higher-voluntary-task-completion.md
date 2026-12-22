@@ -1,0 +1,53 @@
+---
+type: claim
+title: Omani EFL students receiving instruction through an interactive WhatsApp chatbot completed more voluntary assignments than students receiving face-to-face instruction
+description: Omani EFL students receiving instruction through an interactive WhatsApp chatbot completed more voluntary assignments than students receiving face-to-face instruction
+id: chatbot-higher-voluntary-task-completion
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-22
+evidence_strength: moderate
+newest_evidence: 2024
+sources:
+  - id: behforouz-2024
+    resource: "https://doi.org/10.37237/150302"
+    title: "Behforouz, B. & Al Ghaithi, A. (2024). The impact of using interactive chatbots on self-directed learning. Studies in Self-Access Learning Journal, 15(3), 317–344. https://doi.org/10.37237/150302"
+    author: "Behforouz, B. & Al Ghaithi, A."
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 1
+---
+
+# Omani EFL students receiving instruction through an interactive WhatsApp chatbot completed more voluntary assignments than students receiving face-to-face instruction
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r1` · `q2`
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` Over four weeks, the experimental group submitted more writing, vocabulary, and reading activities than the control group, with engagement entirely voluntary. [→ Behforouz 2024](#behforouz-2024)
+
+## Evidence
+
+### Behforouz 2024
+
+Behforouz, B. & Al Ghaithi, A. (2024). The impact of using interactive chatbots on self-directed learning. Studies in Self-Access Learning Journal, 15(3), 317–344. https://doi.org/10.37237/150302
+
+`q2 · i?` · `causal · r1`
+
+Task-completion counts reported for the four-week treatment with 25 students per group, comparing chatbot-delivered versus face-to-face delivery of the same ten voluntary activities. The article reports "31 writing pieces were submitted in the experimental group" versus 12 in the control group, 86 versus 53 vocabulary activities, and 87 versus 45 reading activities.
+
+> "In writing activities, 12 essays were submitted by the control group participants, while 31 writing pieces were submitted in the experimental group. Regarding vocabulary, 53 activities were submitted in the control group for four assignments, while this number touched 86 activities in the experimental group."
+
+## Discussion
+
+
+## Related Claims
+- [Extra interactive chatbot practice via WhatsApp produces significantly better vocabulary gains than face-to-face classes alone for intermediate EFL learners](whatsapp-chatbot-extra-practice-better-vocabulary-gains.md) — related
+- [EFL learners using an interactive WhatsApp chatbot for three weeks outperformed control-group learners on reading comprehension post-test and delayed post-test](whatsapp-chatbot-reading-comprehension-outperformed-control.md) — related
+- [Pre-intermediate EFL learners using an interactive WhatsApp chatbot alongside in-class grammar instruction made statistically significant greater posttest progress than learners receiving in-class instruction alone](whatsapp-chatbot-grammar-significant-posttest-gains.md) — related
+- [WhatsApp-delivered vocabulary instruction produced significantly higher post-test vocabulary scores than traditional classroom instruction among Iranian junior high school EFL learners](whatsapp-vocabulary-instruction-outperformed-traditional-classroom-instruction.md) — related
+- [Teaching vocabulary through TMM software produced significantly higher post-test vocabulary scores than conventional instruction in Iranian intermediate EFL learners](tmm-call-outperforms-conventional-vocabulary-instruction.md) — related
+- [Chatbot-supported blended learning increased students' assignment submissions (engagement) relative to a pre-treatment blended-learning baseline](chatbot-increased-assignment-submission-engagement.md) — related

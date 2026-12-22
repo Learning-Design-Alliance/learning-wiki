@@ -50,3 +50,4 @@ Independent t-test on RTSSPS post-test scores in the same 44-student quasi-exper
 ## Related Claims
 - [Integrated STEM education and constructivist teaching did not differ significantly on one-year permanence of reflective thinking skills towards problem solving](integrated-stem-rtssps-permanence-no-significant-difference.md) — related
 - [Neither group showed a significant change in reflective thinking skills towards problem solving from post-test to one-year permanence test](rtssps-posttest-permanence-no-within-group-change.md) — related
+- [Chatbot-assisted instruction produced significantly higher corrected permanency test scores than constructivist teaching in two control groups, with a large effect size (η² = .196)](chatbot-higher-permanency-social-studies.md) — related

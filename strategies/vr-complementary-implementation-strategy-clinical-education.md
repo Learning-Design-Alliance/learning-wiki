@@ -52,6 +52,7 @@ The article recommends positioning VR "not as an alternative but as a complement
 - [Prepare teachers and infrastructure before implementing VR-based learning on sensitive topics](teacher-preparation-technical-support-vr-implementation.md)
 - [Integrate simulation as a curriculum-embedded component with trained instructors and technological infrastructure](embed-simulation-in-curriculum-strategy.md)
 - [Implement blended simulation and e-learning through faculty development, infrastructure investment, and CBME alignment](blended-simulation-elearning-implementation-strategy.md)
+- [Implement VR orientation experiences within the pharmacy curriculum as a standardized complement or precursor to experiential site visits](vr-orientation-in-pharmacy-curriculum-strategy.md)
 
 ## Examples
 -

@@ -47,3 +47,4 @@ Mann–Whitney U on Bailenson et al. Social Presence scale responses from the 20
 - [VR training produced significantly higher presence than desktop training on sensory and realism factors, but not on control, distraction, or ergonomic factors](vr-desktop-presence-sf-rf-differences.md) — related
 - [Participants' Kirkpatrick Reaction and Learning ratings of the training did not differ significantly across the RH-RW, VH-VR, and VH-MR conditions](training-experience-reaction-learning-no-group-differences.md) — related
 - [Virtual human role-players produce learning performance scores with no statistically significant difference from real-human role-players in leadership practice scenarios](vh-role-players-no-significant-learning-performance-difference.md) — related
+- [VR and AR show no significant difference in higher-order cognitive-depth performance on open-ended scenario tasks](vr-ar-no-difference-cognitive-depth.md) — related

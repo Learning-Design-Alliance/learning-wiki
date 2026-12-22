@@ -51,3 +51,4 @@ Same randomized controlled trial (n = 34 per group), theoretical knowledge of nu
 - [Simulator-based teaching produced higher overall knowledge scores than traditional PowerPoint-based teaching in medical students](simulator-teaching-higher-total-score-than-lecture.md) — related
 - [Adding a virtual simulation teaching platform to traditional teaching improves medical undergraduates' anatomical knowledge of gastrointestinal diseases](virtual-simulation-platform-improves-anatomical-knowledge.md) — related
 - [Students in a VR lab with an attentional guidance mechanism achieve higher academic performance than students in a VR lab without it](vr-attentional-guidance-higher-academic-performance.md) — related
+- [VR-based laboratory simulations of body acceleration improved university students' physics learning outcomes compared with traditional lab activities](vr-simulations-improve-body-acceleration-outcomes.md) — a narrower finding that bears on this claim

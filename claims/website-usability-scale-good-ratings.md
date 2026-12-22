@@ -51,3 +51,4 @@ Survey administration of the Kilic-Cakmak et al. Web Site Usability Scale (5-poi
 - [Students rated the graphical vector field tool as intuitive and user-friendly, with a usability and design scale mean of 0.76 (N = 125)](vector-field-tool-high-usability-ratings.md) — related
 - [Students rated Orthotrainer as usable (mean SUS 77.62) and reported high online learning readiness](orthotrainer-sus-and-olrs-favourable.md) — related
 - [Field-tested IDSA prototype received moderate usability ratings: usage enjoyment highest, design and realization lowest](idsa-usability-ratings-enjoyment-high-design-low.md) — related
+- [Students rated the ARCS-based Facebook Messenger chatbot's usability at a good level overall (4.20, S.D. = 0.32)](chatbot-usability-rated-good.md) — related

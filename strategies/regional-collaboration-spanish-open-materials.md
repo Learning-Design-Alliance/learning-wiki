@@ -51,6 +51,7 @@ A set of access-oriented strategies: developing and translating open-access mate
 - [Incorporate remote cloud-accessible quantum experiments to extend experimental-skills opportunities to students at less-resourced institutions](remote-quantum-experiments-access-strategy.md)
 - [Four-phase regional roadmap for staged quantum-education integration (2026–2035)](staged-quantum-education-roadmap-latin-america.md)
 - [Expand AI access in underserved STEM environments through open-source models, low-cost platforms, and inconsistency auditing](ai-access-strategies-underserved-environments.md)
+- [Combine teacher training, accessible and flexible content, and collaborative inclusion-oriented pedagogical strategies to address online learning barriers](teacher-training-flexible-content-collaboration-strategy.md)
 
 ## Examples
 -

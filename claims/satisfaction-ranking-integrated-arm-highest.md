@@ -51,3 +51,4 @@ Satisfaction was measured with a 5-item, 5-point Likert scale (Cronbach's α=0.8
 - [Residents taught with integrated 3D visualization and PBL report higher teaching satisfaction across most survey items](3d-visualization-pbl-higher-satisfaction-pcc.md) — related
 - [Residents rated all learning-experience and satisfaction dimensions significantly above neutral, and satisfaction with technological implementation was the strongest predictor of overall satisfaction](resident-satisfaction-technology-implementation-predictor.md) — related
 - [Integrated PBL-CBL-CTTM teaching yields higher clinical-skills and composite scores than PBL+LBL and LBL alone in endocrine residents](integrated-pbl-cbl-cttm-higher-clinical-skills.md) — related
+- [VR-arm students report significantly higher satisfaction than traditional-visit students on all satisfaction variables except the environment variable](vr-higher-satisfaction-except-environment.md) — related

@@ -85,3 +85,4 @@ Reflexive thematic analysis of non-user open-ended comments (Fig. 5): "Usability
 - [SAM's chatbot achieved a 97.6% response accuracy rate](sam-chatbot-97-6-accuracy.md) — related
 - [Medical students reported high satisfaction with the Chatprogress chatbot game and asked for more games and pedagogical comments](chatprogress-high-satisfaction-survey.md) — related
 - [Health professionals reported no significant usability problems with the website mock-up while end-users encountered visual design issues](website-evaluation-professionals-endusers.md) — related
+- [Students rated the chatbot highly for cultural content learning, engagement and usability, but only 48% were positive about using it for foreign-language learning](chatbot-learner-experience-ratings.md) — related

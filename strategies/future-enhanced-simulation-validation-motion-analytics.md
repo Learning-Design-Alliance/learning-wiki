@@ -52,6 +52,7 @@ The authors' forward-looking recommendations for simulation-based procedural tra
 - [Incorporate the validated sensorised glove into structured obstetric training curricula after staged refinement and validation](staged-sensorised-glove-training-curriculum-strategy.md)
 - [Strengthen vascular simulation research with modern validity frameworks, longer skill-retention follow-up, cost-effectiveness analysis, and more nontechnical-skills and cadaver models](vascular-simulation-research-recommendations.md)
 - [Implement SBML as a teaching modality for procedural-based training and cross-discipline education initiatives](sbml-procedural-cross-discipline-strategy.md)
+- [Future research agenda for immersive WebVR learning: longitudinal retention studies, sensor analytics, personalization, cross-cultural validation, and ethical frameworks](webvr-future-research-agenda.md)
 
 ## Examples
 -

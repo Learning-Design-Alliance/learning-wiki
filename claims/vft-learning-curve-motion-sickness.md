@@ -51,3 +51,4 @@ From the same 168-respondent Likert survey, the statement that understanding too
 - [Students report technical and comfort difficulties with VR head-mounted displays, including for glasses wearers](vr-headset-setup-difficulties-librarian-students.md) — related
 - [Motion sickness remains a disagreeable side effect of IVR serious games for a minority of participants](ivr-sgs-motion-sickness-side-effect.md) — related
 - [Cybersickness remains a persistent practical challenge, affecting approximately 42% of VR users, and can occur in AR where symptoms may exceed those in VR](cybersickness-prevalence-vr-ar-immersive-learning.md) — related
+- [VR tour participants described positive experiences of autonomy and immersiveness, desired a wider range of actions, and at times reported motion sickness and discomfort](vr-tour-perceptions-autonomy-immersion.md) — related

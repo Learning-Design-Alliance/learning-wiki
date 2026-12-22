@@ -68,3 +68,4 @@ Descriptive tabulation of teacher-assigned grades for Attempt I vs. Attempt II (
 - [Teachers assigned significantly higher grades than the AI on students' initial submissions, with the AI adhering rigidly to answer keys](teacher-grades-higher-than-ai-attempt-one.md) — related
 - [Both experimental and control classes scored significantly higher on the second conditional quiz than the first](both-classes-improved-conditional-quiz-scores.md) — related
 - [Student level correlated weakly but significantly with AI and teacher attempt grades, but not with self-evaluations or teacher final grades](student-level-correlations-with-grades.md) — related
+- [Students' first- and second-attempt exam scores showed a moderate positive correlation (r = 0.537, p < 0.001)](moderate-correlation-between-exam-attempts-r-0537.md) — related

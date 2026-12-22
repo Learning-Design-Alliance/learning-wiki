@@ -67,3 +67,5 @@ Adapted SUS administered to clinician testers after each testing round of the te
 - [Earning badges was associated with greater completion of remaining questions only in round 2, with no significant badge effect in rounds 1 and 3.](badge-effect-on-completion-mixed-by-round.md) — related
 - [The system achieves Good usability, scoring 73.75 on average (SD=14.66) on the SUS](sus-good-usability-73-75.md) — related
 - [The tangible Engineering Toolkit was rated significantly more usable than Mixed Reality on the System Usability Scale, d = 1.58](et-higher-usability-than-mr.md) — related
+- [Participants rated the Metaverse Lanna Dance platform as acceptable and good in usability, with an average SUS score of 77](metaverse-lanna-sus-usability.md) — related
+- [The nursing VR simulation content achieved a usability score of 78.13±9.80 out of 100, rated acceptable and good](vr-nursing-simulation-usability-78-good.md) — related

@@ -54,3 +54,4 @@ Post-session surveys after the first three IVR lessons using nine MSQ items (Cro
 - [VR firearms training was generally well tolerated, though several officers exceeded simulator sickness thresholds](simulator-sickness-ssq-thresholds-exceeded.md) — related
 - [VR-based simulation significantly increases simulator sickness whereas computer-based simulation does not](vr-simbie-increases-simulator-sickness.md) — related
 - [Adverse effects of IVR simulation in nursing education are generally mild visual and vestibular symptoms](ivr-adverse-effects-mild-visual-vestibular.md) — related
+- [IVR-based instruction yields higher knowledge acquisition than traditional analog teaching in vocational retail lessons](ivr-higher-knowledge-acquisition-vet.md) — related

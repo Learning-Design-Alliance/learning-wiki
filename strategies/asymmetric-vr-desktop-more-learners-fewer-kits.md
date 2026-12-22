@@ -48,6 +48,7 @@ To address the cost and logistics of equipping large classes with VR kits, the a
 - [Evaluate VR exhibition learning tools through post-experience user interviews plus twofold online surveys](twofold-interview-survey-vr-exhibition-evaluation-plan.md)
 - [Multi-pronged cost-mitigation strategies for deploying live-video teaching equipment in low-resource settings](ltm-cost-mitigation-strategies.md)
 - [Support both VR and desktop platforms and add tutorial elements to reduce VR control difficulty](dual-platform-vr-desktop-with-tutorials.md)
+- [Assign asymmetric main and secondary user roles with screen sharing to create a need for collaboration](main-secondary-user-screen-sharing-strategy.md)
 
 ## Examples
 -

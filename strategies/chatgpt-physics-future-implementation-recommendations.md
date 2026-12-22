@@ -45,6 +45,7 @@ In its conclusion the article recommends that future implementation include "pro
 - [Enhance virtual laboratory platforms with live experiment videos, mobile-friendly versions, and adaptive learning pathways](openphys-future-development-strategies.md)
 - [Offer VR-based virtual research-laboratory visits as an equitable, low-cost substitute for on-site visits in school curricula](vr-virtual-visit-equitable-research-lab-access-strategy.md)
 - [Pair LLM-assisted learning with VR/AR or simulation-based training for procedural skills](llm-plus-vrar-for-procedural-skills.md)
+- [Use interactive online tools (interactive video lectures, virtual laboratories, AR/VR, chatbots, forums, online conferences) to provide education access in remote regions](interactive-tools-strategy-remote-access.md)
 
 ## Examples
 -

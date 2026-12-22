@@ -50,3 +50,4 @@ Fourteen students per group completed a 14-item short Intrinsic Motivation Inven
 ## Related Claims
 - [VR-based learning does not significantly improve learning competency of librarian students compared to traditional text-based learning](vr-no-competency-gain-librarian-metadata.md) — related
 - [A virtual tour of a manufacturing plant increased students' intrinsic motivation compared to a slide-based control condition](vt-increases-intrinsic-motivation-business-production.md) — related
+- [In one single-group pre-post study, self-reported intrinsic motivation scores rose from pre-test to post-test across perceived competence, interest, and effort after Metaverse-based Lanna Dance learning](metaverse-lanna-intrinsic-motivation.md) — related

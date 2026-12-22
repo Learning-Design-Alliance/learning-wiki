@@ -72,3 +72,4 @@ Simulator Sickness Questionnaire administered to the experimental group after th
 - [Engagement in an IVR pedestrian safety experience significantly improves children's traffic knowledge and pedestrian behavior regardless of debriefing](ivr-experience-improves-childrens-pedestrian-knowledge-and-behavior.md) — related
 - [IVR-based lessons produce moderate motion sickness symptoms, with means below the scale midpoint across three measurement points](moderate-motion-sickness-ivr-lessons.md) — related
 - [Motion sickness symptoms experienced during IVR lessons show no significant link to domain-specific posttest performance](motion-sickness-no-link-posttest.md) — related
+- [VR tour participants described positive experiences of autonomy and immersiveness, desired a wider range of actions, and at times reported motion sickness and discomfort](vr-tour-perceptions-autonomy-immersion.md) — related

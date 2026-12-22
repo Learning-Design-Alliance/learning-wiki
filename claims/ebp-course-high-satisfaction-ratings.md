@@ -98,3 +98,4 @@ Course evaluation survey using a researcher-designed five-point Likert scale adm
 - [Trainees reported 100% overall satisfaction with the redesigned competency-based CPD programme](military-nurse-cpd-100-percent-satisfaction.md) — related
 - [Implementation of the model is rated good by students and very good by teachers](construction-project-model-implementation-ratings.md) — related
 - [Process and outcome qualities of the PD modules, coaching, and school consultancy were rated positively by participants](intervention-process-outcome-qualities-rated-positive.md) — related
+- [Nurses rated the web-based program's usability and quality positively, with overall course evaluation highest and computer use lowest among usability variables](nurses-positive-usability-quality-ratings.md) — related

@@ -59,3 +59,4 @@ A scoping review of 18 studies of simulation in biomedical science teaching. Its
 - [Simulation-based biochemistry teaching yields significantly greater theoretical knowledge gains than traditional practical instruction](simulation-greater-theoretical-knowledge-gains-biochemistry.md) — related
 - [After operation training, second theoretical scores improved significantly over the first in the combined groups (V-J and J-V, P < 0.0001)](operation-training-improved-theoretical-scores-combined-groups.md) — related
 - [Immersive VR-based teaching significantly improved immediate cognitive learning outcomes for identifying computer hardware components in a single-group study of 12 students](vr-immersive-teaching-improved-hardware-cognition-immediate.md) — related
+- [Procedural accuracy was comparable between VR and physical lab conditions](vr-comparable-procedural-accuracy-composite-lab.md) — related

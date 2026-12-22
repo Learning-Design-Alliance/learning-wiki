@@ -51,3 +51,4 @@ Quasi-experimental pre-test–post-test control-group study of 44 6th graders (2
 - [A combination of learning approaches can significantly improve students' STEM learning and performance](combination-approach-improves-stem-learning.md) — related
 - [Both constructivist and teacher-centered groups improved significantly from pre-test to post-test, with a larger mean gain under the constructivist approach](both-groups-significant-gains-critical-reading.md) — related
 - [Using virtual reality in 6th-grade cell-topic teaching has a significant effect on students' academic achievement, per the authors' conclusion](vr-cell-topic-significant-achievement-effect.md) — related
+- [Chatbot-assisted instruction produced significantly higher corrected permanency test scores than constructivist teaching in two control groups, with a large effect size (η² = .196)](chatbot-higher-permanency-social-studies.md) — related

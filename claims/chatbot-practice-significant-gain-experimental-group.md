@@ -69,3 +69,4 @@ Paired-sample t-test on the experimental group's pre/post scores, "yielding t(14
 - [Experimental-group students' listening comprehension scores rose significantly from pre-test to post-test after interactive whiteboard instruction with visual materials](iwb-visual-within-group-gain.md) — related
 - [GBSRI significantly improved Thai undergraduates' overall English paragraph writing scores after eight weeks](gbsri-improves-thai-undergraduate-writing-scores.md) — related
 - [Control-group performance showed an insignificant increase during the three weeks without chatbots](control-group-insignificant-increase-traditional-instruction.md) — related
+- [ChatBot-assisted instruction improved EFL students' writing proficiency more than traditional writing instruction, with post-test scores rising from 55.84 to 88.92](chatbot-assisted-instruction-improves-efl-writing-proficiency.md) — related

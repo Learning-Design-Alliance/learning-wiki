@@ -66,3 +66,4 @@ Summative content analysis of open-ended questionnaire answers on physical sympt
 - [No participants reported headaches, dizziness, or other motion sickness after the fully immersive VR session](vr-session-no-motion-sickness-reported.md) — related
 - [Qualitative feedback showed the 360° VR module was fun but caused mild dizziness, while the 2D module was easy to follow but tedious](qualitative-feedback-vr-fun-dizziness-2d-tedious.md) — related
 - [Cybersickness decreased significantly over time for novice firefighters but not for experts, and individual susceptibility to cybersickness varied widely, with one participant terminating participation](vr-cybersickness-novice-decrease-expert-increase.md) — related
+- [Most VR-group students reported cybersickness symptoms, most commonly dizziness and headaches](cybersickness-middle-school-vr.md) — related

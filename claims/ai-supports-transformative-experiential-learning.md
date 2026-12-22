@@ -84,3 +84,5 @@ Experiential-learning theme from the same interviews: AI simulations let learner
 - [Group workbench activities raise specific facilitation challenges around participation and assumptions](workbench-group-facilitation-challenges.md) — related
 - [Learning AI is argued to motivate students in STEM subjects by letting them meaningfully explore real-world applications of what they study](ai-learning-motivates-stem-students.md) — related
 - [AI-integrated VR can adapt the learning environment in real time to personalize support and challenges](ai-adaptive-vr-personalization.md) — related
+- [Metaverse has significant potential for transforming higher education through immersive, interactive environments and digital twins](metaverse-potential-higher-education-transformation.md) — related
+- [Virtual simulations and excursions in the Metaverse help students learn complex concepts and real-world situations more engagingly](metaverse-simulations-excursions-engagement.md) — related

@@ -67,3 +67,6 @@ Systematic review synthesis of 29 experimental or quasi-experimental studies com
 - [An immersive virtual reality classroom in Primary Education significantly improved students’ academic performance and motivation while reducing cognitive load](ivr-classroom-primary-science-motivation-performance.md) — a narrower finding that bears on this claim
 - [IVR is not necessarily the ideal medium for teaching factual knowledge; comparative findings are mixed](ivr-not-ideal-factual-knowledge.md) — reports the opposite
 - [Motor skill acquisition on the SVIPT occurs at a similar rate in HMD-VR and conventional screen environments](svipt-acquisition-similar-rate-hmd-vr-screen.md) — related
+- [VET students using VR with HMDs detected significantly more housing defects than students using a desktop computer](hmd-vr-more-defects-than-desktop-vet.md) — a narrower finding that bears on this claim
+- [HMD VR and 3D desktop VR assessments show no significant difference in concurrent validity for predicting training transfer](hmd-vs-desktop-vr-transfer-validity-null.md) — reports the opposite
+- [A large majority of participants report higher engagement in VR training than in traditional training methods](vr-training-higher-engagement-reports.md) — a narrower finding that bears on this claim

@@ -65,3 +65,4 @@ Same single-institution comparison described in Results; the article notes this 
 ## Related Claims
 - [Adopting the virtual microscope saved 210 hours of faculty precepting time per year and allowed laboratory sessions to be reduced from three hours to two hours without reducing slides taught](vm-saved-faculty-time-reduced-lab-hours.md) — related
 - [Distance-learning students who chose to prepare with the OnLabs virtual lab, alongside a tutor-led Skype session, scored better on microscopy Pre-Tests in all three test-difficulty groups](onlabs-higher-pretest-baseline-all-groups.md) — related
+- [Concept quiz scores increased for both virtual-lab groups (MV 7.69%, VM 23.1%) while the control group's scores decreased (-28.6%)](virtual-lab-quiz-gains-over-control.md) — related

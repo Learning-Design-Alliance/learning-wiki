@@ -54,6 +54,7 @@ The authors recommend that future intervention programs consider tailoring their
 - [Design flexible and adaptive technology interventions tailored to the specific socio-technological context of rural areas](context-tailored-rural-technology-design.md)
 - [Combine socioeconomic opportunity improvements, immigrant family mental-health support, and school-based support for immigrant children to narrow the performance gap](multi-level-support-second-generation-immigrant-students.md)
 - [Use online mentoring to support students in remote areas and socio-economically vulnerable populations](online-mentoring-rural-vulnerable-students.md)
+- [Integrate AI and chatbots as a catalyst for enhancing language skills among vulnerable young learners in school](chatbots-catalyst-vulnerable-learners-language-skills.md)
 
 ## Examples
 -

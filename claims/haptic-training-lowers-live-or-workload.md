@@ -50,3 +50,4 @@ ANCOVA across all 76 live RASG cases (Haptic: n = 45, Control: n = 31), covaryin
 - [No significant workload benefit of haptic-feedback training appears in the first three live OR procedures](no-haptic-benefit-first-three-or-cases.md) — reports the opposite
 - [PGY-3 residents report about 10% higher overall workload than PGY-7 residents in both simulated and live robotic bariatric surgery](pgy7-lower-workload-than-pgy3.md) — related
 - [Resident workload is predicted by PGY level, sleep, operative time, case number, and pre-procedure anxiety in both simulated and live robotic bariatric surgery](workload-regression-predictors-pgy-sleep-time-stai.md) — related
+- [Visual-haptic feedback lowers perceived workload on the physical demand, own performance, and effort dimensions of the NASA-TLX](visual-haptic-feedback-lowers-workload-dimensions.md) — related

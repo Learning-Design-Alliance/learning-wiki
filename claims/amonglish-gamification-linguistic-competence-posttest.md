@@ -52,3 +52,5 @@ Independent-samples t-tests compared the gamified experimental group with the tr
 - [Graduate students in a gamified online statistics course scored significantly higher on exams than students in a non-gamified control group](lms-gamification-higher-exam-scores.md) — related
 - [Four weeks post-intervention, midwifery students taught childbirth-protocol topics via gamification showed significantly higher knowledge scores than students taught the same topics by lecture](gamification-higher-childbirth-knowledge-four-weeks.md) — related
 - [Gamified approaches contribute to enhancements in English language skill proficiency and overall linguistic capability](gamification-enhances-english-skill-proficiency.md) — a broader claim this one bears on
+- [Gamified chatbot-driven sessions improved English language proficiency in reading and language use](smart-sender-chatbot-improved-english-proficiency.md) — related
+- [Educational test simulators and gamified tasks serve as the means of monitoring the results of higher education students in online learning](test-simulators-gamified-tasks-monitor-results.md) — related

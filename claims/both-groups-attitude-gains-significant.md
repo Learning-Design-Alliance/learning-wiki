@@ -54,3 +54,4 @@ Paired-samples t-tests on Mathematics Attitude Questionnaire scores (n=30 per gr
 - [Consistent and knowledgeable use of manipulatives improves students' mathematical achievement and attitudes toward mathematics](manipulatives-improve-math-achievement-and-attitudes.md) — related
 - [The astronomy curriculum improved scientific ability in both EG and CG, with larger gains in EG](astronomy-curriculum-improves-scientific-ability-both-groups.md) — related
 - [Pre-to-post score gains were significant in both groups but significantly greater in the STEM-PBL group (d ≈ 1.02) than in the control group](stem-pbl-greater-prepost-gain-than-traditional.md) — related
+- [Positive correlations exist between use of scientific methods, ability to conduct experiments, and attitude to the learning environment in both experimental and control groups](positive-correlation-scientific-methods-experiments-environment-attitude.md) — related

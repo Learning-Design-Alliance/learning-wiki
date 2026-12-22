@@ -67,3 +67,4 @@ One-way ANCOVAs (baseline mindset covariate) comparing intervention (n = 72) and
 - [Self-reflection worsens performance and perceived self-competence for fixed-mindset learners in an experimental task (Study 2)](self-reflection-harms-fixed-mindset-performance.md) — related
 - [A growth mindset reading–writing intervention significantly enhances growth mindset beliefs in primary school children aged 10–12.](growth-mindset-reading-writing-raises-mindset-beliefs-primary.md) — related
 - [Neither the growth mindset reading–writing intervention nor the praise-for-effort intervention had a significant main effect on retention or transfer performance in primary school children.](mindset-praise-no-learning-performance-effect-primary.md) — related
+- [No significant media type or segmentation effects on Interest/Enjoyment, which was rated high across all experimental conditions](no-media-segmentation-effect-interest-enjoyment.md) — related

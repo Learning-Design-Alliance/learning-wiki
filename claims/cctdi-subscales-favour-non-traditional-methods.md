@@ -81,3 +81,4 @@ Subscale meta-analysis of CCTDI datasets using random effects model. Six subscal
 - [The intervention group outperformed the control group on all seven CCTDI subscales, including truth-seeking and analyticity](cctdi-seven-subscales-significant.md) — reports the opposite
 - [The DeepSeek-enhanced scenario-based MDT intervention group achieved significantly higher total CCTDI critical-thinking disposition scores than the CBL control group](deepseek-scenario-mdt-higher-cctdi-total.md) — related
 - [Exploratory CT domain-level associations with weekly assignment and case presentation performance are nominal and do not survive FDR adjustment](ct-domain-nominal-associations-fdr-nonsignificant.md) — related
+- [Immediately after the program, 52.1% of students exhibited truth-seeking behaviors while only 10.5% demonstrated open-mindedness among the critical thinking disposition subdimensions](ctd-subdimension-distribution-posttest.md) — related

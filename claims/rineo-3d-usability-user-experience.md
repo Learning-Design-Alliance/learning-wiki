@@ -69,3 +69,4 @@ Mann Whitney comparison of 3D UEQ attractiveness between controls and paediatric
 - [Against the UEQ benchmark, attractiveness, novelty, perspicuity, and stimulation scored excellent and dependability and efficiency scored good](esnpnsd-ueq-benchmark-comparison.md) — related
 - [Students rated the HoloLens 2 above average on the System Usability Scale (mean 79.4)](hololens-sus-79-above-average-usability.md) — related
 - [RiNeo MR is a proof-of-concept whose effectiveness for learning outcomes has not yet been validated against manikin-based training](rineo-proof-of-concept-effectiveness-untested.md) — related
+- [Students rated MR mode experiences more positively than VR mode on most intrinsic motivation, self-efficacy, and user-experience survey items](mr-mode-higher-affective-ratings.md) — related

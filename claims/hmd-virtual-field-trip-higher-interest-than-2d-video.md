@@ -58,3 +58,4 @@ Independent-samples t-test (Hypothesis 3) on the interest scale; the article's s
 - [Overall satisfaction with the virtual tour did not differ significantly by participation medium (HMD, Desktop mode, or YouTube)](no-satisfaction-difference-by-medium.md) — reports the opposite
 - [Self-rated interest in VR for learning rose from pretest to posttest in the full sample while exploring an educational VR environment via HMD](vr-hmd-increases-situational-interest-in-vr-learning.md) — related
 - [FVR-based cultural learning produces significantly higher cultural literacy than video learning media in elementary students](fvr-improves-cultural-literacy-vs-video.md) — related
+- [No significant media type or segmentation effects on Interest/Enjoyment, which was rated high across all experimental conditions](no-media-segmentation-effect-interest-enjoyment.md) — reports the opposite

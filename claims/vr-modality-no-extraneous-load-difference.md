@@ -64,3 +64,4 @@ ANCOVA on extraneous cognitive load in the VR modality experiment, controlling f
 - [Cognitive load does not differ between free-movement and seated VR conditions](cognitive-load-no-difference-vr-conditions.md) — related
 - [Multimedia learning principles are almost exclusively tested in traditional environments; only five VR studies and no AR studies exist](vr-ar-principle-testing-gap.md) — related
 - [The recall disadvantage of multisensory VR is attributed to undesired cognitive load from manually handling low-cost VR goggles and the olfactory stimulus](vr-goggle-handling-undesired-cognitive-load.md) — reports the opposite
+- [A minimalistic VR environment and an authentic, highly realistic VR environment produced no significant difference in extraneous cognitive load in secondary vocational VR training](vr-realism-no-cognitive-load-difference.md) — related

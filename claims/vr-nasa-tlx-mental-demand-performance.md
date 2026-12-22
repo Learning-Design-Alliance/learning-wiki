@@ -72,3 +72,4 @@ NASA-TLX experienced-performance subscale comparison between groups using the Wi
 - [VR-trained students reported mixed workload profiles: less temporal demand but more mental demand, physical demand, and effort than controls, none statistically significant](vr-mixed-nasa-tlx-workload-profile.md) — related
 - [Experienced welders scored higher than novices on welding quality when using a VR welding simulator](experienced-welders-outscore-novices-vr-simulator.md) — related
 - [Perceived workload did not differ significantly between novice and expert firefighters, though the difference in mental demand approached significance with experts higher](vr-workload-no-group-difference.md) — related
+- [VR elicited significantly higher frustration than the physical lab, attributed to navigation challenges and motion discomfort](vr-higher-frustration-composite-lab.md) — related

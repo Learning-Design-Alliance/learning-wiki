@@ -50,3 +50,4 @@ Pre-test comparisons on 167 students: self-regulated learning gave chi-square = 
 - [At the beginning of the experiment the experimental and control groups showed no significant differences in integrative collaboration](no-baseline-differences-integrative-collaboration.md) — a narrower finding that bears on this claim
 - The three intervention sub-groups did not differ significantly on pre-matriculation at-risk characteristics — related
 - [The control group showed no test effect, and pre-test knowledge did not differ between treatment groups or genders.](no-test-effect-control-group.md) — related
+- [The experimental group scored significantly higher than the control group on the posttest of self-directed learning](chatbot-posttest-between-group-difference.md) — related

@@ -54,3 +54,5 @@ Repeated-measures ANOVA comparing 40 experimental and 40 control Spanish B1 stud
 - [Posttest achievement scores of the mobile-application group were significantly higher than the control group (t(50) = 4.09, p < .001, d = 1.135)](mobile-vp-posttest-ttest-difference.md) — related
 - [Experimental-group participants held predominantly positive attitudes toward voice-message WhatsApp practice](positive-attitudes-whatsapp-voice-practice.md) — related
 - [EFL learners practicing via voice messages on WhatsApp significantly outperformed text-message peers on an oral post-test](whatsapp-voice-messages-outperform-text-verbal-interaction.md) — a narrower finding that bears on this claim
+- [During the formative stage the experimental group was taught grammar by the proposed chatbot-based methodology while the control group was taught traditionally](formative-stage-chatbot-versus-traditional-instruction.md) — related
+- [EFL learners using an interactive WhatsApp chatbot for three weeks outperformed control-group learners on reading comprehension post-test and delayed post-test](whatsapp-chatbot-reading-comprehension-outperformed-control.md) — related

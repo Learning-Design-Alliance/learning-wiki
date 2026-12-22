@@ -48,3 +48,4 @@ Lag-sequential analysis of the coded dialogue transcripts found that student–c
 - [Learner-chatbot EFL writing interaction follows two dominant behavioural loops: a Revision Loop and a Chat Loop](penny-revision-and-chat-loops.md) — a narrower finding that bears on this claim
 - [Sequential patterns of online PBL interactions predict final grades with higher explanatory power than interaction frequencies](sequence-patterns-beat-frequencies-pbl-grades.md) — related
 - [Peer facilitators show two distinct talk-turn patterns: behaving like students or like a classroom authority figure](peer-facilitator-two-talk-turn-patterns.md) — related
+- [The chatbot method showed no advantage for skills students already possessed at a high level (initiating, greeting, closing a dialogue)](chatbot-no-gain-on-high-baseline-skills.md) — related

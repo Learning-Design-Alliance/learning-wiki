@@ -124,3 +124,4 @@ Within the same advantages synthesis, the review cites one reviewed study report
 - [VR and AR interventions in higher education science programs span the academic crossing, from introductory courses to advanced laboratory work](vr-ar-applied-across-academic-stages.md) — related
 - [Students in a VR lab with an attentional guidance mechanism achieve higher academic performance than students in a VR lab without it](vr-attentional-guidance-higher-academic-performance.md) — a narrower finding that bears on this claim
 - [VR laboratories enhance learning experiences and knowledge levels, and can match traditional laboratory outcomes](vr-laboratories-enhance-learning.md) — a narrower finding that bears on this claim
+- [The authors conclude VR technology holds significant potential for improving cognitive outcomes and motivation in STEM education](vr-potential-stem-cognitive-outcomes-motivation.md) — related

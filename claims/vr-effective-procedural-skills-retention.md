@@ -74,3 +74,4 @@ The review's cross-study synthesis, drawing on Blonsky et al. (multicenter RCT, 
 - [Most dental students judge VR and manikin training equally helpful for consolidating theoretical knowledge](both-methods-equal-knowledge-consolidation.md) — related
 - [Early adopters use immersive VR simulation primarily to teach cognitive skills, with psychomotor skill teaching limited by haptic technology](vr-simulation-teaches-cognitive-skills-limited-psychomotor.md) — related
 - [Virtual reality improved both clinical skills and theoretical knowledge in all reviewed implantology studies](vr-implantology-improvement.md) — a narrower finding that bears on this claim
+- [Immersive environments such as virtual and augmented reality enhance knowledge retention in practical disciplines, particularly through surgical simulations and 3D prototyping](immersive-vr-ar-enhance-retention-practical-disciplines.md) — a broader claim this one bears on

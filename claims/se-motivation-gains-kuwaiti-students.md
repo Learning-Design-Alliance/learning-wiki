@@ -106,3 +106,4 @@ Follow-up paired t-tests showed a significant change in pressure/tension for Kuw
 - [Kuwaiti and American students perceived SE positively, preferring it to traditional PE across five themes including social aspects and peer tutoring](se-student-perceptions-five-themes.md) — related
 - [The Sport Education Model group scored significantly higher than the control group on all three intrinsic motivation dimensions after the intervention](sem-intrinsic-motivation-posttest-advantage.md) — related
 - [Motivation and autonomy were consistently higher in Sport Education seasons, while discipline-related variables showed no differences between models](se-higher-motivation-autonomy-no-discipline-differences.md) — related
+- [Perceived motivation did not show direct effects on learning outcomes, contrary to the expectations of the CAMIL model](vr-motivation-no-direct-learning-effect.md) — related

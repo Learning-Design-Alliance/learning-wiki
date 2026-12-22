@@ -51,3 +51,4 @@ The article reports this result from its own lab's study (Okonkwo and Vassileva 
 - [Animated personas produce better learning than static ones, and agent voice contributes significantly to learning](animated-persona-and-voice-effects.md) — related
 - [Including videos of the students' own human teacher giving motivational feedback was more effective than an animated pedagogical agent and improved homework completion rates](teacher-videos-beat-pedagogical-agent-motivation.md) — related
 - [Blended-group students reported that the model stimulated their interest in learning biochemistry](wechat-tbl-flipped-stimulated-interest.md) — related
+- [Embedding a parsimonious non-interactive animated pedagogical agent in an instructional video does not significantly improve primary school pupils' retention or transfer performance](pa-no-learning-effect-primary.md) — related

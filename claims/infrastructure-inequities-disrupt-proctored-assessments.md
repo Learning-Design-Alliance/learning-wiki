@@ -84,3 +84,4 @@ Review synthesis of Maboe and Tomas's (2023) qualitative study (n = 17) in South
 - [Unreliable internet connectivity, power outages, and outdated hardware disrupted AI-assisted ESL instruction in under-resourced schools](infrastructure-barriers-ai-esl-pakistan.md) — related
 - [Uneven access to electricity, internet connectivity, and affordable devices constrains generative AI adoption in LMIC education, as illustrated by reported Honduran school infrastructure deficits](lmic-infrastructure-deficits-constrain-ai-adoption.md) — related
 - [Personal device access is the strongest differentiator of digital reading behaviors](device-access-differentiates-digital-reading-behaviors.md) — related
+- [Metaverse implementation gaps reveal inequalities: developed-economy universities adopt advanced solutions while peripheral-region institutions face technical and training limitations](metaverse-digital-divide-higher-education.md) — a broader claim this one bears on

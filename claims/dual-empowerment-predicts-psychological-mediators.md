@@ -62,3 +62,4 @@ T2 structural mediation model (N = 216) testing H5–H7; the article reports DE 
 - [Daily automated feedback did not affect intrinsic motivation, effort, or procrastination in daily process data](daily-feedback-no-effect-motivation-effort-procrastination.md) — related
 - [Reflective goal-setting produced no significant growth in self-regulated learning, grit, resilience, engagement, or well-being, and did not mediate the performance effects](no-mediation-srl-grit-resilience-engagement.md) — related
 - [Psychological resilience is positively correlated with, and positively predicts, positive academic emotions in urban primary school students](resilience-positively-predicts-positive-academic-emotions.md) — related
+- [Immersion enhances learning effectiveness through dual-path synergistic effects of flow state and intrinsic motivation in VR gamification teaching](immersion-dual-path-flow-intrinsic-motivation-vr.md) — related

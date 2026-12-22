@@ -47,3 +47,4 @@ Treatment comparison model in the same HLM analysis of 515 students compared sim
 ## Related Claims
 - [Shorter modelling treatments produce larger achievement effects than semester-length treatments](shorter-modelling-treatments-larger-effects.md) — related
 - [Replacing one week of a physical biology lab with an accurate computer simulation raises posttest scores by about 1.59 SD over a control lab in undergraduate enzyme-kinetics instruction](simulation-week-raises-biology-lab-posttest-1-59-sd.md) — related
+- [Procedural accuracy was comparable between VR and physical lab conditions](vr-comparable-procedural-accuracy-composite-lab.md) — related

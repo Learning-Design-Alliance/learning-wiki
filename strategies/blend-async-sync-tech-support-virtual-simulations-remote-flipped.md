@@ -74,6 +74,7 @@ The article recommends that institutions delivering remote education mix asynchr
 - [Add synchronous in-person-like interactions to web-based continuing education](add-synchronous-interaction-web-based-continuing-education.md)
 - [Combine asynchronous individual sessions with synchronous facilitated group sessions, with human support available on demand, in online competency programs](combine-async-sync-human-support-online-programs.md)
 - [Post-pandemic teaching recommendations: recorded videos, online flexibility for part-time students, weighted continuous assessment, and small interactive face-to-face classes](post-pandemic-teaching-recommendations-statistics.md)
+- [Use interactive online tools (interactive video lectures, virtual laboratories, AR/VR, chatbots, forums, online conferences) to provide education access in remote regions](interactive-tools-strategy-remote-access.md)
 
 ## Examples
 -

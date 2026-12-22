@@ -62,6 +62,7 @@ The review identifies three primary ethical concerns—data privacy and security
 - [Teach AI ethics through real-life case studies covering bias, privacy, consent, transparency, and automation bias](ai-ethics-case-based-curriculum-topics.md)
 - [Responsible-AI design choices: subgroup calibration checks, teacher override dashboard, and no live generative AI in student-facing feedback](responsible-ai-design-choices-aimas8.md)
 - [Counter algorithmic bias with representative training datasets and continuous algorithm auditing](bias-mitigation-representative-datasets-auditing.md)
+- [Policy and practice strategies for ethical, equitable integration of AI chatbots in schools](ai-chatbot-school-integration-policy-strategies.md)
 
 ## Examples
 -

@@ -58,3 +58,4 @@ Post hoc psychometric analysis of the 20 final exam items: "KR-20 = 0.63 for the
 - [Lab-course takers entered and left the course with higher content ability, but taking the lab did not interact with this ability gap](lab-students-higher-ability-no-interaction.md) — related
 - [Physics graduate students benchmark an average MCS score of 83% with KR-20 of 0.87](mcs-graduate-student-benchmark.md) — related
 - [Both versions of DIRECT are reliable and valid for assessing DC circuit conceptual understanding](direct-reliable-and-valid.md) — related
+- [The chatbot usability questionnaire and course tests showed high reliability in this study](chatbot-study-instruments-reliability.md) — related

@@ -72,3 +72,4 @@ Random-effects meta-analyses of 9 studies for satisfaction and 8 for confidence 
 - [VP training adds no measurable benefit over standard training for general self-efficacy in nursing students](vp-no-added-effect-general-self-efficacy.md) — related
 - [VR medical education does not significantly improve self-efficacy (g = 0.46, ns)](vr-education-self-efficacy-not-significant.md) — reports the opposite
 - [General self-efficacy did not improve significantly after the IVR refresher](hmd-vr-no-significant-self-efficacy-change.md) — related
+- [Self-efficacy significantly decreased after IVR training despite performance gains](self-efficacy-decreased-after-ivr-training.md) — reports the opposite

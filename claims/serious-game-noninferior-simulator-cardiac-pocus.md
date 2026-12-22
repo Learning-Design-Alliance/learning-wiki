@@ -60,3 +60,4 @@ Randomized controlled non-inferiority trial with 97 analyzed medical students ra
 - [Video demonstration teaching of paediatric abdominal examination is non-inferior to bedside tutorial teaching within a 10% margin on all assessed clinical examination domains](video-noninferior-bedside-paediatric-examination.md) — related
 - [Simulation-based POCUS training mostly produced outcomes without significant difference from traditional teaching](simulation-pocus-training-comparable-traditional.md) — related
 - [Tele-mentoring POCUS instruction matched in-person teaching and outperformed hands-on-free web-based training](tele-mentoring-pocus-instruction-comparable-in-person.md) — related
+- [Eight days of immersive Beat Saber VR training significantly improves eye–hand coordination and its accuracy (TPED) in amateur e-athletes](vr-beat-saber-training-improves-ehc-tped-esports.md) — related

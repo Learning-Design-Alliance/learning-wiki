@@ -47,6 +47,7 @@ The review recommends that future research combine eye tracking with other fine-
 - [Triangulate physiological data with other CSCL data streams ( such as video or logfile traces ) to uncover otherwise unidentifiable psychophysiological reactions](triangulate-physiological-data-with-video-or-logs.md)
 - [Combine LMS log data with self-reports or other measures, since LMS data alone reflects only a uni-dimensional aspect of engagement](combine-lms-data-with-self-reports.md)
 - [Use multimodal data and time-sensitive analyses to capture situational motivational processes](multimodal-data-time-sensitive-analyses-motivation.md)
+- [Use webcam eye tracking to study learning behavior in authentic online learning environments instead of the laboratory](webcam-eye-tracking-authentic-online-environments-strategy.md)
 
 ## Examples
 -

@@ -53,3 +53,4 @@ Physiological analysis of EDA and ECG data collected from the 87 participants du
 - [Higher physiological synchrony relates to less monitoring with positive valence](synchrony-negative-predictor-positive-valence.md) — related
 - [Physiological arousal is higher in sessions where the task is perceived as less difficult at the end](higher-eda-when-task-perceived-easier-at-end.md) — related
 - [Higher task difficulty ratings before and after collaborative tasks predict higher physiological arousal, while task understanding does not](task-difficulty-predicts-physiological-arousal.md) — related
+- [VR elicits higher overall affective arousal than AR, with EDA showing a significant technology main effect and both media showing a rise-then-fall phase pattern](vr-higher-eda-arousal.md) — related

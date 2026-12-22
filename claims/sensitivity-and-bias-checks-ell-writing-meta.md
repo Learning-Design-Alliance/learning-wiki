@@ -128,3 +128,4 @@ Publication bias assessment using funnel plots, trim-and-fill, and Egger's regre
 - [Publication bias inflates the pooled SA and PA effects; bias-adjusted estimates are 0.343 (SA) and 0.406 (PA)](publication-bias-in-sa-pa-meta-analysis.md) — related
 - [Mean age and proportion of female students do not significantly moderate anxiety prevalence across studies, and no publication bias is detected](anxiety-prevalence-moderators-meta-regression-null.md) — related
 - [Multiple publication‐bias analyses converge on no significant publication bias in the CR‐SJT validity evidence base](cr-sjt-no-publication-bias.md) — related
+- [The VLR effect size dataset is robust to publication bias and insensitive to changes in data quantity](vlr-effect-size-robust-publication-bias.md) — related

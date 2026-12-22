@@ -53,3 +53,4 @@ This evidence comes from the study's first reported finding, a within-condition 
 - [All four preparation modalities reduced self-reported MRI anxiety, with no significant difference between conditions](all-modalities-reduce-mri-anxiety.md) — related
 - [High-school students perceived VR public-speaking training as more useful and beneficial for their future oral presentations than classroom rehearsal](students-rate-vr-training-more-useful.md) — related
 - [Three sessions of public-speaking practice, in VR or alone in a classroom, significantly reduce high-school students' self-assessed anxiety at post-training](vr-or-classroom-practice-reduces-speaking-anxiety.md) — related
+- [Repeated VR-simulated interviews with personality-differentiated virtual agents significantly reduce interview anxiety in shy college students across training sessions](vr-agent-interview-training-reduces-anxiety-shy-students.md) — related

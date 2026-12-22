@@ -46,3 +46,4 @@ Within-group Wilcoxon Signed Ranks tests on 60 experimental, 65 Control 1 and 42
 
 ## Related Claims
 - [Self-directed learning scores increased significantly within all three groups over the course](sdl-gains-significant-in-all-groups.md) — reports the opposite
+- [The experimental group scored significantly higher than the control group on the posttest of self-directed learning](chatbot-posttest-between-group-difference.md) — related

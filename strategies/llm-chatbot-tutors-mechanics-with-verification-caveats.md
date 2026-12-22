@@ -58,6 +58,7 @@ The article recommends deploying LLM-based chatbots as dynamic tutors in mechani
 - [Introduce prompt-engineering training before students use Gen AI for structured self-study techniques](prompt-engineering-training-before-gen-ai-self-study.md)
 - [Establish ethical safeguards and debrief participants when piloting LLM tools with learners](ethical-safeguards-debrief-llm-pilots.md)
 - [Safeguards for equitable and unbiased educational GAI deployment: access subsidies, bias testing, and diverse training datasets](gai-education-equity-bias-safeguards.md)
+- [Prioritize evaluation studies and effectiveness research when deploying chatbots in education](prioritize-chatbot-effectiveness-evaluation-research.md)
 
 ## Examples
 -

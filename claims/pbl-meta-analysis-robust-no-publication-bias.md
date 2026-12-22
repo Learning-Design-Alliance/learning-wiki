@@ -49,3 +49,4 @@ Sensitivity analysis by sequential omission of individual studies: after excludi
 - [The pooled PBL effect is robust to exclusion of any single study, and no publication bias is detected](pbl-pooled-effect-robust-no-publication-bias.md) — possibly the same claim (merge candidate)
 - [No single study affected the statistically significant PBL advantage in sensitivity analysis](pbl-advantage-robust-to-single-study-removal.md) — related
 - [Removing 5 heterogeneous studies leaves the PBL advantage intact (SMD 0.79) with reduced heterogeneity, and the Liu et al study most affects stability](sensitivity-analysis-pbl-pooled-smd-stable.md) — related
+- [The VLR effect size dataset is robust to publication bias and insensitive to changes in data quantity](vlr-effect-size-robust-publication-bias.md) — related

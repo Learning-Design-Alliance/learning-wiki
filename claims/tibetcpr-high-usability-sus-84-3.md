@@ -71,3 +71,4 @@ Descriptive usability assessment using the System Usability Scale administered t
 - [Usability testing with the System Usability Scale rated Termbot at an average score of 83.25, which the authors interpret as user satisfaction](termbot-sus-usability-83-25.md) — related
 - [Independent teacher ratings verified student-reported improvements, with engagement and confidence rated very high](teacher-ratings-verify-engagement-confidence-gains.md) — related
 - [VLEYE receives an average SUS score of about 85.67, corresponding to an adjective rating of about Excellent](vleye-sus-score-85-67-excellent.md) — related
+- [Participants rated the Metaverse Lanna Dance platform as acceptable and good in usability, with an average SUS score of 77](metaverse-lanna-sus-usability.md) — related

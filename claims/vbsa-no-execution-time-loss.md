@@ -51,3 +51,4 @@ Wilcoxon signed-rank tests on testing-phase times across iterations for both gro
 - [Repetitive training with the synthetic assistant produced statistically significant performance growth across successive tests, whereas the control group's growth was largely insignificant](vbsa-significant-growth-across-iterations.md) — related
 - [Novice trainees trained with a voice-based synthetic assistant achieved significantly higher performance scores than conventionally trained trainees on the third test of a hemorrhage treatment scenario](vbsa-training-improves-pscore-test3.md) — related
 - [Post-test completion time was significantly shorter in the AI-assisted training group than in the conventional group](ai-training-shorter-post-test-completion-time.md) — related
+- [Voice command and VR controller interfaces produce equivalent presence ratings in VR-based ACLS training](presence-ratings-no-difference-voice-vs-controller.md) — related

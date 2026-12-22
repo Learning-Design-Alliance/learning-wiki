@@ -95,3 +95,4 @@ Focus-group findings (Further development theme, 11 codes). Teachers cited Wi-Fi
 - [Implementation of AR/VR training in care homes depends on managerial support, physical space, screen size, Internet reliability, and headset fit](ar-vr-care-home-implementation-considerations.md) — related
 - [Implementation of immersive technologies in education faces challenges of high costs, technological literacy, and curricular integration](immersive-tech-implementation-challenges.md) — related
 - [Metaverse adoption in education and finance faces challenges including cybersecurity, legislation needs, and digital divide issues](metaverse-challenges-cybersecurity-digital-divide.md) — related
+- [VR in pharmacy education remains limited for practical skills and faces standardization, technical, and accessibility constraints](vr-pharmacy-education-limitations.md) — related

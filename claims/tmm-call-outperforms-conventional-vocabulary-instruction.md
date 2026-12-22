@@ -84,3 +84,5 @@ Quasi-experimental control-group study: 31 experimental learners used TMM softwa
 - [Eighth-grade EFL students taught reading with an Englishgame-based mobile application achieved higher reading post-test scores than students taught conventionally](ebma-improves-reading-achievement-jhs.md) — related
 - [Song-based instruction significantly improved intermediate EFL learners' vocabulary post-test scores compared with traditional instruction](songs-improve-efl-vocabulary-posttest.md) — related
 - [Both the ChatGPT-assisted and the conventionally taught groups improved significantly from pre-test to post-test](significant-prepost-writing-gains-both-groups.md) — related
+- [Omani EFL students receiving instruction through an interactive WhatsApp chatbot completed more voluntary assignments than students receiving face-to-face instruction](chatbot-higher-voluntary-task-completion.md) — related
+- [Extra interactive chatbot practice via WhatsApp produces significantly better vocabulary gains than face-to-face classes alone for intermediate EFL learners](whatsapp-chatbot-extra-practice-better-vocabulary-gains.md) — related

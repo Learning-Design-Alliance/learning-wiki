@@ -56,3 +56,4 @@ Pilot evaluation with 10 students from the same recruitment pool, run with the s
 - [CURrENT shows adequate internal consistency (Cronbach's alpha = 0.72)](current-adequate-internal-consistency.md) — related
 - [Split-half administration shows comparable performance on the 22 common items regardless of item order, supporting reliability](stpfasllong-split-half-reliability-common-items.md) — related
 - [The researcher-developed five-question SOLO test achieved a Cronbach's alpha of 0.74 in a 30-student pilot](solo-pd-test-reliability-alpha-074.md) — related
+- [The researcher-developed reading tests showed acceptable reliability across pre-, post-, and delayed post-test administrations](reading-tests-cronbach-reliability.md) — related

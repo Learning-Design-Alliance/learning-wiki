@@ -45,6 +45,7 @@ The authors recommend that university instructors consider incorporating VR in c
 ## Related Strategies
 
 - [Structure VRS sessions as group scenario drills followed by peer discussion and instructor-led debriefing](vrs-group-drills-feedback-debriefing-strategy.md)
+- [Design VR learning content to minimize perception bias when visualizing abstract content](minimize-perception-bias-vr-content-design.md)
 
 ## Examples
 -

@@ -78,3 +78,4 @@ Adjective rating scale results from the same post-test questionnaire; the articl
 - [Intervention-group participants rated the game positively on experience and usability (SUS total 71.5, SD=5.92; high positive affect, flow and immersion; PAESIS α=0.74)](reverie-user-experience-sus-geq-paesis.md) — related
 - [CBT Trainer achieved excellent usability with a mean System Usability Scale score of 82.2](cbt-trainer-sus-excellent-usability.md) — related
 - [VLEYE receives an average SUS score of about 85.67, corresponding to an adjective rating of about Excellent](vleye-sus-score-85-67-excellent.md) — related
+- [Participants rated the Metaverse Lanna Dance platform as acceptable and good in usability, with an average SUS score of 77](metaverse-lanna-sus-usability.md) — related

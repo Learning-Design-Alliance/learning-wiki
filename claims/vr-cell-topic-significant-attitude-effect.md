@@ -47,3 +47,4 @@ Attitude was measured in the experimental group before and after the researcher-
 ## Related Claims
 - [Using virtual reality in 6th-grade cell-topic teaching has a significant effect on students' academic achievement, per the authors' conclusion](vr-cell-topic-significant-achievement-effect.md) — related
 - [IBSE has a demonstrably positive impact on the affective dimensions of learning (systematic review of studies published 2015–2025)](review-ibse-positive-impact-affective-dimensions.md) — a broader claim this one bears on
+- [The study's results demonstrated a positive impact of using virtual laboratories in the study of biological disciplines](virtual-labs-positive-impact-biology-study.md) — related

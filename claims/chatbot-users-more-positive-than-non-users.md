@@ -62,3 +62,5 @@ One-way ANOVA comparing users and non-users on 5-point Likert items (3 neutral) 
 - [EFL teachers agree more on AI's perceived effectiveness and their willingness to integrate it than on perceived drawbacks for pronunciation teaching](teachers-agree-more-on-ai-effectiveness-than-drawbacks-pronunciation.md) — related
 - [Prior AI experience was associated with more favorable learning-related perceptions after P-A.I.R. engagement](pair-prior-ai-experience-moderators.md) — related
 - [The Cognitive Tutor Geometry curriculum showed no statistically significant effects on students' confidence in mathematics, perceived utility of mathematics, or attitudes toward technology](cognitive-tutor-geometry-no-attitude-effects.md) — related
+- [Participants show a high level of readiness to use chatbots for self-learning](high-student-readiness-chatbot-self-learning.md) — related
+- [AI-chatbot users did not perform significantly better than matched non-users on DOM-COR reasoning quality in open-web assessment tasks](llm-users-no-better-dom-cor-quality.md) — related

@@ -50,3 +50,4 @@ Weighted independent-samples t-tests on neural coupling (Pearson correlations be
 - [Design majors spend more time in an efficient brain-network state and switch between states more flexibly during art design idea generation](design-majors-dynamic-network-efficiency-flexibility.md) — related
 - [Design majors show greater right dorsolateral prefrontal activation during early idea generation, while non-design peers rely more on sensory, visual, and motor regions](design-training-dlpfc-vs-sensory-activation.md) — related
 - [Non-design students' creativity scores correlate with sensory-region activation, but design students' scores do not](sensory-activation-performance-correlation-nondesign-only.md) — related
+- [Students' quiz scores are positively correlated with their relevant knowledge base](vr-quiz-scores-correlate-with-knowledge-base.md) — related

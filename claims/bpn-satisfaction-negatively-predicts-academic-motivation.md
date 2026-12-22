@@ -51,3 +51,4 @@ Structural model results from PLS-SEM analysis of 699 undergraduates surveyed Ma
 - [Basic psychological need satisfaction is strongly associated with learning engagement among medical undergraduates](need-satisfaction-strongly-associated-learning-engagement.md) — reports the opposite
 - [Gender moderates the effect of basic psychological need satisfaction on academic motivation (β = −0.123, p < .001)](gender-moderates-bpn-motivation-link.md) — related
 - [Academic motivation did not directly predict academic outcomes in this sample](motivation-no-direct-effect-on-outcomes.md) — related
+- [Perceived motivation did not show direct effects on learning outcomes, contrary to the expectations of the CAMIL model](vr-motivation-no-direct-learning-effect.md) — related

@@ -72,3 +72,4 @@ In the same RHOME-VR between-subjects study, presence measured with Witmer and S
 - [VR technologies can intensify students' learning experiences toward more immersive and engaging involvement in the learning process in higher education](vr-intensifies-immersive-engaging-learning.md) — a broader claim this one bears on
 - [Engagement influences presence and immersion, with no correlation between presence and immersion](engagement-influences-presence-and-immersion.md) — related
 - [Users judge interaction with Oculus Touch controllers in VR significantly more natural than mouse-and-keyboard interaction on desktop](vr-interaction-more-natural-than-desktop.md) — related
+- [Interactive immersive VR teaching outperforms no-interaction VR and traditional video on students' sense of experience and emotion (immersion, empathy, presence)](interactive-vr-outperforms-video-on-experience-emotion.md) — related

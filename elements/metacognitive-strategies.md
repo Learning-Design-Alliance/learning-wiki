@@ -13,7 +13,7 @@ generated:
 # Metacognitive Strategies
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 17 claims (10 for, 5 mixed, 2 against) · 17 studies (6 causal, 3 theoretical, 2 quant-synthesis, 2 review, 2 associational, 1 qualitative, 1 design), `q1`–`q4` · 2 of 17 report an effect size · 16 claims rest on one study
+> **Evidence** · 18 claims (11 for, 5 mixed, 2 against) · 18 studies (7 causal, 3 theoretical, 2 quant-synthesis, 2 review, 2 associational, 1 qualitative, 1 design), `q1`–`q4` · 2 of 18 report an effect size · 17 claims rest on one study
 
 ## Description
 Metacognitive strategies are deliberate learner moves for planning, monitoring, checking, and revising thinking during learning. This element captures concrete supports for self-regulation such as confidence checks, self-questioning, and strategy review.
@@ -58,6 +58,7 @@ Metacognitive strategies are deliberate learner moves for planning, monitoring, 
 - [MS-PDCA metacognitive learning produces significantly higher improvement in the technical aspect of prospective chemistry teachers' scientific explanations than expository learning](../claims/ms-pdca-higher-technical-aspect-gain.md) [+M] — attached 2026-12-02 from Parlan et al. (2018), which proposed "MS-PDCA four-stage metacognitive learning strategy (preparing, doing, checking, assessing & following-up)"; tests this page's relationship.
 - [MS-PDCA metacognitive learning produces significantly higher improvement in the conceptual validity aspect of scientific explanations than expository learning](../claims/ms-pdca-higher-conceptual-validity-gain.md) [+M] — attached 2026-12-02 from Parlan et al. (2018), which proposed "MS-PDCA four-stage metacognitive learning strategy (preparing, doing, checking, assessing & following-up)"; tests this page's relationship.
 - [Among Indonesian senior high school students learning Distance in Solids, the geometry learning strategy infusing metacognition into the van Hiele model (GLS-MvH) produced significantly higher final geometry thinking levels than the strategy based on van Hiele learning phases alone (GLS-vH).](../claims/gls-mvh-more-effective-than-gls-vh-geometry-thinking.md) [+W] — attached 2026-12-10 from Naufal et al. (2021), which proposed "GLS-MvH: geometry learning strategy infusing metacognition into the van Hiele model"; tests this page's relationship.
+- [Metacognitive support delivered via a pedagogical agent in a flipped classroom produces statistically significantly higher self-regulation skills than no such support](../claims/pedagogical-agent-metacognitive-support-raises-self-regulation.md) [+W] — attached 2026-12-22 from Karaoğlan Yılmaz et al. (2017), which proposed "Pedagogical agent-delivered metacognitive support in flipped classroom online learning".
 
 ## Related Elements
 - [Self-Assessment](self-assessment.md)

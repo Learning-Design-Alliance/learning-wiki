@@ -54,3 +54,4 @@ Linear regression in the IVR group subsample (n = 34) predicting posttest score 
 - [Immersion in the virtual classroom did not induce unwanted negative side effects (cybersickness)](vr-immersion-no-cybersickness.md) — related
 - [Simulator sickness was low (median SSQ 1.9) with no serious adverse events](ncpr-vr-low-simulator-sickness.md) — related
 - [Motion sickness remains a disagreeable side effect of IVR serious games for a minority of participants](ivr-sgs-motion-sickness-side-effect.md) — related
+- [IVR-based instruction yields higher knowledge acquisition than traditional analog teaching in vocational retail lessons](ivr-higher-knowledge-acquisition-vet.md) — related

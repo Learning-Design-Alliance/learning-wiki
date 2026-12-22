@@ -68,3 +68,5 @@ Comparison of change scores (posttraining minus pretraining UTR) between the two
 - [UTR improved significantly within the cognitive-training group but not within the training-as-usual group](utr-within-group-improvement-intervention-only.md) — related
 - [VR table tennis training improved novices' real-world quantitative table tennis performance more than no training (d = 1.08)](vr-training-improves-real-table-tennis-quantitative.md) — related
 - [VR training improved real-world quality of table tennis skills (technique, consistency, coordination) more than no training (d = 1.10)](vr-training-improves-skill-quality.md) — related
+- [VR-trained novices achieve a higher overall table tennis test battery score than untrained controls](vr-training-higher-overall-test-battery-score.md) — related
+- [Six sessions of immersive VR training improve forehand and backhand return performance in novice table tennis players](vr-training-improves-forehand-backhand-novices.md) — related

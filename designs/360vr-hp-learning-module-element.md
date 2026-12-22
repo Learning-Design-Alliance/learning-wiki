@@ -20,7 +20,7 @@ sources:
 > **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
-A 10-minute immersive 360° video module teaching history taking (static camera) and physical examination (dynamic camera) of the head and neck, viewed through an HMD (Vive VR headset). The developers followed "The principles of designing effective instruction (Morrison et al 2013)" and report that "Worked-out samples (Renkl et al 1998) and self-explanation prompts (Chi et al 1989) were used to reinforce the VR learning." Students could review the instructor's demonstrations from a first-person perspective at any time and as many times as they wished. The video was 3840 × 2160 pixels at 30 frames/s with in-camera stitching and spherical stabilization.
+A 10-minute immersive 360° video module teaching history taking (static camera) and physical examination (dynamic camera) of the head and neck, viewed through an HMD (Vive VR headset). The developers followed "The principles of designing effective instruction (Morrison et al 2013)" and report that "Worked-out samples (Renkl et al 1998) and self-explanation prompts ([Chi et al 1989](https://doi.org/10.1207/s15516709cog1302_1)) were used to reinforce the VR learning." Students could review the instructor's demonstrations from a first-person perspective at any time and as many times as they wished. The video was 3840 × 2160 pixels at 30 frames/s with in-camera stitching and spherical stabilization.
 
 ## Design Implications
 

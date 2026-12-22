@@ -147,3 +147,4 @@ The review's synthesis of reported limitations across VR studies, naming cybersi
 - [VR has a significant effect on long-term retention compared with traditional 2-D videos](vr-significant-long-term-retention.md) — a narrower finding that bears on this claim
 - [IVR's primary benefits in higher education include enhanced skill acquisition, experiences, and learning outcomes](ivr-enhanced-skill-acquisition-experiences-outcomes.md) — related
 - [The review finds VR and AR can substantially enhance the educational experience when implemented thoughtfully](vr-ar-enhance-experience-when-thoughtful.md) — related
+- [VR in pharmacy education remains limited for practical skills and faces standardization, technical, and accessibility constraints](vr-pharmacy-education-limitations.md) — related

@@ -55,3 +55,4 @@ Semi-experimental two-group design with pre- and post-tests in four public schoo
 - [MSBLP remedial teaching produced significant gain-score differences over traditional teaching in English skills among grade-3 primary students](msblp-significant-gains-over-traditional-english-teaching.md) — related
 - [Teaching English grammar with humorous activities produced more correct quiz answers than traditional instruction in a small classroom experiment](humour-teaching-improves-grammar-quiz-results.md) — related
 - Overall grammar achievement gains were significantly higher for the instructional media group than the conventional group across all four grammar items — related
+- [Differentiated teaching of English grammar via educational interaction with a generative-AI chatbot outperformed traditional instruction in a controlled experiment with technical-university students](chatbot-differentiated-grammar-teaching-effective.md) — related

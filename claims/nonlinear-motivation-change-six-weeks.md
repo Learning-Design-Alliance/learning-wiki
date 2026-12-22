@@ -49,3 +49,4 @@ Phase 2 latent change analysis with a delayed post-test six weeks later (N = 572
 - [In a six-week within-subject study, the Empathetic PA coaching chatbot improves intention to follow and self-efficacy faster over time than the Non-Empathetic condition](empathetic-chatbot-faster-intention-selfefficacy-growth.md) — related
 - [Math self-concept declined then leveled off (U-shaped), L1 self-concept declined slightly, math interest declined while L1 interest increased across Grades 7–9](domain-divergent-motivation-trends-lower-secondary.md) — related
 - [Both interventions produced higher meaning, mastery, and autonomy than control, but lower immersion than control for RJP](user-experience-group-differences.md) — related
+- [Dynamic self-efficacy for both accuracy and speed increased linearly across the ten training repetitions](dynamic-self-efficacy-increased-across-repetitions.md) — related

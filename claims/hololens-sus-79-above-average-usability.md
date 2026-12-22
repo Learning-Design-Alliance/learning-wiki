@@ -73,3 +73,4 @@ SUS questionnaire completed by the eight HL-group students after tutorials. The 
 - [Intervention-group participants rated the game positively on experience and usability (SUS total 71.5, SD=5.92; high positive affect, flow and immersion; PAESIS α=0.74)](reverie-user-experience-sus-geq-paesis.md) — related
 - [Stressjam receives a high usability rating on the System Usability Scale](stressjam-high-sus-usability.md) — related
 - [vIS receives a higher average SUS usability score (76) than 2D video (72) and text manual (62)](vis-sus-score-76-higher-than-comparisons.md) — related
+- [The nursing VR simulation content achieved a usability score of 78.13±9.80 out of 100, rated acceptable and good](vr-nursing-simulation-usability-78-good.md) — related

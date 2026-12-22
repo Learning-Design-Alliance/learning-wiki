@@ -78,3 +78,4 @@ Theme 4 reports that unnecessary environmental elements and unintuitive controll
 - [Collaboration in VR can alleviate cognitive load, and removing collaboration vastly increased it in Cellverse](collaboration-alleviates-vr-cognitive-load.md) — a narrower finding that bears on this claim
 - [Students report distraction from learning objectives when exploring VR museums without guidance](vr-uncontrolled-exploration-distracts-from-objectives.md) — related
 - [The VRLE's design scored in hypothesized CAMIL affordance ranges, with embodied learning unexpectedly high and unrelated to knowledge test results](vrle-design-camil-affordance-scores.md) — a narrower finding that bears on this claim
+- [Higher perceived presence and realism are associated with lower extraneous cognitive load, which in turn relates to more aid use and more time spent in VR training](sem-presence-realism-lower-extraneous-load.md) — related

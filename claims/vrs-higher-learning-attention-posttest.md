@@ -77,3 +77,4 @@ IMMS total-score analysis in phase 1 showing a slight pooled pre-to-post motivat
 - [HMD-based VR does not improve total learning motivation but raises the attention and relevance sub-domains versus handout self-learning](hmd-vrp-motivation-attention-relevance.md) — related
 - [A-5E-STEM raised learning relevance, confidence, and satisfaction, whereas 5E-STEM did not differ from conventional didactic methods](a5e-stem-relevance-confidence-satisfaction-5e-stem-null.md) — related
 - [Students reported high learning satisfaction with the immersive VR experience across fondness, motivation, and resistance dimensions](vr-learning-satisfaction-high-hardware-course.md) — related
+- [VR-based instruction significantly improves at-risk students' STEM learning outcomes compared with traditional teaching](vr-improves-stem-learning-outcomes-at-risk.md) — related

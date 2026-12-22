@@ -50,3 +50,4 @@ PLS-SEM structural model for the SRL group; the f² value of presence predicting
 - [Self-reported extraneous cognitive load correlates negatively with germane load and with expected probability of success in an algebra task](extraneous-cognitive-load-correlates-negatively-with-germane-load-and-probability-of-success.md) — related
 - [Learning in IVR leads to higher extraneous cognitive load than less immersive media, and presence and agency can increase extraneous load](ivr-higher-extraneous-cognitive-load.md) — reports the opposite
 - [The VRLE's design scored in hypothesized CAMIL affordance ranges, with embodied learning unexpectedly high and unrelated to knowledge test results](vrle-design-camil-affordance-scores.md) — related
+- [Within IVR teaching, presence correlates with most CAMIL affective and cognitive factors while agency correlates only with interest and cognitive load](presence-agency-camil-correlations.md) — reports the opposite

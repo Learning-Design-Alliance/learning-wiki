@@ -56,3 +56,4 @@ Accessibility theme from the qualitative interviews with 17 NMS. One participant
 - [AI in adult education risks reinforcing existing inequalities via the digital divide, particularly for rural, low-income, and marginalized learners](ai-digital-divide-reinforces-inequality.md) — a broader claim this one bears on
 - [Students without home broadband or who rely only on a cell phone show a digital skill gap of roughly three grade levels and are less likely to plan for college](home-broadband-digital-skill-gap.md) — related
 - [During spring 2020 remote instruction, internet connectivity and hardware/software problems interfered with course participation for large shares of undergraduates](remote-covid-technology-access-problems-widespread.md) — related
+- [Accessibility was the lowest-rated quality variable because heavy audio-visual content and low-speed internet limited quick access to the modules](lms-accessibility-lowest-rating-bandwidth.md) — related

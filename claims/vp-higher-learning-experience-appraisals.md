@@ -58,3 +58,4 @@ Exit questionnaires with 15 closed questions on cognitive and affective states (
 - [Participants reported the case study format and small-group interaction were effective and engaging for learning RAI concepts](case-study-format-engagement-effectiveness.md) — related
 - [Expectations of the vast majority of workshop participants were met to a large extent or completely](quantum-workshop-expectations-met.md) — related
 - [Video-based interventions outperformed conventional teaching methods in 7 of 9 comparison studies](video-beats-conventional-surgical-teaching.md) — related
+- [A large majority of participants report higher engagement in VR training than in traditional training methods](vr-training-higher-engagement-reports.md) — related

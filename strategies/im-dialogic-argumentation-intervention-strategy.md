@@ -56,6 +56,7 @@ A implementable intervention recipe in which same-side pairs argue with a succes
 
 - [Structured Academic Controversy](structured-academic-controversy.md)
 - [Run dialogic argumentation interventions on low-affect neutral topics first, then transfer to sensitive local issues](neutral-topic-first-then-sensitive-transfer.md)
+- [Use analysis and discussion of printed chatbot dialogue transcripts in small groups as the control instrument of out-of-class practice](transcript-analysis-as-chatbot-practice-control.md)
 
 ## Examples
 -

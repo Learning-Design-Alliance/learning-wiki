@@ -75,6 +75,7 @@ The article's concluding recommendation is that one-time training is insufficien
 - [Integrate innovative digital methodological strategies with institutional professional development and technological resources](institutional-support-digital-tools-science-teaching.md)
 - [Implement gamified digital assessment with orientation, facilitator preparation, and experience monitoring](educaplay-implementation-recommendations.md)
 - [Prepare students for changing working life through technology-oriented teaching and learning combined with practical experience](technology-oriented-teaching-plus-practical-experience.md)
+- [Combine teacher training, accessible and flexible content, and collaborative inclusion-oriented pedagogical strategies to address online learning barriers](teacher-training-flexible-content-collaboration-strategy.md)
 
 ## Examples
 -

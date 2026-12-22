@@ -108,3 +108,4 @@ The review's challenges synthesis (RQ2, Table 2) codes challenges to learners (d
 - [Reported challenges of applying immersive learning environments include headset discomfort, inadequate tracking, lack of tutorials, inadequate vision, and difficulty handling equipment](ile-review-usability-challenges.md) — a narrower finding that bears on this claim
 - [Implementation of immersive technologies in education faces challenges of high costs, technological literacy, and curricular integration](immersive-tech-implementation-challenges.md) — related
 - [Uptake of immersive VR training is limited by health-related headset unsuitability while AR achieves full uptake](immersive-vr-uptake-health-limits.md) — related
+- [VR in pharmacy education remains limited for practical skills and faces standardization, technical, and accessibility constraints](vr-pharmacy-education-limitations.md) — a narrower finding that bears on this claim

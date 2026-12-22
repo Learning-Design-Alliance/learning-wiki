@@ -58,3 +58,4 @@ Independent t test on delayed post-test scores of the same 18-per-group sample; 
 - [Learning by teaching with an LLM-simulated beginner student shifts vocabulary posttest score distributions positively at three and seven days, suggesting high memory retention relative to a baseline without LLMs](cl-llm-lbt-vocabulary-retention-3-7-days.md) — related
 - [Song-based instruction significantly improved EFL learners' vocabulary retention on a delayed post-test three weeks later](songs-improve-vocabulary-retention-delayed.md) — related
 - [Metaverse-based vocabulary lessons showed significantly higher delayed retention than traditional instruction on a test taken 25 days after the post-test](mblt-vocabulary-retention-advantage.md) — related
+- [Retention of the grammatical structure was checked with a delayed post-test administered three weeks after treatment](delayed-posttest-three-weeks-retention-check.md) — related

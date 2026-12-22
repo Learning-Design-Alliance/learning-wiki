@@ -70,3 +70,4 @@ Chi-square analysis of final course grade distributions (Fig. 5); the article pr
 - [Experimental-class students earned significantly higher term paper grades than control students](discussion-week-term-paper-grades.md) — related
 - [GenAI-assisted progressive-disclosure CBL improves case-analysis performance with a large effect size](genai-progressive-disclosure-cbl-case-analysis.md) — related
 - [Students using a custom-trained ChatGPT-based chatbot scored significantly higher on a course-requirements test than students using the traditional e-learning syllabus, with a large standardized effect (Cohen's d = 1.29)](chatbot-higher-course-orientation-test-scores.md) — related
+- [GenAI-integrated instruction yields higher expert-rated design outcomes than traditional instruction in a six-week randomized illustration course](genai-integrated-instruction-higher-expert-rated-design-outcomes.md) — related

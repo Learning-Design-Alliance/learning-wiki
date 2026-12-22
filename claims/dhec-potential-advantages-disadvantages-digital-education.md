@@ -54,3 +54,4 @@ The authors' framing statement about digital education, presented without eviden
 - [Scalability and accessibility gaps persist: software systems struggle to reach under-resourced regions while robot systems face high hardware costs](tutoring-systems-scalability-gaps.md) — related
 - [Technological prerequisites such as internet access and device availability were identified only by the South African panel, with equity of education as a distal outcome](technological-prerequisites-south-african-panel-equity.md) — related
 - [Digital inequity during online-only teaching risks widening gaps of inequality for less affluent students](digital-divide-widens-inequality-online-crisis.md) — related
+- [Online learning offers flexible scheduling, access to educational content, and communication with instructors and other students via the Internet](online-learning-advantages-flexibility-access-communication.md) — a narrower finding that bears on this claim

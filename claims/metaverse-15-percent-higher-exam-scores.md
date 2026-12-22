@@ -48,3 +48,4 @@ Randomized controlled trial with 400 undergraduate students over two semesters c
 - [A gamified approach combined with a digital platform and certification improved final grades over conventional teaching in a graphic design course](gamified-platform-certification-improves-grades-vs-control.md) — related
 - [AI-empowered scenario-based simulation teaching produced higher theoretical exam scores than traditional teaching in cardiovascular disease education](ai-scenario-simulation-higher-theoretical-exam-scores-cardiology.md) — related
 - [Metaverse-enhanced learning produced 19.5% higher knowledge retention one month after course completion](metaverse-19-5-percent-knowledge-retention.md) — related
+- [Metaverse has significant potential for transforming higher education through immersive, interactive environments and digital twins](metaverse-potential-higher-education-transformation.md) — a broader claim this one bears on

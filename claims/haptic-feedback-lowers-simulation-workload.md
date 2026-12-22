@@ -67,3 +67,4 @@ Bonferroni-Holm-corrected pairwise comparisons from the same mixed ANCOVA showed
 - [No significant workload benefit of haptic-feedback training appears in the first three live OR procedures](no-haptic-benefit-first-three-or-cases.md) — related
 - [Simulation training with haptic feedback lowers residents' overall NASA-TLX workload during subsequent live robot-assisted sleeve gastrectomies performed without haptic feedback](haptic-training-lowers-live-or-workload.md) — related
 - [Resident workload is predicted by PGY level, sleep, operative time, case number, and pre-procedure anxiety in both simulated and live robotic bariatric surgery](workload-regression-predictors-pgy-sleep-time-stai.md) — related
+- [Visual-haptic feedback lowers perceived workload on the physical demand, own performance, and effort dimensions of the NASA-TLX](visual-haptic-feedback-lowers-workload-dimensions.md) — a narrower finding that bears on this claim

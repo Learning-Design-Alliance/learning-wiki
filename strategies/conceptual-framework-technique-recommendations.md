@@ -39,6 +39,7 @@ From the case study's errors and limitations — uniqueness, availability, less 
 ## Related Strategies
 
 - [Five-step C-K thinking process for creative design](ck-theory-five-step-thinking-process.md)
+- [Five-step process for educators to construct chatbots supporting student self-learning](five-step-chatbot-construction-process.md)
 
 ## Examples
 -

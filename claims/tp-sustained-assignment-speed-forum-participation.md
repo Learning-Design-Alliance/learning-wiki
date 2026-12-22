@@ -66,3 +66,4 @@ Discussion-forum participation in the treatment group over the 14-week forum per
 ## Related Claims
 - [Teaching presence enhanced listening performance: the TP group improved significantly from pre-test to post-test while the control group did not](tp-enhanced-listening-performance-gamified-efl.md) — related
 - [An unresolved debugging struggle early in the activity undermined one student's subsequent engagement, and she never submitted the second associated assignment](unresolved-debugging-derailed-multi-day-activity-engagement.md) — related
+- [Chatbot-supported blended learning increased students' assignment submissions (engagement) relative to a pre-treatment blended-learning baseline](chatbot-increased-assignment-submission-engagement.md) — related

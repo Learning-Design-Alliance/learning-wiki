@@ -62,6 +62,8 @@ The authors recommend a forward-looking agenda for the platform: conduct real-wo
 - [Integrate gamified AI assistance into the development environment to reduce the learning curve](gamified-ai-assistance-in-dev-environment.md)
 - [Future educational LLM deployments: interactive multimodal environments, collaborative teacher-AI tools, and longitudinal feedback mechanisms](llm-education-future-enhancements-strategy.md)
 - [Prioritize longitudinal, equity-focused, and comparative research on AI-driven micro-credentialing](ai-microcredential-research-agenda.md)
+- [Future Metaverse heritage platforms should add voice interaction, collaborative multi-user modes, longitudinal assessment, and broader intangible heritage content](metaverse-heritage-future-improvements.md)
+- [Future research agenda for immersive WebVR learning: longitudinal retention studies, sensor analytics, personalization, cross-cultural validation, and ethical frameworks](webvr-future-research-agenda.md)
 
 ## Examples
 -

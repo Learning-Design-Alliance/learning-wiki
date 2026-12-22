@@ -53,3 +53,4 @@ Single-blind RCT with 44 third- and fourth-year nursing students randomly assign
 - [Virtual patient simulations show mixed effects: improved diagnostic accuracy in one trial, no advantage over video teaching in another, and short-lived knowledge gains](virtual-patients-mixed-psychiatry.md) — related
 - [The web-based PFA simulation program improves nurses' problem-solving ability more than e-book self-learning (medium effect)](web-pfa-sim-improves-problem-solving.md) — related
 - [The web-based PFA simulation program improves nurses' self-leadership capacity more than e-book self-learning (medium effect)](web-pfa-sim-improves-self-leadership.md) — related
+- [VR simulation practice produced significantly higher nursing skills performance than control practice](vr-simulation-nursing-skills-performance-increase.md) — related

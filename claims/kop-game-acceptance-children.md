@@ -66,3 +66,4 @@ Self-assessment manikin ratings at T1: children "reported that overall they felt
 - [Pupils reported high enjoyment of the chess lessons and many continued playing months after the intervention ended](chess-lessons-high-pupil-enjoyment.md) — related
 - [Intervention-group participants rated the game positively on experience and usability (SUS total 71.5, SD=5.92; high positive affect, flow and immersion; PAESIS α=0.74)](reverie-user-experience-sus-geq-paesis.md) — related
 - [Playing the KOP serious game increased primary-outcome knowledge more in the intervention group than in the control group (adjusted contrast P<.001, η²=0.235)](kop-knowledge-gain-cluster-rct.md) — related
+- [Participants rated the Silver prototype as appealing but boring, and nearly half preferred a more comprehensive game covering feelings and relaxation](silver-appealing-but-boring-evaluation.md) — reports the opposite

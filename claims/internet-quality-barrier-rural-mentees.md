@@ -57,3 +57,4 @@ Content analysis of technology support call logs and delivery data from the tria
 - [Poor cellular network reception was the most common problem, with 30% of participants reporting dropped IVR calls](network-reception-dropped-calls-limitation.md) — related
 - [Mentors and mentees in remote STEM mentoring perceived different sets of challenges: mentees time management and logistics, mentors STEM content delivery and social challenges](remote-mentoring-divergent-challenges-by-role.md) — related
 - [The technology domain received the lowest Hybrid satisfaction rating, and Hybrid participants reported technological problems accessing videos due to limited internet](technology-barriers-dilute-hybrid-learning.md) — related
+- [Accessibility was the lowest-rated quality variable because heavy audio-visual content and low-speed internet limited quick access to the modules](lms-accessibility-lowest-rating-bandwidth.md) — related

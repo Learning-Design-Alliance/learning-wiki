@@ -63,3 +63,4 @@ The review's synthesis of the included studies reports that with integrated virt
 - [GRS-VR raises both intrinsic and extrinsic learning motivation relative to conventional VR](grs-vr-raises-learning-motivation.md) — a narrower finding that bears on this claim
 - [VR and AR interventions in higher education science programs span the academic crossing, from introductory courses to advanced laboratory work](vr-ar-applied-across-academic-stages.md) — related
 - [VR laboratories enhance learning experiences and knowledge levels, and can match traditional laboratory outcomes](vr-laboratories-enhance-learning.md) — a narrower finding that bears on this claim
+- [Immersion enhances learning effectiveness through dual-path synergistic effects of flow state and intrinsic motivation in VR gamification teaching](immersion-dual-path-flow-intrinsic-motivation-vr.md) — a narrower finding that bears on this claim

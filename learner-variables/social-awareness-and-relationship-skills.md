@@ -13,7 +13,7 @@ generated:
 # Social Awareness and Relationship Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 368 claims (235 show a difference, 77 mixed, 56 no difference) · 262 studies (109 causal, 52 review, 50 associational, 21 quant-synthesis, 18 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 70 of 262 report an effect size · 359 claims rest on one study
+> **Evidence** · 369 claims (236 show a difference, 77 mixed, 56 no difference) · 263 studies (109 causal, 53 review, 50 associational, 21 quant-synthesis, 18 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 70 of 263 report an effect size · 360 claims rest on one study
 
 ## Description
 Social awareness is the ability to take another person's perspective, read their feelings and understand the social norms of a setting; relationship skills are the ability to make and keep positive relationships, cooperate, communicate clearly and handle conflict. They are usually measured by parent, teacher and self-report rating scales of social-emotional competence, and by self-report scales of empathy and of how well a learner feels they fit in.
@@ -423,6 +423,7 @@ The page overlaps with [emotional intelligence](emotional-intelligence.md), whic
 - [Qualitative syntheses identify embodied perspective-taking, emotional engagement, disruption of clinical detachment, narrative power, and transfer difficulty as key themes](../claims/qualitative-themes-immersive-empathy-training.md) [~M] — measured as an outcome of the instruction studied
 - [21st-century skill sub-dimensions explained 52.4% of the variance in clinical decision-making, with career awareness the strongest independent positive predictor and social responsibility/leadership non-significant](../claims/m21css-subdimensions-explain-52-percent-decision-making-variance.md) [-M] — learners who differ on it differ in outcomes
 - [Overall 21st-century skills correlated negatively with clinical decision-making while career awareness, entrepreneurship/innovation, and social responsibility/leadership correlated positively](../claims/m21css-total-negative-career-awareness-positive-correlations-ndmi.md) [+M] — learners who differ on it differ in outcomes
+- [Lack of social interaction and emotional support in digital environments hinders online learning](../claims/socio-communicative-limits-hinder-online-learning.md) [+M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Devereux Student Strengths Assessment (DESSA)** (LeBuffe, Naglieri & Shapiro, 2012): parent or teacher rating of social-emotional competencies, including social awareness and relationship skills, from kindergarten to grade 8, with a short screening form (DESSA-mini).

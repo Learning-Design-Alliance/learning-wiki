@@ -61,3 +61,4 @@ Focused ethnography of 45 students across seven CBL sessions, using field notes,
 - [Traditional physics problems are goal-directed, narrow, disconnected, and simplistic, and elicit undesirable problem-solving behaviors in students](traditional-physics-problems-elicit-undesirable-behaviors.md) — related
 - [Group assessment scores alone cannot distinguish competent students from students who obtained answers through copying or uncomprehending help](group-scores-invalid-for-individual-inference.md) — related
 - [A minority of students used AI tools for surface-level task completion that bypassed deeper processing](minority-surface-level-ai-use.md) — related
+- [When the AI assistant generated an incorrect answer, 92% of affected students accepted it, and 61% copied and pasted the erroneous response directly into the answer field](students-accept-incorrect-ai-answers-92-percent.md) — related

@@ -72,3 +72,4 @@ Comparative intervention study of eight Brazilian trainees using twenty hours of
 - [Neurosurgical residents and experts report that simulation-based education improves technical competence and confidence](see-improves-technical-competence-confidence-neurosurgery.md) — related
 - [Evidence on transfer to clinical behavior and patient outcomes is scarce: only 2 studies reached Kirkpatrick level 3 and 1 reached level 4](transfer-and-patient-outcomes-scarce.md) — related
 - [Associations between simulator performance and previous procedural experience support experience-related construct validity rather than prediction of subsequent operative performance](simulator-experience-construct-validity-not-prediction.md) — related
+- [VR assessment predicts training transfer regardless of expertise level, though the expertise main effect itself was not significant](assessment-predicts-transfer-regardless-expertise.md) — related

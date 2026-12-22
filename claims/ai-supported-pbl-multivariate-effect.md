@@ -69,3 +69,4 @@ Estimated marginal means adjusted for prior programming experience showed the AI
 - [Instructional strategy has a statistically significant main effect on senior secondary students' achievement in algebra, with a large partial eta squared of .136](treatment-main-effect-algebra-achievement.md) — related
 - [Multivariate tests showed a statistically significant effect of instructional method on the combined FCI and CLASS outcomes for Group One, Group Two, and Overall](pbl-manova-omnibus-instructional-method-effect.md) — related
 - [Prior programming experience did not significantly affect engagement, motivation, or achievement once instructional method was accounted for](prior-programming-experience-null-multivariate-effect.md) — related
+- [VR-based instruction significantly increases at-risk secondary students' engagement in STEM learning compared with traditional instruction](vr-increases-engagement-at-risk-stem-students.md) — related

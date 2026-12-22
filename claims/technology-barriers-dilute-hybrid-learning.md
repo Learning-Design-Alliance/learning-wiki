@@ -48,3 +48,4 @@ Survey-domain comparison plus open-ended comment analysis: Hybrid participants i
 ## Related Claims
 - [Technology access problems during the COVID shift were more prevalent among minoritized students and students from lower-income households](covid-stem-tech-access-inequity.md) — related
 - [Internet access quality was a common material-access challenge, especially for rural mentees relying on cellular data](internet-quality-barrier-rural-mentees.md) — related
+- [Accessibility was the lowest-rated quality variable because heavy audio-visual content and low-speed internet limited quick access to the modules](lms-accessibility-lowest-rating-bandwidth.md) — related

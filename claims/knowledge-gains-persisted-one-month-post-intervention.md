@@ -69,3 +69,5 @@ One-month follow-up in the 45-nurse trial showed between-group differences remai
 - [Confidence declined between post-course and 6 months for flexible bronchoscopy and cortical mastoidectomy but not for rigid bronchoscopy or tracheostomy](confidence-decay-bronchoscopy-mastoidectomy-6-months.md) — a narrower finding that bears on this claim
 - [Objective anatomy knowledge scores declined slightly from pre- to post-intervention in both metacognitive awareness groups](cpssm-knowledge-slight-decline.md) — related
 - [Delayed post-test scores remained significantly higher than pre-test scores after C-IVAL, in one group with no comparison group](c-ival-long-term-gains.md) — related
+- [Students who used the iLearnTech AI chatbot retained Basic Technology content better four weeks after the intervention](chatbot-improves-retention-jss.md) — related
+- [Gymnasium students retained and continued improving knowledge at one month while comprehensive school students' scores remained at pre-test levels](school-type-retention-difference-delayed-posttest.md) — related

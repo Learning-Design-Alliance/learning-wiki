@@ -50,3 +50,4 @@ Paired-samples t-test within the 15-member experimental group using educational 
 - [The experimental group showed a significant pre-to-post gain in reading comprehension after presentation strategy instruction](experimental-group-pre-post-reading-gain.md) — related
 - [Experimental group's reading scores improved significantly from pretest to posttest under genre-based instruction](gbi-pre-post-gain-experimental-group.md) — related
 - Asymmetrical scaffolding significantly improved EFL learners' reading comprehension scores — related
+- [Experimental-group EFL learners had significantly higher reading-comprehension scores in the post-test and delayed post-test than in the pre-test](chatbot-group-significant-within-group-gains.md) — a broader claim this one bears on

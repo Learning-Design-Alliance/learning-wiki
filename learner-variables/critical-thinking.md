@@ -13,7 +13,7 @@ generated:
 # Critical Thinking
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 272 claims (201 show a difference, 39 mixed, 32 no difference) · 191 studies (104 causal, 27 review, 21 associational, 12 design, 10 quant-synthesis, 9 theoretical, 8 qualitative), `q1`–`q3` · 38 of 191 report an effect size · 270 claims rest on one study
+> **Evidence** · 275 claims (204 show a difference, 39 mixed, 32 no difference) · 192 studies (105 causal, 27 review, 21 associational, 12 design, 10 quant-synthesis, 9 theoretical, 8 qualitative), `q1`–`q3` · 39 of 192 report an effect size · 273 claims rest on one study
 
 ## Description
 Critical thinking is purposeful, reasoned evaluation: asking who is presenting information, in what context and on what evidence, considering several perspectives and kinds of evidence before drawing an inference, and using that to make decisions and solve problems. It combines a set of reasoning skills with a disposition to use them. It is often measured by questionnaires about attitudes toward critical thinking, as well as by reasoning tasks.
@@ -330,6 +330,9 @@ It draws on [metacognition](metacognition.md) (monitoring one's own reasoning), 
 - [Within-group correlations between critical-thinking disposition and emergency competence total scores were weak and non-significant in both groups](../claims/ctd-emergency-competence-weak-total-correlations.md) [-M] — learners who differ on it differ in outcomes
 - [Self-directed learning and critical thinking disposition show no independent association with comprehensive end-of-rotation instructor evaluations](../claims/sdl-ct-not-associated-instructor-evaluation.md) [-M] — learners who differ on it differ in outcomes
 - [Two further trials' skill outcomes, which could not be pooled, both favoured AI assistance](../claims/unpooled-skill-outcomes-favour-ai.md) [+M] — measured as an outcome of the instruction studied
+- [Nursing students' critical thinking disposition scores rose from pretest to posttest and two-month follow-up in one uncontrolled pre-post study of a VR-based educational program](../claims/vr-program-improves-critical-thinking-disposition-nursing.md) [+M] — measured as an outcome of the instruction studied
+- [Overall critical thinking disposition category shifted from 100% unsatisfactory at baseline to 80% satisfactory immediately after the VR program](../claims/ctd-category-shift-80-percent-satisfactory.md) [+M] — measured as an outcome of the instruction studied
+- [Total VR knowledge scores correlated positively and significantly with critical thinking disposition scores both immediately after and two months after the program](../claims/knowledge-ctd-positive-correlation.md) [+M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **California Critical Thinking Disposition Inventory** (Facione et al., 2001): learner questionnaire on attitudes and dispositions toward critical thinking.

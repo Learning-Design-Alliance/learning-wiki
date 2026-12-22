@@ -49,3 +49,4 @@ Descriptive analysis of 10-item System Usability Scale scores from 48 care home 
 - [Hand hygiene technique scores increase after AR/VR training while knowledge gains are minimal](hand-hygiene-skill-gains-knowledge-minimal.md) — related
 - [Immersive VR training decreases hand hygiene confidence from baseline while AR training improves it](immersive-vr-confidence-decrease-ar-increase.md) — related
 - [Uptake of immersive VR training is limited by health-related headset unsuitability while AR achieves full uptake](immersive-vr-uptake-health-limits.md) — related
+- [Only two of eleven reviewed studies grounded immersive hand hygiene training in pedagogical theories or concepts](few-theory-grounded-immersive-hand-hygiene-studies.md) — related

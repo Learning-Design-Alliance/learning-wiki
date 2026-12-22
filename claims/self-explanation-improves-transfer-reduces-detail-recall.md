@@ -81,3 +81,4 @@ The review reports Williams et al. (2013) college-student experiments on learnin
 - [Self-explanation during practice improves transfer to novel problems, with one experiment showing threefold better final test performance](self-explanation-improves-transfer-performance.md) — related
 - [Problem-solving transfer showed a mixed pattern: the reading and explanation groups held an advantage over the analogy group on one transfer problem, while the explanation and analogy groups performed better on the other](mixed-problem-solving-transfer-worked-example-conditions.md) — related
 - [Generating more self-explanations while studying worked-out problems improves transfer performance (the self-explanation effect)](self-explanation-effect-transfer-worked-examples.md) — related
+- [VRPST leads to better rule explanations than common self-directed preparation, with a large effect size](vrpst-better-rules-explanation.md) — related

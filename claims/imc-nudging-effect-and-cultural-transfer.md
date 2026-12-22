@@ -74,3 +74,4 @@ Authors' interpretation in the conclusions section, framed as the impact on the 
 - [Planned professions stated right after a Masterclass largely match respondents' actual later careers](imc-planned-vs-actual-career-diagonal.md) — related
 - [Interns reported enhanced skills toward a STEM career and a majority wanted to pursue particle physics research after their undergraduate degree](internship-enhanced-stem-skills-particle-physics-intent.md) — related
 - [Nudging interventions in education often have positive effects on education-related decisions](nudging-education-often-positive-effects.md) — a broader claim this one bears on
+- [The study demonstrates the effectiveness of nudging students to complete L2 learning activity](nudging-effective-for-l2-activity-completion.md) — related

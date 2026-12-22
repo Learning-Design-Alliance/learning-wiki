@@ -85,6 +85,7 @@ The article's training protocol provides a replicable sequence for simulation-ba
 - [Write laboratory tutorials as detailed step-by-step instructions students follow independently without continual instructor guidance](step-by-step-self-guided-lab-tutorials.md)
 - [Video assignment with rubric-based instructor feedback for self-reflection on clinical procedures](video-assignment-self-reflection-strategy.md)
 - [Guided-then-unassisted three-attempt simulation protocol with expert reference postures for hands-on procedural skills](guided-unassisted-three-attempt-protocol.md)
+- [Sequential prerequisite learning path with feedback at each step](prerequisite-learning-path-with-feedback.md)
 
 ## Examples
 -

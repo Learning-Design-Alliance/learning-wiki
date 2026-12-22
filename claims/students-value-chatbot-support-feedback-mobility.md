@@ -48,3 +48,4 @@ Topic-modeling analysis (LDA, pairwise distance matrix, bigram tf-idf) of 42,678
 - [Students in secondary mathematics report high acceptance of the domain-specific AI chatbot ADA across all Technology Acceptance Model dimensions](ada-high-tam-acceptance-secondary-math.md) — related
 - [Field-tested IDSA prototype received moderate usability ratings: usage enjoyment highest, design and realization lowest](idsa-usability-ratings-enjoyment-high-design-low.md) — related
 - [Learners in fully online courses reported positive perceived usefulness and perceived ease of use of both a goal-setting chatbot and a learning buddy chatbot](chatbots-positive-usefulness-ease-of-use-online.md) — related
+- [Using the positive-design referencing chatbot improved students' digital well-being](positive-design-chatbot-improved-digital-well-being.md) — related

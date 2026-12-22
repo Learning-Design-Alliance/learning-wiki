@@ -69,3 +69,6 @@ Descriptive post-intervention analysis within the experimental group (n = 102) o
 - [Students in the experimental group valued the chatbot positively across three dimensions: support, feedback, and ubiquitous ease of use](students-value-chatbot-support-feedback-mobility.md) — related
 - [Students perceived the GAI chatbot as more useful and easier to use than peer feedback and reported higher intention to use it for CPS](higher-perceived-usefulness-ease-intention-gai-chatbot.md) — related
 - [Students reported highly positive attitudes toward chatbot-assisted learning, rating speaking confidence and ease of use highest](positive-student-attitudes-chatbot-efl.md) — related
+- [Using the iLearnTech AI chatbot significantly improves junior secondary students' attitudes toward learning Basic Technology](chatbot-improves-attitude-jss.md) — related
+- [Students appreciated the ease of use and usefulness of the chatbot-based tool for improving English skills](students-appreciated-chatbot-ease-of-use-usefulness.md) — related
+- [Participants who completed VRPST report high technology acceptance across usefulness, ease of use, and behavioral intention](vrpst-high-technology-acceptance.md) — related

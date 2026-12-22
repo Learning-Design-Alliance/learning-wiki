@@ -150,3 +150,4 @@ Publication-bias assessment of the 21-study meta-analysis using a thesis-vs-arti
 - [Publication bias is unlikely to explain the pooled touchscreen learning effect](touchscreen-meta-analysis-publication-bias-unlikely.md) — related
 - [The pooled treatment effect is robust against publication bias (Fail-Safe N = 2,533; trim-and-fill adjusted CI overlaps observed CI)](publication-bias-robustness-early-disruptive-meta-analysis.md) — related
 - [Multiple publication‐bias analyses converge on no significant publication bias in the CR‐SJT validity evidence base](cr-sjt-no-publication-bias.md) — related
+- [The VLR effect size dataset is robust to publication bias and insensitive to changes in data quantity](vlr-effect-size-robust-publication-bias.md) — related

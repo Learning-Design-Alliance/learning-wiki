@@ -59,3 +59,4 @@ Self-designed satisfaction survey distributed to all 34 experimental group stude
 - [eCREST was highly acceptable to students, with acceptability higher in the integrated cohort](ecrest-high-student-acceptability.md) — related
 - [Most student respondents perceived that SDL sessions improved their performance of the specific skills practised](students-perceive-sdl-improves-practised-skills.md) — related
 - [Over 90% of final-year medical students agree that the simulated patient may die if the clinical scenario evolves in that direction](final-year-students-accept-simulated-death.md) — related
+- [Patient and doctor satisfaction were extremely high in both education groups, with VR showing higher percentages of extremely satisfied ratings](vr-education-egd-satisfaction.md) — related

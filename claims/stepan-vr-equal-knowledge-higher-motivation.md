@@ -95,3 +95,5 @@ Randomised controlled study with 66 medical students (33 per group) comparing a 
 - [Textbook-based learning transferred granular knowledge more effectively than the VR learning environment in firefighter training](textbook-beats-vr-granular-knowledge-firefighter-training.md) — reports the opposite
 - [VR laboratories enhance learning experiences and knowledge levels, and can match traditional laboratory outcomes](vr-laboratories-enhance-learning.md) — related
 - [Review reports VR simulations produced higher knowledge retention and engagement than traditional methods in a UCL science education study](vr-simulations-higher-retention-engagement-ucl.md) — related
+- [Interactive VR teaching yields higher course concentration and knowledge mastery than non-interactive VR and traditional video](interactive-vr-higher-concentration-knowledge-mastery.md) — related
+- [VR-based hand hygiene training performs at least as well as traditional lectures, with one trial showing significantly higher post-test scores for the VR group](vr-at-least-as-effective-as-lectures-hand-hygiene.md) — related

@@ -39,7 +39,8 @@ The article recommends that producers of immersive educational and training medi
 - emotional engagement with first-person narratives
 
 ## Related Strategies
-- 
+
+- [Deliver pre-procedure patient education through immersive VR to improve information recall when anxiety reduction is not the goal](vr-preprocedure-education-strategy.md)
 
 ## Examples
 -

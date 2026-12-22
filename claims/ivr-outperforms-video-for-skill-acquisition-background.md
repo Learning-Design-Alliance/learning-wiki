@@ -54,3 +54,4 @@ The review reports, citing Yoganathan et al, a randomized controlled trial in wh
 - [Video-based teaching interventions significantly improved surgical knowledge or skills in 14 of 22 included studies](video-based-surgical-education-improves-skills-14-of-22.md) — related
 - [Enactment after a lesson improves procedural knowledge and transfer in IVR but not video](media-method-interaction-enactment-ivr.md) — related
 - [IVR's primary benefits in higher education include enhanced skill acquisition, experiences, and learning outcomes](ivr-enhanced-skill-acquisition-experiences-outcomes.md) — a broader claim this one bears on
+- [IVR-based instruction yields higher knowledge acquisition than traditional analog teaching in vocational retail lessons](ivr-higher-knowledge-acquisition-vet.md) — related

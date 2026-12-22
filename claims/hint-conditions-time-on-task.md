@@ -62,3 +62,4 @@ Time-on-task analysis of session times in the randomized experiment, using Krusk
 - [Longer time on learning tasks and higher feedback-hint ratios were associated with lower normalized learning gains](time-and-hint-ratio-negatively-associated-gains.md) — related
 - [Adaptive fading of worked examples did not increase time on posttests or tutor time](adaptive-fading-no-extra-time-cost.md) — related
 - [Delivered tutoring time differed by condition, with combined > the other three conditions](fuchs-2008-combined-tutoring-more-intervention-time.md) — related
+- [Participants took significantly longer to complete the hand lay-up task in VR than in the physical lab](vr-longer-completion-time-composite-lab.md) — related

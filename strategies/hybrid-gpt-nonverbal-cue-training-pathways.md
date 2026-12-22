@@ -46,6 +46,7 @@ To mitigate the missing-cue limitation of voice-only GPT simulation, the authors
 - [Develop next-generation virtual communication-training tools that integrate natural language processing, nonverbal cue detection, and conceptual and psychological fidelity](integrate-nlp-and-multifidelity-in-virtual-tools.md)
 - [Prioritize exaggerated, easy-to-read avatar emotional expressions over lifelike realism in communication-training avatars](favor-expressive-over-lifelike-avatar-expressions.md)
 - [Add tactile/haptic feedback channels (vibration, force, thermal, vibrotactile pulsation cues) to simulation training, potentially integrated with existing AR/VR settings](haptic-feedback-simulation-strategy.md)
+- [Three-stage API prompt engineering separating session context, decision-tree state, and user utterance to control LLM-driven training dialogue](three-stage-api-prompting-llm-training-dialogue.md)
 
 ## Examples
 -

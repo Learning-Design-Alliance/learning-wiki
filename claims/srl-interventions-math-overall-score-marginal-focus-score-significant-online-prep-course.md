@@ -94,3 +94,4 @@ A second MANOVA replaced the overall score with a focus score on ten chapters ea
 - [Goal setting did not affect self-efficacy in mathematics for elementary students over eight weeks](goal-setting-no-effect-elementary-math-self-efficacy.md) — related
 - [Group-by-time interaction effects were statistically significant for all four outcome measures in repeated-measures ANOVA](flipped-simulation-group-time-interaction-significant.md) — related
 - [Correctly solved math exercises also increased significantly in the intervention group over 2 weeks while the control group showed no significant change](token-game-improved-math-correctness.md) — related
+- [Interactive online tools were more effective than traditional online tools for learning outcomes and self-assessment of higher education students studying mathematics and English](interactive-online-tools-more-effective-remote-regions.md) — related

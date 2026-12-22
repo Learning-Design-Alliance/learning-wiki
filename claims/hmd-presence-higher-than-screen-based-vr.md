@@ -53,3 +53,4 @@ Authors' interpretive discussion (type e), not a tested comparison in this study
 - [Learning in immersive VR produces higher self-reported presence, agency, location, body ownership, and embodied learning than learning via a PC screen](vr-higher-presence-agency-embodied-learning-than-pc.md) — related
 - [HMD-based VR simulation improves nursing students' post-intervention knowledge of Chemoport insertion surgery nursing more than handout self-learning](hmd-vrp-improves-nursing-knowledge-chemoport.md) — related
 - [HMD VR produces a higher sense of presence than desktop VR in the virtual ecological environment](hmd-vr-higher-presence-than-desktop.md) — a narrower finding that bears on this claim
+- [HMD VR produced significantly higher perceived presence than 3D desktop VR, confirming the immersion manipulation](hmd-higher-presence-than-desktop-vr.md) — related

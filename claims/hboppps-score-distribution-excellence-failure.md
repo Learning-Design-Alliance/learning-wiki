@@ -47,3 +47,4 @@ Chi-square comparison of the distribution of students across score sections in t
 ## Related Claims
 - [Students taught with the fully developed HBOPPPS hybrid model earned significantly higher final examination total scores than students taught with offline BOPPPS or the immature hybrid model](hboppps-higher-final-exam-total-scores.md) — a broader claim this one bears on
 - [Most students in the HBOPPPS cohort were satisfied, perceived improved learning ability, and preferred HBOPPPS over offline or online-only teaching](hboppps-student-satisfaction-and-preference.md) — related
+- [Score-segment distributions did not differ significantly between groups, though the inverted class had a higher proportion of top scores (90-100) on the quiz](inverted-classroom-score-segment-distribution.md) — related

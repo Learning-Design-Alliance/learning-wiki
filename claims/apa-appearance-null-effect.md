@@ -9,7 +9,6 @@ generated:
   at: 2026-10-16
 evidence_strength: moderate
 newest_evidence: 2009
-source_checked: 2026-10-27
 sources:
   - id: woo-2009
     resource: "https://doi.org/10.1111/j.1365-2729.2008.00299.x"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
-> **Currency** · newest study 2009 · checked against its sources 2026-10-27 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Moreno et al. (2001) found no significant difference between an iconic agent and a full expressive video-image agent on retention, transfer of learning, and participants' interest. [→ Woo 2009](#woo-2009)
@@ -60,3 +59,6 @@ Review reports Moreno et al.'s (2001) detailed comparison of two learning condit
 - [No statistically significant difference was found between planar still images and animated stereo images as visual glosses for learning preposition senses](no-difference-planar-animated-visual-glosses.md) — related
 - [Students perceived that video made the PBL scenario seem more real by providing visual cues and context absent from text](vp-pbl-video-makes-scenario-real.md) — related
 - [Undergraduate students receiving video-feedback with audible or visible instructor presence outperformed those receiving written feedback on course achievement, with no significant difference between the two video formats](video-feedback-outperforms-written-academic-achievement.md) — related
+- [Prior meta-analytic evidence indicates pedagogical agents increase learning, with female agents, human voices, and STEM topics associated with larger effects](meta-analytic-pa-learning-moderators.md) — related
+- [Embedding a non-interactive animated human-like pedagogical agent in an instructional video significantly increases primary school pupils' perceived social presence of the virtual instructor](pa-increases-social-presence-primary.md) — related
+- [Embedding a parsimonious non-interactive animated pedagogical agent in an instructional video does not significantly improve primary school pupils' retention or transfer performance](pa-no-learning-effect-primary.md) — related

@@ -49,6 +49,7 @@ The editorial describes two forward-looking practitioner and researcher directio
 - [Use advanced immersive learning technologies as research and learning tools to deliver developmentally-appropriate metacognitive scaffolding](immersive-tech-metacognitive-scaffolding-strategy.md)
 - [Pursue new research avenues on motivation that serve both the field and practitioners](motivation-research-avenues-serving-field-and-practitioners.md)
 - [Explore smartphone-enabled virtual reality as a future direction for supporting mobile game-based learning](smartphone-vr-future-direction-mgbl.md)
+- [Use the review's practical implications and future research agenda to guide VR-based instruction design and research](vr-art-appreciation-practical-implications-agenda.md)
 
 ## Examples
 -

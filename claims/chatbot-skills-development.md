@@ -62,3 +62,4 @@ Narrative synthesis in the student-advantages section of the systematic review. 
 - [High-affordance feedback tools supported accurate self-assessment while low-affordance tools hindered self-reflection](feedback-affordance-self-assessment.md) — related
 - [A review of 220 articles on personalized language learning identifies seven AI-supported benefits, including multimodal feedback, chatbot speaking practice, and real-time personalized feedback](seven-ai-benefits-personalized-language-learning.md) — related
 - [Chatbots facilitate speaking, reading, writing, vocabulary, and grammar learning, but are rarely used for listening practice and limited to argumentative writing](chatbots-facilitate-language-tasks-limited-listening-writing.md) — related
+- [The review concludes chatbots offer benefits including teaching personalization, self-learning, and real-time feedback](chatbot-benefits-personalization-self-learning-feedback.md) — related

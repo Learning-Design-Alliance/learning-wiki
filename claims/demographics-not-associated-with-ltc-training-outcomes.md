@@ -69,3 +69,4 @@ Multivariate linear regression in the 90-student study, controlling for gender, 
 - [CTDI-CV total score was significantly positively correlated with term final grade (r = 0.261)](ctdi-cv-total-score-correlates-final-grade.md) — related
 - [No significant univariate relationship existed between nurses' demographic characteristics and total QR-code acceptance score](no-univariate-demographic-acceptance-relationship.md) — related
 - [Final-tertile mean score and practice frequency independently predict exam score after adjusting for demographics](regression-tertile3-frequency-predict-exam.md) — related
+- [Knowledge scores at two months differed significantly by gender, with no significant relationship between personal characteristics and knowledge before or immediately after the program](gender-knowledge-two-month-difference.md) — reports the opposite

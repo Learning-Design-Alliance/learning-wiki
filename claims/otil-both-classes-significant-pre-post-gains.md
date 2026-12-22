@@ -58,3 +58,4 @@ Paired-samples T-test on each class (N=46 per class). Experimental class paired 
 - [Experimental group outperformed control group on post-tests in both courses](experimental-group-outperformed-control-post-tests.md) — related
 - Guessing and making-inference strategy instruction in L1 significantly improves EFL listening comprehension — related
 - [Lecture-based instruction alone produced no significant pretest-to-post-test gain in News English learning performance](lecture-only-no-significant-news-english-gain.md) — reports the opposite
+- [Listening scores showed large gains from pre-test to post-test in the experimental class after 14 weeks of ChatGPT-4-based IDLE listening practice, in one uncontrolled pre-post study](chatgpt4-idle-listening-within-group-gains.md) — related

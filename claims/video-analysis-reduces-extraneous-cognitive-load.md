@@ -54,3 +54,4 @@ Cluster-randomized controlled trial in 18 courses from 11 German secondary schoo
 - [WEI4S reduces intrinsic load and prevents the rise of extraneous load relative to control, with no significant difference in overall cognitive load](wei4s-reduces-intrinsic-load-algebra.md) — related
 - [Using tablets for video motion analysis in pendulum experiments raises secondary students' learning achievement more than traditional experimental tools, with a medium effect size](met-video-analysis-higher-learning-achievement.md) — related
 - [General cognitive load did not differ between tablet video-analysis and traditional-experiment groups](met-video-analysis-no-cognitive-load-difference.md) — related
+- [Mobile AI-powered ChatGPT post-lesson review reduces students' cognitive load](chatgpt-mobile-review-cognitive-load-reduction.md) — related

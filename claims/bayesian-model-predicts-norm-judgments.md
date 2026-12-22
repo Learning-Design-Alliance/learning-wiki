@@ -54,3 +54,4 @@ Bayesian hierarchical linear regression with a random effect per participant on 
 - [Updating degrees of norm-related belief (DKL) increased with the number of norm-consistent behaviors in Experiment 1](dkl-updating-increases-norm-consistent-behaviors.md) — related
 - [Teachers' example selections are best explained by a model that maximizes a literal learner's posterior belief while weighting the teacher's movement costs and preferences](teachers-select-examples-maximizing-literal-learner-belief.md) — related
 - [The intervention did not significantly reduce the predicted probability of reading failure](intervention-no-reduction-reading-failure-probability.md) — related
+- [The Bayesian model showed good predictive correspondence with observed data and no overfitting](bayesian-model-predictive-check-good-fit.md) — related

@@ -49,3 +49,4 @@ Sliding-window plus k-means clustering identified three dynamic neural coupling 
 - [Design majors show reduced functional connectivity in task-relevant circuits during visual artistic tasks, consistent with neural efficiency](design-majors-reduced-connectivity-neural-efficiency.md) — related
 - [Non-design students' creativity scores correlate with sensory-region activation, but design students' scores do not](sensory-activation-performance-correlation-nondesign-only.md) — related
 - [Design majors outperform matched non-design majors on visual artistic creativity task performance, with medium to large effect sizes](design-majors-higher-visual-artistic-creativity.md) — related
+- [Students' quiz scores are positively correlated with their relevant knowledge base](vr-quiz-scores-correlate-with-knowledge-base.md) — related
