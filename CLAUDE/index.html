@@ -2468,7 +2468,29 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
   page for every slot; <code>scripts/contract_view.py</code> validates them against the live page and returns decision records
   (<code>refuse</code>, <code>excluded</code>, <code>elicit</code>, <code>untested-default</code>, <code>extrapolated</code>, <code>evidence-supported-in-scope</code>). Nothing from a
   contract is written into frontmatter, and a page edit that removes a quoted passage fails
-  <code>test_contract_view.py</code>: update the fixture, not the page, unless the page was wrong.</li>
+  <code>test_contract_view.py</code>: update the fixture, not the page, unless the page was wrong. <strong>Beyond the three pilots
+  every converted principle and pattern page gets one</strong> (maintainer, 2026-12-19: no pilot review, no human review):
+  <code>scripts/draft_contracts.py</code> drafts each with one model and keeps it only when it passes the fixture tests and a
+  second model finds every item faithful to the passage it quotes; a page that fails gets none and is listed in
+  <code>eval/contracts/drafting.ndjson</code>. All are <code>review.status: unreviewed</code> and name their models under <code>drafted_by</code>.
+  Re-draft one whose page changed with <code>--pages &lt;kind/slug&gt; --redo</code>; never a pilot. <strong>Issue #717 (2026-12-19)</strong> added,
+  as optional fields: slot premise kinds and brief provenance (an unobserved value never settles a guard on an
+  observation slot), minimal sufficient premises with a counterexample, activity roles and reactive reads, claim
+  transport in composition kept apart from the workflow check, <code>menu()</code>, <code>consequences()</code> and stop kinds
+  (<code>eval/contracts/REVIEW-717.md</code> says what the pages still leave open).</li>
+<li><strong>Each claim's evidence scope is an index, never frontmatter</strong> (<code>claim-index/&lt;xx&gt;.ndjson</code>, 2026-12-19; CLAUDE.md
+  proposals 1 and 3, applied at the maintainer's request). <code>scripts/build_claim_index.py</code> (run by <code>build_indexes.py</code>,
+  <code>--check</code> in CI) writes, per claim, one row per coded study result: variable, outcome, timing, direction, design,
+  setting, duration, age, expertise, knowledge type, population band and the effect sizes the cell prints, as
+  printed (<code>claim-index/SCHEMA.json</code>). Values are the evidence cells', <code>?</code> kept; <code>population_band</code> is derived by
+  rule from the coded age and the entry's own words (<code>unknown</code> where they do not say). A cell counts for an entry
+  whose text has changed only if it was read from the full article under the same anchor or from the abstract of
+  the DOI the entry still cites (<code>build_claim_index.current</code>), and <code>code_evidence_axes.py</code> does not pay to re-code
+  those. Each new cell record names its coder (<code>coder: {model, prompt}</code>). The MCP <code>search</code> takes <code>scope</code> (claims
+  with one coded result matching every field) and <code>fetch</code> returns a claim's scope. It is a model's coding, for
+  finding and filtering, never a citation: agreement per field between two models is in
+  <code>eval/claim-index/AGREEMENT.md</code> (<code>claim_index_agreement.py</code>, <code>check_population_band.py</code>). No human-coded sample
+  is planned (maintainer, 2026-12-19: "don't worry about the human review").</li>
 <li><strong>A claim states how current it is</strong> (maintainer, 2026-10-24, after the wiki's first outside feedback:
   "there is no expiry for research but agents need to know how stale it is"). <code>scripts/add_currency.py</code>
   writes <code>newest_evidence</code> (year of the newest study cited), <code>source_checked</code> (the latest date the
@@ -2546,11 +2568,14 @@ cannot answer today, so the tool falls back to keywords, markers or regexes ther
 <ol>
 <li><strong>Expose the evidence cells per claim</strong>, in frontmatter or a compact index, recording the coder
    (model and prompt version) and an agreement check against a human-coded sample. Today the cells are
-   a model's labels with no reference, so they can find candidates but cannot be cited as evidence.</li>
+   a model's labels with no reference, so they can find candidates but cannot be cited as evidence.
+   <strong>Applied 2026-12-19 as <code>claim-index/</code></strong> (see the standing rule under <em>Evidence on claim pages</em>), with a
+   two-model agreement check in place of a human-coded sample (maintainer's decision).</li>
 <li><strong>A per-claim effect field</strong>: design variable, direction, outcome and timing.</li>
 <li><strong>A structured population field</strong> that can say post-secondary, workplace or MOOC. The cells code
    <code>L.age</code>, which says only <code>adult</code>; <code>evidence-dimensions.json</code> defines <code>population_band</code>, but no cell
-   codes it, and the claim's <code>n:</code> is free text and usually empty.</li>
+   codes it, and the claim's <code>n:</code> is free text and usually empty. <strong>Applied 2026-12-19</strong> as a rule-derived
+   <code>population_band</code> in <code>claim-index/</code>, checked against a model on samples it was not tuned on.</li>
 <li><strong>A <code>moderated_by</code> edge</strong>, so a boundary condition ("for novices only") is not found only in prose.</li>
 <li><strong>Same-study backlinks</strong> between claims split from one study, so a practice decrement and a retention
    gain from the same experiment are linked by more than a shared source entry.</li>
@@ -3689,6 +3714,7 @@ indexes with <code>python3 scripts/build_indexes.py</code>.</p>
   reverse-index.json ← generated: which pages point AT each page (see The reverse index below)
   wiki-index.json    ← generated: id + kind + title per page, for the design-spec side (see The wiki index below)
   wiki-index/        ← generated: the same page records, sharded as &lt;kind&gt;/&lt;xx&gt;.ndjson (see the standing rules)
+  claim-index/       ← generated: each claim's coded evidence scope and printed effect sizes, per study result
   evidence-scales.json ← what q3 / i2 / n= mean, as data (read by agents and by the docs hook)
   evidence-dimensions.json ← the shared dimensions of evidence and design (learner state, goal, outcome, ...)
   evidence.md        ← generated: the state of the wiki's evidence (build_evidence_report.py)
@@ -3731,6 +3757,7 @@ indexes with <code>python3 scripts/build_indexes.py</code>.</p>
     page_identity.py   ← stable `id:`/`aliases:` for the kinds design docs point at (see below)
     build_reverse_index.py ← who points at this page, as shippable data (see below)
     build_wiki_index.py ← the resolution table learning-design-spec reads (see below)
+    build_claim_index.py ← claim-index/: each claim's coded scope and printed effects (see Evidence on claim pages)
     check_evidence_markers.py ← claim citations carrying no [±~][SMW] marker (see below)
     evidence_rollup.py ← distinct-study roll-ups behind the evidence profiles and evidence.md
     add_evidence_profile.py ← the `&gt; **Evidence** ·` line on pages that cite claims
