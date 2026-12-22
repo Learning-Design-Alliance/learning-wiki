@@ -1,0 +1,490 @@
+# Contract view of principles/physical-activity.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--physical-activity
+view: principle/physical-activity
+role: principle
+revision: b198a2a9002e27a2133b8c0120399c6a6be81edd
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Age, mobility, health, space, dress and mode (in the room, remote, on a phone) decide which moves are possible
+        and safe.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Age, mobility, health, space, dress and mode (in the room, remote, on a phone) decide which moves are possible
+        and safe.
+  current_on_task_state:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - drifting
+    - already-on-task
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: For learners whose on-task behavior falls during long seated stretches (restless, drifting, slow to start the
+        next segment)
+  target_outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - persistence
+    - immediate-performance
+    - delayed-retention
+    - conceptual-understanding
+    - general-achievement
+    - motivation-affect
+    source:
+      anchor: Conditional relationship
+      quote: persistence`, measured as observed time on task
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: the evidence is about the minutes after a bout, not weeks
+  dose:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - five-minute-vigorous
+    - more-than-ten-minute-moderate-to-vigorous
+    - shorter-untested-bout
+    source:
+      anchor: Default design
+      quote: About 5 minutes of vigorous movement
+  next_task_named:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - named
+    - unnamed
+    source:
+      anchor: Conditional relationship
+      quote: followed at once by a named task
+  placement:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - between-segments
+    - during-new-material
+    - after-learning
+    - before-learning
+    source:
+      anchor: Default design
+      quote: Place the bout between two segments, not in the middle of an explanation.
+  safety_access:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - feasible-and-safe
+    - requires-modification
+    - unsafe
+    source:
+      anchor: Fitting the design to a situation
+      quote: Age, mobility, health, space, dress and mode (in the room, remote, on a phone) decide which moves are possible
+        and safe.
+  local_comparison:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - gain
+    - no-difference
+    - unknown
+    source:
+      anchor: Default design
+      quote: Every four to six weeks compare on-task counts after bouts with those in segments without one, and drop or change
+        bouts that show no difference
+  least_on_task_group:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - present
+    - absent
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: most for those who drift most
+constraints:
+  safe_participation:
+    kind: normative
+    require:
+      slot: safety_access
+      in:
+      - feasible-and-safe
+      - requires-modification
+    source:
+      anchor: Default design
+      quote: If the room or the learners' health rules out vigorous movement, use the longer moderate dose or desk-based movement
+        and record whether on-task behavior changes.
+  named_following_task:
+    kind: normative
+    require:
+      slot: next_task_named
+      in:
+      - named
+    source:
+      anchor: Conditional relationship
+      quote: followed at once by a named task
+actions:
+  place-between-segments:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - current_on_task_state
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: 'If unstated, ask: during a long seated segment, when do learners start to drift, and how many are off task
+          by then?'
+    guard:
+      all:
+      - slot: current_on_task_state
+        in:
+        - drifting
+      - slot: placement
+        in:
+        - between-segments
+      - slot: next_task_named
+        in:
+        - named
+      - slot: safety_access
+        in:
+        - feasible-and-safe
+        - requires-modification
+    source:
+      anchor: Default design
+      quote: Find the seated stretch where on-task behavior drops, and put the bout there.
+    evidence:
+    - claim: classroom-physical-activity-improves-attention
+      marker: +S
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: learner_age
+        in:
+        - child
+        - adolescent
+    - claim: energizers-improved-on-task-behavior
+      marker: +M
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: learner_age
+        in:
+        - child
+    next_observation: Observe on-task behavior in the segment that follows.
+  choose-tested-dose:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: dose
+        in:
+        - five-minute-vigorous
+        - more-than-ten-minute-moderate-to-vigorous
+      - slot: learner_age
+        in:
+        - child
+        - adolescent
+      - slot: safety_access
+        in:
+        - feasible-and-safe
+        - requires-modification
+    source:
+      anchor: Default design
+      quote: Choose one of two doses.
+    evidence:
+    - claim: classroom-physical-activity-improves-attention
+      marker: +S
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: learner_age
+        in:
+        - child
+        - adolescent
+    - claim: energizers-improved-on-task-behavior
+      marker: +M
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: learner_age
+        in:
+        - child
+    next_observation: Record on-task behavior after the bout.
+  use-fixed-transition:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: placement
+        in:
+        - between-segments
+      - slot: next_task_named
+        in:
+        - named
+    source:
+      anchor: Default design
+      quote: Use the same closing cue every time (a count-down, a breathing cycle, "feet still, eyes on the board"), and state
+        the task that starts now.
+    next_observation: Count how long the class takes to settle into the next task.
+  use-longer-or-desk-modification:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: safety_access
+        in:
+        - requires-modification
+      - slot: dose
+        in:
+        - more-than-ten-minute-moderate-to-vigorous
+    source:
+      anchor: Default design
+      quote: If the room or the learners' health rules out vigorous movement, use the longer moderate dose or desk-based movement
+        and record whether on-task behavior changes.
+    next_observation: Record whether on-task behavior changes.
+  place-after-learning-for-retention:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: target_outcome
+        in:
+        - delayed-retention
+      - slot: placement
+        in:
+        - after-learning
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep new-material segments still; put recess, PE or a walk after the lesson that introduced it, not before or
+        during
+    evidence:
+    - claim: acute-exercise-timing-memory
+      marker: ~S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: target_outcome
+        in:
+        - delayed-retention
+    next_observation: Observe delayed retention rather than treating immediate on-task behavior as retention.
+  keep-optional-for-already-on-task:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: current_on_task_state
+      in:
+      - already-on-task
+    source:
+      anchor: Default design
+      quote: 'When a condition is not met: if the group is already on task through long segments, a scheduled whole-class
+        bout has little to gain; keep it optional.'
+    next_observation: Observe whether learners choose the optional movement and whether on-task behavior changes.
+exits:
+  improved_next_segment:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local observed on-task gain in the next segment; it is not a claim about test-measured attention or achievement.
+    records:
+    - target_outcome: persistence
+      outcome_timing: immediate
+      local_comparison: gain
+  no_observed_difference:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Change or drop the bout when comparable on-task counts show no difference.
+  outcome_not_supported:
+    kind: alternate_route
+    asserts_criterion: false
+    note: If the outcome that matters is test performance rather than behavior, do not expect the bout to deliver it.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  budget_slot: local_comparison
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design
+      quote: keep only what shows a gain
+  - kind: advance-with-gap
+    source:
+      anchor: Default design
+      quote: drop or change bouts that show no difference
+  note: The page specifies comparisons every four to six weeks but does not state a general maximum number of cycles.
+diagnoses:
+- observation: More on task in the 10 minutes after a bout, no change in quiz scores
+  rivals:
+  - 'the reviews'' pattern: behavior changes, test performance does not'
+  - the quiz measures something the bout cannot reach
+  - the gain is real but the quiz comes too late
+  discriminating: Compare quiz scores on segments that followed a bout with segments that did not, at the same delay; check
+    whether the quiz aligns with the segment's content.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare quiz scores on segments that followed a bout with segments that did not, at the same delay; check whether
+      the quiz aligns with the segment's content.
+- observation: Harder to settle after the bout than before
+  rivals:
+  - the bout was too long or too exciting for this group
+  - no clear transition cue
+  - the next task was not named
+  discriminating: Run the same bout with a fixed closing cue and a named task, then a shorter bout, and count time to settle
+    each way.
+  source:
+    anchor: Observation, state and explanation
+    quote: Run the same bout with a fixed closing cue and a named task, then a shorter bout, and count time to settle each
+      way.
+- observation: The class average barely moves, but the few learners who were least on task are much more on task after the
+    bout
+  rivals:
+  - the pattern the one school study reports (largest gain for the least on-task)
+  - regression to the mean
+  - the observer watched them more closely after the bout
+  discriminating: Pick the learners to follow before the first bout, on several earlier counts rather than one, and compare
+    their counts after bouts with their counts after segments with no bout.
+  source:
+    anchor: Observation, state and explanation
+    quote: Pick the learners to follow before the first bout, on several earlier counts rather than one, and compare their
+      counts after bouts with their counts after segments with no bout.
+gaps:
+- The page establishes no schedule, no number of bouts per day and no effect on learning.
+- Shorter bouts (1 to 3 minutes of stretching) are common in practice and are untested here.
+- The page does not state a general maximum number of comparison cycles.
+- The page leaves the local criterion for an on-task gain to the design's observation and comparison.
+briefs:
+- id: full-brief
+  label: 'Invented test case: primary-school learners drift during long seated segments, a named next task is ready, a five-minute
+    vigorous bout is feasible, and immediate persistence is the target.'
+  values:
+    learner_age: child
+    setting: classroom
+    current_on_task_state: drifting
+    target_outcome: persistence
+    outcome_timing: immediate
+    dose: five-minute-vigorous
+    next_task_named: named
+    placement: between-segments
+    safety_access: feasible-and-safe
+    local_comparison: gain
+  expect:
+    place-between-segments: evidence-supported-in-scope
+    choose-tested-dose: evidence-supported-in-scope
+    use-fixed-transition: untested-default
+    use-longer-or-desk-modification: excluded
+    place-after-learning-for-retention: excluded
+    keep-optional-for-already-on-task: excluded
+- id: adult-retention-brief
+  label: 'Invented opposing test case: adult learners need delayed retention, and movement is placed after learning in a feasible
+    setting.'
+  values:
+    learner_age: adult
+    setting: workplace-clinical
+    current_on_task_state: drifting
+    target_outcome: delayed-retention
+    outcome_timing: delayed
+    dose: five-minute-vigorous
+    placement: after-learning
+    safety_access: feasible-and-safe
+  expect:
+    place-after-learning-for-retention: evidence-supported-in-scope
+    place-between-segments: excluded
+    choose-tested-dose: excluded
+    use-fixed-transition: excluded
+    use-longer-or-desk-modification: excluded
+    keep-optional-for-already-on-task: excluded
+- id: withheld-brief
+  label: Invented test case withholding learner state, outcome, dose, placement, task, safety and comparison values.
+  values: {}
+  expect:
+    place-between-segments: elicit
+    choose-tested-dose: elicit
+    use-fixed-transition: elicit
+    use-longer-or-desk-modification: elicit
+    place-after-learning-for-retention: elicit
+    keep-optional-for-already-on-task: elicit
+- id: achievement-brief
+  label: Invented test case where the expected outcome is test achievement rather than observed behavior.
+  values:
+    learner_age: child
+    setting: classroom
+    current_on_task_state: drifting
+    target_outcome: general-achievement
+    outcome_timing: delayed
+    dose: five-minute-vigorous
+    next_task_named: named
+    placement: between-segments
+    safety_access: feasible-and-safe
+  expect:
+    place-between-segments: evidence-supported-in-scope
+    choose-tested-dose: evidence-supported-in-scope
+    use-fixed-transition: untested-default
+    place-after-learning-for-retention: excluded
+    keep-optional-for-already-on-task: excluded

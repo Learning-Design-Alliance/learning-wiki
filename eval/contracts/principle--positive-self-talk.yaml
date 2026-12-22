@@ -1,0 +1,585 @@
+# Contract view of principles/positive-self-talk.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--positive-self-talk
+view: principle/positive-self-talk
+role: principle
+revision: 852c6482eb438c3f151c572e78f189e9a8f2e508
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  hard_moment:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - predictable
+    - not-predictable
+    source:
+      anchor: Conditional relationship
+      quote: For a learner whose performance or persistence falters at a predictable point in a task
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `novice` on a new skill with steps
+  task_kind:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    local: true
+    domain:
+    - motor-performance
+    - academic
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: The direct evidence is on motor and sport tasks, and stronger on novel and fine-motor ones; academic tasks are
+        a transfer.
+  task_practice:
+    dimension: learner-state
+    premise: context
+    field: learner_start
+    local: true
+    domain:
+    - novel
+    - well-learned
+    - automatic
+    source:
+      anchor: Conditional relationship
+      quote: effects were larger on novel than on well-learned tasks
+  cue_function:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - instructional
+    - motivational
+    - reframing
+    source:
+      anchor: Conditional relationship
+      quote: an instructional cue (naming what to do) and a motivational cue (sustaining effort or confidence) do different
+        jobs
+  next_action_available:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Conditional relationship
+      quote: self-talk works when it points to a next move
+  cue_credible:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - credible
+    - rejected
+    - unknown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Check that the learner believes it.
+  rehearsal_available:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Fitting the design to a situation
+      quote: How much time and support there is to teach and rehearse the cues.
+  structural_difficulty:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - absent
+    - present
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if the difficulty is structural (unclear instruction, no help available, no time), fix that rather than asking
+        the learner to talk themselves through it
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - skill-performance
+    - persistence
+    - delayed-retention
+    - general-achievement
+    source:
+      anchor: Conditional relationship
+      quote: better performance on the task (`immediate-performance`, `skill-performance`) and more continued effort (`persistence`)
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Conditional relationship
+      quote: Whether the habit lasts once prompts stop, and whether it raises learning (`delayed-retention`, `general-achievement`)
+        rather than performance on the day
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: The goal is academic writing or problem solving, `child` or `adolescent`
+constraints:
+  structural-barrier:
+    kind: normative
+    require:
+      slot: structural_difficulty
+      in:
+      - absent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: fix that rather than asking the learner to talk themselves through it
+actions:
+  identify-hard-moment:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - hard_moment
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Before writing any cue, ask the learner to recall or note, privately, what they say to themselves at the point
+          where the task goes wrong
+    guard:
+      slot: hard_moment
+      in:
+      - predictable
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Find the moment and hear the current talk first.
+    next_observation: whether they pause, what they say (if aloud, or as they report it afterwards), whether a next action
+      follows, and how the attempt turns out
+  write-instructional-cue:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_expertise
+      - task_kind
+      - task_practice
+      - next_action_available
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: A learner who does not know the next step needs an instructional cue (or the step taught)
+    guard:
+      all:
+      - slot: cue_function
+        in:
+        - instructional
+      - slot: next_action_available
+        in:
+        - available
+      - slot: task_kind
+        in:
+        - motor-performance
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: write an instructional cue that names the step
+    evidence:
+    - claim: self-talk-improves-learning-and-performance
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        all:
+        - slot: task_kind
+          in:
+          - motor-performance
+        - slot: outcome
+          in:
+          - immediate-performance
+          - skill-performance
+    - claim: process-goals-outperform-outcome-goals-for-novices
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: learner_expertise
+        in:
+        - novice
+    next_observation: whether a next action follows
+  write-motivational-or-reframing-cue:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: cue_function
+        in:
+        - motivational
+        - reframing
+      - slot: next_action_available
+        in:
+        - available
+      - slot: task_kind
+        in:
+        - motor-performance
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If they know what to do but stop, rush or freeze, write a motivational or reframing cue that keeps them going.
+    evidence:
+    - claim: self-talk-improves-learning-and-performance
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        all:
+        - slot: task_kind
+          in:
+          - motor-performance
+        - slot: outcome
+          in:
+          - immediate-performance
+          - skill-performance
+          - persistence
+    next_observation: whether a next action follows
+  check-credible-cue:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - cue_credible
+      when: before
+      reactive: false
+      source:
+        anchor: Observation, state and explanation
+        quote: Rejects the cues as fake or embarrassing
+    guard:
+      slot: cue_credible
+      in:
+      - unknown
+      - rejected
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Replace any cue the learner calls fake
+    next_observation: whether the learner calls the cue true and whether it points to a move
+  model-and-rehearse:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - rehearsal_available
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: then have the learner use their own cue on two or three practice items
+    guard:
+      slot: rehearsal_available
+      in:
+      - available
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Model it aloud, then have the learner rehearse it.
+    evidence:
+    - claim: self-talk-improves-learning-and-performance
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: task_kind
+        in:
+        - motor-performance
+    next_observation: whether the learner uses their own cue on two or three practice items
+  pair-cue-with-check:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - next_action_available
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: notice (name what is happening), cue, act
+    guard:
+      slot: next_action_available
+      in:
+      - available
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Pair each cue with a check and a next move.
+    evidence:
+    - claim: self-monitoring-improves-self-regulation
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: next_action_available
+        in:
+        - available
+    next_observation: whether a next action follows
+  embed-in-strategy:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: task_kind
+        in:
+        - academic
+      - slot: population_band
+        in:
+        - pre-k-12
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Embed it in the strategy being taught, not as a separate lesson.
+    evidence:
+    - claim: strategy-instruction-improves-writing-quality
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        all:
+        - slot: task_kind
+          in:
+          - academic
+        - slot: population_band
+          in:
+          - pre-k-12
+    next_observation: whether the learner uses a cue unprompted at two consecutive hard moments and the next action follows
+  remove-step-cue-for-expert:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - advanced
+      - slot: task_practice
+        in:
+        - automatic
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A learner whose step has become automatic drops that instructional cue rather than keeping it
+    evidence:
+    - claim: expertise-reversal-effect
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        all:
+        - slot: learner_expertise
+          in:
+          - advanced
+        - slot: task_practice
+          in:
+          - automatic
+    next_observation: Remove the cue for one run and compare; shorten to one word.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local performance or persistence observation at the stated horizon; not a claim about delayed learning.
+    records:
+    - outcome_timing: immediate
+  continue-rehearsal:
+    kind: continue
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: a learner moves to the next stage once they use a cue unprompted at two consecutive hard moments and the next
+        action follows
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: they go back a stage if they stall without using it twice running
+  note: The present evidence establishes no number of cues, no cue length, no training dose for academic tasks and no point
+    at which a cue should be dropped.
+diagnoses:
+- observation: Says the cue, but nothing changes in what they do
+  rivals:
+  - The cue names no action
+  - the learner does not know the next step
+  - the cue is not believed
+  discriminating: Ask "What does your cue tell you to do now?"; give a short probe of the step with support; ask whether the
+    cue feels true.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask "What does your cue tell you to do now?"; give a short probe of the step with support; ask whether the cue
+      feels true.
+- observation: Uses the cue in practice, freezes in the real test or performance
+  rivals:
+  - Not rehearsed under pressure
+  - anxiety higher than in practice
+  - the skill itself is not secure
+  discriminating: Compare performance on matched items in private and in a timed or watched run; rehearse with mild pressure
+    and observe again.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare performance on matched items in private and in a timed or watched run; rehearse with mild pressure and
+      observe again.
+- observation: A skilled learner gets slower or makes more errors when using step cues
+  rivals:
+  - Attention to steps that were automatic
+  - cue too long
+  discriminating: Remove the cue for one run and compare; shorten to one word.
+  source:
+    anchor: Observation, state and explanation
+    quote: Remove the cue for one run and compare; shorten to one word.
+gaps:
+- No number of cues, cue length, training dose for academic tasks or point at which a cue should be dropped.
+- Whether the habit lasts once prompts stop is not settled.
+- Whether self-talk raises delayed retention or general achievement rather than performance on the day is not settled.
+- No claim in the wiki tests positive self-talk on academic learning on its own.
+briefs:
+- id: full-brief
+  label: 'Invented test case: a novice learner on a novel sport or motor task, with a predictable hard moment, an available
+    next action, rehearsal time and immediate skill-performance as the outcome.'
+  values:
+    hard_moment: predictable
+    learner_expertise: novice
+    task_kind: motor-performance
+    task_practice: novel
+    cue_function: instructional
+    next_action_available: available
+    cue_credible: credible
+    rehearsal_available: available
+    structural_difficulty: absent
+    outcome: skill-performance
+    outcome_timing: immediate
+  expect:
+    identify-hard-moment: untested-default
+    write-instructional-cue: evidence-supported-in-scope
+    write-motivational-or-reframing-cue: excluded
+    check-credible-cue: excluded
+    model-and-rehearse: evidence-supported-in-scope
+    pair-cue-with-check: evidence-supported-in-scope
+    embed-in-strategy: excluded
+    remove-step-cue-for-expert: excluded
+- id: advanced-opposing-brief
+  label: 'Invented opposing test case: an advanced learner performing an automatic motor skill, where step cues may be redundant
+    or counterproductive.'
+  values:
+    hard_moment: predictable
+    learner_expertise: advanced
+    task_kind: motor-performance
+    task_practice: automatic
+    cue_function: instructional
+    next_action_available: available
+    cue_credible: credible
+    rehearsal_available: available
+    structural_difficulty: absent
+    outcome: immediate-performance
+    outcome_timing: immediate
+  expect:
+    identify-hard-moment: untested-default
+    write-instructional-cue: evidence-supported-in-scope
+    write-motivational-or-reframing-cue: excluded
+    check-credible-cue: excluded
+    model-and-rehearse: evidence-supported-in-scope
+    pair-cue-with-check: evidence-supported-in-scope
+    embed-in-strategy: excluded
+    remove-step-cue-for-expert: extrapolated
+- id: academic-transfer-brief
+  label: 'Invented test case: an adolescent learner doing academic writing with a predictable hard moment and a strategy to
+    which self-instruction can be attached.'
+  values:
+    hard_moment: predictable
+    learner_expertise: novice
+    task_kind: academic
+    task_practice: novel
+    cue_function: instructional
+    next_action_available: available
+    cue_credible: unknown
+    rehearsal_available: available
+    structural_difficulty: absent
+    outcome: skill-performance
+    outcome_timing: delayed
+    population_band: pre-k-12
+  expect:
+    identify-hard-moment: untested-default
+    write-instructional-cue: excluded
+    write-motivational-or-reframing-cue: excluded
+    check-credible-cue: untested-default
+    model-and-rehearse: extrapolated
+    pair-cue-with-check: evidence-supported-in-scope
+    embed-in-strategy: evidence-supported-in-scope
+    remove-step-cue-for-expert: excluded
+- id: withheld-brief
+  label: Invented test case withholding the hard moment, expertise, task, cue function, available next action, rehearsal,
+    structural difficulty and outcome.
+  values: {}
+  expect:
+    identify-hard-moment: elicit
+    write-instructional-cue: elicit
+    write-motivational-or-reframing-cue: elicit
+    check-credible-cue: elicit
+    model-and-rehearse: elicit
+    pair-cue-with-check: elicit
+    embed-in-strategy: elicit
+    remove-step-cue-for-expert: elicit

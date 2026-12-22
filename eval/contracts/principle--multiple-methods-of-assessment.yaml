@@ -1,0 +1,485 @@
+# Contract view of principles/multiple-methods-of-assessment.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--multiple-methods-of-assessment
+view: principle/multiple-methods-of-assessment
+role: principle
+revision: 3f9a7b82ca5b999caba84a7fdc27ac21e0232659
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  goal_defined:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - defined
+    - missing
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Name one goal per judgement, then decide which formats are part of it.
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    source:
+      anchor: Fitting the design to a situation
+      quote: The goal is a `complex-skill` or performance
+  first_method_likely_misleads:
+    dimension: diagnosis
+    premise: observation
+    field: discriminating_observation
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Conditional relationship
+      quote: when the learner's result on that one method depends on something other than the goal
+  second_method_available:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Fitting the design to a situation
+      quote: Who can collect and read a second kind of evidence, and how much time they have
+  methods_same_goal:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - same-goal
+    - different-goal
+    source:
+      anchor: Conditional relationship
+      quote: every method must sample the same goal
+  common_criteria:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - common
+    - different
+    source:
+      anchor: Conditional relationship
+      quote: the criteria must be common across methods
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `novice` on the goal and new to judging quality
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: young children (`child`, pre-school or early primary)
+  methods_agree:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - agree
+    - disagree
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If the methods agree, act on the result. If they disagree, do not average them
+  learner_choice_of_format:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    local: true
+    domain:
+    - offered
+    - not-offered
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Where learners choose a format, bound the choice.
+  self_peer_training:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - practised
+    - untrained
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: only after learners have practised judging against the criteria
+  response_help:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - unaided
+    - hinted
+    source:
+      anchor: Observation, state and explanation
+      quote: Correct only with a hint
+constraints:
+  same-goal-common-criteria:
+    kind: normative
+    require:
+      all:
+      - slot: methods_same_goal
+        in:
+        - same-goal
+      - slot: common_criteria
+        in:
+        - common
+    source:
+      anchor: Conditional relationship
+      quote: every method must sample the same goal
+  no-untrained-peer-final-mark:
+    kind: normative
+    require:
+      slot: self_peer_training
+      in:
+      - practised
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: do not use untrained peer grades in a final mark
+actions:
+  add-differently-demanding-second-method:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - first_method_likely_misleads
+      - methods_same_goal
+      - common_criteria
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Pair a method that depends on reading and writing with one that does not
+    guard:
+      all:
+      - slot: first_method_likely_misleads
+        in:
+        - true
+      - slot: methods_same_goal
+        in:
+        - same-goal
+      - slot: common_criteria
+        in:
+        - common
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Choose two methods per goal, rarely more than three, chosen to fail differently.
+    evidence:
+    - claim: verbal-achievement-tests-may-underestimate-via-symbolic-mismatch
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: first_method_likely_misleads
+        in:
+        - true
+    - claim: step-interview-surfaces-micro-micro-understanding
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: Record which method each decision rests on.
+  train-self-and-peer-assessment:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - self_peer_training
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Show a model of someone assessing work against the criteria
+    guard:
+      all:
+      - slot: self_peer_training
+        in:
+        - practised
+      - slot: common_criteria
+        in:
+        - common
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Add self- and peer assessment as methods only after learners have practised judging against the criteria.
+    evidence:
+    - claim: self-assessment-accuracy-is-low-without-training
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: self_peer_training
+        in:
+        - untrained
+    - claim: peer-assessment-improves-performance
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: learner_expertise
+        in:
+        - novice
+        - intermediate
+        - advanced
+        - mixed
+    next_observation: Compare the learner's judgement of two or three examples with the teacher's judgement.
+  bounded-format-choice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: learner_choice_of_format
+        in:
+        - offered
+      - slot: methods_same_goal
+        in:
+        - same-goal
+      - slot: common_criteria
+        in:
+        - common
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Offer two or three formats, each listed with what it must contain and the common criteria
+    evidence:
+    - claim: autonomy-supports-intrinsic-motivation
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: learner_choice_of_format
+        in:
+        - offered
+    - claim: learning-styles-matching-does-not-improve-learning
+      marker: -M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: learner_choice_of_format
+        in:
+        - offered
+    next_observation: Check before release that each option demands the same capability at the same level.
+  third-check-after-disagreement:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - methods_agree
+      - response_help
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: If they disagree, do not average them
+    guard:
+      all:
+      - slot: methods_agree
+        in:
+        - disagree
+      - slot: response_help
+        in:
+        - unaided
+        - hinted
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: give a short third check that removes that demand
+    next_observation: Record the demand removed and what the learner did with one hint.
+  use-single-method-when-no-risk:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: first_method_likely_misleads
+        in:
+        - false
+      - slot: second_method_available
+        in:
+        - unavailable
+    source:
+      anchor: Fitting the design to a situation
+      quote: One well-sampled method (many short items) is usually enough
+    next_observation: Check whether the correct answer is recognition alone.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Two different methods both show the goal at the criterion; this is a local criterion, not a general accuracy claim.
+    records:
+    - methods_same_goal: same-goal
+      common_criteria: common
+      methods_agree: agree
+  disagreement:
+    kind: continue
+    asserts_criterion: false
+    note: A disagreement triggers a targeted third check rather than averaging.
+  insufficient-evidence:
+    kind: unknown
+    asserts_criterion: false
+  no-second-method:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use the second method only for learners whose first result is near a decision point or out of line with their other
+      work.
+loop:
+  nontermination_possible: true
+  note: The page gives no general stop rule for repeated checks; each extra check is itself practice and changes what it measures.
+diagnoses:
+- observation: Weak written answer, strong spoken explanation of the same goal
+  rivals:
+  - Writing or reading load hides knowledge
+  - The spoken exchange added cues or help
+  - The spoken explanation is fluent but would not survive a precise question
+  discriminating: Give a written item with minimal reading load (labelled diagram, short answer) and a spoken item with no
+    prompts; ask one precise follow-up question in each.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a written item with minimal reading load (labelled diagram, short answer) and a spoken item with no prompts;
+      ask one precise follow-up question in each.
+- observation: Strong on the test, weak on the performance task
+  rivals:
+  - Recognition without use
+  - The performance adds coordination, time pressure or an unfamiliar context
+  - The performance rubric is scored more harshly
+  discriminating: Give a short performance on a familiar case; have a second marker score the performance; ask the learner
+    to talk through one decision.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a short performance on a familiar case; have a second marker score the performance; ask the learner to talk
+      through one decision.
+- observation: Correct only with a hint
+  rivals:
+  - The capability is developing
+  - The hint carried the decision
+  - The task was unclear
+  discriminating: Give a matched item unaided with clearer instructions; record the level of hint needed across two occasions.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a matched item unaided with clearer instructions; record the level of hint needed across two occasions.
+gaps:
+- No claim in the wiki tests the relationship as a whole.
+- The present evidence establishes no number of methods, no rule for combining them and no evidence that a choice of format
+  improves achievement.
+- The page gives no general threshold for when a first method is likely to mislead.
+- The page gives no general stop rule or limit for repeated third checks.
+- The page leaves the exact time cost and marker allocation for a second method unstated.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a postsecondary concept goal, a written method likely to mislead, a same-goal oral method,
+    common criteria, and trained self-assessment.'
+  values:
+    goal_defined: defined
+    knowledge_type: concept
+    first_method_likely_misleads: true
+    second_method_available: available
+    methods_same_goal: same-goal
+    common_criteria: common
+    learner_expertise: intermediate
+    population_band: postsecondary
+    methods_agree: disagree
+    learner_choice_of_format: not-offered
+    self_peer_training: practised
+    response_help: unaided
+  expect:
+    add-differently-demanding-second-method: evidence-supported-in-scope
+    train-self-and-peer-assessment: evidence-supported-in-scope
+    bounded-format-choice: excluded
+    third-check-after-disagreement: untested-default
+    use-single-method-when-no-risk: excluded
+- id: opposing-brief
+  label: 'Invented opposing test brief: a novice learner is offered bounded format choice, the goal is shared, criteria are
+    common, and motivation is observed.'
+  values:
+    goal_defined: defined
+    knowledge_type: complex-skill
+    first_method_likely_misleads: false
+    second_method_available: available
+    methods_same_goal: same-goal
+    common_criteria: common
+    learner_expertise: novice
+    population_band: pre-k-12
+    methods_agree: agree
+    learner_choice_of_format: offered
+    self_peer_training: untrained
+    response_help: unaided
+  expect:
+    bounded-format-choice: refuse
+    add-differently-demanding-second-method: refuse
+    train-self-and-peer-assessment: refuse
+    third-check-after-disagreement: refuse
+    use-single-method-when-no-risk: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the goal, learner, method relation, criteria, available time, observations and choice.
+  values: {}
+  expect:
+    add-differently-demanding-second-method: elicit
+    train-self-and-peer-assessment: elicit
+    bounded-format-choice: elicit
+    third-check-after-disagreement: elicit
+    use-single-method-when-no-risk: elicit
+criterion:
+  match:
+  - methods_same_goal
+  - common_criteria
+  values:
+    methods_same_goal:
+    - same-goal
+    common_criteria:
+    - common
+  source:
+    anchor: Conditional relationship
+    quote: every method must sample the same goal

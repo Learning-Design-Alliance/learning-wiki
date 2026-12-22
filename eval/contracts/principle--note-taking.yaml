@@ -1,0 +1,378 @@
+# Contract view of principles/note-taking.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--note-taking
+view: principle/note-taking
+role: principle
+revision: 8ab3a452d3f8aa9e3c13364f4759eef6e0ff59bb
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: For a learner meeting a dense stream of new material (`novice` or `intermediate` on this content, whatever their
+        general study skill)
+  note_state:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - transcribes
+    - captures-little
+    - selective
+    source:
+      anchor: Fitting the design to a situation
+      quote: A learner who transcribes, or captures little, needs an outline, modelling and pauses; a learner whose notes
+        already catch the main points needs only a purpose and a review routine.
+  stream_control:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - cannot-pause
+    - can-pause-or-replay
+    source:
+      anchor: Fitting the design to a situation
+      quote: Live speech the learner cannot pause, a video they can pause, and a text they can reread need different supports.
+  review_time:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      state: assumption
+      note: The page states what to do when there is no time for review, but does not specify a source passage that establishes
+        whether review time is available or unavailable as a brief value.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - conceptual-understanding
+    - delayed-retention
+    source:
+      anchor: Conditional relationship
+      quote: are expected to produce better `immediate-performance`, `conceptual-understanding` and `delayed-retention` on
+        that material
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `child` (primary) or `adolescent` with little note-taking experience
+  purpose_stated:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - stated
+    - unstated
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Tell learners what the notes are for, before the stream starts.
+entry:
+  all:
+  - slot: purpose_stated
+    in:
+    - stated
+  - slot: outcome
+    in:
+    - immediate-performance
+    - conceptual-understanding
+    - delayed-retention
+actions:
+  provide-guided-notes:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: false
+    observation:
+      reads:
+      - expertise
+      - note_state
+      - population_band
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: 'If unstated, ask: give a 5-minute segment and look at the notes. Do they hold the main points, in whose words,
+          and is anything wrong?'
+    guard:
+      any:
+      - slot: expertise
+        in:
+        - novice
+        - intermediate
+      - slot: note_state
+        in:
+        - transcribes
+        - captures-little
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Start with guided notes for learners new to the content or to note-taking.
+    evidence:
+    - claim: guided-notes-improve-note-accuracy
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+        - intermediate
+    next_observation: look at the notes. Do they hold the main points, in whose words, and is anything wrong?
+  prompt-selective-restatement:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: false
+    observation:
+      reads:
+      - note_state
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: At each pause, or at the end, ask for one or two sentences in the learner's own words
+    guard:
+      all:
+      - slot: purpose_stated
+        in:
+        - stated
+      - slot: outcome
+        in:
+        - immediate-performance
+        - conceptual-understanding
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Ask for restatement, not copying.
+    evidence:
+    - claim: self-explanation-improves-conceptual-understanding
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+        - immediate-performance
+    next_observation: what the main point was, and why a step or claim follows
+  review-by-retrieval:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: false
+    observation:
+      reads:
+      - review_time
+      - outcome
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Learners cover the notes (or the right-hand column of a Cornell page), answer the questions or headings in
+          the margin from memory, then check and correct the notes.
+    guard:
+      all:
+      - slot: review_time
+        in:
+        - available
+      - slot: outcome
+        in:
+        - delayed-retention
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Review by recalling from the notes within a day or two, not by rereading them.
+    evidence:
+    - claim: retrieval-practice-improves-retention
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - delayed-retention
+    next_observation: one recall review from covered notes and retest a matched item
+  withdraw-outline:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    observation:
+      reads:
+      - note_state
+      - expertise
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: 'move a learner to the next stage when their notes capture most key points on the key (a proposal: about four
+          in five) on two consecutive sessions'
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+        - intermediate
+        - advanced
+      - slot: note_state
+        in:
+        - selective
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Withdraw the outline across sessions.
+    next_observation: their notes capture most key points on the key
+exits:
+  notes-ready:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local note-capture criterion, not a claim that the material was understood.
+    records:
+    - note_state: selective
+  no-review:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Treat the notes as an encoding activity only.
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if there is no time for review (step 6), say so and treat the notes as an encoding activity only
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  budget_slot: review_time
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 'move a learner to the next stage when their notes capture most key points on the key (a proposal: about four
+        in five) on two consecutive sessions'
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: move back a stage if a dense or unfamiliar topic drops them below that
+  note: The arc, the timings and the threshold are untested proposals.
+diagnoses:
+- observation: Notes are long and close to verbatim
+  rivals:
+  - Transcribing because the pace leaves no time to select
+  - No criteria for what matters
+  - A belief that complete notes are good notes
+  - Typing speed invites copying
+  discriminating: Slow the stream or add a pause and see whether the notes become selective; ask the learner to mark the three
+    most important lines and explain why.
+  source:
+    anchor: Observation, state and explanation
+    quote: Slow the stream or add a pause and see whether the notes become selective; ask the learner to mark the three most
+      important lines and explain why.
+- observation: Notes are sparse
+  rivals:
+  - Already knows the material
+  - Lost the thread
+  - Cannot write fast enough
+  - Is relying on slides arriving later
+  discriminating: Ask two recall questions on the segment without notes; ask what they would need to add for next week's task.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask two recall questions on the segment without notes; ask what they would need to add for next week's task.
+- observation: Guided-notes blanks are filled correctly, but the learner cannot explain the ideas
+  rivals:
+  - The blanks were filled by matching words from slides
+  - The outline did the selecting
+  - The learner was listening only for blanks
+  discriminating: Ask for a one-sentence restatement of a section without the handout; compare with a section that had no
+    blanks.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for a one-sentence restatement of a section without the handout; compare with a section that had no blanks.
+gaps:
+- The present evidence establishes no blank density, pause interval, review delay or hand-over criterion for note-taking.
+- No claim in the wiki tests taking notes against not taking notes.
+- No claim in the wiki tests generative notes (paraphrase, summary, question) against verbatim notes with the device held
+  constant.
+- The arc, the timings and the threshold are untested proposals.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: novice learners with selective-note difficulties, a stated purpose, delayed retention as the
+    outcome, and review time available.'
+  values:
+    expertise: novice
+    note_state: captures-little
+    stream_control: cannot-pause
+    review_time: available
+    outcome: delayed-retention
+    population_band: postsecondary
+    purpose_stated: stated
+  expect:
+    provide-guided-notes: evidence-supported-in-scope
+    prompt-selective-restatement: excluded
+    review-by-retrieval: evidence-supported-in-scope
+    withdraw-outline: excluded
+- id: advanced-brief
+  label: 'Invented opposing test brief: advanced learners already take selective notes, with an immediate conceptual-understanding
+    outcome.'
+  values:
+    expertise: advanced
+    note_state: selective
+    stream_control: can-pause-or-replay
+    review_time: unavailable
+    outcome: conceptual-understanding
+    population_band: postsecondary
+    purpose_stated: stated
+  expect:
+    provide-guided-notes: excluded
+    prompt-selective-restatement: evidence-supported-in-scope
+    review-by-retrieval: excluded
+    withdraw-outline: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, stream conditions, review time, outcome and purpose.
+  values: {}
+  expect:
+    provide-guided-notes: elicit
+    prompt-selective-restatement: elicit
+    review-by-retrieval: elicit
+    withdraw-outline: elicit
+criterion:
+  match:
+  - note_state
+  - outcome
+  source:
+    anchor: Default design, while the relationship is untested
+    quote: 'move a learner to the next stage when their notes capture most key points on the key (a proposal: about four in
+      five) on two consecutive sessions'

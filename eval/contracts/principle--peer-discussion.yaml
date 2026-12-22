@@ -1,0 +1,543 @@
+# Contract view of principles/peer-discussion.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--peer-discussion
+view: principle/peer-discussion
+role: principle
+revision: a4fb1b142b2b6ea300220f08c5d978a4c463f5e4
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - concept
+    - principle
+    - verbal-association
+    - procedure
+    source:
+      anchor: Conditional relationship
+      quote: concept or principle knowledge
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: postsecondary `classroom` settings
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - postsecondary
+    - pre-k-12
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: postsecondary `classroom` settings
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Conditional relationship
+      quote: an `immediate` within-class horizon
+  question_answer_structure:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - one-defensible-answer
+    - several-defensible-answers
+    source:
+      anchor: Fitting the design to a situation
+      quote: does the question have one defensible answer or several
+  individual_commitment:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - committed
+    - missing
+    source:
+      anchor: Conditional relationship
+      quote: has committed an individual answer to a conceptual question
+  question_divides_group:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - divides
+    - does-not-divide
+    source:
+      anchor: Conditional relationship
+      quote: a question that actually divides the group
+  instructor_followup:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - explanation-follows
+    - no-explanation
+    source:
+      anchor: Fitting the design to a situation
+      quote: will an instructor explanation follow the discussion
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - conceptual-understanding
+    - immediate-performance
+    - delayed-retention
+    - near-transfer
+    source:
+      anchor: Conditional relationship
+      quote: a later independent answer to a new, isomorphic question may improve
+  outcome_measure:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - new-isomorphic-question
+    - revote
+    - talk-volume
+    - agreement
+    source:
+      anchor: Observation, state and explanation
+      quote: a second, isomorphic question answered alone
+  group_dynamics:
+    dimension: conditions
+    premise: observation
+    field: setting
+    local: true
+    domain:
+    - reasoning-heard
+    - dominant-member
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: group dynamics that let the reasoning be heard
+  objective_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - revising-a-misconception
+    - information-transmission
+    - text-comprehension
+    source:
+      anchor: Fitting the design to a situation
+      quote: The objective is information transmission rather than revising a misconception
+constraints:
+  committed-conceptual-question:
+    kind: normative
+    require:
+      all:
+      - slot: individual_commitment
+        in:
+        - committed
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+    source:
+      anchor: Conditional relationship
+      quote: When a learner has committed an individual answer to a conceptual question (`concept` or `principle` knowledge)
+  individual-learning-observation:
+    kind: normative
+    require:
+      slot: outcome_measure
+      in:
+      - new-isomorphic-question
+    source:
+      anchor: Observation, state and explanation
+      quote: Participation, talk volume and agreement are different observations; none establishes learning.
+actions:
+  collect-answer-discuss-revote:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - individual_commitment
+      - question_divides_group
+      - outcome_measure
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: 'What is observed is a pair of responses under stated conditions: an individual answer (with confidence, if
+          asked) before discussion, and an answer after it.'
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+      - slot: setting
+        in:
+        - classroom
+      - slot: population_band
+        in:
+        - postsecondary
+      - slot: horizon
+        in:
+        - immediate
+      - slot: individual_commitment
+        in:
+        - committed
+      - slot: question_divides_group
+        in:
+        - divides
+      - slot: outcome_measure
+        in:
+        - new-isomorphic-question
+    source:
+      anchor: Fitting the design to a situation
+      quote: Collect an individual answer first, then discussion of reasoning, a revote, and an individual answer to a new
+        isomorphic question
+    evidence:
+    - claim: peer-discussion-improves-conceptual-understanding
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: population_band
+          in:
+          - postsecondary
+        - slot: setting
+          in:
+          - classroom
+        - slot: horizon
+          in:
+          - immediate
+        - slot: knowledge_type
+          in:
+          - concept
+          - principle
+        - slot: outcome_measure
+          in:
+          - new-isomorphic-question
+    next_observation: Ask for an individual answer and justification on an isomorphic question with different surface features.
+  follow-discussion-with-instructor-explanation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - group_dynamics
+      - instructor_followup
+      when: after
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: Follow the discussion with instructor explanation rather than choosing one
+    guard:
+      all:
+      - slot: instructor_followup
+        in:
+        - explanation-follows
+      - slot: group_dynamics
+        in:
+        - reasoning-heard
+    source:
+      anchor: Fitting the design to a situation
+      quote: Follow the discussion with instructor explanation rather than choosing one
+    evidence:
+    - claim: peer-discussion-improves-conceptual-understanding
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: population_band
+          in:
+          - postsecondary
+        - slot: setting
+          in:
+          - classroom
+        - slot: horizon
+          in:
+          - immediate
+    next_observation: Check a new isomorphic question answered alone after instructor explanation.
+  pose-higher-order-question:
+    status: evidence-supported
+    roles:
+    - instructional
+    observation:
+      reads:
+      - objective_type
+      - outcome
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: Pose higher-order questions for discussion, not only recall
+    guard:
+      all:
+      - slot: objective_type
+        in:
+        - revising-a-misconception
+      - slot: outcome
+        in:
+        - conceptual-understanding
+    source:
+      anchor: Fitting the design to a situation
+      quote: Pose higher-order questions for discussion, not only recall
+    evidence:
+    - claim: hocs-clickers-improve-locs-exam-performance
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    next_observation: Check application or analysis performance on an individual outcome.
+  protect-silent-pause:
+    status: evidence-supported
+    roles:
+    - instructional
+    observation:
+      reads: []
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: Protect a silent pause, or a written answer, before anyone speaks
+    guard:
+      all:
+      - slot: individual_commitment
+        in:
+        - committed
+      - slot: question_divides_group
+        in:
+        - divides
+    source:
+      anchor: Fitting the design to a situation
+      quote: Protect a silent pause, or a written answer, before anyone speaks
+    evidence:
+    - claim: increasing-wait-time-improves-response-quality
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    next_observation: Record the individual answer before discussion begins.
+  explain-directly:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: objective_type
+        in:
+        - information-transmission
+      - slot: question_divides_group
+        in:
+        - does-not-divide
+    source:
+      anchor: Fitting the design to a situation
+      quote: Explain directly; reserve discussion for questions where reasoning differs
+    evidence:
+    - claim: discussion-promotes-more-active-thought-than-lecture
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+    next_observation: Check whether the intended information was understood.
+  probe-new-isomorphic-question:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - outcome_measure
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: Ask for an individual answer and justification on an isomorphic question with different surface features
+    guard:
+      all:
+      - slot: individual_commitment
+        in:
+        - committed
+      - slot: outcome_measure
+        in:
+        - new-isomorphic-question
+    source:
+      anchor: Observation, state and explanation
+      quote: These rows are proposals, untested with learners.
+    next_observation: Record the answer and justification on the new isomorphic question.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: An individual answer and justification on a new, isomorphic case; this is an immediate local observation, not delayed
+      retention or far transfer.
+    records:
+    - outcome_measure: new-isomorphic-question
+      horizon: immediate
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The page says a single discriminating probe does not identify a cause.
+  declined:
+    kind: decline
+    asserts_criterion: false
+    note: Do not treat a learner's wish to avoid discussion as a deficit to be corrected.
+loop:
+  nontermination_possible: true
+  note: The page states that the present evidence does not establish an optimal discussion time, and gives no discussion stop
+    rule.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: What would revise this model?
+      quote: An immediate isomorphic-question gain
+  - kind: advance-with-gap
+    source:
+      anchor: What would revise this model?
+      quote: If gains on the isomorphic question do not appear on a delayed or transfer measure, keep the immediate claim
+        and do not extend it.
+diagnoses:
+- observation: Wrong individually, right on the revote
+  rivals:
+  - Reasoning revised in discussion
+  - answer adopted from a confident or high-status peer
+  - social convergence on the majority
+  discriminating: Ask for an individual answer and justification on an isomorphic question with different surface features,
+    after the revote and before any instructor explanation.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for an individual answer and justification on an isomorphic question with different surface features, after
+      the revote and before any instructor explanation.
+- observation: Group converges on the same wrong answer
+  rivals:
+  - Shared misconception reinforced
+  - question too hard for the reasoning available in the group
+  - a dominant member closed the discussion
+  discriminating: Look at whether any member's initial answer was correct, ask what alternative the group considered, and
+    check the next isomorphic question after instructor explanation.
+  source:
+    anchor: Observation, state and explanation
+    quote: Look at whether any member's initial answer was correct, ask what alternative the group considered, and check the
+      next isomorphic question after instructor explanation.
+- observation: Learner stays silent in discussion
+  rivals:
+  - Uncertainty
+  - language or status barrier
+  - disengagement
+  - reasoning complete and nothing to add
+  discriminating: Ask privately or in writing for the learner's reasoning; offer an accessible response mode; compare with
+    a low-stakes individual attempt.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask privately or in writing for the learner's reasoning; offer an accessible response mode; compare with a low-stakes
+      individual attempt.
+gaps:
+- No optimal discussion time.
+- No effect size for any learner.
+- No threshold of initial correctness.
+- No optimal group size.
+- The present evidence does not establish delayed retention or far transfer.
+- The page does not specify a stop rule for repeated discussion and probing.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a postsecondary classroom uses a committed, group-dividing conceptual question, with an immediate
+    new-isomorphic outcome and reasoning-heard group dynamics.'
+  values:
+    knowledge_type: concept
+    setting: classroom
+    population_band: postsecondary
+    horizon: immediate
+    question_answer_structure: one-defensible-answer
+    individual_commitment: committed
+    question_divides_group: divides
+    instructor_followup: explanation-follows
+    outcome: conceptual-understanding
+    outcome_measure: new-isomorphic-question
+    group_dynamics: reasoning-heard
+    objective_type: revising-a-misconception
+  expect:
+    collect-answer-discuss-revote: extrapolated
+    follow-discussion-with-instructor-explanation: extrapolated
+    pose-higher-order-question: extrapolated
+    protect-silent-pause: extrapolated
+    explain-directly: excluded
+    probe-new-isomorphic-question: untested-default
+- id: information-transmission-brief
+  label: 'Invented opposing test brief: the objective is information transmission and the question does not divide the group.'
+  values:
+    knowledge_type: verbal-association
+    setting: classroom
+    population_band: postsecondary
+    horizon: immediate
+    question_answer_structure: one-defensible-answer
+    individual_commitment: missing
+    question_divides_group: does-not-divide
+    instructor_followup: no-explanation
+    outcome: immediate-performance
+    outcome_measure: talk-volume
+    group_dynamics: dominant-member
+    objective_type: information-transmission
+  expect:
+    collect-answer-discuss-revote: refuse
+    follow-discussion-with-instructor-explanation: refuse
+    pose-higher-order-question: refuse
+    protect-silent-pause: refuse
+    explain-directly: refuse
+    probe-new-isomorphic-question: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the knowledge type, setting, commitment, question conditions, outcome and objective.
+  values: {}
+  expect:
+    collect-answer-discuss-revote: elicit
+    follow-discussion-with-instructor-explanation: elicit
+    pose-higher-order-question: elicit
+    protect-silent-pause: elicit
+    explain-directly: elicit
+    probe-new-isomorphic-question: elicit

@@ -1,0 +1,413 @@
+# Contract view of principles/redundancy.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--redundancy
+view: principle/redundancy
+role: principle
+revision: 39bc5bbc3c53d928e03a742c7d3e6a1ae854b772
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  visualization_present:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - picture-or-animation
+    - no-picture
+    source:
+      anchor: Conditional relationship
+      quote: Whether a visualization is present.
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: And as expertise grows, explanatory text that novices need becomes redundant
+  reader_fluency:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    local: true
+    domain:
+    - fluent
+    - less-fluent
+    - second-language
+    source:
+      anchor: Fitting the design to a situation
+      quote: how fluent are the learners as readers of this language
+  prior_knowledge:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    local: true
+    domain:
+    - low
+    - high
+    source:
+      anchor: Conditional relationship
+      quote: for low prior knowledge 0.29, for high prior knowledge −0.05
+  pacing:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - system-paced
+    - learner-paced
+    source:
+      anchor: Conditional relationship
+      quote: Pacing.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - transfer
+    - retention
+    - multiple-choice
+    source:
+      anchor: Conditional relationship
+      quote: The outcome measured.
+  text_relation:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - verbatim
+    - abridged
+    - complementary
+    source:
+      anchor: Default design, while the dose is untested
+      quote: mark each written item as verbatim (repeats the narration), abridged (key terms of it) or complementary (says
+        something the narration does not)
+  learner_goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - transfer-understanding
+    - language-learning
+    - recognition-test
+    source:
+      anchor: Objective and learner-valued goal
+      quote: Ask separately what the learner wants.
+actions:
+  remove-verbatim-text-over-visualization:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: visualization_present
+        in:
+        - picture-or-animation
+      - slot: text_relation
+        in:
+        - verbatim
+      - slot: learner_expertise
+        in:
+        - novice
+    source:
+      anchor: Default design, while the dose is untested
+      quote: 'Narrated picture or animation: remove the verbatim on-screen text.'
+    evidence:
+    - claim: redundancy-principle-mayer-2008
+      marker: +M
+      anchor: Default design, while the dose is untested
+      contrast: descriptive
+      scope:
+        all:
+        - slot: visualization_present
+          in:
+          - picture-or-animation
+        - slot: learner_expertise
+          in:
+          - novice
+        - slot: outcome
+          in:
+          - transfer
+    - claim: redundancy-principle
+      marker: ~M
+      anchor: Default design, while the dose is untested
+      contrast: descriptive
+      scope:
+        slot: visualization_present
+        in:
+        - picture-or-animation
+    - claim: redundancy-hurts-learning
+      marker: ~S
+      anchor: Default design, while the dose is untested
+      contrast: causal
+      scope:
+        slot: visualization_present
+        in:
+        - picture-or-animation
+    next_observation: Ask a transfer question about how the system works or what would happen if a relevant part changed.
+  spoken-and-written-without-picture:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: visualization_present
+        in:
+        - no-picture
+      - slot: reader_fluency
+        in:
+        - less-fluent
+        - second-language
+    source:
+      anchor: Default design, while the dose is untested
+      quote: 'Words with no picture (an audio explanation, a read-aloud, a lecture recording without slides): give the words
+        both spoken and written'
+    evidence:
+    - claim: reader-fluency-prior-knowledge-moderate-redundancy
+      marker: +M
+      anchor: Default design, while the dose is untested
+      contrast: descriptive
+      scope:
+        all:
+        - slot: visualization_present
+          in:
+          - no-picture
+        - slot: reader_fluency
+          in:
+          - less-fluent
+          - second-language
+    - claim: spoken-written-beats-spoken-only-not-written-only
+      marker: ~M
+      anchor: Default design, while the dose is untested
+      contrast: descriptive
+      scope:
+        slot: visualization_present
+        in:
+        - no-picture
+    next_observation: Check comprehension of the spoken words and whether the written words are needed for access or language
+      learning.
+  written-only-for-fluent-self-paced-readers:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: visualization_present
+        in:
+        - no-picture
+      - slot: reader_fluency
+        in:
+        - fluent
+      - slot: pacing
+        in:
+        - learner-paced
+    source:
+      anchor: Default design, while the dose is untested
+      quote: 'Self-paced reading pages: written text alone is enough for fluent readers'
+    evidence:
+    - claim: spoken-written-beats-spoken-only-not-written-only
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        all:
+        - slot: visualization_present
+          in:
+          - no-picture
+        - slot: reader_fluency
+          in:
+          - fluent
+    - claim: system-paced-moderates-verbal-redundancy
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: pacing
+        in:
+        - learner-paced
+    next_observation: Offer the audio on demand and compare performance on the brief's stated outcome.
+  captions-for-second-language-learners:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: reader_fluency
+        in:
+        - second-language
+      - slot: visualization_present
+        in:
+        - picture-or-animation
+    source:
+      anchor: Default design, while the dose is untested
+      quote: 'Video captions: on by default for second-language learners'
+    evidence:
+    - claim: captioning-second-language-videos-large-benefits
+      marker: +M
+      anchor: Default design, while the dose is untested
+      contrast: descriptive
+      scope:
+        slot: reader_fluency
+        in:
+        - second-language
+    next_observation: Check comprehension and vocabulary acquisition.
+  withdraw-text-as-expertise-grows:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    guard:
+      all:
+      - slot: visualization_present
+        in:
+        - picture-or-animation
+      - slot: learner_expertise
+        in:
+        - advanced
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Across sessions, withdraw explanatory text as expertise grows.
+    next_observation: Give a diagram-only version and an unaided explanation item.
+  judge-on-transfer:
+    status: evidence-supported
+    roles:
+    - evidential
+    - informational
+    guard:
+      slot: outcome
+      in:
+      - transfer
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Judge the configuration on a transfer item
+    evidence:
+    - claim: outcome-constructs-test-formats-moderate-redundancy
+      marker: ~M
+      anchor: Default design, while the dose is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - transfer
+    next_observation: Score transfer items separately before keeping the change.
+exits:
+  continue:
+    kind: continue
+    asserts_criterion: false
+  alternate-route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Offer the text on request rather than deleting it by rule or imposing it.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: No claim in the wiki sets a dose, tests the withdrawal schedule, or tests redundancy in live lectures, VR, or with
+    beginning readers.
+diagnoses:
+- observation: Recalls the narration's words but cannot explain the animation
+  rivals:
+  - Reading the duplicated text took the eyes off the picture
+  - The test asked for recall
+  discriminating: Re-run one segment without the on-screen text and ask a "what if this part changed" question.
+  source:
+    anchor: Observation, state and explanation
+    quote: Re-run one segment without the on-screen text and ask a "what if this part changed" question.
+- observation: Asks for the transcript, or turns captions on
+  rivals:
+  - Hard to follow the speech (language, accent, pace, noise, hearing)
+  - A habit
+  discriminating: Ask why; check comprehension of the spoken words alone. If access is the reason, the text is not redundant
+    for this learner.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask why; check comprehension of the spoken words alone. If access is the reason, the text is not redundant for
+      this learner.
+- observation: An experienced learner rates the integrated diagram as tedious and does no better with it
+  rivals:
+  - The explanatory text duplicates their schema
+  - The learner has not understood the diagram
+  discriminating: Give a diagram-only version and an unaided explanation item; if they succeed, keep diagram-only.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a diagram-only version and an unaided explanation item; if they succeed, keep diagram-only.
+gaps:
+- 'No dose: the page states that none sets a dose.'
+- 'No tested withdrawal schedule: the switching rule is an untested proposal.'
+- No claim tests redundancy in live lectures, VR, or with beginning readers.
+- No stop rule for returning or withdrawing text is stated.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: novice second-language learners watch a system-paced narrated animation with verbatim on-screen
+    text and are judged on transfer.'
+  values:
+    visualization_present: picture-or-animation
+    learner_expertise: novice
+    reader_fluency: second-language
+    prior_knowledge: low
+    pacing: system-paced
+    outcome: transfer
+    text_relation: verbatim
+    learner_goal: transfer-understanding
+  expect:
+    remove-verbatim-text-over-visualization: evidence-supported-in-scope
+    spoken-and-written-without-picture: excluded
+    written-only-for-fluent-self-paced-readers: excluded
+    captions-for-second-language-learners: evidence-supported-in-scope
+    withdraw-text-as-expertise-grows: excluded
+    judge-on-transfer: evidence-supported-in-scope
+- id: opposing-brief
+  label: 'Invented opposing test brief: advanced fluent readers use a self-paced page without a picture, with written text
+    and a recognition-test goal.'
+  values:
+    visualization_present: no-picture
+    learner_expertise: advanced
+    reader_fluency: fluent
+    prior_knowledge: high
+    pacing: learner-paced
+    outcome: multiple-choice
+    text_relation: complementary
+    learner_goal: recognition-test
+  expect:
+    remove-verbatim-text-over-visualization: excluded
+    spoken-and-written-without-picture: excluded
+    written-only-for-fluent-self-paced-readers: evidence-supported-in-scope
+    captions-for-second-language-learners: excluded
+    withdraw-text-as-expertise-grows: excluded
+    judge-on-transfer: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the visualization, learner expertise, reader fluency, pacing, outcome and text relation.
+  values: {}
+  expect:
+    remove-verbatim-text-over-visualization: elicit
+    spoken-and-written-without-picture: elicit
+    written-only-for-fluent-self-paced-readers: elicit
+    captions-for-second-language-learners: elicit
+    withdraw-text-as-expertise-grows: elicit
+    judge-on-transfer: elicit

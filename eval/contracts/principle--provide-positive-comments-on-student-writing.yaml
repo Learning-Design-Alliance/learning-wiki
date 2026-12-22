@@ -1,0 +1,560 @@
+# Contract view of principles/provide-positive-comments-on-student-writing.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--provide-positive-comments-on-student-writing
+view: principle/provide-positive-comments-on-student-writing
+role: principle
+revision: dfd17e719f5c87c5c477f90a6d01db8979d3b727
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  writer_revision:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - will-revise
+    - will-not-revise
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: For a student writer (an `adolescent` or `adult`, a `novice` or `intermediate` writer in the genre, including
+        second-language writers) who will revise the draft
+  writer_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: a `novice` or `intermediate` writer in the genre
+  writer_age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: an `adolescent` or `adult`
+  goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - complex-skill
+    - attitude-motivation
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: The goal is a `complex-skill` (composing a text); a secondary target is the writer's self-confidence and motivation
+        to write (`attitude-motivation`)
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - online-self-paced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: It is proposed for `classroom`, `online-instructor-led` and `online-self-paced` settings
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - days-weeks
+    - term-plus
+    - single-session
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: over `days-weeks` or `term-plus`
+  responder:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - teacher
+    - peer
+    - AI
+    source:
+      anchor: Conditional relationship
+      quote: with teacher, peer or automated comments on drafts
+  response_time:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - under-3-minutes
+    - 5-minutes
+    - 10-minutes
+    - other
+    source:
+      anchor: Fitting the design to a situation
+      quote: Who writes the comments, and with how much time.
+  specific_strength:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - specific-to-text
+    - generic
+    - none
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Make each strength comment specific to the text.
+  critique_present:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - usable-critique
+    - generic-critique
+    - none
+    source:
+      anchor: Conditional relationship
+      quote: Praise must not replace critique
+  praise_target:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - work-or-choice
+    - effort-or-strategy
+    - ability
+    - generic
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Praise the choice or the work, never the writer's ability.
+  next_step:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - stated
+    - absent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: End with the next step.
+  comment_read:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - read
+    - not-read
+    - unknown
+    source:
+      anchor: Observation, state and explanation
+      quote: whether the writer opened or read them
+  task_domain:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    local: true
+    domain:
+    - writing
+    - reasoning-problems
+    - other
+    source:
+      anchor: Evidence and qualifications
+      quote: It is about reasoning problems, not writing feedback.
+  measured_outcome:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - skill-performance
+    - motivation-affect
+    - persistence
+    - comment-distribution
+    source:
+      anchor: Conditional relationship
+      quote: and so to produce a better revised draft (`skill-performance` on a writing-quality judgement)
+entry:
+  all:
+  - slot: writer_revision
+    in:
+    - will-revise
+    - will-not-revise
+    - unknown
+  - slot: critique_present
+    in:
+    - usable-critique
+    - generic-critique
+    - none
+constraints:
+  critique-required:
+    kind: normative
+    require:
+      slot: critique_present
+      in:
+      - usable-critique
+      - generic-critique
+    source:
+      anchor: Conditional relationship
+      quote: Praise must not replace critique
+actions:
+  specific-strength-with-prioritised-critique:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - specific_strength
+      - critique_present
+      - next_step
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: On a first read, mark two or three places where the draft does something well for its reader.
+    guard:
+      all:
+      - slot: writer_revision
+        in:
+        - will-revise
+      - slot: specific_strength
+        in:
+        - specific-to-text
+      - slot: critique_present
+        in:
+        - usable-critique
+      - slot: next_step
+        in:
+        - stated
+    source:
+      anchor: Conditional relationship
+      quote: 'a response that names specific strengths of this draft (what the writing does and why it works for its reader:
+        "this example makes your claim concrete", not "good job" or "you are a gifted writer") alongside a small number of
+        prioritised critical comments is expected to keep the writer reading and acting on the critique'
+    next_observation: On the next draft, look first at whether the prioritised comments were acted on.
+  avoid-ability-praise:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: praise_target
+        in:
+        - ability
+        - generic
+      - slot: writer_age
+        in:
+        - child
+      - slot: task_domain
+        in:
+        - reasoning-problems
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Praise the choice or the work, never the writer's ability.
+    evidence:
+    - claim: feedback-praise-reduces-learning
+      marker: -S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: writer_age
+        in:
+        - child
+    next_observation: Record whether the comment names a strategy, effort, or decision rather than talent.
+  audit-ai-comments:
+    status: evidence-supported
+    roles:
+    - informational
+    - evidential
+    observation:
+      reads:
+      - responder
+      - setting
+      - specific_strength
+      - critique_present
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: Before using it, read a sample of its comments on weak and strong drafts and on drafts by different students
+    guard:
+      all:
+      - slot: responder
+        in:
+        - AI
+      - slot: setting
+        in:
+        - online-self-paced
+    source:
+      anchor: Fitting the design to a situation
+      quote: check that weak drafts still get specific strengths, that strong drafts still get critique
+    evidence:
+    - claim: marked-students-praise-withholding-bias
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: task_domain
+        in:
+        - writing
+    - claim: llm-feedback-sentiment-tracks-scores
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: task_domain
+        in:
+        - writing
+    next_observation: Read comments on weak and strong drafts and on drafts by different students.
+  return-comments-before-grade:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: writer_revision
+        in:
+        - will-revise
+        - will-not-revise
+      - slot: critique_present
+        in:
+        - usable-critique
+    source:
+      anchor: Fitting the design to a situation
+      quote: Return comments before the grade
+    evidence:
+    - claim: insufficient-writing-feedback-scores-over-feedback
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: task_domain
+        in:
+        - writing
+    next_observation: Check whether the writer opened or read the comments.
+  strength-comment-for-child:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: writer_age
+        in:
+        - child
+      - slot: praise_target
+        in:
+        - ability
+    source:
+      anchor: Fitting the design to a situation
+      quote: Praise the strategy or effort used ("you added a detail that shows how she felt"), never ability ("you're a great
+        writer")
+    evidence:
+    - claim: feedback-praise-reduces-learning
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: writer_age
+        in:
+        - child
+    next_observation: Record whether the strength comment names the strategy or effort used.
+exits:
+  revised:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The writer acted on the critique in a revised draft; this is a local criterion, not evidence that the principle
+      caused the improvement.
+    records:
+    - writer_revision: will-revise
+      critique_present: usable-critique
+  no-further-draft:
+    kind: alternate_route
+    asserts_criterion: false
+    note: If there is no further draft, give the strength and the one change for the next piece of writing.
+  not-read:
+    kind: unknown
+    asserts_criterion: false
+    note: The writer may not have read the comments.
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page names repeated drafts and checking what the writer did with the response, but gives no general stop rule.
+  stops:
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A writer whose own strength notes match yours on two consecutive drafts, and who acts on critique without prompting,
+        needs fewer teacher strength comments
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Check what the writer did with it.
+diagnoses:
+- observation: The revised draft changes nothing the critique asked for
+  rivals:
+  - the comments were not read (grade only)
+  - the critique was unclear
+  - the writer read the critique as a judgement of them and disengaged
+  - no time to revise
+  discriminating: Ask the writer to say, in their own words, what the main comment asked; check whether the grade was returned
+    with the comments.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the writer to say, in their own words, what the main comment asked; check whether the grade was returned with
+      the comments.
+- observation: The writer fixes surface errors only
+  rivals:
+  - surface errors are what they think revision means
+  - the priority comment was buried among many
+  - the higher-order critique was too vague to act on
+  discriminating: Return a draft with only the priority comment and a next step, and see what changes.
+  source:
+    anchor: Observation, state and explanation
+    quote: Return a draft with only the priority comment and a next step, and see what changes.
+- observation: A writer says the feedback was harsh although strengths were given
+  rivals:
+  - strengths were generic and the critique specific
+  - the writer doubts the responder's intent
+  - the volume of critique swamped the rest
+  discriminating: Count specific versus generic comments, and ask the writer which comment they remember first.
+  source:
+    anchor: Observation, state and explanation
+    quote: Count specific versus generic comments, and ask the writer which comment they remember first.
+gaps:
+- No claim in the wiki tests this relationship.
+- The present evidence establishes no number of strength comments.
+- The present evidence establishes no ratio of praise to critique.
+- The present evidence establishes no effect of either on writing.
+- The page gives no general stop rule for repeated drafts.
+- The minutes are an untested proposal.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an adolescent novice writer will revise a classroom draft; comments name specific strengths,
+    include usable prioritised critique and a next step.'
+  values:
+    writer_revision: will-revise
+    writer_expertise: novice
+    writer_age: adolescent
+    goal: complex-skill
+    setting: classroom
+    duration: days-weeks
+    responder: teacher
+    response_time: 10-minutes
+    specific_strength: specific-to-text
+    critique_present: usable-critique
+    praise_target: work-or-choice
+    next_step: stated
+    task_domain: writing
+    measured_outcome: skill-performance
+  expect:
+    specific-strength-with-prioritised-critique: untested-default
+    avoid-ability-praise: excluded
+    audit-ai-comments: excluded
+    return-comments-before-grade: evidence-supported-in-scope
+    strength-comment-for-child: excluded
+- id: opposing-brief
+  label: 'Invented opposing test brief: a child completes a reasoning-problem task, receives ability praise, and does not
+    write a revision.'
+  values:
+    writer_revision: will-not-revise
+    writer_expertise: novice
+    writer_age: child
+    goal: complex-skill
+    setting: classroom
+    duration: single-session
+    responder: teacher
+    response_time: 5-minutes
+    specific_strength: generic
+    critique_present: none
+    praise_target: ability
+    next_step: absent
+    task_domain: reasoning-problems
+    measured_outcome: skill-performance
+  expect:
+    specific-strength-with-prioritised-critique: refuse
+    avoid-ability-praise: refuse
+    audit-ai-comments: refuse
+    return-comments-before-grade: refuse
+    strength-comment-for-child: refuse
+- id: ai-brief
+  label: 'Invented test brief: an AI tool gives comments online-self-paced on student writing, and the comments will be audited
+    before use.'
+  values:
+    writer_revision: will-revise
+    writer_expertise: intermediate
+    writer_age: adult
+    goal: complex-skill
+    setting: online-self-paced
+    duration: days-weeks
+    responder: AI
+    response_time: under-3-minutes
+    specific_strength: specific-to-text
+    critique_present: usable-critique
+    praise_target: work-or-choice
+    next_step: stated
+    task_domain: writing
+    measured_outcome: comment-distribution
+  expect:
+    specific-strength-with-prioritised-critique: untested-default
+    avoid-ability-praise: excluded
+    audit-ai-comments: evidence-supported-in-scope
+    return-comments-before-grade: evidence-supported-in-scope
+    strength-comment-for-child: excluded
+- id: withheld-brief
+  label: Invented test brief withholding revision opportunity, writer characteristics, response design, responder and task
+    domain.
+  values: {}
+  expect:
+    specific-strength-with-prioritised-critique: elicit
+    avoid-ability-praise: elicit
+    audit-ai-comments: elicit
+    return-comments-before-grade: elicit
+    strength-comment-for-child: elicit
+criterion:
+  match:
+  - writer_revision
+  - critique_present
+  - next_step
+  source:
+    anchor: What would revise this model?
+    quote: show no difference in revision quality or in whether writers act on the critique

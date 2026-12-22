@@ -1,0 +1,445 @@
+# Contract view of principles/process-based-writing.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--process-based-writing
+view: principle/process-based-writing
+role: principle
+revision: 045a155c791754a418f33abd16145b02aa45f92e
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: For a developing writer (a `novice` or `intermediate` writer in the genre at hand)
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Evidence and qualifications
+      quote: A meta-analysis of 29 experimental and quasi-experimental studies in grades 1–12
+  goal_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - complex-skill
+    - metacognitive-strategy
+    - concept
+    source:
+      anchor: Conditional relationship
+      quote: The goal is a `complex-skill` with high element interactivity
+  criteria:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - stated
+    - missing
+    source:
+      anchor: Default design
+      quote: Name who will read the text, what it must do for them, and three to five criteria for quality
+  strategy_instruction:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - explicit
+    - absent
+    source:
+      anchor: Conditional relationship
+      quote: stage the process, but teach the moves inside each stage explicitly
+  draft_response:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - before-final
+    - final-only
+    - none
+    source:
+      anchor: Conditional relationship
+      quote: with feedback on drafts and time to act on it before the final version
+  revision_pattern:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - global-content-or-structure
+    - surface-only
+    - none
+    source:
+      anchor: Fitting the design to a situation
+      quote: look at what changed between them
+  peer_practice:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - criteria-and-practice
+    - no-practice
+    source:
+      anchor: Default design
+      quote: Use peers as readers once they have criteria and practice
+entry:
+  all:
+  - slot: criteria
+    in:
+    - stated
+  - slot: draft_response
+    in:
+    - before-final
+constraints:
+  draft-feedback-before-final:
+    kind: normative
+    require:
+      slot: draft_response
+      in:
+      - before-final
+    source:
+      anchor: Conditional relationship
+      quote: teaching the process, with feedback on drafts and time to act on it before the final version
+actions:
+  teach-explicit-planning-and-revising-strategies:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - revision_pattern
+      when: before
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: A writer who already plans and makes global revisions needs a lighter cycle and their own choice of focus
+    guard:
+      all:
+      - slot: strategy_instruction
+        in:
+        - explicit
+      - slot: revision_pattern
+        in:
+        - surface-only
+        - none
+    source:
+      anchor: Default design
+      quote: Teach one planning strategy and one revising strategy explicitly, by modelling them aloud.
+    evidence:
+    - claim: strategy-instruction-improves-writing-quality
+      marker: +M
+      anchor: Default design
+      contrast: causal
+      scope:
+        all:
+        - slot: population_band
+          in:
+          - pre-k-12
+        - slot: goal_type
+          in:
+          - complex-skill
+          - metacognitive-strategy
+    next_observation: On a later piece, record whether revisions change content or structure rather than only spelling and
+      grammar.
+  stage-process-with-draft-feedback:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - draft_response
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: what the writer changed between drafts
+    guard:
+      all:
+      - slot: draft_response
+        in:
+        - before-final
+      - slot: strategy_instruction
+        in:
+        - explicit
+      - slot: criteria
+        in:
+        - stated
+    source:
+      anchor: Conditional relationship
+      quote: teaching the process, with feedback on drafts and time to act on it before the final version
+    evidence:
+    - claim: process-writing-improves-writing-quality
+      marker: +M
+      anchor: Conditional relationship
+      contrast: causal
+      scope:
+        all:
+        - slot: population_band
+          in:
+          - pre-k-12
+        - slot: expertise
+          in:
+          - novice
+          - intermediate
+        - slot: goal_type
+          in:
+          - complex-skill
+    next_observation: Collect the draft and revised text, then judge writing quality on the stated measure.
+  use-process-goals:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+        - intermediate
+      - slot: strategy_instruction
+        in:
+        - explicit
+    source:
+      anchor: Default design
+      quote: Give the writer process goals first and an outcome goal later.
+    evidence:
+    - claim: process-goals-outperform-outcome-goals-for-novices
+      marker: +M
+      anchor: Default design
+      contrast: causal
+      scope:
+        all:
+        - slot: expertise
+          in:
+          - novice
+          - intermediate
+        - slot: goal_type
+          in:
+          - complex-skill
+          - metacognitive-strategy
+    next_observation: Record which moves the writer used and whether the moves become reliable before adding a quality target.
+  add-criteria-based-peer-review:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - peer_practice
+      when: before
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: Peer comments praise everything
+    guard:
+      all:
+      - slot: peer_practice
+        in:
+        - criteria-and-practice
+      - slot: criteria
+        in:
+        - stated
+    source:
+      anchor: Default design
+      quote: After writers have used the criteria on example texts, add a peer-review round
+    evidence:
+    - claim: peer-feedback-improves-writing
+      marker: +M
+      anchor: Default design
+      contrast: causal
+      scope:
+        all:
+        - slot: population_band
+          in:
+          - postsecondary
+        - slot: goal_type
+          in:
+          - complex-skill
+    - claim: peer-assessment-improves-performance
+      marker: +M
+      anchor: Default design
+      contrast: causal
+      scope:
+        all:
+        - slot: goal_type
+          in:
+          - complex-skill
+    next_observation: Have the writer record which peer comments were used, which were not, and why.
+  use-self-review-when-no-reader:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: draft_response
+      in:
+      - none
+    source:
+      anchor: Default design
+      quote: if no one can respond to drafts, have writers review their own drafts against the criteria and an example text,
+        then revise
+    next_observation: Collect the self-review and the subsequent revision.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The writer's revisions change content or structure on two consecutive pieces and the self-check roughly agrees with
+      the teacher's reading. This is a local move-on criterion, not a general writing-ability claim.
+    records:
+    - revision_pattern: global-content-or-structure
+      criteria: stated
+  continue-supported:
+    kind: continue
+    asserts_criterion: false
+    note: Continue supported strategy instruction and revision.
+  lighter-cycle:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use a lighter cycle when the writer already plans and makes global revisions.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design
+      quote: on two consecutive pieces, their revisions change content or structure (not only spelling and grammar) and their
+        self-check against the criteria roughly agrees with the teacher's reading
+  - kind: advance-with-gap
+    source:
+      anchor: Default design
+      quote: A writer whose revisions stay at the surface after two pieces goes back to modelled revising on an example text
+        before the next piece.
+  note: The page describes repeated compositions and a move-on rule, but the complete process has no general stopping rule.
+diagnoses:
+- observation: Revisions change only spelling and grammar
+  rivals:
+  - Does not know how to revise globally
+  - did not understand the comments
+  - believes revision means correction
+  - no time was left
+  discriminating: Give an example text and ask for one change to content or order with a reason; check whether the comments
+    were read (ask the writer to restate one).
+  source:
+    anchor: Observation, state and explanation
+    quote: Give an example text and ask for one change to content or order with a reason; check whether the comments were
+      read (ask the writer to restate one).
+- observation: Accepts every comment, including ones that change the point of the text
+  rivals:
+  - Treats the teacher as the owner of the text
+  - does not have a purpose of their own
+  - fears the grade
+  discriminating: Ask the writer to state the text's purpose before and after revision; offer a comment that conflicts with
+    that purpose and see whether they challenge it.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the writer to state the text's purpose before and after revision; offer a comment that conflicts with that
+      purpose and see whether they challenge it.
+- observation: Good revisions with prompts, none without
+  rivals:
+  - The strategy is not yet internalised
+  - the writer does not believe it is worth the effort
+  discriminating: Ask for a self-check against the criteria without the card; ask what the strategy is for.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for a self-check against the criteria without the card; ask what the strategy is for.
+gaps:
+- The page states that no claim tests how many drafts to require.
+- The page states that the present evidence establishes no number of comments.
+- The page states that the present evidence establishes no criterion for moving a writer from supported to independent use.
+- The page states that none measures writing ability after a delay.
+- The page states that process instruction for adults or in higher education is not tested by the cited meta-analyses.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a novice or intermediate school writer receives explicit strategy instruction, has stated criteria,
+    and receives draft feedback before the final version.'
+  values:
+    expertise: novice
+    population_band: pre-k-12
+    goal_type: complex-skill
+    criteria: stated
+    strategy_instruction: explicit
+    draft_response: before-final
+    revision_pattern: surface-only
+    peer_practice: criteria-and-practice
+  expect:
+    teach-explicit-planning-and-revising-strategies: evidence-supported-in-scope
+    stage-process-with-draft-feedback: evidence-supported-in-scope
+    use-process-goals: evidence-supported-in-scope
+    add-criteria-based-peer-review: evidence-supported-in-scope
+    use-self-review-when-no-reader: excluded
+- id: advanced-opposing-brief
+  label: 'Invented opposing test brief: an advanced writer already plans and revises globally, with explicit strategy instruction
+    not selected.'
+  values:
+    expertise: advanced
+    population_band: postsecondary
+    goal_type: complex-skill
+    criteria: stated
+    strategy_instruction: absent
+    draft_response: before-final
+    revision_pattern: global-content-or-structure
+    peer_practice: criteria-and-practice
+  expect:
+    teach-explicit-planning-and-revising-strategies: excluded
+    stage-process-with-draft-feedback: excluded
+    use-process-goals: excluded
+    add-criteria-based-peer-review: evidence-supported-in-scope
+    use-self-review-when-no-reader: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the writer's expertise, goal, criteria, strategy instruction, draft response and
+    revision history.
+  values: {}
+  expect:
+    teach-explicit-planning-and-revising-strategies: elicit
+    stage-process-with-draft-feedback: elicit
+    use-process-goals: elicit
+    add-criteria-based-peer-review: elicit
+    use-self-review-when-no-reader: elicit
+criterion:
+  match:
+  - revision_pattern
+  - criteria
+  values:
+    revision_pattern:
+    - global-content-or-structure
+    criteria:
+    - stated
+  source:
+    anchor: Default design
+    quote: a writer moves from the supported to the independent version of a strategy when, on two consecutive pieces, their
+      revisions change content or structure (not only spelling and grammar) and their self-check against the criteria roughly
+      agrees with the teacher's reading

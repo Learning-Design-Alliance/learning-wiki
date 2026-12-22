@@ -1,0 +1,524 @@
+# Contract view of principles/pairing-non-examples-with-examples.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--pairing-non-examples-with-examples
+view: principle/pairing-non-examples-with-examples
+role: principle
+revision: a408c7a4d77f74543cf78e527ec13aac2c62efe8
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: For a learner who can already follow or recognise at least one correct example
+  age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `child` (primary age)
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - principle
+    - verbal-association
+    - complex-skill
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: a `concept`, `procedure` or `principle`
+  non_example_form:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - incorrect-solution
+    - category-near-miss
+    - no-plausible-wrong-version
+    source:
+      anchor: Conditional relationship
+      quote: A non-example here is either a case that falls just outside a category (a near miss that lacks one deciding attribute)
+        or an incorrect solution or step set beside a correct one.
+  correct_case_recognised:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Fitting the design to a situation
+      quote: shown one correct example, can they say why it is correct
+  boundary_error:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - plausible
+    - absent
+    source:
+      anchor: Conditional relationship
+      quote: whose classifications or solutions show a plausible boundary error
+  material:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - mathematics
+    - visual
+    - symbolic
+    - verbal
+    source:
+      anchor: Fitting the design to a situation
+      quote: are the cases pictures, symbols or sentences?
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - conceptual-understanding
+    - immediate-performance
+    - near-transfer
+    - skill-performance
+    - delayed-retention
+    source:
+      anchor: Objective and learner-valued goal
+      quote: The designer's objective is usually that the learner classifies new cases correctly at the boundary, or uses
+        the correct procedure, and can say which feature decides.
+  assessment_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: when will the learner show they have the boundary?
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`classroom`, one teacher and a large group'
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: A single session only, or a fixed short time budget (e.g. 15 minutes)
+  move_on_threshold:
+    dimension: outcome
+    premise: choice
+    field: score_range
+    local: true
+    domain:
+    - stated
+    - unstated
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A learner moves on from pairs to independent practice or richer tasks when they classify about 8 of 10 new items
+        correctly
+entry:
+  all:
+  - slot: correct_case_recognised
+    in:
+    - true
+  - slot: boundary_error
+    in:
+    - plausible
+  - slot: non_example_form
+    in:
+    - incorrect-solution
+    - category-near-miss
+constraints:
+  correct-anchor:
+    kind: normative
+    require:
+      slot: correct_case_recognised
+      in:
+      - true
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Show and explain one or two clear correct examples (a worked solution, a prototypical instance) before any non-example,
+        so the non-example is never the learner's first model.
+  plausible-wrong-version:
+    kind: normative
+    require:
+      slot: non_example_form
+      in:
+      - incorrect-solution
+      - category-near-miss
+    source:
+      anchor: Fitting the design to a situation
+      quote: Do not build non-examples; teach the correct form directly and practise it, so errors are not rehearsed
+actions:
+  anchor-correct-example:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: correct_case_recognised
+        in:
+        - false
+      - slot: expertise
+        in:
+        - novice
+        - intermediate
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Show and explain one or two clear correct examples (a worked solution, a prototypical instance) before any non-example
+    evidence:
+    - claim: worked-example-problem-sequences
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: expertise
+        in:
+        - novice
+    next_observation: shown one correct example, can they say why it is correct
+  matched-pair-comparison:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - boundary_error
+      - non_example_form
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: have the learner answer, in words or by pointing, before anyone confirms
+    guard:
+      all:
+      - slot: correct_case_recognised
+        in:
+        - true
+      - slot: boundary_error
+        in:
+        - plausible
+      - slot: non_example_form
+        in:
+        - incorrect-solution
+        - category-near-miss
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Show the pair side by side, labelled, and ask for the difference
+    evidence:
+    - claim: erroneous-examples-build-conceptual-knowledge
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        all:
+        - slot: age
+          in:
+          - child
+        - slot: material
+          in:
+          - mathematics
+        - slot: non_example_form
+          in:
+          - incorrect-solution
+        - slot: assessment_horizon
+          in:
+          - immediate
+    next_observation: which case the learner chose, the feature they named, their confidence
+  state-deciding-feature:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: correct_case_recognised
+        in:
+        - true
+      - slot: boundary_error
+        in:
+        - plausible
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Once learners have tried, the teacher or system names the attribute or step that decides membership or correctness
+    evidence:
+    - claim: comparing-contrasting-cases-improves-learning
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: assessment_horizon
+        in:
+        - immediate
+    next_observation: ask the learner to point to the difference instead of naming it
+  classify-new-mixed-items:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - outcome
+      - assessment_horizon
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Classify new, unlabelled items with feedback on each
+    guard:
+      all:
+      - slot: correct_case_recognised
+        in:
+        - true
+      - slot: boundary_error
+        in:
+        - plausible
+      - slot: outcome
+        in:
+        - conceptual-understanding
+        - immediate-performance
+        - near-transfer
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Mix correct cases, near misses and instances of the concept most often confused with it
+    evidence:
+    - claim: interleaving-improves-inductive-learning
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: material
+        in:
+        - visual
+        - mathematics
+    next_observation: how they classified the next unlabelled item
+  skip-pairs-for-discriminating-learner:
+    status: evidence-supported
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - advanced
+      - slot: boundary_error
+        in:
+        - absent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A learner who already does this on the first check skips the pairs
+    evidence:
+    - claim: expertise-reversal-effect
+      marker: ~S
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: expertise
+        in:
+        - advanced
+    next_observation: classify new, unlabelled cases
+  direct-model-procedure:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - procedure
+      - slot: non_example_form
+        in:
+        - no-plausible-wrong-version
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if the target is a single procedure with no plausible wrong version, model it and practise it instead
+    next_observation: check method choice on new problems
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local criterion on new unlabelled items; not a claim of delayed retention.
+    records:
+    - assessment_horizon: immediate
+      outcome: immediate-performance
+  stay-with-correct-examples:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Stay with correct examples and add the pairs later.
+  direct-practice:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Model it and practise it instead.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  budget_slot: move_on_threshold
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: when they classify about 8 of 10 new items correctly, including the near misses, and name the deciding feature,
+        on two consecutive checks
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A learner moves on from pairs to independent practice or richer tasks
+  note: The present evidence sets no number of pairs and no move-on threshold.
+diagnoses:
+- observation: Picks the correct case but names an irrelevant feature
+  rivals:
+  - Matching on a surface feature that happens to co-occur
+  - guessing
+  - cannot put the deciding feature into words
+  discriminating: Show a pair where the surface feature is on the wrong side; ask the learner to point to the difference instead
+    of naming it.
+  source:
+    anchor: Observation, state and explanation
+    quote: Show a pair where the surface feature is on the wrong side; ask the learner to point to the difference instead
+      of naming it.
+- observation: Correct on labelled pairs, wrong on unlabelled mixed items
+  rivals:
+  - The labels carried the decision
+  - cannot tell the concept from its neighbour
+  - the mixed items differ more than intended
+  discriminating: Give an unlabelled pair with only one difference, then one with a neighbouring concept; compare.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give an unlabelled pair with only one difference, then one with a neighbouring concept; compare.
+- observation: Explains the difference well but still uses the wrong procedure
+  rivals:
+  - Knowledge of the boundary without fluent use
+  - the practice was too close to the pairs
+  discriminating: Give a new problem without any pair present and watch the steps.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a new problem without any pair present and watch the steps.
+gaps:
+- The present evidence sets no number of pairs and no move-on threshold.
+- None measures a delayed outcome of example–non-example pairs.
+- No claim in the wiki tests category non-examples.
+- No claim in the wiki tests either form with adults, outside mathematics, or at a delay.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: child learners in mathematics compare plausible incorrect solutions with correct examples and
+    are assessed immediately on conceptual understanding.'
+  values:
+    expertise: novice
+    age: child
+    knowledge_type: concept
+    non_example_form: incorrect-solution
+    correct_case_recognised: true
+    boundary_error: plausible
+    material: mathematics
+    outcome: conceptual-understanding
+    assessment_horizon: immediate
+    setting: classroom
+    duration: single-session
+    move_on_threshold: stated
+  expect:
+    anchor-correct-example: excluded
+    matched-pair-comparison: evidence-supported-in-scope
+    state-deciding-feature: evidence-supported-in-scope
+    classify-new-mixed-items: extrapolated
+    skip-pairs-for-discriminating-learner: excluded
+    direct-model-procedure: excluded
+- id: advanced-brief
+  label: 'Invented opposing test brief: advanced learners already discriminate the boundary and receive new borderline cases
+    instead of labelled pairs.'
+  values:
+    expertise: advanced
+    age: adult
+    knowledge_type: concept
+    non_example_form: category-near-miss
+    correct_case_recognised: true
+    boundary_error: absent
+    material: visual
+    outcome: near-transfer
+    assessment_horizon: immediate
+    setting: online-self-paced
+    duration: days-weeks
+    move_on_threshold: stated
+  expect:
+    anchor-correct-example: excluded
+    matched-pair-comparison: excluded
+    state-deciding-feature: excluded
+    classify-new-mixed-items: excluded
+    skip-pairs-for-discriminating-learner: evidence-supported-in-scope
+    direct-model-procedure: excluded
+- id: withheld-brief
+  label: Invented test brief withholding learner expertise, correct-case recognition, boundary error, non-example form, material
+    and outcome.
+  values: {}
+  expect:
+    anchor-correct-example: elicit
+    matched-pair-comparison: elicit
+    state-deciding-feature: elicit
+    classify-new-mixed-items: elicit
+    skip-pairs-for-discriminating-learner: elicit
+    direct-model-procedure: elicit
+criterion:
+  match:
+  - knowledge_type
+  - non_example_form
+  - outcome
+  - assessment_horizon
+  source:
+    anchor: What would revise this model?
+    quote: Classification of labelled pairs, classification of new unlabelled cases, explanation of the deciding feature,
+      delayed retention and use in the learner's own setting are separate claims.

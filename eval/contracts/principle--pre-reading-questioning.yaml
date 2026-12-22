@@ -1,0 +1,469 @@
+# Contract view of principles/pre-reading-questioning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--pre-reading-questioning
+view: principle/pre-reading-questioning
+role: principle
+revision: b0dbc1e27d1c8b359d63b07e2fd27c6dc7cf31bc
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  alignment:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - aligned
+    - misaligned
+    source:
+      anchor: Conditional relationship
+      quote: the gain is on what the questions ask about
+  attempts_before_reading:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - answered
+    - read-only
+    source:
+      anchor: Conditional relationship
+      quote: 'Attempting: reading the questions without answering them helped less than answering them.'
+  text_resolves_questions:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - resolved
+    - unresolved
+    source:
+      anchor: Conditional relationship
+      quote: the gain depends on the reading (or feedback) that follows supplying the answer
+  checking_occurs:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - checked
+    - not-checked
+    source:
+      anchor: Conditional relationship
+      quote: then checking the attempts against it
+  question_form:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - factual
+    - higher-order
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Make at least one question ask why, how or what follows, not only what.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - conceptual-understanding
+    - near-transfer
+    source:
+      anchor: Conditional relationship
+      quote: improve later memory of the questioned content (`immediate-performance` or `delayed-retention` on items about
+        the same ideas)
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: The tested form is undergraduates in a laboratory
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Readers are `novice` on the topic and will know almost none of the answers
+  question_count:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - two-to-four
+    - other
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Write two to four questions per text
+  later_check:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: At a delay of a week or more, include items on questioned and unquestioned content
+entry:
+  all:
+  - slot: alignment
+    in:
+    - aligned
+  - slot: attempts_before_reading
+    in:
+    - answered
+  - slot: text_resolves_questions
+    in:
+    - resolved
+  - slot: checking_occurs
+    in:
+    - checked
+constraints:
+  resolution:
+    kind: normative
+    require:
+      slot: text_resolves_questions
+      in:
+      - resolved
+    source:
+      anchor: Conditional relationship
+      quote: a pre-question with no answer to follow is a guess left standing
+  checking:
+    kind: normative
+    require:
+      slot: checking_occurs
+      in:
+      - checked
+    source:
+      anchor: Conditional relationship
+      quote: then checking the attempts against it
+  alignment:
+    kind: normative
+    require:
+      slot: alignment
+      in:
+      - aligned
+    source:
+      anchor: Conditional relationship
+      quote: attempting a written answer or best guess to a few questions that target those central ideas
+actions:
+  aligned-prequestion-cycle:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - alignment
+      - attempts_before_reading
+      - text_resolves_questions
+      - checking_occurs
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Learners mark where the text answers each question, then compare their guess with the text, correct it in writing
+          and note which guess changed.
+    guard:
+      all:
+      - slot: alignment
+        in:
+        - aligned
+      - slot: attempts_before_reading
+        in:
+        - answered
+      - slot: text_resolves_questions
+        in:
+        - resolved
+      - slot: checking_occurs
+        in:
+        - checked
+    source:
+      anchor: Conditional relationship
+      quote: attempting a written answer or best guess to a few questions that target those central ideas, then reading a
+        text that answers them, then checking the attempts against it
+    evidence:
+    - claim: pretesting-enhances-learning
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        all:
+        - slot: population_band
+          in:
+          - postsecondary
+        - slot: outcome
+          in:
+          - immediate-performance
+          - delayed-retention
+    next_observation: Check later on items about the questioned ideas and record what the learner changed.
+  higher-order-prequestions:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: alignment
+        in:
+        - aligned
+      - slot: question_form
+        in:
+        - higher-order
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Higher-order adjunct questions generalised to related and unrelated test material more than factual ones in the
+        review on the question-prompts claim
+    evidence:
+    - claim: question-prompts-improve-learning
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+        - delayed-retention
+    next_observation: Check whether later performance reaches related or unrelated higher-order items.
+  private-unscored-attempt:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: attempts_before_reading
+        in:
+        - answered
+      - slot: population_band
+        in:
+        - postsecondary
+        - adult-workplace
+        - mixed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Say plainly that the questions are not scored and that most guesses will be wrong.
+    next_observation: Record whether learners continue and how confident they were in each guess.
+  protect-unquestioned-content:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: alignment
+        in:
+        - aligned
+      - slot: checking_occurs
+        in:
+        - checked
+      - slot: outcome
+        in:
+        - immediate-performance
+        - delayed-retention
+        - conceptual-understanding
+        - near-transfer
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Protect what the questions leave out.
+    next_observation: Compare questioned and unquestioned items of similar difficulty and add a whole-text task.
+  learner-generated-question-arc:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    guard:
+      all:
+      - slot: question_count
+        in:
+        - two-to-four
+      - slot: attempts_before_reading
+        in:
+        - answered
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move the writing of questions to the learner across sessions.
+    next_observation: Check whether at least two learner questions are answered by the text's central ideas rather than its
+      details.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Later performance on the stated questioned-content check; a local criterion, not a general comprehension or persistence
+      claim.
+    criterion:
+      match:
+      - alignment
+      - outcome
+      - later_check
+      source:
+        anchor: Objective and learner-valued goal
+        quote: the check's items, criterion and delay stated
+    records:
+    - alignment: aligned
+      outcome: delayed-retention
+      later_check: delayed
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+  no-resolution:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Rewrite the questions or choose another text.
+  learner-leaves:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page gives a default arc across sessions but does not state a general stop rule for the attempt-read-check routine.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: At a delay of a week or more, include items on questioned and unquestioned content
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: a learner works without teacher questions once, on two consecutive texts, at least two of their own questions
+        are answered by the text's central ideas rather than its details.
+  - kind: budget-or-consent
+    source:
+      anchor: Fitting the design to a situation
+      quote: track drop-off at the pre-question screen and remove it if completion falls
+diagnoses:
+- observation: Blank or "don't know" on every pre-question
+  rivals:
+  - Nothing to guess from (expected for new content)
+  - reluctance to be wrong in front of others
+  - the question's wording is the barrier
+  discriminating: Offer a private forced-choice version; ask the learner to read the question aloud and say what it asks.
+  source:
+    anchor: Observation, state and explanation
+    quote: Offer a private forced-choice version; ask the learner to read the question aloud and say what it asks.
+- observation: A confident wrong prediction that survives the reading
+  rivals:
+  - A misconception the text did not confront
+  - the learner did not find the answering passage
+  - the text is ambiguous on the point
+  discriminating: Ask the learner to point to the passage that answers the question; give a refutation of the specific idea;
+    re-ask on a changed case a week later.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the learner to point to the passage that answers the question; give a refutation of the specific idea; re-ask
+      on a changed case a week later.
+- observation: Fewer learners continue after the pre-question step (online)
+  rivals:
+  - Discouragement at failing
+  - time cost
+  - the step looks like a test
+  discriminating: Compare completion with and without the step, or with a "no score, guesses expected" version; ask a confidence
+    rating before and after.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare completion with and without the step, or with a "no score, guesses expected" version; ask a confidence
+      rating before and after.
+gaps:
+- The present evidence establishes no number of questions.
+- The present evidence establishes no length of attempt.
+- The present evidence establishes no delay over which the gain holds.
+- The present evidence establishes no effect on comprehension of a whole text.
+- No general stop rule is stated for the attempt-read-check routine.
+- No claim in the wiki tests pre-reading questions in a classroom, with children or second-language readers, on `conceptual-understanding`
+  or inference.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: aligned questions answered before a postsecondary expository text, the text resolves them,
+    learners check their attempts, and later retention is measured.'
+  values:
+    alignment: aligned
+    attempts_before_reading: answered
+    text_resolves_questions: resolved
+    checking_occurs: checked
+    question_form: factual
+    outcome: delayed-retention
+    population_band: postsecondary
+    expertise: novice
+    question_count: two-to-four
+    later_check: delayed
+  expect:
+    aligned-prequestion-cycle: evidence-supported-in-scope
+    higher-order-prequestions: excluded
+    private-unscored-attempt: untested-default
+    protect-unquestioned-content: untested-default
+    learner-generated-question-arc: untested-default
+- id: unresolved-brief
+  label: 'Invented opposing test brief: questions are answered before reading, but the text does not answer them and no later
+    checking occurs.'
+  values:
+    alignment: aligned
+    attempts_before_reading: answered
+    text_resolves_questions: unresolved
+    checking_occurs: not-checked
+    question_form: factual
+    outcome: delayed-retention
+    population_band: postsecondary
+    expertise: novice
+    question_count: two-to-four
+    later_check: delayed
+  expect:
+    aligned-prequestion-cycle: refuse
+    higher-order-prequestions: refuse
+    private-unscored-attempt: refuse
+    protect-unquestioned-content: refuse
+    learner-generated-question-arc: refuse
+- id: withheld-brief
+  label: Invented test brief withholding alignment, attempt, resolution, checking, outcome, population and question form.
+  values: {}
+  expect:
+    aligned-prequestion-cycle: elicit
+    higher-order-prequestions: elicit
+    private-unscored-attempt: elicit
+    protect-unquestioned-content: elicit
+    learner-generated-question-arc: elicit
+- id: higher-order-brief
+  label: 'Invented test brief: aligned higher-order questions are answered before a resolved postsecondary text and checked
+    against it.'
+  values:
+    alignment: aligned
+    attempts_before_reading: answered
+    text_resolves_questions: resolved
+    checking_occurs: checked
+    question_form: higher-order
+    outcome: delayed-retention
+    population_band: postsecondary
+    expertise: novice
+    question_count: two-to-four
+    later_check: delayed
+  expect:
+    aligned-prequestion-cycle: evidence-supported-in-scope
+    higher-order-prequestions: evidence-supported-in-scope
+    private-unscored-attempt: untested-default
+    protect-unquestioned-content: untested-default
+    learner-generated-question-arc: untested-default

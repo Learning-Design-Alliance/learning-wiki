@@ -1,0 +1,449 @@
+# Contract view of principles/reflection.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--reflection
+view: principle/reflection
+role: principle
+revision: 44a83b268a99f0a0a6b337c99aa1147fd3825b11
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  performance_object:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - exists
+    - missing
+    source:
+      anchor: Conditional relationship
+      quote: prompting them to examine it against a stated criterion
+  criterion_visible:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - visible
+    - absent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Make the criterion visible before the reflection
+  prompt_specificity:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - specific
+    - generic
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Use specific prompts, not an open invitation.
+  next_attempt:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - exists
+    - absent
+    source:
+      anchor: Conditional relationship
+      quote: there is a next attempt in which the planned change can be made
+  feedback_available:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Conditional relationship
+      quote: or is given an exemplar, a criterion or feedback to judge against
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - advanced
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`novice` to the task (first placements, first problem sets)'
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - postsecondary
+    - pre-k-12
+    - adult-workplace
+    source:
+      anchor: Conditional relationship
+      quote: mostly from `adult` learners in higher and professional education
+  age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - adult
+    - adolescent
+    - child
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`child` (primary school)'
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - workplace-clinical
+    source:
+      anchor: Conditional relationship
+      quote: in `classroom` settings
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - general-achievement
+    - immediate-performance
+    - skill-performance
+    - other
+    source:
+      anchor: Conditional relationship
+      quote: outcomes that are pooled `general-achievement` or course exams at the end of a course
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Evidence and qualifications
+      quote: neither study reports a delayed horizon
+constraints:
+  usable-next-attempt:
+    kind: normative
+    require:
+      slot: next_attempt
+      in:
+      - exists
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If no next attempt exists in the design, shorten or drop the reflection rather than keep it as a ritual
+actions:
+  structured-criterion-reflection:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - performance_object
+      - criterion_visible
+      - prompt_specificity
+      - next_attempt
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: What can be observed is a reflection text or talk under stated conditions
+    guard:
+      all:
+      - slot: performance_object
+        in:
+        - exists
+      - slot: criterion_visible
+        in:
+        - visible
+      - slot: prompt_specificity
+        in:
+        - specific
+      - slot: next_attempt
+        in:
+        - exists
+    source:
+      anchor: Conditional relationship
+      quote: prompting them to examine it against a stated criterion, explain what happened and name a change for the next
+        attempt
+    evidence:
+    - claim: reflective-practice-improves-outcomes-when-structured
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        all:
+        - slot: outcome
+          in:
+          - general-achievement
+        - slot: setting
+          in:
+          - classroom
+        - slot: population_band
+          in:
+          - postsecondary
+          - pre-k-12
+    next_observation: Record whether the named change is tried in the next attempt and what happened.
+  supply-criterion-or-exemplar:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - novice
+      - slot: criterion_visible
+        in:
+        - absent
+    source:
+      anchor: Fitting the design to a situation
+      quote: Give a rubric row or an exemplar pair before asking for evaluation
+    evidence:
+    - claim: self-assessment-accuracy-is-low-without-training
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: learner_expertise
+          in:
+          - novice
+        - slot: setting
+          in:
+          - classroom
+    next_observation: Ask whether the learner has seen a strong and a weak example of this task and said which is which.
+  add-formative-feedback:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - feedback_available
+      - outcome
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: Pair each reflection with a formative check and feedback on the learner's stated view
+    guard:
+      all:
+      - slot: feedback_available
+        in:
+        - available
+      - slot: next_attempt
+        in:
+        - exists
+      - slot: outcome
+        in:
+        - general-achievement
+        - skill-performance
+    source:
+      anchor: Fitting the design to a situation
+      quote: Pair each reflection with a formative check and feedback on the learner's stated view
+    evidence:
+    - claim: formative-assessment-embedded-explicit-reflective-higher-posttest-nos-sks
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: population_band
+          in:
+          - postsecondary
+        - slot: outcome
+          in:
+          - general-achievement
+    next_observation: Record the learner's stated view, the formative check and the subsequent performance.
+  use-process-prompts-for-novice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - novice
+      - slot: prompt_specificity
+        in:
+        - specific
+      - slot: next_attempt
+        in:
+        - exists
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: For novices, focus the reflection on the process, not only the result
+    evidence:
+    - claim: process-goals-outperform-outcome-goals-for-novices
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        all:
+        - slot: learner_expertise
+          in:
+          - novice
+        - slot: population_band
+          in:
+          - pre-k-12
+    next_observation: Ask which step or strategy will change on the next attempt.
+  shorten-or-drop-without-next-attempt:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: next_attempt
+      in:
+      - absent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If no next attempt exists in the design, shorten or drop the reflection rather than keep it as a ritual
+    next_observation: Check the criterion instead of retaining the reflection as a ritual.
+exits:
+  changed-next-performance:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The planned change was tried on a comparable next attempt. Better reflections, higher course exams, changed practice,
+      and delayed or transferred performance are separate claims.
+    records:
+    - performance_object: exists
+      criterion_visible: visible
+      prompt_specificity: specific
+      next_attempt: exists
+  no-next-attempt:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use a short check of the criterion when no next attempt follows.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page states that reflection can be revisited over time but gives no general frequency or stopping rule.
+  stops:
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: the next reflection opens by asking whether it was tried and what happened
+  - kind: budget-or-consent
+    source:
+      anchor: What would revise this model?
+      quote: If time spent reflecting reduces practice time and outcomes fall, the opportunity cost belongs in the default
+        design.
+diagnoses:
+- observation: Recounts what happened, no analysis
+  rivals:
+  - Prompt too open
+  - no criterion to analyse against
+  - too little task knowledge to see what mattered
+  - writing burden in the language of instruction
+  discriminating: Replace the open prompt with a criterion-specific one and compare; ask the same question orally; give an
+    exemplar pair and ask which is stronger and why.
+  source:
+    anchor: Observation, state and explanation
+    quote: Replace the open prompt with a criterion-specific one and compare; ask the same question orally; give an exemplar
+      pair and ask which is stronger and why.
+- observation: Analyses accurately, next attempt unchanged
+  rivals:
+  - No comparable next attempt soon enough
+  - no strategy available to carry out the change
+  - the plan was not visible when the next task began
+  discriminating: Show the planned change at the start of the next task and record whether it is tried; ask what they would
+    need to do it.
+  source:
+    anchor: Observation, state and explanation
+    quote: Show the planned change at the start of the next task and record whether it is tried; ask what they would need
+      to do it.
+- observation: Rates own performance highly, scored result is weak
+  rivals:
+  - Miscalibration from too little task knowledge
+  - criterion unclear
+  - audience or grading rewards a positive account
+  discriminating: Ask for a rating before the result and a comparison after; score a worked exemplar against the same criterion;
+    collect one private, ungraded reflection and compare.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for a rating before the result and a comparison after; score a worked exemplar against the same criterion;
+      collect one private, ungraded reflection and compare.
+gaps:
+- The present evidence in the wiki does not establish an optimal prompt set, frequency, timing or audience.
+- No claim in the wiki tests reflection against the same time spent on further practice with feedback.
+- No claim here tests `delayed-retention` or far transfer.
+- The page gives no general stop rule for repeated reflection.
+- The rows for advanced learners, children, factual goals and second-language writers are untested proposals.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an adult postsecondary learner reflects on a completed classroom performance with a visible
+    criterion, specific prompts, feedback and a comparable next attempt; general achievement is the outcome.'
+  values:
+    performance_object: exists
+    criterion_visible: visible
+    prompt_specificity: specific
+    next_attempt: exists
+    feedback_available: available
+    learner_expertise: advanced
+    population_band: postsecondary
+    age: adult
+    setting: classroom
+    outcome: general-achievement
+    outcome_timing: delayed
+  expect:
+    structured-criterion-reflection: evidence-supported-in-scope
+    supply-criterion-or-exemplar: excluded
+    add-formative-feedback: evidence-supported-in-scope
+    use-process-prompts-for-novice: excluded
+    shorten-or-drop-without-next-attempt: excluded
+- id: novice-opposing-brief
+  label: 'Invented opposing test brief: a novice learner has no visible criterion and no next attempt, while the designer
+    considers generic reflection on immediate performance.'
+  values:
+    performance_object: exists
+    criterion_visible: absent
+    prompt_specificity: generic
+    next_attempt: absent
+    feedback_available: unavailable
+    learner_expertise: novice
+    population_band: pre-k-12
+    age: adolescent
+    setting: classroom
+    outcome: immediate-performance
+    outcome_timing: immediate
+  expect:
+    structured-criterion-reflection: refuse
+    supply-criterion-or-exemplar: refuse
+    add-formative-feedback: refuse
+    use-process-prompts-for-novice: refuse
+    shorten-or-drop-without-next-attempt: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the performance object, criterion, prompt type, next attempt, learner state, setting
+    and outcome.
+  values: {}
+  expect:
+    structured-criterion-reflection: elicit
+    supply-criterion-or-exemplar: elicit
+    add-formative-feedback: elicit
+    use-process-prompts-for-novice: elicit
+    shorten-or-drop-without-next-attempt: elicit
