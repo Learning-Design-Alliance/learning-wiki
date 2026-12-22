@@ -50,3 +50,4 @@ Authors' forward-looking plan, not a reported result: the team is working with H
 - [Consolidating edtech tools enabled DPS to pursue vendor partnerships that systematically compare app usage with student data to evaluate tool effectiveness](dps-consolidation-enables-impact-analysis.md) — related
 - [No evaluation of use, comprehensibility or effectiveness of RehAmpTT has been conducted in the main target group](rehamptt-no-evaluation-conducted.md) — related
 - [The authors claim no evaluation of SEAL yet: experiments to test effectiveness and experience are future work](seal-effectiveness-testing-future-work.md) — related
+- [The combined evaluation approach proved successful and reusable because of its thorough structure](evaluation-approach-proved-successful-reusable.md) — related

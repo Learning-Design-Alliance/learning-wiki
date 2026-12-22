@@ -46,6 +46,7 @@ The article recommends that usability evaluation "should be a prerequisite for p
 ## Related Strategies
 
 - [Apply three design principles for self-guided embodied training: feedback as calibration reference, modality granularity matched to behaviour's temporal structure, and autonomous interpretability as a deployment prerequisite](three-principles-self-guided-embodied-training.md)
+- [Evaluate newly introduced Braille-learning tools against five usability criteria before implementation in developing countries](evaluate-new-braille-tools-five-usability-criteria.md)
 
 ## Examples
 -

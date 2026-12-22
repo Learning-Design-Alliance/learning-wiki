@@ -50,3 +50,4 @@ Hierarchical multiple regression in a cross-sectional survey of 471 Italian univ
 ## Related Claims
 - [Higher perceived stress is associated with lower e-learning satisfaction in university students](stress-inversely-associated-e-learning-satisfaction.md) — related
 - [Self-blame coping is positively associated with e-learning satisfaction](self-blame-coping-positive-e-learning-satisfaction.md) — related
+- [Gender, culture and religion affected children's experience with new technological devices, with three girls reluctant to use the tablet for cultural and religious reasons](gender-culture-religion-affect-children-device-experience.md) — related

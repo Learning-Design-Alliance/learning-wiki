@@ -59,3 +59,4 @@ Single-center validation trial comparing 12 novice medical students with 12 expe
 - [TABLT performance score correlates positively with laparoscopic operative experience (Pearson correlation coefficient of 0·73)](tablt-score-correlates-with-experience.md) — related
 - [Experienced welders scored higher than novices on welding quality when using a VR welding simulator](experienced-welders-outscore-novices-vr-simulator.md) — related
 - [MCQ scores discriminate between experience levels, with experienced clinicians scoring significantly higher than both course participants and novices](hnus-biopsy-mcq-known-groups-discrimination.md) — related
+- [Greater video game familiarity was associated with reduced travel times and reduced errors on both platforms](game-familiarity-faster-travel-fewer-errors.md) — related

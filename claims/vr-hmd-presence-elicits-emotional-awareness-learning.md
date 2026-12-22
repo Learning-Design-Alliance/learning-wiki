@@ -56,3 +56,5 @@ Focus-group and observational data from the theme 'Playful and emotionally affec
 - [Mobile HMD VR gives higher presence than screen-based alternatives, which the authors link to higher learning effect](hmd-presence-higher-than-screen-based-vr.md) — related
 - [A virtual art-based training program significantly increased participants' presence through their own behavior (medium effect)](virtual-art-based-training-increased-presence.md) — related
 - [Immediate and specific feedback in immersive VR significantly improved EFL learners' performance compared to no such feedback](immediate-specific-feedback-immersive-vr-improves-performance.md) — related
+- [Expert karate athletes preferred HMD over CAVE as a display for VR training](karate-athletes-prefer-hmd-over-cave.md) — related
+- [VR presence improved windsurfing pumping performance across force, heart rate and cadence](vr-presence-improved-windsurfing-pumping-performance.md) — related

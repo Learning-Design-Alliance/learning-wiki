@@ -46,7 +46,7 @@ In the same quasi-experimental model of 819 students, the printed end-of-semeste
 
 
 ## Related Claims
-- [A religious-scientist role-model instructor increased students' knowledge and perceived relevance of evolution](role-model-instructor-increases-evolution-knowledge-relevance.md) — related
+- [Students in sections taught by a religious-scientist role model reported higher knowledge and perceived relevance of evolution](role-model-instructor-increases-evolution-knowledge-relevance.md) — related
 - [Incoming students' creationist reasoning, evolution knowledge, and perceived conflict were intercorrelated in the first week of class](incoming-evolution-constructs-correlate-week-one.md) — related
 - [The evolution teaching interventions significantly improved student understanding with effect sizes above the 0.40 implementation threshold in both tranches](evolution-sow-improve-understanding-large-effect.md) — a broader claim this one bears on
 - [A reconciliation module increased evolution acceptance at five of eight religiously affiliated institutions, with gains varying across I-SEA subscales](reconciliation-module-evolution-acceptance-gains.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-22
 recheck_by: 2018
 sources:
   - id: dafli-e-2015
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2018**: tool and model accuracy changes quickly
+> **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2018**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Heuristic expert reviews found the main usability weaknesses were not in core OLabX functionality but in standard computer applications' ease-of-use provisions. [→ Dafli E 2015](#dafli-e-2015)
@@ -49,3 +50,4 @@ Heuristic usability evaluation by 2 expert reviewers against qualifiers on intui
 - [The extensive metadata schema presentation in OLabX's interface invited users to explore filtering of resources](olabx-metadata-schema-invites-filtering.md) — related
 - [Expert heuristic evaluation identified interface and content improvements before the student pilot](heuristic-evaluation-expert-feedback-improvements.md) — related
 - [Heuristic evaluation by a human factors engineer identified no critical usability issues but several major or moderate issues, which were addressed through simulator refinement](dka-simulator-usability-testing.md) — related
+- [Heuristic evaluation was effective in the number and nature of problems identified in a web-based learning application by a complementary team of experienced experts](he-effective-wbl-problem-identification.md) — related

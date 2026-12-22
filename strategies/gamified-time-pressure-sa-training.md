@@ -48,6 +48,7 @@ A concrete activity recipe: place interprofessional teams in a realistic virtual
 
 - Virtual Roe Design Pattern
 - [Gamified case-based discussion with peer-to-peer competition and teamwork as an active-methodology comparator](gamified-cbd-competition-teamwork-strategy.md)
+- [Design gamified constructionism scenarios in virtual worlds where students diagnose and repair simulated malfunctions](gamified-constructionism-repair-scenarios-virtual-worlds.md)
 
 ## Examples
 -

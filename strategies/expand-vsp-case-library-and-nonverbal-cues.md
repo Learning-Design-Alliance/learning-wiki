@@ -69,6 +69,7 @@ The authors' forward-looking recommendations for strengthening VSP-based psychia
 - [Add an emergency dispatching and drill knowledge module to the virtual simulation platform in version 2.0](add-emergency-dispatch-drill-module-platform-v2.md)
 - [Evaluate AI virtual patient training platforms with randomized controlled designs and objective competence assessments](rct-objective-competence-evaluation-strategy.md)
 - [Combine VSP for daily practice with traditional SP for periodic assessment and empathy cultivation](vsp-daily-practice-sp-periodic-assessment.md)
+- [Teach cultural conversational protocols through immersive virtual human interaction with interactive feedback, assessed by enactment before videos of real people](virtual-human-interactive-feedback-cultural-training-strategy.md)
 
 ## Examples
 -

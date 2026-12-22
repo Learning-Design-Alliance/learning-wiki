@@ -88,6 +88,7 @@ The review's forward-looking recommendations for VS teaching design: future devi
 - [Design virtual patients with interactivity, repetitive practice in multiple varied scenarios, and both verification and elaborated feedback](virtual-patient-design-features-strategy.md)
 - [Develop and use AI-supported virtual patients that combine communication and examination skills](ai-supported-vp-development-recommendation.md)
 - [Future implementation should add hands-on experiences in remote locations and interactive simulations or virtual laboratories](chatgpt-physics-future-implementation-recommendations.md)
+- [Teach cultural conversational protocols through immersive virtual human interaction with interactive feedback, assessed by enactment before videos of real people](virtual-human-interactive-feedback-cultural-training-strategy.md)
 
 ## Examples
 -

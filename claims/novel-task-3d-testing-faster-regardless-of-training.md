@@ -49,3 +49,4 @@ Testing-phase analysis of the novel Navigating in Space task (two timed test att
 - [On a novel, spatially complex laparoscopic task, visual-spatial ability and perceived task demands predict performance beyond viewing mode](visual-spatial-ability-predicts-novel-task.md) — related
 - [Switching viewing mode between training and testing changes test performance: 2D→3D transfer outperforms 2D-only control, while 3D→2D transfer underperforms 3D-only control](viewing-mode-switch-changes-test-performance.md) — related
 - [PGY1 residents in the 3D group completed the test significantly faster than those in the CT group, with no group differences in later years](pgy1-3d-faster-answering.md) — related
+- [Training on a 3D videogame outperformed 2D training and no training on hippocampal-linked memory tasks but not on a visual task](3d-videogame-enrichment-improves-hippocampal-memory.md) — related

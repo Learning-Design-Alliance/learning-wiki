@@ -54,3 +54,4 @@ Human expert evaluation with 20 teachers rating all three systems; the article r
 - [Teachers qualitatively preferred MAS-CMD activities for creativity, real-world context, and classroom-ready completeness](teachers-prefer-mas-cmd-creativity-context-completeness.md) — related
 - [IADE confusion rates showed a nominally significant omnibus difference of negligible magnitude not corroborated by pairwise analysis](iade-confusion-nominal-omnibus-negligible.md) — related
 - [Physical literacy scores showed a significant time-by-condition interaction favouring the intervention, though post-hoc within-group changes did not reach significance](plus-physical-literacy-interaction.md) — related
+- [Theta/beta ratio showed a significant omnibus difficulty effect but no significant pairwise differences](theta-beta-ratio-omnibus-only-null-posthoc.md) — related

@@ -88,3 +88,4 @@ Mixed ANOVA of PHQ-9 change in the trauma-exposed subsample, mirroring the perce
 - [Preexisting PTSD, perceived stress, and depression did not moderate physiological stress responses to AR simulation](preexisting-traits-no-moderation-ar.md) — related
 - [Perceived stress decreased significantly in all groups during the first intervention phase and increased again in all groups during the shared multimodal intervention phase](stress-decreased-then-increased-across-groups.md) — related
 - [Trauma-induced stress-directed resiliency training programs significantly reduce stress and depression](trauma-directed-resiliency-training-reduces-stress-depression.md) — related
+- [The six-session VR training reduced perceived stress after training relative to untreated baselines](vr-biofeedback-game-reduces-perceived-stress.md) — related

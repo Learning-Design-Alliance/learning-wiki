@@ -53,3 +53,4 @@ Qualitative observational findings from the intervention phase. The four stronge
 - [A 2-week iPad mathematical-apps intervention produced small, non-significant differences in kindergarten number-sense scores compared with traditional play-based activities](ipad-apps-small-nonsignificant-numeracy-gains-kindergarten.md) — related
 - [Uncertainty, often triggered when residents' workflows were disrupted, led residents to checking behaviour and abandonment of adaptive practices](uncertainty-disruptions-checking-abandonment.md) — related
 - [Behaviour change apps are frequently abandoned, with boredom and loss of motivation commonly reported as reasons](mhealth-apps-abandonment-boredom-motivation.md) — related
+- [Some m-learning apps for children do not adequately support the learning process](some-mlearning-apps-inadequately-support-learning.md) — a broader claim this one bears on

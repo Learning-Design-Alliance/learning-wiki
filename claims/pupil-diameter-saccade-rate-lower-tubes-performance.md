@@ -49,3 +49,4 @@ Linear random intercept regression on 61 Tubes attempts from 26 subjects (Tobii 
 - [In the Dots and Needles task, higher entropy of the nondominant eye's pupil diameter is associated with lower performance](pupil-entropy-lower-dots-needles-performance.md) — related
 - [Subject-wise standardization of eye-tracking features marginally improved the fit of performance and learning rate models](subject-wise-standardization-improves-model-fit.md) — related
 - [Event-level mean fixation duration and pupil diameter positively predict student-rated teamwork quality in nursing simulations](fixation-pupil-predict-teamwork-quality.md) — related
+- [Scan-path alignment score decreases across failed attempts, tracking deviation from the reference reasoning sequence](alignment-score-decreases-across-attempts.md) — related

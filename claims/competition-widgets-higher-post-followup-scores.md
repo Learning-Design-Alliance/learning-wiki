@@ -48,3 +48,4 @@ Randomized controlled trial of 118 students completing the post-test (96 the fol
 - [Students using competition widgets predict their own post-test scores significantly more accurately, indicating better self-awareness](competition-widgets-better-self-prediction.md) — related
 - [Competition-widget users report significantly higher motivation and stronger competitive drive, with equal enjoyment and relevance ratings](competition-widgets-higher-motivation-ratings.md) — related
 - [Competition-widget modules increase engagement: more time in the training module and more tests taken, with less self-reported outside study time](competition-widgets-increase-module-engagement.md) — related
+- [Non-Competition students rated tasks as more difficult and answered correctly about half as often as Competition laureates](group-differences-subjective-and-correctness-criteria.md) — related

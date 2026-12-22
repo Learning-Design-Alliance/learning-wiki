@@ -76,3 +76,4 @@ Same RCT, per the review: error rate decreased in the VR group "as compared with
 - [HMD VR training for postgraduate year 1 orthopaedic residents showed mixed benefits for THA, with only technical performance improving significantly (review reports, citing Hooper et al.)](vr-tha-resident-mixed-benefits-hooper-rct.md) — related
 - [ANOVA showed a significant difference in learning effectiveness among the VR, face-to-face, and video training methods](anova-ppe-training-effectiveness-difference.md) — related
 - [Immersive virtual reality and simulation-based education outperformed standard video in the studies that compared them](vr-outperforms-standard-video-surgical-skills.md) — possibly the same claim (merge candidate)
+- [A significant time × group interaction on quantitative performance shows VR training's improvement exceeded the control group's](vr-table-tennis-time-group-interaction.md) — related

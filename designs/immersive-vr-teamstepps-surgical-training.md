@@ -53,6 +53,7 @@ The intervention is a 45-minute immersive VR-based training delivered via a head
 - [VIVEPAPER chemotherapy spill-management VR module](vivepaper-chemotherapy-spill-vr-module.md)
 - [Goggleminds VR sepsis simulation delivered on Meta Quest 2 head-mounted displays](goggleminds-vr-sepsis-simulation.md)
 - [SVVR delirium care training program: four interactive 360° modules grounded in Bandura's self-efficacy theory](svvr-delirium-care-training-program.md)
+- [360° VR video workshop with pre-briefing and debriefing for communication and collaboration skills](vr360-communication-workshop-element.md)
 
 ## Examples
 -

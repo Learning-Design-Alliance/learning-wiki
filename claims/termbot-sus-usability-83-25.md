@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-22
 sources:
   - id: mei-hua-hsu-2023
     resource: "https://doi.org/10.3390/ijerph20054185"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Fifteen volunteers rated Termbot's usability at an average SUS score of 83.25, which the authors interpret as user satisfaction with the system. [→ Mei-Hua Hsu 2023](#mei-hua-hsu-2023)
@@ -53,3 +54,4 @@ Usability evaluation in which 15 volunteers completed the ten-item SUS questionn
 - [After design adjustments, the LAD achieved good–excellent usability (SUS M = 4.13, equal to 78.25%)](thermos-lad-sus-good-excellent-usability.md) — related
 - [The Bloom classification UI shows low perceived workload and high usability in a 50-participant user study](bloom-ui-low-workload-high-usability.md) — related
 - [Adults rated the LLM-powered iCub storytelling system as usable, with a total SUS score of 76.70 indicating good product usability](icub-storytelling-sus-76-good-usability.md) — related
+- [Users showed a good level of attitude toward the e-learning environment, indicating satisfaction](positive-attitudes-e-learning-satisfaction.md) — related

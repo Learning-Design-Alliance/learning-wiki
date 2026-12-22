@@ -56,7 +56,9 @@ A reusable session-level design in which interprofessional teams of about five e
 5. **Final-minute countdown** (pressure): no wiki element named. Heighten stress as the red-flashing countdown marks the last minute of the hunt.
 
 ## Related Designs
+
 - Virtual Roe Web Application Sa Training Debriefing
+- [360° VR video workshop with pre-briefing and debriefing for communication and collaboration skills](vr360-communication-workshop-element.md)
 
 ## Examples
 -

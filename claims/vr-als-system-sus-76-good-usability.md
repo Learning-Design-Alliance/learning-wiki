@@ -58,3 +58,5 @@ Standardized SUS questionnaire administered to the 101 participants (Fig. 4 dist
 - [The tangible Engineering Toolkit was rated significantly more usable than Mixed Reality on the System Usability Scale, d = 1.58](et-higher-usability-than-mr.md) — related
 - [Perceived usability of desktop VR on the System Usability Scale was non-inferior to paper-based simulation with no significant difference](desktop-vr-sus-non-inferior.md) — related
 - [CBT Trainer achieved excellent usability with a mean System Usability Scale score of 82.2](cbt-trainer-sus-excellent-usability.md) — related
+- [Stressjam receives a high usability rating on the System Usability Scale](stressjam-high-sus-usability.md) — related
+- [The perceived usability of the evaluated LMSs (eClass and Moodle) is at a satisfactory level, with a mean SUS score of 76.27](lms-perceived-usability-satisfactory-mean-sus-76-27.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-10-28
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-22
 sources:
   - id: dai-2023
     resource: "https://doi.org/10.1007/s11423-023-10217-0"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Lecturers reported that VW-based teaching supported more interactivity than video-conferencing-only teaching, potentially aiding student learning during COVID-19. [→ Dai 2023](#dai-2023)
@@ -58,3 +59,4 @@ Findings section of the qualitative study of 18 lecturers. The authors report th
 - [The Blackboard-supported redesign produced a curriculum delivering consistent materials across campuses and a reusable template for flexible-mode computing courses](redesign-yields-cross-campus-consistency-and-reusable-template.md) — related
 - [Kahoot!-based formative assessment in a Romanian pre-university college fostered motivation and class participation during the pandemic](kahoot-formative-assessment-motivation-romania.md) — related
 - [Video-conferencing platforms make it difficult to observe and interact with other groups, isolating in-group from out-group online](online-inter-group-isolation-boundary.md) — related
+- [Students perceived the 3D virtual world as more social than the video conference environment](3d-virtual-world-higher-social-presence-videoconference.md) — related

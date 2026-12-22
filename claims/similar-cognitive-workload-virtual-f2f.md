@@ -48,3 +48,4 @@ In the final course comparison, participants wore heart rate sensors and Pupil L
 - [Virtual and face-to-face teaching produce similar performance on MISTELS and SUTT measures other than peg transfer time](virtual-f2f-similar-mis-performance.md) — related
 - [No significant correlation between simulator performance and self-reported mental workload (SURG-TLX)](no-correlation-performance-mental-workload-surg-tlx.md) — related
 - [Teacher perceived workload did not differ significantly across conditions on any NASA-TLX subscale, though the experimental condition was descriptively lower on most subscales](aied-u-no-significant-workload-difference.md) — related
+- [Blink parameters did not differentiate task difficulty; blink frequency rose over the session, likely reflecting visual fatigue](blink-parameters-not-difficulty-indicators.md) — related

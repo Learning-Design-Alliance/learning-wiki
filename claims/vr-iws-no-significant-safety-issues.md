@@ -71,3 +71,4 @@ Safety evaluation in the multisite trial used exclusion criteria (seizures, migr
 - [A two-hour AR/MR-enhanced pilot procedural training session with approximately 40 learners was completed without physical discomfort, but with no objective metrics obtained](ar-mr-pilot-session-feasibility-40-learners.md) — related
 - [Virtual reality sickness remained low and unchanged across the MR session, indicating the MR application was well tolerated](mr-vrsq-low-well-tolerated.md) — related
 - [The mixed reality device was well tolerated, with most participants reporting no symptoms](mr-device-well-tolerated-few-adverse-events.md) — related
+- [No participants reported headaches, dizziness, or other motion sickness after the fully immersive VR session](vr-session-no-motion-sickness-reported.md) — related

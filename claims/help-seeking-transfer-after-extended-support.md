@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Improved help-seeking skills transfer to new domain content after the metacognitive support is no longer in effect, but only after extended support across two units
+title: "After two units with a help-seeking tutor, students read hints longer and judged help-seeking dilemmas better once support ended, but their lower hint use was only marginal"
 description: Improved help-seeking skills transfer to new domain content after the metacognitive support is no longer in effect, but only after extended support across two units
 id: help-seeking-transfer-after-extended-support
 status: review
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-05
 evidence_strength: moderate
 newest_evidence: 2011
+source_checked: 2026-12-22
 sources:
   - id: roll-2011
     resource: "https://doi.org/10.1016/j.learninstruc.2010.07.004"
@@ -36,11 +37,11 @@ sources:
     rigour: 2
 ---
 
-# Improved help-seeking skills transfer to new domain content after the metacognitive support is no longer in effect, but only after extended support across two units
+# After two units with a help-seeking tutor, students read hints longer and judged help-seeking dilemmas better once support ended, but their lower hint use was only marginal
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3` · `i2`–`i3`
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person
 > **Design limits** · Roll 2011: groups were assigned but students were analysed as independent · Roll 2011 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent · Roll 2011 (3): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-05)
 
 ## Subclaims

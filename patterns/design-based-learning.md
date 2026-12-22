@@ -156,6 +156,8 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Teacher-directed instruction followed by a five-phase design thinking project cycle with per-phase assessment artifacts](../designs/dt-project-cycle-math-functions.md)
 - [Multi-week ED-based physics lab task with interwoven hands-on and computational scaffolds](../designs/ed-based-physics-lab-task-scaffolded-multi-week.md)
 - [Five-phase design-thinking process bridging students as residents and as students in CCS urban development projects](../designs/five-phase-design-thinking-ccs-urban-development.md)
+- [Complete user-centred research and design process for information design interventions](../designs/complete-user-centred-design-process-information-design.md)
+- [Four-phase iterative user-centered design methodology combining ISTAG, Design Thinking, and UCD](../designs/four-phase-ucd-methodology-beathealth.md)
 
 ## Key Sources
 - Dimitri R. Dounas-Frazer, Jacob T. Stanley, and H. J. Lewandowski (2017). Instructor perspectives on iteration during upper-division optics lab activities. [doi:10.1119/perc.2017.pr.024](https://doi.org/10.1119/perc.2017.pr.024)

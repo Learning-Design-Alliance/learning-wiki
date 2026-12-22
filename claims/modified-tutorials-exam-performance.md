@@ -9,7 +9,7 @@ generated:
   at: 2026-11-22
 evidence_strength: weak
 newest_evidence: 2002
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: michael-c-wittmann-2002
     resource: "https://doi.org/10.1119/1.1447542"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2002 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2002 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Michael C. Wittmann 2001: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-22)
 
 ## Subclaims

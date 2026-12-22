@@ -66,3 +66,4 @@ Authors' interpretation of the UPWIND moderation result: the same intervention h
 ## Related Claims
 - Micro-randomized trials with mobile data allow explicit testing of time-varying contextual moderators of intervention effectiveness — a broader claim this one bears on
 - [Mobile reminder prompts causally increased children's vocabulary-app study on prompted days (PROMPT micro-randomized trial)](reminder-days-boost-same-day-study-probability.md) — related
+- [In one uncontrolled pre-post study, objective diaphragmatic breathing measures—including relative shares and durations of inhalation and exhalation movements—rose across six sessions](vr-biofeedback-game-increases-objective-diaphragmatic-breathing.md) — related

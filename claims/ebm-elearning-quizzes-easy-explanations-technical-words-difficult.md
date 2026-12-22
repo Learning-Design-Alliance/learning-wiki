@@ -59,3 +59,5 @@ Focus group interview category on efficacy: although "the figures and illustrati
 - [Polytechnic lecturers found the CIDOS e-learning system not user friendly, too complex and difficult to use](cidos-elearning-not-user-friendly-lecturers.md) — related
 - [The broadness of subjects taught at ASP2022 made it difficult for some participants to digest lecture materials](asp2022-broad-subjects-difficult-to-digest.md) — related
 - [Focus group participants found the game useful in education and everyday life but judged its academic level slightly too low](focus-group-found-game-useful-but-academic-level-too-low.md) — related
+- [Teachers found quiz creation difficult while other Moodle tasks were easy](teachers-quiz-creation-difficult.md) — related
+- [In cognitive walkthroughs, most SEP-CyLE tasks were easy for students, but tasks 4, 8, 11 and 12 (counting content pages, tutorials, tutorial videos and external links) were relatively difficult](cognitive-walkthrough-task-difficulty-pattern.md) — related

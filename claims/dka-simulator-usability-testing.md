@@ -9,6 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-22
 recheck_by: 2018
 sources:
   - id: yu-catherine-h-y-2015
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2018**: tool and model accuracy changes quickly
+> **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2018**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Heuristic evaluation found no critical issues, but usability issues rated major or moderate concerned clarity of system status, user control, efficiency of use, and error prevention. [→ Yu Catherine H. Y. 2015](#yu-catherine-h-y-2015)
@@ -54,3 +55,6 @@ Heuristic evaluation of the simulator prototype by a human factors engineer usin
 - [Polytechnic lecturers found the CIDOS e-learning system not user friendly, too complex and difficult to use](cidos-elearning-not-user-friendly-lecturers.md) — related
 - [Usability testing with seventeen potential users improved ICEMAN's user-friendliness](iceman-seventeen-users-usability-testing.md) — related
 - [Heuristic evaluation of the draft eTRIO modules identified 37 usability issues, each rated for severity](etrio-heuristic-evaluation-37-issues.md) — a broader claim this one bears on
+- [Heuristic evaluation was effective in the number and nature of problems identified in a web-based learning application by a complementary team of experienced experts](he-effective-wbl-problem-identification.md) — related
+- [Heuristic Evaluation by one usability expert identified 28 interface problems in the VULMS e-learning system](heuristic-evaluation-28-interface-problems-vulms.md) — related
+- [Severity ratings were highest for help and documentation (median 4) and error recovery heuristics (median 3), with several heuristics showing majority-major violations](pemt-severity-help-documentation-highest.md) — related

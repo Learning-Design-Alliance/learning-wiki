@@ -66,3 +66,4 @@ Dropout analysis across the 46 experiments reporting dropout rates found a mean 
 - [Older samples (mean age ≥35 years) scored significantly lower total SSQ means than younger samples, though based on a small evidence base](older-samples-lower-vr-sickness.md) — related
 - [Across HMD studies, the highest pooled SSQ subscale score is disorientation, followed by oculomotor and nausea, differing from the motion-sickness symptom profile](vr-sickness-symptom-profile-disorientation-highest.md) — related
 - [VR-based simulation significantly increases simulator sickness whereas computer-based simulation does not](vr-simbie-increases-simulator-sickness.md) — related
+- [VR firearms training was generally well tolerated, though several officers exceeded simulator sickness thresholds](simulator-sickness-ssq-thresholds-exceeded.md) — related

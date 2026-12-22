@@ -13,7 +13,7 @@ generated:
 # Visual Processing
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 112 claims (72 show a difference, 23 mixed, 17 no difference) · 76 studies (38 causal, 12 associational, 11 review, 8 quant-synthesis, 3 design, 2 qualitative, 2 theoretical), `q1`–`q4` · 18 of 76 report an effect size · 109 claims rest on one study
+> **Evidence** · 114 claims (73 show a difference, 23 mixed, 18 no difference) · 78 studies (38 causal, 13 associational, 12 review, 8 quant-synthesis, 3 design, 2 qualitative, 2 theoretical), `q1`–`q4` · 18 of 78 report an effect size · 111 claims rest on one study
 
 ## Description
 Visual processing is what the brain does with the input that comes through vision: recognising, ordering and interpreting visual information. It lets learners recognise letters, numbers and symbols, read quickly and accurately, copy and solve problems correctly, and work with diagrams, drawings and geometric shapes; visual-motor integration, the coordination of hand and eye, is part of it and supports handwriting. Learners with dyslexia or dyscalculia may process words and numbers visually in different ways, which the LVN traces in many cases to phonological difficulties that disrupt visual attention during reading. It is measured with visual discrimination and matching tasks, figure-copying and design-copying tests, block design and mental rotation tasks, and computer-based tasks that use non-linguistic symbols so language skills do not affect scores. It overlaps closely with [spatial ability](spatial-ability.md), and is distinct from eyesight itself, which [access](access.md) covers.
@@ -151,6 +151,8 @@ Visual processing is what the brain does with the input that comes through visio
 - [Under medium-difficulty visual discrimination, an intermediate electric shock strength is more favorable to habit formation than either a weak or a strong shock](../claims/intermediate-stimulus-optimal-medium-discrimination.md) [~W] — an instructional effect differs with it
 - [When visual discrimination is easy (great brightness difference), rapidity of learning increases as shock strength increases from threshold toward harmful intensity](../claims/easy-discrimination-learning-increases-with-stimulus-strength.md) [~W] — an instructional effect differs with it
 - [When visual discrimination is extremely difficult, learning first improves then declines with stimulus strength, and a stimulus nearer the threshold than harmful intensity is most favorable](../claims/difficult-discrimination-inverted-stimulus-relation.md) [~W] — an instructional effect differs with it
+- [Concise web page designs attract visual-style students' attention more, and students with more negative peer assessment attitudes show a significant negative correlation with design scores](../claims/concise-designs-attention-negative-attitude-correlation.md) [+M] — an instructional effect differs with it
+- [Training on a 3D videogame outperformed 2D training and no training on hippocampal-linked memory tasks but not on a visual task](../claims/3d-videogame-enrichment-improves-hippocampal-memory.md) [-W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **NAB Visual Discrimination Task** (Stern & White, 2003): a match-to-sample task measuring adults' visual perception and visual-spatial skill.

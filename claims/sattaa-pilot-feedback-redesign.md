@@ -47,3 +47,4 @@ Oral and written feedback from the pilot run, collected through daily reflection
 ## Related Claims
 - [Free-text feedback was dominated by praise (71.3% of 384 comments), with improvement suggestions including more interactive cases, more algorithms, and less text-heavy content](espe-cme-free-text-feedback-themes.md) — related
 - [Model usability testing across two rounds led to structural improvements including separated course and lesson level design and a central formative evaluation step](usability-testing-improved-model-structure.md) — related
+- [A usability evaluation of SCeLE combining student questionnaires and lecturer/student interviews identified usability problems and solution alternatives](scele-usability-evaluation-identified-problems.md) — related

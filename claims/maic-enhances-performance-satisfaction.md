@@ -65,3 +65,4 @@ Post hoc t-tests showed "significantly higher satisfaction scores for the MT gro
 - [MAIC training improved coach-rated sport training performance relative to control at post-training and follow-up](maic-improves-coach-rated-training-performance.md) — related
 - [A 7-week MAIC mindfulness training program improves three-point shooting performance in male college basketball athletes](mindfulness-training-improves-three-point-shooting-college-basketball.md) — related
 - [Interviewed athletes uniformly reported the MAIC training as beneficial and praised its clear structure and rundown](maic-qualitative-athlete-receptiveness.md) — related
+- [A significant time × group interaction on quantitative performance shows VR training's improvement exceeded the control group's](vr-table-tennis-time-group-interaction.md) — related

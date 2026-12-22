@@ -52,3 +52,4 @@ Null result from the same linear mixed model analysis of the cluster RCT (Time �
 - Junior high students in both the STAC intervention and wait-list control groups increased knowledge and confidence to intervene in bullying, with no significant group difference, suggesting carry-over effects — related
 - [Balint group participation increased psychosocial self-efficacy and possibly decreased burnout, but did not increase knowledge](balint-groups-reflective-outcomes.md) — related
 - [The program showed no significant effect on depressive symptoms or overall academic burnout](program-no-effect-depression-burnout.md) — related
+- [The training reduced personal burnout symptoms but did not affect work-related burnout symptoms](vr-biofeedback-game-personal-not-work-burnout.md) — related

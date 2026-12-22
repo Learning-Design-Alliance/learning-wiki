@@ -52,3 +52,4 @@ Mental Rotations Test administered after the mock bellringer exam and correlated
 - [Visuospatial ability showed negligible correlation with illustration scores across all three reference modalities](no-vz-illustration-score-correlation.md) — related
 - [Higher-visuospatial-ability learners experienced lower motion sickness in Desktop-VR, with a tendency for an interaction with format](vsa-motion-sickness-desktop-vr.md) — reports the opposite
 - [Visuospatial ability (MRT-A) was not significantly associated with perceived usability (SUS) of the HoloLens 2](mrt-a-not-associated-sus-score.md) — related
+- [Mental rotation (MRT) score correlated positively with the number of puzzles assembled during training, more strongly for the physically trained group](mrt-correlates-training-performance.md) — related

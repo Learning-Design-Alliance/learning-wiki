@@ -50,3 +50,4 @@ Qualitative evaluation in which 17 Industrial Engineering students read two text
 - [mLearning students prefer video-based materials with each video under 5 minutes](mlearning-students-prefer-short-videos-under-5-minutes.md) — a broader claim this one bears on
 - [College students overwhelmingly prefer short, mobile-friendly gamified security training over long desktop training or videos](students-prefer-mobile-gamified-security-training.md) — reports the opposite
 - [Students reported that long recorded lectures impeded focus, and one student appreciated an instructor's choice to break lectures into shorter videos](long-recorded-lectures-impeded-focus.md) — related
+- [Learners prefer content combining pictures/figures with text; text-only content makes them bored and lose concentration easily](content-style-preference-figures-plus-text.md) — related

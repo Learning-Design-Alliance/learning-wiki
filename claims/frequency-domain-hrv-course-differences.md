@@ -50,3 +50,4 @@ Frequency-domain analysis of HR features (Welch method: VLF, LF, HF peaks and po
 - [Frequency-domain HRV metrics are associated with expert status but not with age in multivariate regression](hrv-frequency-metrics-track-expert-status-not-age.md) — related
 - [Mean heart rate is higher in Assembly (109.4 bpm) than in PE (101.3 bpm), with both courses showing shorter NNI intervals than other courses](assembly-heart-rate-exceeds-pe.md) — related
 - [Students' physiological synchrony differs statistically significantly across academic courses, with all significant pairwise differences involving PE](physiological-synchrony-varies-across-courses.md) — related
+- [Heart rate and HRV parameters (RMSSD, VLF) differed significantly between baseline resting and all active shooting difficulty levels](hr-hrv-baseline-versus-shooting-difficulties.md) — related

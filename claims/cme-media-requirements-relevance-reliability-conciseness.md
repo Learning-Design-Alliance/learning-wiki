@@ -50,3 +50,4 @@ Item-level results from the requirements section of the survey (10 items, 3-poin
 - [Across all survey items, learners rated the CME modules highly, with median Likert scores of 4 and means above 4.0 for content quality, clarity, motivation, competence, and perceived educational value](espe-cme-high-likert-satisfaction.md) — related
 - [Participants rated the EBP course highly on materials, methods, relevance, clarity and applicability, with course duration rated lowest](ebp-course-high-satisfaction-ratings.md) — related
 - [German GPs most frequently use quality circles, journals and colleagues for their learning activities, and value them as efficacious](gps-most-frequently-use-quality-circles-journals-colleagues.md) — related
+- [Free navigation, sound and interaction were rated the most important simulation factors for squad leader training, above photorealistic graphics](free-navigation-sound-interaction-most-important-factors.md) — related

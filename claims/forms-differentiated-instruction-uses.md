@@ -19,8 +19,8 @@ sources:
     kind: qualitative
     rigour: 2
   - id: peters-2018-2
-    resource: "https://digitalpromise.dspacedirect.org/items/8a12967d-b67d-404f-875f-3dc61d0cc32e"
-    title: "Peters, V. L. (2018). Meeting Learners Where They Are: Using Microsoft Forms to Drive Improvement in Learning Outcomes. Digital Promise. https://digitalpromise.dspacedirect.org/items/8a12967d-b67d-404f-875f-3dc61d0cc32e"
+    resource: "https://doi.org/10.51388/20.500.12265/52"
+    title: "Peters, V. L. (2018). Meeting Learners Where They Are: Using Microsoft Forms to Drive Improvement in Learning Outcomes. Digital Promise. https://digitalpromise.dspacedirect.org/items/8a12967d-b67d-404f-875f-3dc61d0cc32e. [doi:10.51388/20.500.12265/52](https://doi.org/10.51388/20.500.12265/52)"
     author: Peters, V. L.
     q: 2
     i: "?"
@@ -52,7 +52,7 @@ Interview evidence from one Scottish high-school teacher: Forms results were use
 
 ### Peters 2018 (2)
 
-Peters, V. L. (2018). Meeting Learners Where They Are: Using Microsoft Forms to Drive Improvement in Learning Outcomes. Digital Promise. https://digitalpromise.dspacedirect.org/items/8a12967d-b67d-404f-875f-3dc61d0cc32e
+Peters, V. L. (2018). Meeting Learners Where They Are: Using Microsoft Forms to Drive Improvement in Learning Outcomes. Digital Promise. https://digitalpromise.dspacedirect.org/items/8a12967d-b67d-404f-875f-3dc61d0cc32e. [doi:10.51388/20.500.12265/52](https://doi.org/10.51388/20.500.12265/52)
 
 `q2 · i?` · `qualitative · r2`
 

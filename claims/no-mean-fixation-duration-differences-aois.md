@@ -54,3 +54,8 @@ Descriptive analysis of mean fixation duration per AOI in phase 1: "The mean fix
 - [Training increases students' focus on LPF main object targets and HPF cytoplasm](training-increases-focus-on-target-aois.md) — related
 - [Expert Photoshop users fixated most frequently on the Toolbox area and least frequently on the Menu area while explaining tasks](experts-fixate-toolbox-most-menu-least.md) — related
 - [Experts fixate on abnormalities faster and make more fixations than less proficient observers, while total fixation duration shows no significant expert-level differences](experts-fixate-faster-on-abnormalities.md) — related
+- [Fixation time rate and fixation number vary widely across AOIs in a video lecture, with 'Delivery&Licensing' highest and brand areas lowest](fixation-time-rate-varies-across-aois.md) — related
+- [The Symptoms area of interest is the most fixated zone across all medical cases in terms of fixation duration](symptoms-aoi-most-fixated-medical-cases.md) — related
+- [Time to first fixation relates to success in some cases, with a different predictive area of interest in each case](time-to-first-fixation-case-specific-aois.md) — related
+- [Cumulative time to first fixation within the answer area also differs across the five cognitive aids, favoring the SPA aid](time-to-first-fixation-differs-across-aids.md) — related
+- [Longer fixation on the Symptoms area does not reliably predict correct diagnosis, except in the final case](symptoms-fixation-not-reliable-performance-predictor.md) — related

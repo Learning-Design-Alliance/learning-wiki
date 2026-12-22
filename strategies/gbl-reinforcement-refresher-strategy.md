@@ -54,6 +54,7 @@ Because performance gains from game-based learning diminished by two months, the
 - [Add a reinforcing booster counseling session after a personalized risk reduction plan to help sustain safer sex behavior change](ciss-booster-session-sustain-behavior-change.md)
 - [Regular reminder tags after the intervention to sustain positive behaviour change in pain management](reminder-tags-sustain-pain-management-behaviour.md)
 - [Integrate brief patient safety e-learning modules longitudinally in the curriculum as learning boosters alongside hands-on training](elpas-longitudinal-learning-booster-strategy.md)
+- [Future fire safety games should add difficulty levels and multi-touch interaction for young learners](future-fire-games-difficulty-levels-multi-touch.md)
 
 ## Examples
 -

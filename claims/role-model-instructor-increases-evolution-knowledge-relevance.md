@@ -1,6 +1,6 @@
 ---
 type: claim
-title: "A religious-scientist role-model instructor increased students' knowledge and perceived relevance of evolution"
+title: "Students in sections taught by a religious-scientist role model reported higher knowledge and perceived relevance of evolution"
 description: "A religious-scientist role-model instructor increased students' knowledge and perceived relevance of evolution"
 id: role-model-instructor-increases-evolution-knowledge-relevance
 status: review
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-10
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-22
 sources:
   - id: holt-ea-2018
     resource: "https://doi.org/10.1186/s12052-018-0086-6"
@@ -28,15 +29,15 @@ sources:
     rigour: 1
 ---
 
-# A religious-scientist role-model instructor increased students' knowledge and perceived relevance of evolution
+# Students in sections taught by a religious-scientist role model reported higher knowledge and perceived relevance of evolution
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Holt EA 2018: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Holt EA 2018 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
-`q2 i?` Students in sections with a role-model instructor had higher end-of-semester knowledge and relevance (KR) scores (role model main effect F1,789 = 108.40, p < 0.001). [→ Holt EA 2018](#holt-ea-2018)
+`q2 i?` Students in sections with a role-model instructor had higher end-of-semester self-reported knowledge and relevance (KR) scores (role model main effect F1,789 = 108.40, p < 0.001). [→ Holt EA 2018](#holt-ea-2018)
 `q2 i?` The role model effect on KR was more pronounced for students with higher baseline KR scores (interaction F1,789 = 10.22, p = 0.001). [→ Holt EA 2018 (2)](#holt-ea-2018-2)
 
 ## Evidence

@@ -54,3 +54,4 @@ In the review's results synthesis of 27 studies, learner perceptions were aggreg
 - [HMD-based VR training can foster empathy and increase surgical self-confidence](hmd-attitude-empathy-self-confidence.md) — a narrower finding that bears on this claim
 - [Most studies comparing HMD-based I-VR with less immersive methods found a significant advantage for I-VR in quantitative learning outcomes](ivr-most-studies-significant-advantage.md) — related
 - [Learners rarely used the provided low-cost VR head-mounted displays, with discomfort and dizziness limiting immersive capability's role](low-cost-hmds-rarely-used-discomfort.md) — reports the opposite
+- [Expert karate athletes preferred HMD over CAVE as a display for VR training](karate-athletes-prefer-hmd-over-cave.md) — a narrower finding that bears on this claim

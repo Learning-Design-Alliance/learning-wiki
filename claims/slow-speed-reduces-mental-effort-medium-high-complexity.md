@@ -49,3 +49,4 @@ Two-way ANOVA in a quasi-randomized between-subjects experiment with 120 seconda
 - [Slow video presentation speed yields higher game performance scores for medium and high complexity basketball tactical content, but not for low complexity content](slow-speed-improves-game-performance-complex-content.md) — related
 - [Slow video presentation speed produces more efficient learning (game performance per unit mental effort) for medium and high complexity content, with no difference for low complexity content](slow-speed-learning-efficiency-complexity-interaction.md) — related
 - [The speed × content complexity interaction is significant for all three outcome measures (mental effort, game performance, learning efficiency)](speed-complexity-interaction-omnibus.md) — a broader claim this one bears on
+- [VR tactical training showed shorter hesitation time than tablet-based training but no statistical test was reported](vr-vs-tablet-basketball-tactics-null.md) — related

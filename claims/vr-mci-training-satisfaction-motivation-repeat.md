@@ -53,3 +53,4 @@ Summative content analysis of an open-ended questionnaire question answered afte
 - [HFS participants reported higher overall satisfaction, tutor guidance, and authenticity than VR participants, though both groups were highly satisfied](hfs-higher-satisfaction-authenticity.md) — related
 - [Over 90% of virtual simulation students expressed satisfaction with the platform, rating realism, knowledge coverage, system smoothness and evaluation criteria above 4.5](students-view-virtual-simulation-as-future-teaching-trend.md) — related
 - [Learner satisfaction, enjoyment, and willingness to repeat training are similar between VR and HFS despite lower VR familiarity](vr-hfs-satisfaction-similar.md) — related
+- [Patients with MCI and dementia report high satisfaction, interest, security and low discomfort, anxiety and fatigue in both VR and paper attention-task conditions](vr-attention-task-acceptable-mci-dementia.md) — related

@@ -49,6 +49,7 @@ The article recommends that designers complement distributed peripheral informat
 - [Aggregating Information](aggregating_information.md)
 - [Use modular real-time visualizations as interventions to study and shape distributed group communication](real-time-visualization-group-intervention-strategy.md)
 - [Notify test proctors when students disengage so students give their best effort on testing day](notify-proctors-when-students-disengage.md)
+- [Notify instructors in real time when many learners are not concentrated so they can adjust content style and instructional strategy](real-time-concentration-notification-strategy.md)
 
 ## Examples
 -

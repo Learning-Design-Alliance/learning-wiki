@@ -73,3 +73,4 @@ Same qualitative study; debriefers compensated by shifting focus to verbal commu
 - [Early adopters use immersive VR simulation primarily to teach cognitive skills, with psychomotor skill teaching limited by haptic technology](vr-simulation-teaches-cognitive-skills-limited-psychomotor.md) — possibly the same claim (merge candidate)
 - [Current virtual reality simulators target skill acquisition and lack authenticity for workflow and teamwork learning](cl-vr-simulators-skill-acquisition-lack-workflow-authenticity.md) — related
 - [Hospital staff in EOL simulation workshops recurrently reported lack of training, knowledge and time, technology overuse, uncertainty, and poor communication and teamwork skills](eol-workshop-recurring-barrier-themes.md) — related
+- [Haptic communication training shifts partners' verbal communication toward haptic content and away from spatial directions](haptic-training-shifts-verbal-communication.md) — related

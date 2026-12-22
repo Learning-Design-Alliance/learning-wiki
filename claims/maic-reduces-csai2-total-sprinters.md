@@ -68,3 +68,4 @@ Simple effects of groups on total CSAI-2 in the same trial were non-significant 
 - [A 7-week MAIC mindfulness training program did not significantly reduce sport competition anxiety (SCAT) in male college basketball athletes](mindfulness-training-no-scat-anxiety-reduction-college-basketball.md) — related
 - [A 7-week MAIC mindfulness training program raises mindfulness (FFMQ) in male college basketball athletes, with significant between-group, within-group, and time-by-group interaction effects](mindfulness-training-raises-ffmq-mindfulness-college-basketball.md) — related
 - [A 7-week MAIC mindfulness training program raises attention (MAAS) in male college basketball athletes](mindfulness-training-raises-attention-college-basketball.md) — related
+- [Non-Competition students rated tasks as more difficult and answered correctly about half as often as Competition laureates](group-differences-subjective-and-correctness-criteria.md) — related

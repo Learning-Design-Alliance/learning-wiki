@@ -64,3 +64,4 @@ Pre-post comparison of OSCE scores for all Year 3 students (n = 43) at one South
 - [Students taught with the integrated module achieved higher OSCE total scores than control-module students (68.6 vs 59.3, p = 0.001)](integrated-module-higher-osce-scores.md) — related
 - [Preclinical medical students randomized to access a dermatology e-module scored significantly higher than controls on both module-related and nonmodule exam questions](e-module-group-outperformed-conventional-exam-scores.md) — related
 - [SRCC participation significantly improved clinical and soft skills (OSCE) of physicians and nurses](srcc-improved-osce-skills.md) — related
+- [Fourth-year medical students taught with 360° VR videos scored significantly higher on an OSCE of communication skills than students taught by interactive lecture](vr360-osce-higher-than-lecture.md) — related

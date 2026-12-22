@@ -52,3 +52,4 @@ Belief-versus-behavior analysis comparing interviews with AI chat logs and final
 - [Student narratives complicated the educator assumption that copied AI answers imply no learning, revealing invisible post-AI learning activities](invisible-learning-beyond-ai-answers.md) — related
 - [Actual classroom use of AI among Ghanaian pre-service science teachers is moderate despite strong intentions, indicating an intention-practice gap](intention-practice-gap-ai-use-ghanaian-pre-service-teachers.md) — a broader claim this one bears on
 - [An experienced supervisor linked rising student writing proficiency to AI tools while flagging copy-pasting and undetectable AI-generated content](expert-flags-copy-pasting-undetectable-ai-content.md) — related
+- [The note-taking feature students requested was underused in practice, revealing a mismatch between stated needs and actual use](note-taking-feature-underused-mismatch.md) — related

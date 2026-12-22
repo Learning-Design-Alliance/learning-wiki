@@ -49,3 +49,4 @@ Item-level comparison of procedure-specific rating scores between first and seco
 - [Skill retention 4–8 weeks after VAD training is superior after practice-based training: theory-trained participants deteriorated significantly while practice-trained participants remained stable](practice-based-vad-training-superior-retention.md) — possibly the same claim (merge candidate)
 - [The proficiency-based training program is resistant to skills decay over 3-5 weeks for both training approaches](proficiency-based-training-resistant-skills-decay.md) — related
 - [Variable practice improves retention: faster return to proficiency after 3-5 weeks than self-directed training](variable-practice-improved-retention-laparoscopy.md) — related
+- [Increased practice trials did not increase skill retention: physically trained participants showed greater skill decay after two weeks despite superior training performance](practice-trials-no-retention-gain-pe-decay.md) — related

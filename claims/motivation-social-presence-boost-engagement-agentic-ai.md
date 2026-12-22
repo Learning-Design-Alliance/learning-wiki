@@ -60,3 +60,4 @@ PLS-SEM analysis of the 398-respondent survey; the article reports that learning
 - [Investigating factors that influence learners' online interaction and engagement is framed as crucial for e-learning success](interaction-engagement-crucial-elearning-success.md) — a broader claim this one bears on
 - [Emotional engagement positively influences active learning and mediates the effects of interactions and social presence](emotional-engagement-mediation-active-learning.md) — related
 - [Students perceive the Lightbulb Agent's proactive prompts as warm encouragement that activates disengaged group members](lightbulb-agent-prompts-activate-disengaged-members.md) — a narrower finding that bears on this claim
+- [Engagement influences presence and immersion, with no correlation between presence and immersion](engagement-influences-presence-and-immersion.md) — related

@@ -60,3 +60,5 @@ Two-way ANOVA on 115 randomly assigned children (360° VR n = 46, TV n = 28, Pos
 - [Digital-poster production improved EFL college students' engagement more than regular instruction over 12 weeks](digital-posters-improve-efl-engagement.md) — related
 - [ANOVA showed a significant difference in learning effectiveness among the VR, face-to-face, and video training methods](anova-ppe-training-effectiveness-difference.md) — related
 - [Immediate and specific feedback in immersive VR significantly improved EFL learners' performance compared to no such feedback](immediate-specific-feedback-immersive-vr-improves-performance.md) — related
+- [VR and 2-D videos have similar effects on short-term retention, with VR providing no extra retention performance](vr-2d-video-similar-short-term-retention.md) — related
+- [VR has a significant effect on long-term retention compared with traditional 2-D videos](vr-significant-long-term-retention.md) — reports the opposite

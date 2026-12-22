@@ -47,7 +47,8 @@ The article recommends that future research and applications match the synchrony
 - [Gaze synchrony measures (KLD and MultiMatch similarity) do not significantly predict learning outcomes, failing to replicate prior findings](../claims/gaze-synchrony-does-not-predict-learning-outcomes.md) [-W]
 
 ## Related Strategies
-- 
+
+- [Use VLEYE to compare which video lecture elements (pointer overlays, instructor face) engage and maintain learner attention](vleye-compare-video-lecture-elements-strategy.md)
 
 ## Examples
 -

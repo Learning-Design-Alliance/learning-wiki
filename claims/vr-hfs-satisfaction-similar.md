@@ -49,3 +49,4 @@ Baseline and post-session surveys in the crossover study. Willingness to train e
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — related
 - [Nontechnical decision-making and communication scores are similar between VR and HFS, but situational awareness scores are lower in VR](vr-nontechnical-scores-mixed-versus-hfs.md) — related
 - [Most medical students were eager to be instructed through VRBSG despite low prior familiarity with e-learning and virtual reality serious games](student-willingness-vrbsg-despite-low-familiarity.md) — related
+- [Most students perceived VR positively for medical education despite low prior familiarity and experience with it](vr360-positive-perceptions-low-familiarity.md) — related

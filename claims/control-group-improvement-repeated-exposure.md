@@ -48,3 +48,4 @@ Results section, Grasping analysis of the randomized study: the control group (n
 - [Metacognitive reflection training improves young children's DCCS performance, with behavioral and neural changes](reflection-training-improves-dccs.md) — related
 - [Video tutorials produced large learning gains from pre-test to training test, with significant decline at later post-tests and no condition effect](video-tutorials-learning-gains-decline-no-condition-effect.md) — related
 - [Video tutorials significantly and substantially raised self-efficacy, with no effect of condition](video-tutorials-raise-self-efficacy-no-condition-effect.md) — related
+- [Control participants' scores rose substantially from pre-test to post-test without any training](control-group-improved-without-training.md) — possibly the same claim (merge candidate)

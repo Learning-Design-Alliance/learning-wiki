@@ -44,6 +44,7 @@ Because full VR access is constrained by space and device availability, the arti
 ## Related Strategies
 
 - [Distribute the training app through app stores plus in-person device-equipped sessions for voluntary recruitment](app-store-plus-in-person-recruitment-strategy.md)
+- [Collect post hoc questionnaires and interviews after VR interaction, gathering VR experience demographics to interpret feedback](vr-post-hoc-questionnaire-strategy.md)
 
 ## Examples
 -

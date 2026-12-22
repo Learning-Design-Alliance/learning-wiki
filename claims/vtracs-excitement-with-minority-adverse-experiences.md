@@ -59,3 +59,5 @@ Theme 1 (expression of excitement) in the results: participants without prior VR
 - [Users predominantly accepted the VI positively, with 79% reporting enhanced knowledge and themes of entertaining, engaging, and fun, though some reported technical loading issues](vi-user-acceptance-positive-with-technical-issues.md) — related
 - [Students most frequently describe PRiSE experiences as interesting, challenging, exciting, inspiring and fun](prise-experience-adjectives.md) — related
 - [Most students found the teaching mode combining virtual simulation experiments with Icourse useful, though a small number experienced discomfort](virtual-simulation-acceptance-clinical-biochemistry.md) — related
+- [PEMT showed high user acceptance in clinical deployments, with 95% of users finding the program easy to use](pemt-high-user-acceptance-clinical-deployments.md) — related
+- [Users described the 3D virtual world as warm, interesting and flexible, and felt active and sociable within it](3d-virtual-world-warm-interesting-flexible-sociable.md) — related

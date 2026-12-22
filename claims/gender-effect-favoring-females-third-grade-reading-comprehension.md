@@ -50,3 +50,4 @@ ANCOVA on post-measurement in the same quasi-experimental study; the article rep
 - [Across nations, boys outperform girls in mathematics by a small average margin while girls outperform boys in reading by a margin three times larger](pisa-sex-differences-math-small-reading-three-times-larger.md) — a broader claim this one bears on
 - [Jigsaw's advantage over conventional instruction held for both male and female students, with no significant main effect of treatment on gender](jigsaw-gender-neutral-attitude-effect.md) — reports the opposite
 - [A significant post-test gender difference favoring males also appears in the honors calculus-based introductory physics course](mcs-posttest-gender-difference-honors.md) — reports the opposite
+- [The significant pre-to-post accuracy gain held for male, female, British and international students alike](accuracy-gain-across-gender-and-nationality-subgroups.md) — related

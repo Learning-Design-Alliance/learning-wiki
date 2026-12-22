@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Rescue skills rose significantly from pre-test to post-test among novice critical care nurses in the experimental group after OSCE-based simulation training (d = .34)
+title: "Rescue skills rose slightly from pre-test to post-test among novice critical care nurses after OSCE-based simulation training (d = .34), a gain the printed t does not show to be significant"
 description: Rescue skills rose significantly from pre-test to post-test among novice critical care nurses in the experimental group after OSCE-based simulation training (d = .34)
 id: simulation-skills-gain-novice-critical-care-nurses
 status: review
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-12
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-22
 sources:
   - id: yi-chen-huang-2025
     resource: "https://doi.org/10.5116/ijme.68a2.dc6f"
@@ -20,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Rescue skills rose significantly from pre-test to post-test among novice critical care nurses in the experimental group after OSCE-based simulation training (d = .34)
+# Rescue skills rose slightly from pre-test to post-test among novice critical care nurses after OSCE-based simulation training (d = .34), a gain the printed t does not show to be significant
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i1` small
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i1` Novice critical care nurses who completed the OSCE-based simulation intervention improved significantly in rescue skills from pre-test to post-test, a small effect. [→ Yi-Chen Huang 2025](#yi-chen-huang-2025)
+`q2 i1` Novice critical care nurses who completed the OSCE-based simulation intervention improved in rescue skills from pre-test to post-test, a small effect; the authors call it significant, but the t they print gives p = .064. [→ Yi-Chen Huang 2025](#yi-chen-huang-2025)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Yi-Chen Huang, Chair-Hua Lin, Ting-Yu Yao, Tsung-Han Lee, Tsay-I Chiang, Chih Ha
 
 `q2 · i1` · `causal · r2`
 
-Within-group paired t-test in the quasi-experimental pretest-posttest non-equivalent control group study of novice critical care nurses. Rescue skills rose from M = 79.2 to M = 84.1, "t(31) = 1.92, p = .016, d = .34", a small effect by Cohen's thresholds.
+Within-group paired t-test in the quasi-experimental pretest-posttest non-equivalent control group study of novice critical care nurses. Rescue skills rose from M = 79.2 to M = 84.1, "t(31) = 1.92, p = .016, d = .34", a small effect by Cohen's thresholds. The printed p does not follow from the printed t: t(31) = 1.92 is p = .064 two-tailed, and the printed d agrees with the t, so the gain should not be read as significant.
 
 > "Paired-samples t-tests showed significant improvements in rescue skills from pre-test (M = 79.2, SD = 12.3) to post-test (M = 84.1, SD = 10.9), t(31) = 1.92, p = .016, d = .34 (small effect)"
 

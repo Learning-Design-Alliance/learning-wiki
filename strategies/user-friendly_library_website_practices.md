@@ -66,6 +66,12 @@ Library websites are learning interfaces: every search box, label, and menu eith
 - Embedded librarian instruction — pairs the simplified interface with guided practice in using it
 - Discovery service optimization — the search layer is the highest-traffic component of most library sites
 - [Add user instructions or interactive tips to the homepage for first-time users of an integrated learning system](add-user-instructions-first-time-users.md)
+- [Redesign the Home Page around a clear value proposition, task-oriented navigation, and accordion-organized getting-started instructions](home-page-value-proposition-task-oriented-redesign.md)
+- [Improve LMS navigation by adding missing features and simplifying navigation structure based on user feedback](improve-lms-navigation-user-feedback.md)
+- [Implementing intermediary homepage changes targeting usability-identified discovery problems while a full redesign is planned](intermediary-redesign-from-usability-findings.md)
+- [Redesign library websites with a single unified search box, clearer icon and link labeling, and dedicated events/services pages](library-website-user-centered-redesign-strategy.md)
+- [Presenting usability test videos and findings to library staff through summits and mini-conferences to build engagement with usability work](staff-facing-usability-findings-presentations.md)
+- [Apply rigorous usability testing during the design process of any e-learning resource](usability-testing-during-e-learning-design.md)
 
 ## Related Elements
 - [Chunking](../principles/chunking.md) — limits menu and page complexity to what working memory can hold

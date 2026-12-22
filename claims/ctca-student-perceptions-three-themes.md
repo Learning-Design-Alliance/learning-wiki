@@ -9,7 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: weak
 newest_evidence: 2023
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: oladejo-2023
     resource: "https://doi.org/10.3390/educsci13020146"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Post-lesson semi-structured interviews with experimental-group students found unanimous positive responses across the culture, technology, and context components, yielding three themes: quick recall of information, mental scaffolding, and active engagement in class. [→ Oladejo 2023](#oladejo-2023)

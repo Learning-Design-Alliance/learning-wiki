@@ -48,3 +48,4 @@ Convergent validity analysis in Study 1 (n = 254) correlating standardized facto
 - The adapted 15-item Internet Skills Scale replicates a three-factor structure (formal/navigation, informational/evaluation, operational) in Latin American college students — related
 - [Subscales of the adapted Internet Skills Scale show acceptable internal consistency, lowest for the Operational subscale](internet-skills-scale-reliability-omega.md) — related
 - Frequency of internet use significantly affects good teaching, generic skills, and e-learning subscale scores — related
+- [All seven navigation factors of the framework correlate positively with ease of navigation and satisfaction about navigation design](seven-navigation-factors-correlate-ease-satisfaction.md) — related

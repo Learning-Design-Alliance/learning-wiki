@@ -60,3 +60,6 @@ Between-group comparison of UEQ scale scores in the quasi-randomized study, usin
 - [Learning attractiveness is reported to be much higher after teachers use the application than before.](learning-attractiveness-higher-after-app-use.md) — related
 - [Personalization did not improve Attractiveness ratings, and no significant effects were found on the Stimulation subscale](personalization-no-enjoyment-benefit.md) — related
 - [Reflection prompts produced no significant difference in perceived Stimulation between the interactive AI-generated podcast conditions](reflection-prompts-no-stimulation-difference-ai-podcasts.md) — related
+- [Students rated the mobile-based assessment significantly higher than the computer-based assessment on UEQ attractiveness](mba-higher-attractiveness-ueq.md) — reports the opposite
+- [mBRAILLE's teaching ability was evaluated positively by five real users in the second evaluation stage](mbraille-teaching-ability-positive.md) — related
+- [No significant differences between computer-based and mobile-based assessment on UEQ perspicuity, efficiency, dependability and stimulation](cba-mba-ueq-pragmatic-scales-no-difference.md) — related

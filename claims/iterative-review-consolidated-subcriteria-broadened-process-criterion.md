@@ -9,7 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: mccusker-ka-2026
     resource: "https://doi.org/10.1097/NNE.0000000000002281"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Initial subcriteria (authenticity, process, modality, personal experience, collaborative skills) were consolidated due to overlap, and the Process criterion was broadened to include reflective practices, sharing thought processes, and metacognitive activities. [→ McCusker KA 2026](#mccusker-ka-2026)

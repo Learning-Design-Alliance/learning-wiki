@@ -51,3 +51,4 @@ Descriptive software time-stamp analysis of VPS activity in the RCT (single-user
 - [Undergraduate students achieved a higher mean number of correct answers in the simulator than experienced health workers](students-higher-correct-answers-than-workers.md) — related
 - [Both training approaches can be delivered in similar, roughly 45-minute sessions in a single training encounter](pit-crew-standard-similar-training-duration.md) — related
 - [Median task-completion time was 2.47 minutes for instructors and 1.07 minutes for trainees per QR-code-based recording task](short-task-completion-times-qr-attendance.md) — related
+- [Task completion times averaged 33.3 minutes for academics across 20 tasks and 26.6 minutes for students across 19 tasks.](task-completion-times-both-groups.md) — related

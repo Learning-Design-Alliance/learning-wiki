@@ -63,6 +63,7 @@ The review's challenges section recommends that institutions implementing gamifi
 - [Evaluate students' technology knowledge and provide training before implementing blog-based instruction](assess-tech-knowledge-train-before-blog-instruction.md)
 - [Use interactive, adaptive, and collaborative smart technology tools in the elementary EFL classroom](st-elementary-efl-suggestions-interactive-adaptive-collaborative.md)
 - [Implement gamified digital assessment with orientation, facilitator preparation, and experience monitoring](educaplay-implementation-recommendations.md)
+- [Evaluate newly introduced Braille-learning tools against five usability criteria before implementation in developing countries](evaluate-new-braille-tools-five-usability-criteria.md)
 
 ## Examples
 -

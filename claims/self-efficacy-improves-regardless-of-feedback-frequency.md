@@ -51,3 +51,4 @@ Five-item skill-specific self-efficacy ratings (six-point Likert) collected at T
 - [Task-specific checklist performance improves in both feedback groups with only a non-significant trend favoring high-frequency feedback](checklist-performance-no-significant-group-difference.md) — related
 - [Repetitive deliberate practice with intermittent feedback significantly improves early procedural skill performance regardless of feedback frequency](repetitive-practice-intermittent-feedback-improves-procedural-skills.md) — related
 - [Both teaching formats produce highly significant self-rated gains in knowledge and skills from pre to post course](significant-within-group-gains-both-formats.md) — related
+- [Self-rated relaxation-related self-efficacy was higher after the six-session VR training than before it, in one uncontrolled pre-post study.](vr-biofeedback-game-increases-relaxation-self-efficacy.md) — related

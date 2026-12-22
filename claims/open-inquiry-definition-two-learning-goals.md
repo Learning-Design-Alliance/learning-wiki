@@ -9,7 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: lesley-ga-de-putter-and-marloes-mhg-hendrickx-2025
     resource: "https://doi.org/10.48550/arXiv.2508.10379"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q1`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` All elements of the final definition hold for both a scientific open inquiry and a design open inquiry, and the elements appear to cover all components of the curricular spiderweb specified for open inquiry lab courses. [→ Lesley G.A. de Putter and Marloes M.H.G. Hendrickx 2025](#lesley-ga-de-putter-and-marloes-mhg-hendrickx-2025)

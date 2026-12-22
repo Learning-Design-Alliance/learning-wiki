@@ -50,3 +50,4 @@ Study 6 usage-log analysis across both conditions (163 enrolled). The article re
 - [No AI participants spent roughly 1.5 times as long on the assessment as AI-Assisted participants, descriptively reported as a marker of offloading](no-ai-longer-time-on-task-descriptive.md) — related
 - [Elaborative interrogation increased perceived difficulty and time spent with the lesson](elaborative-interrogation-increases-difficulty-and-time-on-lesson.md) — related
 - [No significant difference in quiz completion time between versions](no-difference-quiz-completion-time.md) — related
+- [Task completion clicks were close to the criterion group while completion times were longer, supporting efficiency](efficiency-clicks-close-duration-longer.md) — related

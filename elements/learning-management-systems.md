@@ -13,7 +13,7 @@ generated:
 # Learning Management Systems
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 17 claims (5 for, 8 mixed, 4 against) · 14 studies (5 associational, 3 causal, 2 design, 2 theoretical, 1 qualitative), `q1`–`q3` · 3 of 14 report an effect size · 17 claims rest on one study
+> **Evidence** · 18 claims (6 for, 8 mixed, 4 against) · 15 studies (6 associational, 3 causal, 2 design, 2 theoretical, 1 qualitative), `q1`–`q3` · 3 of 15 report an effect size · 18 claims rest on one study
 
 ## Description
 Learning management systems are the element in which course organization, materials, communication, and tracking are coordinated through an LMS.
@@ -40,10 +40,12 @@ Learning management systems are the element in which course organization, materi
 - [A completion-rate proxy indicated 80.4% of students were highly or fully engaged during the bootcamp](../claims/completion-rate-80-4-percent-highly-fully-engaged.md) [~W] — attached 2026-11-20 from Macar et al. (2023), which proposed "In-house online learning platform for informal AI education with live chat and engagement tracking".
 - [An ADDIE-designed Blackboard e-learning environment improves EFL freshmen's overall creative writing performance more than traditional face-to-face instruction](../claims/addie-blackboard-improves-efl-creative-writing.md) [+W] — attached 2026-12-06 from Almelhi (2021), which proposed "Blackboard LMS e-learning environment with blogs and discussion boards for EFL creative writing"; tests this page's relationship.
 - [EFL students who took a grammar course remotely via Blackboard during the COVID-19 pandemic scored higher on the same grammar test than a control group taught the same course in person](../claims/virtual-grammar-blackboard-outperformed-face-to-face.md) [~W] — attached 2026-12-11 from Rasha Mohammed Elbashir et al. (2022), which proposed "Blackboard platform as the virtual delivery environment for a remote EFL grammar course".
+- [The perceived usability of the evaluated LMSs (eClass and Moodle) is at a satisfactory level, with a mean SUS score of 76.27](../claims/lms-perceived-usability-satisfactory-mean-sus-76-27.md) [+W] — attached 2026-12-22 from Orfanou et al. (2015), which proposed "eClass and Moodle learning management systems evaluated for perceived usability".
 
 ## Examples
 
 - [Organize full-distance learning in SageMathCloud through the Manage a Course course manager](../strategies/sagemathcloud-course-manager-distance-learning.md)
+- [Improve LMS navigation by adding missing features and simplifying navigation structure based on user feedback](../strategies/improve-lms-navigation-user-feedback.md)
 
 ## Related Elements
 - [Resource Hubs](resource-hubs.md)

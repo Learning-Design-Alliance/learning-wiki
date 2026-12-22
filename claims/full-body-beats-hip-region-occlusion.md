@@ -49,3 +49,4 @@ Main effect of spatial occlusion in the mixed ANOVA on correct response (F1, 22 
 - [Skilled goalkeepers maintain accuracy using hip-region information alone to predict direction, while less-skilled keepers fall to chance at early occlusion points](hip-region-direction-skilled-above-chance.md) — reports the opposite
 - [Later temporal occlusion points yield higher anticipation accuracy, but the effect is weaker for height judgements](temporal-occlusion-later-points-higher-accuracy.md) — related
 - [Skilled goalkeepers outperform less-skilled goalkeepers in anticipation accuracy across all spatial and temporal occlusion conditions](skilled-goalkeepers-outperform-less-skilled-anticipation.md) — related
+- [Semi-immersive VR elicited better goalkeeping responses than video simulation](semi-immersive-vr-better-than-video-goalkeeping.md) — related

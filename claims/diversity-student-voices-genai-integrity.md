@@ -82,3 +82,4 @@ The review reports Harrington et al. (2025) found that, despite identical instit
 - [In this Chinese medical-student sample, gender did not produce negative bias against female teachers, in contrast to findings reported from Western higher education](no-gender-bias-chinese-medical-set.md) — related
 - [No demographic differences emerged in teachers' perceived benefits, concerns, or trust in AI-EdTech by age, gender, education, or subject](no-demographic-differences-teacher-trust-ai.md) — related
 - [Gender effects on reflective judgment are inconsistent: males scored higher on the RJI overall, but PRJI gender differences varied by age group](inconsistent-gender-effects-reflective-judgment.md) — related
+- [Gender, culture and religion affected children's experience with new technological devices, with three girls reluctant to use the tablet for cultural and religious reasons](gender-culture-religion-affect-children-device-experience.md) — related

@@ -71,3 +71,4 @@ Quintile-based efficiency summaries in AQUALAB (Figures 11 and 12); completion r
 - [RLMM runtime stays within approximately 15–20 seconds across the four peg-solitaire boards while MDP-MM runtime grows with task complexity, reaching a 19.1× speedup on the diamond board](rlmm-stable-runtime-speedup-growing-complexity.md)
 - [Influence-function diagnostics identify steps 3–8 of the Big-L peg-solitaire board as the most consequential region, with the lowest-β participants showing substantially larger absolute influence values there](rlmm-influence-diagnostics-big-l-steps-3-8.md)
 - [Prompt-count distributions differ significantly across assignments, with moderate prompting most common and extended prompting (10+) rare except in Algorithms (18.0%)](prompt-count-distributions-differ-across-assignments.md) — related
+- [Pupil size declined significantly across the beginning, middle, and end phases of the building task](pupil-size-declines-across-task-phases.md) — related

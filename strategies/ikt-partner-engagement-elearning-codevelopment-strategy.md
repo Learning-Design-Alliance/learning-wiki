@@ -63,6 +63,7 @@ This strategy engages a diverse group of end-users and experts as partners acros
 - [A principled methodology for resolving stakeholder design conflicts in educational technology development](stakeholder-conflict-resolution-methodology-edtech.md)
 - [Involve target users across concept, development, implementation, and evaluation phases when developing serious games for critical thinking about claims](user-informed-four-phase-serious-game-development.md)
 - [Co-design a health awareness game with a multidisciplinary team of lived-experience experts, charity advocates, healthcare professionals, and public end-users](co-design-multidisciplinary-health-game-strategy.md)
+- [Apply rigorous usability testing during the design process of any e-learning resource](usability-testing-during-e-learning-design.md)
 
 ## Examples
 -

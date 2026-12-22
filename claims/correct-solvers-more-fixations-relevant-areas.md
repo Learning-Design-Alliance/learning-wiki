@@ -47,3 +47,4 @@ Mann-Whitney U test comparison of eye tracking metrics between 34 correct and 10
 ## Related Claims
 - [In one eye-tracking experiment, revising math-relevant visuals changes fixation length on them differently by prior knowledge group, with shorter fixations under the revised visuals for low prior knowledge students](revised-visuals-cognitive-load-math-visuals-interaction.md) — related
 - [The five difficulty groups differ significantly on all 15 eye tracking metrics](five-groups-differ-all-metrics.md) — related
+- [Correct and incorrect ECG interpreters differ significantly in fixation duration only for lead I, with most other leads showing no significant difference](lead-i-fixation-duration-group-difference.md) — related

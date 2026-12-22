@@ -438,12 +438,19 @@ def main():
     # "Design for a situation" pages.
     # checks.md is the fifth: how claims are checked and how far each check has reached.
     # claim-index/ is the sixth: each claim's coded scope and printed effect sizes, per finding.
-    for generated in ("build_reverse_index.py", "build_wiki_index.py", "build_evidence_report.py",
-                      "build_situation_index.py", "build_check_report.py", "build_claim_index.py"):
-        # check=True: a generator that crashes must stop the run, not leave last
-        # run's file in place looking current (build_reverse_index, 2026-10-09).
-        subprocess.run([_sys.executable, str(Path(__file__).parent / generated)],
-                       cwd=str(WIKI_ROOT), check=True)
+    # None reads another's output, so they run together, three at a time (each holds up to ~2 GB).
+    # check=True: a generator that crashes must stop the run, not leave last
+    # run's file in place looking current (build_reverse_index, 2026-10-09).
+    from concurrent.futures import ThreadPoolExecutor
+
+    def generate(script):
+        return subprocess.run([_sys.executable, str(Path(__file__).parent / script)],
+                              cwd=str(WIKI_ROOT), check=True, stdout=subprocess.PIPE, text=True).stdout
+
+    with ThreadPoolExecutor(3) as pool:
+        for out in pool.map(generate, ("build_claim_index.py", "build_reverse_index.py", "build_evidence_report.py",
+                                       "build_wiki_index.py", "build_check_report.py", "build_situation_index.py")):
+            print(out, end="")
 
     print(f"\nDone. {total_pages} content pages across {len(PAGE_TYPES)} types.")
 

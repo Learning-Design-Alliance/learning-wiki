@@ -27,7 +27,8 @@ Insight is a web-based programming classroom assistant with instructor exercise 
 - [In a preliminary classroom deployment, students rated Insight's feedback neutral-to-somewhat-agreeable, with 53.6% wanting to continue using it](../claims/insight-classroom-survey-positive-perceptions.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [Solution Viewer](solution-viewer.md)
 
 ## Key Sources
 - Muntasir Hoq, Griffin Pitts, Bradford Mott, Seung Lee, Jessica Vandenberg, Shuyin Jiao, Narges Norouzi, James Lester, and Bita Akram. (2026). An Explainable AI Assistant for Introductory Programming Education: Improving Feedback Reliability with Instructor-AI Collaboration. arXiv. https://arxiv.org/abs/2606.12425

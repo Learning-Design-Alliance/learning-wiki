@@ -92,3 +92,4 @@ A systematic review identified 4,398 articles, of which 14 controlled trials (73
 - [Short-duration anaerobic sprint exercise speeds vocabulary-type associative learning by 20% with increased serum BDNF that correlates with learning success](anaerobic-sprint-bdnf-associative-learning.md) — related
 - [Neuroimaging measures can index individual differences in training success in elderly, as shown by DTI fractional anisotropy change relating to memory improvement](dti-fa-predicts-individual-training-success-elderly.md) — related
 - [Physical activity and fitness relate to brain structure and function in regions supporting executive function and memory, with selective rather than global effects](pa-fitness-brain-structure-function-selective.md) — related
+- [Reduced locomotion in older adults is proposed to reduce tuning of hippocampal place and grid cells, underlying episodic decline](reduced-locomotion-reduces-cell-tuning-aging.md) — related

@@ -57,3 +57,4 @@ Secondary-outcome correlation analysis across all 22 participants in the RCT (Ta
 - [Transvaginal ultrasound simulator training improved image quality scores and patient satisfaction, but students who practiced on real patients outperformed simulator-only students](transvaginal-simulator-training-benefits-and-limits.md) — related
 - [Self-reported comfort in evaluating a pregnant patient with shortness of breath increased significantly in both workshop groups](comfort-evaluating-increased-both-groups.md) — related
 - [Higher simulator scores were associated with higher real-patient performance in all 28 studies comparing the two](simulator-scores-track-real-patient-performance.md) — a broader claim this one bears on
+- [Change in quantitative performance and change in skill quality were strongly positively correlated (r = .74)](quantitative-quality-change-correlation.md) — related

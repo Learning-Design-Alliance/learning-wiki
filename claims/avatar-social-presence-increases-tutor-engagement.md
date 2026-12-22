@@ -95,3 +95,4 @@ The paper cites Basori et al. (2011) for the claim that realistic avatars commun
 - [ITS and RTS occupy complementary strengths: software-based systems excel in cognitive adaptability and scalability while robot-based systems excel in emotional and social engagement](its-rts-complementary-strengths.md) — related
 - [Learning companion systems extend intelligent tutoring systems by adding social presence through a simulated companion agent](lcs-extends-its-with-social-presence.md) — related
 - [Social presence is associated with positive communication outcomes including trust, enjoyment, persuasion, and attraction](social-presence-positive-outcomes-association.md) — related
+- [Embodied pedagogical agents enhance students' engagement, interest and motivation in virtual-world learning activities](embodied-agents-enhance-engagement-virtual-world.md) — related

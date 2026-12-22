@@ -54,3 +54,4 @@ Think-aloud task evaluation with five new university participants creating an in
 - [The authors report five twenty-minute screenshare sessions can surface more actionable design insights than a 100-person survey](five-screenshare-sessions-beat-large-survey.md) — related
 - [Students expected acceptance or rejection notifications from all schools they applied to, and the single-best-offer notification design produced confusion and frustration](notification-expectations-mismatch-gocps.md) — related
 - [Low fidelity prototypes support design learning while high fidelity prototypes can hinder fluency](low-fidelity-prototyping-supports-design-learning.md) — related
+- [A Cognitive Walkthrough with six expert evaluators identified interface design and functionality problems in the low-fidelity APi fire safety game prototype](cognitive-walkthrough-six-experts-api-prototype.md) — related

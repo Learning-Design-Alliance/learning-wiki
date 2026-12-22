@@ -74,3 +74,4 @@ Moderator analysis within the broad-motivation 3LMA found facial expressions sig
 - [EdTech interventions significantly improve student motivation (d = 0.375), but motivation does not significantly correlate with attainment (r = 0.608, p = 0.2763)](edtech-motivation-effect-no-attainment-correlation.md) — related
 - [Pedagogical agent communication enhances learning through intrapersonal processes of motivation, self-regulation, self-efficacy, and metacognition](pa-communication-intrapersonal-processes.md) — a broader claim this one bears on
 - [Reviews report only slight or small positive effects of pedagogical agents on learning, with inconsistent and contradictory results](pa-small-slight-learning-effects-reviews.md) — related
+- [Embodied pedagogical agents enhance students' engagement, interest and motivation in virtual-world learning activities](embodied-agents-enhance-engagement-virtual-world.md) — a narrower finding that bears on this claim

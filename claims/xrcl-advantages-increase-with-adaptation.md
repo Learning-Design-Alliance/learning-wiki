@@ -57,3 +57,4 @@ The review reports, citing Han et al. (2022), a study of collaborative learning 
 - [The motivational advantage of VR-based learning over traditional methods narrows over time, suggesting a novelty effect](vr-motivation-novelty-effect.md) — reports the opposite
 - [Technological and scenic novelty sustained learners' situational interest across repeated VR lessons, contrary to the expectation that novelty fades](scenic-technological-novelty-sustains-interest.md) — related
 - [Social presence is associated with positive communication outcomes including trust, enjoyment, persuasion, and attraction](social-presence-positive-outcomes-association.md) — related
+- [Visual-haptic training increases felt copresence and mutual understanding but not presence, enjoyment or perceived common achievement](vh-training-increases-copresence-mutual-understanding.md) — related

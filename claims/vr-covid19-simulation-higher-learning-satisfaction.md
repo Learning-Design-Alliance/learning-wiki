@@ -54,3 +54,5 @@ Posttest comparison of learning satisfaction on a 0–10 numerical rating scale 
 - [Nursing students who experienced the VR mechanical ventilation program reported higher learning satisfaction than the video-lecture-only control group](vr-ventilation-higher-learning-satisfaction.md) — related
 - [HMD-based VR simulation increases nursing students' satisfaction with self-practice more than handout self-learning](hmd-vrp-increases-self-practice-satisfaction.md) — related
 - [Virtual problem-based learning increased fourth-year nursing students' teaching satisfaction compared with control, with gains maintained at one month](virtual-pbl-raises-teaching-satisfaction.md) — related
+- [Fourth-year medical students taught with 360° VR videos scored significantly higher on post-session MCQs than students taught by interactive lecture](vr360-post-mcqs-higher-than-lecture.md) — related
+- [Fourth-year medical students taught with 360° VR videos scored significantly higher on an OSCE of communication skills than students taught by interactive lecture](vr360-osce-higher-than-lecture.md) — related

@@ -67,3 +67,4 @@ Quantitative analysis of fixation frequencies in defined areas of interest (uppe
 - [Diversity of mental models correlates positively with expertise in electricity (r=0.63) among STEM students working on a capacitor-coil circuit](mental-model-diversity-correlates-with-electricity-expertise.md) — related
 - [Expert teachers' classroom perception appears knowledge-driven while novices' appears image-driven, guided by salient visual features](knowledge-driven-vs-image-driven-classroom-perception.md) — a broader claim this one bears on
 - [Qualitative heat-map analysis shows junior residents scan sporadically before reaching the pathology while attendings show an initial focus on inflammatory regions followed by systematic peripheral examination](expert-global-focal-gaze-pattern-fundus.md) — related
+- [Experts read honest kinematic signals of opponents while novices attend to deceptive movements](experts-honest-signals-novices-deceptive-movements.md) — related

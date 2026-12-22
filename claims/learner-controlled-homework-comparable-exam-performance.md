@@ -9,7 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-12-17
+source_checked: 2026-12-22
 sources:
   - id: jeffrey-a-phillips-2016
     resource: "https://doi.org/10.1119/perc.2016.pr.055"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` There was no statistically significant difference between the modified section's final exam scores and those of the prior two years, so flexible homework did not degrade exam performance. [→ Jeffrey A. Phillips 2016](#jeffrey-a-phillips-2016)

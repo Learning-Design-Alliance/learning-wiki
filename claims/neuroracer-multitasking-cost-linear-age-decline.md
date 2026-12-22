@@ -55,3 +55,4 @@ Experiment 1: cross-sectional assessment of 174 participants (about 30 per decad
 - [Multitasking training increased midline frontal theta power and frontal–posterior theta coherence in older adults only in the multitasking condition and only for the MTT group](training-remediates-frontal-theta-signatures-older-adults.md) — related
 - [Older adults show reduced midline frontal theta power and frontal–posterior coherence relative to younger adults regardless of single- or multitasking condition](older-adults-baseline-theta-deficit-versus-younger.md) — related
 - [Simultaneous performance of tracking and discrimination tasks produces large multitasking costs at baseline](multitasking-cost-large-baseline-2017.md) — related
+- [Active virtual navigation increased object recognition in younger and older adults but not free recall, proactive interference, or semantic clustering](active-navigation-increased-object-recognition-only.md) — related

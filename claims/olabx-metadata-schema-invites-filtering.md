@@ -47,3 +47,4 @@ Heuristic efficacy evaluation by expert reviewers who trialed search terms such 
 ## Related Claims
 - [Expert heuristic evaluation identified interface and content improvements before the student pilot](heuristic-evaluation-expert-feedback-improvements.md) — related
 - [Expert reviewers attributed OLabX usability weaknesses to standard ease-of-use provisions rather than core OLabX functionality](olabx-weaknesses-ease-of-use-not-core.md) — related
+- [Heuristic evaluation was effective in the number and nature of problems identified in a web-based learning application by a complementary team of experienced experts](he-effective-wbl-problem-identification.md) — related

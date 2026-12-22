@@ -101,3 +101,4 @@ Relative weight analysis of need satisfaction predicting intrinsic motivation fr
 - [Each of the three basic psychological needs demonstrates incremental predictive validity for psychological growth, internalization, and well-being](basic-needs-incremental-predictive-validity-sdt-work.md) — related
 - [Satisfaction of the need for competence does not incrementally predict work engagement beyond autonomy and relatedness](competence-no-incremental-engagement.md) — related
 - [Competence satisfaction positively predicts exercise participation across a range of adult samples and settings](competence-satisfaction-predicts-exercise.md) — related
+- [Self-rated intrinsic motivation scores rose from pretest to posttest after VR training in one uncontrolled pre-post study (d=0.61), and presence correlated strongly with posttraining intrinsic motivation (r=.62)](vr-training-increased-intrinsic-motivation.md) — related

@@ -52,3 +52,4 @@ The commentary reports Kelly et al. (2013a) as an example of capturing the socia
 - [Minimal human-like cues suffice to trigger automatic social reactions to embodied agents, though the role of visual social cues remains contested](minimal-social-cues-trigger-automatic-social-reactions.md) — related
 - [Excessive dependence on AI may reduce human interaction and dehumanize adult education](over-reliance-ai-reduces-human-interaction.md) — related
 - [LLM tutors can improve learning, but gains depend conditionally on pedagogical structure, engagement, comparison, and measurement horizon](conditional-yes-llm-tutors-improve-learning.md) — related
+- [Embodied pedagogical agents enhance students' engagement, interest and motivation in virtual-world learning activities](embodied-agents-enhance-engagement-virtual-world.md) — related

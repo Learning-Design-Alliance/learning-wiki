@@ -52,5 +52,5 @@ Within-group comparison of self-assessment survey forms (0–10 scales) complete
 - [The 3-hour difficult airway management simulation program cost an estimated 17,892€ overall, approximately 406€ per resident](dam-simulation-program-cost-406-euros-per-resident.md) — related
 - [Airway management knowledge increased with simulation but remained below the 70% expected performance](airway-management-remained-below-70.md) — related
 - [LP simulation training significantly improves fifth-year medical students' self-assessed theoretical knowledge and confidence in performing LP](lp-simulation-improves-knowledge-confidence.md) — a narrower finding that bears on this claim
-- [Learners new to simulation struggled initially, and a presimulation orientation explicitly setting expectations improved communication and independence in later cases](presimulation-orientation-novel-learners.md) — related
+- [Learners new to simulation struggled at first, and ran later cases more independently once a presimulation orientation setting expectations had been added](presimulation-orientation-novel-learners.md) — related
 - [Simulation education of anesthesiology in China was still in a preliminary stage as of 2010, with most initiated airway training programs limited to basic training and progressing slowly](china-simulation-airway-training-preliminary-stage.md) — related

@@ -47,7 +47,7 @@ The article recommends importing theories or principles from other disciplines, 
 - [Narrative theory instruction improved students' visual aesthetic scores for poster design](../claims/narrative-theory-improved-visual-aesthetic-scores.md) [+W]
 - [Narrative theory instruction improved overall public welfare poster design performance in a 4-week university graphic design course](../claims/narrative-theory-instruction-improved-total-poster-design-score.md) [+W]
 - [Narrative theory instruction did not significantly change expressive technique scores for poster design](../claims/narrative-theory-no-significant-expressive-technique-difference.md) [~W]
-- [Control group students without narrative instruction tended to imitate famous designers' works instead of generating original concepts](../claims/control-students-imitated-famous-designers-works.md) [+W]
+- [Some control group students without narrative instruction solved design problems by imitating famous designers' works](../claims/control-students-imitated-famous-designers-works.md) [+W]
 
 ## Related Strategies
 - 

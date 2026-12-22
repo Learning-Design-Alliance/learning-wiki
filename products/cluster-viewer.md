@@ -28,7 +28,8 @@ Cluster Viewer is a prototype learning-analytics tool developed by Ralf Teusner 
 - [A first test of targeted informed action in a live course revealed an effect, but statistical significance has not been shown](../claims/live-course-test-effect-not-significant.md) [+W]
 
 ## Related Products and Programmes
--
+
+- [Solution Viewer](solution-viewer.md)
 
 ## Key Sources
 - Ralf Teusner, Kai-Adrian Rollmann, Jan Renz. (2017). Taking Informed Action on Student Activity in MOOCs. L@S 2017. https://doi.org/10.1145/3051457.3053971

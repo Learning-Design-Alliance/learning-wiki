@@ -53,3 +53,4 @@ Independent-samples comparison of SUS scores (10 items, 0-100 scale) from the 16
 - [The Ethics Game received high perceived usability, with a mean SUS score of 83.14 rated Good to Excellent](ethics-game-high-sus-usability.md) — related
 - [The AR learning environment achieved excellent usability among secondary school students, with an average SUS score of 80.18 (SD: 12.06).](ar-lorentz-force-sus-80-excellent-usability.md) — related
 - [Adapted SUS scores indicated above-average usability, with the round 2 median of 77.5 exceeding the industry average of 68](sus-median-77-5-above-average-usability.md) — related
+- [Stressjam receives a high usability rating on the System Usability Scale](stressjam-high-sus-usability.md) — related

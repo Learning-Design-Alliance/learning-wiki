@@ -51,3 +51,4 @@ Exploratory simple mediation analyses (PROCESS macro, 10,000 bootstrap samples) 
 - [The direct association between GAI use and learning engagement is not statistically significant, while the indirect association through need satisfaction is significant but small](gai-engagement-direct-null-indirect-small.md) — related
 - [Instructor body posture shows no direct effects on students' situational interest, but indirect-only mediation effects through perceived enthusiasm](posture-interest-indirect-enthusiasm-mediation.md) — related
 - [Gamification did not increase behavioral engagement, enjoyment, usability, or satisfaction in a single session](gamification-no-behavioral-engagement-effect.md) — related
+- [Skill influences flow, which influences emotion; skill also influences experience consequence and usability](skill-flow-emotion-usability-relations.md) — related

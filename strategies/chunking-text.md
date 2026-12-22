@@ -57,9 +57,11 @@ Chunking works because working memory can hold only a small number of meaningful
 6. Fade chunking as learners gain expertise: move toward longer, denser passages so they develop independent text-handling stamina.
 
 ## Related Strategies
+
 - [Segmenting](segmenting.md) — the multimedia analogue: breaking continuous animation or audio into learner-paced segments
 - [Pre-reading Strategies](pre-reading_strategies.md) — chunking pairs with front-loading structure before reading begins
 - [Text Marking](text_marking.md) — learners can chunk actively by marking boundaries and labeling sections themselves
+- [Apply Webcredible content-writing recommendations (clear language, one idea per paragraph, front-loaded content, descriptive sub-headings and links, lists, left-aligned text) to improve website readability](webcredible-content-readability-recommendations.md)
 
 ## Examples
 - **[Khan Academy](https://www.khanacademy.org)** — articles and transcripts are broken into short headed sections with inline practice between segments.

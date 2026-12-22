@@ -47,6 +47,7 @@ The article's stated future directions are to adapt the program "to a mobile dev
 ## Related Strategies
 
 - [Developing workplace e-PBL programs grounded in practitioner needs interviews and case-based scenarios](needs-interview-case-scenario-e-pbl-development-strategy.md)
+- [Develop companion design outputs in a range of media and formats, and run long-term follow-up studies to measure adherence](companion-outputs-and-long-term-adherence-studies.md)
 
 ## Examples
 -

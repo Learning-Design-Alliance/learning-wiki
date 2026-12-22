@@ -40,7 +40,7 @@ The authors developed cases by reviewing the monthly patient census and discussi
 ## Claims
 
 - [A low-fidelity emergency medicine simulation curriculum using only locally available equipment was successfully implemented in a resource-limited Nepali teaching hospital](../claims/low-resource-em-simulation-curriculum-nepal.md) [+W]
-- [Learners new to simulation struggled initially, and a presimulation orientation explicitly setting expectations improved communication and independence in later cases](../claims/presimulation-orientation-novel-learners.md) [+W]
+- [Learners new to simulation struggled at first, and ran later cases more independently once a presimulation orientation setting expectations had been added](../claims/presimulation-orientation-novel-learners.md) [+W]
 - [Learners reported valuing teamwork, confidence, and a safe learning space, while requesting improved debriefing content and more procedural skills training](../claims/simulation-survey-themes-nepal.md) [+W]
 
 ## Related Strategies

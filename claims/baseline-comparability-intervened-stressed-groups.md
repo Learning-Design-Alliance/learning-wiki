@@ -48,3 +48,4 @@ Baseline comparisons in the three-group quasi-experiment (N = 71) showed the hea
 - [Burnout (exhaustion and cynicism) decreased in both the intervened group and the stressed control group, but not the healthy control group](burnout-decreased-in-intervened-and-stressed-controls.md) — related
 - [A cognitive-behavioral intervention targeting pre-exam anxiety significantly increased university students' academic self-efficacy compared with both control groups](cbt-anxiety-intervention-increases-academic-self-efficacy.md) — related
 - [The intervention significantly increased both engagement dimensions (vigor and dedication) only in the intervened group](cbt-intervention-increases-engagement-vigor-dedication.md) — related
+- [Psychiatric patients have a less positive baseline stress mindset than healthy participants](patients-lower-baseline-stress-mindset-than-healthy.md) — related

@@ -57,3 +57,4 @@ One-way ANOVA on delayed layout-sketch recall scores of 26 participants (7 real-
 - [Immersive HMD viewing of a 360° video improves incidental cued recall compared to non-immersive touchscreen viewing](ivr-360-video-hmd-incidental-recall-advantage.md) — related
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [IVR shows a clear advantage over teacher-based instruction and analog media, particularly for acquiring declarative knowledge](ivr-outperforms-analog-media-declarative-knowledge.md) — related
+- [Real-world learning yielded lower placement error than HMD learning, which in turn yielded lower error than desktop learning](real-world-hmd-desktop-placement-error-ordering.md) — reports the opposite

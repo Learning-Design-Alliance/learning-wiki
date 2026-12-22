@@ -78,3 +78,5 @@ Primary outcome domain C in the within-participants comparison of 20 students; W
 - [The simulator receives particularly high ratings for visual realism (mean 4.14) and educational interest (mean 4.48)](high-visual-realism-and-educational-interest-ratings.md) — reports the opposite
 - [Students report significantly higher enjoyment of VR simulation than desktop simulation, but subjective engagement does not differ significantly](vr-enjoyment-significant-engagement-not-significant.md) — related
 - [An immersive VR PCNL simulator outperformed conventional VR in ratings but did not differ from a porcine physical model](immersive-vr-pcnl-vs-porcine-ratings.md) — reports the opposite
+- [Physically trained participants rated the training task significantly easier and the training environment significantly easier to use than virtually trained participants, with no difference in perceived realism or helpfulness](exit-ratings-difficulty-ease-use.md) — reports the opposite
+- [End-of-workshop evaluation scores did not differ between the VR and conventional groups](vr360-workshop-evaluation-no-difference.md) — related

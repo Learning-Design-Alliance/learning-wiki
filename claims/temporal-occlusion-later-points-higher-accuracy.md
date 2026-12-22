@@ -69,3 +69,4 @@ In the correct-height analysis the temporal main effect was smaller (partial eta
 - [Skilled goalkeepers maintain accuracy using hip-region information alone to predict direction, while less-skilled keepers fall to chance at early occlusion points](hip-region-direction-skilled-above-chance.md) — related
 - [Skilled goalkeepers outperform less-skilled goalkeepers in anticipation accuracy across all spatial and temporal occlusion conditions](skilled-goalkeepers-outperform-less-skilled-anticipation.md) — related
 - [Skill group, temporal and spatial occlusion interact: skilled keepers lose little accuracy from hip-only occlusion at ball contact while less-skilled keepers lose much more](three-way-occlusion-interaction-expertise.md) — related
+- [Semi-immersive VR elicited better goalkeeping responses than video simulation](semi-immersive-vr-better-than-video-goalkeeping.md) — related

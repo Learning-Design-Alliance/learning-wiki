@@ -45,6 +45,7 @@ The guide recommends timing 3Us measurement early: it states that understanding 
 - [Funders should develop learning goals, plan their M&E approach, and communicate expectations before releasing an RFP and awarding grants](funders-plan-me-before-rfp.md)
 - [Use a suite of measurement and evaluation tools to develop, refine, and scale evidence-based educational solutions](measurement-evaluation-tool-suite-evidence-based-solutions.md)
 - [Plan sample sizes phase by phase across the four evidence-building phases](phase-based-sample-size-planning.md)
+- [Evaluate newly introduced Braille-learning tools against five usability criteria before implementation in developing countries](evaluate-new-braille-tools-five-usability-criteria.md)
 
 ## Examples
 -

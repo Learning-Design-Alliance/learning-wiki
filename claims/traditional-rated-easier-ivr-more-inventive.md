@@ -72,3 +72,5 @@ On the hedonic quality dimension of the UEQ-S, the iVR methodology scored higher
 - [The digital application received substantially higher usability (SUS) and user experience (UEQ) ratings than the analogue training condition](orthotrainer-higher-usability-and-ux.md) — related
 - [On the UEQ-S, HFS was rated more supportive, easy, efficient, and clear than VR, while both modalities scored above 5 on all usability items](ueq-s-usability-group-differences.md) — related
 - [VR learning produced higher hedonic-quality and overall user-experience ratings than slideshow learning](vr-higher-hedonic-user-experience.md) — related
+- [Physically trained participants rated the training task significantly easier and the training environment significantly easier to use than virtually trained participants, with no difference in perceived realism or helpfulness](exit-ratings-difficulty-ease-use.md) — related
+- [An experimental user study was carried out to measure user experience (UX) in immersive virtual learning environments in higher education](ux-user-study-immersive-vle.md) — related

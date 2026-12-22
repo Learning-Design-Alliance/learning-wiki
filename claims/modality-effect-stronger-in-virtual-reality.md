@@ -61,3 +61,4 @@ Pairwise moderator comparisons of presentation modality (audio-tape, computer sc
 - [Head-mounted display interventions improve anatomy recognition, spatial orientation, and learner confidence versus conventional instruction](hmd-improves-spatial-understanding-and-confidence.md) — related
 - [Virtual patient simulations were delivered via immersive systems (nine studies) or desktop-based platforms (ten studies), all as single-session interventions](vp-technology-modalities-single-session.md) — related
 - Screen reading is slower than reading from printed out material according to prior literature reviewed — related
+- [Consumer-technology headset displays can improve learners' immersion in virtual-world learning activities](consumer-headset-improves-vw-immersion.md) — a broader claim this one bears on

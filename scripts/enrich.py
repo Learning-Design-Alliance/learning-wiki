@@ -535,8 +535,15 @@ def verify_page_citations(path: Path, apply: bool = True) -> list[dict]:
     # for a *different* paper elsewhere in the wiki. Reported, never
     # stripped — which of the two citations is wrong is a human call, and
     # guessing is how the wrong one becomes canonical.
+    # Loaded once for the three checks below: the page is not written between them, and each load
+    # re-stats every page in the wiki (three per page was most of an ingest's run time, 2026-12-22).
     try:
-        collisions = cc.find_doi_collisions(cc.load_by_doi(cc.load_all_citations()), {rel})
+        by_doi = cc.load_by_doi(cc.load_all_citations())
+    except Exception as e:
+        print(f"  [citation cross-checks skipped: {e}]", file=sys.stderr)
+        by_doi = {}
+    try:
+        collisions = cc.find_doi_collisions(by_doi, {rel})
     except Exception as e:
         print(f"  [collision check skipped: {e}]", file=sys.stderr)
         collisions = []
@@ -566,11 +573,11 @@ def verify_page_citations(path: Path, apply: bool = True) -> list[dict]:
                   f"volume/issue/page than the cited {journal} {vol}({issue}), {page} "
                   f"— the journal metadata is likely invented", file=sys.stderr)
     try:
-        diverged = cc.find_metadata_divergence(cc.load_by_doi(cc.load_all_citations()), {rel})
+        diverged = cc.find_metadata_divergence(by_doi, {rel})
     except Exception as e:
         print(f"  [metadata check skipped: {e}]", file=sys.stderr)
         diverged = []
-    _consensus = cc.token_consensus(cc.load_by_doi(cc.load_all_citations())) if diverged else {}
+    _consensus = cc.token_consensus(by_doi) if diverged else {}
     for d in diverged:
         if d["severity"] != "conflict":
             continue          # "PNAS" vs "Proceedings of the ..." is house style
@@ -591,7 +598,7 @@ def verify_page_citations(path: Path, apply: bool = True) -> list[dict]:
     # because a shared stem carries the variants past every similarity
     # threshold.
     try:
-        titles = cc.find_title_divergence(cc.load_by_doi(cc.load_all_citations()), {rel})
+        titles = cc.find_title_divergence(by_doi, {rel})
     except Exception as e:
         print(f"  [title check skipped: {e}]", file=sys.stderr)
         titles = []

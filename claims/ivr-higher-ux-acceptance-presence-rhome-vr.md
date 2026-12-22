@@ -68,3 +68,6 @@ In the same RHOME-VR between-subjects study, presence measured with Witmer and S
 - [In Physics Playground's classroom study, IVR raised motivation and presence, and presence correlated positively with sense of positive agency](motivation-presence-agency-physics-classroom.md) — related
 - [Slideshow control participants outperformed both VR conditions on spatial learning tasks in RHOME-VR](rhome-vr-spatial-control-outperformed.md) — related
 - [Interactive video simulation yielded higher overall technology acceptance than noninteractive video simulation in undergraduate nursing students](cl-tam-higher-interactive-than-video.md) — related
+- [An experimental user study was carried out to measure user experience (UX) in immersive virtual learning environments in higher education](ux-user-study-immersive-vle.md) — related
+- [VR technologies can intensify students' learning experiences toward more immersive and engaging involvement in the learning process in higher education](vr-intensifies-immersive-engaging-learning.md) — a broader claim this one bears on
+- [Engagement influences presence and immersion, with no correlation between presence and immersion](engagement-influences-presence-and-immersion.md) — related

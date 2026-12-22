@@ -58,3 +58,4 @@ Theoretical argument from the review's abstract, presented as the second of four
 - [Students transferred abstract area concepts to concrete app examples, cultivating mathematical thinking](abstract-area-to-concrete-app-examples.md) — related
 - [Human participants frame wellbeing through concrete everyday practices while GPT models link it to abstract psychological and clinical constructs.](wellbeing-concrete-humans-abstract-gpt.md) — related
 - [Perceptual–spatial embodied mechanisms show strongest support in physics and spatial reasoning domains](perceptual-spatial-mechanisms-physics-strongest.md) — a narrower finding that bears on this claim
+- [Tangible user interfaces' physical manipulatives enhance passage between physical and virtual representations, providing a transition between stages in the reasoning process](tui-manipulatives-physical-virtual-representation-passage.md) — a narrower finding that bears on this claim

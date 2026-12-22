@@ -9,6 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: moderate
 newest_evidence: 2013
+source_checked: 2026-12-22
 sources:
   - id: jansink-renate-2013
     resource: "https://doi.org/10.1186/1471-2296-14-44"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` At one-year follow-up, intervention nurses improved significantly on only two of 24 MI skills: inviting the patient to talk about behaviour change (mean difference=0.39, p=0.009) and assessing patient's confidence in changing lifestyle (mean difference=0.28, p=0.037). [→ Jansink Renate 2013](#jansink-renate-2013)

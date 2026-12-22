@@ -71,3 +71,4 @@ Table 3 reports first-person perspective impact by specialty, with totals of 115
 - [Over 90% of virtual simulation students expressed satisfaction with the platform, rating realism, knowledge coverage, system smoothness and evaluation criteria above 4.5](students-view-virtual-simulation-as-future-teaching-trend.md) — related
 - [Medical students report willingness to adopt ALERT STUDENT as a reference study tool](alert-student-adoption-willingness.md) — related
 - [Students' baseline technology acceptance toward the virtual microbiology tool was overwhelmingly positive](positive-technology-acceptance-vumie-baseline.md) — related
+- [Field-trial participants were generally satisfied but most had difficulty recovering from problems or mistakes](field-trial-satisfaction-recovery-difficulty.md) — related

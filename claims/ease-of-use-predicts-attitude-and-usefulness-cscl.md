@@ -54,3 +54,4 @@ PLS structural model on the 701-student survey with printed β = 0.316 and 0.309
 - [Perceived usefulness and perceived ease of use are direct significant predictors of intention to use mobile library applications](pu-peou-predict-intention-mobile-library-apps.md) — related
 - [Comparative feedback — perceiving online feedback as better than traditional feedback — strongly predicts perceived usefulness and enjoyment](comparative-feedback-predicts-usefulness-enjoyment.md) — related
 - [Perceived ease of use strongly influences perceived usefulness and enjoyment, and exerts significant indirect effects on attitude and usage intention](peu-indirect-effects-attitude-intention.md) — related
+- [Ease of navigation correlates strongly with satisfaction about navigation design and efficiency of performing tasks](ease-navigation-correlates-satisfaction-efficiency.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-10-22
 evidence_strength: weak
 newest_evidence: 2021
+source_checked: 2026-12-22
 recheck_by: 2024
 sources:
   - id: kaakinen-2021
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q1`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2024**: tool and model accuracy changes quickly
+> **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2024**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q1 i?` Longer eye fixation time might reflect either processing difficulty or extra processing effort needed to successfully comprehend the information, and whether it is good or bad can only be defined with measures of processing quality or outcome. [→ Kaakinen 2021](#kaakinen-2021)
@@ -49,3 +50,7 @@ The author's theoretical argument, grounded in the eye-mind hypothesis (Just and
 - [Neither self-report nor eye tracking can reliably distinguish strategic from habituated behavior in empirical practice](measurement-cannot-separate-strategic-from-habituated.md) — a broader claim this one bears on
 - [Greater time and effort invested in the task correlate with better integration and smaller calibration error](engagement-correlates-integration-calibration.md) — related
 - [Statistical under-representation of women is neither good nor bad per se and cannot by itself justify increasing enrollment](statistical-underrepresentation-not-good-or-bad.md) — a narrower finding that bears on this claim
+- [The eye-mind hypothesis predominantly held in a geometry problem-solving case study, but even when it held, mental processes were not unambiguously inferable from eye movements](emh-predominantly-held-geometry-ambiguous.md) — a narrower finding that bears on this claim
+- [Anesthesiologists' years of experience and tenure at the study institution do not correlate with cognitive aid performance outcomes](experience-does-not-correlate-with-aid-performance.md) — related
+- [Eye-tracking offers opportunities for geometry education, including insights into the sensory/cognitive dichotomy and real-time supportive feedback based on eye movement data](et-opportunities-geometry-education.md) — related
+- [When the EMH held in geometry, the same eye movement patterns corresponded to multiple different mental processes (e.g., looking back and forth between two corners)](same-pattern-multiple-mental-processes.md) — a narrower finding that bears on this claim

@@ -51,3 +51,4 @@ Needling-phase analysis in the 30-participant simulation study comparing novices
 ## Related Claims
 - [ICSAD hand-motion analysis discriminates between experts and novices performing simulated spinal anesthesia, supporting its construct validity](icsad-construct-validity-spinal-anesthesia.md) — a broader claim this one bears on
 - [During the preparation phase, novices differ from intermediates and experts on ICSAD measures, but intermediates and experts do not differ](preparation-phase-novice-intermediate-expert-differences.md) — related
+- [Greater video game familiarity was associated with reduced travel times and reduced errors on both platforms](game-familiarity-faster-travel-fewer-errors.md) — related

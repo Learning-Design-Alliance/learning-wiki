@@ -51,3 +51,4 @@ Unconditional LCA including an item-level covariate distinguishing text-only fro
 - [Representational pictures enhance test-taker enjoyment, response certainty, and reduce rapid-guessing behaviour](representational-pictures-affective-metacognitive-benefits.md) — a broader claim this one bears on
 - [Representational pictures tend to increase test performance compared to text-only items](representational-pictures-increase-performance.md) — related
 - [Most students who engage in rapid guessing do so late in the test, and a majority show no rapid guessing at all](rgb-late-onset-most-students.md) — related
+- [Learners prefer content combining pictures/figures with text; text-only content makes them bored and lose concentration easily](content-style-preference-figures-plus-text.md) — related

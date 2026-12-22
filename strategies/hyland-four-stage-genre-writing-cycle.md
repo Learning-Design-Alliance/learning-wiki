@@ -39,7 +39,7 @@ The instructional approach used for all four groups was based on the model devel
 ## Claims
 
 - [Explicit and task-based genre instruction lead EFL students to outperform implicit and self-study instruction on lexical and discourse features of classified ads.](../claims/explicit-task-based-outperform-implicit-self-study-classified-ads.md) [+W]
-- [Implicit genre-based teaching method was better than the self-study instruction method for move structure employment.](../claims/implicit-better-than-self-study-move-structure.md) [+W]
+- [The author concludes that implicit genre-based teaching beat self-study for writing classified ads, from descriptive differences only](../claims/implicit-better-than-self-study-move-structure.md) [+W]
 - [No-instruction (self-study) is insufficient for L2 students learning classified ad features without instruction.](../claims/self-study-no-instruction-insufficient-classified-ads.md) [+W]
 
 ## Related Strategies

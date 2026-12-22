@@ -80,3 +80,4 @@ Regression analysis on the same 32 tasks; the article reports that "only 16.8% o
 - Most elisions of the test were judged of average difficulty (83.2%), with 9.3% more-than-average and 7.5% very difficult, yielding frequency-based weights of .048, .427, and .533. — related
 - [Competence knowledge and competence application are strongly but distinguishably correlated](competence-knowledge-application-correlated.md) — related
 - [Subjective rating scales, especially the Paas scale, are the most efficient measures of cognitive load in authentic assessment settings](paas-scale-authentic-cl-measurement.md) — related
+- [Eye-movement parameters show no strong relationship with students' subjective difficulty ratings overall, but blink count correlates strongly within the Competition group](eye-parameters-no-subjective-difficulty-correlation-overall.md) — related

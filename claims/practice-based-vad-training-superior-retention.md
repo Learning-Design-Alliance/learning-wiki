@@ -71,3 +71,4 @@ Delta analysis between first and second post-training tests in the same RCT: dis
 - [Knowledge and skills decline significantly at 3 months after both training modalities](knowledge-and-skills-decline-significantly-at-3-months.md) — related
 - [A 90-minute ERC-guideline BLS training in a block schedule yields acceptable short- and long-term retention of chain-of-survival activation and high-quality chest compressions](bls-block-training-effective-core-skills.md) — related
 - [Studies with multiple delayed assessments showed superior skill retention relative to those with a single delayed assessment](multiple-delayed-assessments-superior-retention.md) — related
+- [Increased practice trials did not increase skill retention: physically trained participants showed greater skill decay after two weeks despite superior training performance](practice-trials-no-retention-gain-pe-decay.md) — related

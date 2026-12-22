@@ -50,3 +50,4 @@ Structured post-scenario questionnaire completed by 501 of 520 participants (96%
 - [Availability of medical emergency cognitive aids reduces failure of adherence to guideline-adherent critical process steps in simulated emergencies (intention-to-treat)](meca-reduces-critical-step-failure-itt.md) — related
 - [Systematic complete use of the cognitive aid from start to finish is associated with over 90% execution of correct work steps](systematic-meca-use-over-90-percent-correct-steps.md) — related
 - [Selecting the wrong cognitive aid produces worse emergency performance than using no cognitive aid at all](wrong-meca-worse-than-none.md) — related
+- [PEMT showed high user acceptance in clinical deployments, with 95% of users finding the program easy to use](pemt-high-user-acceptance-clinical-deployments.md) — a narrower finding that bears on this claim

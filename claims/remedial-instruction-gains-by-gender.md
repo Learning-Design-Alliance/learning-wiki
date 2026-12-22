@@ -52,3 +52,4 @@ Gender subgroup analysis in the same study: 31 male students (t = 13.21) and 15 
 - [Module benefit held for both male and female students, with no treatment × gender interaction](module-benefit-gender-uniform.md) — related
 - [Gender had no significant effect on learning outcomes under game-based instruction after adjusting for prior knowledge](gender-no-significant-effect-game-based-outcomes.md) — related
 - [Theoretical knowledge scores rose significantly after the hybrid BOPPPS internship, and the pre-internship gender difference was no longer present afterwards](boppps-gyn-prepost-gain-gender-gap-closed.md) — a narrower finding that bears on this claim
+- [The significant pre-to-post accuracy gain held for male, female, British and international students alike](accuracy-gain-across-gender-and-nationality-subgroups.md) — related

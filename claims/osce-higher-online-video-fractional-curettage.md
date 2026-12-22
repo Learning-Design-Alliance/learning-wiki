@@ -53,3 +53,5 @@ Quasi-experimental comparison of fourth-year medical students assigned by clerks
 - [TBL + peer teaching cohort outperformed the traditional cohort on complex OSCE procedures (pulpotomy, tooth preparation, incision and suturing, curettage, patient intake) but not on routine skills (rubber dam, periodontal probing)](tbl-pt-osce-complex-not-routine-skills.md) — related
 - [AI-assisted CBL+FC residents achieve higher OSCE total scores than lecture controls, driven by history collection and physical examination stations](ai-assisted-cbl-fc-osce-total-scores.md) — related
 - [CBT knowledge scores were significantly higher in the on-demand video lectures cohort, with a small effect size (d = 0.411)](cbt-scores-higher-video-lectures-cohort.md) — related
+- [Fourth-year medical students taught with 360° VR videos scored significantly higher on an OSCE of communication skills than students taught by interactive lecture](vr360-osce-higher-than-lecture.md) — related
+- [Fourth-year medical students taught with 360° VR videos scored significantly higher on post-session MCQs than students taught by interactive lecture](vr360-post-mcqs-higher-than-lecture.md) — related

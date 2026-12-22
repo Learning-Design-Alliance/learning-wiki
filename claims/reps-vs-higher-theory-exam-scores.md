@@ -89,3 +89,4 @@ Baseline check on the same randomized sample: after both groups attended the sam
 - [Fifth-year dental students achieved higher total knowledge scores of contemporary endodontic materials and techniques than fourth-year students](cl-fifth-year-higher-endodontic-knowledge.md) — related
 - [Virtual laboratory training produced higher theoretical knowledge scores than traditional instruction in the randomized trial](virtual-lab-higher-theory-score-rct.md) — related
 - [In a randomized controlled trial, residents trained on the virtual laboratory platform achieved higher total composite scores than residents receiving traditional instruction](virtual-lab-higher-total-score-rct.md) — related
+- [Fourth-year medical students taught with 360° VR videos scored significantly higher on post-session MCQs than students taught by interactive lecture](vr360-post-mcqs-higher-than-lecture.md) — related

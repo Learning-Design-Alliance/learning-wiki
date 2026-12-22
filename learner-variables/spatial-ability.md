@@ -13,7 +13,7 @@ generated:
 # Spatial Ability
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 165 claims (111 show a difference, 31 mixed, 23 no difference) · 102 studies (46 causal, 29 associational, 13 review, 9 quant-synthesis, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 27 of 102 report an effect size · 163 claims rest on one study
+> **Evidence** · 166 claims (112 show a difference, 31 mixed, 23 no difference) · 103 studies (47 causal, 29 associational, 13 review, 9 quant-synthesis, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 28 of 103 report an effect size · 164 claims rest on one study
 
 ## Description
 Spatial ability covers mental rotation, visualising objects from other viewpoints, holding visual-spatial information in memory and reasoning about the relations among shapes. It is measured with timed tasks (mental rotation, paper folding, embedded figures). It correlates moderately with mathematics and science achievement and is strongly associated with entry into and success in STEM fields, and training studies show it can be improved. It overlaps with [general cognitive ability](general-cognitive-ability.md) and with visual-spatial [working memory](working-memory.md).
@@ -210,6 +210,7 @@ Spatial ability covers mental rotation, visualising objects from other viewpoint
 - [Among students with lower Mental Rotation Test scores, the stereoscopic 3D AR group significantly outperformed the monoscopic 3D desktop group](../claims/mrt-low-ar-outperformed-monoscopic-desktop.md) [+M] — an instructional effect differs with it
 - [Students with higher Mental Rotation Test scores performed equally well in all three intervention conditions](../claims/mrt-high-equal-across-conditions.md) [-M] — an instructional effect differs with it
 - [The visuospatial sketch pad uniquely predicted mathematics achievement while the phonological loop uniquely predicted word reading](../claims/visuospatial-predicts-math-phonological-reading.md) [+M] — learners who differ on it differ in outcomes
+- [Mental rotation (MRT) score correlated positively with the number of puzzles assembled during training, more strongly for the physically trained group](../claims/mrt-correlates-training-performance.md) [+M] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

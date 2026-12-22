@@ -69,3 +69,4 @@ Three-way interaction on correct direction, F2, 44 = 5.567, p = 0.007, partial e
 - [Skilled goalkeepers maintain accuracy using hip-region information alone to predict direction, while less-skilled keepers fall to chance at early occlusion points](hip-region-direction-skilled-above-chance.md) — related
 - [Skilled goalkeepers outperform less-skilled goalkeepers in anticipation accuracy across all spatial and temporal occlusion conditions](skilled-goalkeepers-outperform-less-skilled-anticipation.md) — related
 - [Later temporal occlusion points yield higher anticipation accuracy, but the effect is weaker for height judgements](temporal-occlusion-later-points-higher-accuracy.md) — related
+- [Semi-immersive VR elicited better goalkeeping responses than video simulation](semi-immersive-vr-better-than-video-goalkeeping.md) — related

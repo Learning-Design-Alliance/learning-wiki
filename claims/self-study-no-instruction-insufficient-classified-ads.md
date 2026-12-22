@@ -49,5 +49,5 @@ Discussion of the self-study group (N=18) results in the quasi-experimental stud
 
 ## Related Claims
 - [Explicit and task-based genre instruction lead EFL students to outperform implicit and self-study instruction on lexical and discourse features of classified ads.](explicit-task-based-outperform-implicit-self-study-classified-ads.md) — a broader claim this one bears on
-- [Implicit genre-based teaching method was better than the self-study instruction method for move structure employment.](implicit-better-than-self-study-move-structure.md) — related
+- [The author concludes that implicit genre-based teaching beat self-study for writing classified ads, from descriptive differences only](implicit-better-than-self-study-move-structure.md) — related
 - [Pre-test analysis showed participants across all four groups had inadequate knowledge of English classified ads rules, writing simple sentences instead of omitting articles, conjunctions, prepositions, verbs, and pronouns.](pretest-inadequate-classified-ads-rules.md) — related

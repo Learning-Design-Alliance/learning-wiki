@@ -53,3 +53,4 @@ Repeated measures ANOVA in a crossover study of 73 Swedish middle-school childre
 - [Referential gaze from a virtual teacher boosts L2 word-object mapping unconsciously in immersive VR, mirroring joint-attention mechanisms in first language acquisition](vr-referential-gaze-boosts-l2-word-learning.md) — related
 - In a building design and assembly experiment, students using an AR instruction tool performed better on primary measures (building volume, number of elements) while print-manual students performed better on secondary measures (cost, embodied carbon) — related
 - [No significant difference between VR and PC viewing in content-based learning outcomes](no-device-difference-content-learning.md) — reports the opposite
+- [A significant time × group interaction on quantitative performance shows VR training's improvement exceeded the control group's](vr-table-tennis-time-group-interaction.md) — related

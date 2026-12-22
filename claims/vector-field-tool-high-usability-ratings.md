@@ -51,3 +51,5 @@ Evaluation questionnaire administered after intervention phases in the 2022 and 
 - [Students evaluated the e-learning tool positively, with 75.0% overall agreement on functionality and satisfaction and 87.5% on scope](vp-elearning-high-satisfaction-evaluation.md) — related
 - [91% of UAT participants rated the Taklif.AI user interface as intuitive](uat-91-percent-rate-interface-intuitive.md) — related
 - [Field-tested IDSA prototype received moderate usability ratings: usage enjoyment highest, design and realization lowest](idsa-usability-ratings-enjoyment-high-design-low.md) — related
+- [Users rated the e-learning environment's usability at a good level on the Website Usability Scale (dimension means 3.98–4.34)](website-usability-scale-good-ratings.md) — related
+- [Health professionals reported no significant usability problems with the website mock-up while end-users encountered visual design issues](website-evaluation-professionals-endusers.md) — related

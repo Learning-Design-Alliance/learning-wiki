@@ -13,7 +13,7 @@ generated:
 # Long-Term Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 358 claims (205 show a difference, 89 mixed, 64 no difference) · 237 studies (133 causal, 49 review, 20 quant-synthesis, 16 theoretical, 11 associational, 5 design, 3 qualitative), `q1`–`q4` · 69 of 237 report an effect size · 347 claims rest on one study
+> **Evidence** · 362 claims (208 show a difference, 90 mixed, 64 no difference) · 239 studies (134 causal, 50 review, 20 quant-synthesis, 16 theoretical, 11 associational, 5 design, 3 qualitative), `q1`–`q4` · 69 of 239 report an effect size · 351 claims rest on one study
 
 ## Description
 Long-term memory holds information, such as words, facts, events, concepts and procedures, so that it can be retrieved and used later, over spans from hours to decades, and in principle indefinitely. Skills and knowledge get there through repeated practice and use, and stay accessible while they continue to be used. It matters for learning because what is stored there is the base for everything that follows: the [prior knowledge](prior-knowledge.md) and vocabulary that support reading and writing, and the arithmetic facts and procedures that free a learner to work on new mathematics problems. It develops through childhood and adolescence as the brain systems supporting it mature, and older learners lean more on memory-based strategies, for example in mathematics. It is measured with standardised memory batteries that ask learners to recall stories, lists or figures after a delay. It is distinct from [working memory](working-memory.md), which holds information briefly while it is being used; rehearsal and use move material from one to the other.
@@ -408,6 +408,10 @@ Long-term memory holds information, such as words, facts, events, concepts and p
 - [Optimal interstudy interval increases with retention interval, with final-test memory optimized when ISI is about 10%-20% of the retention interval](../claims/optimal-isi-10-20-percent-of-ri.md) [+W] — measured as an outcome of the instruction studied
 - [Enhanced supervision and longitudinal formats improved POCUS technical skills, autonomy, and long-term retention](../claims/pocus-training-intensity-supervision-drive-outcomes.md) [+W] — measured as an outcome of the instruction studied
 - [Relative reaction time remained stable from end of training to retention for the varied-model group but was higher at retention for the identical-model group.](../claims/relative-reaction-time-retention-vm-stable-im-higher.md) [~M] — measured as an outcome of the instruction studied
+- [Active virtual navigation increased object recognition in younger and older adults but not free recall, proactive interference, or semantic clustering](../claims/active-navigation-increased-object-recognition-only.md) [~M] — measured as an outcome of the instruction studied
+- [Partial navigation control (low navigation and itinerary control) enhanced episodic memory in both young and older adults](../claims/partial-navigation-control-enhances-episodic-memory.md) [+M] — measured as an outcome of the instruction studied
+- [Place cells active during virtual navigation are reactivated during subsequent episodic recall of items tied to those locations](../claims/virtual-navigation-place-cell-reinstatement-retrieval.md) [+M] — measured as an outcome of the instruction studied
+- [VR has a significant effect on long-term retention compared with traditional 2-D videos](../claims/vr-significant-long-term-retention.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Wechsler Memory Scale (WMS)** (Wechsler, 2010): its logical memory subtest asks for details of a story heard once, as a measure of declarative memory.

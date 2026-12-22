@@ -53,3 +53,4 @@ Construct-validity study reviewed in Table 2 in which subjects performed bimanua
 - [Non-dominant camera path length differs significantly across experience groups, with novices travelling furthest](nd-camera-path-length-group-difference.md) — a narrower finding that bears on this claim
 - [Sensor-based force measurement discriminates skill levels, with experts suturing faster and with lower applied force than novices](force-sensing-discriminates-surgical-skill.md) — related
 - [Objective performance metrics for the SP chicken anastomosis task discriminate expert from novice surgeons on completion time, with novices taking significantly longer (23.8 vs 12.1 min)](sp-chicken-anastomosis-construct-validity-time.md) — a narrower finding that bears on this claim
+- [Greater video game familiarity was associated with reduced travel times and reduced errors on both platforms](game-familiarity-faster-travel-fewer-errors.md) — related

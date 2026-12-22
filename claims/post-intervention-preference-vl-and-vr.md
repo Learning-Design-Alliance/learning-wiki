@@ -56,3 +56,4 @@ Fixed-response items on the post-intervention questionnaire (N=20). "post-interv
 - [Virtual patient simulations were delivered via immersive systems (nine studies) or desktop-based platforms (ten studies), all as single-session interventions](vp-technology-modalities-single-session.md) — related
 - [A majority of students preferred online virtual patient training over online formal teaching given in the same period](preference-vr-over-formal-online-teaching.md) — related
 - [University students learn equally well from a desktop virtual reality science simulation completed at home as from the same simulation completed in a supervised classroom](simulation-learning-equivalent-home-classroom.md) — related
+- [Participants preferred the VR condition over the paper condition despite the VR task being more difficult](vr-preferred-over-paper-mci-dementia.md) — related

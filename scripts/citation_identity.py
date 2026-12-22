@@ -50,10 +50,16 @@ BOOK_TYPES = {"book", "monograph", "edited-book", "book-chapter", "reference-ent
 EDITED_TYPES = {"book", "monograph", "edited-book", "reference-book"}
 
 
+# Letters Unicode does not decompose into a base letter and a mark, so NFKD leaves them: "Yıldırım" never
+# matched "Yildirim", and the gate stripped a correct DOI (10.18844/wjet.v11i1.4005, 2026-12-22).
+UNDECOMPOSED = str.maketrans({"ı": "i", "ł": "l", "Ł": "L", "ø": "o", "Ø": "O", "đ": "d", "Đ": "D", "ð": "d", "Ð": "D",
+                              "æ": "ae", "Æ": "AE", "œ": "oe", "Œ": "OE", "þ": "th", "Þ": "Th", "ħ": "h"})
+
+
 def fold(name: str) -> str:
     """Lowercase ASCII letters only: 'Rimm‐Kaufman' -> 'rimmkaufman',
     'van Merriënboer' -> 'vanmerrienboer'."""
-    s = unicodedata.normalize("NFKD", name or "")
+    s = unicodedata.normalize("NFKD", (name or "").translate(UNDECOMPOSED))
     s = "".join(c for c in s if not unicodedata.combining(c))
     return re.sub(r"[^a-z]", "", s.lower())
 

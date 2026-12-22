@@ -13,7 +13,7 @@ generated:
 # Concrete Modeling
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 27 claims (16 for, 8 mixed, 3 against) · 19 studies (10 causal, 3 review, 3 design, 2 quant-synthesis, 1 qualitative), `q1`–`q4` · 3 of 19 report an effect size · 27 claims rest on one study
+> **Evidence** · 28 claims (17 for, 8 mixed, 3 against) · 20 studies (10 causal, 4 review, 3 design, 2 quant-synthesis, 1 qualitative), `q1`–`q4` · 3 of 20 report an effect size · 28 claims rest on one study
 
 ## Description
 Concrete modeling is the element in which physical or tangible representations are used to make abstract relationships visible.
@@ -52,6 +52,7 @@ Concrete modeling is the element in which physical or tangible representations a
 - [A Lego® concrete dynamic model simulation of cellular respiration produced conceptual learning post-test scores comparable to conventional paper-pen assignments with a static flow diagram](../claims/lego-simulation-no-conceptual-learning-advantage.md) [~W] — attached 2026-12-02 from Michiel Dam; Koen Ottenhof; Carla Van Boxtel; Fred Janssen (2019), which proposed "Lego® concrete dynamic model simulation of cellular respiration embedded in a sediment battery context"; tests this page's relationship.
 - [The Lego® simulation significantly increased situational interest-feeling (enjoyment) relative to the control condition, with a medium effect size](../claims/lego-simulation-increased-si-feeling.md) [~W] — attached 2026-12-02 from Michiel Dam; Koen Ottenhof; Carla Van Boxtel; Fred Janssen (2019), which proposed "Lego® concrete dynamic model simulation of cellular respiration embedded in a sediment battery context".
 - [Students who worked with the physical balance model more often used the model's representation or advanced algebraic strategies than students who worked with the pictorial model](../claims/physical-balance-model-more-model-use-and-advanced-strategies.md) [+W] — attached 2026-12-04 from Mara Otten et al. (2020), which proposed "Physical hanging mobile as a dynamic balance model for linear equations"; tests this page's relationship.
+- [Tangible user interfaces' physical manipulatives enhance passage between physical and virtual representations, providing a transition between stages in the reasoning process](../claims/tui-manipulatives-physical-virtual-representation-passage.md) [+W] — attached 2026-12-22 from Istenic Starcic et al. (2015), which proposed "Tangible user interface with physical manipulatives on a shared tabletop device".
 
 ## Related Elements
 - [Conceptual Overviews](conceptual-overviews.md)

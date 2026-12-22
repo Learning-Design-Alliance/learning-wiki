@@ -10,6 +10,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-22
 sources:
   - id: guangtian-zhu-and-chandralekha-singh-2016
     resource: "https://doi.org/10.48550/arXiv.1602.05720"
@@ -49,7 +50,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (4 entries) · 1 causal `r1`, 1 design `r2` · `q2`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-22 (automated, 4 of 4 entries) · not reviewed by a person
 > **Design limits** · Guangtian Zhu and Chandralekha Singh 2008: groups were assigned but students were analysed as independent · Guangtian Zhu and Chandralekha Singh 2008 (2): groups were assigned but students were analysed as independent · Guangtian Zhu and Chandralekha Singh 2008 (3): the intervention came bundled with another change (read from the study by two models, 2026-11-17)
 
 ## Subclaims

@@ -48,3 +48,4 @@ Post-hoc analysis of the randomized study comparing classification by gaming fre
 - [Students reporting heavy 3D videogame play showed significantly higher gains than low players in all three treatments, not only in VR](3d-videogame-play-gains-all-treatments.md) — reports the opposite
 - [Among students who rarely play video games, VR gains were lower than the other treatments but not significantly so](vr-lower-gains-rare-gamers-nonsignificant.md) — related
 - [Gaming experience correlates with higher scores on 3D electrostatics assessments, including on the pretest given before instruction](gaming-experience-correlates-electrostatics-scores.md) — related
+- [Training on a 3D videogame outperformed 2D training and no training on hippocampal-linked memory tasks but not on a visual task](3d-videogame-enrichment-improves-hippocampal-memory.md) — related

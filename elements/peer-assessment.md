@@ -18,7 +18,7 @@ sources:
 # Peer Assessment
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 27 claims (14 for, 12 mixed, 1 against) · 25 studies (9 causal, 6 associational, 3 quant-synthesis, 3 design, 2 qualitative, 1 review, 1 theoretical), `q1`–`q4` · 6 of 25 report an effect size · 23 claims rest on one study
+> **Evidence** · 29 claims (15 for, 13 mixed, 1 against) · 26 studies (9 causal, 7 associational, 3 quant-synthesis, 3 design, 2 qualitative, 1 review, 1 theoretical), `q1`–`q4` · 6 of 26 report an effect size · 25 claims rest on one study
 
 ## Description
 Peer assessment is the element in which learners evaluate the work or reasoning of peers against shared criteria. It is useful when the goal is both better feedback for the work and stronger learner judgment about quality.
@@ -68,6 +68,8 @@ Peer assessment is the element in which learners evaluate the work or reasoning 
 - [Anonymous peer review supports perceived competence: students perceived improved work quality, critical thinking and workplace skills, with noted difficulties](../claims/anonymous-peer-review-perceived-competence.md) [+W] — attached 2026-11-19 from Petersen et al. (2021), which proposed "Anonymous peer review assessment option on the open-source Sakai platform".
 - [App rules limiting full marks and capping repeated marks, with anonymity and averaging, were perceived by a majority of students to reduce friendship marking](../claims/peera-friendship-marking-mitigation.md) [+W] — attached 2026-12-17 from Mohammad Hirman Melissa et al. (2026), which proposed "PeerA: a mobile app for anonymous weekly peer assessment in PBL groups with anti-bias grading rules".
 - [First-year medical students accept app-based anonymous peer assessment in PBL, with over two-thirds agreeing to implementation and finding the app easy to use](../claims/peera-student-acceptance-pbl.md) [+W] — attached 2026-12-17 from Mohammad Hirman Melissa et al. (2026), which proposed "PeerA: a mobile app for anonymous weekly peer assessment in PBL groups with anti-bias grading rules".
+- [Peer assessment agrees with expert evaluation for concise web page designs, but consistency decreases when page content is too diverse](../claims/peer-expert-consistency-concise-vs-diverse-designs.md) [~W] — attached 2026-12-22 from Ting-Chia Hsu; Shao-Chen Chang; Nan-Cen Liu (2018), which proposed "Eye-tracking ROI-based peer assessment procedure for web page design evaluation"; tests this page's relationship.
+- [Assessors giving higher versus lower scores exhibit different eye movement patterns, with the higher scorers' fixations matching experts on the best-designed site and lower scorers' fixations matching experts on the worst-designed site](../claims/score-level-differentiates-eye-movement-patterns.md) [+W] — attached 2026-12-22 from Ting-Chia Hsu; Shao-Chen Chang; Nan-Cen Liu (2018), which proposed "Eye-tracking ROI-based peer assessment procedure for web page design evaluation".
 
 ## The evidence by question
 

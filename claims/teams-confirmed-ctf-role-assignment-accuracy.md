@@ -9,6 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2022
+source_checked: 2026-12-22
 sources:
   - id: sang-yoon-chang-2022
     resource: "https://doi.org/10.48550/arXiv.2206.08971"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Both teams found the CTF-based role assignment an accurate representation of members' expertise; one team made no adjustment and the other made only one role swap between two members. [→ Sang-Yoon Chang 2022](#sang-yoon-chang-2022)

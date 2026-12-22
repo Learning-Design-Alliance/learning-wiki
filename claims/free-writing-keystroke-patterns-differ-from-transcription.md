@@ -49,3 +49,4 @@ Experimental study in which 62 university students "completed three writing task
 - [Laptop note-takers transcribed more verbatim and did worse on conceptual questions than longhand note-takers in one set of experiments, but a direct replication found no consistent difference in test performance](laptop-notes-verbatim-shallower.md) — related
 - [Keystroke and clickstream analysis may distinguish a student writing authentic work from one transcribing a completed work](keystroke-clickstream-analysis-may-detect-authentic-vs-transcribed-writing.md) — a broader claim this one bears on
 - [Model-based clustering of keystroke patterns accurately distinguishes free-writing from transcription tasks](model-based-clustering-distinguishes-free-writing-from-transcription.md) — related
+- [Heat maps suggest students who complete a task more slowly focus on different screen points for longer, indicating cognitive effort](eba-heatmap-slow-completers-focus-longer.md) — related

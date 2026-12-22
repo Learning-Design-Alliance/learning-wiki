@@ -28,6 +28,7 @@ The article frames visual expertise development through network representations 
 ## Related Research Methods
 
 - [Eye-tracking metric taxonomy for quantifying visual attention in procedural training](eye-tracking-metric-taxonomy-for-quantifying-visual-attention-in-procedural-training.md)
+- [Smith-Waterman scan-path alignment method for assessing analytical reasoning](smith-waterman-scan-path-alignment-method-for-assessing-analytical-reasoning.md)
 
 ## Key Sources
 - Pingjing Yang, Jennifer Cromley, and Jana Diesner. (2025). More Expert-like Eye Gaze Movement Patterns are Related to Better X-ray Reading. https://arxiv.org/abs/2507.18637

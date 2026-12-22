@@ -47,3 +47,4 @@ Pearson correlation analysis of the post-intervention scores of the completing p
 - [Self-esteem acted as a partial mediator between student academic self-efficacy and general self-efficacy among left-behind children](cl-self-esteem-partial-mediator-ase-gse.md) — related
 - [Latino Dance intervention significantly increased all three sub-dimensions (talent, context, effort) of students' academic self-efficacy](cl-latino-dance-increases-ase-subdimensions.md) — related
 - [The yoga group showed significant increases in total, general and parental self-esteem over three months](yoga-improved-total-general-parental-self-esteem.md) — related
+- [In the explorative analysis, SUD and heart rate correlated negatively with self-efficacy, while speech length and self-esteem showed no significant correlation with self-efficacy](sud-hr-negative-correlation-self-efficacy-explorative.md) — reports the opposite

@@ -87,3 +87,4 @@ Cross-sectional regression (Model 2) in 106 children with overweight/obesity. Re
 - [Benefits of PA programs for children with overweight or obesity are at least as great as for normal-weight children](pa-benefits-overweight-children-at-least-equal.md) — related
 - [Cross-sectional studies show children with higher fitness display significantly better cognitive performance than lower-fit children, though directionality cannot be determined](fitness-cross-sectional-cognition-association.md) — related
 - [Motor competence is positively associated with cardiorespiratory fitness and muscular strength/endurance, with associations strengthening from childhood into adolescence](mc-associated-cardiorespiratory-fitness-muscular-strength.md) — related
+- [Performing a virtual limb movement speeds comprehension of verbs describing actions with the same limb](virtual-movement-speeds-same-limb-verb-comprehension.md) — related

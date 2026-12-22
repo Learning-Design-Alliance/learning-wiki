@@ -53,3 +53,6 @@ Narrative synthesis of the review's 'eye movement characteristics of experts' th
 - [Experts gaze the blood-loss region significantly longer than novices during simulated PPH observation](experts-gaze-blood-loss-longer.md) — related
 - [No statistically significant differences in mean fixation duration across areas of interest, despite large differences in total fixation duration](no-mean-fixation-duration-differences-aois.md) — related
 - [Expert regional anaesthesia practitioners show more efficient gaze behaviour, with fewer and longer fixations on key areas of interest, than novices in simulated procedures](experts-fewer-longer-fixations-regional-anaesthesia.md) — reports the opposite
+- [Expert golfers showed fewer but longer visual fixations in a virtual green-reading task](expert-golfers-fewer-longer-fixations-green-reading.md) — reports the opposite
+- [The Symptoms area of interest is the most fixated zone across all medical cases in terms of fixation duration](symptoms-aoi-most-fixated-medical-cases.md) — related
+- [Time to first fixation relates to success in some cases, with a different predictive area of interest in each case](time-to-first-fixation-case-specific-aois.md) — related

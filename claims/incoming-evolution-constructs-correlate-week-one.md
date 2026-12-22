@@ -69,5 +69,5 @@ Same week-one pre-survey correlations: lower baseline CR "tended to have lower C
 - [Evidence-based evolution instruction including human examples yielded higher end-of-semester knowledge and relevance scores than conceptual instruction](evidence-based-instruction-raises-evolution-knowledge.md) — related
 - [A religious-scientist role-model instructor reduced students' creationist reasoning over a semester of introductory biology](role-model-instructor-reduces-creationist-reasoning.md) — related
 - [A religious-scientist role-model instructor reduced students' perceived conflict between evolution and their worldview](role-model-instructor-reduces-perceived-conflict.md) — related
-- [A religious-scientist role-model instructor increased students' knowledge and perceived relevance of evolution](role-model-instructor-increases-evolution-knowledge-relevance.md) — related
+- [Students in sections taught by a religious-scientist role model reported higher knowledge and perceived relevance of evolution](role-model-instructor-increases-evolution-knowledge-relevance.md) — related
 - [Conflict-reducing practices in a randomized controlled evolution video reduced students' perceived conflict between evolution and religion and increased their perceived compatibility](crp-video-reduces-conflict-increases-compatibility-rct.md) — related

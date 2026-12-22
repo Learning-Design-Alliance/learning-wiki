@@ -76,3 +76,5 @@ Theme 1 of the interview study reports that haptic technology was the unanimous 
 - [Haptic technology with force feedback efficiently trained hand-eye coordination and spatial reasoning in junior dental students](haptic-technology-force-feedback-dental-training.md) — reports the opposite
 - [Meta-thematic analysis identified psychomotor effects of immersive VR: improving technical skills, increasing mind-muscle coordination, and improving fitness](immersive-vr-meta-thematic-psychomotor-effects.md) — related
 - [AI-enhanced VR platforms offer immersive learning environments in three-dimensional space](ai-enhanced-vr-platforms-offer-immersive-learning-environments.md) — related
+- [The review reports that cognitive processes involved in learning and training are enhanced under immersive virtual environments](immersive-vr-enhances-learning-cognitive-processes.md) — a broader claim this one bears on
+- [Haptic communication training shifts partners' verbal communication toward haptic content and away from spatial directions](haptic-training-shifts-verbal-communication.md) — related

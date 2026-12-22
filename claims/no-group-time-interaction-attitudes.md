@@ -47,3 +47,4 @@ Omnibus repeated-measures ANOVA over baseline, posttest, and 2-month follow-up i
 ## Related Claims
 - [At 2-month follow-up, ISVS gains were retained in the virtual group but not the simulation group, and ATHCT gains were not retained in either group](followup-isvs-retained-virtual-not-simulation.md) — related
 - [Teamwork attitudes rose from baseline to immediately after virtual reality or live simulation team training, in within-group pre-post comparisons](team-training-increases-teamwork-attitudes-both-modalities.md) — related
+- [A significant time × group interaction on quantitative performance shows VR training's improvement exceeded the control group's](vr-table-tennis-time-group-interaction.md) — related
