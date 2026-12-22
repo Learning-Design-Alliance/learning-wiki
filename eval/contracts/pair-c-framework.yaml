@@ -1,0 +1,445 @@
+# Contract view of patterns/pair-c-framework.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: pair-c-framework
+view: pattern/pair-c-framework
+role: operation
+revision: a6bb27957d3f68a816c3d6a7d45c7c9d9a159438
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  phenomenon_structure:
+    dimension: goal
+    premise: constraint
+    field: knowledge_type
+    local: true
+    domain:
+    - emergent
+    - sequential
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Whether the target really is emergent (many agents, no controller, the pattern arising from their interactions)
+        or a sequential process (digestion, a production line), which PAIR-C does not fit.
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - principle
+    - concept
+    source:
+      anchor: Description and scope
+      quote: The knowledge type is a `principle` (a causal model of how a kind of system works)
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - teleological-or-individualistic
+    - decentralized-variation-and-selection
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Before any instruction, ask each learner to explain one emergent phenomenon in writing or aloud
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: The tested learners were pre-service teachers
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-self-paced`, `online-instructor-led`, `workplace-clinical`)
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: '`single-session` or `days-weeks`'
+  simulation_access:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Which simulation, video or physical model shows agent-level behavior.
+  transfer_target:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - near-transfer
+    - far-transfer
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: near-transfer items, far-transfer items on an unrelated emergent phenomenon
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: each scored apart; immediate or `delayed-retention`
+entry:
+  all:
+  - slot: phenomenon_structure
+    in:
+    - emergent
+  - slot: knowledge_type
+    in:
+    - principle
+  - slot: simulation_access
+    in:
+    - available
+constraints:
+  emergent-scope:
+    kind: normative
+    require:
+      slot: phenomenon_structure
+      in:
+      - emergent
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to explaining one emergent phenomenon with an agent-based model and the five dimensions
+actions:
+  run-pair-c-simulation-arc:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - phenomenon_structure
+      - learner_start
+      - simulation_access
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Each learner writes an explanation of the target phenomenon before any teaching, and the teacher sorts them
+          by causal structure
+    guard:
+      all:
+      - slot: phenomenon_structure
+        in:
+        - emergent
+      - slot: knowledge_type
+        in:
+        - principle
+      - slot: simulation_access
+        in:
+        - available
+    source:
+      anchor: Description and scope
+      quote: 'The policy is: **elicit each learner''s explanation → introduce the five dimensions on an intuitive case → set
+        emergent against sequential causal structure side by side → learners run an agent-based simulation with prompts framed
+        on the dimensions → learners explain what they saw in the dimensions'' terms'
+    evidence:
+    - claim: pair-c-scaffolding-shows-mixed-evidence-for-emergent-phenomena-instruction
+      marker: ~M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        all:
+        - slot: population_band
+          in:
+          - postsecondary
+        - slot: transfer_target
+          in:
+          - near-transfer
+        - slot: timing
+          in:
+          - immediate
+    - claim: guidance-improves-inquiry-learning-outcomes
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: knowledge_type
+        in:
+        - principle
+    next_observation: Each learner rewrites their explanation, one sentence per dimension, then applies the dimensions to
+      a second case.
+  elicit-and-contrast:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - learner_start
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Each learner writes an explanation of the target phenomenon before any teaching
+    guard:
+      all:
+      - slot: phenomenon_structure
+        in:
+        - emergent
+      - slot: learner_start
+        in:
+        - teleological-or-individualistic
+        - decentralized-variation-and-selection
+    source:
+      anchor: Sequence and conditional policy
+      quote: Set emergent against sequential causal structure side by side
+    next_observation: Record the learner's causal structure and the dimension named in each explanation.
+  add-cross-domain-comparison:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - transfer_target
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Give an emergent phenomenon from another domain (geese flight formation, a traffic jam, a forest-fire spread
+          model) and have learners fill the same two-column table for it beside the natural-selection table, then state what
+          the two share.
+    guard:
+      all:
+      - slot: phenomenon_structure
+        in:
+        - emergent
+      - slot: transfer_target
+        in:
+        - far-transfer
+    source:
+      anchor: Sequence and conditional policy
+      quote: Cross-domain comparison (proposed addition).
+    next_observation: Score the explanation of the new phenomenon on the five dimensions.
+  use-contingent-misconception-correction:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - learner_start
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Answer each stated misconception by naming the dimension it violates (throughout, and 15–20 min of targeted
+          cases).
+    guard:
+      all:
+      - slot: phenomenon_structure
+        in:
+        - emergent
+      - slot: learner_start
+        in:
+        - teleological-or-individualistic
+    source:
+      anchor: Sequence and conditional policy
+      quote: Answer each stated misconception by naming the dimension it violates
+    evidence:
+    - claim: misconceptions-interfere-with-new-learning
+      marker: +S
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: knowledge_type
+        in:
+        - principle
+    - claim: contingent-scaffolding-improves-learning
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: setting
+        in:
+        - classroom
+    next_observation: Ask the learner to restate the account without teleological or need-driven language.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The learner explains the target or comparison phenomenon in the dimensions' terms at the stated assessment horizon;
+      this is a local criterion, not evidence of durable transfer.
+  sequential-process:
+    kind: alternate_route
+    asserts_criterion: false
+    note: The phenomenon is sequential, so PAIR-C does not fit.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page describes repeated elicitation, correction and reobservation but gives no general stop rule for the conditional
+    policy.
+  stops:
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: When a learner moves on (proposed, untested)
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: from session 1–2 to session 3 when their rewritten explanation of the target names decentralized control and
+        random variation without teleological or need-driven language
+diagnoses:
+- observation: The learner explains the phenomenon with a controlling agent or need-driven change
+  rivals:
+  - the learner holds need-driven change
+  - the learner has a wording problem rather than a changed model
+  - the simulation display was misread
+  discriminating: Ask what a single moth did during its life that changed its color; then ask where in the simulation the
+    population's coloring changed.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask what a single moth did during its life that changed its color; then ask where in the simulation the population's
+      coloring changed.
+- observation: The learner recites the five dimensions but cannot apply them to an unseen phenomenon
+  rivals:
+  - recitation without application
+  - the learner lacks the cross-domain comparison needed for transfer
+  - the learner misread the new simulation's display
+  discriminating: Give a new phenomenon and ask only "is anything in control here?"
+  source:
+    anchor: Sequence and conditional policy
+    quote: Give a new phenomenon and ask only "is anything in control here?"
+- observation: A pair reaches the correct account through one partner
+  rivals:
+  - the partner's account was copied
+  - the learner reconstructed their own conception
+  - the learner was engaged and prepared to reconstruct their own conceptions
+  discriminating: Collect each partner's written explanation separately.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Collect each partner's written explanation separately.
+gaps:
+- 'The page leaves the instructional dose unstated: ''Minutes and the number of sessions are proposals; the claim page does
+  not report the study''s dose.'''
+- 'The page leaves persistence beyond the immediate posttest unstated: ''Persistence beyond the immediate posttest was not
+  measured.'''
+- The page leaves a general stop rule for the conditional policy unstated.
+- 'The page leaves the isolated contribution of annotations, prompts and feedback unstated: ''nothing here tells which feature
+  of the package (annotations, prompts, feedback) did the work.'''
+- The page leaves effects for school-age learners, delayed gains and cross-domain comparison untested.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an emergent principle taught to postsecondary learners with a simulation, assessed for near
+    transfer immediately.'
+  values:
+    phenomenon_structure: emergent
+    knowledge_type: principle
+    learner_start: teleological-or-individualistic
+    population_band: postsecondary
+    setting: classroom
+    duration: days-weeks
+    simulation_access: available
+    transfer_target: near-transfer
+    timing: immediate
+  expect:
+    run-pair-c-simulation-arc: extrapolated
+    elicit-and-contrast: untested-default
+    add-cross-domain-comparison: excluded
+    use-contingent-misconception-correction: extrapolated
+- id: sequential-opposing-brief
+  label: 'Invented opposing test brief: a sequential process rather than an emergent phenomenon.'
+  values:
+    phenomenon_structure: sequential
+    knowledge_type: principle
+    learner_start: teleological-or-individualistic
+    population_band: postsecondary
+    setting: classroom
+    duration: single-session
+    simulation_access: available
+    transfer_target: near-transfer
+    timing: immediate
+  expect:
+    run-pair-c-simulation-arc: refuse
+    elicit-and-contrast: refuse
+    add-cross-domain-comparison: refuse
+    use-contingent-misconception-correction: refuse
+- id: far-transfer-brief
+  label: 'Invented test brief: an emergent principle for postsecondary learners with an unrelated phenomenon as the transfer
+    target.'
+  values:
+    phenomenon_structure: emergent
+    knowledge_type: principle
+    learner_start: teleological-or-individualistic
+    population_band: postsecondary
+    setting: classroom
+    duration: days-weeks
+    simulation_access: available
+    transfer_target: far-transfer
+    timing: immediate
+  expect:
+    run-pair-c-simulation-arc: extrapolated
+    elicit-and-contrast: untested-default
+    add-cross-domain-comparison: untested-default
+    use-contingent-misconception-correction: extrapolated
+- id: withheld-brief
+  label: Invented test brief withholding the phenomenon, knowledge type, learner starting explanation, simulation access and
+    assessment target.
+  values: {}
+  expect:
+    run-pair-c-simulation-arc: elicit
+    elicit-and-contrast: elicit
+    add-cross-domain-comparison: elicit
+    use-contingent-misconception-correction: elicit
+criterion:
+  match:
+  - phenomenon_structure
+  - transfer_target
+  - timing
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: 'Which of these the assessment will weigh: explaining the target phenomenon at both levels, removing named misconceptions,
+      applying the explanation to the same concept in a new context, or recognizing the same causal structure in a different
+      phenomenon.'

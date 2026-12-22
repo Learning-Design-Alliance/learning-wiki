@@ -1,0 +1,528 @@
+# Contract view of patterns/direct-problem-based-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: direct-problem-based-learning
+view: pattern/direct-problem-based-learning
+role: operation
+revision: d75bdec42dae877fe3906641da7af5b9eb81af7b
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - novice
+    - advanced
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: What learners can already do with the content the problem needs
+  goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - concept
+    - procedure
+    - skill
+    - teamwork-and-creative-thinking
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A `concept` to be understood, a `procedure` to be carried out, a `skill` to be used on new problems, or teamwork
+        and creative thinking
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - online-self-paced
+    - workplace-clinical
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`, `workplace`)
+  time_available:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - adequate
+    - constrained
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: minutes available per phase
+  group_arrangement:
+    dimension: conditions
+    premise: choice
+    field: setting
+    local: true
+    domain:
+    - small-groups
+    - individual
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: group size and how groups are formed
+  valued_goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - aligned
+    - disagreement
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask what learners want from the lesson and why. Record disagreement with the designer's objective.
+  problem_fit:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - can-use-taught-content
+    - needs-untaught-content
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the problem can be solved with what phase 1 teaches.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - near-transfer
+    - conceptual-understanding
+    - skill-performance
+    - motivation-affect
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: a new problem solved individually, a rubric for the justification in the group solution, a knowledge test, teamwork
+        ratings
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` or `delayed`)
+  phase_order:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - teaching-before-problem
+    - problem-before-teaching
+    source:
+      anchor: Description and scope
+      quote: direct teaching → problem presentation → group problem-solving → evaluation and conclusion
+  individual_followup:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - new-problem-alone
+    - group-product-only
+    source:
+      anchor: Sequence and conditional policy
+      quote: Where understanding is the aim, add a new problem answered alone at the stated horizon.
+entry:
+  all:
+  - slot: goal
+    in:
+    - concept
+    - procedure
+    - skill
+    - teamwork-and-creative-thinking
+  - slot: problem_fit
+    in:
+    - can-use-taught-content
+  - slot: phase_order
+    in:
+    - teaching-before-problem
+constraints:
+  problem-must-fit-teaching:
+    kind: normative
+    require:
+      slot: problem_fit
+      in:
+      - can-use-taught-content
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A problem that needs content nobody taught turns the lesson into unguided search.
+actions:
+  full-dpbl-sequence:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: phase_order
+        in:
+        - teaching-before-problem
+      - slot: problem_fit
+        in:
+        - can-use-taught-content
+      - slot: group_arrangement
+        in:
+        - small-groups
+    source:
+      anchor: Description and scope
+      quote: interleaves explicit teaching with small-group work on an authentic problem
+    evidence:
+    - claim: dpbl-outperformed-direct-instruction-outcomes
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        all:
+        - slot: outcome
+          in:
+          - immediate-performance
+          - conceptual-understanding
+          - skill-performance
+        - slot: setting
+          in:
+          - classroom
+    next_observation: Observe the individual or group outcome specified in the brief.
+  teach-required-content-first:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: learner_start
+        in:
+        - novice
+      - slot: phase_order
+        in:
+        - teaching-before-problem
+      - slot: problem_fit
+        in:
+        - can-use-taught-content
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep phase 1 full, with a demonstration and a quick check, and make the problem narrow enough to be solved with
+        what was taught
+    evidence:
+    - claim: pbl-null-basic-knowledge-positive-transfer
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: goal
+        in:
+        - concept
+        - procedure
+    next_observation: Ask each learner alone to restate the concept or procedure the problem needs.
+  shorten-teaching-for-advanced-learners:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: learner_start
+        in:
+        - advanced
+      - slot: problem_fit
+        in:
+        - can-use-taught-content
+    source:
+      anchor: Fitting the design to a situation
+      quote: Shorten phase 1 to the gaps a pre-check shows; make the problem more open
+    next_observation: Use individual work from the pre-check to identify the gaps before problem-solving.
+  group-application-and-justification:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - group_arrangement
+      - problem_fit
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Circulate and sample reasoning. Ask each member to be able to explain the group's solution.
+    guard:
+      all:
+      - slot: group_arrangement
+        in:
+        - small-groups
+      - slot: problem_fit
+        in:
+        - can-use-taught-content
+    source:
+      anchor: Sequence and conditional policy
+      quote: small groups apply the taught content to develop and justify a solution
+    evidence:
+    - claim: dpbl-improves-knowledge-creative-thinking-teamwork
+      marker: +W
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+        - motivation-affect
+    next_observation: Ask each member to explain the group's solution and sample the group's reasoning.
+  individual-new-problem-followup:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - individual_followup
+      - outcome
+      - horizon
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: add a new problem answered alone at the stated horizon
+    guard:
+      all:
+      - slot: individual_followup
+        in:
+        - new-problem-alone
+      - slot: goal
+        in:
+        - concept
+        - procedure
+        - skill
+    source:
+      anchor: Fitting the design to a situation
+      quote: make the problem require carrying it out, with a new problem alone afterwards
+    next_observation: Compare the individual answer on a new problem with the group solution at the stated horizon.
+  tutorless-large-class-groups:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: setting
+        in:
+        - classroom
+      - slot: group_arrangement
+        in:
+        - small-groups
+    source:
+      anchor: Fitting the design to a situation
+      quote: Run tutor-less groups, sample groups at random for presentation, and check understanding individually
+    evidence:
+    - claim: tutor-less-pbl-large-classroom-improves-generic-problem-solving
+      marker: ~M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        all:
+        - slot: setting
+          in:
+          - classroom
+        - slot: outcome
+          in:
+          - near-transfer
+          - immediate-performance
+    next_observation: Sample groups for presentation and check understanding individually.
+  online-individual-replacement:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: setting
+      in:
+      - online-self-paced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Group work is not available; replace phase 3 with an individual attempt and later written comparison with a model
+        solution
+    next_observation: Collect the individual attempt and written comparison with the model solution.
+exits:
+  completed-sequence:
+    kind: continue
+    asserts_criterion: false
+    note: The sequence reaches evaluation and conclusion; the page does not make completion a learning criterion.
+  individual-evidence:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local criterion is met only if the specified individual outcome is observed at the stated horizon.
+    records:
+    - individual_followup: new-problem-alone
+  revised-problem:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Revise the problem when it is too far from what was taught.
+  insufficient-time:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+    note: Split the problem across two lessons when direct teaching runs long and the problem is rushed.
+  unknown-outcome:
+    kind: unknown
+    asserts_criterion: false
+    note: A group solution or learner rating does not establish individual learning.
+loop:
+  nontermination_possible: true
+  note: The page gives no general attempt or session limit for observation, adaptation and re-checking.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Where understanding is the aim, add a new problem answered alone at the stated horizon.
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: Treat ratings as a different observation from performance, add teaching or practice on the weak part, and re-check
+        alone.
+diagnoses:
+- observation: Groups cannot start the problem
+  rivals:
+  - learners cannot restate the concept or procedure the problem needs
+  - the problem is too far from what was taught
+  discriminating: Ask each member alone to restate the concept or procedure the problem needs.
+  source:
+    anchor: Sequence and conditional policy
+    quote: If they cannot, re-teach that piece briefly; if they can, the problem is too far from what was taught, so revise
+      it. The observation alone does not say which is the cause.
+- observation: Groups apply the taught steps mechanically with no justification
+  rivals:
+  - learners lack understanding of why the approach was chosen
+  - the problem's surface features do not require transfer
+  discriminating: Ask "why this approach rather than another?" of a different member each time.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask "why this approach rather than another?" of a different member each time.
+- observation: Learners report liking the lesson but a new problem done alone goes badly
+  rivals:
+  - positive ratings reflect reception rather than learning
+  - the weak performance reflects missing teaching or practice
+  discriminating: Compare individual answers with the group solutions presented.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare individual answers with the group solutions presented.
+gaps:
+- The dose and fading policy are untested proposals.
+- No claim tests DPBL against problem-based learning that lacks the teaching phase.
+- No claim tests any single phase as a component.
+- No claim tests phase length or the evaluation-and-conclusion phase.
+- The page gives no general attempt or session limit for the observation and adaptation loop.
+- The page does not specify a universal cut score for the individual outcome.
+- The page does not carry the whole-combination finding to other courses, ages or institutions.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: novice classroom learners receive required teaching before small-group work on a solvable concept
+    problem, followed by an individual new problem.'
+  values:
+    learner_start: novice
+    goal: concept
+    setting: classroom
+    time_available: adequate
+    group_arrangement: small-groups
+    valued_goal: aligned
+    problem_fit: can-use-taught-content
+    outcome: conceptual-understanding
+    horizon: immediate
+    phase_order: teaching-before-problem
+    individual_followup: new-problem-alone
+  expect:
+    full-dpbl-sequence: evidence-supported-in-scope
+    teach-required-content-first: evidence-supported-in-scope
+    shorten-teaching-for-advanced-learners: excluded
+    group-application-and-justification: evidence-supported-in-scope
+    individual-new-problem-followup: untested-default
+    tutorless-large-class-groups: extrapolated
+    online-individual-replacement: excluded
+- id: problem-first-brief
+  label: 'Invented opposing test brief: advanced classroom learners encounter the problem before direct teaching and use only
+    a group product.'
+  values:
+    learner_start: advanced
+    goal: skill
+    setting: classroom
+    time_available: constrained
+    group_arrangement: small-groups
+    valued_goal: aligned
+    problem_fit: can-use-taught-content
+    outcome: immediate-performance
+    horizon: immediate
+    phase_order: problem-before-teaching
+    individual_followup: group-product-only
+  expect:
+    full-dpbl-sequence: excluded
+    teach-required-content-first: excluded
+    shorten-teaching-for-advanced-learners: untested-default
+    group-application-and-justification: extrapolated
+    individual-new-problem-followup: excluded
+    tutorless-large-class-groups: evidence-supported-in-scope
+    online-individual-replacement: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner starting observation, goal, setting, group arrangement, problem fit,
+    outcome, phase order and follow-up.
+  values: {}
+  expect:
+    full-dpbl-sequence: elicit
+    teach-required-content-first: elicit
+    shorten-teaching-for-advanced-learners: elicit
+    group-application-and-justification: elicit
+    individual-new-problem-followup: elicit
+    tutorless-large-class-groups: elicit
+    online-individual-replacement: elicit
+- id: online-brief
+  label: 'Invented test brief: an online-self-paced design where group work is unavailable and an individual attempt replaces
+    phase 3.'
+  values:
+    learner_start: unknown
+    goal: procedure
+    setting: online-self-paced
+    time_available: adequate
+    group_arrangement: individual
+    valued_goal: aligned
+    problem_fit: can-use-taught-content
+    outcome: skill-performance
+    horizon: delayed
+    phase_order: teaching-before-problem
+    individual_followup: new-problem-alone
+  expect:
+    full-dpbl-sequence: excluded
+    teach-required-content-first: excluded
+    shorten-teaching-for-advanced-learners: excluded
+    group-application-and-justification: excluded
+    individual-new-problem-followup: untested-default
+    tutorless-large-class-groups: excluded
+    online-individual-replacement: untested-default
+criterion:
+  match:
+  - goal
+  - outcome
+  - horizon
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: 'The observation that will show it: a new problem solved individually, a rubric for the justification in the group
+      solution, a knowledge test, teamwork ratings, and the horizon (`immediate` or `delayed`).'

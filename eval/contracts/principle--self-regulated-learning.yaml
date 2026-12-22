@@ -1,0 +1,513 @@
+# Contract view of principles/self-regulated-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--self-regulated-learning
+view: principle/self-regulated-learning
+role: principle
+revision: 87ab91b3b6e9cd4831513705ff123f08c0c1bfd5
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  goal_available:
+    dimension: goal
+    premise: constraint
+    field: knowledge_type
+    local: true
+    domain:
+    - available
+    - missing
+    source:
+      anchor: Conditional relationship
+      quote: For a learner working on a task with an available goal or criterion
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - subject-achievement
+    - accurate-self-assessment
+    - planning-habit
+    - regulation-without-prompts
+    source:
+      anchor: Fitting the design to a situation
+      quote: which outcome counts (subject achievement, accurate self-assessment, a planning habit, or regulation without
+        prompts)
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: how much the learners already know about this content
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: The evidence linked here is mostly from school and university learners (`adolescent`, `adult`), in `classroom`
+        and `online-self-paced` settings
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: mostly from school and university learners
+  age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: school and university learners (`adolescent`, `adult`)
+  support_used:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - used
+    - not-used
+    - unknown
+    source:
+      anchor: Observation, state and explanation
+      quote: Record which observation was made, under which support, and what remains unknown.
+  monitoring_accuracy:
+    dimension: diagnosis
+    premise: observation
+    field: discriminating_observation
+    local: true
+    domain:
+    - accurate-enough
+    - inaccurate
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: The relationship is conditional on whether the learner's monitoring is accurate enough to act on
+  intervention:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - explicit-instruction-and-prompts
+    - diary-only
+    - training-plus-diary
+    - peer-feedback-groups
+    - reflection-prompt
+    - other
+    source:
+      anchor: Fitting the design to a situation
+      quote: Add brief training in the regulation steps alongside the diary
+  valued_goal:
+    dimension: valued-goal
+    premise: observation
+    field: valued_goal
+    local: true
+    domain:
+    - learner-stated
+    - designer-only
+    - agreed
+    - unknown
+    source:
+      anchor: Objective and learner-valued goal
+      quote: Ask what the learner wants to accomplish and why, separately from the designer's objective.
+constraints:
+  available-goal-or-criterion:
+    kind: normative
+    require:
+      slot: goal_available
+      in:
+      - available
+    source:
+      anchor: Conditional relationship
+      quote: For a learner working on a task with an available goal or criterion
+actions:
+  teach-inside-subject-task:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - expertise
+      - support_used
+      when: before
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: measure subject achievement separately from strategy use and motivation
+    guard:
+      all:
+      - slot: population_band
+        in:
+        - pre-k-12
+      - slot: outcome
+        in:
+        - subject-achievement
+      - slot: intervention
+        in:
+        - explicit-instruction-and-prompts
+    source:
+      anchor: Fitting the design to a situation
+      quote: Teach planning, monitoring and evaluation inside the subject lessons, with a worked model on the task
+    evidence:
+    - claim: self-regulated-learning-improves-achievement
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: population_band
+          in:
+          - pre-k-12
+        - slot: outcome
+          in:
+          - subject-achievement
+    next_observation: Measure subject achievement separately from strategy use and motivation.
+  task-specific-online-prompts:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - setting
+      - support_used
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: What can be recorded is a plan written before a task, a self-rating or prediction set against a scored result,
+          a choice of next activity, a help request
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+      - slot: intervention
+        in:
+        - explicit-instruction-and-prompts
+      - slot: support_used
+        in:
+        - used
+    source:
+      anchor: Fitting the design to a situation
+      quote: Put short, task-specific planning, monitoring and evaluation prompts at natural pauses, paired with feedback
+        on the task
+    evidence:
+    - claim: metacognitive-prompts-improve-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: setting
+        in:
+        - online-self-paced
+    - claim: srl-interventions-moderate-effect-online-blended
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: setting
+        in:
+        - online-self-paced
+    next_observation: Record the plan, monitoring response and chosen next activity.
+  train-with-diary:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - intervention
+      - support_used
+      - outcome
+      when: after
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: a diary alone showed no detected gain on any measured outcome
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+      - slot: intervention
+        in:
+        - training-plus-diary
+      - slot: support_used
+        in:
+        - used
+    source:
+      anchor: Fitting the design to a situation
+      quote: Add brief training in the regulation steps alongside the diary
+    evidence:
+    - claim: learning-diary-alone-no-significant-srl-gains-online-math-prep-course
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: intervention
+        in:
+        - diary-only
+    - claim: web-based-srl-training-with-diary-raises-srl-knowledge-and-self-efficacy-not-math
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: setting
+          in:
+          - online-self-paced
+        - slot: intervention
+          in:
+          - training-plus-diary
+    next_observation: Measure SRL knowledge, self-efficacy and the subject outcome separately.
+  reflect-before-ai-acceptance:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - support_used
+      - outcome
+      when: before
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: Before learners accept an AI answer, ask them to rate their confidence and say how they would check it
+    guard:
+      all:
+      - slot: intervention
+        in:
+        - reflection-prompt
+      - slot: support_used
+        in:
+        - used
+    source:
+      anchor: Fitting the design to a situation
+      quote: Before learners accept an AI answer, ask them to rate their confidence and say how they would check it; give
+        feedback on how they used the assistant
+    evidence:
+    - claim: reflection-reduces-incorrect-ai-advice-acceptance
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: age
+        in:
+        - adult
+    - claim: reflection-selective-not-blanket-ai-rejection
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: age
+        in:
+        - adult
+    - claim: reflection-improves-awareness-calibration
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: age
+        in:
+        - adult
+    next_observation: Record confidence, the stated check and whether the learner accepts the answer.
+  fade-prompts:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: intervention
+        in:
+        - explicit-instruction-and-prompts
+      - slot: setting
+        in:
+        - classroom
+        - online-self-paced
+        - online-instructor-led
+        - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Plan to remove them one type at a time and check whether planning and checking continue without them; repeated
+        prompts may become routine
+    next_observation: Check whether planning and checking continue without the prompts.
+exits:
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue while the learner is working on the task and the support remains available.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page does not define a resolved exit when outcome, support use or monitoring accuracy remains unknown.
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The present evidence does not establish an optimal prompt schedule or a fading criterion.
+diagnoses:
+- observation: Confident self-rating, low scored result
+  rivals:
+  - Miscalibration from fluency or familiarity
+  - too little task knowledge to judge the work
+  - criterion unclear or not understood
+  discriminating: Ask for a prediction after a retrieval attempt rather than after rereading; ask the learner to score a worked
+    exemplar against the same criterion; compare ratings on a familiar and an unfamiliar item.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for a prediction after a retrieval attempt rather than after rereading; ask the learner to score a worked exemplar
+      against the same criterion; compare ratings on a familiar and an unfamiliar item.
+- observation: Prompts completed, diary filled, performance unchanged
+  rivals:
+  - Compliance without regulation
+  - prompts too generic for this task
+  - support not used in the task itself
+  - outcome measure not aligned with what was regulated
+  discriminating: Compare the content of entries with task traces (time, revisions, help requests); replace a generic prompt
+    with a task-specific one; check the outcome against the chapters or tasks the learner chose to work on.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare the content of entries with task traces (time, revisions, help requests); replace a generic prompt with
+      a task-specific one; check the outcome against the chapters or tasks the learner chose to work on.
+- observation: Accepts an AI answer that is wrong
+  rivals:
+  - Effort minimisation
+  - overconfidence from too little task knowledge to check the answer
+  - no check was asked for
+  discriminating: Ask for a confidence rating and a stated check before accepting; set one item where the AI answer is plausibly
+    wrong and see whether it is caught; probe task knowledge without the AI.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for a confidence rating and a stated check before accepting; set one item where the AI answer is plausibly
+      wrong and see whether it is caught; probe task knowledge without the AI.
+gaps:
+- The present evidence does not establish an optimal prompt schedule.
+- The present evidence does not establish a fading criterion.
+- The present evidence does not establish a durable transfer effect across subjects.
+- The present evidence does not establish benefit for every learner.
+- The studies linked here do not show it is deployed for goals the learner does not value.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: adolescent school learners in a classroom, subject achievement is the outcome, explicit instruction
+    and prompts are used, and support use is observed.'
+  values:
+    goal_available: available
+    outcome: subject-achievement
+    expertise: intermediate
+    setting: classroom
+    population_band: pre-k-12
+    age: adolescent
+    support_used: used
+    monitoring_accuracy: accurate-enough
+    intervention: explicit-instruction-and-prompts
+    valued_goal: agreed
+  expect:
+    teach-inside-subject-task: evidence-supported-in-scope
+    task-specific-online-prompts: excluded
+    train-with-diary: excluded
+    reflect-before-ai-acceptance: excluded
+    fade-prompts: untested-default
+- id: online-diary-brief
+  label: 'Invented opposing test brief: adult learners in an online-self-paced mathematics course receive training plus a
+    diary and use the support; regulation outcomes are measured.'
+  values:
+    goal_available: available
+    outcome: accurate-self-assessment
+    expertise: novice
+    setting: online-self-paced
+    population_band: postsecondary
+    age: adult
+    support_used: used
+    monitoring_accuracy: unknown
+    intervention: training-plus-diary
+    valued_goal: learner-stated
+  expect:
+    teach-inside-subject-task: excluded
+    task-specific-online-prompts: excluded
+    train-with-diary: extrapolated
+    reflect-before-ai-acceptance: excluded
+    fade-prompts: excluded
+- id: ai-reflection-brief
+  label: 'Invented opposing test brief: adult learners use a generative AI assistant and a reflection prompt before accepting
+    answers, with support use observed.'
+  values:
+    goal_available: available
+    outcome: regulation-without-prompts
+    expertise: intermediate
+    setting: online-self-paced
+    population_band: postsecondary
+    age: adult
+    support_used: used
+    monitoring_accuracy: unknown
+    intervention: reflection-prompt
+    valued_goal: learner-stated
+  expect:
+    teach-inside-subject-task: excluded
+    task-specific-online-prompts: excluded
+    train-with-diary: excluded
+    reflect-before-ai-acceptance: evidence-supported-in-scope
+    fade-prompts: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the goal, outcome, learner state, setting, support use and intervention.
+  values: {}
+  expect:
+    teach-inside-subject-task: elicit
+    task-specific-online-prompts: elicit
+    train-with-diary: elicit
+    reflect-before-ai-acceptance: elicit
+    fade-prompts: elicit
+criterion:
+  match:
+  - outcome
+  - expertise
+  - support_used
+  source:
+    anchor: What would revise this model?
+    quote: comparable learners given explicit, task-specific planning and monitoring support, which they demonstrably use,
+      show no gain over a defensible comparison on an aligned subject outcome

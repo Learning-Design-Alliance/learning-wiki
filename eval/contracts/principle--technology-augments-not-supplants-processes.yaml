@@ -1,0 +1,583 @@
+# Contract view of principles/technology-augments-not-supplants-processes.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--technology-augments-not-supplants-processes
+view: principle/technology-augments-not-supplants-processes
+role: principle
+revision: dcfc867838bd3958f3a8c570f0d80ab230dcdc65
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: What the learner can already do on the task without the tool.
+  goal_knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - metacognitive-strategy
+    - attitude-motivation
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: For a learner who is meant to become able to do the process unaided (solve the problem, write the argument, run
+        the measurement, carry out the procedure)
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - near-transfer
+    - far-transfer
+    - conceptual-understanding
+    - skill-performance
+    - learning-time
+    - cognitive-load
+    - motivation-affect
+    - persistence
+    - general-achievement
+    - assessment-accuracy
+    - usability
+    - accessibility
+    - other
+    source:
+      anchor: Conditional relationship
+      quote: immediate-performance without the tool, delayed-retention, near-transfer
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: once the tool is removed
+  tool_mode:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - hints-questions-comparison-feedback
+    - solutions
+    - unconfigured
+    source:
+      anchor: Conditional relationship
+      quote: what the tool is configured to do (give solutions, or give hints and questions)
+  independent_attempt:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - before-tool
+    - after-tool
+    - absent
+    source:
+      anchor: Default design
+      quote: Give an independent attempt before the tool opens
+  unaided_check:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - included
+    - absent
+    source:
+      anchor: Default design
+      quote: Read unaided capability from these checks, not from assisted work.
+  checking:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - human-checks
+    - learner-checks
+    - unchecked
+    source:
+      anchor: Fitting the design to a situation
+      quote: What the tool will do when asked, and who checks it.
+  physical_practice:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - beside-tool
+    - replaced-by-tool
+    - not-applicable
+    source:
+      anchor: Default design
+      quote: Use the virtual version to make visible what cannot be seen (a radiation field, an idealised collision) and the
+        physical version for handling, real measurement error and realism.
+  simulation_or_vr:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    local: true
+    domain:
+    - simulation
+    - virtual-reality
+    - not-used
+    source:
+      anchor: Default design
+      quote: Use simulation and virtual reality for what the physical task cannot show
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - lab
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`online-self-paced`, no teacher present'
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: Adults in work settings or postgraduate researchers who will use the tool in their job
+  goal_ownership:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - learner-owns-process
+    - tool-owns-process
+    source:
+      anchor: Default design
+      quote: Name the process the learner must own, and what the tool may do.
+entry:
+  all:
+  - slot: independent_attempt
+    in:
+    - before-tool
+  - slot: unaided_check
+    in:
+    - included
+  - slot: goal_ownership
+    in:
+    - learner-owns-process
+constraints:
+  preserve-learner-process:
+    kind: normative
+    require:
+      slot: goal_ownership
+      in:
+      - learner-owns-process
+    source:
+      anchor: Conditional relationship
+      quote: For a learner who is meant to become able to do the process unaided
+  include-unaided-measure:
+    kind: normative
+    require:
+      slot: unaided_check
+      in:
+      - included
+    source:
+      anchor: Default design
+      quote: The unaided check is added beside the brief's own assessment, never in place of it.
+  keep-physical-practice:
+    kind: normative
+    require:
+      slot: physical_practice
+      in:
+      - beside-tool
+      - not-applicable
+    source:
+      anchor: Default design
+      quote: Use simulation and virtual reality for what the physical task cannot show, and keep the physical task.
+actions:
+  name-owned-process:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      slot: goal_ownership
+      in:
+      - learner-owns-process
+    source:
+      anchor: Default design
+      quote: Before the tool enters, write down the capability to be shown unaided
+    next_observation: Ask learners where they would draw the line themselves.
+  independent-attempt-before-tool:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - independent_attempt
+      when: before
+      reactive: true
+      source:
+        anchor: Default design
+        quote: Give an independent attempt before the tool opens
+    guard:
+      all:
+      - slot: independent_attempt
+        in:
+        - before-tool
+      - slot: outcome
+        in:
+        - immediate-performance
+        - delayed-retention
+        - near-transfer
+        - far-transfer
+    source:
+      anchor: Default design
+      quote: Learner attempts first, tool after.
+    evidence:
+    - claim: independent-work-before-llm-stronger-outputs
+      marker: +W
+      anchor: Default design
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+        - adult-workplace
+    next_observation: Record the learner's complete first draft, solution attempt with working shown, or predictions before
+      the tool runs.
+  configure-hints-not-solutions:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: tool_mode
+        in:
+        - hints-questions-comparison-feedback
+      - slot: independent_attempt
+        in:
+        - before-tool
+    source:
+      anchor: Default design
+      quote: Configure the tool to give hints, questions and comparison, not solutions.
+    evidence:
+    - claim: persistence-costs-concentrated-among-direct-solution-users
+      marker: +M
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+        - delayed-retention
+        - near-transfer
+    - claim: ai-assistance-impairs-unassisted-fraction-performance-exp1
+      marker: +M
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    - claim: genai-supported-performance-independent-divergence
+      marker: +M
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - delayed-retention
+    next_observation: Record whether the learner receives a next hint rather than an answer.
+  check-tool-output:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - checking
+      when: during
+      reactive: true
+      source:
+        anchor: Default design
+        quote: Before learners accept an AI answer, ask them to say how confident they are and how they would check it
+    guard:
+      all:
+      - slot: checking
+        in:
+        - human-checks
+        - learner-checks
+      - slot: tool_mode
+        in:
+        - hints-questions-comparison-feedback
+        - solutions
+        - unconfigured
+    source:
+      anchor: Default design
+      quote: Make checking the tool part of the task.
+    evidence:
+    - claim: reflection-reduces-incorrect-ai-advice-acceptance
+      marker: +M
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: checking
+        in:
+        - learner-checks
+        - human-checks
+    next_observation: Record the learner's confidence rating, proposed check, and source for each tool-supplied value.
+  unaided-check:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - unaided_check
+      when: after
+      reactive: true
+      source:
+        anchor: Default design
+        quote: End each session with a short unaided check
+    guard:
+      all:
+      - slot: unaided_check
+        in:
+        - included
+      - slot: outcome
+        in:
+        - immediate-performance
+        - delayed-retention
+        - near-transfer
+        - far-transfer
+    source:
+      anchor: Default design
+      quote: Test without the tool, on a schedule.
+    next_observation: Give an unaided task in the form of the target at the stated local schedule.
+  complement-physical-practice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: simulation_or_vr
+        in:
+        - simulation
+        - virtual-reality
+      - slot: physical_practice
+        in:
+        - beside-tool
+    source:
+      anchor: Default design
+      quote: Use simulation and virtual reality for what the physical task cannot show, and keep the physical task.
+    evidence:
+    - claim: vr-radiation-visualization-higher-understanding-ratings
+      marker: +M
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+    - claim: conventional-training-higher-realism-immersion
+      marker: +M
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - motivation-affect
+        - usability
+    next_observation: Observe one physical procedure after the virtual session.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Unaided performance at the chosen local target and horizon; this is not a claim that the tool's effects generalize.
+    records:
+    - unaided_check: included
+      outcome_timing: immediate
+    - unaided_check: included
+      outcome_timing: delayed
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue the support-withdrawal arc and collect another unaided check.
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: When the tool cannot be configured, move the independent attempt and unaided check into class time.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page does not specify a decision when the learner's unaided performance or tool use cannot be interpreted.
+  decline:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design
+      quote: Read unaided capability from these checks, not from assisted work.
+  - kind: advance-with-gap
+    source:
+      anchor: Default design
+      quote: Move a learner to freer use once their unaided checks on two consecutive occasions are close to their assisted
+        work
+  note: The default arc names sessions and a two-to-three-week check interval, but leaves quantities to set locally and does
+    not state a universal stop rule.
+diagnoses:
+- observation: Strong assisted work, weak unaided work
+  rivals:
+  - The tool did the process
+  - The unaided task differs from the assisted one
+  - Anxiety or time pressure without the tool
+  discriminating: Give a matched unaided item without time limit; read the tool log for copied solutions; ask the learner
+    to explain one step of their assisted work.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a matched unaided item without time limit; read the tool log for copied solutions; ask the learner to explain
+      one step of their assisted work.
+- observation: Accepts every AI answer without change, including wrong ones
+  rivals:
+  - Lacks the knowledge to judge
+  - Believes the tool is reliable
+  - Time pressure makes checking costly
+  discriminating: Ask for a confidence rating and a one-line check before the learner accepts the tool's answer.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for a confidence rating and a one-line check before the learner accepts the tool's answer
+- observation: High VR or simulation ratings, errors on the real equipment
+  rivals:
+  - The virtual version taught the concept, not the handling
+  - No hands-on practice since
+  - The virtual interface differs from the real one
+  discriminating: Observe one real procedure after the virtual session; ask the learner to point out the invisible quantity
+    on the real setup.
+  source:
+    anchor: Observation, state and explanation
+    quote: Observe one real procedure after the virtual session; ask the learner to point out the invisible quantity on the
+      real setup.
+gaps:
+- 'No universal amount of independent attempt: the page calls ''at least 10 to 15 minutes, or one full attempt'' a proposal.'
+- 'No universal duration or schedule for support withdrawal: ''Quantities are proposals to set locally and record.'''
+- No claim tests complement against replacement for simulation or VR.
+- No universal threshold for 'close to their assisted work'.
+- No universal stop rule for the support-withdrawal loop.
+- The page states that 'Most of these claims are single studies of adults in higher education' and does not establish generalization
+  across ages and settings.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an adult-workplace procedure with hints after an independent attempt, learner checking, an
+    unaided delayed skill check, and physical practice beside simulation.'
+  values:
+    learner_expertise: novice
+    goal_knowledge_type: complex-skill
+    outcome: skill-performance
+    outcome_timing: delayed
+    tool_mode: hints-questions-comparison-feedback
+    independent_attempt: before-tool
+    unaided_check: included
+    checking: learner-checks
+    physical_practice: beside-tool
+    simulation_or_vr: simulation
+    setting: workplace-clinical
+    population_band: adult-workplace
+    goal_ownership: learner-owns-process
+  expect:
+    name-owned-process: untested-default
+    independent-attempt-before-tool: excluded
+    configure-hints-not-solutions: extrapolated
+    check-tool-output: evidence-supported-in-scope
+    unaided-check: excluded
+    complement-physical-practice: extrapolated
+- id: solutions-opposing-brief
+  label: 'Invented opposing test brief: a postsecondary learner receives direct solutions before attempting the task, with
+    no unaided check and tool-owned process.'
+  values:
+    learner_expertise: advanced
+    goal_knowledge_type: procedure
+    outcome: immediate-performance
+    outcome_timing: immediate
+    tool_mode: solutions
+    independent_attempt: after-tool
+    unaided_check: absent
+    checking: unchecked
+    physical_practice: replaced-by-tool
+    simulation_or_vr: not-used
+    setting: classroom
+    population_band: postsecondary
+    goal_ownership: tool-owns-process
+  expect:
+    name-owned-process: refuse
+    independent-attempt-before-tool: refuse
+    configure-hints-not-solutions: refuse
+    check-tool-output: refuse
+    unaided-check: refuse
+    complement-physical-practice: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, goal, outcome, tool configuration, attempt, checking, assessment,
+    setting and ownership.
+  values: {}
+  expect:
+    name-owned-process: elicit
+    independent-attempt-before-tool: elicit
+    configure-hints-not-solutions: elicit
+    check-tool-output: elicit
+    unaided-check: elicit
+    complement-physical-practice: elicit
+criterion:
+  match:
+  - outcome
+  - outcome_timing
+  - unaided_check
+  source:
+    anchor: Conditional relationship
+    quote: using the tool so that the learner still does the process

@@ -1,0 +1,540 @@
+# Contract view of patterns/team-based-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: team-based-learning
+view: pattern/team-based-learning
+role: operation
+revision: 4d64897c06ed4c3ea24b0db1f1ed6c75a89b3c5e
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Prior study of this content
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      state: assumption
+      note: The page does not state a learner population-band distinction for this slot; the controlled values are retained
+        as a projection parameter.
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: recall of the pre-class content, its application to cases, teamwork, or several
+  goal_defined:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - defined
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: The intended capability
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - lab
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting is usually `classroom`, duration `term-plus`.
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: duration `term-plus`
+  response_observed:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - individual-response-recorded
+    - individual-response-missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: an individual response on a closed-book probe
+  test_format:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - multiple-choice
+    - short-answer
+    source:
+      anchor: Sequence and conditional policy
+      quote: Closed-book, individual, usually multiple choice.
+  feedback_available:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - immediate
+    - absent
+    source:
+      anchor: Sequence and conditional policy
+      quote: Team readiness test with immediate feedback.
+  team_grading:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - individual-accountability
+    - team-product-only
+    source:
+      anchor: Fitting the design to a situation
+      quote: Tie team credit to each member's individual performance, with peer evaluation, rather than to a single team product
+  class_size:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - small
+    - large
+    source:
+      anchor: Fitting the design to a situation
+      quote: The course is a large lecture section
+  team_permanence:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - semester-long
+    - temporary
+    source:
+      anchor: Fitting the design to a situation
+      quote: whether any learners find permanent teamwork hard
+  individual_outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - individual-delayed-recall
+    - individual-new-application
+    - team-product
+    - general-achievement
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: individual delayed recall of readiness content, individual performance on a new application item, a team product
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: local criterion and horizon for each target
+  application_phase:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    domain:
+    - active-learning
+    - problem-first
+    - case-comparison
+    - prompts
+    - other
+    source:
+      anchor: Sequence and conditional policy
+      quote: Application exercises, public reporting, peer evaluation.
+entry:
+  all:
+  - slot: goal_defined
+    in:
+    - defined
+  - slot: response_observed
+    in:
+    - individual-response-recorded
+  - slot: individual_outcome
+    in:
+    - individual-delayed-recall
+    - individual-new-application
+    - team-product
+    - general-achievement
+constraints:
+  individual-outcome-separation:
+    kind: normative
+    require:
+      slot: team_grading
+      in:
+      - individual-accountability
+    source:
+      anchor: Illustrative design instance and observation record
+      quote: Keep individual and team records separate; a team score is not evidence about any one member.
+actions:
+  individual-readiness-test:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - response_observed
+      - test_format
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Individual readiness test. Closed-book, individual, usually multiple choice.
+    guard:
+      all:
+      - slot: goal_defined
+        in:
+        - defined
+      - slot: response_observed
+        in:
+        - individual-response-recorded
+      - slot: test_format
+        in:
+        - multiple-choice
+        - short-answer
+    source:
+      anchor: Choosing configurations from evidence
+      quote: Keep the individual test closed-book and low-stakes enough to be a learning event.
+    evidence:
+    - claim: classroom-quizzing-improves-exam-performance-across-grades-and-content
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: individual_outcome
+        in:
+        - general-achievement
+    next_observation: Record the individual response, item format, time since study, confidence, and earlier exposure to the
+      items.
+  team-readiness-test-with-feedback:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - response_observed
+      - feedback_available
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Team readiness test with immediate feedback. The same items, retaken by the team until correct.
+    guard:
+      all:
+      - slot: response_observed
+        in:
+        - individual-response-recorded
+      - slot: feedback_available
+        in:
+        - immediate
+    source:
+      anchor: Fitting the design to a situation
+      quote: Give immediate feedback on every team item
+    evidence:
+    - claim: feedback-enhances-retrieval-practice
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome_timing
+        in:
+        - delayed
+    - claim: multiple-choice-lures-can-be-learned-as-false-knowledge
+      marker: -M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: test_format
+        in:
+        - multiple-choice
+    next_observation: Record the team response and number of attempts, keeping the individual and team records separate.
+  targeted-clarification:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - response_observed
+      when: after
+      reactive: true
+      source:
+        anchor: Description and scope
+        quote: 'Its readiness-assurance sequence is a response-dependent policy: what the instructor does next depends on
+          the individual and team responses.'
+    guard:
+      all:
+      - slot: response_observed
+        in:
+        - individual-response-recorded
+      - slot: goal_defined
+        in:
+        - defined
+    source:
+      anchor: Sequence and conditional policy
+      quote: Targeted clarification. The instructor explains only what the individual and team responses show was not understood.
+    evidence:
+    - claim: peer-discussion-improves-conceptual-understanding
+      marker: +W
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: knowledge_type
+        in:
+        - concept
+        - principle
+    next_observation: Probe the missed concept with a new retrieval item later.
+  application-exercises:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: application_phase
+        in:
+        - active-learning
+        - problem-first
+        - case-comparison
+      - slot: goal_defined
+        in:
+        - defined
+    source:
+      anchor: Choosing configurations from evidence
+      quote: Treat the application phase as active learning, not as retrieval.
+    evidence:
+    - claim: active-learning-improves-exam-performance
+      marker: ~M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: individual_outcome
+        in:
+        - general-achievement
+    next_observation: Probe individual application of earlier content at a delay with new items.
+  individual-delayed-reobservation:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - response_observed
+      - individual_outcome
+      - outcome_timing
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Reobserve. Probe individual recall and application of earlier units' content at a delay, with new items.
+    guard:
+      all:
+      - slot: response_observed
+        in:
+        - individual-response-recorded
+      - slot: outcome_timing
+        in:
+        - delayed
+    source:
+      anchor: Sequence and conditional policy
+      quote: This step is a proposal added here; it is not part of the canonical sequence.
+    next_observation: Record the individual response to a new item at the stated horizon.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local criterion reported for an individual response at the stated horizon; a team score is not evidence about
+      any one member.
+    records:
+    - response_observed: individual-response-recorded
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue from readiness assurance to clarification or application according to the responses.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page says to preserve unknowns and does not supply a complete decision rule for every response.
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The team retest is described as continuing until correct, but the page gives no general attempt or time limit.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: The same items, retaken by the team until correct.
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: If the isomorphic item fails, treat the team result as not yet understood and plan another retrieval opportunity
+        with feedback.
+diagnoses:
+- observation: Individual score low, team score high on the same items
+  rivals:
+  - the material was studied and not retained
+  - wrong lures were chosen
+  - the team result was carried by others
+  discriminating: Give an individual short-answer probe on the missed items at the next session and ask what was read.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Was the material studied, or studied and not retained, or were wrong lures chosen? Give an individual short-answer
+      probe on the missed items at the next session and ask what was read.
+- observation: Individual and team both wrong on an item
+  rivals:
+  - a shared misconception
+  - a flawed item
+  - reading that did not cover it
+  discriminating: Read the appeals, check the item against the reading, and ask a team to explain its choice.
+  source:
+    anchor: Sequence and conditional policy
+    quote: A shared misconception, a flawed item, or reading that did not cover it. Read the appeals, check the item against
+      the reading, and ask a team to explain its choice.
+- observation: Readiness scores high, application exercise weak
+  rivals:
+  - recall of facts without their use
+  - an ambiguous problem
+  - team process
+  discriminating: Give an individual application item with the needed facts supplied.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Give an individual application item with the needed facts supplied.
+gaps:
+- No recorded study compares this sequence with the same content taught otherwise.
+- No team size, grading weight or application format is supported by the retrieval evidence.
+- The page gives no general attempt or time limit for the team retest.
+- The page does not state a cut score for the local criterion.
+- The page says the response-dependent branches and delayed reobservation step are proposals to be tested with learners.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a postsecondary classroom unit with defined recall and application goals, recorded individual
+    responses, immediate team feedback, delayed individual reobservation, individual accountability, and active-learning application.'
+  values:
+    learner_expertise: mixed
+    population_band: postsecondary
+    knowledge_type: concept
+    goal_defined: defined
+    setting: classroom
+    duration: term-plus
+    response_observed: individual-response-recorded
+    test_format: multiple-choice
+    feedback_available: immediate
+    team_grading: individual-accountability
+    class_size: large
+    team_permanence: semester-long
+    individual_outcome: individual-delayed-recall
+    outcome_timing: delayed
+    application_phase: active-learning
+  expect:
+    individual-readiness-test: extrapolated
+    team-readiness-test-with-feedback: extrapolated
+    targeted-clarification: extrapolated
+    application-exercises: extrapolated
+    individual-delayed-reobservation: untested-default
+- id: no-feedback-brief
+  label: 'Invented opposing test brief: a postsecondary classroom uses multiple-choice readiness tests without immediate feedback
+    and grades a single team product.'
+  values:
+    learner_expertise: mixed
+    population_band: postsecondary
+    knowledge_type: concept
+    goal_defined: defined
+    setting: classroom
+    duration: term-plus
+    response_observed: individual-response-recorded
+    test_format: multiple-choice
+    feedback_available: absent
+    team_grading: team-product-only
+    individual_outcome: general-achievement
+    outcome_timing: immediate
+    application_phase: active-learning
+  expect:
+    individual-readiness-test: refuse
+    team-readiness-test-with-feedback: refuse
+    targeted-clarification: refuse
+    application-exercises: refuse
+    individual-delayed-reobservation: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, goal, setting, observations, feedback, grading, outcome and application
+    phase.
+  values: {}
+  expect:
+    individual-readiness-test: elicit
+    team-readiness-test-with-feedback: elicit
+    targeted-clarification: elicit
+    application-exercises: elicit
+    individual-delayed-reobservation: elicit
+criterion:
+  match:
+  - individual_outcome
+  - outcome_timing
+  - response_observed
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: Instrument, local criterion and horizon for each target

@@ -1,0 +1,493 @@
+# Contract view of patterns/educational-escape-room.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: educational-escape-room
+view: pattern/educational-escape-room
+role: operation
+revision: 487784fba0fd7f374903920ac69ef2a0856f43fa
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Preserve unknowns rather than labelling learners `novice` or `advanced`.
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - complex-skill
+    - principle
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What the session is for: a `concept` to be applied, a `procedure` or calculation to be practised, integration
+        of several topics, teamwork, or assessment of competencies.'
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - online-self-paced
+    - workplace-clinical
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`, `workplace`)
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - short-slot
+    - lesson-length
+    - longer-than-session
+    source:
+      anchor: Description and scope
+      quote: The grain is one lesson-length session.
+  team_structure:
+    dimension: conditions
+    premise: choice
+    field: setting
+    local: true
+    domain:
+    - teams
+    - solo
+    source:
+      anchor: Description and scope
+      quote: a time-boxed, team-based session
+  target_defined:
+    dimension: goal
+    premise: constraint
+    field: knowledge_type
+    local: true
+    domain:
+    - defined
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A request to "make an escape room for this topic" does not specify these inputs.
+  time_limit:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - set
+    - not-set
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: time limit
+  individual_check:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - planned
+    - absent
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: an individual knowledge check after the session
+  outcome_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` or `delayed`)
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - precheck-recorded
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: a short individual pre-check is the cheapest observation
+  completion_observation:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - team-completed
+    - team-stalled
+    - individual-check-weak
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Teams escape but individual checks are weak
+constraints:
+  brief-complete:
+    kind: normative
+    require:
+      all:
+      - slot: target_defined
+        in:
+        - defined
+      - slot: time_limit
+        in:
+        - set
+      - slot: individual_check
+        in:
+        - planned
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask for them before prescribing puzzle count, team size or a time limit.
+  target-needed:
+    kind: normative
+    require:
+      slot: target_defined
+      in:
+      - defined
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that every puzzle needs the target content to be solved.
+actions:
+  narrative-briefing:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: target_defined
+        in:
+        - defined
+      - slot: time_limit
+        in:
+        - set
+    source:
+      anchor: Sequence and conditional policy
+      quote: Present the story, mission, rules and time limit.
+    next_observation: Record team composition and ask learners to explain how locks work, how hints are obtained and what
+      happens when time runs out.
+  sequential-content-puzzles:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - completion_observation
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: A facilitator circulates and samples what each team member says, not only what the team enters.
+    guard:
+      all:
+      - slot: target_defined
+        in:
+        - defined
+      - slot: team_structure
+        in:
+        - teams
+      - slot: time_limit
+        in:
+        - set
+    source:
+      anchor: Sequence and conditional policy
+      quote: Teams solve a sequential chain of content puzzles. Each answer becomes a clue or code for the next.
+    evidence:
+    - claim: eer-format-survey-52-studies
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: team_structure
+        in:
+        - teams
+    - claim: escape-room-team-performance-completion
+      marker: ~M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - online-instructor-led
+    next_observation: Read hint and attempt logs per puzzle and sample what each team member says.
+  lock-validator-check:
+    status: untested
+    roles:
+    - informational
+    - evidential
+    observation:
+      reads:
+      - completion_observation
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Log attempts and hints per puzzle where the platform allows (untested proposal)
+    guard:
+      all:
+      - slot: target_defined
+        in:
+        - defined
+      - slot: time_limit
+        in:
+        - set
+    source:
+      anchor: Sequence and conditional policy
+      quote: Each answer is entered into a lock or validator that instantly confirms it and releases the next clue.
+    next_observation: Record attempts and hints per puzzle where the platform allows.
+  debrief-and-individual-assessment:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - individual_check
+      - outcome_horizon
+      - completion_observation
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Then give an individual knowledge check and a short reflection survey.
+    guard:
+      all:
+      - slot: target_defined
+        in:
+        - defined
+      - slot: individual_check
+        in:
+        - planned
+    source:
+      anchor: Sequence and conditional policy
+      quote: Stop play before the check. Run a [debrief] that links each puzzle to the learning goal and corrects what teams
+        got wrong or skipped.
+    evidence:
+    - claim: both-interventions-significant-learning-gains
+      marker: ~M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome_horizon
+        in:
+        - immediate
+    - claim: liu-pediatric-radiology-sustained-retention
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: outcome_horizon
+        in:
+        - delayed
+    next_observation: Compare the individual check with the puzzles the team solved and record reflection responses.
+  simplify-or-split-stalled-puzzle:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - completion_observation
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask which puzzle and why; check whether it needs recall across several topics at once.
+    guard:
+      slot: completion_observation
+      in:
+      - team-stalled
+    source:
+      anchor: Sequence and conditional policy
+      quote: Simplify or split the puzzle, make hints more accessible, and shorten the chain.
+    evidence:
+    - claim: escape-rooms-overwhelming-cognitive-overload
+      marker: -M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: expertise
+        in:
+        - novice
+        - mixed
+    next_observation: Ask which puzzle caused the stall and whether learners ask to leave.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: An individual knowledge check at the stated horizon; this is a local check, not evidence that the team escape certified
+      learning.
+    records:
+    - individual_check: planned
+      outcome_horizon: immediate
+    - individual_check: planned
+      outcome_horizon: delayed
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue the puzzle chain while the time limit has not been reached.
+  advanced_at_limit:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+    note: The session ends when the stated time limit is reached.
+  declined:
+    kind: decline
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  budget_slot: time_limit
+  stops:
+  - kind: budget-or-consent
+    source:
+      anchor: Sequence and conditional policy
+      quote: Say how locks work, how hints are obtained and what happens when time runs out.
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Then give an individual knowledge check and a short reflection survey.
+  note: The page states a time limit and a post-play check, but does not state a puzzle-attempt limit.
+diagnoses:
+- observation: Teams stall early or ask to leave
+  rivals:
+  - the puzzle needs recall across several topics at once
+  - the digital escape room is overwhelming
+  - instructions or hints are not accessible
+  discriminating: Ask which puzzle and why; check whether it needs recall across several topics at once.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask which puzzle and why; check whether it needs recall across several topics at once.
+- observation: Teams escape but individual checks are weak
+  rivals:
+  - one fast teammate solved the puzzles
+  - the puzzles did not require the target content
+  - team completion does not reflect individual understanding
+  discriminating: Compare individual check items with the puzzles the team solved.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare individual check items with the puzzles the team solved.
+- observation: Learners report fun but the check shows little gain
+  rivals:
+  - the format added no learning beyond the comparison
+  - the puzzles did not require the content
+  - the check does not match what the puzzles required
+  discriminating: Compare pre- and post-check on the same items; ask what the puzzles required.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare pre- and post-check on the same items; ask what the puzzles required.
+gaps:
+- No claim in this wiki tests the whole pattern, the narrative framing as a component, or the lock check as a component.
+- The page leaves puzzle count, team size and time limit to the design brief rather than supplying a universal dose.
+- No claim in this wiki tests school-age learners; treat D-UDA as a design illustration, not as evidence.
+- No claim in this wiki tests a delayed individual check against a plain-practice control.
+- No universal threshold is stated for adequate completion, hints, attempts or individual learning.
+- The conditional policy below is an untested design proposal.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a classroom team session for a defined concept, with a set time limit, a planned immediate
+    individual check, and mixed prior knowledge.'
+  values:
+    expertise: mixed
+    knowledge_type: concept
+    setting: classroom
+    duration: lesson-length
+    team_structure: teams
+    target_defined: defined
+    time_limit: set
+    individual_check: planned
+    outcome_horizon: immediate
+    learner_start: precheck-recorded
+  expect:
+    narrative-briefing: untested-default
+    sequential-content-puzzles: extrapolated
+    lock-validator-check: untested-default
+    debrief-and-individual-assessment: evidence-supported-in-scope
+    simplify-or-split-stalled-puzzle: elicit
+- id: solo-online-brief
+  label: 'Invented opposing test brief: solo online-self-paced play with a missing team structure and no planned individual
+    check.'
+  values:
+    expertise: advanced
+    knowledge_type: complex-skill
+    setting: online-self-paced
+    duration: lesson-length
+    team_structure: solo
+    target_defined: defined
+    time_limit: set
+    individual_check: absent
+    outcome_horizon: delayed
+    learner_start: precheck-recorded
+  expect:
+    narrative-briefing: refuse
+    sequential-content-puzzles: refuse
+    lock-validator-check: refuse
+    debrief-and-individual-assessment: refuse
+    simplify-or-split-stalled-puzzle: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the target, setting, team structure, time limit, check and horizon.
+  values: {}
+  expect:
+    narrative-briefing: elicit
+    sequential-content-puzzles: elicit
+    lock-validator-check: elicit
+    debrief-and-individual-assessment: elicit
+    simplify-or-split-stalled-puzzle: elicit
+- id: novice-stalled-brief
+  label: 'Invented test brief: novice learners in teams stall during a classroom session with a defined target and planned
+    check.'
+  values:
+    expertise: novice
+    knowledge_type: concept
+    setting: classroom
+    duration: lesson-length
+    team_structure: teams
+    target_defined: defined
+    time_limit: set
+    individual_check: planned
+    outcome_horizon: immediate
+    completion_observation: team-stalled
+  expect:
+    narrative-briefing: untested-default
+    sequential-content-puzzles: extrapolated
+    lock-validator-check: untested-default
+    debrief-and-individual-assessment: evidence-supported-in-scope
+    simplify-or-split-stalled-puzzle: extrapolated
+criterion:
+  match:
+  - target_defined
+  - outcome_horizon
+  - individual_check
+  source:
+    anchor: Sequence and conditional policy
+    quote: Then give an individual knowledge check and a short reflection survey.

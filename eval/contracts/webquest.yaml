@@ -1,0 +1,485 @@
+# Contract view of patterns/webquest.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: webquest
+view: pattern/webquest
+role: operation
+revision: 605144d119dcfd32b2a6f1d6e4106e207c431ccc
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Preserve unknowns rather than labelling learners `novice` or `advanced`.
+  learner_age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Choosing configurations from evidence
+      quote: one study of data, counting and probability and is not shown for other topics or ages
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - metacognitive-strategy
+    - attitude-motivation
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What the unit is for: a `concept` to be understood, a `skill` such as evaluating sources, a `procedure` practised
+        on real data, or motivation and attitude toward web-supported work.'
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`, `workplace`)
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - one-two-sessions
+    - several-sessions
+    - short-series
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Treat one quest as a block of several sessions, and a unit as a short series of quests.
+  valued_goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - grade
+    - useful-product
+    - topic-interest
+    - peer-time
+    - mixed
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'Ask what learners want from the task and why: a grade, a useful product, interest in the topic, or time to work
+        with peers.'
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - near-transfer
+    - far-transfer
+    - conceptual-understanding
+    - skill-performance
+    - motivation-affect
+    - other
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'The observation that will show it: an individual answer to the guiding question after the quest, a new question
+        answered alone, a rubric score on the product, an attitude scale'
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` at the end of the unit or `delayed`, e.g. weeks later)
+  search_beyond_list:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Sequence and conditional policy
+      quote: Where learners will search beyond the list, teach sourcing first
+  source_evaluation_goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Fitting the design to a situation
+      quote: The aim is learners judging source reliability (`skill`)
+  learner_generated_questions:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Fitting the design to a situation
+      quote: Do not use this pattern as written; add a question-generation step or choose a more open inquiry design
+  task_needs_transformation:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the task needs more than lookup.
+  team_structure:
+    dimension: conditions
+    premise: choice
+    field: setting
+    local: true
+    domain:
+    - individual
+    - fixed-teams
+    - role-assigned-teams
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: team size and how roles are assigned
+  support_management:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - full-scaffold
+    - fading
+    - restored-support
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: If individual observations show learners cannot yet manage the removed support, put it back.
+constraints:
+  task-more-than-lookup:
+    kind: normative
+    require:
+      slot: task_needs_transformation
+      in:
+      - true
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: If the answer can be found in one source, the Transform and Produce phases have nothing to work on.
+  not-open-inquiry:
+    kind: normative
+    require:
+      slot: learner_generated_questions
+      in:
+      - false
+    source:
+      anchor: Elements and limits
+      quote: It does not fit open inquiry where learners set the question
+actions:
+  run-guided-webquest:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: task_needs_transformation
+        in:
+        - true
+      - slot: learner_generated_questions
+        in:
+        - false
+      - slot: support_management
+        in:
+        - full-scaffold
+        - fading
+        - restored-support
+    source:
+      anchor: Description and scope
+      quote: orient → set the task → investigate teacher-screened sources → transform with scaffolds → produce a culminating
+        artifact → evaluate with a rubric and reflect
+    next_observation: An individual answer to the guiding question after the quest, a new question answered alone, a rubric
+      score on the product, an attitude scale, and the horizon.
+  teach-sourcing-before-search:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - search_beyond_list
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Record which sources each learner actually used.
+    guard:
+      all:
+      - slot: search_beyond_list
+        in:
+        - true
+      - slot: learner_expertise
+        in:
+        - intermediate
+        - advanced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Widen the list and teach sourcing in search queries before the Investigate step
+    evidence:
+    - claim: sourcing-intervention-improves-search-queries
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: search_beyond_list
+        in:
+        - true
+    next_observation: Look at the queries and sites used.
+  add-source-comparison-prompt:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      slot: source_evaluation_goal
+      in:
+      - true
+    source:
+      anchor: Sequence and conditional policy
+      quote: Add an explicit source-comparison prompt.
+    next_observation: Ask learners to rate each source and give a reason.
+  schedule-delayed-check:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - outcome
+      - timing
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Add a question answered alone, at the stated horizon.
+    guard:
+      all:
+      - slot: outcome
+        in:
+        - delayed-retention
+      - slot: timing
+        in:
+        - delayed
+      - slot: learner_age
+        in:
+        - adolescent
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use the quest series and schedule a delayed check, without promising a gain for other topics or ages
+    evidence:
+    - claim: webquests-improve-math-retention-delayed-posttest
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - delayed-retention
+    next_observation: Compare the guiding-question answer from step 1 with a new answer after the quest.
+  add-question-generation-step:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      slot: learner_generated_questions
+      in:
+      - true
+    source:
+      anchor: Fitting the design to a situation
+      quote: Do not use this pattern as written; add a question-generation step or choose a more open inquiry design
+    evidence:
+    - claim: conceptualization-questioning-hypothesis-subphases
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: learner_generated_questions
+        in:
+        - true
+    next_observation: Ask learners to generate a question or hypothesis before investigation.
+exits:
+  product-and-reflection-complete:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The local outcome observation is collected at the stated horizon; this does not certify learning because a polished
+      artifact was handed in.
+    records:
+    - outcome: conceptual-understanding
+      timing: delayed
+  choose-open-inquiry:
+    kind: alternate_route
+    asserts_criterion: false
+    note: The learner-generated-question goal requires a question-generation step or a more open inquiry design.
+  insufficient-time:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+    note: The number of sessions and the lengths of the phases are not set by any claim here.
+  decline:
+    kind: decline
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The support policy can restore removed support when observations show learners cannot manage it, and the page gives
+    no stop rule for repeating that adjustment.
+diagnoses:
+- observation: Product text closely matches source text
+  rivals:
+  - a language barrier
+  - unclear criteria
+  - time pressure
+  discriminating: Ask each learner to explain an organizer entry aloud or in writing with the sources closed; compare the
+    organizer with the product.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Copying may be a language barrier, unclear criteria or time pressure; the product alone cannot say which.
+- observation: Polished product, concept errors
+  rivals:
+  - the product reflects copying rather than understanding
+  - the conceptual question was not represented in the organizers
+  - an immediate score does not show durable understanding
+  discriminating: Compare the guiding-question answer from step 1 with a new answer after the quest; check the organizer for
+    the same error.
+  source:
+    anchor: Sequence and conditional policy
+    quote: so a good product is weak evidence of understanding.
+- observation: Teams look busy but learners cannot answer alone
+  rivals:
+  - roles split the content so that no one met all of it
+  - team activity concealed individual non-learning
+  discriminating: Give each learner a short question on the topic after the team phase.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask whether roles split the content so that no one met all of it.
+gaps:
+- The page leaves the session count, the lengths of the phases and the number of quests unset except for one four-WebQuest,
+  four-week mathematics comparison.
+- The page leaves the team size, role assignments, source list, organizer structure and fading schedule to local design.
+- No claim tests the six-phase sequence as a configuration against variants, and none tests a single phase as a component.
+- No claim tests the effect of the rubric and reflection on learning.
+- The page reports that 0 of 17 studies report an effect size.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an adolescent classroom concept quest with a task requiring transformation, learners searching
+    beyond the curated list, and a delayed-retention outcome.'
+  values:
+    learner_expertise: intermediate
+    learner_age: adolescent
+    knowledge_type: concept
+    setting: classroom
+    duration: short-series
+    outcome: delayed-retention
+    timing: delayed
+    search_beyond_list: true
+    source_evaluation_goal: false
+    learner_generated_questions: false
+    task_needs_transformation: true
+    team_structure: role-assigned-teams
+    support_management: full-scaffold
+  expect:
+    run-guided-webquest: untested-default
+    teach-sourcing-before-search: evidence-supported-in-scope
+    add-source-comparison-prompt: excluded
+    schedule-delayed-check: evidence-supported-in-scope
+    add-question-generation-step: excluded
+- id: open-inquiry-opposing-brief
+  label: 'Invented opposing test brief: learners are expected to generate their own questions and hypotheses rather than complete
+    a teacher-set WebQuest.'
+  values:
+    learner_expertise: advanced
+    learner_age: adolescent
+    knowledge_type: concept
+    setting: classroom
+    duration: short-series
+    outcome: conceptual-understanding
+    timing: delayed
+    search_beyond_list: true
+    source_evaluation_goal: true
+    learner_generated_questions: true
+    task_needs_transformation: true
+    team_structure: role-assigned-teams
+    support_management: fading
+  expect:
+    run-guided-webquest: refuse
+    teach-sourcing-before-search: refuse
+    add-source-comparison-prompt: refuse
+    schedule-delayed-check: refuse
+    add-question-generation-step: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, goal, context, outcome, task demand, search behaviour and inquiry
+    purpose.
+  values: {}
+  expect:
+    run-guided-webquest: elicit
+    teach-sourcing-before-search: elicit
+    add-source-comparison-prompt: elicit
+    schedule-delayed-check: elicit
+    add-question-generation-step: elicit
+criterion:
+  match:
+  - outcome
+  - timing
+  - knowledge_type
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: 'The observation that will show it: an individual answer to the guiding question after the quest, a new question
+      answered alone, a rubric score on the product, an attitude scale, and the horizon (`immediate` at the end of the unit
+      or `delayed`, e.g. weeks later).'

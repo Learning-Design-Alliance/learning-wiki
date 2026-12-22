@@ -1,0 +1,383 @@
+# Contract view of principles/self-monitoring.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--self-monitoring
+view: principle/self-monitoring
+role: principle
+revision: 995fac62d3536934db45633f86de64f75b49c91d
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: A `novice` cannot judge their own work well and is often overconfident; an `advanced` learner may monitor well
+        enough without a checklist.
+  criterion_readable:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - readable
+    - not-readable
+    source:
+      anchor: Conditional relationship
+      quote: For a learner who has a criterion they can read
+  next_move_available:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Conditional relationship
+      quote: a concrete next move for each result (reread, fix the step, ask for help, carry on)
+  check_type:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - test-based
+    - confidence-rating
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Make each check a test, not a feeling.
+  outside_check:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Fitting the design to a situation
+      quote: Without an outside comparison, a learner's record cannot be corrected.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - conceptual-understanding
+    - persistence
+    - motivation-affect
+    source:
+      anchor: Conditional relationship
+      quote: adding taught and prompted self-monitoring to the task is expected to produce better performance on that task
+        (`immediate-performance`, and for reading `conceptual-understanding`) and, where behaviour is the target, more time
+        on task
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `child` or `adolescent` with, or at risk for, attention difficulties or disabilities
+entry:
+  all:
+  - slot: criterion_readable
+    in:
+    - readable
+  - slot: next_move_available
+    in:
+    - available
+constraints:
+  readable-criterion:
+    kind: normative
+    require:
+      slot: criterion_readable
+      in:
+      - readable
+    source:
+      anchor: Conditional relationship
+      quote: For a learner who has a criterion they can read
+  usable-next-move:
+    kind: normative
+    require:
+      slot: next_move_available
+      in:
+      - available
+    source:
+      anchor: Conditional relationship
+      quote: a concrete next move for each result (reread, fix the step, ask for help, carry on)
+actions:
+  run-test-based-check:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - check_type
+      - criterion_readable
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: 'At each stop the learner does something that can be wrong: answers a question about the section, reworks the
+          last step another way, compares with a worked answer, counts the checklist items met.'
+    guard:
+      all:
+      - slot: check_type
+        in:
+        - test-based
+      - slot: criterion_readable
+        in:
+        - readable
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Make each check a test, not a feeling.
+    evidence:
+    - claim: self-monitoring-comprehension-improves-learning
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+    - claim: self-monitoring-improves-on-task-behavior
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - persistence
+    next_observation: Record the result of the test and compare it with the stated criterion.
+  teach-and-model-routine:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - check_type
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: In the first session, model the whole routine aloud on one task (stop, check, record, choose a move)
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - novice
+      - slot: check_type
+        in:
+        - test-based
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Teach it before asking for it.
+    evidence:
+    - claim: self-assessment-accuracy-is-low-without-training
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: learner_expertise
+        in:
+        - novice
+    next_observation: Have learners do it on two or three items while their records are checked against the work.
+  attach-next-move:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    observation:
+      reads:
+      - next_move_available
+      when: after
+      reactive: true
+      source:
+        anchor: Conditional relationship
+        quote: noticing a problem helps only if the learner knows what to do about it and has time to do it
+    guard:
+      all:
+      - slot: next_move_available
+        in:
+        - available
+      - slot: criterion_readable
+        in:
+        - readable
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Attach a next move to every result.
+    next_observation: Record which next move is chosen and what the learner does before going on.
+  compare-record-with-outside-score:
+    status: untested
+    roles:
+    - informational
+    - evidential
+    observation:
+      reads:
+      - outside_check
+      when: after
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: On some checkpoints, compare what the learner recorded with what a teacher, an answer key or software finds
+    guard:
+      all:
+      - slot: outside_check
+        in:
+        - available
+      - slot: criterion_readable
+        in:
+        - readable
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Check the learner's record against an outside score, and show them the match.
+    next_observation: Record where the learner's judgement matched and where it did not.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The learner's record matches the outside score on the observed checks; this is a local calibration criterion, not
+      a claim of durable transfer.
+    records:
+    - outside_check: available
+      check_type: test-based
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The page says that whether the habit continues once prompts are removed, and whether it carries to other tasks,
+      is a separate claim the evidence here does not settle.
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page states no number of training sessions or calibration threshold for hand-over.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: a learner moves to the next stage once their own judgement matches the outside score on about four of five checkpoints
+        in two consecutive sessions
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: returns a stage if the match falls below that
+diagnoses:
+- observation: Ticks "understood" at every checkpoint, then fails the check items
+  rivals:
+  - Judging on fluency or familiarity
+  - too little task knowledge to see the gap
+  - the criterion was not understood
+  - ticking to finish quickly
+  discriminating: Ask for a one-sentence summary or a worked step before the tick; give the learner an exemplar to judge against
+    the same criterion; compare ticks on a familiar and an unfamiliar section.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for a one-sentence summary or a worked step before the tick; give the learner an exemplar to judge against
+      the same criterion; compare ticks on a familiar and an unfamiliar section.
+- observation: Accurate record, same mistake on the next item
+  rivals:
+  - No usable next move
+  - no time to act
+  - the move chosen does not fix this error
+  discriminating: Ask what they would do about the problem; offer the move menu and record which is chosen; give time for
+    a second attempt.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask what they would do about the problem; offer the move menu and record which is chosen; give time for a second
+      attempt.
+- observation: Stops monitoring once prompts are removed
+  rivals:
+  - Prompted performance, not an acquired habit
+  - the routine costs more than it seems to give
+  - the goal is not one the learner values
+  discriminating: Remove prompts on one task only and observe; ask what the checks have done for them; return to the shared
+    stage with a shorter routine.
+  source:
+    anchor: Observation, state and explanation
+    quote: Remove prompts on one task only and observe; ask what the checks have done for them; return to the shared stage
+      with a shorter routine.
+gaps:
+- The page leaves unstated a checkpoint interval for learning tasks.
+- The page leaves unstated a number of training sessions.
+- The page leaves unstated a calibration threshold for hand-over.
+- The page leaves unstated durable transfer to a new task.
+- The page states that no claim here isolates self-monitoring against its absence on a learning outcome.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a novice learner with a readable criterion, test-based checks, an available next move, outside
+    checking, and conceptual-understanding as the outcome.'
+  values:
+    learner_expertise: novice
+    criterion_readable: readable
+    next_move_available: available
+    check_type: test-based
+    outside_check: available
+    outcome: conceptual-understanding
+    population_band: postsecondary
+  expect:
+    run-test-based-check: evidence-supported-in-scope
+    teach-and-model-routine: evidence-supported-in-scope
+    attach-next-move: untested-default
+    compare-record-with-outside-score: untested-default
+- id: no-next-move-brief
+  label: 'Invented opposing test brief: the learner can read the criterion, but has no time, help or second attempt after
+    a check.'
+  values:
+    learner_expertise: novice
+    criterion_readable: readable
+    next_move_available: unavailable
+    check_type: test-based
+    outside_check: unavailable
+    outcome: immediate-performance
+    population_band: postsecondary
+  expect:
+    run-test-based-check: refuse
+    teach-and-model-routine: refuse
+    attach-next-move: refuse
+    compare-record-with-outside-score: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner's expertise, criterion, next move, check type, outside check and outcome.
+  values: {}
+  expect:
+    run-test-based-check: elicit
+    teach-and-model-routine: elicit
+    attach-next-move: elicit
+    compare-record-with-outside-score: elicit
+criterion:
+  match:
+  - criterion_readable
+  - check_type
+  - next_move_available
+  source:
+    anchor: Conditional relationship
+    quote: compares what they are doing (their comprehension of a passage, the steps of a solution, a draft against a checklist,
+      whether they are on task) with a stated criterion

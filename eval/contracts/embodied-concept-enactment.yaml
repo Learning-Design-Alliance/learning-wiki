@@ -1,0 +1,439 @@
+# Contract view of patterns/embodied-concept-enactment.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: embodied-concept-enactment
+view: pattern/embodied-concept-enactment
+role: operation
+revision: d229a950c9f6e4e1d46c7453d6b9c0068ded78e9
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Preserve unknowns rather than labelling learners `novice` or "reluctant".
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What the enactment is for: a `concept` to be understood relationally, a mapping between a movement and a formal
+        representation, a memorable experience, or engagement.'
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - online-self-paced
+    - workplace-clinical
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`, `workplace`)
+  concept_relation:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - specified
+    - unspecified
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask which relation in the concept the body should make easier to see.
+  baseline_statement:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - can-state-or-draw
+    - cannot-state-or-draw
+    source:
+      anchor: Sequence and conditional policy
+      quote: Record what learners can say about the concept at the end, since this is the baseline for later steps.
+  movement_mode:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - improvised
+    - choreographed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners move through improvised or choreographed whole-body enactment.
+  connection_capture:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - discussion
+    - journaling
+    - data-analysis
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: how the connection step is captured (discussion, journal, graph or data)
+  individual_check:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - individual-task
+    - no-individual-task
+    source:
+      anchor: Fitting the design to a situation
+      quote: Collect an individual task alone after step 3; do not use participation or self-rating as mastery.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - conceptual-understanding
+    - immediate-performance
+    - motivation-affect
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'The observation that will show it: an individual explanation or problem answered alone after the session, the
+        learner''s own pointing from a movement to a part of the representation, self-rating'
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` in session or `delayed`)
+entry:
+  all:
+  - slot: concept_relation
+    in:
+    - specified
+  - slot: baseline_statement
+    in:
+    - can-state-or-draw
+    - cannot-state-or-draw
+  - slot: connection_capture
+    in:
+    - discussion
+    - journaling
+    - data-analysis
+constraints:
+  concept_has_showable_relation:
+    kind: normative
+    require:
+      slot: concept_relation
+      in:
+      - specified
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the concept has something a body can show (a force balance, a rate, a relation between roles) before
+        choosing movement.
+  individual_mastery_check:
+    kind: normative
+    require:
+      slot: individual_check
+      in:
+      - individual-task
+    source:
+      anchor: Fitting the design to a situation
+      quote: Collect an individual task alone after step 3; do not use participation or self-rating as mastery.
+actions:
+  formal-first-enactment:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: concept_relation
+        in:
+        - specified
+      - slot: baseline_statement
+        in:
+        - can-state-or-draw
+    source:
+      anchor: Sequence and conditional policy
+      quote: Introduce the concept
+    observation:
+      reads:
+      - baseline_statement
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Record what learners can say about the concept at the end, since this is the baseline for later steps.
+    next_observation: Ask each learner to point to a moment in the movement and say which term, axis or relation it corresponds
+      to.
+  assign-roles-and-mapping:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - concept
+      - slot: concept_relation
+        in:
+        - specified
+      - slot: movement_mode
+        in:
+        - improvised
+        - choreographed
+    history_dependent: true
+    source:
+      anchor: Sequence and conditional policy
+      quote: Assign roles tied to relations before movement and add a mapping step.
+    observation:
+      reads:
+      - concept_relation
+      - movement_mode
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Circulate and note which part of the concept each movement stands for.
+    evidence:
+    - claim: literal-translation-versus-choreographic-exploration-disconnect
+      marker: -M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+    next_observation: Ask learners which part of the formal representation each movement stands for, and what the movement
+      leaves out.
+  pause-and-connect:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: connection_capture
+        in:
+        - discussion
+        - journaling
+        - data-analysis
+      - slot: concept_relation
+        in:
+        - specified
+    observation:
+      reads:
+      - connection_capture
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask each learner to point to a moment in the movement and say which term, axis or relation it corresponds to.
+    source:
+      anchor: Sequence and conditional policy
+      quote: Pause or freeze the movement at physics-relevant moments and have learners explain with their body
+    evidence:
+    - claim: bodily-activation-deepened-physics-understanding-digital-performance
+      marker: +W
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+    next_observation: Give a new problem or short written explanation alone, away from the group.
+  alternate-route:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: individual_check
+        in:
+        - individual-task
+      - slot: outcome
+        in:
+        - conceptual-understanding
+        - immediate-performance
+    source:
+      anchor: Sequence and conditional policy
+      quote: Offer another route to the same representation, such as a data analysis or a worked example, rather than forcing
+        the movement.
+    next_observation: Give a new problem or short written explanation alone, away from the group.
+  individual-transfer-check:
+    status: evidence-supported
+    roles:
+    - evidential
+    - informational
+    guard:
+      all:
+      - slot: individual_check
+        in:
+        - individual-task
+      - slot: outcome
+        in:
+        - conceptual-understanding
+        - immediate-performance
+    observation:
+      reads:
+      - individual_check
+      - outcome
+      - timing
+      when: after
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: Collect an individual task alone after step 3; do not use participation or self-rating as mastery.
+    source:
+      anchor: Sequence and conditional policy
+      quote: Close with an individual explanation or new problem answered alone.
+    evidence:
+    - claim: physical-experience-enhances-science-learning
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    next_observation: Record the individual explanation or new problem answer at the intended horizon.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: An individual explanation or new problem answered alone after step 3. This is a local check, not a mastery certificate.
+    records:
+    - individual_check: individual-task
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use another route to the same representation rather than forcing the movement.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The page does not provide a settled interpretation when the learner cannot connect movement to the representation.
+loop:
+  nontermination_possible: true
+  note: The page gives repeated probes and revisions but names no stop rule for the observe-and-adapt cycle.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Close with an individual explanation or new problem answered alone.
+diagnoses:
+- observation: Movements copy what the concept's objects do, but learners cannot say what the relations are
+  rivals:
+  - the movement is a literal translation rather than a representation of the relation
+  - learners have not been given roles tied to the relevant relations
+  - the connection to the formal representation is missing
+  discriminating: Ask learners which part of the formal representation each movement stands for, and what the movement leaves
+    out.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask learners which part of the formal representation each movement stands for, and what the movement leaves out.
+- observation: Learners enjoy the movement but cannot link it back
+  rivals:
+  - engagement without conceptual understanding
+  - the movement does not correspond to a term, axis or relation
+  - the connection step was not captured individually
+  discriminating: Ask an individual to point to one moment in the movement and the matching term, axis or line in the representation.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask an individual to point to one moment in the movement and the matching term, axis or line in the representation.
+- observation: Self-ratings are high but learners cannot solve a new problem alone
+  rivals:
+  - self-reported understanding is not individual problem performance
+  - the connection step did not support transfer
+  - the movement was memorable but not concept-relevant
+  discriminating: Give a new problem or short written explanation alone, away from the group.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Give a new problem or short written explanation alone, away from the group.
+gaps:
+- No claim in this wiki tests the three-phase sequence as a whole, or the placement of formal presentation before enactment,
+  as a component.
+- No claim here tests a phase length.
+- No claim in this wiki tests this fading.
+- No claim in this wiki compares the formal-first order with enactment-first on outcomes.
+- No claim in this wiki tests the full sequence, the formal-first order, the phase lengths or the fading of support.
+- No standardized effect size is printed for the embodied Nerf-gun activities.
+- The page gives approximate phase durations but labels the dose an untested proposal.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a classroom concept lesson with a specified relation, learners who can state the concept, a
+    mapping discussion, an individual conceptual-understanding check, and an immediate outcome.'
+  values:
+    learner_expertise: intermediate
+    knowledge_type: concept
+    setting: classroom
+    concept_relation: specified
+    baseline_statement: can-state-or-draw
+    movement_mode: choreographed
+    connection_capture: discussion
+    individual_check: individual-task
+    outcome: conceptual-understanding
+    timing: immediate
+  expect:
+    formal-first-enactment: untested-default
+    assign-roles-and-mapping: extrapolated
+    pause-and-connect: evidence-supported-in-scope
+    alternate-route: untested-default
+    individual-transfer-check: extrapolated
+- id: procedure-brief
+  label: 'Invented opposing test brief: procedure practice in a classroom with a specified relation, a delayed immediate-performance
+    outcome, and an individual check.'
+  values:
+    learner_expertise: novice
+    knowledge_type: procedure
+    setting: classroom
+    concept_relation: specified
+    baseline_statement: can-state-or-draw
+    movement_mode: improvised
+    connection_capture: data-analysis
+    individual_check: individual-task
+    outcome: immediate-performance
+    timing: delayed
+  expect:
+    formal-first-enactment: untested-default
+    assign-roles-and-mapping: excluded
+    pause-and-connect: extrapolated
+    alternate-route: untested-default
+    individual-transfer-check: evidence-supported-in-scope
+- id: withheld-brief
+  label: Invented test brief withholding the learner starting point, concept relation, connection capture, individual check
+    and outcome.
+  values: {}
+  expect:
+    formal-first-enactment: elicit
+    assign-roles-and-mapping: elicit
+    pause-and-connect: elicit
+    alternate-route: elicit
+    individual-transfer-check: elicit

@@ -1,0 +1,605 @@
+# Contract view of patterns/dual-perspective-modeling.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: dual-perspective-modeling
+view: pattern/dual-perspective-modeling
+role: operation
+revision: 19323d56335075e3eef941d796bd088691be80ab
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_starting_observation:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - embedded-observation
+    - no-observation
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: What learners say or sketch about the phenomenon from where they stand, before any model.
+  observer_position_known:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - can-name
+    - cannot-name
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Record whether they can name where the observer is on the external model.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`)
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - single-session
+    - several-sessions
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: number of sessions
+  available_model:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - physical
+    - digital
+    - both
+    - none
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: available models (physical, globe, dome, digital)
+  learner_valued_goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - present
+    - absent
+    - disagreement
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask what learners want from the work (making a sundial, explaining a local observation, passing a course) and
+        why.
+  objective:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - concept
+    - complex-skill
+    - procedure
+    - artifact
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A `concept` (why the Moon shows phases), a `skill` (predicting a shadow or sunrise point), or a product (a chart,
+        instrument or presentation).
+  phenomenon_seen:
+    dimension: learner-state
+    premise: context
+    field: learner_start
+    local: true
+    domain:
+    - seen
+    - not-seen
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the learners can actually make an observation from their own view.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - new-prediction
+    - frame-explanation
+    - artifact
+    - observer-position-question
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: an individual prediction for a new place or date, an explanation given from each frame, an observer-position
+        question answered alone, an artifact
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` or `delayed`)
+  frame_switch:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - embedded-to-external
+    - external-to-embedded
+    - both
+    - absent
+    source:
+      anchor: Description and scope
+      quote: anchor in the observer's own embedded view → build an external model of the same system → reconcile the two views
+        by explicit mapping → apply from either frame
+  number_of_passes:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - one
+    - two-or-three
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: a unit of several sessions with two or three passes through the sequence
+  mapping_support:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - labelled
+    - unlabelled
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Early passes use a labelled correspondence
+  transfer_case:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - new-place-or-date
+    - familiar-case
+    - absent
+    source:
+      anchor: Sequence and conditional policy
+      quote: Success in the model session, weak on a new place or date
+  scale:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - daily
+    - annual
+    - both
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Ask paired questions on both time scales.
+entry:
+  all:
+  - slot: phenomenon_seen
+    in:
+    - seen
+  - slot: available_model
+    in:
+    - physical
+    - digital
+    - both
+  - slot: objective
+    in:
+    - concept
+    - complex-skill
+    - procedure
+    - artifact
+constraints:
+  observation-anchor-available:
+    kind: normative
+    require:
+      slot: phenomenon_seen
+      in:
+      - seen
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: An anchor phase built on a phenomenon nobody has seen gives the external model nothing to be reconciled with.
+  external-model-available:
+    kind: normative
+    require:
+      slot: available_model
+      in:
+      - physical
+      - digital
+      - both
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners manipulate a physical or digital model of the same system from outside
+  objective-specified:
+    kind: normative
+    require:
+      slot: objective
+      in:
+      - concept
+      - complex-skill
+      - procedure
+      - artifact
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: These need different instruments.
+actions:
+  anchor-observer-view:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - learner_starting_observation
+      - phenomenon_seen
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Collect individual written or sketched predictions before any model appears.
+    guard:
+      slot: phenomenon_seen
+      in:
+      - seen
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Ask learners to observe or predict from where they stand: the shadow''s length and direction over the day, where
+        the Sun rises, how the sky moves.'
+    evidence:
+    - claim: prior-ideas-persist-secondary-teachers
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: objective
+        in:
+        - concept
+    - claim: sun-arc-trajectory-low-proportion-students
+      marker: +W
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: objective
+        in:
+        - concept
+    next_observation: Collect an individual written or sketched prediction before any model appears.
+  build-external-model:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - available_model
+      - observer_position_known
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Mark the observer on the model (a figure, a gnomon, a pin) so the embedded view has a place in it.
+    guard:
+      slot: available_model
+      in:
+      - physical
+      - digital
+      - both
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners manipulate a physical or digital model of the same system from outside
+    evidence:
+    - claim: concrete-materials-shift-student-responses
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: objective
+        in:
+        - concept
+    - claim: bidimensional-schemes-hinder-phase-learning
+      marker: -M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: objective
+        in:
+        - concept
+    next_observation: Ask for a prediction on the model before moving anything.
+  reconcile-two-frames:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - learner_starting_observation
+      - observer_position_known
+      - mapping_support
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Where the model fails to reproduce the view from inside, learners revise the model or the prediction, not just
+          the explanation.
+    guard:
+      all:
+      - slot: learner_starting_observation
+        in:
+        - embedded-observation
+      - slot: observer_position_known
+        in:
+        - can-name
+        - cannot-name
+      - slot: frame_switch
+        in:
+        - both
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Learners move between the views: "put the observer here; what does she see; how does that match your step 1
+        prediction?"'
+    next_observation: Ask learners to explain how the external model reproduces the view from inside.
+  add-observer-centred-tasks:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      slot: outcome
+      in:
+      - observer-position-question
+    source:
+      anchor: Sequence and conditional policy
+      quote: Add observer-centred tasks.
+    evidence:
+    - claim: no-gain-observer-position-questions
+      marker: -M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - observer-position-question
+    next_observation: Give an observer-position question for a new location, answered alone.
+  separate-daily-and-annual-representations:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      slot: scale
+      in:
+      - both
+    source:
+      anchor: Fitting the design to a situation
+      quote: Plan separate representations or tasks for each scale and check both
+    evidence:
+    - claim: per-question-gain-differences-daily-vs-annual-star-motion
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: scale
+        in:
+        - both
+    next_observation: Ask paired questions on both time scales.
+  online-oriented-model:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+      - slot: available_model
+        in:
+        - digital
+        - both
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use a narrated oriented-globe video or digital model with written predictions before and after, and written mapping
+        prompts
+    evidence:
+    - claim: pre-service-teachers-positive-evaluation-oriented-globe-lesson
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - online-self-paced
+    next_observation: Collect written predictions before and after and a written mapping response.
+  observer-position-transfer-check:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: transfer_case
+        in:
+        - new-place-or-date
+      - slot: outcome
+        in:
+        - new-prediction
+        - observer-position-question
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners predict a new observation (another latitude, date or time)
+    next_observation: Give a novel prediction alone, later.
+exits:
+  mapped-frame:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The learner has produced an explanation or prediction from each frame and translated into the other; this is a local
+      criterion, not evidence that the whole pattern is effective.
+    records:
+    - frame_switch: both
+      transfer_case: new-place-or-date
+  continue-new-case:
+    kind: continue
+    asserts_criterion: false
+    note: The model session is not sufficient when performance on a new place or date is weak.
+  untested-transfer:
+    kind: unknown
+    asserts_criterion: false
+    note: The page says to treat the session as an observation of the model, not of transfer.
+  decline:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: Later passes return to a new observation or a new place or date
+  note: The dose, number of cycles and fading policy are an untested proposal; the page gives no general stop rule.
+diagnoses:
+- observation: Learners handle the model correctly but explain the observation as before
+  rivals:
+  - the model has not been explicitly mapped to the embedded view
+  - learners lack the relevant observation
+  - the external model has not changed the learner's explanation
+  discriminating: Ask them to point to the observer on the model and say what she sees.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask them to point to the observer on the model and say what she sees.
+- observation: Learners correctly explain the system from outside but fail questions about where the observer is
+  rivals:
+  - the external model was learned without observer-centred reasoning
+  - the learner cannot transfer the external explanation to a new location
+  - the observer position is not represented clearly in the model
+  discriminating: Ask an observer-position question for a new location, answered alone.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask an observer-position question for a new location, answered alone.
+- observation: Success in the model session, weak on a new place or date
+  rivals:
+  - the learner reproduced the model session without transfer
+  - the new case introduces a genuinely different demand
+  - the mapping between frames is not yet generative
+  discriminating: Give a novel prediction alone, later.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Give a novel prediction alone, later.
+gaps:
+- No claim in this wiki tests Dual-Perspective Modeling as a whole, the order of its four phases, or repeated cycling between
+  frames as a component.
+- The dose and fading policy are an untested proposal.
+- The effect of the whole pattern, of the number of cycles and of the mapping step on learning is not established by any claim
+  here.
+- No stop rule is stated for the cycle.
+- Delayed retention cannot be predicted from in-session model performance.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a classroom concept lesson with an observed phenomenon, a physical model, two or three passes,
+    explicit mapping and a new-place prediction.'
+  values:
+    learner_starting_observation: embedded-observation
+    observer_position_known: cannot-name
+    setting: classroom
+    duration: several-sessions
+    available_model: physical
+    learner_valued_goal: present
+    objective: concept
+    phenomenon_seen: seen
+    outcome: new-prediction
+    horizon: delayed
+    frame_switch: both
+    number_of_passes: two-or-three
+    mapping_support: labelled
+    transfer_case: new-place-or-date
+    scale: daily
+  expect:
+    anchor-observer-view: evidence-supported-in-scope
+    build-external-model: evidence-supported-in-scope
+    reconcile-two-frames: untested-default
+    add-observer-centred-tasks: excluded
+    separate-daily-and-annual-representations: excluded
+    online-oriented-model: excluded
+    observer-position-transfer-check: untested-default
+- id: external-first-brief
+  label: 'Invented opposing test brief: an online self-paced concept lesson with a digital model, no prior observation and
+    an immediate familiar-case outcome.'
+  values:
+    learner_starting_observation: no-observation
+    observer_position_known: unknown
+    setting: online-self-paced
+    duration: single-session
+    available_model: digital
+    learner_valued_goal: present
+    objective: concept
+    phenomenon_seen: not-seen
+    outcome: frame-explanation
+    horizon: immediate
+    frame_switch: external-to-embedded
+    number_of_passes: one
+    mapping_support: unlabelled
+    transfer_case: familiar-case
+    scale: annual
+  expect:
+    anchor-observer-view: refuse
+    build-external-model: refuse
+    reconcile-two-frames: refuse
+    add-observer-centred-tasks: refuse
+    separate-daily-and-annual-representations: refuse
+    online-oriented-model: refuse
+    observer-position-transfer-check: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner observation, setting, model, objective, outcome and frame-switch details.
+  values: {}
+  expect:
+    anchor-observer-view: elicit
+    build-external-model: elicit
+    reconcile-two-frames: elicit
+    add-observer-centred-tasks: elicit
+    separate-daily-and-annual-representations: elicit
+    online-oriented-model: elicit
+    observer-position-transfer-check: elicit
+criterion:
+  match:
+  - objective
+  - outcome
+  - horizon
+  - transfer_case
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: 'The observation that will show it: an individual prediction for a new place or date, an explanation given from
+      each frame, an observer-position question answered alone, an artifact, and the horizon (`immediate` or `delayed`).'

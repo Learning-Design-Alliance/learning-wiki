@@ -1,0 +1,502 @@
+# Contract view of patterns/online-course-design.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: online-course-design
+view: pattern/online-course-design
+role: operation
+revision: 9f881dcb9c85b43be5e58495e89d5775010384ce
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - online-instructor-led
+    - online-self-paced
+    source:
+      anchor: Description and scope
+      quote: A reusable course-level configuration for a course taught mostly or wholly online (`online-instructor-led`, or
+        `online-self-paced` with a tutor behind it)
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - days-weeks
+    - term-plus
+    source:
+      anchor: Description and scope
+      quote: over `days-weeks` or a `term-plus`
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Prior knowledge of the content (`novice`, `intermediate`, `advanced`, `mixed`)
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: age and `population_band` (`postsecondary`, `adult-workplace`, `pre-k-12`)
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - metacognitive-strategy
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: The capability and its knowledge type (`concept`, `procedure`, `principle`, `complex-skill`, `metacognitive-strategy`)
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - general-achievement
+    - skill-performance
+    - persistence
+    - learning-time
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: The course's end-of-term assessment or representative task (`general-achievement`, `skill-performance`), each
+        learner's completion and the week they stopped (`persistence`), time spent (`learning-time`)
+  pacing:
+    dimension: conditions
+    premise: choice
+    field: setting
+    local: true
+    domain:
+    - fixed-weekly
+    - self-paced
+    source:
+      anchor: Sequence and conditional policy
+      quote: Support self-pacing inside the course, not only with advice.
+  objective_defined:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - defined
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: The capability and its knowledge type (`concept`, `procedure`, `principle`, `complex-skill`, `metacognitive-strategy`);
+        the representative task
+  representative_task:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - defined
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: The capability and its knowledge type (`concept`, `procedure`, `principle`, `complex-skill`, `metacognitive-strategy`);
+        the representative task
+  first_week_contact:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    local: true
+    domain:
+    - person-contact
+    - no-person-contact
+    source:
+      anchor: Sequence and conditional policy
+      quote: Make week 1 a contact week, not a content week.
+  discussion_product:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    local: true
+    domain:
+    - shared-product
+    - individual-reflection
+    source:
+      anchor: Sequence and conditional policy
+      quote: Design discussion so it needs the group and reaches a conclusion.
+  teacher_capacity:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - sufficient
+    - constrained
+    source:
+      anchor: Fitting the design to a situation
+      quote: The weekly cycle above assumes a teacher who answers in 48–72 hours and posts in each group every week; at large
+        enrolments without assistants that is not possible
+  live_access:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - possible
+    - impossible
+    source:
+      anchor: Fitting the design to a situation
+      quote: Whether learners can meet live at all.
+constraints:
+  representative-task-defined:
+    kind: normative
+    require:
+      slot: representative_task
+      in:
+      - defined
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A request to "put this course online" or "make the online course more engaging" does not specify these. Ask for
+        the representative task, the term length, the enrolment and the staff time available before prescribing a weekly rhythm,
+        discussion load or feedback turnaround.
+actions:
+  hold-weekly-structure:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-instructor-led
+        - online-self-paced
+      - slot: duration
+        in:
+        - days-weeks
+        - term-plus
+      - slot: population_band
+        in:
+        - postsecondary
+    source:
+      anchor: Sequence and conditional policy
+      quote: Fix one course structure and hold it for the whole term.
+    evidence:
+    - claim: course-template-supports-learner-presence
+      marker: +W
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    - claim: instructor-content-engagement-associated-lower-distraction
+      marker: ~W
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - persistence
+        - learning-time
+    next_observation: Record whether learners use the same page location and sequence each week.
+  add-if-then-plan:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - outcome
+      - population_band
+      when: before
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask each learner to write an if-then plan in week 1.
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-instructor-led
+        - online-self-paced
+      - slot: outcome
+        in:
+        - persistence
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Two or three sentences: what they want from the course, the most likely obstacle, and "if (obstacle), then I
+        will (action)".'
+    evidence:
+    - claim: implementation-intentions-improve-goal-attainment
+      marker: +S
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - persistence
+    next_observation: Revisit the plan at the midpoint and record completion and the week each non-completer stopped.
+  structure-discussion-for-conclusion:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - discussion_product
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Write prompts that ask learners to exchange information they hold
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-instructor-led
+        - online-self-paced
+      - slot: discussion_product
+        in:
+        - shared-product
+    source:
+      anchor: Sequence and conditional policy
+      quote: Design discussion so it needs the group and reaches a conclusion.
+    evidence:
+    - claim: information-exchange-prompts-higher-transactivity
+      marker: +W
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - adult-workplace
+        - postsecondary
+    - claim: student-led-discussion-task-sustains-online-participation
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    - claim: interdependence-type-no-achievement-effect-asynchronous
+      marker: -M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - general-achievement
+    next_observation: Ask each group for its current answer and what would change it.
+  run-three-interaction-cycle:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: objective_defined
+        in:
+        - defined
+      - slot: setting
+        in:
+        - online-instructor-led
+        - online-self-paced
+      - slot: duration
+        in:
+        - term-plus
+    source:
+      anchor: Sequence and conditional policy
+      quote: Run a weekly cycle with each of the three interactions in it.
+    next_observation: Record participation and the output with feedback in the content, learner-learner and learner-instructor
+      strands.
+  watch-first-missed-week:
+    status: untested
+    roles:
+    - informational
+    - instructional
+    history_dependent: true
+    observation:
+      reads:
+      - outcome
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Record who completes each week's content and discussion.
+    guard:
+      all:
+      - slot: outcome
+        in:
+        - persistence
+      - slot: objective_defined
+        in:
+        - defined
+    source:
+      anchor: Sequence and conditional policy
+      quote: Message a learner after the first missed deadline, not after the third.
+    next_observation: Ask about time and circumstances first and record the contact made.
+exits:
+  assessed:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The representative task is done individually at the horizon the objective sets. This is a local assessment result,
+      not a claim that the course configuration caused it.
+    records:
+    - representative_task: defined
+      outcome: general-achievement
+    - representative_task: defined
+      outcome: skill-performance
+  incomplete:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+    note: The course ends with completion and the week each non-completer stopped recorded.
+  alternative-route:
+    kind: alternate_route
+    asserts_criterion: false
+  unknown-result:
+    kind: unknown
+    asserts_criterion: false
+    note: The page requires the representative task, instrument and horizon to be recorded; an unobserved result remains unknown.
+loop:
+  budget_slot: duration
+  stops:
+  - kind: budget-or-consent
+    source:
+      anchor: Sequence and conditional policy
+      quote: A learner moves on to the next week's work on the due date whether or not the previous week is complete
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Assess the course on each learner's own performance at the end of term.
+  note: The weekly cycle continues across the term; the page does not state a separate limit on the number of weekly cycles.
+diagnoses:
+- observation: A learner has not logged in or done anything by day 3 of week 1
+  rivals:
+  - access is the barrier
+  - the time does not fit
+  - the learner has decided not to take the course
+  discriminating: Message them directly; ask whether they can get in, whether the time fits, and whether they are still enrolled.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Message them directly; ask whether they can get in, whether the time fits, and whether they are still enrolled.
+- observation: Many learners post once and never reply
+  rivals:
+  - the prompt can be answered alone
+  - the prompt asks only for private reflection
+  - there is too little time or low trust in the group
+  discriminating: 'Read the prompt: does it have more than one defensible answer and need others'' input? Check whether replies
+    are required and by when.'
+  source:
+    anchor: Sequence and conditional policy
+    quote: 'Read the prompt: does it have more than one defensible answer and need others'' input? Check whether replies are
+      required and by when.'
+- observation: Learners do the discussion but fail the content self-checks
+  rivals:
+  - the content strand is not teaching enough on its own
+  - participation does not show understanding
+  - the content activities are too passive
+  discriminating: Compare self-check results with discussion participation by learner; code that week's content activities
+    by ICAP mode (passive, active, constructive, interactive) and note which produce an output that gets feedback.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare self-check results with discussion participation by learner; code that week's content activities by ICAP
+      mode (passive, active, constructive, interactive) and note which produce an output that gets feedback.
+gaps:
+- 'The page leaves the quantities in the weekly cycle as proposals to set locally: "about 6–9 hours of learner time a week"
+  and the strand allocations are not tested.'
+- 'The page does not state a causal effect for the complete online course configuration: "No claim in this wiki tests an online
+  course built this way against one that is not."'
+- The page does not specify a universal threshold for completion, participation, discussion quality or end-of-term performance.
+- The page does not state which components of self-regulated-learning interventions carried the pooled effect.
+- The page does not state a stop rule for a reduced catch-up route beyond the term's progression and recording unresolved
+  completion.
+briefs:
+- id: full-brief
+  label: 'Invented test case: a term-plus online-instructor-led postsecondary course with a defined representative task, persistence
+    outcome, fixed weekly structure and shared discussion product.'
+  values:
+    setting: online-instructor-led
+    duration: term-plus
+    expertise: intermediate
+    population_band: postsecondary
+    knowledge_type: complex-skill
+    outcome: persistence
+    pacing: fixed-weekly
+    objective_defined: defined
+    representative_task: defined
+    first_week_contact: person-contact
+    discussion_product: shared-product
+    teacher_capacity: sufficient
+    live_access: possible
+  expect:
+    hold-weekly-structure: evidence-supported-in-scope
+    add-if-then-plan: evidence-supported-in-scope
+    structure-discussion-for-conclusion: extrapolated
+    run-three-interaction-cycle: untested-default
+    watch-first-missed-week: untested-default
+- id: opposing-brief
+  label: 'Invented opposing test case: a short online-self-paced adult-workplace course focused on immediate skill performance,
+    with individual reflection rather than a shared group product.'
+  values:
+    setting: online-self-paced
+    duration: days-weeks
+    expertise: advanced
+    population_band: adult-workplace
+    knowledge_type: procedure
+    outcome: skill-performance
+    pacing: self-paced
+    objective_defined: defined
+    representative_task: defined
+    first_week_contact: no-person-contact
+    discussion_product: individual-reflection
+    teacher_capacity: constrained
+    live_access: impossible
+  expect:
+    hold-weekly-structure: excluded
+    add-if-then-plan: excluded
+    structure-discussion-for-conclusion: excluded
+    run-three-interaction-cycle: excluded
+    watch-first-missed-week: excluded
+- id: withheld-brief
+  label: Invented test case withholding the setting, duration, objective, representative task, outcome, pacing and discussion
+    configuration.
+  values: {}
+  expect:
+    hold-weekly-structure: elicit
+    add-if-then-plan: elicit
+    structure-discussion-for-conclusion: elicit
+    run-three-interaction-cycle: elicit
+    watch-first-missed-week: elicit
+criterion:
+  match:
+  - target
+  - representative_task
+  - outcome
+  - timing
+  source:
+    anchor: Sequence and conditional policy
+    quote: Use the representative task, done individually, at the horizon the objective sets; report completion beside it.

@@ -1,0 +1,526 @@
+# Contract view of patterns/service-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: service-learning
+view: pattern/service-learning
+role: operation
+revision: 911eb8522b8741e9d933946e0978ea4c06019bec
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  objective_link:
+    dimension: goal
+    premise: constraint
+    field: knowledge_type
+    local: true
+    domain:
+    - clear
+    - unclear
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check first that the service task can use the course content.
+  objective_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - concept
+    - procedure
+    - complex-skill
+    - attitude-motivation
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: The `concept`, `procedure` or `skill` objectives the project must serve, and any civic or attitudinal aims.
+  partner_voice:
+    dimension: valued-goal
+    premise: context
+    field: valued_goal
+    local: true
+    domain:
+    - agreed
+    - not-agreed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Whether the partner has agreed to take part in planning and evaluation.
+  learner_expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Preserve unknowns rather than labelling learners `novice` or `advanced`.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - workplace-clinical
+    - online-instructor-led
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `workplace`, `online-instructor-led`)
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: Sequence and conditional policy
+      quote: The wiki's designs run 10 weeks, 15 weeks and six months.
+  reflection_mode:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - guided
+    - free
+    source:
+      anchor: Choosing configurations from evidence
+      quote: guided reflection yielded more analytic and integrative paragraphs than free reflection
+  individual_measure:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Sequence and conditional policy
+      quote: Add individual written work so each learner's own reasoning is observable.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - conceptual-understanding
+    - skill-performance
+    - motivation-affect
+    - general-achievement
+    - other
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'The observation that will show it: an individual product or exam tied to course content, a coded reflection,
+        a scale of attitudes or competences, a partner''s report'
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` at term end, or `delayed`).
+  service_hours:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - specified
+    - unspecified
+    source:
+      anchor: Fitting the design to a situation
+      quote: how many hours and weeks learners can spend in the community
+constraints:
+  content-link:
+    kind: normative
+    require:
+      slot: objective_link
+      in:
+      - clear
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: If it cannot, the project is volunteering beside the course.
+  individual-learning-observation:
+    kind: normative
+    require:
+      slot: individual_measure
+      in:
+      - present
+    source:
+      anchor: Elements and limits
+      quote: each deployment should measure individual learning against its own objectives.
+actions:
+  redesign-content-link:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      slot: objective_link
+      in:
+      - unclear
+    source:
+      anchor: Fitting the design to a situation
+      quote: Stop and redesign the task, or add an explicit objectives table and syllabus statement before starting
+    evidence:
+    - claim: syllabus-service-content-connection-strongest-pedagogical-relationship
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - motivation-affect
+    next_observation: Ask learners to name the course idea behind their last session and check the planning table against
+      the syllabus.
+  link-service-to-content:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      slot: objective_link
+      in:
+      - clear
+    source:
+      anchor: Choosing configurations from evidence
+      quote: Together they support writing the link into the syllabus and the planning table.
+    evidence:
+    - claim: syllabus-service-content-connection-strongest-pedagogical-relationship
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - motivation-affect
+    - claim: sl-eg-improved-subject-real-life-connection
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - motivation-affect
+    next_observation: Check the planning table and ask learners to state which concept the service uses.
+  co-plan-with-partner:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - partner_voice
+      when: before
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Record any task the partner or students judge unlinked to the course.
+    guard:
+      slot: partner_voice
+      in:
+      - agreed
+    source:
+      anchor: Choosing configurations from evidence
+      quote: co-planning gave the partner a voice
+    evidence:
+    - claim: csl-co-planning-gives-community-partners-voice-in-project
+      marker: +W
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - other
+    next_observation: Ask the partner who set the task and when they could change it.
+  structured-guided-reflection:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - reflection_mode
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Use [Reflection Activities] repeatedly, not once
+    guard:
+      slot: reflection_mode
+      in:
+      - guided
+    source:
+      anchor: Sequence and conditional policy
+      quote: Prompts that ask students to describe the experience, analyse it with a named concept and say what they would
+        change.
+    evidence:
+    - claim: guided-reflection-yields-more-higher-order-paragraphs-than-free
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - other
+    next_observation: Code a sample of entries as descriptive, analytic or integrative.
+  increase-early-structure:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    guard:
+      slot: learner_expertise
+      in:
+      - novice
+    source:
+      anchor: Fitting the design to a situation
+      quote: Give a full problem scenario, a structured inquiry template, sessions with a supervisor present and tight reflection
+        prompts at the start
+    next_observation: Record what learners say they already know and want.
+  increase-learner-planning:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    guard:
+      slot: learner_expertise
+      in:
+      - advanced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Give students more of the planning and partner dialogue, and fewer prompts
+    next_observation: Ask learners and the partner what planning decisions students made.
+  add-individual-assessment:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    guard:
+      slot: individual_measure
+      in:
+      - absent
+    source:
+      anchor: Sequence and conditional policy
+      quote: Add an individual component to step 6.
+    next_observation: Compare partner feedback with an individual quiz, written analysis or oral defence against course objectives.
+  measure-health-concept-knowledge:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: objective_type
+        in:
+        - concept
+      - slot: setting
+        in:
+        - workplace-clinical
+      - slot: outcome
+        in:
+        - conceptual-understanding
+    source:
+      anchor: Fitting the design to a situation
+      quote: Pair learners with community members who can show the content in use, and measure knowledge individually
+    evidence:
+    - claim: service-learning-increases-knowledge-of-aging
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: objective_type
+          in:
+          - concept
+        - slot: setting
+          in:
+          - workplace-clinical
+        - slot: outcome
+          in:
+          - conceptual-understanding
+    next_observation: Measure knowledge individually at term end and again later.
+exits:
+  ready-to-start:
+    kind: continue
+    asserts_criterion: false
+    note: The service task can use the course content, the partner and context are specified, and an individual learning observation
+      is available.
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Individual evidence is tied to the course objectives at the selected horizon. This is not a mastery claim.
+    records:
+    - individual_measure: present
+  redesign-required:
+    kind: alternate_route
+    asserts_criterion: false
+    note: The page says to stop and redesign when the service task has no clear link to course content.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page says to preserve unknowns and ask for omitted design-brief inputs.
+loop:
+  budget_slot: duration
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Choosing configurations from evidence
+      quote: The next step is an individual, course-aligned measure at term end and again later.
+  - kind: advance-with-gap
+    requires: keep the learning objectives fixed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Re-plan with the partner and keep the learning objectives fixed.
+  note: Reflection, observation and re-planning recur across the course; the page does not give a general stop rule for the
+    response-dependent policy.
+diagnoses:
+- observation: Tasks drift away from course content, or students cannot say which concept the service uses
+  rivals:
+  - the service task is not linked to the course
+  - students cannot state the concept even though the planning link exists
+  discriminating: Ask a few learners privately to name the course idea behind their last session; check the planning table
+    against the syllabus.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask a few learners privately to name the course idea behind their last session; check the planning table against
+      the syllabus.
+- observation: Reflections are mostly description of what happened
+  rivals:
+  - reflection prompts do not require conceptual analysis
+  - learners have not yet connected the experience to a named concept
+  discriminating: Code a sample of entries as descriptive, analytic or integrative.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Code a sample of entries as descriptive, analytic or integrative.
+- observation: Service went well but individual learning is unobserved
+  rivals:
+  - group performance concealed uneven individual learning
+  - the partner outcome was mistaken for course-objective attainment
+  discriminating: Compare partner feedback with an individual quiz, written analysis or oral defence against course objectives.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare partner feedback with an individual quiz, written analysis or oral defence against course objectives.
+- observation: Attitude or competence scores do not move
+  rivals:
+  - baseline ceiling levels limited detectable change
+  - the target measure or dose did not fit the intended outcome
+  - the pattern failed to produce change in this setting
+  discriminating: Check the baseline for ceiling levels and compare with any control group; ask learners which parts of the
+    project mattered.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Check the baseline for ceiling levels and compare with any control group; ask learners which parts of the project
+      mattered.
+gaps:
+- No claim in this wiki tests service-learning as a whole, or any one phase as a component compared with a version without
+  it.
+- No claim in this wiki tests any allocation or hours of service.
+- No claim in this wiki tests whether to fade guidance, or when.
+- The page does not specify a universal threshold for individual learning or a general stop rule for the response-dependent
+  policy.
+- No claim in this wiki tests a comparison, a transfer to another discipline or a delayed outcome.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a term-length clinical concept course with a clear content link, an agreed partner, guided
+    reflection and an individual conceptual-understanding measure.'
+  values:
+    objective_link: clear
+    objective_type: concept
+    partner_voice: agreed
+    learner_expertise: intermediate
+    setting: workplace-clinical
+    duration: term-plus
+    reflection_mode: guided
+    individual_measure: present
+    outcome: conceptual-understanding
+    outcome_timing: delayed
+    service_hours: specified
+  expect:
+    redesign-content-link: excluded
+    link-service-to-content: extrapolated
+    co-plan-with-partner: extrapolated
+    structured-guided-reflection: extrapolated
+    increase-early-structure: excluded
+    increase-learner-planning: excluded
+    add-individual-assessment: excluded
+    measure-health-concept-knowledge: evidence-supported-in-scope
+- id: opposing-brief
+  label: 'Invented opposing test brief: a novice classroom project with an unclear course link, no agreed partner voice, free
+    reflection and no individual measure.'
+  values:
+    objective_link: unclear
+    objective_type: attitude-motivation
+    partner_voice: not-agreed
+    learner_expertise: novice
+    setting: classroom
+    duration: days-weeks
+    reflection_mode: free
+    individual_measure: absent
+    outcome: motivation-affect
+    outcome_timing: immediate
+    service_hours: unspecified
+  expect:
+    redesign-content-link: refuse
+    link-service-to-content: refuse
+    co-plan-with-partner: refuse
+    structured-guided-reflection: refuse
+    increase-early-structure: refuse
+    increase-learner-planning: refuse
+    add-individual-assessment: refuse
+    measure-health-concept-knowledge: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the objective link, objective type, partner voice, learner state, setting, reflection,
+    measure and outcome.
+  values: {}
+  expect:
+    redesign-content-link: elicit
+    link-service-to-content: elicit
+    co-plan-with-partner: elicit
+    structured-guided-reflection: elicit
+    increase-early-structure: elicit
+    increase-learner-planning: elicit
+    add-individual-assessment: elicit
+    measure-health-concept-knowledge: elicit
+- id: no-individual-measure-brief
+  label: 'Invented opposing test brief: a clear partner-linked skills project whose evidence is only group service performance.'
+  values:
+    objective_link: clear
+    objective_type: complex-skill
+    partner_voice: agreed
+    learner_expertise: advanced
+    setting: online-instructor-led
+    duration: term-plus
+    reflection_mode: guided
+    individual_measure: absent
+    outcome: skill-performance
+    outcome_timing: immediate
+    service_hours: specified
+  expect:
+    redesign-content-link: refuse
+    link-service-to-content: refuse
+    co-plan-with-partner: refuse
+    structured-guided-reflection: refuse
+    increase-early-structure: refuse
+    increase-learner-planning: refuse
+    add-individual-assessment: refuse
+    measure-health-concept-knowledge: refuse

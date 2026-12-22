@@ -1,0 +1,441 @@
+# Contract view of patterns/just-in-time-teaching-feedback-loop.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: just-in-time-teaching-feedback-loop
+view: pattern/just-in-time-teaching-feedback-loop
+role: operation
+revision: 23bd9747e455bb752da9d4cf97e765fb3fbdf096
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - known
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: What learners can already say about the topic, from earlier assignments or a pre-test.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - online-self-paced
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`)
+  goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - complex-skill
+    - procedure
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A `concept` to be revised, a `skill` such as writing, or wider preparation and participation.
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Prior instruction, reading level and language
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - conceptual-understanding
+    - skill-performance
+    - persistence
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'The observation that will show it: an individual re-answer with reasoning, a new question answered alone, course-level
+        retention'
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` after the lesson or `delayed`)
+  response_explanation:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - explained
+    - one-word-or-recall
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the questions invite an explanation and not a one-word answer
+  instructor_review:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - completed
+    - missing
+    source:
+      anchor: Sequence and conditional policy
+      quote: Shortly before class the instructor scans responses
+  active_class:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - targeted
+    - fixed-in-advance
+    source:
+      anchor: Description and scope
+      quote: The distinctive feature is that the class plan is not fixed in advance.
+  follow_up:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - reanswer
+    - none
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners revisit or re-answer the pre-class questions
+  class_size:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - small-enough-to-read
+    - too-large-to-read-in-full
+    source:
+      anchor: Sequence and conditional policy
+      quote: If the class is too large to read in full, sample and sort.
+  review_time:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Fitting the design to a situation
+      quote: how many minutes the instructor has to read responses before class, at this class size
+constraints:
+  usable_review:
+    kind: normative
+    require:
+      slot: instructor_review
+      in:
+      - completed
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to a lesson-level cycle that needs an instructor who can read responses before each session.
+  explanation_required:
+    kind: normative
+    require:
+      slot: response_explanation
+      in:
+      - explained
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the questions invite an explanation and not a one-word answer
+actions:
+  run-four-phase-loop:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - learner_start
+      - response_explanation
+      - instructor_review
+      - active_class
+      - follow_up
+      when: after
+      reactive: true
+      source:
+        anchor: Description and scope
+        quote: What learners wrote shortly before class decides what the session spends time on.
+    guard:
+      all:
+      - slot: response_explanation
+        in:
+        - explained
+      - slot: instructor_review
+        in:
+        - completed
+      - slot: active_class
+        in:
+        - targeted
+      - slot: follow_up
+        in:
+        - reanswer
+    source:
+      anchor: Description and scope
+      quote: pre-class conceptual questions with explained reasoning → instructor review of responses shortly before class
+        → in-class active work chosen to target the difficulties found → students revisit or re-answer the questions after
+        instruction
+    next_observation: Compare the new answers with the originals.
+  consider-physics-jitt:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: setting
+        in:
+        - classroom
+      - slot: goal
+        in:
+        - concept
+      - slot: population_band
+        in:
+        - postsecondary
+      - slot: outcome
+        in:
+        - conceptual-understanding
+    source:
+      anchor: Fitting the design to a situation
+      quote: Consider a JiTT course approach and observe gains with a concept inventory, as the cited comparison did.
+    evidence:
+    - claim: jitt-larger-fci-gains-than-lecture
+      marker: +W
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+    next_observation: Observe gains with a concept inventory.
+  consider-writing-jitt:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: goal
+        in:
+        - complex-skill
+      - slot: setting
+        in:
+        - classroom
+        - online-instructor-led
+      - slot: outcome
+        in:
+        - skill-performance
+    source:
+      anchor: Fitting the design to a situation
+      quote: Consider JiTT through web technologies and measure writing directly with a post-test.
+    evidence:
+    - claim: jitt-web-writing-ability-significant
+      marker: +W
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    next_observation: Measure writing directly with a post-test.
+  reduce-preclass-load:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: review_time
+        in:
+        - unavailable
+      - slot: class_size
+        in:
+        - too-large-to-read-in-full
+    source:
+      anchor: Sequence and conditional policy
+      quote: Reduce the question count or sample responses.
+    evidence:
+    - claim: three-round-iteration-reduced-preclass-time-raised-accuracy
+      marker: ~W
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - classroom
+    next_observation: Count the minutes available against the number of responses.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The individual re-answer with reasoning or new question answered alone meets the locally chosen observation; this
+      is not a certification of understanding.
+    records:
+    - follow_up: reanswer
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue the lesson-level cycle when the follow-up does not settle the difficulty.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page leaves the response-dependent policy as an untested design proposal.
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Compare the new answers with the originals.
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: If the difficulty persists, change the activity or the question rather than assuming the learners did not try.
+  note: The page names no fixed number of sessions or attempts for the loop.
+diagnoses:
+- observation: Responses are blank, one word or guesses
+  rivals:
+  - learners misunderstood what the question asked
+  - the needed idea was unavailable before the assignment
+  - the question did not invite reasoning
+  discriminating: Ask a few learners privately what they took the question to ask; check that the needed idea was available
+    before the assignment.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask a few learners privately what they took the question to ask; check that the needed idea was available before
+      the assignment.
+- observation: The common difficulty is a missing prerequisite, not a misconception
+  rivals:
+  - a missing prerequisite
+  - a misconception
+  - a question or representation problem
+  discriminating: Ask a follow-up probe that tests the prerequisite.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask a follow-up probe that tests the prerequisite.
+- observation: Class discussion sounded strong, but re-answers still show the original difficulty
+  rivals:
+  - discussion evidence represented only the speakers
+  - the activity did not close the gap
+  - the individual re-answer exposed a persistent difficulty
+  discriminating: Compare individual re-answers with the pre-class set.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Treat the discussion as evidence about the speakers only. Add another activity and another individual check.
+gaps:
+- No claim in this wiki tests the four-phase loop as a whole, or its individual phases as components.
+- 'The page leaves the dose proposals untested: two to four questions, about 15–30 minutes of work, a review window of about
+  20–30 minutes, and one to three targeted activities.'
+- The page gives no fixed stop rule or attempt limit for repeated cycles.
+- The effect of review timing, of the number of questions, and of the follow-up re-answer remains an open design question.
+- No claim in this wiki tests the loop with younger learners, in other subjects, or at a delayed horizon.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a postsecondary classroom concept lesson with explained responses, completed instructor review,
+    targeted active work, re-answer follow-up, and a conceptual-understanding outcome.'
+  values:
+    learner_start: known
+    setting: classroom
+    goal: concept
+    population_band: postsecondary
+    outcome: conceptual-understanding
+    horizon: immediate
+    response_explanation: explained
+    instructor_review: completed
+    active_class: targeted
+    follow_up: reanswer
+    class_size: small-enough-to-read
+    review_time: available
+  expect:
+    run-four-phase-loop: untested-default
+    consider-physics-jitt: evidence-supported-in-scope
+    consider-writing-jitt: excluded
+    reduce-preclass-load: excluded
+- id: writing-brief
+  label: 'Invented opposing test brief: a writing-skill lesson using web technologies and a direct post-test.'
+  values:
+    learner_start: known
+    setting: classroom
+    goal: complex-skill
+    population_band: adult-workplace
+    outcome: skill-performance
+    horizon: immediate
+    response_explanation: explained
+    instructor_review: completed
+    active_class: targeted
+    follow_up: reanswer
+    class_size: small-enough-to-read
+    review_time: available
+  expect:
+    run-four-phase-loop: untested-default
+    consider-physics-jitt: excluded
+    consider-writing-jitt: evidence-supported-in-scope
+    reduce-preclass-load: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner starting observation, setting, goal, outcome, response form, review,
+    activity, follow-up and review capacity.
+  values: {}
+  expect:
+    run-four-phase-loop: elicit
+    consider-physics-jitt: elicit
+    consider-writing-jitt: elicit
+    reduce-preclass-load: elicit
+- id: no-review-brief
+  label: Invented opposing test brief where responses are not reviewed before class and the questions do not invite explanation.
+  values:
+    learner_start: unknown
+    setting: classroom
+    goal: concept
+    population_band: postsecondary
+    outcome: conceptual-understanding
+    horizon: immediate
+    response_explanation: one-word-or-recall
+    instructor_review: missing
+    active_class: fixed-in-advance
+    follow_up: reanswer
+    class_size: too-large-to-read-in-full
+    review_time: unavailable
+  expect:
+    run-four-phase-loop: refuse
+    consider-physics-jitt: refuse
+    consider-writing-jitt: refuse
+    reduce-preclass-load: refuse

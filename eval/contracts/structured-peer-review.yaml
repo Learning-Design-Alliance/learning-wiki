@@ -1,0 +1,536 @@
+# Contract view of patterns/structured-peer-review.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: structured-peer-review
+view: pattern/structured-peer-review
+role: operation
+revision: 499fd69f29ce4e97f81cd78e45320922e85c4957
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Record prior knowledge of the domain and genre, age band, language of instruction, confidence in writing or in
+        critiquing, and status or friendship differences in the class. Preserve unknowns rather than labelling learners `novice`.
+  draft_revisable:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Description and scope
+      quote: a reviewable draft (an essay, a proposal, a prototype, a recorded performance) and a short set of criteria
+  criteria_available:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Description and scope
+      quote: a reviewable draft (an essay, a proposal, a prototype, a recorded performance) and a short set of criteria
+  review_outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - skill-performance
+    - near-transfer
+    - assessment-accuracy
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: The revised draft scored on the task rubric against the first draft (`skill-performance`), at the final submission;
+        the reviewer's own next draft (`near-transfer`); or comment quality scored against a teacher's reading of the same
+        draft (`assessment-accuracy`).
+  review_timing:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - single-session
+    - days-weeks
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: single-session` or `days-weeks`
+  stakes:
+    dimension: valued-goal
+    premise: constraint
+    field: valued_goal
+    local: true
+    domain:
+    - formative
+    - high-stakes
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep review formative; mark the final version (teacher) and, if anything, the quality of comments given against
+        the teacher's reading; never the peer rating of a peer's work.
+  review_count:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - one
+    - two-or-three
+    source:
+      anchor: Sequence and conditional policy
+      quote: Review two or three peers' drafts in writing (20–30 minutes per draft), so that each draft receives two or three
+        reviews.
+  reviewer_comments:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - criterion-place-suggestion
+    - other
+    source:
+      anchor: Description and scope
+      quote: comments meant to change it
+  revision_required:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Sequence and conditional policy
+      quote: The final version is submitted with the revision plan, and the teacher scores the final version, not the comments.
+  reviewer_calibrated:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Sequence and conditional policy
+      quote: Reviewers then write comments on a second anchor and compare them with the teacher's.
+  author_plan:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - written
+    - missing
+    source:
+      anchor: Sequence and conditional policy
+      quote: writes a two- or three-line revision plan
+  audience:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - online-self-paced
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`, `workplace-clinical`)
+entry:
+  all:
+  - slot: draft_revisable
+    in:
+    - true
+  - slot: criteria_available
+    in:
+    - true
+  - slot: stakes
+    in:
+    - formative
+constraints:
+  revisable-draft:
+    kind: normative
+    require:
+      slot: draft_revisable
+      in:
+      - true
+    source:
+      anchor: Description and scope
+      quote: A reviewable draft (an essay, a proposal, a prototype, a recorded performance) and a short set of criteria
+  formative-stakes:
+    kind: normative
+    require:
+      slot: stakes
+      in:
+      - formative
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep review formative; mark the final version (teacher) and, if anything, the quality of comments given against
+        the teacher's reading; never the peer rating of a peer's work.
+actions:
+  collect-revisable-draft:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      slot: draft_revisable
+      in:
+      - true
+    source:
+      anchor: Sequence and conditional policy
+      quote: Collect a draft that can still change (before the session).
+    next_observation: Record how far the draft is from finished and how much time authors have to revise.
+  calibrate-on-anchor:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_expertise
+      - criteria_available
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Reviewers then write comments on a second anchor and compare them with the teacher's.
+    guard:
+      all:
+      - slot: criteria_available
+        in:
+        - true
+      - slot: learner_expertise
+        in:
+        - novice
+        - intermediate
+    source:
+      anchor: Sequence and conditional policy
+      quote: Give three or four criteria, each with a described level.
+    evidence:
+    - claim: peer-assessment-benefits-assessor
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: learner_expertise
+        in:
+        - novice
+        - intermediate
+    - claim: rubrics-improve-peer-feedback-quality
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: criteria_available
+        in:
+        - true
+    next_observation: Compare comments on the second anchor with the teacher's comments.
+  review-with-structured-comments:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - reviewer_calibrated
+      - review_count
+      - reviewer_comments
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Review two or three peers' drafts in writing (20–30 minutes per draft), so that each draft receives two or
+          three reviews.
+    guard:
+      all:
+      - slot: draft_revisable
+        in:
+        - true
+      - slot: criteria_available
+        in:
+        - true
+      - slot: reviewer_comments
+        in:
+        - criterion-place-suggestion
+      - slot: review_count
+        in:
+        - two-or-three
+    source:
+      anchor: Sequence and conditional policy
+      quote: Review two or three peers' drafts in writing (20–30 minutes per draft), so that each draft receives two or three
+        reviews.
+    evidence:
+    - claim: peer-feedback-improves-writing
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: review_outcome
+        in:
+        - skill-performance
+    - claim: peer-assessment-improves-performance
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: review_outcome
+        in:
+        - skill-performance
+    next_observation: Record whether each comment names a criterion, points to a place and suggests a change.
+  write-revision-plan:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - reviewer_comments
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: The author sorts each comment into "will act on", "will not, because…", and "need to ask"
+    guard:
+      all:
+      - slot: reviewer_comments
+        in:
+        - criterion-place-suggestion
+      - slot: revision_required
+        in:
+        - true
+    source:
+      anchor: Sequence and conditional policy
+      quote: writes a two- or three-line revision plan
+    next_observation: Read the revision plan against the comments.
+  revise-before-judgment:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    guard:
+      all:
+      - slot: revision_required
+        in:
+        - true
+      - slot: author_plan
+        in:
+        - written
+    source:
+      anchor: Sequence and conditional policy
+      quote: Before submitting, the author scores the revision against the same criteria.
+    next_observation: Score the revision against the same criteria and submit the final version.
+  check-reviewer-next-draft:
+    status: evidence-supported
+    roles:
+    - evidential
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - review_outcome
+      - reviewer_comments
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Score each learner's next piece on the same criteria they reviewed against.
+    guard:
+      all:
+      - slot: review_outcome
+        in:
+        - near-transfer
+      - slot: reviewer_comments
+        in:
+        - criterion-place-suggestion
+    source:
+      anchor: Sequence and conditional policy
+      quote: Check the reviewer's own next draft.
+    evidence:
+    - claim: peer-assessment-benefits-assessor
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: review_outcome
+        in:
+        - near-transfer
+    - claim: giving-suggestions-predicts-assessor-performance
+      marker: +W
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: reviewer_comments
+        in:
+        - criterion-place-suggestion
+    next_observation: Score the reviewer's next draft on the same criteria.
+exits:
+  revised-work-judged:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The final version is submitted with the revision plan, and the teacher scores the final version, not the comments.
+    records:
+    - draft_revisable: true
+      revision_required: true
+      author_plan: written
+  reviewer-next-draft-checked:
+    kind: continue
+    asserts_criterion: false
+    note: The reviewer's own next draft is checked.
+  no-revisable-draft:
+    kind: decline
+    asserts_criterion: false
+    note: A draft that cannot still change is not worth reviewing for the author.
+  unsupported-cycle:
+    kind: unknown
+    asserts_criterion: false
+    note: No claim in this wiki tests structured peer review as a whole.
+loop:
+  nontermination_possible: true
+  note: The page describes cycles over a term and says the across-cycles configuration is proposed and untested.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Move on to the next stage when, on two consecutive cycles, most of a reviewer's comments
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: Keep a reviewer on anchors and frames while fewer than half do.
+diagnoses:
+- observation: Comments are praise or generic ("good flow", "fix grammar")
+  rivals:
+  - the prompt is the problem
+  - the criterion may be beyond their domain knowledge
+  discriminating: Ask the reviewer to point to one place in the draft for each comment, and to say which criterion it concerns.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask the reviewer to point to one place in the draft for each comment, and to say which criterion it concerns.
+- observation: Comments flag problems that are not problems, or miss serious ones
+  rivals:
+  - criterion knowledge is missing
+  - friendship or status may be colouring the review
+  discriminating: Compare the reviewer's comments on an anchor with the teacher's.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare the reviewer's comments on an anchor with the teacher's.
+- observation: Authors ignore the comments, or revise only surface features
+  rivals:
+  - the author did not understand it
+  - the author disagreed with reasons
+  - the author had no time
+  discriminating: Read the revision plan against the comments; ask the author why a substantive comment was not used.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Read the revision plan against the comments; ask the author why a substantive comment was not used.
+gaps:
+- No claim tests structured peer review as a whole.
+- The two-to-three-draft load is a proposal.
+- The across-cycles configuration is proposed and untested.
+- No claim isolates the revision requirement.
+- The page does not provide a tested stop rule for the full review cycle.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: novice reviewers have a revisable draft, explicit criteria, formative stakes, two or three
+    reviews, calibrated reviewers and a written revision plan; the outcome is skill-performance.'
+  values:
+    learner_expertise: novice
+    draft_revisable: true
+    criteria_available: true
+    review_outcome: skill-performance
+    review_timing: days-weeks
+    stakes: formative
+    review_count: two-or-three
+    reviewer_comments: criterion-place-suggestion
+    revision_required: true
+    reviewer_calibrated: true
+    author_plan: written
+    audience: online-instructor-led
+  expect:
+    collect-revisable-draft: untested-default
+    calibrate-on-anchor: evidence-supported-in-scope
+    review-with-structured-comments: extrapolated
+    write-revision-plan: untested-default
+    revise-before-judgment: untested-default
+    check-reviewer-next-draft: excluded
+- id: high-stakes-opposing-brief
+  label: 'Invented opposing test brief: peer ratings count towards marks and the draft is finished before review.'
+  values:
+    learner_expertise: advanced
+    draft_revisable: false
+    criteria_available: true
+    review_outcome: skill-performance
+    review_timing: single-session
+    stakes: high-stakes
+    review_count: one
+    reviewer_comments: other
+    revision_required: false
+    reviewer_calibrated: false
+    author_plan: missing
+    audience: classroom
+  expect:
+    collect-revisable-draft: refuse
+    calibrate-on-anchor: refuse
+    review-with-structured-comments: refuse
+    write-revision-plan: refuse
+    revise-before-judgment: refuse
+    check-reviewer-next-draft: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the draft status, criteria, stakes, outcome, review count, comment format and revision
+    plan.
+  values: {}
+  expect:
+    collect-revisable-draft: elicit
+    calibrate-on-anchor: elicit
+    review-with-structured-comments: elicit
+    write-revision-plan: elicit
+    revise-before-judgment: elicit
+    check-reviewer-next-draft: elicit
+- id: reviewer-transfer-brief
+  label: 'Invented test brief: reviewers give criterion-referenced comments and the intended outcome is near-transfer to the
+    reviewer''s next draft.'
+  values:
+    learner_expertise: intermediate
+    draft_revisable: true
+    criteria_available: true
+    review_outcome: near-transfer
+    review_timing: days-weeks
+    stakes: formative
+    review_count: two-or-three
+    reviewer_comments: criterion-place-suggestion
+    revision_required: true
+    reviewer_calibrated: true
+    author_plan: written
+    audience: classroom
+  expect:
+    review-with-structured-comments: extrapolated
+    check-reviewer-next-draft: extrapolated
+    calibrate-on-anchor: evidence-supported-in-scope
+    write-revision-plan: untested-default
+    revise-before-judgment: untested-default
+    collect-revisable-draft: untested-default

@@ -1,0 +1,459 @@
+# Contract view of patterns/analog-enactment-game.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: analog-enactment-game
+view: pattern/analog-enactment-game
+role: operation
+revision: f603f0589081bdf988410db26bb9717e3a8b1c70
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - known
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What learners can say or predict about the target system before playing: a short written prediction is the cheapest
+        observation.'
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`novice`, `concept`, first encounter with the topic, `classroom`'
+  target_defined:
+    dimension: goal
+    premise: constraint
+    field: knowledge_type
+    local: true
+    domain:
+    - defined
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: List the entities, operations and rules of the target system, and the game element for each.
+  analog_fidelity:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - matched
+    - departs
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the game's randomness and rules reproduce the target's behaviour, not just its theme.
+  learner_goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - understanding
+    - interest
+    - confidence
+    - grade
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask what learners want from the activity and why.
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - principle
+    - procedure
+    - verbal-association
+    - complex-skill
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A `concept` or principle to be understood, correction of a classical expectation, interest or confidence, or
+        a bridge to a formal treatment.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`)
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to one lesson built on one analog.
+  apparatus:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: class size, apparatus (dice, cards, balls, tiles, compass sticks), roles, minutes per phase, and how outcomes
+        are recorded.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - conceptual-understanding
+    - immediate-performance
+    - motivation-affect
+    - other
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'The observation that will show it: an individual prediction or explanation answered alone, a mapping completed
+        without game vocabulary, a self-report, and the horizon (`immediate` or `delayed`).'
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` or `delayed`)
+  mapping_check:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - individual
+    - group-only
+    source:
+      anchor: Sequence and conditional policy
+      quote: The class assigns each game element and event its formal counterpart (state, observable, operation, probability
+        rule) in a two-column table.
+  roles_rotated:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use tangible roles and rotate them, and ask for a written prediction before play.
+entry:
+  all:
+  - slot: target_defined
+    in:
+    - defined
+  - slot: analog_fidelity
+    in:
+    - matched
+  - slot: apparatus
+    in:
+    - available
+constraints:
+  faithful-analog:
+    kind: normative
+    require:
+      slot: analog_fidelity
+      in:
+      - matched
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: If they do not, students will learn the game rather than the system.
+  defined-brief:
+    kind: normative
+    require:
+      slot: target_defined
+      in:
+      - defined
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask for them before choosing apparatus, timings or a mapping format.
+actions:
+  build-and-enact-faithful-analog:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: target_defined
+        in:
+        - defined
+      - slot: analog_fidelity
+        in:
+        - matched
+      - slot: apparatus
+        in:
+        - available
+    source:
+      anchor: Sequence and conditional policy
+      quote: Introduce the objects, roles and rules.
+    next_observation: Make every round produce a recordable outcome.
+  rules-first-for-novices:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: knowledge_type
+        in:
+        - concept
+      - slot: setting
+        in:
+        - classroom
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep rules simple and teach them first. Pre-fill the game column of the mapping table and delay formal vocabulary
+        until after the data comparison.
+    evidence:
+    - claim: card-game-accessible-across-knowledge-levels
+      marker: +W
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: expertise
+        in:
+        - novice
+    next_observation: Ask learners to complete the formal column after the data comparison.
+  explicit-mapping-debrief:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - mapping_check
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Students use the mapped game model to predict outcomes in a configuration they have not played, commit their
+          predictions in writing, then play or compute to verify.
+    guard:
+      all:
+      - slot: target_defined
+        in:
+        - defined
+      - slot: mapping_check
+        in:
+        - individual
+      - slot: learner_goal
+        in:
+        - understanding
+    source:
+      anchor: Sequence and conditional policy
+      quote: The class assigns each game element and event its formal counterpart (state, observable, operation, probability
+        rule) in a two-column table.
+    next_observation: Hide the game vocabulary and ask for the formal event for a new game event, answered alone.
+  confidence-connection:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: learner_goal
+        in:
+        - confidence
+      - slot: outcome
+        in:
+        - motivation-affect
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep the play, and add a short step connecting the game to the real application.
+    evidence:
+    - claim: qubit-touchdown-self-confidence-gains
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - motivation-affect
+    next_observation: Record self-confidence after playing and after learning the game's connection to quantum computing.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: An individual prediction or explanation, or mapping, at the stated horizon. This does not certify understanding
+      merely because the game was enjoyable.
+    records:
+    - mapping_check: individual
+  continue:
+    kind: continue
+    asserts_criterion: false
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page gives no attempt or time limit for repeated mapping and prediction checks.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Description and scope
+      quote: Use it to gather observations of how learners connect the game to the concept, not to certify understanding because
+        the game was enjoyable.
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: Revise the analog or the mapping and state the limit.
+diagnoses:
+- observation: Students explain outcomes only in game terms
+  rivals:
+  - the mapping step is too short
+  - learners are reading the element through the game frame
+  - the formal concept is not understood
+  discriminating: Ask them to restate a result in formal vocabulary, or to say which formal event an unlabeled game event
+    corresponds to.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask them to restate a result in formal vocabulary, or to say which formal event an unlabeled game event corresponds
+      to
+- observation: Predictions for the new configuration fail
+  rivals:
+  - the learner misapplied the mapping
+  - the analog's rules do not match the system in that configuration
+  - the learner lacks the formal concept
+  discriminating: Ask whether the learner misapplied the mapping or the analog's rules do not match the system in that configuration.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask whether the learner misapplied the mapping or the analog's rules do not match the system in that configuration
+- observation: Recorded data match the classical expectation
+  rivals:
+  - the rules were not followed
+  - the chance source does not match the target
+  - the sample size is insufficient
+  discriminating: Check that the rules were followed and that the chance source matches the target; check the sample size.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Check that the rules were followed and that the chance source matches the target; check the sample size
+gaps:
+- No claim tests the pattern as a whole, or the explicit mapping debrief as a component.
+- No claim tests the pattern for other abstract or probabilistic topics, such as genetics, epidemics or circuits.
+- The dose is an untested proposal for one lesson of about 60 to 90 minutes.
+- No claim tests these durations or the ratio between play and debrief.
+- No cut score or mastery threshold is stated for the individual prediction, explanation or mapping.
+- No stop rule or attempt limit is stated for repeated checks.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: novice learners in a classroom use a matched physical analog for a concept, with apparatus
+    available and an individual mapping check.'
+  values:
+    learner_start: known
+    expertise: novice
+    target_defined: defined
+    analog_fidelity: matched
+    learner_goal: understanding
+    knowledge_type: concept
+    setting: classroom
+    duration: single-session
+    apparatus: available
+    outcome: conceptual-understanding
+    outcome_timing: immediate
+    mapping_check: individual
+    roles_rotated: true
+  expect:
+    build-and-enact-faithful-analog: untested-default
+    rules-first-for-novices: evidence-supported-in-scope
+    explicit-mapping-debrief: untested-default
+    confidence-connection: excluded
+- id: confidence-brief
+  label: 'Invented opposing test brief: a matched classroom game is used mainly for confidence, with a motivation-affect outcome.'
+  values:
+    target_defined: defined
+    analog_fidelity: matched
+    learner_goal: confidence
+    knowledge_type: concept
+    setting: classroom
+    apparatus: available
+    outcome: motivation-affect
+    outcome_timing: immediate
+    mapping_check: group-only
+  expect:
+    build-and-enact-faithful-analog: untested-default
+    rules-first-for-novices: elicit
+    explicit-mapping-debrief: excluded
+    confidence-connection: evidence-supported-in-scope
+- id: withheld-brief
+  label: Invented test brief withholding the target system, analog fidelity, apparatus, learner goal and outcome.
+  values: {}
+  expect:
+    build-and-enact-faithful-analog: elicit
+    rules-first-for-novices: elicit
+    explicit-mapping-debrief: elicit
+    confidence-connection: elicit
+- id: no-faithful-analog-brief
+  label: Invented opposing test brief where the game does not reproduce the target system's behaviour.
+  values:
+    target_defined: defined
+    analog_fidelity: departs
+    apparatus: available
+    learner_goal: understanding
+    knowledge_type: concept
+    setting: classroom
+    outcome: conceptual-understanding
+  expect:
+    build-and-enact-faithful-analog: refuse
+    rules-first-for-novices: refuse
+    explicit-mapping-debrief: refuse
+    confidence-connection: refuse
+criterion:
+  match:
+  - target_defined
+  - analog_fidelity
+  - mapping_check
+  - outcome_timing
+  values:
+    mapping_check:
+    - individual
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: 'The observation that will show it: an individual prediction or explanation answered alone, a mapping completed
+      without game vocabulary, a self-report, and the horizon (`immediate` or `delayed`).'

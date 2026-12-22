@@ -1,0 +1,525 @@
+# Contract view of principles/quiet-learning-spaces.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--quiet-learning-spaces
+view: principle/quiet-learning-spaces
+role: principle
+revision: ad78de19d001244408a7a3d2236ecf3bc1b71d5b
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  task_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    local: true
+    domain:
+    - focus-work
+    - talk-work
+    source:
+      anchor: Conditional relationship
+      quote: reading, writing, planning, solving problems or preparing for a test
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Who controls the space and the devices
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `novice` on a demanding text or problem
+  learner_age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 10–15 minutes in the first sessions for adults and adolescents (8–10 for primary-age children)
+  distraction_burden:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - low
+    - high
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: How much distraction costs this learner
+  space_control:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - designer-controlled
+    - learner-controlled
+    - shared
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: In a classroom the teacher can arrange the room and set a device rule; at home, at work, online or on a phone,
+        only the learner can.
+  task_clear:
+    dimension: goal
+    premise: constraint
+    field: knowledge_type
+    local: true
+    domain:
+    - clear
+    - unclear
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Before the block, make sure every learner can say what they will produce by its end
+  device_status:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - out-of-attention
+    - available
+    - task-required
+    - unknown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: notifications off and phones face down, away or in a bag unless the task needs them
+  task_product:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - finished
+    - unfinished
+    - little-produced
+    - unknown
+    source:
+      anchor: Observation, state and explanation
+      quote: what they produce in the block
+  learner_setup:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - independent
+    - assisted
+    - unknown
+    source:
+      anchor: Objective and learner-valued goal
+      quote: whether they can set up workable conditions themselves
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - persistence
+    - delayed-retention
+    - general-achievement
+    source:
+      anchor: Conditional relationship
+      quote: better comprehension or task performance (`immediate-performance`)
+entry:
+  all:
+  - slot: task_type
+    in:
+    - focus-work
+  - slot: task_clear
+    in:
+    - clear
+constraints:
+  task-environment-alignment:
+    kind: normative
+    require:
+      slot: task_type
+      in:
+      - focus-work
+      - talk-work
+    source:
+      anchor: Conditional relationship
+      quote: Quiet is a support condition, not the goal
+  no-silence-for-talk:
+    kind: normative
+    require:
+      slot: task_type
+      in:
+      - focus-work
+    source:
+      anchor: Conditional relationship
+      quote: discussion, oral rehearsal and group work need talk and are harmed by enforced silence
+actions:
+  protect-focus-segment:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: task_type
+      in:
+      - focus-work
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Protect only the focus segments; never impose silence on talk segments.
+    next_observation: Record how long the learner works on the task before looking away, leaving, or switching to something
+      else.
+  run-named-timed-block:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: task_type
+        in:
+        - focus-work
+      - slot: task_clear
+        in:
+        - clear
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Run focus work as a named, timed block.
+    next_observation: Record the product of the block and how many interruptions the learner records.
+  apply-device-rule:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - device_status
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: At the start of each block, notifications off and phones face down, away or in a bag unless the task needs
+          them
+    guard:
+      all:
+      - slot: task_type
+        in:
+        - focus-work
+      - slot: device_status
+        in:
+        - available
+        - unknown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 'Basis: a narrative review states that smartphone use in class is a distraction that may compromise grades'
+    evidence:
+    - claim: smartphone-class-distraction-grades
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - classroom
+    next_observation: Record whether the device was present, whether notifications were active, and the learner's on-task
+      work.
+  separate-talk-from-focus:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: task_type
+        in:
+        - focus-work
+      - slot: space_control
+        in:
+        - designer-controlled
+        - shared
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Separate intelligible talk from focus work.
+    next_observation: Compare the learner's product and on-task time when talk is nearby with the separated condition.
+  moderate-surroundings:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: task_type
+        in:
+        - focus-work
+      - slot: learner_age
+        in:
+        - child
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Keep the surroundings of focus work moderate, not bare or cluttered.
+    evidence:
+    - claim: classroom-design-affects-learning-progress
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: learner_age
+        in:
+        - child
+    next_observation: Record the task product and the relevant room conditions.
+  self-record-distraction:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - task_product
+      - distraction_burden
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: At the end of each block, each learner marks how many times they drifted or were interrupted
+    guard:
+      all:
+      - slot: task_type
+        in:
+        - focus-work
+      - slot: distraction_burden
+        in:
+        - high
+        - unknown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Ask learners to notice and record distraction.
+    evidence:
+    - claim: self-monitoring-improves-on-task-behavior
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: distraction_burden
+        in:
+        - high
+    next_observation: Record how many times the learner drifted or was interrupted, by what, and one change for next time.
+  plan-outside-class-conditions:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+        - workplace-clinical
+        - mixed
+      - slot: space_control
+        in:
+        - learner-controlled
+        - shared
+        - unknown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Plan study conditions outside class with the learner.
+    evidence:
+    - claim: motivation-and-lost-interaction-challenges-remote
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - online-self-paced
+    - claim: srl-strategies-associated-lower-digital-distraction
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - online-self-paced
+    next_observation: Ask which times and places are least interrupted and whether the learner's plan worked.
+  do-not-impose-quiet:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: task_type
+      in:
+      - talk-work
+    source:
+      anchor: Fitting the design to a situation
+      quote: Do not impose quiet; protect only the individual preparation or writing before and after the talk
+    next_observation: Record the collaborative or oral product under the conditions of its audience.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The learner produces the task product in the block and can set up workable conditions themselves. This is a local
+      criterion, not evidence that quiet caused learning.
+    records:
+    - task_product: finished
+      learner_setup: independent
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue with another block or another condition while the product or learner setup is not yet sufficient.
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use talk conditions for discussion, oral rehearsal or group work, or shift focus work to the quietest time available.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page leaves the interpretation unresolved when observations do not separate the plausible explanations.
+loop:
+  nontermination_possible: true
+  note: The page gives an arc and untested thresholds but no general stop rule for repeated focus blocks.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: What would revise this model?
+      quote: show no difference in comprehension or task performance
+  - kind: no-decision-change
+    source:
+      anchor: What would revise this model?
+      quote: the difference disappears once task clarity is held equal
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Lengthen the block when a learner's tally shows one interruption or fewer for two consecutive blocks and they
+        finish the block's product
+  - kind: budget-or-consent
+    source:
+      anchor: Fitting the design to a situation
+      quote: A fixed short time budget (for example 20 minutes in total)
+diagnoses:
+- observation: Drifts or switches often during a focus block
+  rivals:
+  - competing talk or notifications
+  - the task is unclear or too hard to start
+  - fatigue or stress
+  - low interest in the task
+  discriminating: Repeat the block with the same task in a quieter setting, and separately with the same setting and a clearer,
+    smaller task; ask the learner to say the first step.
+  source:
+    anchor: Observation, state and explanation
+    quote: Repeat the block with the same task in a quieter setting, and separately with the same setting and a clearer, smaller
+      task; ask the learner to say the first step.
+- observation: Works steadily in quiet, falls apart when others talk nearby
+  rivals:
+  - intelligible speech competing with reading or writing
+  - low attentional inhibition
+  discriminating: Compare blocks with talk nearby against blocks with steady non-speech sound (a fan, a hum).
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare blocks with talk nearby against blocks with steady non-speech sound (a fan, a hum).
+- observation: Finishes the focus block but produces little
+  rivals:
+  - the quiet worked but the task did not
+  - the learner is waiting quietly rather than working
+  discriminating: Look at the product, not the silence; ask what they would do next.
+  source:
+    anchor: Observation, state and explanation
+    quote: Look at the product, not the silence; ask what they would do next.
+gaps:
+- No claim in the wiki tests a quiet or low-distraction setting against a noisier one on a learning outcome.
+- The present evidence establishes no block length, no noise threshold and no device rule.
+- The lengths are untested proposals.
+- The arc and its thresholds are untested proposals.
+- The page does not state a general stop rule for repeated focus blocks.
+- The protocol itself is untested.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a clear reading task in a classroom for a child learner, with devices available and high distraction
+    burden.'
+  values:
+    task_type: focus-work
+    setting: classroom
+    learner_expertise: novice
+    learner_age: child
+    distraction_burden: high
+    space_control: designer-controlled
+    task_clear: clear
+    device_status: available
+    outcome: immediate-performance
+  expect:
+    protect-focus-segment: untested-default
+    run-named-timed-block: untested-default
+    apply-device-rule: evidence-supported-in-scope
+    separate-talk-from-focus: untested-default
+    moderate-surroundings: evidence-supported-in-scope
+    self-record-distraction: extrapolated
+    plan-outside-class-conditions: excluded
+    do-not-impose-quiet: excluded
+- id: talk-work-brief
+  label: 'Invented opposing test brief: collaborative oral practice in a classroom, where enforced silence would remove what
+    the task needs.'
+  values:
+    task_type: talk-work
+    setting: classroom
+    learner_expertise: intermediate
+    learner_age: adolescent
+    distraction_burden: low
+    space_control: designer-controlled
+    task_clear: clear
+    device_status: task-required
+    outcome: immediate-performance
+  expect:
+    protect-focus-segment: refuse
+    run-named-timed-block: refuse
+    apply-device-rule: refuse
+    separate-talk-from-focus: refuse
+    moderate-surroundings: refuse
+    self-record-distraction: refuse
+    plan-outside-class-conditions: refuse
+    do-not-impose-quiet: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the task type, setting, learner, distraction burden, task clarity and device status.
+  values: {}
+  expect:
+    protect-focus-segment: elicit
+    run-named-timed-block: elicit
+    apply-device-rule: elicit
+    separate-talk-from-focus: elicit
+    moderate-surroundings: elicit
+    self-record-distraction: elicit
+    plan-outside-class-conditions: elicit
+    do-not-impose-quiet: elicit
+criterion:
+  match:
+  - task_product
+  - learner_setup
+  source:
+    anchor: Objective and learner-valued goal
+    quote: judged by what the learner produces in the block and, over sessions, by whether they can set up workable conditions
+      themselves

@@ -1,0 +1,552 @@
+# Contract view of patterns/mentor-support-in-self-paced-online-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: mentor-support-in-self-paced-online-learning
+view: pattern/mentor-support-in-self-paced-online-learning
+role: operation
+revision: 5f83654f682b9da4e083456884f6ba95381a530a
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - online-self-paced
+    - online-instructor-led
+    source:
+      anchor: Description and scope
+      quote: online courses on their own schedule
+  learner_expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: prior knowledge of the course domain (`novice`, `intermediate`, `advanced`, or `?`)
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Experienced adult learners in work, choosing their own pace
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - active
+    - inactive
+    - first-submission-made
+    - first-submission-missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: their first-week activity (logins, first submission)
+  goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - credential
+    - promotion
+    - current-work-skill
+    - finishing-quickly
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: a credential, a promotion, a skill for current work, finishing quickly
+  success_measure:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - persistence
+    - general-achievement
+    - delayed-retention
+    - learning-time
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What counts as success: completion, pace, mastery of the competencies, or all three'
+  judged_work:
+    dimension: outcome
+    premise: context
+    field: outcome
+    local: true
+    domain:
+    - performance-task
+    - automated-assessment
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: which assessments are judged by a person (performance tasks, simulations, labs) and which are automated
+  mentor_capacity:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - available
+    - limited
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the mentor's caseload
+  signal:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - no-signal
+    - inactivity
+    - missed-milestone
+    - repeated-failure
+    - high-AI-use
+    source:
+      anchor: Sequence and conditional policy
+      quote: define the signals that will trigger outreach (for example days without activity, a missed milestone, two failed
+        attempts at one assessment)
+  help_mode:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    domain:
+    - technology-tool
+    - feedback-type
+    - scaffolding
+    - learner-difference
+    source:
+      anchor: Description and scope
+      quote: how human mentors and automated or AI support divide the work
+  independent_check:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - independent
+    - help-dependent
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: learning (assessment results, judged by an instrument independent of the help given)
+  response_status:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - no-reply
+    - replied
+    - repeated-signal
+    source:
+      anchor: Sequence and conditional policy
+      quote: If the same signal fires again after a first contact
+constraints:
+  actionable-outreach:
+    kind: normative
+    require:
+      slot: mentor_capacity
+      in:
+      - available
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check first that outreach can say something specific
+  independent-learning-check:
+    kind: normative
+    require:
+      slot: independent_check
+      in:
+      - independent
+    source:
+      anchor: Sequence and conditional policy
+      quote: Assisted performance alone does not show learning.
+actions:
+  planning-contact:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - learner_expertise
+      - learner_start
+      - goal
+      when: before
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask each learner to write an open-ended plan for how they will work through the course
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+      - slot: learner_start
+        in:
+        - active
+        - first-submission-missing
+      - slot: mentor_capacity
+        in:
+        - available
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Before or in the first week: a planning contact.'
+    evidence:
+    - claim: planning-prompts-increase-mooc-completion
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: success_measure
+        in:
+        - persistence
+    - claim: implementation-intentions-improve-goal-attainment
+      marker: +S
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: success_measure
+        in:
+        - persistence
+    next_observation: Record the learner's plan, expected obstacles and if–then responses.
+  scheduled-check-ins:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - learner_start
+      - signal
+      when: before
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: a short scheduled contact at each of the first two milestones
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+      - slot: mentor_capacity
+        in:
+        - available
+      - slot: signal
+        in:
+        - no-signal
+        - missed-milestone
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Proposed default, untested: a short scheduled contact at each of the first two milestones'
+    next_observation: Record what the learner has done and the next concrete step.
+  triggered-specific-outreach:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - signal
+      - response_status
+      - learner_start
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Send a message that names what the data show and the specific activities or help to use (not a general "we
+          noticed you've been away"), and offer a person.
+    guard:
+      all:
+      - slot: signal
+        in:
+        - inactivity
+        - missed-milestone
+        - repeated-failure
+      - slot: mentor_capacity
+        in:
+        - available
+    source:
+      anchor: Sequence and conditional policy
+      quote: Send a message that names what the data show and the specific activities or help to use
+    evidence:
+    - claim: chatbot-outreach-increases-ab-grades
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: success_measure
+        in:
+        - general-achievement
+    - claim: relational-feedback-email-increases-activity-visits
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: success_measure
+        in:
+        - learning-time
+    next_observation: Record what was sent, to whom and what the learner did next.
+  human-feedback-performance-work:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - judged_work
+      - help_mode
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Feedback on graded performance work (labs, cases, simulations, written analyses) comes from a mentor or instructor
+    guard:
+      all:
+      - slot: judged_work
+        in:
+        - performance-task
+      - slot: mentor_capacity
+        in:
+        - available
+    source:
+      anchor: Sequence and conditional policy
+      quote: Feedback on graded performance work (labs, cases, simulations, written analyses) comes from a mentor or instructor
+    evidence:
+    - claim: instructor-feedback-greater-lab-score-improvements-than-ai-feedback
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: judged_work
+        in:
+        - performance-task
+    next_observation: Record the feedback, the learner's revision and the next performance result.
+  automated-routine-help:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: help_mode
+        in:
+        - technology-tool
+      - slot: judged_work
+        in:
+        - automated-assessment
+    source:
+      anchor: Sequence and conditional policy
+      quote: Routine questions and practice hints can go to automated or AI help available at any hour.
+    next_observation: Check for an unaided comparable item and record whether human-help uptake changes.
+  repeated-signal-human-return:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - response_status
+      - signal
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: If the same signal fires again after a first contact, a person goes back and asks what the learner is trying
+          to do
+    guard:
+      all:
+      - slot: response_status
+        in:
+        - repeated-signal
+      - slot: signal
+        in:
+        - repeated-failure
+        - inactivity
+        - missed-milestone
+      - slot: mentor_capacity
+        in:
+        - available
+    source:
+      anchor: Sequence and conditional policy
+      quote: a person goes back and asks what the learner is trying to do before explaining again
+    next_observation: Ask what the learner is trying to do or reach on the task and check whether the first contact addressed
+      that.
+exits:
+  progress-observed:
+    kind: continue
+    asserts_criterion: false
+    note: Continue while progress and learning are reobserved separately.
+  milestone-met:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local milestone has been met; this is not a certification of mastery.
+    records:
+    - signal: no-signal
+      independent_check: independent
+  no-reply:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Try a different channel or a person.
+  capacity-limit:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+    note: The page requires an alert budget based on what mentors can actually contact in a week.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The page does not specify a validated diagnosis for the observed branch.
+loop:
+  budget_slot: mentor_capacity
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: At each milestone check progress and learning separately, and at term end check who used which help and who received
+        triggered outreach, by subgroup, against outcomes.
+  - kind: budget-or-consent
+    source:
+      anchor: Sequence and conditional policy
+      quote: Set an alert budget (the share of learners mentors can actually contact in a week)
+  note: Reobserve and audit; revise thresholds and messages from that audit rather than from mentor impressions alone.
+diagnoses:
+- observation: No activity for the agreed number of days early in the course
+  rivals:
+  - unclear what to do next
+  - too little time this week
+  - content difficulty
+  - reconsidering the course
+  discriminating: 'Short message asking which of: unclear what to do next, too little time this week, content difficulty,
+    reconsidering the course; check whether the learner ever started a first task.'
+  source:
+    anchor: Sequence and conditional policy
+    quote: 'Short message asking which of: unclear what to do next, too little time this week, content difficulty, reconsidering
+      the course; check whether the learner ever started a first task.'
+- observation: Steady activity but repeated failed attempts on one assessment
+  rivals:
+  - content difficulty
+  - answer-guessing
+  - a strategy problem
+  discriminating: Look at what the attempts got wrong; ask the learner to explain their approach to one item.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Look at what the attempts got wrong; ask the learner to explain their approach to one item.
+- observation: Heavy use of an AI tutor, requests shifting toward "just give the answer"
+  rivals:
+  - assisted performance exceeds unaided learning
+  - the learner needs content help
+  - the learner is seeking answer verification
+  discriminating: Ask the learner to solve one comparable item without the tool; compare with assisted performance.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask the learner to solve one comparable item without the tool; compare with assisted performance.
+gaps:
+- 'No validated alert threshold: the page says to write thresholds into programme records before launch.'
+- No tested mentor contact schedule or dose for learners.
+- No tested hand-off rule from automated help to a person.
+- No tested mentor model inside a self-paced competency-based programme.
+- No numerical risk probabilities without a calibrated, subgroup-audited model.
+- No general completion or learning effect for scheduled personal contact; presence evidence is correlational.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an online self-paced adult-workplace course with an available mentor, a missed milestone, performance-task
+    feedback and an independent check.'
+  values:
+    setting: online-self-paced
+    learner_expertise: novice
+    population_band: adult-workplace
+    learner_start: first-submission-missing
+    goal: promotion
+    success_measure: general-achievement
+    judged_work: performance-task
+    mentor_capacity: available
+    signal: missed-milestone
+    help_mode: feedback-type
+    independent_check: independent
+    response_status: no-reply
+  expect:
+    planning-contact: extrapolated
+    scheduled-check-ins: untested-default
+    triggered-specific-outreach: extrapolated
+    human-feedback-performance-work: evidence-supported-in-scope
+    automated-routine-help: excluded
+    repeated-signal-human-return: excluded
+- id: ai-only-brief
+  label: 'Invented opposing test brief: self-paced postsecondary study with automated assessment, high AI-help use, no available
+    mentor and no independent check.'
+  values:
+    setting: online-self-paced
+    learner_expertise: intermediate
+    population_band: postsecondary
+    learner_start: active
+    goal: finishing-quickly
+    success_measure: persistence
+    judged_work: automated-assessment
+    mentor_capacity: limited
+    signal: high-AI-use
+    help_mode: technology-tool
+    independent_check: unknown
+    response_status: replied
+  expect:
+    planning-contact: refuse
+    scheduled-check-ins: refuse
+    triggered-specific-outreach: refuse
+    human-feedback-performance-work: refuse
+    automated-routine-help: refuse
+    repeated-signal-human-return: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the setting, learner state, goal, outcome, capacity, signal and help conditions.
+  values: {}
+  expect:
+    planning-contact: elicit
+    scheduled-check-ins: elicit
+    triggered-specific-outreach: elicit
+    human-feedback-performance-work: elicit
+    automated-routine-help: elicit
+    repeated-signal-human-return: elicit
+- id: no-capacity-brief
+  label: Invented test brief where outreach is requested but no mentor capacity is available.
+  values:
+    setting: online-self-paced
+    learner_expertise: novice
+    population_band: adult-workplace
+    learner_start: inactive
+    goal: credential
+    success_measure: persistence
+    judged_work: performance-task
+    mentor_capacity: limited
+    signal: inactivity
+    help_mode: feedback-type
+    independent_check: independent
+    response_status: repeated-signal
+  expect:
+    planning-contact: refuse
+    scheduled-check-ins: refuse
+    triggered-specific-outreach: refuse
+    human-feedback-performance-work: refuse
+    automated-routine-help: refuse
+    repeated-signal-human-return: refuse

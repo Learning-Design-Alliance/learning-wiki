@@ -1,0 +1,502 @@
+# Contract view of principles/talking-and-writing-means-to-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--talking-and-writing-means-to-learning
+view: principle/talking-and-writing-means-to-learning
+role: principle
+revision: 551f581adb9ec518b203f4ddf2ffd8e2ea288ad2
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - information-only
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    source:
+      anchor: Fitting the design to a situation
+      quote: What the talk and writing are for. Understanding a text or concept, reasoning, willingness to speak and accurate
+        language are different targets.
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `novice` in the target language, or have low literacy
+  learner_language:
+    dimension: learner-state
+    premise: context
+    field: learner_start
+    local: true
+    domain:
+    - target-language-ready
+    - needs-first-language-or-writing-planning
+    source:
+      anchor: Conditional relationship
+      quote: a learner who cannot yet say it needs frames, first-language use or writing first
+  speaking_confidence:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - confident
+    - anxious-or-low-confidence
+    source:
+      anchor: Fitting the design to a situation
+      quote: The learners' language and confidence
+  speaking_norm:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - safe
+    - not-safe
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Make speaking safe before asking for it.
+  class_size:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - small
+    - large-30-or-more
+    source:
+      anchor: Fitting the design to a situation
+      quote: One teacher, a large class (30 or more)
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: in what room or channel
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - conceptual-understanding
+    - motivation-affect
+    - immediate-performance
+    - delayed-retention
+    - skill-performance
+    source:
+      anchor: Conditional relationship
+      quote: better understanding afterwards (`conceptual-understanding`, text comprehension), and more willingness to speak
+        in class (`motivation-affect`)
+  assessment_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Observation, state and explanation
+      quote: later, how they did on a task that needs the content unaided
+constraints:
+  purposeful-content-work:
+    kind: normative
+    require:
+      slot: goal
+      in:
+      - concept
+      - principle
+      - complex-skill
+    source:
+      anchor: Conditional relationship
+      quote: move time from teacher talk to learner talk and writing, but plan what the talk and writing must do with the
+        content
+  safe-speaking:
+    kind: normative
+    require:
+      slot: speaking_norm
+      in:
+      - safe
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Make speaking safe before asking for it.
+actions:
+  safe-low-stakes-speaking:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      slot: speaking_confidence
+      in:
+      - anxious-or-low-confidence
+    observation:
+      reads:
+      - speaking_confidence
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: Learners are anxious or low in confidence about speaking
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 'start with low-stakes talk: pairs before groups, groups before the whole class, and short games or role-play
+        where an error costs nothing'
+    evidence:
+    - claim: games-reduce-speaking-stress-improve-skills
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - motivation-affect
+        - skill-performance
+    - claim: speaking-practice-reduced-flca-increased-self-efficacy
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - motivation-affect
+    next_observation: Compare the same learner in pairs and in writing.
+  short-teacher-explanation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      slot: goal
+      in:
+      - information-only
+      - verbal-association
+      - procedure
+    observation:
+      reads:
+      - goal
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: Goal is information learners lack (facts, a procedure to follow), not understanding
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep a clear, short teacher explanation as the main move
+    evidence:
+    - claim: discussion-promotes-more-active-thought-than-lecture
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: goal
+        in:
+        - information-only
+    next_observation: Give one 3–5 minute pair talk or written summary per 10–15 minutes of explanation.
+  accountable-content-talk:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: goal
+        in:
+        - concept
+        - principle
+        - complex-skill
+      - slot: learner_language
+        in:
+        - target-language-ready
+        - needs-first-language-or-writing-planning
+    history_dependent: true
+    observation:
+      reads:
+      - goal
+      - learner_language
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: whether a turn gave a reason, a comparison or a reference to the text
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Ask open questions that require a reason, a comparison, a prediction or evidence from the text
+    evidence:
+    - claim: structured-discussion-methods-improve-comprehension
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+    - claim: discussion-promotes-more-active-thought-than-lecture
+      marker: +M
+      anchor: Conditional relationship
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+    next_observation: Count reasons, comparisons and references to the text, not only minutes of talk.
+  short-frequent-writing:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: goal
+        in:
+        - concept
+        - principle
+        - complex-skill
+      - slot: outcome
+        in:
+        - conceptual-understanding
+        - immediate-performance
+        - delayed-retention
+    observation:
+      reads:
+      - goal
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: what each learner wrote
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Two or three times a week, give 5–10 minutes of low-stakes writing
+    evidence:
+    - claim: writing-to-learn-improves-understanding
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+        - immediate-performance
+    - claim: writing-improves-mathematical-understanding
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+    next_observation: Record what the writing shows and judge understanding on an unaided task.
+  every-learner-turn:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: class_size
+      in:
+      - large-30-or-more
+    observation:
+      reads:
+      - class_size
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: One teacher, a large class (30 or more)
+    source:
+      anchor: Fitting the design to a situation
+      quote: Every learner talks to a partner before anyone speaks to the class
+    next_observation: Collect one written sentence from everyone at the end, and read a sample, not all.
+  teach-another-learner:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      slot: goal
+      in:
+      - concept
+      - principle
+      - complex-skill
+    observation:
+      reads:
+      - goal
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: how they did on a task that needs the content unaided
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: give a task in which they explain it to someone who does not know it
+    evidence:
+    - claim: chatgpt-teachable-agent-knowledge-gains
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+        - immediate-performance
+    next_observation: Check what the learner can explain or write without it.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The learner gives an unaided explanation or written account of the content. This is a local criterion, not a mastery
+      certificate.
+    records:
+    - outcome: conceptual-understanding
+      assessment_horizon: delayed
+  continue:
+    kind: continue
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page gives an arc and local transition observations but no general stop rule for repeated talk, writing and re-observation.
+diagnoses:
+- observation: A learner says nothing in whole-class discussion
+  rivals:
+  - Fear of being wrong or laughed at
+  - does not yet have the words in the target language
+  - does not understand the content
+  - a cultural norm about speaking to a teacher
+  discriminating: Compare the same learner in pairs and in writing; ask in the first language or in writing what they would
+    have said; check the content with a written item
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare the same learner in pairs and in writing; ask in the first language or in writing what they would have
+      said; check the content with a written item
+- observation: Lots of talk, little reasoning
+  rivals:
+  - The question can be answered without the content
+  - learners do not know the discussion moves
+  - the talk is recitation the teacher controls
+  discriminating: Change to a question that needs evidence and see whether reasons appear; count teacher-initiated against
+    learner-initiated turns
+  source:
+    anchor: Observation, state and explanation
+    quote: Change to a question that needs evidence and see whether reasons appear; count teacher-initiated against learner-initiated
+      turns
+- observation: Anxiety falls (learners report it, more volunteer) but understanding does not change
+  rivals:
+  - The atmosphere improved and the talk did not do anything with the content
+  - the measure is not aligned with what was discussed
+  discriminating: Look at the reasoning in turns, not their number; use a measure of the content discussed
+  source:
+    anchor: Observation, state and explanation
+    quote: Look at the reasoning in turns, not their number; use a measure of the content discussed
+gaps:
+- No claim tests the whole relationship for second-language or minority learners on an understanding measure.
+- The present evidence establishes no amount of talk time, no ratio of teacher to learner talk and no dose of writing for
+  second-language learners.
+- The minutes and thresholds are untested proposals for a 45–60 minute class.
+- The dose (5–10 minutes, two or three times a week) is a proposal fitted to "short and frequent".
+- No general stop rule is stated for the talk-and-writing loop.
+- 'No claim in this wiki tests the second link: whether lowering speaking anxiety raises participation and whether that raises
+  understanding.'
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a concept lesson for learners ready to use the target language, with a conceptual-understanding
+    outcome and a delayed unaided task.'
+  values:
+    goal: concept
+    learner_language: target-language-ready
+    speaking_confidence: confident
+    speaking_norm: safe
+    class_size: small
+    setting: classroom
+    outcome: conceptual-understanding
+    assessment_horizon: delayed
+  expect:
+    safe-low-stakes-speaking: excluded
+    short-teacher-explanation: excluded
+    accountable-content-talk: extrapolated
+    short-frequent-writing: evidence-supported-in-scope
+    every-learner-turn: excluded
+    teach-another-learner: evidence-supported-in-scope
+- id: information-only-brief
+  label: 'Invented opposing test brief: learners need information or a procedure, and the main outcome is immediate performance.'
+  values:
+    goal: information-only
+    learner_language: target-language-ready
+    speaking_confidence: confident
+    speaking_norm: safe
+    class_size: small
+    setting: classroom
+    outcome: immediate-performance
+    assessment_horizon: immediate
+  expect:
+    short-teacher-explanation: refuse
+    accountable-content-talk: refuse
+    short-frequent-writing: refuse
+    safe-low-stakes-speaking: refuse
+    every-learner-turn: refuse
+    teach-another-learner: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the goal, learner language, confidence, class size, outcome and assessment horizon.
+  values: {}
+  expect:
+    safe-low-stakes-speaking: elicit
+    short-teacher-explanation: elicit
+    accountable-content-talk: elicit
+    short-frequent-writing: elicit
+    every-learner-turn: elicit
+    teach-another-learner: elicit
+- id: anxious-large-class-brief
+  label: 'Invented test brief: an anxious language learner in a class of 30 or more, working toward conceptual understanding.'
+  values:
+    goal: concept
+    learner_language: needs-first-language-or-writing-planning
+    speaking_confidence: anxious-or-low-confidence
+    speaking_norm: safe
+    class_size: large-30-or-more
+    setting: classroom
+    outcome: conceptual-understanding
+    assessment_horizon: delayed
+  expect:
+    safe-low-stakes-speaking: extrapolated
+    short-teacher-explanation: excluded
+    accountable-content-talk: extrapolated
+    short-frequent-writing: evidence-supported-in-scope
+    every-learner-turn: untested-default
+    teach-another-learner: evidence-supported-in-scope

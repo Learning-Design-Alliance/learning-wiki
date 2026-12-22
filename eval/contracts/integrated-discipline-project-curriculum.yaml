@@ -1,0 +1,514 @@
+# Contract view of patterns/integrated-discipline-project-curriculum.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: integrated-discipline-project-curriculum
+view: pattern/integrated-discipline-project-curriculum
+role: operation
+revision: eef3884d39ef71d2772fe2bfbeac7e2c5afd2649
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  artifact_discipline_dependency:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - all-disciplines-needed
+    - one-discipline-droppable
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the artifact needs every named discipline. If one discipline could be dropped without changing the
+        artifact, it is decoration, and the phase should be cut or the artifact changed.
+  learner_expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Preserve unknowns rather than labelling learners `novice` or `advanced`.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`, `workplace`)
+  goal_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - concept
+    - procedure
+    - complex-skill
+    - attitude-motivation
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A `concept` to be related across disciplines, a `procedure` or `skill` to be used in the build, interest, or
+        a product.
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` or `delayed`)
+  discipline_probes:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: an individual probe per discipline
+  artifact_criteria:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - criteria-from-every-discipline
+    - missing-or-single-discipline
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the criteria each discipline will apply to the artifact
+  integration_measure:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: a measure of integration (for example, discourse or a rubric item)
+  phase_dose:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - specified
+    - unspecified
+    source:
+      anchor: Sequence and conditional policy
+      quote: Doses below are **untested proposals**; adjust them to the observations in the table.
+  build_support:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - explicit-discipline-specific
+    - none
+    source:
+      anchor: Sequence and conditional policy
+      quote: explicit, discipline-specific supports available on request
+  build_observation:
+    dimension: diagnosis
+    premise: observation
+    field: rival_explanations
+    local: true
+    domain:
+    - parts-separated
+    - discipline-one-sided
+    - discipline-transfer-failure
+    - no-observation
+    source:
+      anchor: Sequence and conditional policy
+      quote: The artifact looks like separate parts, one per discipline
+entry:
+  all:
+  - slot: artifact_discipline_dependency
+    in:
+    - all-disciplines-needed
+  - slot: discipline_probes
+    in:
+    - present
+constraints:
+  artifact-requires-every-discipline:
+    kind: normative
+    require:
+      slot: artifact_discipline_dependency
+      in:
+      - all-disciplines-needed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: If one discipline could be dropped without changing the artifact, it is decoration, and the phase should be cut
+        or the artifact changed.
+  assessment-requires-individual-probes:
+    kind: normative
+    require:
+      slot: discipline_probes
+      in:
+      - present
+    source:
+      anchor: Sequence and conditional policy
+      quote: Add an individual probe per discipline so the artifact does not stand for every member's understanding.
+actions:
+  anchor-shared-project:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: artifact_discipline_dependency
+        in:
+        - all-disciplines-needed
+      - slot: phase_dose
+        in:
+        - specified
+        - unspecified
+    source:
+      anchor: Sequence and conditional policy
+      quote: Introduce the artifact, product or phenomenon in one session.
+    next_observation: Record what learners say they will need to know.
+  build-discipline-foundations:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: artifact_discipline_dependency
+        in:
+        - all-disciplines-needed
+      - slot: learner_expertise
+        in:
+        - novice
+        - intermediate
+        - advanced
+        - mixed
+        - '?'
+    source:
+      anchor: Sequence and conditional policy
+      quote: Teach each discipline's core concepts and skills in its own short phase, and limit each to what the artifact
+        needs.
+    next_observation: Close each discipline phase with a brief individual probe.
+  integrative-build-with-supports:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - build_observation
+      - build_support
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Make learners say how a decision in one discipline constrains another.
+    guard:
+      all:
+      - slot: artifact_discipline_dependency
+        in:
+        - all-disciplines-needed
+      - slot: build_support
+        in:
+        - explicit-discipline-specific
+      - slot: goal_type
+        in:
+        - concept
+        - complex-skill
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners design and produce the single shared artifact by combining what the phases taught.
+    evidence:
+    - claim: modeling-task-elicits-four-interdisciplinary-processes
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: goal_type
+        in:
+        - concept
+        - complex-skill
+    - claim: focused-task-disciplinary-understanding-drives-design
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: build_support
+        in:
+        - explicit-discipline-specific
+    next_observation: Ask a team where a decision in one discipline changed a decision in another; compare team talk with
+      the artifact.
+  return-to-guided-practice:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - build_observation
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Give an individual item in that discipline outside the project.
+    guard:
+      all:
+      - slot: build_observation
+        in:
+        - discipline-transfer-failure
+      - slot: discipline_probes
+        in:
+        - present
+    source:
+      anchor: Sequence and conditional policy
+      quote: If the item fails, return to guided practice on that discipline before more building.
+    next_observation: Give an individual item in that discipline outside the project.
+  add-prompts-and-shared-variables:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - build_observation
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask a team where a decision in one discipline changed a decision in another
+    guard:
+      all:
+      - slot: build_observation
+        in:
+        - parts-separated
+      - slot: artifact_discipline_dependency
+        in:
+        - all-disciplines-needed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Add prompts and shared variables that tie the parts together.
+    next_observation: Compare team talk with the artifact.
+  cross-disciplinary-assessment:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - artifact_criteria
+      - discipline_probes
+      - integration_measure
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Evaluate it against criteria from each discipline and, where possible, a criterion on how well the disciplines
+          work together.
+    guard:
+      all:
+      - slot: artifact_criteria
+        in:
+        - criteria-from-every-discipline
+      - slot: discipline_probes
+        in:
+        - present
+      - slot: integration_measure
+        in:
+        - present
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners present, test or exhibit the artifact.
+    next_observation: Compare team artifact scores with each member's probe results.
+exits:
+  integrated_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The artifact and individual probes were assessed against criteria from every discipline, with a possible integration
+      criterion. This is a local observation, not evidence that integration occurred.
+    records:
+    - artifact_criteria: criteria-from-every-discipline
+      discipline_probes: present
+  foundations_gap:
+    kind: alternate_route
+    asserts_criterion: false
+    note: A discipline item failed outside the project; return to guided practice before more building.
+  build_gap:
+    kind: continue
+    asserts_criterion: false
+    note: The discipline item passed but the gap is in transfer to the project; add a worked link.
+  insufficient_resources:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Reduce the artifact's scope rather than a discipline's phase.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page gives proposed check-ins and response-dependent actions but no fixed stopping rule for the build or for repeated
+    re-observation.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Evaluate it against criteria from each discipline and, where possible, a criterion on how well the disciplines
+        work together.
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: Feed the results back into the next unit's foundations.
+diagnoses:
+- observation: The artifact looks like separate parts, one per discipline
+  rivals:
+  - learners juxtapose the disciplines rather than merge them
+  - the shared task does not provide sufficient prompts or shared variables
+  - a discipline cannot be used in the build
+  discriminating: Ask a team where a decision in one discipline changed a decision in another; compare team talk with the
+    artifact.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask a team where a decision in one discipline changed a decision in another; compare team talk with the artifact.
+- observation: Artifact scores are strong, individual discipline probes are weak
+  rivals:
+  - the team artifact reflects collective performance rather than individual understanding
+  - one or more learners cannot use a discipline in the build
+  - the artifact was completed without each member learning the disciplines
+  discriminating: Compare team artifact scores with each member's probe results.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Treat the artifact as an observation of the team. Add a short individual task per discipline and reteach. Do not
+      infer individual understanding from a finished product.
+- observation: Learners cannot use a discipline in the build
+  rivals:
+  - the learner lacks disciplinary knowledge or equipment readiness
+  - the learner has the disciplinary knowledge but cannot transfer it to the project
+  discriminating: Give an individual item in that discipline outside the project.
+  source:
+    anchor: Sequence and conditional policy
+    quote: If the item fails, return to guided practice on that discipline before more building. If it passes, the gap is
+      in transfer to the project, so add a worked link.
+- observation: Teams cannot proceed without constant help
+  rivals:
+  - teacher guidance is settling decisions rather than opening disciplinary links
+  - learners lack readiness for the build
+  - the project scope exceeds available support
+  discriminating: Count and categorise teacher interventions during a session.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Count and categorise teacher interventions during a session.
+gaps:
+- The page does not specify a validated dose for the foundation phases or the integrative build.
+- The page does not specify a threshold for judging that disciplines have been integrated.
+- The page does not test the four-phase pattern as a whole.
+- The page does not test the foundations-before-build order as a component.
+- The page does not test an assessment with criteria from every discipline against a single-discipline assessment.
+- The page does not provide a stop rule for repeated build observations.
+- The page does not provide evidence that a finished artifact demonstrates individual understanding.
+- The page does not establish delayed-retention effects.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an elementary classroom with mixed learners, a concept goal, all disciplines needed, individual
+    probes, criteria from every discipline, an integration measure, and explicit build supports.'
+  values:
+    artifact_discipline_dependency: all-disciplines-needed
+    learner_expertise: mixed
+    setting: classroom
+    goal_type: concept
+    outcome_timing: immediate
+    discipline_probes: present
+    artifact_criteria: criteria-from-every-discipline
+    integration_measure: present
+    phase_dose: specified
+    build_support: explicit-discipline-specific
+    build_observation: parts-separated
+  expect:
+    anchor-shared-project: untested-default
+    build-discipline-foundations: untested-default
+    integrative-build-with-supports: extrapolated
+    return-to-guided-practice: excluded
+    add-prompts-and-shared-variables: untested-default
+    cross-disciplinary-assessment: untested-default
+- id: single-discipline-brief
+  label: 'Invented opposing test brief: a classroom project where one discipline can be dropped without changing the artifact.'
+  values:
+    artifact_discipline_dependency: one-discipline-droppable
+    learner_expertise: intermediate
+    setting: classroom
+    goal_type: concept
+    outcome_timing: immediate
+    discipline_probes: present
+    artifact_criteria: criteria-from-every-discipline
+    integration_measure: present
+    phase_dose: specified
+    build_support: explicit-discipline-specific
+    build_observation: parts-separated
+  expect:
+    anchor-shared-project: refuse
+    build-discipline-foundations: refuse
+    integrative-build-with-supports: refuse
+    return-to-guided-practice: refuse
+    add-prompts-and-shared-variables: refuse
+    cross-disciplinary-assessment: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the artifact dependency, learner expertise, setting, goal, probes, criteria, integration
+    measure, dose, supports and build observation.
+  values: {}
+  expect:
+    anchor-shared-project: elicit
+    build-discipline-foundations: elicit
+    integrative-build-with-supports: elicit
+    return-to-guided-practice: elicit
+    add-prompts-and-shared-variables: elicit
+    cross-disciplinary-assessment: elicit
+- id: transfer-failure-brief
+  label: 'Invented test brief: a supported shared build where an individual discipline item fails outside the project.'
+  values:
+    artifact_discipline_dependency: all-disciplines-needed
+    learner_expertise: novice
+    setting: classroom
+    goal_type: complex-skill
+    outcome_timing: immediate
+    discipline_probes: present
+    artifact_criteria: criteria-from-every-discipline
+    integration_measure: present
+    phase_dose: specified
+    build_support: explicit-discipline-specific
+    build_observation: discipline-transfer-failure
+  expect:
+    integrative-build-with-supports: extrapolated
+    return-to-guided-practice: untested-default
+    add-prompts-and-shared-variables: excluded
+    cross-disciplinary-assessment: untested-default

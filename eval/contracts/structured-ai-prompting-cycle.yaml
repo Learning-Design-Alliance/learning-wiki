@@ -1,0 +1,592 @@
+# Contract view of patterns/structured-ai-prompting-cycle.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: structured-ai-prompting-cycle
+view: pattern/structured-ai-prompting-cycle
+role: operation
+revision: c0c94d9ee4ae6191cd1e35b9e88988408eb23628
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - complex-skill
+    - procedure
+    - principle
+    - metacognitive-strategy
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'Designer objective | What the cycle is for: understanding a `concept`, producing a product (an essay, a design,
+        a set of items), learning to prompt as a `skill`, or practising `procedure`s with generated problems.'
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Keep unknowns as unknowns rather than labelling learners `novice` or `advanced`.
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Elements and limits
+      quote: Carrying it to another subject, age or tool is an untested proposal.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`, `workplace`)
+  objective_defined:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - defined
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask for them before prescribing the number of cycles, the criteria or an expected gain.
+  criteria_status:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - written-before-cycle
+    - missing
+    source:
+      anchor: Sequence and conditional policy
+      quote: The learner judges the output against criteria written before the cycle
+  task_evaluable:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the task has something to evaluate against
+  prior_content_knowledge:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    local: true
+    domain:
+    - sufficient-to-judge
+    - insufficient-to-judge
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Where the learner cannot judge, record that as an observation about their knowledge, not as a failure of the
+        step.
+  prompt_support:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - template-and-model
+    - learner-edits-template
+    - learner-chosen
+    - none
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Early: teacher-supplied prompt template, written criteria and a modelled evaluation of one output. Middle: the
+        learner uses the template but writes or edits the criteria. Late: the learner chooses the prompt structure and criteria'
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - conceptual-understanding
+    - skill-performance
+    - immediate-performance
+    - delayed-retention
+    - other
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'The observation that will show it: a prompt scored against a rubric, an explanation or product written without
+        the AI, a new question answered alone'
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: and the horizon (`immediate` or `delayed`).
+  instructor_presence:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - present-between-cycles
+    - absent
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: what the instructor does between cycles
+  cycle_count:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - one
+    - two
+    - repeated-regularly
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: In one lesson, plan two passes through steps 1–4 and one consolidation
+  evaluation_observed:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    local: true
+    domain:
+    - recorded
+    - not-recorded
+    source:
+      anchor: Sequence and conditional policy
+      quote: Record the judgement and the evidence for it before any revision.
+entry:
+  all:
+  - slot: objective_defined
+    in:
+    - defined
+  - slot: task_evaluable
+    in:
+    - true
+  - slot: criteria_status
+    in:
+    - written-before-cycle
+constraints:
+  defined-objective:
+    kind: normative
+    require:
+      slot: objective_defined
+      in:
+      - defined
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask for them before prescribing the number of cycles, the criteria or an expected gain.
+  evaluable-task:
+    kind: normative
+    require:
+      slot: task_evaluable
+      in:
+      - true
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the task has something to evaluate against; a request for a plain fact gives the interrogate, evaluate
+        and refine phases nothing to work on.
+  written-criteria:
+    kind: normative
+    require:
+      slot: criteria_status
+      in:
+      - written-before-cycle
+    source:
+      anchor: Sequence and conditional policy
+      quote: The learner judges the output against criteria written before the cycle
+actions:
+  teach-structured-prompting:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_expertise
+      - prompt_support
+      when: before
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask the learner to write the prompt before opening the tool and to say what they expect back
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - concept
+        - complex-skill
+        - procedure
+        - principle
+        - metacognitive-strategy
+      - slot: prompt_support
+        in:
+        - template-and-model
+        - learner-edits-template
+      - slot: objective_defined
+        in:
+        - defined
+    source:
+      anchor: Fitting the design to a situation
+      quote: Spend the first session on prompt components, with scenario practice and explicit role and delimiter use, before
+        the content task
+    evidence:
+    - claim: pedagogical-prompting-intervention-improves-prompt-writing
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    next_observation: Score the prompt against the template parts; ask the learner what each part is for.
+  structured-prompt-for-concept:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - knowledge_type
+      - criteria_status
+      when: before
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: The learner writes a prompt that states a role for the AI, the task and the constraints
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - concept
+      - slot: criteria_status
+        in:
+        - written-before-cycle
+      - slot: task_evaluable
+        in:
+        - true
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use a theory-guided multi-step prompt rather than open access to the tool
+    evidence:
+    - claim: structured-prompting-improves-open-ended-ai-learning
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        all:
+        - slot: population_band
+          in:
+          - postsecondary
+        - slot: outcome
+          in:
+          - conceptual-understanding
+          - immediate-performance
+    next_observation: A new question answered alone after the cycle.
+  require-evaluation-before-refine:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - evaluation_observed
+      - criteria_status
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Record the judgement and the evidence for it before any revision.
+    guard:
+      all:
+      - slot: criteria_status
+        in:
+        - written-before-cycle
+      - slot: evaluation_observed
+        in:
+        - recorded
+    source:
+      anchor: Sequence and conditional policy
+      quote: Require the evaluation note before the refine step.
+    evidence:
+    - claim: critical-evaluation-of-ai-outputs-increased-unevenly
+      marker: ~M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    next_observation: 'Compare successive prompts: is the content of the request different or only the phrasing?'
+  add-no-ai-refine-step:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - evaluation_observed
+      - outcome
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Check from logs or a screen record whether the learner reread the source or the criteria between rounds.
+    guard:
+      all:
+      - slot: outcome
+        in:
+        - skill-performance
+        - conceptual-understanding
+        - other
+      - slot: evaluation_observed
+        in:
+        - recorded
+    source:
+      anchor: Sequence and conditional policy
+      quote: Add a no-AI step in refine (reread the source, compare with the criteria).
+    evidence:
+    - claim: chatgpt-process-map-loop-metacognitive-disengagement
+      marker: ~M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    next_observation: Check from logs or a screen record whether the learner reread the source or the criteria between rounds.
+  two-passes-and-consolidation:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: cycle_count
+        in:
+        - two
+      - slot: task_evaluable
+        in:
+        - true
+    source:
+      anchor: Sequence and conditional policy
+      quote: In one lesson, plan two passes through steps 1–4 and one consolidation
+    next_observation: A first output to evaluate and a second to compare it with.
+  fade-support:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - prompt_support
+      - evaluation_observed
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Fade only after an observation shows the learner supplying the part unaided.
+    guard:
+      all:
+      - slot: prompt_support
+        in:
+        - template-and-model
+        - learner-edits-template
+      - slot: evaluation_observed
+        in:
+        - recorded
+    source:
+      anchor: Sequence and conditional policy
+      quote: Fade only after an observation shows the learner supplying the part unaided.
+    next_observation: Check for the same drop when the scaffold comes off.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The learner produces the specified outcome at the stated horizon against the written criteria. This does not certify
+      understanding because the learner's prompts looked well formed.
+    records:
+    - criteria_status: written-before-cycle
+      evaluation_observed: recorded
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue to another pass when the cycle is being repeated.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page requires observations of what learners do with the AI's output and does not make prompt form a certification
+      of understanding.
+  decline:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page describes a repeating cycle and says that across a course it should repeat on a regular schedule, but no
+    tested stopping rule or fading schedule is given.
+diagnoses:
+- observation: Learner accepts the first output and moves on
+  rivals:
+  - the learner has no explicit evaluation criterion
+  - the learner cannot judge the output because prior content knowledge is insufficient
+  - the learner is seeking confirmation from the AI
+  discriminating: Ask for the criterion the output was judged against and one thing in it that is wrong or thin.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask for the criterion the output was judged against and one thing in it that is wrong or thin.
+- observation: Revisions change only wording and the output does not improve
+  rivals:
+  - the learner is tuning wording rather than responding to a judgement
+  - the learner lacks content knowledge needed to evaluate the output
+  - the learner did not reread the source or criteria between rounds
+  discriminating: 'Compare successive prompts: is the content of the request different or only the phrasing?'
+  source:
+    anchor: Sequence and conditional policy
+    quote: 'Compare successive prompts: is the content of the request different or only the phrasing?'
+- observation: Many iterations, but the learner's own understanding is unchanged
+  rivals:
+  - iteration count is being mistaken for learning
+  - prompt quality is high but understanding-driven prompting is absent
+  - the learner cannot answer a new question without the AI
+  discriminating: Give a new question to answer alone after the cycle.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Give a new question to answer alone after the cycle.
+gaps:
+- The page leaves the dose and fading policy as an untested design proposal.
+- No claim in the wiki tests the five-phase cycle as a whole.
+- No claim in the wiki isolates the effect of the reflection step.
+- No claim in the wiki tests any number of cycles per lesson.
+- The page gives no stopping threshold for the repeating cycle.
+- The page does not provide a general effect estimate for carrying evidence to another subject, age or tool.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a postsecondary concept lesson with a defined objective, evaluable task, written criteria,
+    recorded evaluation, and a delayed AI-free follow-up.'
+  values:
+    knowledge_type: concept
+    learner_expertise: intermediate
+    population_band: postsecondary
+    setting: classroom
+    objective_defined: defined
+    criteria_status: written-before-cycle
+    task_evaluable: true
+    prior_content_knowledge: sufficient-to-judge
+    prompt_support: template-and-model
+    outcome: conceptual-understanding
+    outcome_timing: delayed
+    instructor_presence: present-between-cycles
+    cycle_count: two
+    evaluation_observed: recorded
+  expect:
+    teach-structured-prompting: evidence-supported-in-scope
+    structured-prompt-for-concept: evidence-supported-in-scope
+    require-evaluation-before-refine: extrapolated
+    add-no-ai-refine-step: extrapolated
+    two-passes-and-consolidation: untested-default
+    fade-support: untested-default
+- id: unstructured-access-brief
+  label: 'Invented opposing test brief: a postsecondary creative-ideation task using an unstructured exploratory pass, with
+    novelty as the watched outcome and no written evaluation criteria.'
+  values:
+    knowledge_type: complex-skill
+    learner_expertise: intermediate
+    population_band: postsecondary
+    setting: online-self-paced
+    objective_defined: defined
+    criteria_status: missing
+    task_evaluable: true
+    prior_content_knowledge: sufficient-to-judge
+    prompt_support: none
+    outcome: other
+    outcome_timing: immediate
+    instructor_presence: absent
+    cycle_count: one
+    evaluation_observed: not-recorded
+  expect:
+    teach-structured-prompting: refuse
+    structured-prompt-for-concept: refuse
+    require-evaluation-before-refine: refuse
+    add-no-ai-refine-step: refuse
+    two-passes-and-consolidation: refuse
+    fade-support: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the objective, task, criteria, learner state, setting, outcome and cycle plan.
+  values: {}
+  expect:
+    teach-structured-prompting: elicit
+    structured-prompt-for-concept: elicit
+    require-evaluation-before-refine: elicit
+    add-no-ai-refine-step: elicit
+    two-passes-and-consolidation: elicit
+    fade-support: elicit
+- id: no-evaluable-task-brief
+  label: Invented test brief where the request is for a plain fact and there is nothing to evaluate against.
+  values:
+    knowledge_type: verbal-association
+    population_band: postsecondary
+    setting: classroom
+    objective_defined: defined
+    criteria_status: written-before-cycle
+    task_evaluable: false
+    prompt_support: template-and-model
+    outcome: immediate-performance
+    outcome_timing: immediate
+  expect:
+    teach-structured-prompting: refuse
+    structured-prompt-for-concept: refuse
+    require-evaluation-before-refine: refuse
+    add-no-ai-refine-step: refuse
+    two-passes-and-consolidation: refuse
+    fade-support: refuse
+criterion:
+  match:
+  - criteria_status
+  - outcome
+  - outcome_timing
+  values:
+    criteria_status:
+    - written-before-cycle
+  source:
+    anchor: Sequence and conditional policy
+    quote: The learner judges the output against criteria written before the cycle

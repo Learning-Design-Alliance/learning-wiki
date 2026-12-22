@@ -1,0 +1,510 @@
+# Contract view of patterns/context-based-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: context-based-learning
+view: pattern/context-based-learning
+role: operation
+revision: 2eb06fd274b425574b3b2150b33399eeb9e6c8ad
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Preserve unknowns rather than labelling learners `novice` or "disengaged".
+  learner_starting_observation:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - recorded
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: What learners can say or do about the context before instruction (a short written list or sketch is the cheapest
+        observation).
+  context_familiarity:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - familiar-to-all
+    - varied-or-unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Whether the context is familiar to each of them.
+  context_source:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - designer-chosen
+    - learner-nominated
+    source:
+      anchor: Sequence and conditional policy
+      quote: Early on, the instructor chooses the context and prompts; later, learners nominate contexts from their own experience.
+  goal_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - principle
+    - procedure
+    - complex-skill
+    - attitude-motivation
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A `concept` or principle to be understood, explained and carried to new situations; a `skill`; appreciation of
+        a local practice.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`, `workplace`)
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: how many sessions and how much time each phase has
+  context_contains_concept:
+    dimension: goal
+    premise: constraint
+    field: knowledge_type
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the context actually contains the concept.
+  transfer_performance:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - passes
+    - fails
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners solve contextual problems but fail the new-context task
+  group_talk:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - reaches-concept
+    - context-only
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Group talk stays on the context (how the dish is made) and never reaches the concept
+  assessment_wording:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - contextualized
+    - decontextualized
+    - mixed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Performance is good in the lesson but falls on a decontextualized test
+  outcome_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` or `delayed`)
+entry:
+  all:
+  - slot: context_contains_concept
+    in:
+    - true
+  - slot: learner_starting_observation
+    in:
+    - recorded
+constraints:
+  concept-must-be-present:
+    kind: normative
+    require:
+      slot: context_contains_concept
+      in:
+      - true
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: If the phenomenon can be explained without it, the exploration phase gives learners nothing to build on.
+  outcome-before-scaling:
+    kind: normative
+    require:
+      slot: learner_starting_observation
+      in:
+      - recorded
+    source:
+      anchor: Fitting the design to a situation
+      quote: Build in the individual outcome measures from the Inputs table before scaling up
+actions:
+  run-untested-five-phase-sequence:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: context_contains_concept
+        in:
+        - true
+      - slot: goal_type
+        in:
+        - concept
+        - principle
+      - slot: learner_starting_observation
+        in:
+        - recorded
+    source:
+      anchor: Description and scope
+      quote: Treat the sequence below as an **untested design proposal**.
+    next_observation: An individual written explanation of the concept in the anchoring context, a problem in a different
+      context answered alone, a delayed version of the same, and the horizon (`immediate` or `delayed`).
+  elicit-learner-context:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      any:
+      - slot: context_familiarity
+        in:
+        - varied-or-unknown
+      - slot: context_source
+        in:
+        - designer-chosen
+    source:
+      anchor: Fitting the design to a situation
+      quote: Elicit the context from learners in Relate instead of choosing it; check relevance with a few learners before
+        the lesson
+    evidence:
+    - claim: familiar-context-better-performance
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: context_familiarity
+        in:
+        - familiar-to-all
+        - varied-or-unknown
+    - claim: six-scholar-critiques-context-needed-for-ols-framework
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: context_source
+        in:
+        - designer-chosen
+        - learner-nominated
+    next_observation: Ask privately what learners know of the context and whether they find it relevant.
+  add-explicit-bridging-step:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - group_talk
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask learners to state, in writing, what the concept says and which part of the context shows it.
+    guard:
+      slot: group_talk
+      in:
+      - context-only
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Add an explicit bridging step: the instructor revoices context statements in the concept''s terms.'
+    evidence:
+    - claim: integrating-everyday-experiences-with-conceptual-knowledge-is-challenging
+      marker: -M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: group_talk
+        in:
+        - context-only
+    next_observation: Ask learners to state, in writing, what the concept says and which part of the context shows it.
+  add-second-context:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - transfer_performance
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Give the same concept in a nearer and a farther context and compare.
+    guard:
+      all:
+      - slot: goal_type
+        in:
+        - concept
+        - principle
+      - slot: transfer_performance
+        in:
+        - fails
+    source:
+      anchor: Sequence and conditional policy
+      quote: Add a second context before the transfer task and make the shared structure explicit.
+    evidence:
+    - claim: transfer-depends-on-context-closeness
+      marker: ~M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: transfer_performance
+        in:
+        - fails
+    next_observation: Compare performance in a nearer and a farther context.
+  offer-alternative-context:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      slot: context_familiarity
+      in:
+      - varied-or-unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Offer an alternative context or ask learners to supply one.
+    evidence:
+    - claim: familiar-context-better-performance
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: context_familiarity
+        in:
+        - familiar-to-all
+        - varied-or-unknown
+    next_observation: Ask privately what they know of it and whether they find it relevant.
+  add-decontextualized-practice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: assessment_wording
+        in:
+        - decontextualized
+        - mixed
+      - slot: goal_type
+        in:
+        - concept
+        - principle
+    source:
+      anchor: Sequence and conditional policy
+      quote: Add practice with the concept stated outside the context.
+    evidence:
+    - claim: learning-conditions-that-promote-transfer
+      marker: ~M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: assessment_wording
+        in:
+        - decontextualized
+        - mixed
+    next_observation: Compare a test item with and without the context wording.
+  individualize-group-evidence:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - group_talk
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Compare individual written explanations with the group's product.
+    guard:
+      slot: group_talk
+      in:
+      - reaches-concept
+      - context-only
+    source:
+      anchor: Sequence and conditional policy
+      quote: Treat group output as an observation of the group only; add an individual explanation task and instructor explanation.
+    next_observation: Compare individual written explanations with the group's product.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: An individual written explanation and a problem in a different context answered alone. This is an observation, not
+      certification that a familiar context has produced understanding.
+    records:
+    - transfer_performance: passes
+      learner_starting_observation: recorded
+  continue:
+    kind: continue
+    asserts_criterion: false
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: The observation that will show it
+  note: No claim in this wiki tests the dose of any phase, and no offered claim gives a duration for any phase.
+diagnoses:
+- observation: Group talk stays on the context and never reaches the concept
+  rivals:
+  - learners lack conceptual knowledge
+  - the instructor has not bridged context statements to the concept
+  - the context does not actually contain the concept
+  discriminating: Ask learners to state, in writing, what the concept says and which part of the context shows it.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask learners to state, in writing, what the concept says and which part of the context shows it.
+- observation: Learners solve contextual problems but fail the new-context task
+  rivals:
+  - the transfer context is too far from the anchoring context
+  - the shared structure was not made explicit
+  - the concept was not sufficiently learned
+  discriminating: Give the same concept in a nearer and a farther context and compare.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Give the same concept in a nearer and a farther context and compare.
+- observation: Learners seem to do well on application problems, but individual explanations are thin
+  rivals:
+  - copying
+  - convergence in the group
+  - understanding
+  discriminating: Compare individual written explanations with the group's product.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Copying, convergence and understanding cannot be told apart from the group product alone.
+gaps:
+- No claim in this wiki tests the five-phase sequence as a whole.
+- No claim in this wiki tests the Cooperate phase as a component.
+- No offered claim gives a duration for any phase.
+- No claim establishes the right distance for transfer contexts.
+- The page leaves the number of transfer contexts and group size to elicitation.
+- The page does not establish that the pattern works for learners or topics other than those in the cited studies.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a concept lesson with a recorded starting observation, a context familiar to all learners,
+    an individual transfer task, and a decontextualized assessment.'
+  values:
+    learner_expertise: novice
+    learner_starting_observation: recorded
+    context_familiarity: familiar-to-all
+    context_source: learner-nominated
+    goal_type: concept
+    setting: classroom
+    duration: single-session
+    context_contains_concept: true
+    transfer_performance: fails
+    group_talk: context-only
+    assessment_wording: decontextualized
+    outcome_horizon: delayed
+  expect:
+    run-untested-five-phase-sequence: untested-default
+    elicit-learner-context: excluded
+    add-explicit-bridging-step: evidence-supported-in-scope
+    add-second-context: evidence-supported-in-scope
+    offer-alternative-context: excluded
+    add-decontextualized-practice: evidence-supported-in-scope
+    individualize-group-evidence: untested-default
+- id: procedure-opposing-brief
+  label: 'Invented opposing test brief: a fixed-step procedure taught in a designer-chosen context.'
+  values:
+    learner_starting_observation: recorded
+    context_familiarity: familiar-to-all
+    context_source: designer-chosen
+    goal_type: procedure
+    setting: classroom
+    duration: single-session
+    context_contains_concept: true
+    transfer_performance: unknown
+    group_talk: reaches-concept
+    assessment_wording: contextualized
+    outcome_horizon: immediate
+  expect:
+    run-untested-five-phase-sequence: excluded
+    elicit-learner-context: evidence-supported-in-scope
+    add-explicit-bridging-step: excluded
+    add-second-context: excluded
+    offer-alternative-context: excluded
+    add-decontextualized-practice: excluded
+    individualize-group-evidence: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the learner observation, context familiarity, goal, setting, context status, transfer
+    result and group observation.
+  values: {}
+  expect:
+    run-untested-five-phase-sequence: elicit
+    elicit-learner-context: elicit
+    add-explicit-bridging-step: elicit
+    add-second-context: elicit
+    offer-alternative-context: elicit
+    add-decontextualized-practice: elicit
+    individualize-group-evidence: elicit

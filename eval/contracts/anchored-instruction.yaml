@@ -1,0 +1,581 @@
+# Contract view of patterns/anchored-instruction.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: anchored-instruction
+view: pattern/anchored-instruction
+role: operation
+revision: 88e423a21675e09466d5e425baaec50a0fd76ceb
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: task-specific starting knowledge (`novice`, `intermediate`, `advanced`, or `?`)
+  age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Age band (`child`, `adolescent`, `adult`)
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - lab
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `workplace-clinical`, ...)
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: duration (`single-session`, `days-weeks`)
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - principle
+    - complex-skill
+    - procedure
+    - verbal-association
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: The concept, principle or complex skill (`concept`, `principle`, `complex-skill`)
+  element_interactivity:
+    dimension: goal
+    premise: context
+    field: element_interactivity
+    domain:
+    - low
+    - high
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: its element interactivity (`low`, `high`, `?`)
+  requires_concept:
+    dimension: goal
+    premise: constraint
+    field: knowledge_type
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether a correct resolution of the anchor's problem actually requires it
+  transfer_goal:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - new-situation
+    - anchor-recall
+    - both
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Separate instruments for use of the concept in a new situation (`near-transfer`, `far-transfer`), `conceptual-understanding`,
+        and recall of the anchor's own details
+  decorative_details:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - present
+    - absent
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: which details in it are deliberately irrelevant (distractors that are part of the task) and which are only decorative
+  individual_response:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - explains-concept-use
+    - retells-anchor
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Reobserve individually in a new situation
+  group_status:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    local: true
+    domain:
+    - stalled
+    - progressing
+    - completed
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Raise support when a learner or group is stuck, lower it when they progress
+constraints:
+  concept-required:
+    kind: normative
+    require:
+      slot: requires_concept
+      in:
+      - true
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check first that the anchor's embedded information is correct, that the problem cannot be resolved by common
+        sense or by reading the story alone
+  individual-transfer-probe:
+    kind: normative
+    require:
+      slot: transfer_goal
+      in:
+      - new-situation
+      - both
+    source:
+      anchor: Fitting the design to a situation
+      quote: Score recall of the anchor separately from use of the concept on a new problem; only the second shows the concept
+        travelled
+actions:
+  present-and-elicit-anchor:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads: []
+      when: during
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Show the scenario and ask each learner (not only the group) what the question is, what they notice and what
+          they need to know.
+    guard:
+      all:
+      - slot: requires_concept
+        in:
+        - true
+      - slot: setting
+        in:
+        - classroom
+        - online-instructor-led
+        - workplace-clinical
+        - mixed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Present the anchor, then elicit individually.
+    next_observation: Record each learner's first framing of the question, relevant information and first action.
+  make-concept-explicit:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: requires_concept
+        in:
+        - true
+    source:
+      anchor: Sequence and conditional policy
+      quote: For task-specific novices on the target concept, make the concept available explicitly
+    evidence:
+    - claim: minimal-guidance-less-effective-for-novices
+      marker: ~S
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    next_observation: Check whether the learner can begin the anchor task using the target concept.
+  isolate-component:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: element_interactivity
+        in:
+        - high
+    source:
+      anchor: Sequence and conditional policy
+      quote: Where the anchor's whole problem is too complex for the learner's current knowledge, consider isolating a component
+        first.
+    evidence:
+    - claim: part-task-practice-reduces-load-for-novices
+      marker: ~M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    next_observation: Observe performance on the isolated component before returning to the whole anchor.
+  guide-contingently:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - group_status
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Raise support when a learner or group is stuck, lower it when they progress, and record each intervention.
+    guard:
+      all:
+      - slot: group_status
+        in:
+        - stalled
+        - progressing
+      - slot: setting
+        in:
+        - classroom
+        - online-instructor-led
+        - workplace-clinical
+        - mixed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Guide the inquiry contingently.
+    evidence:
+    - claim: contingent-scaffolding-improves-learning
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: setting
+        in:
+        - classroom
+        - online-instructor-led
+        - workplace-clinical
+        - mixed
+    next_observation: Record the intervention and whether the learner or group progresses.
+  connect-anchor-to-concept:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: requires_concept
+        in:
+        - true
+      - slot: individual_response
+        in:
+        - retells-anchor
+        - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Debrief the reasoning, name the concept, and show how it maps onto the anchor's specifics
+    evidence:
+    - claim: manipulatives-require-connection-to-concept
+      marker: ~M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: knowledge_type
+        in:
+        - concept
+        - principle
+        - complex-skill
+    next_observation: Ask the learner to state which anchor information the solution uses and why.
+  trim-decorative-details:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: decorative_details
+        in:
+        - present
+      - slot: expertise
+        in:
+        - novice
+    source:
+      anchor: Fitting the design to a situation
+      quote: Trim or play down decorative details; keep only distractors that are part of the task, and prompt for relevance
+        judgements on those
+    evidence:
+    - claim: seductive-details-effect
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    next_observation: Ask which pieces of information the answer depends on.
+  compare-two-situations:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: transfer_goal
+        in:
+        - new-situation
+        - both
+      - slot: requires_concept
+        in:
+        - true
+    source:
+      anchor: Fitting the design to a situation
+      quote: Give a second anchor or case with different surface details and the same concept, and have learners compare the
+        two
+    evidence:
+    - claim: comparing-contrasting-cases-improves-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: transfer_goal
+        in:
+        - new-situation
+        - both
+    next_observation: Score individual use of the concept on the second situation.
+  reobserve-individually:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - individual_response
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Use a problem with different surface details that requires the same concept, scored separately for use of the
+          concept and for recall of the anchor
+    guard:
+      all:
+      - slot: transfer_goal
+        in:
+        - new-situation
+        - both
+      - slot: requires_concept
+        in:
+        - true
+    source:
+      anchor: Sequence and conditional policy
+      quote: Reobserve individually in a new situation.
+    next_observation: Record the individual response at the agreed horizon.
+exits:
+  concept-used-in-new-situation:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The individual response uses the concept in a new situation; this is a local observation, not a certification claim.
+    records:
+    - transfer_goal: new-situation
+      individual_response: explains-concept-use
+  anchor-only-performance:
+    kind: alternate_route
+    asserts_criterion: false
+    note: The learner can retell or use the anchor but the page says the anchor's own details must be scored separately from
+      concept use.
+  unresolved-response:
+    kind: unknown
+    asserts_criterion: false
+  session-ended:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+    note: The page asks for how many sessions there are but does not specify a general stopping threshold.
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Reobserve individually in a new situation.
+  - kind: no-decision-change
+    source:
+      anchor: Sequence and conditional policy
+      quote: If the response disagrees with the expectation, revise the interpretation or the configuration.
+  note: The page gives a response-dependent policy but no general attempt limit or fixed stop rule.
+diagnoses:
+- observation: Learners retell the story but cannot say what the question is
+  rivals:
+  - access to the anchor is blocked by length, language or media
+  - the target concept is not available
+  - the learner does not understand the problem
+  discriminating: Ask for a first decision only, or show a model of a finished answer to a different anchor; re-present the
+    key information in a simpler form.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask for a first decision only, or show a model of a finished answer to a different anchor; re-present the key information
+      in a simpler form.
+- observation: Discussion centres on vivid story details that do not bear on the problem
+  rivals:
+  - decorative details are displacing relevant structure
+  - the details are intended distractors
+  - learners cannot judge relevance
+  discriminating: Ask which pieces of information the answer depends on; check whether those details were intended as distractors
+    or are only decorative.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask which pieces of information the answer depends on; check whether those details were intended as distractors
+      or are only decorative.
+- observation: Group reaches an answer, but individuals cannot explain which concept it uses
+  rivals:
+  - group participation concealed individual nonlearning
+  - the anchor-to-concept mapping is wrong
+  - the concept was not explicitly connected
+  discriminating: Individual explanation, or a changed condition inside the same anchor, matched in demand.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Individual explanation, or a changed condition inside the same anchor, matched in demand.
+- observation: Concept used inside the anchor, but not on a new problem
+  rivals:
+  - knowledge is tied to one concrete representation
+  - the mapping from anchor to concept is incomplete
+  - the new problem introduces a genuinely different demand
+  discriminating: A problem with new surface details and the same concept.
+  source:
+    anchor: Sequence and conditional policy
+    quote: A problem with new surface details and the same concept.
+gaps:
+- No claim recorded here compares anchored instruction with another format, or an anchored problem with the same problem posed
+  plainly.
+- The page does not specify a general attempt limit or fixed stop threshold.
+- The page asks for exactly which prompts, resources, explanations and feedback are planned and when, but does not prescribe
+  their dose.
+- The page does not establish a threshold for judging successful use of the concept in a new situation.
+- The page does not establish whether contingent scaffolding works with groups working in an anchor; it records evidence from
+  one-to-one tutoring.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: novice adolescent learners in a classroom over days-weeks, a high-interactivity concept whose
+    anchor requires the concept, with decorative details and a new-situation goal.'
+  values:
+    expertise: novice
+    age: adolescent
+    setting: classroom
+    duration: days-weeks
+    knowledge_type: concept
+    element_interactivity: high
+    requires_concept: true
+    transfer_goal: new-situation
+    decorative_details: present
+    individual_response: retells-anchor
+    group_status: stalled
+  expect:
+    present-and-elicit-anchor: untested-default
+    make-concept-explicit: evidence-supported-in-scope
+    isolate-component: evidence-supported-in-scope
+    guide-contingently: extrapolated
+    connect-anchor-to-concept: evidence-supported-in-scope
+    trim-decorative-details: evidence-supported-in-scope
+    compare-two-situations: evidence-supported-in-scope
+    reobserve-individually: untested-default
+- id: no-transfer-brief
+  label: 'Invented opposing test brief: advanced adult learners in a workplace-clinical setting, with anchor recall rather
+    than use of the concept in a new situation.'
+  values:
+    expertise: advanced
+    age: adult
+    setting: workplace-clinical
+    duration: single-session
+    knowledge_type: complex-skill
+    element_interactivity: low
+    requires_concept: true
+    transfer_goal: anchor-recall
+    decorative_details: absent
+    individual_response: retells-anchor
+    group_status: completed
+  expect:
+    present-and-elicit-anchor: refuse
+    make-concept-explicit: refuse
+    isolate-component: refuse
+    guide-contingently: refuse
+    connect-anchor-to-concept: refuse
+    trim-decorative-details: refuse
+    compare-two-situations: refuse
+    reobserve-individually: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, context, objective, anchor requirements, outcome and observations.
+  values: {}
+  expect:
+    present-and-elicit-anchor: elicit
+    make-concept-explicit: elicit
+    isolate-component: elicit
+    guide-contingently: elicit
+    connect-anchor-to-concept: elicit
+    trim-decorative-details: elicit
+    compare-two-situations: elicit
+    reobserve-individually: elicit
+- id: anchor-not-required-brief
+  label: Invented opposing test brief where the anchor problem can be solved by common sense or by reading the story alone.
+  values:
+    expertise: intermediate
+    age: adolescent
+    setting: classroom
+    duration: single-session
+    knowledge_type: concept
+    element_interactivity: low
+    requires_concept: false
+    transfer_goal: new-situation
+    decorative_details: absent
+    individual_response: unknown
+    group_status: progressing
+  expect:
+    present-and-elicit-anchor: refuse
+    make-concept-explicit: refuse
+    isolate-component: refuse
+    guide-contingently: refuse
+    connect-anchor-to-concept: refuse
+    trim-decorative-details: refuse
+    compare-two-situations: refuse
+    reobserve-individually: refuse

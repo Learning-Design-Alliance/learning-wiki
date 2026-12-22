@@ -1,0 +1,440 @@
+# Contract view of patterns/prebrief-enact-debrief-simulation-session.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: prebrief-enact-debrief-simulation-session
+view: pattern/prebrief-enact-debrief-simulation-session
+role: operation
+revision: 4f5f1620bbfb9d65ef8c807520eb139aba88fd6b
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Preserve unknowns rather than labelling learners `novice` or `advanced`.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - workplace-clinical
+    - online-instructor-led
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `workplace`, in situ, `online-instructor-led`)
+  objective:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - procedure
+    - concept
+    - complex-skill
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: The `procedure`, `skill`, `concept` or team behaviour the case is built to exercise.
+  outcome_defined:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - performance
+    - self-report
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'Outcome | What will show it: performance on a new case done alone or in a team, a checklist, an observed behaviour
+        in practice, or a self-report.'
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: State the horizon (`immediate` or `delayed`).
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - set
+    - missing
+    source:
+      anchor: Fitting the design to a situation
+      quote: how long the session is and how many learners and facilitators there are
+  support_stage:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - early-course
+    - later-course
+    source:
+      anchor: Sequence and conditional policy
+      quote: Early in a course, give a fuller prebrief with explicit role and communication expectations
+  recording:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - recorded
+    - not-recorded
+    source:
+      anchor: Sequence and conditional policy
+      quote: Record what was done, such as notes, a checklist or video, so the debrief can use observations and not memory.
+entry:
+  all:
+  - slot: objective
+    in:
+    - procedure
+    - concept
+    - complex-skill
+  - slot: outcome_defined
+    in:
+    - performance
+    - self-report
+  - slot: duration
+    in:
+    - set
+constraints:
+  established-brief:
+    kind: normative
+    require:
+      all:
+      - slot: objective
+        in:
+        - procedure
+        - concept
+        - complex-skill
+      - slot: outcome_defined
+        in:
+        - performance
+        - self-report
+      - slot: duration
+        in:
+        - set
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask for them before prescribing phase lengths or debrief models.
+actions:
+  explicit-prebrief:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - novice
+      - slot: support_stage
+        in:
+        - early-course
+        - later-course
+    source:
+      anchor: Sequence and conditional policy
+      quote: Where learners are new to simulation, spell out expectations for roles and for spoken communication.
+    evidence:
+    - claim: presimulation-orientation-novel-learners
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: learner_expertise
+        in:
+        - novice
+    next_observation: Ask a few learners what they took their role and the objective to be.
+  enact-realistic-case:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - objective
+      - recording
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Record what was done, such as notes, a checklist or video, so the debrief can use observations and not memory.
+    guard:
+      all:
+      - slot: objective
+        in:
+        - procedure
+        - complex-skill
+      - slot: outcome_defined
+        in:
+        - performance
+    source:
+      anchor: Sequence and conditional policy
+      quote: Run the case in real time with the [Simulation](../elements/simulation.md) element
+    evidence:
+    - claim: hfs-beats-cbd-simulation-checklist-large-effects
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome_defined
+        in:
+        - performance
+    next_observation: Compare behaviour on a new case done alone or in a team with the recorded performance.
+  structured-reflective-debrief:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - recording
+      - objective
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Let learners say what they saw before the facilitator interprets.
+    guard:
+      all:
+      - slot: objective
+        in:
+        - procedure
+        - concept
+        - complex-skill
+      - slot: outcome_defined
+        in:
+        - performance
+        - self-report
+      - slot: recording
+        in:
+        - recorded
+    source:
+      anchor: Sequence and conditional policy
+      quote: Use the [Debrief](../elements/debrief.md) element in a structured sequence
+    evidence:
+    - claim: structured-debriefing-enhances-sbt-outcomes
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: outcome_defined
+        in:
+        - performance
+    - claim: debrief-reflection-benefited-professional-development
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: outcome_defined
+        in:
+        - self-report
+    next_observation: Ask learners what they would do differently in a new case, and why.
+  second-scenario:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    guard:
+      all:
+      - slot: objective
+        in:
+        - procedure
+        - complex-skill
+      - slot: outcome_defined
+        in:
+        - performance
+    source:
+      anchor: Sequence and conditional policy
+      quote: Optionally, follow the debrief with a second scenario in which learners try the revised approach
+    next_observation: Give a new case alone or as a team; compare behaviour with what was said in the debrief.
+  own-equipment-in-situ:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: setting
+        in:
+        - workplace-clinical
+      - slot: objective
+        in:
+        - procedure
+        - complex-skill
+    source:
+      anchor: Fitting the design to a situation
+      quote: Run in situ with the team's own equipment and use the debrief to surface where the environment was unrealistic
+    evidence:
+    - claim: own-equipment-familiarity-fundamental-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - workplace-clinical
+    - claim: simulation-specific-themes-fidelity-facilitator-roles
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome_defined
+        in:
+        - performance
+        - self-report
+    next_observation: Ask what learners found unrealistic; compare the equipment with what they use in practice.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Performance or observation at the stated horizon shows the stated objective on a new case.
+    records:
+    - outcome_defined: performance
+      timing: immediate
+    - outcome_defined: performance
+      timing: delayed
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: The arc continues from prebrief to enactment to debrief.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page does not specify a performance observation at the stated horizon.
+  declined:
+    kind: decline
+    asserts_criterion: false
+    note: The learner or designer does not proceed with the proposed session.
+loop:
+  budget_slot: duration
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: End by stating a few principles in the learners' own words and the situations where they apply.
+  - kind: budget-or-consent
+    source:
+      anchor: Sequence and conditional policy
+      quote: Keep the prebrief short enough that it does not push the session over the available time.
+  note: The page states a fixed three-phase arc but gives no general attempt limit for repeating scenarios.
+diagnoses:
+- observation: Learners freeze, ask what they are meant to do, or split roles unevenly in the first case
+  rivals:
+  - learners are new to simulation
+  - roles or the objective were not understood
+  - the equipment or situation is unfamiliar
+  discriminating: Ask a few learners what they took their role and the objective to be; check whether anyone has been in a
+    simulation before.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask a few learners what they took their role and the objective to be; check whether anyone has been in a simulation
+      before.
+- observation: Learners praise the session but a later case shows the same errors
+  rivals:
+  - the debrief produced perceived benefit without changed performance
+  - the revised principle was not transferable to the new case
+  - the later case introduced a genuinely different demand
+  discriminating: Give a new case alone or as a team; compare behaviour with what was said in the debrief.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Give a new case alone or as a team; compare behaviour with what was said in the debrief.
+- observation: The debrief lists what went wrong but no principle emerges
+  rivals:
+  - the debrief structure does not fit the objective
+  - learners cannot yet connect actions to underlying principles
+  - the case did not actually exercise the stated objective
+  discriminating: Ask learners what they would do differently in a new case, and why.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask learners what they would do differently in a new case, and why.
+gaps:
+- No claim in this wiki tests the prebrief–enact–debrief arc as a whole.
+- None tests the prebrief as a component against its omission.
+- The dose and support-fading policy below is an untested design proposal.
+- No claim here tests the effect of any phase length or of a given debrief model on later performance.
+- The page gives no general attempt limit for repeating scenarios.
+- The page does not specify a cut score for the stated objective.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: novice learners in a workplace-clinical procedure session, with a performance outcome, a delayed
+    horizon, recording and a set duration.'
+  values:
+    learner_expertise: novice
+    setting: workplace-clinical
+    objective: procedure
+    outcome_defined: performance
+    timing: delayed
+    duration: set
+    support_stage: early-course
+    recording: recorded
+  expect:
+    explicit-prebrief: evidence-supported-in-scope
+    enact-realistic-case: evidence-supported-in-scope
+    structured-reflective-debrief: evidence-supported-in-scope
+    second-scenario: untested-default
+    own-equipment-in-situ: evidence-supported-in-scope
+- id: reflective-opposing-brief
+  label: 'Invented opposing test brief: experienced learners in an online-instructor-led reflective concept session, with
+    a self-report outcome and an immediate horizon.'
+  values:
+    learner_expertise: advanced
+    setting: online-instructor-led
+    objective: concept
+    outcome_defined: self-report
+    timing: immediate
+    duration: set
+    support_stage: later-course
+    recording: not-recorded
+  expect:
+    explicit-prebrief: excluded
+    enact-realistic-case: excluded
+    structured-reflective-debrief: excluded
+    second-scenario: excluded
+    own-equipment-in-situ: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner experience, setting, objective, outcome, horizon and duration.
+  values: {}
+  expect:
+    explicit-prebrief: elicit
+    enact-realistic-case: elicit
+    structured-reflective-debrief: elicit
+    second-scenario: elicit
+    own-equipment-in-situ: elicit
+criterion:
+  match:
+  - objective
+  - outcome_defined
+  - timing
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: 'Outcome | What will show it: performance on a new case done alone or in a team, a checklist, an observed behaviour
+      in practice, or a self-report. State the horizon (`immediate` or `delayed`).'

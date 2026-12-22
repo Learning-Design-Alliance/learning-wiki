@@ -1,0 +1,617 @@
+# Contract view of patterns/elaboration-theory.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: elaboration-theory
+view: pattern/elaboration-theory
+role: operation
+revision: adc801100de9381cad43fd37c993b5cee8e80696
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Prior knowledge here is `novice`, `intermediate` or `advanced` for this content's organisation, not for the wider
+        field.
+  organisation_held:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - full
+    - partial
+    - none
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Record what they place correctly, what they leave out, and whether they hold an organisation already.
+  goal_knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: The knowledge type (`concept`, `principle`, `procedure`; `verbal-association` alone is a poor fit)
+  element_interactivity:
+    dimension: goal
+    premise: context
+    field: element_interactivity
+    domain:
+    - low
+    - high
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the element interactivity of each level (`low` or `high`)
+  task_kind:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - general-ideas
+    - single-details
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: tasks that use the general ideas (explaining, deriving, problem solving) or tasks that rest on single details
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-self-paced`, `online-instructor-led`, `workplace-clinical`
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: duration (`single-session`, `days-weeks`, `term-plus`)
+  teacher_present:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether a teacher is present
+  target_tasks_known:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - known
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask which tasks the learners will face before choosing the epitome's top level
+  epitome_status:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - chosen
+    - missing
+    source:
+      anchor: Sequence and conditional policy
+      quote: Pick the few most general ideas that the tasks learners will later face depend on, and state them as a simplified
+        whole, not a table of contents.
+  persistent_map:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep the epitome as a persistent map on every page, with the current level highlighted
+  synthesis_activity:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - learner-built
+    - teacher-written
+    - none
+    source:
+      anchor: Sequence and conditional policy
+      quote: Ask the learner to mark the new detail on the overview, arrange items into the structure, or explain how the
+        level changes the whole
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - near-transfer
+    - far-transfer
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A representative task scored by an agreed rubric, kept apart from a recall of details; `immediate-performance`,
+        `delayed-retention` and `near-transfer` or `far-transfer` as separate outcomes
+  outcome_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: with the horizon stated
+entry:
+  all:
+  - slot: target_tasks_known
+    in:
+    - known
+  - slot: epitome_status
+    in:
+    - chosen
+  - slot: goal_knowledge_type
+    in:
+    - concept
+    - principle
+    - procedure
+  - slot: task_kind
+    in:
+    - general-ideas
+    - mixed
+constraints:
+  organised-content:
+    kind: normative
+    require:
+      slot: goal_knowledge_type
+      in:
+      - concept
+      - principle
+      - procedure
+    source:
+      anchor: Description and scope
+      quote: for a body of content whose ideas are organised (concepts, principles, procedures that depend on each other)
+  whole-task-route:
+    kind: normative
+    require:
+      slot: goal_knowledge_type
+      in:
+      - concept
+      - principle
+      - procedure
+    source:
+      anchor: Description and scope
+      quote: Where the objective is whole-task performance (`complex-skill`), use 4C/ID and treat its supportive information
+        as the place an elaboration sequence may live.
+  organisation-task-fit:
+    kind: normative
+    require:
+      slot: task_kind
+      in:
+      - general-ideas
+      - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: The organisation helped the tasks that matched the ideas at its top and showed no detected benefit on tasks resting
+        on single details.
+actions:
+  choose-task-matched-epitome:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: target_tasks_known
+        in:
+        - known
+      - slot: task_kind
+        in:
+        - general-ideas
+        - mixed
+      - slot: epitome_status
+        in:
+        - missing
+    source:
+      anchor: Sequence and conditional policy
+      quote: Choose the epitome from the target tasks.
+    next_observation: Ask the learner to sketch the organisation and place two or three specific details in it.
+  elicit-and-present-epitome:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - organisation_held
+      - learner_expertise
+      - element_interactivity
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Use the elicitation in the brief (sketch the organisation, place details).
+    guard:
+      all:
+      - slot: epitome_status
+        in:
+        - chosen
+      - slot: organisation_held
+        in:
+        - partial
+        - none
+    source:
+      anchor: Sequence and conditional policy
+      quote: Elicit, then present the epitome.
+    next_observation: Ask whether the learner can follow the epitome and place a new detail in it.
+  shorten-or-skip-epitome:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    observation:
+      reads:
+      - organisation_held
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: If the learner already explains the whole correctly, shorten the epitome to a check and move to the level they
+          need.
+    guard:
+      slot: organisation_held
+      in:
+      - full
+    source:
+      anchor: Sequence and conditional policy
+      quote: If the learner already explains the whole correctly, shorten the epitome to a check and move to the level they
+        need.
+    next_observation: Ask for an explanation of a relation two levels down.
+  preteach-isolated-elements:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_expertise
+      - element_interactivity
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: If they cannot follow the epitome at all because its ideas interact too much, pre-teach the one or two elements
+          it depends on first
+    guard:
+      all:
+      - slot: element_interactivity
+        in:
+        - high
+      - slot: learner_expertise
+        in:
+        - novice
+    source:
+      anchor: Sequence and conditional policy
+      quote: pre-teach the one or two elements it depends on first
+    evidence:
+    - claim: part-task-practice-reduces-load-for-novices
+      marker: ~M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        all:
+        - slot: learner_expertise
+          in:
+          - novice
+        - slot: element_interactivity
+          in:
+          - high
+    next_observation: Present one isolated idea and ask what it means and how it relates to one other idea.
+  elaborate-one-level:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    guard:
+      all:
+      - slot: epitome_status
+        in:
+        - chosen
+      - slot: duration
+        in:
+        - days-weeks
+        - term-plus
+    source:
+      anchor: Sequence and conditional policy
+      quote: Elaborate one level at a time.
+    next_observation: Ask the learner to mark the new detail on the overview.
+  learner-built-synthesis:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - synthesis_activity
+      - task_kind
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask the learner to mark the new detail on the overview, arrange items into the structure, or explain how the
+          level changes the whole
+    guard:
+      all:
+      - slot: synthesis_activity
+        in:
+        - learner-built
+      - slot: task_kind
+        in:
+        - general-ideas
+        - mixed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Synthesize at the end of each level, with the learner doing it.
+    evidence:
+    - claim: strong-acquisition-tasks-improve-internalization
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: task_kind
+        in:
+        - general-ideas
+    next_observation: Give a task that uses the structure built so far.
+  apply-and-reobserve:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - outcome
+      - outcome_horizon
+      - task_kind
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: After each level or two, give a task that uses the structure built so far.
+    guard:
+      all:
+      - slot: task_kind
+        in:
+        - general-ideas
+        - mixed
+      - slot: outcome_horizon
+        in:
+        - immediate
+        - delayed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Apply, then reobserve.
+    next_observation: Recheck at a stated delay and check detail placed low in the structure separately.
+  persistent-map-synthesis:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+      - slot: teacher_present
+        in:
+        - absent
+      - slot: persistent_map
+        in:
+        - present
+      - slot: synthesis_activity
+        in:
+        - learner-built
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep the epitome as a persistent map on every page, with the current level highlighted; make each synthesis an
+        activity the system checks
+    next_observation: Record whether the learner arranges items into the map or marks the new detail.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A representative task scored by the agreed rubric at the stated horizon; not evidence that the elaboration sequence
+      itself is validated.
+    records:
+    - task_kind: general-ideas
+      outcome_horizon: immediate
+    - task_kind: general-ideas
+      outcome_horizon: delayed
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue to the next level after synthesis and application.
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use another organisation or whole-task pattern when the fit conditions require it.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The observation does not yet separate the rival interpretations.
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: start at the level where explanation fails
+  note: The page gives no general number of levels, attempts or repetitions and does not state a complete stop rule for the
+    sequence.
+diagnoses:
+- observation: Restates the epitome but cannot place a new detail in it
+  rivals:
+  - the overview is held as words, not as a structure
+  - the level is too large or its link to the whole is unstated
+  discriminating: Give the detail and ask which top-level idea it elaborates and why; compare with a detail from the previous
+    level.
+  source:
+    anchor: Sequence and conditional policy
+    quote: 'If both fail, the overview is held as words, not as a structure: add a synthesis task where the learner arranges
+      items into the map. If only the new detail fails, the level may be too large or its link to the whole unstated.'
+- observation: Top-level ideas recalled, lower-level detail lost after a delay
+  rivals:
+  - the detail is restored by a cue from its parent idea
+  - the level needs to be re-taught
+  - loss of low-level detail is the expected direction rather than a sign of failure
+  discriminating: Compare free recall with recall cued by the top-level idea.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare free recall with recall cued by the top-level idea.
+- observation: Cannot follow the epitome itself
+  rivals:
+  - isolated ideas are understood but the integrated epitome is too complex
+  - the prerequisite elements are not understood
+  discriminating: Present one of its ideas on its own; ask what it means and how it relates to one other idea.
+  source:
+    anchor: Sequence and conditional policy
+    quote: If isolated ideas are understood, simplify the epitome or add an analogy; if not, pre-teach the elements first
+- observation: Solves one kind of task but not another
+  rivals:
+  - the organisation favours one kind of task
+  - the learner lacks the general idea needed by the other task
+  discriminating: Give matched tasks of each kind; ask which general idea each draws on.
+  source:
+    anchor: Sequence and conditional policy
+    quote: The organisation may favour one kind of task. Add a second organisation or synthesis that puts the other kind's
+      ideas on top, provisionally.
+gaps:
+- The page does not state a validated epitome size; three to five top-level ideas is labelled an untested proposal.
+- The page gives no general number of elaboration levels, attempts or repetitions.
+- The page does not provide a tested stop threshold for synthesis or application.
+- The page states that no claim tests the elaboration sequence itself against another order.
+- The page does not establish the exact point at which a learner with an existing organisation should begin.
+briefs:
+- id: full-brief
+  label: 'Invented test case: an adult, mixed-prior-knowledge learner studies organised conceptual content online over days-weeks,
+    faces general-idea tasks, lacks a full organisation, and receives learner-built syntheses.'
+  values:
+    learner_expertise: mixed
+    organisation_held: partial
+    goal_knowledge_type: concept
+    element_interactivity: low
+    task_kind: general-ideas
+    setting: online-self-paced
+    duration: days-weeks
+    teacher_present: absent
+    target_tasks_known: known
+    epitome_status: chosen
+    persistent_map: present
+    synthesis_activity: learner-built
+    outcome: near-transfer
+    outcome_horizon: delayed
+  expect:
+    choose-task-matched-epitome: excluded
+    elicit-and-present-epitome: untested-default
+    shorten-or-skip-epitome: excluded
+    preteach-isolated-elements: excluded
+    elaborate-one-level: untested-default
+    learner-built-synthesis: extrapolated
+    apply-and-reobserve: untested-default
+    persistent-map-synthesis: untested-default
+- id: single-detail-opposing-brief
+  label: 'Invented opposing test case: learners face only tasks resting on single details rather than tasks using the general
+    organisation.'
+  values:
+    learner_expertise: intermediate
+    organisation_held: none
+    goal_knowledge_type: concept
+    element_interactivity: low
+    task_kind: single-details
+    setting: classroom
+    duration: days-weeks
+    teacher_present: present
+    target_tasks_known: known
+    epitome_status: missing
+    persistent_map: absent
+    synthesis_activity: teacher-written
+    outcome: immediate-performance
+    outcome_horizon: immediate
+  expect:
+    choose-task-matched-epitome: refuse
+    elicit-and-present-epitome: refuse
+    shorten-or-skip-epitome: refuse
+    preteach-isolated-elements: refuse
+    elaborate-one-level: refuse
+    learner-built-synthesis: refuse
+    apply-and-reobserve: refuse
+    persistent-map-synthesis: refuse
+- id: withheld-brief
+  label: Invented test case withholding the learner organisation, target tasks, knowledge type, setting, epitome, synthesis
+    activity and outcome.
+  values: {}
+  expect:
+    choose-task-matched-epitome: elicit
+    elicit-and-present-epitome: elicit
+    shorten-or-skip-epitome: elicit
+    preteach-isolated-elements: elicit
+    elaborate-one-level: elicit
+    learner-built-synthesis: elicit
+    apply-and-reobserve: elicit
+    persistent-map-synthesis: elicit
+criterion:
+  match:
+  - task_kind
+  - outcome
+  - outcome_horizon
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: A representative task scored by an agreed rubric, kept apart from a recall of details; `immediate-performance`,
+      `delayed-retention` and `near-transfer` or `far-transfer` as separate outcomes, with the horizon stated.

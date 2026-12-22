@@ -1,0 +1,550 @@
+# Contract view of patterns/workshop-model.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: workshop-model
+view: pattern/workshop-model
+role: operation
+revision: 18eb4186ec8388644b1e504fe45444843dbf677b
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  starting_independent_work:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - can-start-and-sustain
+    - cannot-start-or-sustain
+    source:
+      anchor: Fitting the design to a situation
+      quote: given a task and 15 minutes alone, what does a typical learner produce?
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `novice` in the practice (cannot start or sustain a piece alone)
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Undergraduates, or mathematics or science classes
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`, `workplace-clinical`)
+  practice:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    source:
+      anchor: Description and scope
+      quote: building skill in a practice that learners can carry out at their own level
+  objective:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - product-quality
+    - strategy-use
+    - practice-volume
+    - working-habits
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'Which is weighed: the quality of the finished product, use of the taught strategies without prompting, volume
+        of practice, or working habits.'
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - skill-performance
+    - near-transfer
+    - motivation-affect
+    - immediate-performance
+    - delayed-retention
+    source:
+      anchor: Description and scope
+      quote: The intended change is in performing the practice (`skill-performance`, for example writing quality), in using
+        taught strategies without being prompted (`near-transfer`), and in working habits such as setting a goal and revising
+        (`self-regulation`).
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Record which are `immediate` and which `delayed`.
+  adult_conference_time:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - available
+    - scarce
+    source:
+      anchor: Fitting the design to a situation
+      quote: How much adult time there is to confer.
+  strategy_explicit:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    domain:
+    - explicit-instruction
+    - guided-discovery
+    source:
+      anchor: Sequence and conditional policy
+      quote: Teach one strategy explicitly
+  support_policy:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    local: true
+    domain:
+    - matched-and-faded
+    - fixed
+    - absent
+    source:
+      anchor: Choosing configurations from evidence
+      quote: Matching and withdrawing support.
+  work_block:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    local: true
+    domain:
+    - protected
+    - not-protected
+    source:
+      anchor: Sequence and conditional policy
+      quote: Every learner works on their own piece
+  product_whole:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    local: true
+    domain:
+    - whole-task
+    - separated-exercises
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep the work block on the whole piece every day
+constraints:
+  sufficient_independent_capacity:
+    kind: normative
+    require:
+      slot: starting_independent_work
+      in:
+      - can-start-and-sustain
+    source:
+      anchor: Elements and limits
+      quote: learners who cannot yet work alone, and very short periods need other configurations or the adjustments above
+  protected_practice_time:
+    kind: normative
+    require:
+      slot: work_block
+      in:
+      - protected
+    source:
+      anchor: Sequence and conditional policy
+      quote: Every learner works on their own piece
+actions:
+  teach-explicit-strategy:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - strategy_explicit
+      - objective
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: demonstrate it on a model text or problem with a think-aloud, have learners try it once with a partner
+    guard:
+      all:
+      - slot: strategy_explicit
+        in:
+        - explicit-instruction
+      - slot: objective
+        in:
+        - product-quality
+        - strategy-use
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Teach one strategy explicitly: demonstrate it on a model text or problem with a think-aloud'
+    evidence:
+    - claim: strategy-instruction-improves-writing-quality
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: practice
+        in:
+        - complex-skill
+    next_observation: Record whether the learner uses the taught strategy without prompting in the work session and on the
+      unaided end-of-unit piece.
+  protect-active-work:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - work_block
+      when: during
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Every learner works on their own piece
+    guard:
+      all:
+      - slot: work_block
+        in:
+        - protected
+      - slot: population_band
+        in:
+        - postsecondary
+    source:
+      anchor: Choosing configurations from evidence
+      quote: protect the work block, because the amount of class time spent active mattered
+    evidence:
+    - claim: active-learning-improves-exam-performance
+      marker: +S
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        all:
+        - slot: population_band
+          in:
+          - postsecondary
+        - slot: outcome
+          in:
+          - immediate-performance
+    next_observation: Read the unaided performance after the work block rather than treating time spent working as learning.
+  contingent-conference:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - adult_conference_time
+      - support_policy
+      - starting_independent_work
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: ask what the learner is working on, read or watch, name what they are doing well at the task or process level,
+          teach one next step, and write it down
+    guard:
+      all:
+      - slot: adult_conference_time
+        in:
+        - available
+      - slot: support_policy
+        in:
+        - matched-and-faded
+    source:
+      anchor: Sequence and conditional policy
+      quote: the teacher confers with individuals for 3–5 minutes each and pulls one small group of learners who need the
+        same next step
+    evidence:
+    - claim: contingent-scaffolding-improves-learning
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: support_policy
+        in:
+        - matched-and-faded
+    next_observation: At the next conference, record whether the learner used the written next step.
+  fade-to-independent-work:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - support_policy
+      - starting_independent_work
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: a learner leaves a small guided group for independent work once they have used the group's strategy unprompted
+          in two conferences in a row
+    guard:
+      all:
+      - slot: support_policy
+        in:
+        - matched-and-faded
+      - slot: starting_independent_work
+        in:
+        - can-start-and-sustain
+    source:
+      anchor: Choosing configurations from evidence
+      quote: the unit's shift from small groups to independent work is its fade
+    evidence:
+    - claim: fading-support-promotes-transfer-of-responsibility
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - near-transfer
+    next_observation: Check whether the learner uses the strategy unprompted in two conferences in a row.
+  guided-novice-release:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    observation:
+      reads:
+      - starting_independent_work
+      - expertise
+      when: before
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: 'If unstated, ask: given a task and 15 minutes alone, what does a typical learner produce?'
+    guard:
+      all:
+      - slot: starting_independent_work
+        in:
+        - cannot-start-or-sustain
+      - slot: expertise
+        in:
+        - novice
+    source:
+      anchor: Fitting the design to a situation
+      quote: Lengthen the mini-lesson to 15–20 minutes with a guided "we do" before release
+    next_observation: Observe whether the learner can start and sustain the task after the guided try.
+  structure-share:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - outcome
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Two or three learners show what they tried and what it did
+    guard:
+      all:
+      - slot: outcome
+        in:
+        - skill-performance
+        - near-transfer
+      - slot: work_block
+        in:
+        - protected
+    source:
+      anchor: Sequence and conditional policy
+      quote: Give the share a structure (a question to answer, a discourse move to use) rather than open talk
+    evidence:
+    - claim: structured-discussion-methods-improve-comprehension
+      marker: ~M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    next_observation: Record what learners tried, what it did, and whether the teacher named the strategy in their work.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The unaided end-of-unit piece meets the criteria named in the brief; this is a local criterion, not a workshop-model
+      effect.
+    records:
+    - assistance: none
+      outcome_timing: immediate
+  transfer_observed:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The learner uses the taught strategy without prompting in the relevant task.
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: The brief requires another configuration when learners cannot yet work alone.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page gives a progression proposal but does not establish a validated stop rule for the workshop cycle.
+diagnoses:
+- observation: A learner has done little after the first 5–10 minutes
+  rivals:
+  - the learner does not understand the task or the strategy
+  - the work block is about stamina or confidence
+  - the learner cannot start the practice independently
+  discriminating: Ask them to say what they are making and what they will do next.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask them to say what they are making and what they will do next.
+- observation: The work is fluent but unchanged by today's strategy
+  rivals:
+  - the strategy does not fit this piece
+  - the learner did not see that the strategy applies
+  - the learner is already using a stronger strategy
+  discriminating: Ask them to show where they could use it and try it in front of you.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask them to show where they could use it and try it in front of you.
+- observation: Revisions change only surface errors
+  rivals:
+  - the learner cannot judge against the criteria
+  - the learner can judge but does not act
+  - the learner has not learned a revision strategy
+  discriminating: Ask what a reader would find unclear or missing; ask which criterion the piece meets least.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask what a reader would find unclear or missing; ask which criterion the piece meets least.
+gaps:
+- The page does not state a validated dose for the workshop model as a whole.
+- The page does not state a stop threshold for ending the workshop cycle or declaring mastery.
+- The page does not provide a direct comparison of the workshop model with direct instruction or whole-class practice.
+- The page does not establish whether a 3–5 minute classroom conference carries the one-to-one tutoring effect.
+- The page does not state what cost in coverage follows from the workshop structure.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a pre-k-12 classroom writing unit with a product-quality objective, explicit strategy instruction,
+    protected work time, available conference time and matched-and-faded support.'
+  values:
+    starting_independent_work: can-start-and-sustain
+    expertise: mixed
+    population_band: pre-k-12
+    setting: classroom
+    practice: complex-skill
+    objective: product-quality
+    outcome: skill-performance
+    outcome_timing: delayed
+    adult_conference_time: available
+    strategy_explicit: explicit-instruction
+    support_policy: matched-and-faded
+    work_block: protected
+    product_whole: whole-task
+  expect:
+    teach-explicit-strategy: evidence-supported-in-scope
+    protect-active-work: excluded
+    contingent-conference: extrapolated
+    fade-to-independent-work: extrapolated
+    guided-novice-release: excluded
+    structure-share: evidence-supported-in-scope
+- id: advanced-opposing-brief
+  label: 'Invented opposing test brief: an advanced, already fluent postsecondary learner in a problem-solving class, with
+    immediate performance as the outcome and fixed support.'
+  values:
+    starting_independent_work: can-start-and-sustain
+    expertise: advanced
+    population_band: postsecondary
+    setting: classroom
+    practice: complex-skill
+    objective: practice-volume
+    outcome: immediate-performance
+    outcome_timing: immediate
+    adult_conference_time: scarce
+    strategy_explicit: guided-discovery
+    support_policy: fixed
+    work_block: protected
+    product_whole: whole-task
+  expect:
+    teach-explicit-strategy: excluded
+    protect-active-work: evidence-supported-in-scope
+    contingent-conference: excluded
+    fade-to-independent-work: excluded
+    guided-novice-release: excluded
+    structure-share: excluded
+- id: novice-opposing-brief
+  label: 'Invented opposing test brief: novice learners who cannot start or sustain the practice independently, with a product-quality
+    objective and available adult time.'
+  values:
+    starting_independent_work: cannot-start-or-sustain
+    expertise: novice
+    population_band: pre-k-12
+    setting: classroom
+    practice: complex-skill
+    objective: product-quality
+    outcome: skill-performance
+    outcome_timing: delayed
+    adult_conference_time: available
+    strategy_explicit: explicit-instruction
+    support_policy: matched-and-faded
+    work_block: protected
+    product_whole: whole-task
+  expect:
+    teach-explicit-strategy: refuse
+    protect-active-work: refuse
+    contingent-conference: refuse
+    fade-to-independent-work: refuse
+    guided-novice-release: refuse
+    structure-share: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner starting observation, expertise, population, objective, outcome, adult
+    time, strategy, support policy and work-block status.
+  values: {}
+  expect:
+    teach-explicit-strategy: elicit
+    protect-active-work: elicit
+    contingent-conference: elicit
+    fade-to-independent-work: elicit
+    guided-novice-release: elicit
+    structure-share: elicit

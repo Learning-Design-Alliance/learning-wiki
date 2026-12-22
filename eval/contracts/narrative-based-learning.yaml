@@ -1,0 +1,539 @@
+# Contract view of patterns/narrative-based-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: narrative-based-learning
+view: pattern/narrative-based-learning
+role: operation
+revision: 53ec268ed1ffc058f018bc4b105c3fed6f03dbfe
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - known
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What learners can say about the target concepts before any story: a short written explanation or a sketch is
+        the cheapest observation.'
+  background:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Prior instruction, subject background (one offered claim differs by STEM and non-STEM background)
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`)
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    source:
+      anchor: Sequence and conditional policy
+      quote: Doses are untested proposals for a unit of roughly three to five sessions.
+  goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - complex-skill
+    - attitude-motivation
+    - verbal-association
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What the narrative is for: a `concept` to be revised, transfer to new cases, a design `skill`, engagement or
+        attitude, or a visible record of misconceptions.'
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - near-transfer
+    - conceptual-understanding
+    - motivation-affect
+    - immediate-performance
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'The observation that will show it: a concept-by-concept reading of each narrative (what does each character
+        or event stand for?), an individual question on a new case answered alone, a rubric, attitude items, and the horizon
+        (`immediate` or `delayed`).'
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: and the horizon (`immediate` or `delayed`)
+  narrative_form:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - comic
+    - written-story
+    - oral-story
+    - visual-story
+    source:
+      anchor: Description and scope
+      quote: The narrative can be a comic strip, cartoon, illustrated story, science-fiction story, or an oral or visual story.
+  concept_mapping:
+    dimension: goal
+    premise: constraint
+    field: knowledge_type
+    local: true
+    domain:
+    - possible
+    - impossible
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the target concepts can be mapped onto characters, events or relations; a list of facts gives a story
+        nothing to embody.
+  debrief:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - included
+    - omitted
+    source:
+      anchor: Elements and limits
+      quote: the debrief is required, not optional
+  peer_sharing:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - small-groups
+    - whole-class
+    - none
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether sharing is in small groups or whole class
+  authoring_attempts:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - one
+    - two-or-three
+    source:
+      anchor: Sequence and conditional policy
+      quote: Use two or three attempts across the unit, and fade support between them.
+entry:
+  all:
+  - slot: concept_mapping
+    in:
+    - possible
+  - slot: debrief
+    in:
+    - included
+constraints:
+  canonical-debrief-required:
+    kind: normative
+    require:
+      slot: debrief
+      in:
+      - included
+    source:
+      anchor: Elements and limits
+      quote: the debrief is required, not optional
+  concept-mapping-required:
+    kind: normative
+    require:
+      slot: concept_mapping
+      in:
+      - possible
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the target concepts can be mapped onto characters, events or relations; a list of facts gives a story
+        nothing to embody.
+actions:
+  narrative-instruction-for-transfer:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - goal
+      - outcome
+      - horizon
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: The goal is `concept` transfer to new cases
+    guard:
+      all:
+      - slot: goal
+        in:
+        - concept
+      - slot: outcome
+        in:
+        - near-transfer
+      - slot: setting
+        in:
+        - classroom
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep narrative and add an individual new-case question after the debrief.
+    evidence:
+    - claim: narrative-instruction-higher-transfer-biology
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: setting
+        in:
+        - classroom
+    - claim: narrative-instruction-higher-transfer-biology
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - near-transfer
+    next_observation: an individual new-case question after the debrief
+  direct-explanation-for-recall:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - goal
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: If the brief says…
+    guard:
+      slot: goal
+      in:
+      - verbal-association
+    source:
+      anchor: Fitting the design to a situation
+      quote: Do not use the unit for this; use direct explanation and retrieval.
+    evidence:
+    - claim: narrative-expository-no-recall-understanding-difference
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: goal
+        in:
+        - verbal-association
+    next_observation: a retrieval check of facts or definitions
+  scaffolded-narrative-construction:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    observation:
+      reads:
+      - learner_start
+      - authoring_attempts
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: They are the first observation of whether learners read the concepts into the story or only the plot.
+    guard:
+      all:
+      - slot: learner_start
+        in:
+        - known
+        - unknown
+      - slot: authoring_attempts
+        in:
+        - two-or-three
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners author their own narrative that externalizes the concepts. Use two or three attempts across the unit,
+        and fade support between them.
+    next_observation: At each attempt, ask for a short note saying what each character or event stands for.
+  exemplar-and-analysis:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: narrative_form
+        in:
+        - comic
+        - written-story
+        - oral-story
+        - visual-story
+      - slot: concept_mapping
+        in:
+        - possible
+    source:
+      anchor: Sequence and conditional policy
+      quote: Present one worked story, comic or cartoon in which the target concepts play out as characters, events or plot
+    next_observation: Collect the written answers.
+  concept-first-peer-critique:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - peer_sharing
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Record how groups were formed.
+    guard:
+      slot: peer_sharing
+      in:
+      - small-groups
+      - whole-class
+    source:
+      anchor: Sequence and conditional policy
+      quote: Put concept accuracy first in the rubric and require each reviewer to name the concept a scene conveys.
+    evidence:
+    - claim: peer-comments-shaped-visual-narratives
+      marker: +W
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: peer_sharing
+        in:
+        - small-groups
+    next_observation: Tally critique comments by criterion.
+  canonical-concept-debrief:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - debrief
+      - outcome
+      - horizon
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: If the individual follow-up disagrees with how good the narratives looked, revise the prompts, scaffolds or
+          debrief rather than the interpretation.
+    guard:
+      all:
+      - slot: debrief
+        in:
+        - included
+      - slot: outcome
+        in:
+        - conceptual-understanding
+        - near-transfer
+    source:
+      anchor: Sequence and conditional policy
+      quote: Run a whole-group discussion that connects sampled student narratives to the canonical concepts, names the misconceptions
+        that appeared and states the concept in its standard form.
+    next_observation: Follow with a new question or short explanation answered alone, at the stated horizon.
+exits:
+  concept-follow-up-checked:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local observation based on the individual follow-up, not evidence that learner-authored narrative as a whole improves
+      learning.
+    records:
+    - outcome: near-transfer
+      horizon: delayed
+  revise-and-reobserve:
+    kind: continue
+    asserts_criterion: false
+    note: Revise the prompts, scaffolds or debrief and collect another individual observation.
+  unsupported-goal:
+    kind: alternate_route
+    asserts_criterion: false
+    note: The page says the pattern will not suit procedural fluency or recall goals.
+  incomplete-follow-up:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  budget_slot: authoring_attempts
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Follow with a new question or short explanation answered alone, at the stated horizon.
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: If the individual follow-up disagrees with how good the narratives looked, revise the prompts, scaffolds or debrief
+        rather than the interpretation.
+  note: The page gives two or three proposed authoring attempts but does not state a complete stopping rule for the whole
+    routine.
+diagnoses:
+- observation: A story is vivid but contains no target concept
+  rivals:
+  - the author thought of the figures as people rather than as concepts
+  - the concept mapping was not made explicit
+  - the learner does not yet understand the target relation
+  discriminating: Ask the author what each character and event stands for.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask the author what each character and event stands for.
+- observation: Narratives look strong but the individual follow-up is weak
+  rivals:
+  - the narrative shows only artefact quality
+  - the learner cannot transfer the concept to a new case
+  - the debrief or prompts did not correct a misconception
+  discriminating: Compare the individual answer to a new case with the narrative.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare the individual answer to a new case with the narrative.
+- observation: Learners call the activity a waste of time or out of place
+  rivals:
+  - the activity's purpose is unclear
+  - the narrative form is not valued by learners
+  - the concept link is not visibly assessed
+  discriminating: Ask privately what they think the activity is for and what would make it useful.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask privately what they think the activity is for and what would make it useful.
+gaps:
+- No claim tests the whole routine, student authoring of narratives as a component, or scaffold fading across successive narratives.
+- Doses are untested proposals for a unit of roughly three to five sessions.
+- No claim tests any dose given here against alternatives.
+- The page does not specify a universal cut score for concept accuracy or transfer.
+- The page does not state a complete stopping rule for repeated revision and re-observation.
+- The page does not establish that learner-authored stories transfer better than another production or study task with the
+  same content.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a classroom concept-transfer unit with possible concept mapping, an included canonical debrief,
+    small-group sharing, and two or three authoring attempts.'
+  values:
+    learner_start: known
+    background: mixed
+    setting: classroom
+    duration: days-weeks
+    goal: concept
+    outcome: near-transfer
+    horizon: delayed
+    narrative_form: comic
+    concept_mapping: possible
+    debrief: included
+    peer_sharing: small-groups
+    authoring_attempts: two-or-three
+  expect:
+    narrative-instruction-for-transfer: evidence-supported-in-scope
+    direct-explanation-for-recall: excluded
+    scaffolded-narrative-construction: untested-default
+    exemplar-and-analysis: untested-default
+    concept-first-peer-critique: evidence-supported-in-scope
+    canonical-concept-debrief: untested-default
+- id: recall-opposing-brief
+  label: 'Invented opposing test brief: a unit whose goal is recall of facts or definitions rather than concept transfer.'
+  values:
+    learner_start: known
+    background: novice
+    setting: classroom
+    duration: single-session
+    goal: verbal-association
+    outcome: immediate-performance
+    horizon: immediate
+    narrative_form: written-story
+    concept_mapping: possible
+    debrief: included
+    peer_sharing: none
+    authoring_attempts: one
+  expect:
+    narrative-instruction-for-transfer: excluded
+    direct-explanation-for-recall: evidence-supported-in-scope
+    scaffolded-narrative-construction: excluded
+    exemplar-and-analysis: untested-default
+    concept-first-peer-critique: excluded
+    canonical-concept-debrief: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner starting observation, goal, outcome, context, concept mapping, debrief
+    and authoring schedule.
+  values: {}
+  expect:
+    narrative-instruction-for-transfer: elicit
+    direct-explanation-for-recall: elicit
+    scaffolded-narrative-construction: elicit
+    exemplar-and-analysis: elicit
+    concept-first-peer-critique: elicit
+    canonical-concept-debrief: elicit
+- id: no-debrief-brief
+  label: 'Invented opposing test brief: a concept-transfer narrative activity with no canonical debrief.'
+  values:
+    learner_start: known
+    background: mixed
+    setting: classroom
+    duration: days-weeks
+    goal: concept
+    outcome: near-transfer
+    horizon: delayed
+    narrative_form: comic
+    concept_mapping: possible
+    debrief: omitted
+    peer_sharing: small-groups
+    authoring_attempts: two-or-three
+  expect:
+    narrative-instruction-for-transfer: refuse
+    direct-explanation-for-recall: refuse
+    scaffolded-narrative-construction: refuse
+    exemplar-and-analysis: refuse
+    concept-first-peer-critique: refuse
+    canonical-concept-debrief: refuse
+criterion:
+  match:
+  - goal
+  - outcome
+  - horizon
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: 'What the narrative is for: a `concept` to be revised, transfer to new cases, a design `skill`, engagement or attitude,
+      or a visible record of misconceptions.'

@@ -1,0 +1,510 @@
+# Contract view of principles/scaffolding-and-fading.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--scaffolding-and-fading
+view: principle/scaffolding-and-fading
+role: principle
+revision: 4116685768716cf0515acd35267ab12f41ad5743
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  task_starting_response:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    local: true
+    domain:
+    - novice-for-this-task
+    - not-novice-for-this-task
+    source:
+      anchor: Conditional relationship
+      quote: The learner's task-specific starting response bounds the relationship (`novice` for this task, not for the domain)
+  support_adjustment:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    local: true
+    domain:
+    - contingent
+    - fixed
+    source:
+      anchor: Conditional relationship
+      quote: Contingent means the tutor or system raises support after a failed attempt and lowers it after a success.
+  support_end:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - withdrawn
+    - retained
+    source:
+      anchor: Conditional relationship
+      quote: but can complete it with help, may develop more independent performance when help is contingent and then withdrawn
+  target_performance:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - near-transfer
+    - far-transfer
+    source:
+      anchor: Conditional relationship
+      quote: The expected change is in later unassisted performance on the target task (`immediate-performance`, `delayed-retention`,
+        `near-transfer`)
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Conditional relationship
+      quote: The expected change is in later unassisted performance on the target task
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - lab
+    - classroom
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: the setting (most evidence is one-to-one tutoring or `lab`, little is `classroom`)
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - procedure
+    - complex-skill
+    - concept
+    - principle
+    source:
+      anchor: Conditional relationship
+      quote: the knowledge type (`procedure` and `complex-skill` in the studies below)
+  support_provider:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - tutor
+    - teacher-group
+    - software
+    - ai-tutor
+    source:
+      anchor: Fitting the design to a situation
+      quote: who adjusts the support (a tutor, a teacher with a group, software, an AI tutor)
+  ai_assistance:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - answers
+    - hints-only
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners can use an AI assistant that gives answers
+  unassisted_check:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - scheduled
+    - absent
+    source:
+      anchor: Fitting the design to a situation
+      quote: schedule regular checks with no AI
+  transfer_goal:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - near-transfer
+    - far-transfer
+    source:
+      anchor: Fitting the design to a situation
+      quote: whether near or far transfer is wanted
+constraints:
+  independent-target:
+    kind: normative
+    require:
+      slot: target_performance
+      in:
+      - immediate-performance
+      - delayed-retention
+      - near-transfer
+      - far-transfer
+    source:
+      anchor: Objective and learner-valued goal
+      quote: The designer's objective is usually independent performance on a representative task, at a stated horizon and
+        with stated aids.
+  unassisted-alignment:
+    kind: normative
+    require:
+      slot: unassisted_check
+      in:
+      - scheduled
+    source:
+      anchor: What would revise this model?
+      quote: Assisted performance, unassisted immediate performance, delayed retention, transfer and use in the learner's
+        own setting are separate claims.
+actions:
+  contingent-support:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - task_starting_response
+      when: during
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: start with the least help that might do, raise it after a failed attempt, lower it after a success
+    guard:
+      all:
+      - slot: support_provider
+        in:
+        - tutor
+        - teacher-group
+        - software
+        - ai-tutor
+      - slot: support_adjustment
+        in:
+        - contingent
+      - slot: task_starting_response
+        in:
+        - novice-for-this-task
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Make support contingent: start with the least help that might do, raise it after a failed attempt, lower it
+        after a success'
+    evidence:
+    - claim: contingent-scaffolding-improves-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: target_performance
+        in:
+        - immediate-performance
+        - near-transfer
+    next_observation: Record the step attempted, the help requested or given (record its level), whether the learner applied,
+      copied or ignored that help, and what they did next without it.
+  ai-hints-and-no-ai-checks:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - ai_assistance
+      - unassisted_check
+      when: before
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: schedule regular checks with no AI
+    guard:
+      all:
+      - slot: support_provider
+        in:
+        - ai-tutor
+      - slot: ai_assistance
+        in:
+        - hints-only
+      - slot: unassisted_check
+        in:
+        - scheduled
+    source:
+      anchor: Fitting the design to a situation
+      quote: Bound it to hints, and schedule regular checks with no AI; answers given in practice lowered later unassisted
+        performance
+    evidence:
+    - claim: ai-assistance-impairs-unassisted-fraction-performance-exp1
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: target_performance
+        in:
+        - immediate-performance
+    - claim: genai-supported-performance-independent-divergence
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: target_performance
+        in:
+        - immediate-performance
+    next_observation: Check unassisted performance on the target task.
+  fade-worked-steps:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - task_starting_response
+      when: during
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: Fade worked steps over a series of problems, from complete example to incomplete to independent
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - procedure
+        - complex-skill
+      - slot: support_end
+        in:
+        - withdrawn
+    source:
+      anchor: Fitting the design to a situation
+      quote: Fade worked steps over a series of problems, from complete example to incomplete to independent, instead of fixed
+        example–problem pairs
+    evidence:
+    - claim: fading-support-promotes-transfer-of-responsibility
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: target_performance
+        in:
+        - near-transfer
+    - claim: fading-worked-steps-facilitates-example-to-problem-transition
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: target_performance
+        in:
+        - near-transfer
+    next_observation: Record what the learner did next without the support.
+  fade-with-principle-prompts:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: transfer_goal
+        in:
+        - near-transfer
+        - far-transfer
+      - slot: support_end
+        in:
+        - withdrawn
+    source:
+      anchor: Fitting the design to a situation
+      quote: Pair backward fading with prompts asking learners to name the principle each step uses
+    evidence:
+    - claim: fading-and-principle-prompts-improve-probability-transfer
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: transfer_goal
+        in:
+        - near-transfer
+        - far-transfer
+    next_observation: Check transfer to new problems.
+  check-before-withdrawal:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - support_end
+      when: before
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: Before withdrawing support, ask a learner to do or explain the next step
+    guard:
+      all:
+      - slot: support_provider
+        in:
+        - teacher-group
+      - slot: setting
+        in:
+        - classroom
+    source:
+      anchor: Fitting the design to a situation
+      quote: Before withdrawing support, ask a learner to do or explain the next step
+    evidence:
+    - claim: student-uptake-of-support-predicts-small-group-answer-accuracy
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - classroom
+    next_observation: Record whether the learner applied, copied or ignored the support.
+  optional-support-check:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: task_starting_response
+        in:
+        - not-novice-for-this-task
+      - slot: support_end
+        in:
+        - retained
+    source:
+      anchor: Fitting the design to a situation
+      quote: Make the support optional and record whether accuracy changes
+    next_observation: Record whether support is used and whether accuracy changes.
+exits:
+  independent-performance:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local unassisted-performance criterion, not a general mastery claim.
+    records:
+    - unassisted_check: scheduled
+  continued-support:
+    kind: continue
+    asserts_criterion: false
+  unresolved-diagnosis:
+    kind: unknown
+    asserts_criterion: false
+  alternate-route:
+    kind: alternate_route
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: What would revise this model?
+      quote: The expectation should weaken if contingent support fails to beat fixed or no support on unassisted, aligned
+        outcomes for comparable learners
+  - kind: advance-with-gap
+    source:
+      anchor: What would revise this model?
+      quote: A threshold for withdrawal must be stated before the outcome is seen.
+  note: The page establishes no optimal fading rate and no individual readiness criterion.
+diagnoses:
+- observation: Succeeds with a hint, fails the next comparable step without one
+  rivals:
+  - The hint supplied the reasoning
+  - The learner has the reasoning but cannot yet start unaided
+  - The next step demands something the hint did not cover
+  discriminating: Give a matched step with no hint and ask for the first move and why; then give a minimal prompt (a cue,
+    not the step) and record which level is enough.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a matched step with no hint and ask for the first move and why; then give a minimal prompt (a cue, not the
+      step) and record which level is enough.
+- observation: Answer is correct after support, but the learner cannot explain it
+  rivals:
+  - Copied the support (uptake as copying, not application)
+  - Has a procedure without its rationale
+  - Language or expression barrier
+  discriminating: Ask for an explanation in an accessible mode, and pose a changed case that the copied answer would not solve.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for an explanation in an accessible mode, and pose a changed case that the copied answer would not solve.
+- observation: Performance drops sharply when support is removed
+  rivals:
+  - Support withdrawn before the step could be done unaided
+  - Withdrawal was abrupt and unannounced
+  - The unaided task differs from the supported one
+  discriminating: Check understanding before withdrawing (ask the learner to do or explain the next step); compare a gradual
+    and an abrupt removal on matched tasks if feasible.
+  source:
+    anchor: Observation, state and explanation
+    quote: Check understanding before withdrawing (ask the learner to do or explain the next step); compare a gradual and
+      an abrupt removal on matched tasks if feasible.
+gaps:
+- 'No fading threshold: the page says, "Withdrawing support too early or too late is a hypothesis about failure, not an established
+  threshold."'
+- 'No optimal fading rate: the page states, "It establishes no fading rate and no far-transfer effect."'
+- 'No individual readiness criterion: the page states, "The evidence above establishes no optimal fading rate, no individual
+  readiness criterion and no classroom-scale effect of contingency."'
+- 'No classroom-scale effect of contingency: the page states, "The evidence above establishes no optimal fading rate, no individual
+  readiness criterion and no classroom-scale effect of contingency."'
+briefs:
+- id: full-brief
+  label: 'Invented test case: a novice learner performs a procedure with a tutor, contingent support is withdrawn, and near
+    transfer is checked.'
+  values:
+    task_starting_response: novice-for-this-task
+    support_adjustment: contingent
+    support_end: withdrawn
+    target_performance: near-transfer
+    horizon: delayed
+    setting: lab
+    knowledge_type: procedure
+    support_provider: tutor
+    transfer_goal: near-transfer
+    unassisted_check: scheduled
+  expect:
+    contingent-support: evidence-supported-in-scope
+    ai-hints-and-no-ai-checks: excluded
+    fade-worked-steps: evidence-supported-in-scope
+    fade-with-principle-prompts: evidence-supported-in-scope
+    check-before-withdrawal: excluded
+    optional-support-check: excluded
+- id: ai-answers-brief
+  label: 'Invented opposing test case: an AI tutor gives answers during practice, regular checks with no AI are scheduled,
+    and immediate independent performance is the target.'
+  values:
+    task_starting_response: novice-for-this-task
+    support_adjustment: contingent
+    support_end: withdrawn
+    target_performance: immediate-performance
+    horizon: immediate
+    setting: lab
+    knowledge_type: procedure
+    support_provider: ai-tutor
+    ai_assistance: answers
+    transfer_goal: near-transfer
+    unassisted_check: scheduled
+  expect:
+    contingent-support: evidence-supported-in-scope
+    ai-hints-and-no-ai-checks: excluded
+    fade-worked-steps: extrapolated
+    fade-with-principle-prompts: evidence-supported-in-scope
+    check-before-withdrawal: excluded
+    optional-support-check: excluded
+- id: withheld-brief
+  label: Invented test case withholding the learner's starting response, support policy, support ending, target, setting and
+    outcome horizon.
+  values: {}
+  expect:
+    contingent-support: elicit
+    ai-hints-and-no-ai-checks: elicit
+    fade-worked-steps: elicit
+    fade-with-principle-prompts: elicit
+    check-before-withdrawal: elicit
+    optional-support-check: elicit

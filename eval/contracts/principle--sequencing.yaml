@@ -1,0 +1,479 @@
+# Contract view of principles/sequencing.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--sequencing
+view: principle/sequencing
+role: principle
+revision: d3a3580301de303122737a8b87389f6345b4e553
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: a `novice` on that target, not necessarily in the wider domain
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: Procedural fluency, conceptual understanding and transfer, and telling confusable categories apart are each served
+        by a different order
+  element_interactivity:
+    dimension: goal
+    premise: context
+    field: element_interactivity
+    domain:
+    - low
+    - high
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: How much the parts interact
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - near-transfer
+    - conceptual-understanding
+    - delayed-retention
+    source:
+      anchor: Conditional relationship
+      quote: (`immediate-performance`, `near-transfer`, `conceptual-understanding`)
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: Several order effects show at one test and not at another
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`online-self-paced`, no teacher present'
+  starting_point:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - cannot-perform-early-stage
+    - performs-early-stage
+    source:
+      anchor: Fitting the design to a situation
+      quote: What the learner can already do on this target
+  parts_dependence:
+    dimension: goal
+    premise: context
+    field: element_interactivity
+    local: true
+    domain:
+    - loosely-linked
+    - tightly-dependent
+    source:
+      anchor: Fitting the design to a situation
+      quote: How tightly the parts depend on each other
+  prerequisite_check:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Before the first session of a unit, give three to five items that sample the prerequisites and the first steps
+  unaided_success:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A learner moves to the next stage when they perform the current one unaided on two consecutive items or tasks
+  sequence_choice:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    domain:
+    - worked-examples
+    - example-problem-sequencing
+    - problem-first
+    - interleaving
+    - scaffolding
+    - other
+    source:
+      anchor: Conditional relationship
+      quote: 'What the wiki holds are tests of particular order contrasts: a hierarchical organisation (general ideas above
+        detail) against a single-level one; isolated parts before the whole for absolute novices; a short primer on a system''s
+        parts before the main lesson against none; a worked example before a problem against a problem before an example;
+        problem solving before instruction against instruction before problem solving; and interleaved against blocked examples
+        of categories.'
+entry:
+  all:
+  - slot: prerequisite_check
+    in:
+    - available
+  - slot: unaided_success
+    in:
+    - true
+constraints:
+  no_calendar_move_on:
+    kind: normative
+    require:
+      slot: unaided_success
+      in:
+      - true
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move on by unaided success, not by the calendar
+actions:
+  map-dependencies:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: parts_dependence
+        in:
+        - tightly-dependent
+      - slot: prerequisite_check
+        in:
+        - available
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Map the dependencies before choosing an order.
+    next_observation: Give three to five items that sample the prerequisites and the first steps.
+  skip-mastered-stages:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - starting_point
+      - expertise
+      - prerequisite_check
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Skip the steps a learner already performs unaided; go back to the prerequisite the errors point to.
+    guard:
+      any:
+      - slot: expertise
+        in:
+        - advanced
+      - slot: starting_point
+        in:
+        - performs-early-stage
+    source:
+      anchor: Fitting the design to a situation
+      quote: Skip the early stages; start at the first stage they cannot do unaided
+    evidence:
+    - claim: expertise-reversal-effect
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: expertise
+        in:
+        - advanced
+        - intermediate
+    next_observation: Give a later-stage item in a changed form, unaided.
+  hierarchical-general-ideas-first:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+        - intermediate
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+        - complex-skill
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Open with the few general ideas, then hang detail from them.
+    evidence:
+    - claim: hierarchical-organization-improves-complex-task-performance
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+        - conceptual-understanding
+    - claim: ability-moderates-hierarchical-organization-benefit
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+        - intermediate
+    next_observation: Ask the learner to place a new detail under one of the general ideas and say why.
+  parts-before-whole:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: element_interactivity
+        in:
+        - high
+      - slot: parts_dependence
+        in:
+        - tightly-dependent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: For absolute novices on a task whose parts interact heavily, practise the critical parts first, then join them.
+    evidence:
+    - claim: part-task-practice-reduces-load-for-novices
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    next_observation: Put the isolated parts together in the whole task within the same week.
+  example-before-problem:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - procedure
+      - slot: expertise
+        in:
+        - novice
+      - slot: horizon
+        in:
+        - immediate
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: For a `procedure` with `novice` learners and an immediate test, show a worked example before the first problem
+    evidence:
+    - claim: worked-example-problem-sequences
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    - claim: identical-example-problem-order-advantage-not-detected-at-final-test
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: horizon
+        in:
+        - immediate
+    next_observation: Give the first problem after the worked example and record performance.
+  problem-before-instruction:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+      - slot: expertise
+        in:
+        - intermediate
+        - advanced
+      - slot: outcome
+        in:
+        - conceptual-understanding
+        - near-transfer
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If you put a problem first, keep it short and teach from the attempts.
+    evidence:
+    - claim: productive-failure-improves-conceptual-learning
+      marker: ~S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+        - near-transfer
+    next_observation: Collect their solutions, then teach the canonical method by comparing it with them.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Unaided success on two consecutive items or tasks, including a harder variant.
+    records:
+    - unaided_success: true
+  revise-or-return:
+    kind: continue
+    asserts_criterion: false
+    note: Give one corrective round on the step the error points to and check again.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A learner moves to the next stage when they perform the current one unaided on two consecutive items or tasks
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: otherwise give one corrective round on the step the error points to and check again
+  note: The page gives no general attempt or time limit for corrective rounds.
+diagnoses:
+- observation: Stalls at a new stage after succeeding at the earlier ones
+  rivals:
+  - A prerequisite was not in the map
+  - The new stage combines too many parts at once
+  - The transition did not connect it to the earlier stage
+  discriminating: Give one item from each earlier stage that the new stage rests on, unaided; then a version of the new stage
+    with one part already done for them.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give one item from each earlier stage that the new stage rests on, unaided; then a version of the new stage with
+      one part already done for them.
+- observation: Succeeds on blocked items, fails when categories are mixed
+  rivals:
+  - Has learned each procedure but not when it applies
+  - The categories were mixed before each was recognisable
+  - The mixed items differ in surface features too
+  discriminating: Ask the learner to name the type of each mixed item before solving it; compare naming accuracy with solving
+    accuracy.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the learner to name the type of each mixed item before solving it; compare naming accuracy with solving accuracy.
+gaps:
+- No claim in the wiki tests "order by dependency and readiness" as a general rule against another ordering principle.
+- The page gives no general attempt or time limit for corrective rounds.
+- No claim establishes that a whole unit or course ordered by dependency beats another order.
+- None measures retention of an order effect over weeks.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: novice procedural learners, high-interactivity parts, an immediate performance target and a
+    prerequisite check.'
+  values:
+    expertise: novice
+    knowledge_type: procedure
+    element_interactivity: high
+    outcome: immediate-performance
+    horizon: immediate
+    parts_dependence: tightly-dependent
+    prerequisite_check: available
+    unaided_success: true
+    starting_point: cannot-perform-early-stage
+  expect:
+    map-dependencies: untested-default
+    skip-mastered-stages: excluded
+    hierarchical-general-ideas-first: excluded
+    parts-before-whole: evidence-supported-in-scope
+    example-before-problem: evidence-supported-in-scope
+    problem-before-instruction: excluded
+- id: opposing-brief
+  label: 'Invented opposing test brief: intermediate learners pursuing conceptual understanding and near transfer.'
+  values:
+    expertise: intermediate
+    knowledge_type: concept
+    element_interactivity: low
+    outcome: near-transfer
+    horizon: delayed
+    parts_dependence: loosely-linked
+    prerequisite_check: available
+    unaided_success: true
+    starting_point: performs-early-stage
+  expect:
+    map-dependencies: excluded
+    skip-mastered-stages: evidence-supported-in-scope
+    hierarchical-general-ideas-first: evidence-supported-in-scope
+    parts-before-whole: excluded
+    example-before-problem: excluded
+    problem-before-instruction: evidence-supported-in-scope
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, goal, outcome, horizon, dependence and prerequisite check.
+  values: {}
+  expect:
+    map-dependencies: elicit
+    skip-mastered-stages: elicit
+    hierarchical-general-ideas-first: elicit
+    parts-before-whole: elicit
+    example-before-problem: elicit
+    problem-before-instruction: elicit
+criterion:
+  match:
+  - knowledge_type
+  - horizon
+  - unaided_success
+  source:
+    anchor: Default design, while the relationship is untested
+    quote: A learner moves to the next stage when they perform the current one unaided on two consecutive items or tasks

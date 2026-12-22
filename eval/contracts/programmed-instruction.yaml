@@ -1,0 +1,648 @@
+# Contract view of patterns/programmed-instruction.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: programmed-instruction
+view: pattern/programmed-instruction
+role: operation
+revision: 4dc2ce76cd1656410315d77bc966dc4e4e1fab91
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Use `expertise` values where known (`novice`, `intermediate`, `advanced`)
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - '?'
+    source:
+      anchor: Description and scope
+      quote: The intended change is in recalling facts, applying rules and carrying out procedures (`factual`, `procedure`)
+  answer_structure:
+    dimension: goal
+    premise: constraint
+    field: knowledge_type
+    local: true
+    domain:
+    - checkable-right-answer
+    - open-contested
+    source:
+      anchor: Fitting the design to a situation
+      quote: Whether each step has a checkable right answer
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-self-paced`, `online-instructor-led`, `workplace-clinical`
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: '`single-session` or `days-weeks`'
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      state: assumption
+      note: The page names settings and examples such as classroom, college, upper primary, secondary school and adults in
+        work settings, but does not define a `population_band` variable.
+  starting_observation:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - available
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Before the first frame, a short set of unprompted items from the end of the unit and one or two from its prerequisites.
+  response_mode:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - constructed
+    - selected
+    source:
+      anchor: Sequence and conditional policy
+      quote: Constructed responses (typed or written) for recall; selected responses only where the final task is recognition.
+  feedback_timing:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Description and scope
+      quote: the answer is confirmed or corrected at once
+  pacing:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - self-paced
+    - group-paced
+    source:
+      anchor: Sequence and conditional policy
+      quote: Let the learner go at their own pace inside a dated schedule.
+  dated_schedule:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Sequence and conditional policy
+      quote: each unit has a target date
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - general-achievement
+    - learning-time
+    - persistence
+    - delayed-retention
+    - skill-performance
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: completion (`persistence`) and time to criterion (`learning-time`)
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: and any delayed horizon
+  unit_criterion:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - stated
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the unit criterion (the share correct on the unit check)
+  unit_check:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - unseen-cue-free
+    - seen-or-cued
+    source:
+      anchor: Sequence and conditional policy
+      quote: End each unit with items the learner has not seen in a frame, with no cues
+  branch_history:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - repeated-errors
+    - fast-correct-run
+    source:
+      anchor: Sequence and conditional policy
+      quote: After two errors on frames of the same kind
+  frame_step_size:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - small
+    - large
+    source:
+      anchor: Sequence and conditional policy
+      quote: Step size is untested here
+entry:
+  all:
+  - slot: answer_structure
+    in:
+    - checkable-right-answer
+  - slot: starting_observation
+    in:
+    - available
+  - slot: unit_criterion
+    in:
+    - stated
+constraints:
+  checkable-content:
+    kind: normative
+    require:
+      slot: answer_structure
+      in:
+      - checkable-right-answer
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to well-defined content whose steps have checkable answers.
+  no-open-task-gating:
+    kind: normative
+    require:
+      slot: answer_structure
+      in:
+      - checkable-right-answer
+    source:
+      anchor: Fitting the design to a situation
+      quote: Do not build it from right/wrong frames.
+  dated-self-paced-completion:
+    kind: normative
+    require:
+      all:
+      - slot: pacing
+        in:
+        - self-paced
+      - slot: dated_schedule
+        in:
+        - present
+    source:
+      anchor: Sequence and conditional policy
+      quote: Let the learner go at their own pace inside a dated schedule.
+actions:
+  place-learner:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - starting_observation
+      - expertise
+      when: before
+      reactive: true
+      source:
+        anchor: 'Inputs: establish the design brief'
+        quote: Record each response, whether it was right, and how long it took.
+    guard:
+      all:
+      - slot: starting_observation
+        in:
+        - available
+      - slot: expertise
+        in:
+        - novice
+        - intermediate
+        - advanced
+        - mixed
+        - '?'
+    source:
+      anchor: Sequence and conditional policy
+      quote: A learner who meets the unit criterion on them skips the unit's frames and takes the unit check; a learner who
+        misses a prerequisite starts with its frames.
+    next_observation: Record starting responses, correctness and response time.
+  construct-small-frames:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: answer_structure
+        in:
+        - checkable-right-answer
+      - slot: frame_step_size
+        in:
+        - small
+      - slot: knowledge_type
+        in:
+        - verbal-association
+        - procedure
+        - principle
+    source:
+      anchor: Sequence and conditional policy
+      quote: Each frame presents one piece of information or one step, then asks for a response that uses it.
+    next_observation: Record the frame shown and the learner's response.
+  immediate-corrective-feedback:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - response_mode
+      - feedback_timing
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Require a response before showing the answer, then confirm or correct at once.
+    guard:
+      all:
+      - slot: answer_structure
+        in:
+        - checkable-right-answer
+      - slot: feedback_timing
+        in:
+        - immediate
+    source:
+      anchor: Sequence and conditional policy
+      quote: After an error, show the correct answer and, for a rule, the reason; after a correct answer, a short confirmation
+        is enough.
+    evidence:
+    - claim: feedback-enhances-retrieval-practice
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: outcome_timing
+        in:
+        - delayed
+    next_observation: Record first-attempt accuracy and the response at the stated delayed horizon.
+  branch-on-response:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - branch_history
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Branch on the response.
+    guard:
+      all:
+      - slot: branch_history
+        in:
+        - repeated-errors
+        - fast-correct-run
+      - slot: answer_structure
+        in:
+        - checkable-right-answer
+    source:
+      anchor: Sequence and conditional policy
+      quote: After two errors on frames of the same kind (a proposal), route the learner to remedial frames
+    next_observation: Record branches taken and why.
+  dated-self-pacing:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: pacing
+        in:
+        - self-paced
+      - slot: dated_schedule
+        in:
+        - present
+    source:
+      anchor: Sequence and conditional policy
+      quote: Each learner works through the frames on their own time, but each unit has a target date
+    evidence:
+    - claim: self-paced-mastery-programs-reduce-college-course-completion
+      marker: -M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - persistence
+    next_observation: Record time per session and dates met or missed.
+  unit-gate:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - unit_check
+      - unit_criterion
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: End each unit with items the learner has not seen in a frame, with no cues
+    guard:
+      all:
+      - slot: unit_check
+        in:
+        - unseen-cue-free
+      - slot: unit_criterion
+        in:
+        - stated
+    source:
+      anchor: Sequence and conditional policy
+      quote: Advance at or above the criterion; below it, give corrective frames and a parallel recheck
+    evidence:
+    - claim: mastery-learning-improves-outcomes
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - general-achievement
+    next_observation: Record unseen unit-check items, score and criterion.
+  open-task-alternate:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      slot: answer_structure
+      in:
+      - open-contested
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use frames only for the prerequisite facts and rules; teach the whole task through worked examples, cases or
+        practice with feedback on the reasoning
+    next_observation: Observe performance on the whole task and feedback on the reasoning.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The learner reaches the stated local criterion on unseen, cue-free unit-check items. This is not evidence that programmed
+      instruction itself has been tested.
+    records:
+    - unit_check: unseen-cue-free
+      unit_criterion: stated
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue through frames, response, confirmation or correction, and branching.
+  advanced_at_limit:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+    note: The page states a three-error stopping proposal for remedial frames, but does not establish it as a tested rule.
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Open, ill-structured and whole-task goals need other configurations.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The brief does not establish the criterion, the relevant observation or the outcome.
+loop:
+  budget_slot: duration
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: The unit check, without cues, is at or above the criterion
+  - kind: budget-or-consent
+    source:
+      anchor: Sequence and conditional policy
+      quote: A session ends early when the learner has made three errors on remedial frames for the same step (a proposal)
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: stop, record the step, and have a person look at it before the next session
+  note: The page gives proposed session and error limits, but labels them proposals rather than tested stopping rules.
+diagnoses:
+- observation: Frames answered correctly, unit check failed
+  rivals:
+  - the cues were carrying the answer
+  - the step was learned in the frame's wording only
+  discriminating: Give two unit-check items with the frame's cue restored and two without.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Give two unit-check items with the frame's cue restored and two without.
+- observation: Repeated errors on one kind of frame
+  rivals:
+  - the learner misread the frame
+  - a prerequisite fails
+  - the step is too large
+  discriminating: Ask the learner to say what the frame is asking; give one prerequisite item.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask the learner to say what the frame is asking; give one prerequisite item.
+- observation: Very fast responses
+  rivals:
+  - the learner already knows the step
+  - guessing or clicking through
+  discriminating: Check accuracy on the fast items and give one constructed-response item where the frames used selected responses.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Check accuracy on the fast items and give one constructed-response item where the frames used selected responses.
+- observation: Very slow responses
+  rivals:
+  - careful work
+  - the learner is stuck
+  discriminating: Ask what the learner is doing on a slow frame; compare with their accuracy.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask what the learner is doing on a slow frame; compare with their accuracy.
+gaps:
+- No claim in this wiki tests programmed instruction itself.
+- No claim gives a number for dose and progression across sessions.
+- Step size is untested here.
+- The dated schedule is the claim page's own suggestion, not a tested remedy.
+- No universal threshold is established for two errors or five fast correct responses.
+- The page does not establish whether frames with a response and immediate correction teach more than the same content in
+  other forms.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: adult workplace learners study checkable procedures online over days-weeks, with available
+    placement items, immediate feedback, a dated self-paced schedule, a delayed learning outcome and a stated unseen unit
+    criterion.'
+  values:
+    expertise: mixed
+    knowledge_type: procedure
+    answer_structure: checkable-right-answer
+    setting: online-self-paced
+    duration: days-weeks
+    population_band: adult-workplace
+    starting_observation: available
+    response_mode: constructed
+    feedback_timing: immediate
+    pacing: self-paced
+    dated_schedule: present
+    outcome: learning-time
+    outcome_timing: delayed
+    unit_criterion: stated
+    unit_check: unseen-cue-free
+    branch_history: repeated-errors
+    frame_step_size: small
+  expect:
+    place-learner: untested-default
+    construct-small-frames: untested-default
+    immediate-corrective-feedback: evidence-supported-in-scope
+    branch-on-response: untested-default
+    dated-self-pacing: extrapolated
+    unit-gate: extrapolated
+    open-task-alternate: excluded
+- id: opposing-brief
+  label: 'Invented opposing test brief: an open-ended design goal with no checkable right answer, taught in a single classroom
+    session without a dated self-paced schedule.'
+  values:
+    expertise: advanced
+    knowledge_type: complex-skill
+    answer_structure: open-contested
+    setting: classroom
+    duration: single-session
+    population_band: postsecondary
+    starting_observation: missing
+    response_mode: constructed
+    feedback_timing: immediate
+    pacing: group-paced
+    dated_schedule: absent
+    outcome: skill-performance
+    outcome_timing: immediate
+    unit_criterion: missing
+    unit_check: seen-or-cued
+    frame_step_size: large
+  expect:
+    place-learner: refuse
+    construct-small-frames: refuse
+    immediate-corrective-feedback: refuse
+    branch-on-response: refuse
+    dated-self-pacing: refuse
+    unit-gate: refuse
+    open-task-alternate: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner, content, setting, response, pacing, outcome and criterion.
+  values: {}
+  expect:
+    place-learner: elicit
+    construct-small-frames: elicit
+    immediate-corrective-feedback: elicit
+    branch-on-response: elicit
+    dated-self-pacing: elicit
+    unit-gate: elicit
+    open-task-alternate: elicit
+- id: no-feedback-brief
+  label: 'Invented opposing test brief: checkable factual content with delayed feedback and an immediate-performance outcome.'
+  values:
+    expertise: novice
+    knowledge_type: verbal-association
+    answer_structure: checkable-right-answer
+    setting: classroom
+    duration: single-session
+    population_band: pre-k-12
+    starting_observation: available
+    response_mode: constructed
+    feedback_timing: delayed
+    pacing: group-paced
+    dated_schedule: absent
+    outcome: general-achievement
+    outcome_timing: immediate
+    unit_criterion: stated
+    unit_check: unseen-cue-free
+    branch_history: fast-correct-run
+    frame_step_size: small
+  expect:
+    place-learner: refuse
+    construct-small-frames: refuse
+    immediate-corrective-feedback: refuse
+    branch-on-response: refuse
+    dated-self-pacing: refuse
+    unit-gate: refuse
+    open-task-alternate: refuse
+criterion:
+  match:
+  - target
+  - horizon
+  - unit_check
+  values:
+    unit_check:
+    - unseen-cue-free
+  source:
+    anchor: Sequence and conditional policy
+    quote: End each unit with items the learner has not seen in a frame, with no cues; advance at or above the criterion

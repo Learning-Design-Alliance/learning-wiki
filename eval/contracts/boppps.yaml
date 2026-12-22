@@ -1,0 +1,540 @@
+# Contract view of patterns/boppps.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: boppps
+view: pattern/boppps
+role: operation
+revision: d71eced9edf9ea80f86f3eaf211bf4c19f0a99f8
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_starting_observation:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - known
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: What learners can already do on the session's objectives, ideally from the pre-assessment itself.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - online-self-paced
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`, `workplace`)
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - short
+    - standard
+    - extended
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: session length
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - complex-skill
+    - principle
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: One to three assessable outcomes for the lesson, tagged `concept`, `procedure` or `skill`.
+  learner_valued_goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - exam
+    - procedure
+    - case-handling
+    - unstated
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask what learners want from the session, such as passing an exam, performing a procedure or handling a case.
+  objective_defined:
+    dimension: goal
+    premise: constraint
+    field: knowledge_type
+    local: true
+    domain:
+    - defined
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: One to three assessable outcomes for the lesson
+  assessment_alignment:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - aligned
+    - not-aligned
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that every objective can actually be assessed in the post-assessment slot.
+  outcome_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (end of lesson, end of course or delayed).
+  participatory_activity:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - case
+    - problem
+    - simulation
+    - peer-practice
+    source:
+      anchor: Description and scope
+      quote: The participatory phase is a slot. It can hold a case, a problem, a simulation or peer practice.
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      state: assumption
+      note: The page distinguishes health-professions settings and learners from subjects or populations outside the cited
+        evidence, but does not define the controlled population_band values; this projection names them as a local context
+        parameter.
+  response_collection:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Fitting the design to a situation
+      quote: how responses will be collected for the pre- and post-assessments in this class size and mode
+entry:
+  all:
+  - slot: objective_defined
+    in:
+    - defined
+  - slot: assessment_alignment
+    in:
+    - aligned
+constraints:
+  assessable-objectives:
+    kind: normative
+    require:
+      slot: objective_defined
+      in:
+      - defined
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: An objective that cannot be observed in the time available should be reworded or moved to another session.
+  aligned-post-assessment:
+    kind: normative
+    require:
+      slot: assessment_alignment
+      in:
+      - aligned
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that every objective can actually be assessed in the post-assessment slot.
+actions:
+  run-six-phase-loop:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - learner_starting_observation
+      - objective_defined
+      - assessment_alignment
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Use the result to decide what to explain and how hard the activity should be.
+    guard:
+      all:
+      - slot: objective_defined
+        in:
+        - defined
+      - slot: assessment_alignment
+        in:
+        - aligned
+    source:
+      anchor: Description and scope
+      quote: 'A reusable lesson-level policy that runs one session as a closed loop of six phases: **bridge-in → objectives
+        → pre-assessment → participatory learning → post-assessment → summary**.'
+    next_observation: Record whether learners responded and what they said, then compare the post-assessment with the stated
+      objectives.
+  use-knowledge-configuration:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - concept
+      - slot: setting
+        in:
+        - classroom
+      - slot: population_band
+        in:
+        - postsecondary
+      - slot: outcome_horizon
+        in:
+        - immediate
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use the full six phases and align post-assessment items to the stated objectives
+    evidence:
+    - claim: boppps-improves-knowledge-examination-scores-vs-lbl
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: knowledge_type
+          in:
+          - concept
+        - slot: setting
+          in:
+          - classroom
+        - slot: population_band
+          in:
+          - postsecondary
+    next_observation: Compare knowledge examination performance with the stated objectives.
+  use-skill-configuration:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - procedure
+        - complex-skill
+      - slot: participatory_activity
+        in:
+        - simulation
+        - peer-practice
+    source:
+      anchor: Fitting the design to a situation
+      quote: Fill the participatory phase with simulation or supervised practice, and make the post-assessment a demonstration.
+    evidence:
+    - claim: boppps-improves-skill-scores-vs-lbl
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: knowledge_type
+        in:
+        - procedure
+        - complex-skill
+    - claim: boppps-cbl-dops-five-dimensions-higher
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: participatory_activity
+        in:
+        - simulation
+    next_observation: Observe the demonstration and identify any dimension that did not move.
+  protect-reasoning-assessment:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - principle
+      - slot: assessment_alignment
+        in:
+        - aligned
+    source:
+      anchor: Fitting the design to a situation
+      quote: Do not rely on the phase structure alone; build explicit reasoning tasks into the activity and the post-assessment
+    evidence:
+    - claim: boppps-no-gain-problem-solving-critical-thinking
+      marker: -W
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: knowledge_type
+        in:
+        - principle
+    next_observation: Compare performance on explicit reasoning tasks in the activity and post-assessment.
+  use-workplace-loop:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: setting
+        in:
+        - workplace-clinical
+      - slot: population_band
+        in:
+        - adult-workplace
+    source:
+      anchor: Fitting the design to a situation
+      quote: Run one compact loop per workshop with a clear objective and a closing check
+    evidence:
+    - claim: boppps-workshop-better-trainee-experience
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: setting
+        in:
+        - workplace-clinical
+    next_observation: Record the closing check and trainee experience.
+  use-short-lesson-proposal:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: duration
+        in:
+        - short
+      - slot: objective_defined
+        in:
+        - defined
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep the objective, a one-item pre-assessment, a short activity, and the post-assessment
+    next_observation: Check whether the post-assessment was completed before the available time ended.
+  pilot-outside-evidence:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: population_band
+        in:
+        - pre-k-12
+        - adult-workplace
+        - mixed
+        - unknown
+      - slot: setting
+        in:
+        - online-self-paced
+        - online-instructor-led
+        - mixed
+        - workplace-clinical
+    source:
+      anchor: Fitting the design to a situation
+      quote: Treat the design as a hypothesis, pilot it with a local post-assessment, and compare with the current format
+    next_observation: Collect a local post-assessment and compare with the current format.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The post-assessment shows attainment of the stated objectives. This is a local lesson criterion, not a general guarantee.
+    records:
+    - objective_defined: defined
+      assessment_alignment: aligned
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+  declined:
+    kind: decline
+    asserts_criterion: false
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+  time_expired:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+    note: Time ran out before the post-assessment and summary.
+loop:
+  nontermination_possible: true
+  note: The page gives an untested lesson-level loop but states no general attempt or time limit for repeating it.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Verify the stated objectives with a short quiz, task or demonstration answered individually
+  - kind: budget-or-consent
+    source:
+      anchor: Sequence and conditional policy
+      quote: Time ran out before the post-assessment and summary
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: preview the next step
+diagnoses:
+- observation: Pre-assessment shows a missing prerequisite
+  rivals:
+  - a missing prerequisite
+  - pre-class material was not completed
+  - the pre-assessment did not match the objective
+  discriminating: Ask a few learners what they took a key term to mean. Check whether pre-class material was completed.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask a few learners what they took a key term to mean. Check whether pre-class material was completed.
+- observation: Post-assessment passes on one item format but not on application
+  rivals:
+  - the learner recalls the content but cannot apply it
+  - the item format does not match the objective
+  - the post-assessment sampled too narrowly
+  discriminating: Compare performance across item types.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare performance across item types.
+- observation: Learners say the session was engaging but post-assessment scores are flat
+  rivals:
+  - experience improved without attainment improving
+  - the post-assessment was misaligned
+  - the survey and post-assessment measure different outcomes
+  discriminating: Compare survey ratings with individual post-assessment results.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare survey ratings with individual post-assessment results.
+gaps:
+- 'The page gives no phase-level causal evidence: no claim tests BOPPPS by removing or varying a single phase.'
+- The dose is an untested design proposal.
+- The fading schedule is an untested design proposal.
+- The page does not specify a general stop rule for repeating the lesson loop.
+- The evidence does not establish transfer to other subjects or populations.
+- The evidence does not isolate the effect of the six-phase structure from blended delivery, flipped classroom, case-based
+  learning, simulation or a platform.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a concept lesson in a classroom for postsecondary learners, with defined objectives, aligned
+    assessment and a case activity.'
+  values:
+    learner_starting_observation: known
+    setting: classroom
+    duration: standard
+    knowledge_type: concept
+    learner_valued_goal: exam
+    objective_defined: defined
+    assessment_alignment: aligned
+    outcome_horizon: immediate
+    participatory_activity: case
+    population_band: postsecondary
+    response_collection: available
+  expect:
+    run-six-phase-loop: untested-default
+    use-knowledge-configuration: evidence-supported-in-scope
+    use-skill-configuration: excluded
+    protect-reasoning-assessment: excluded
+    use-workplace-loop: excluded
+    use-short-lesson-proposal: excluded
+    pilot-outside-evidence: excluded
+- id: advanced-reasoning-brief
+  label: 'Invented opposing test brief: a principle and problem-solving lesson where the phase structure is not relied on
+    alone.'
+  values:
+    learner_starting_observation: known
+    setting: classroom
+    duration: standard
+    knowledge_type: principle
+    learner_valued_goal: case-handling
+    objective_defined: defined
+    assessment_alignment: aligned
+    outcome_horizon: immediate
+    participatory_activity: problem
+    population_band: postsecondary
+    response_collection: available
+  expect:
+    run-six-phase-loop: untested-default
+    use-knowledge-configuration: excluded
+    use-skill-configuration: excluded
+    protect-reasoning-assessment: evidence-supported-in-scope
+    use-workplace-loop: excluded
+    use-short-lesson-proposal: excluded
+    pilot-outside-evidence: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the lesson setting, objectives, assessment alignment, activity, outcome horizon and
+    population.
+  values: {}
+  expect:
+    run-six-phase-loop: elicit
+    use-knowledge-configuration: elicit
+    use-skill-configuration: elicit
+    protect-reasoning-assessment: elicit
+    use-workplace-loop: elicit
+    use-short-lesson-proposal: elicit
+    pilot-outside-evidence: elicit
+- id: short-workplace-brief
+  label: 'Invented test brief: a short workplace-clinical training workshop for adult-workplace learners with defined, aligned
+    objectives.'
+  values:
+    learner_starting_observation: known
+    setting: workplace-clinical
+    duration: short
+    knowledge_type: procedure
+    learner_valued_goal: procedure
+    objective_defined: defined
+    assessment_alignment: aligned
+    outcome_horizon: immediate
+    participatory_activity: simulation
+    population_band: adult-workplace
+    response_collection: available
+  expect:
+    run-six-phase-loop: untested-default
+    use-knowledge-configuration: excluded
+    use-skill-configuration: evidence-supported-in-scope
+    protect-reasoning-assessment: excluded
+    use-workplace-loop: evidence-supported-in-scope
+    use-short-lesson-proposal: untested-default
+    pilot-outside-evidence: untested-default
+criterion:
+  match:
+  - knowledge_type
+  - assessment_alignment
+  - outcome_horizon
+  source:
+    anchor: Description and scope
+    quote: The loop is closed because the post-assessment checks the same objectives stated at the start

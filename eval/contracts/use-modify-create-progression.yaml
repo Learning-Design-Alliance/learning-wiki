@@ -1,0 +1,523 @@
+# Contract view of patterns/use-modify-create-progression.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: use-modify-create-progression
+view: pattern/use-modify-create-progression
+role: operation
+revision: 7a25033e059465d399d6a940b0a38d345004e6ee
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - novice
+    - advanced
+    source:
+      state: assumption
+      note: The page asks what learners can already do with the artifact, but does not define the domain values `novice` and
+        `advanced`; these are projection labels for that starting observation.
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - complex-skill
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A `concept` the artifact models, a `procedure` or `skill` of building and changing artifacts, or both.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - online-self-paced
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`)
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - one-or-two-sessions
+    - unit-length
+    source:
+      anchor: Fitting the design to a situation
+      quote: Only one or two sessions
+  help_available:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: what help is available during Modify and Create
+  artifact_type:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - program
+    - simulation
+    - model
+    source:
+      anchor: Description and scope
+      quote: a computational artifact (a program, a simulation or a model)
+  learner_observation:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - can-run
+    - cannot-explain
+    - parameter-only
+    - stalls
+    - heavy-help
+    - unknown
+    source:
+      state: assumption
+      note: The page names observations such as running an artifact, explaining it, making only parameter changes and stalling,
+        but does not define this projection's combined observation variable or domain values.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - new-problem-solved
+    - artifact-rubric
+    - trace-or-explanation
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: a new problem solved alone, a rubric on the created artifact, a trace or explanation written without tool support
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` or `delayed`)
+  create_structure:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - new-structure
+    - relabelled-copy
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the Create problem is new in structure, not a relabelled copy of the artifact used in step 1.
+constraints:
+  artifact-fit:
+    kind: normative
+    require:
+      all:
+      - slot: artifact_type
+        in:
+        - program
+        - simulation
+        - model
+      - slot: outcome
+        in:
+        - new-problem-solved
+        - artifact-rubric
+        - trace-or-explanation
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to units where learners can work with a runnable artifact and where building an artifact
+        is a legitimate goal.
+  individual-observation:
+    kind: normative
+    require:
+      slot: outcome
+      in:
+      - new-problem-solved
+      - trace-or-explanation
+    source:
+      anchor: Sequence and conditional policy
+      quote: Keep one deliverable individual so each learner's own work is observable.
+actions:
+  use-complete-artifact:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: false
+    guard:
+      all:
+      - slot: artifact_type
+        in:
+        - program
+        - simulation
+        - model
+      - slot: learner_start
+        in:
+        - novice
+        - advanced
+      - slot: learner_observation
+        in:
+        - unknown
+        - can-run
+    source:
+      anchor: Sequence and conditional policy
+      quote: Give learners a complete working artifact. They run it, vary inputs, predict results before running and, for
+        a program, read the code.
+    observation:
+      reads:
+      - learner_observation
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask for a prediction before a run and an explanation after it
+    next_observation: A prediction before a run and an explanation after it.
+  modify-with-goal:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    guard:
+      all:
+      - slot: learner_observation
+        in:
+        - can-run
+        - cannot-explain
+        - parameter-only
+        - stalls
+        - heavy-help
+      - slot: help_available
+        in:
+        - available
+        - unavailable
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Learners change the artifact to pursue a changed goal. Order the changes from small to large: first a parameter
+        or setting, then a change to behavior, then a structural change such as deleting, replacing or adding a part.'
+    observation:
+      reads:
+      - learner_observation
+      - help_available
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Cut or lengthen the stage according to whether learners can state what a change will do before making it.
+    next_observation: Ask learners to make a change that needs new or removed code, and check which parts they changed.
+  create-new-artifact:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    guard:
+      all:
+      - slot: create_structure
+        in:
+        - new-structure
+      - slot: outcome
+        in:
+        - new-problem-solved
+        - artifact-rubric
+        - trace-or-explanation
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Learners design and build their own artifact for a new problem, with the least support: the problem, a rubric
+        and a way to ask for help, but not the steps.'
+    observation:
+      reads:
+      - create_structure
+      - outcome
+      when: after
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask for a short account of the design choices and for a trace or explanation without the tool where understanding
+          is the aim.
+    next_observation: A short account of the design choices and a trace or explanation without the tool where understanding
+      is the aim.
+  partial-start-for-novice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: learner_start
+        in:
+        - novice
+      - slot: knowledge_type
+        in:
+        - procedure
+        - complex-skill
+    source:
+      anchor: Fitting the design to a situation
+      quote: Make the Create start a partially constructed program (objects, constants and the main loop already defined)
+        rather than a blank start
+    evidence:
+    - claim: computational-homework-novel-situation-modeling
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: learner_start
+        in:
+        - novice
+    next_observation: Observe whether learners model a new physical situation from the partially constructed program.
+  domain-prompts:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - concept
+      - slot: artifact_type
+        in:
+        - simulation
+        - model
+    source:
+      anchor: Fitting the design to a situation
+      quote: Ask domain questions in Use and Modify (what does the model say, what happens if it changes), not only operating
+        questions
+    evidence:
+    - claim: explicit-inquiry-modeling-shifts-focus-to-science
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: knowledge_type
+        in:
+        - concept
+    - claim: website-inscriptions-procedural-only
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: knowledge_type
+        in:
+        - concept
+    next_observation: Ask what the artifact says about the phenomenon, not how to operate it.
+  trace-without-tool:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: outcome
+        in:
+        - trace-or-explanation
+      - slot: create_structure
+        in:
+        - new-structure
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep a task alone, without the tool, with a trace or explanation, and do not grade on a final working artifact
+        alone
+    evidence:
+    - claim: worksheet-correct-path-incomplete-traces
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - trace-or-explanation
+    next_observation: Compare the written steps with the correct procedure.
+  retain-full-artifact-for-simple-model:
+    status: evidence-supported
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: artifact_type
+        in:
+        - model
+        - simulation
+      - slot: learner_start
+        in:
+        - novice
+        - advanced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Present the full artifact in Use; do not add staged versions of the model
+    evidence:
+    - claim: model-progression-complexity-boundary
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: artifact_type
+        in:
+        - model
+        - simulation
+    next_observation: Observe whether learners can state what the artifact does before adding staged versions.
+exits:
+  create-complete:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A created artifact for a new problem, with an individual deliverable and the selected outcome observation. This
+      is not certification that the progression worked.
+    records:
+    - create_structure: new-structure
+  continue-support:
+    kind: continue
+    asserts_criterion: false
+    note: Continue or return to an earlier stage when observations show that learners cannot yet explain, modify or build
+      independently.
+  alternate-route:
+    kind: alternate_route
+    asserts_criterion: false
+  unknown-outcome:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: Cut or lengthen the stage according to whether learners can state what a change will do before making it.
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: longer if learners cannot yet say what the artifact does
+  note: The dose and support-fading policy are an untested design proposal; the page gives no fixed stop rule for repeating
+    stages.
+diagnoses:
+- observation: Learners run the artifact but cannot say what it does or why
+  rivals:
+  - the artifact's domain meaning is not understood
+  - learners know how to operate the artifact but not its code or structure
+  - the prediction or explanation task is inaccessible
+  discriminating: Ask for a prediction before a run and an explanation after it; ask what each main part is for
+  source:
+    state: assumption
+    note: The page states the observation and the discriminating probe, but does not name rival explanations; the listed rivals
+      are projection assumptions.
+  page_quote:
+    anchor: Sequence and conditional policy
+    quote: Ask for a prediction before a run and an explanation after it; ask what each main part is for
+- observation: Modify tasks produce only parameter changes
+  rivals:
+  - learners lack a goal requiring structural change
+  - learners cannot identify which code parts implement the behavior
+  - the artifact does not permit productive structural change
+  discriminating: Ask learners to make a change that needs new or removed code, and check which parts they changed
+  source:
+    state: assumption
+    note: The page states the observation and the discriminating probe, but does not name rival explanations; the listed rivals
+      are projection assumptions.
+  page_quote:
+    anchor: Sequence and conditional policy
+    quote: Ask learners to make a change that needs new or removed code, and check which parts they changed
+- observation: Created artifacts copy the original with changed labels
+  rivals:
+  - the Create problem is not new in structure
+  - learners have not yet transferred the design principle
+  - support or examples constrain learners to copying
+  discriminating: Compare the product with the Use artifact; ask what is different in how it works
+  source:
+    state: assumption
+    note: The page states the observation and the discriminating probe, but does not name rival explanations; the listed rivals
+      are projection assumptions.
+  page_quote:
+    anchor: Sequence and conditional policy
+    quote: Compare the product with the Use artifact; ask what is different in how it works
+gaps:
+- No claim in this wiki tests Use-Modify-Create as a whole, or the order use → modify → create against other orders.
+- No claim in this wiki tests the modify phase as a distinct step.
+- The dose and support-fading policy are an untested design proposal.
+- The page leaves the session count, the size of the changes in Modify, and how far the Create problem may stray from the
+  Use artifact to be elicited.
+- The page gives no fixed stop rule for repeating stages.
+- The effect of the whole progression, of the modify stage, of any dose, and of the order against alternatives needs testing
+  with learners.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a novice learner with a simulation, a concept goal, available help, a new-structure Create
+    task, and a trace outcome.'
+  values:
+    learner_start: novice
+    knowledge_type: concept
+    setting: classroom
+    duration: unit-length
+    help_available: available
+    artifact_type: simulation
+    learner_observation: can-run
+    outcome: trace-or-explanation
+    horizon: immediate
+    create_structure: new-structure
+  expect:
+    use-complete-artifact: untested-default
+    modify-with-goal: untested-default
+    create-new-artifact: untested-default
+    partial-start-for-novice: excluded
+    domain-prompts: evidence-supported-in-scope
+    trace-without-tool: evidence-supported-in-scope
+    retain-full-artifact-for-simple-model: evidence-supported-in-scope
+- id: advanced-brief
+  label: 'Invented opposing test brief: an advanced learner who already builds artifacts, has a procedure goal, and is assigned
+    a new-structure Create task.'
+  values:
+    learner_start: advanced
+    knowledge_type: procedure
+    setting: online-self-paced
+    duration: unit-length
+    help_available: available
+    artifact_type: program
+    learner_observation: parameter-only
+    outcome: new-problem-solved
+    horizon: delayed
+    create_structure: new-structure
+  expect:
+    use-complete-artifact: excluded
+    modify-with-goal: untested-default
+    create-new-artifact: untested-default
+    partial-start-for-novice: excluded
+    domain-prompts: excluded
+    trace-without-tool: excluded
+    retain-full-artifact-for-simple-model: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner starting observation, goal, setting, artifact, help, outcome and Create
+    structure.
+  values: {}
+  expect:
+    use-complete-artifact: elicit
+    modify-with-goal: elicit
+    create-new-artifact: elicit
+    partial-start-for-novice: elicit
+    domain-prompts: elicit
+    trace-without-tool: elicit
+    retain-full-artifact-for-simple-model: elicit

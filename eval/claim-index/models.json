@@ -1,0 +1,104 @@
+{
+ "run": "agree-gemini",
+ "entries": 147,
+ "first_coder": {
+  "unrecorded (default openai/gpt-5.6-luna)": 139,
+  "openai/gpt-5.6-luna": 8
+ },
+ "second_coder": [
+  "google/gemini-3.7-flash"
+ ],
+ "compared": "first cell of each entry",
+ "fields": {
+  "expertise": {
+   "n": 147,
+   "agreement": 0.844,
+   "kappa": 0.524,
+   "both_stated_n": 16,
+   "both_stated_agreement": 1.0,
+   "both_stated_kappa": 1.0,
+   "one_says_unstated": 0.156
+  },
+  "age": {
+   "n": 147,
+   "agreement": 0.769,
+   "kappa": 0.658,
+   "both_stated_n": 103,
+   "both_stated_agreement": 0.942,
+   "both_stated_kappa": 0.894,
+   "one_says_unstated": 0.19
+  },
+  "knowledge_type": {
+   "n": 147,
+   "agreement": 0.646,
+   "kappa": 0.482,
+   "both_stated_n": 63,
+   "both_stated_agreement": 0.714,
+   "both_stated_kappa": 0.512,
+   "one_says_unstated": 0.231
+  },
+  "setting": {
+   "n": 147,
+   "agreement": 0.707,
+   "kappa": 0.619,
+   "both_stated_n": 96,
+   "both_stated_agreement": 0.844,
+   "both_stated_kappa": 0.77,
+   "one_says_unstated": 0.19
+  },
+  "duration": {
+   "n": 147,
+   "agreement": 0.701,
+   "kappa": 0.583,
+   "both_stated_n": 60,
+   "both_stated_agreement": 0.967,
+   "both_stated_kappa": 0.953,
+   "one_says_unstated": 0.286
+  },
+  "variable": {
+   "n": 147,
+   "agreement": 0.748,
+   "kappa": 0.672,
+   "both_stated_n": 147,
+   "both_stated_agreement": 0.748,
+   "both_stated_kappa": 0.672,
+   "one_says_unstated": 0.0
+  },
+  "outcome": {
+   "n": 147,
+   "agreement": 0.673,
+   "kappa": 0.598,
+   "both_stated_n": 147,
+   "both_stated_agreement": 0.673,
+   "both_stated_kappa": 0.598,
+   "one_says_unstated": 0.0
+  },
+  "timing": {
+   "n": 147,
+   "agreement": 0.714,
+   "kappa": 0.555,
+   "both_stated_n": 59,
+   "both_stated_agreement": 0.898,
+   "both_stated_kappa": 0.797,
+   "one_says_unstated": 0.245
+  },
+  "direction": {
+   "n": 147,
+   "agreement": 0.776,
+   "kappa": 0.585,
+   "both_stated_n": 122,
+   "both_stated_agreement": 0.893,
+   "both_stated_kappa": 0.753,
+   "one_says_unstated": 0.136
+  },
+  "design": {
+   "n": 147,
+   "agreement": 0.83,
+   "kappa": 0.803,
+   "both_stated_n": 127,
+   "both_stated_agreement": 0.898,
+   "both_stated_kappa": 0.879,
+   "one_says_unstated": 0.082
+  }
+ }
+}

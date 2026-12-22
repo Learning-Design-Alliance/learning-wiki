@@ -1,0 +1,680 @@
+# Contract view of patterns/exemplar-based-criteria-co-construction.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: exemplar-based-criteria-co-construction
+view: pattern/exemplar-based-criteria-co-construction
+role: operation
+revision: cc35ef6d22106eb66607385edb4c5c575a84736e
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_starting_observation:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - attempt-produced
+    - attempt-missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'The attempt from phase 1 is the cheapest observation: what learners produce before seeing any exemplar.'
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Preserve unknowns rather than labelling learners `novice` or `advanced`.
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      state: assumption
+      note: The page does not state a population-band passage for this slot; this projection retains the vocabulary field
+        as an assumed context value.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`, `workplace`)
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Doses below are untested proposals for a single lesson of roughly 60 to 90 minutes.
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - complex-skill
+    - principle
+    - metacognitive-strategy
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A `concept` explained well, a `procedure` carried out correctly, a `skill` such as argument or explanation, or
+        accurate self-judgment.
+  exemplar_levels:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - several-levels
+    - strong-only
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that exemplars exist at several levels for this task.
+  exemplar_ordering:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - instructor-chosen
+    - learner-ranked
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: In the first sessions the instructor chooses and orders the exemplars
+  criteria_status:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - not-given
+    - co-constructed
+    - supplied
+    - unknown
+    source:
+      anchor: Description and scope
+      quote: The criteria are built from the examples, not handed over in advance.
+  chart_visibility:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - visible-during-revision
+    - not-visible-during-revision
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether the chart stays visible during revision
+  application_purpose:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - self-revision
+    - peer-feedback
+    - self-judgment
+    - new-work
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: what the criteria are for (revising one's own work, giving peer feedback, or judging accuracy)
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - near-transfer
+    - conceptual-understanding
+    - assessment-accuracy
+    - skill-performance
+    - other
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'The observation that will show it: a revised or new piece of work scored against criteria the learners did not
+        write'
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` in the lesson or `delayed`)
+  revision_change:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - criterion-tied
+    - cosmetic
+    - no-revision
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Compare the first and revised version against one criterion.
+  learner_age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are children or young teenagers
+constraints:
+  exemplars-at-several-levels:
+    kind: normative
+    require:
+      slot: exemplar_levels
+      in:
+      - several-levels
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: If only strong work is available, the comparison phase has nothing to contrast.
+  target-and-quality-levels:
+    kind: normative
+    require:
+      slot: knowledge_type
+      in:
+      - concept
+      - procedure
+      - complex-skill
+      - principle
+      - metacognitive-strategy
+    source:
+      anchor: Fitting the design to a situation
+      quote: what the task and its quality levels are
+  criteria-purpose-known:
+    kind: normative
+    require:
+      slot: application_purpose
+      in:
+      - self-revision
+      - peer-feedback
+      - self-judgment
+      - new-work
+    source:
+      anchor: Fitting the design to a situation
+      quote: Ask for three facts when the brief omits them
+actions:
+  initial-production:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_starting_observation
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Keep every attempt and note what was asked and how long they had.
+    guard:
+      slot: learner_starting_observation
+      in:
+      - attempt-missing
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners attempt the target task alone or in small groups for about 10 to 15 minutes, with no criteria given.
+    next_observation: Keep every attempt and note what was asked and how long they had.
+  examine-leveled-exemplars:
+    status: untested
+    roles:
+    - instructional
+    observation:
+      reads:
+      - exemplar_levels
+      - learner_starting_observation
+      when: after
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Have learners read them before any labelling, about 10 minutes.
+    guard:
+      all:
+      - slot: exemplar_levels
+        in:
+        - several-levels
+      - slot: learner_starting_observation
+        in:
+        - attempt-produced
+    source:
+      anchor: Sequence and conditional policy
+      quote: Present three or four responses to the same task, from strong to weak, anonymised.
+    next_observation: Learners' descriptions of what they notice in the responses.
+  use-correct-complete-exemplar:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: exemplar_levels
+        in:
+        - several-levels
+      - slot: population_band
+        in:
+        - postsecondary
+    source:
+      anchor: Fitting the design to a situation
+      quote: the set leads with a correct and complete exemplar
+    evidence:
+    - claim: correct-exemplars-improve-pst-fraction-explanations
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    next_observation: A revised or new piece of work scored against criteria the learners did not write.
+  identify-features:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - exemplar_levels
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask learners to point to a line in the exemplar for each feature.
+    guard:
+      all:
+      - slot: exemplar_levels
+        in:
+        - several-levels
+      - slot: criteria_status
+        in:
+        - not-given
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners rank or sort the exemplars, then name what separates adjacent levels
+    next_observation: A feature named with a line in the exemplar as evidence.
+  match-exemplars-on-length:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: exemplar_levels
+      in:
+      - several-levels
+    source:
+      anchor: Sequence and conditional policy
+      quote: Include exemplars matched on length and ask for evidence in the work.
+    next_observation: Which response learners judge stronger and why.
+  construct-criteria-chart:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - criteria_status
+      - exemplar_levels
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Write each criterion as something a reader can check in a piece of work
+    guard:
+      all:
+      - slot: criteria_status
+        in:
+        - not-given
+      - slot: exemplar_levels
+        in:
+        - several-levels
+    source:
+      anchor: Sequence and conditional policy
+      quote: The group merges the named features into a short set of criteria or an anchor chart
+    next_observation: Whether learners can use one criterion to place two exemplars in order.
+  write-performance-criteria:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - procedure
+        - complex-skill
+      - slot: criteria_status
+        in:
+        - not-given
+        - co-constructed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Write criteria as concrete, task-specific performance statements
+    evidence:
+    - claim: performance-based-criteria-beat-competence-based
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: knowledge_type
+        in:
+        - procedure
+    next_observation: One criterion used to place two exemplars in order.
+  keep-expert-example-visible:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: application_purpose
+        in:
+        - self-judgment
+      - slot: population_band
+        in:
+        - postsecondary
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep an expert example in view while learners rate
+    evidence:
+    - claim: expert-example-standards-improve-judgment-accuracy
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    - claim: expert-example-standards-reduce-bias
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    - claim: expert-example-standards-enhance-absolute-accuracy
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    next_observation: Absolute accuracy and bias in learners' ratings.
+  model-criteria-feedback:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: application_purpose
+        in:
+        - peer-feedback
+      - slot: population_band
+        in:
+        - postsecondary
+    source:
+      anchor: Fitting the design to a situation
+      quote: Have learners watch a modeled piece of feedback using the chart before giving their own
+    evidence:
+    - claim: modeling-example-more-assessment-criteria-direct-measure
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: application_purpose
+        in:
+        - peer-feedback
+    next_observation: The criteria referenced in learners' feedback.
+  revise-against-criteria:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - criteria_status
+      - chart_visibility
+      - revision_change
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Learners assess their own step-1 attempt against the chart, mark where it falls short, and revise it
+    guard:
+      all:
+      - slot: criteria_status
+        in:
+        - co-constructed
+      - slot: chart_visibility
+        in:
+        - visible-during-revision
+    source:
+      anchor: Sequence and conditional policy
+      quote: Criteria-guided application
+    next_observation: Compare the first and revised version against one criterion.
+  require-revise-and-resubmit:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: revision_change
+        in:
+        - cosmetic
+        - no-revision
+      - slot: application_purpose
+        in:
+        - self-revision
+        - new-work
+    source:
+      anchor: Sequence and conditional policy
+      quote: Ask for a specific change tied to a named criterion and require resubmission.
+    evidence:
+    - claim: probing-feedback-revise-resubmit-evidence
+      marker: ~W
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: revision_change
+        in:
+        - cosmetic
+        - no-revision
+    next_observation: Compare the first and revised version against one criterion.
+exits:
+  criteria-applied:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local application observation, not evidence that learners can judge quality.
+    records:
+    - criteria_status: co-constructed
+      chart_visibility: visible-during-revision
+      revision_change: criterion-tied
+  insufficient-exemplars:
+    kind: decline
+    asserts_criterion: false
+  unresolved-revision:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page gives no fixed stop rule for repeated support withdrawal and revision.
+  stops:
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: If revisions stop improving when support is withdrawn, step back one stage.
+diagnoses:
+- observation: Learners name surface features (length, tidiness, wording) as the difference between levels
+  rivals:
+  - a length cue is driving evaluation
+  - learners lack task-specific quality criteria
+  - learners are attending to presentation rather than the work
+  discriminating: Show two responses of similar length and ask which is stronger and why.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Show two responses of similar length and ask which is stronger and why.
+- observation: Chart is complete but errors in learners' own work go unnoticed
+  rivals:
+  - the chart is too abstract
+  - learners cannot apply the criteria to work
+  - the exemplar is not available during judgment
+  discriminating: Ask learners to find one error in a given exemplar using only the chart, then using the exemplar beside
+    it.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask learners to find one error in a given exemplar using only the chart, then using the exemplar beside it.
+- observation: Revisions are cosmetic, or revert on the next piece
+  rivals:
+  - the revision is not tied to a named criterion
+  - learners copied a surface feature
+  - the criteria were not transferred to a new piece
+  discriminating: Compare the first and revised version against one criterion.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare the first and revised version against one criterion.
+gaps:
+- The page states that the ordering, the dose and the fading are an untested design proposal.
+- No claim in this wiki tests this sequence as a whole.
+- No claim tests learner co-construction of criteria from leveled exemplars as a component.
+- The effects of learner-built criteria compared with supplied ones lack a test in the claims offered here.
+- The page leaves the number of exemplars and the dose without tested thresholds.
+- The page gives no fixed stop rule for repeated criteria revision or support withdrawal.
+- The page does not provide a tested threshold for how many quality levels or exemplars are sufficient.
+- The page does not establish that a finished anchor chart shows learners can judge quality.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: postsecondary learners produce an initial attempt, several exemplar levels exist, criteria
+    are co-constructed for self-revision, the chart remains visible, and the outcome is immediate performance.'
+  values:
+    learner_starting_observation: attempt-produced
+    expertise: intermediate
+    population_band: postsecondary
+    setting: classroom
+    duration: single-session
+    knowledge_type: complex-skill
+    exemplar_levels: several-levels
+    exemplar_ordering: instructor-chosen
+    criteria_status: not-given
+    chart_visibility: visible-during-revision
+    application_purpose: self-revision
+    outcome: immediate-performance
+    outcome_timing: immediate
+    revision_change: cosmetic
+    learner_age: adult
+  expect:
+    initial-production: excluded
+    examine-leveled-exemplars: untested-default
+    use-correct-complete-exemplar: evidence-supported-in-scope
+    identify-features: untested-default
+    match-exemplars-on-length: untested-default
+    construct-criteria-chart: untested-default
+    write-performance-criteria: extrapolated
+    keep-expert-example-visible: excluded
+    model-criteria-feedback: excluded
+    revise-against-criteria: excluded
+    require-revise-and-resubmit: evidence-supported-in-scope
+- id: advanced-self-judgment-brief
+  label: 'Invented opposing test brief: advanced postsecondary learners already hold criteria and judge the accuracy of their
+    own work against an expert example.'
+  values:
+    learner_starting_observation: attempt-produced
+    expertise: advanced
+    population_band: postsecondary
+    setting: classroom
+    duration: single-session
+    knowledge_type: concept
+    exemplar_levels: several-levels
+    exemplar_ordering: learner-ranked
+    criteria_status: supplied
+    chart_visibility: visible-during-revision
+    application_purpose: self-judgment
+    outcome: assessment-accuracy
+    outcome_timing: immediate
+    revision_change: criterion-tied
+    learner_age: adult
+  expect:
+    initial-production: excluded
+    examine-leveled-exemplars: untested-default
+    use-correct-complete-exemplar: evidence-supported-in-scope
+    identify-features: excluded
+    match-exemplars-on-length: untested-default
+    construct-criteria-chart: excluded
+    write-performance-criteria: excluded
+    keep-expert-example-visible: evidence-supported-in-scope
+    model-criteria-feedback: excluded
+    revise-against-criteria: excluded
+    require-revise-and-resubmit: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner attempt, expertise, population, setting, goal, exemplars, criteria, purpose,
+    outcome and revision observation.
+  values: {}
+  expect:
+    initial-production: elicit
+    examine-leveled-exemplars: elicit
+    use-correct-complete-exemplar: elicit
+    identify-features: elicit
+    match-exemplars-on-length: elicit
+    construct-criteria-chart: elicit
+    write-performance-criteria: elicit
+    keep-expert-example-visible: elicit
+    model-criteria-feedback: elicit
+    revise-against-criteria: elicit
+    require-revise-and-resubmit: elicit

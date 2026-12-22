@@ -1,0 +1,485 @@
+# Contract view of patterns/frequent-cumulative-testing-cycle.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: frequent-cumulative-testing-cycle
+view: pattern/frequent-cumulative-testing-cycle
+role: operation
+revision: d17295a448c314f12963baf5bdd024331f7e606a
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - known
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: What learners can already retrieve on each unit's content before the first quiz
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-self-paced`, `online-instructor-led`, `workplace`)
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: fluent access to foundational `concept`s or `procedure`s
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - delayed-retention
+    - immediate-performance
+    - near-transfer
+    - skill-performance
+    - learning-time
+    - persistence
+    - general-achievement
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: scores on a later comprehensive test, performance on new items from old units, self-study time
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate`, end of course, or `delayed`)
+  course_chunks:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - supported
+    - unsupported
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the course content can be split into chunks that each support a short quiz
+  feedback_return:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - prompt
+    - delayed
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: how quickly feedback can arrive
+  quiz_interval:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - one-to-four-weeks
+    - outside-range
+    source:
+      anchor: Sequence and conditional policy
+      quote: Every one to four weeks
+  cumulative_share:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - growing
+    - fixed
+    - none
+    source:
+      anchor: Sequence and conditional policy
+      quote: Widen coverage and raise difficulty as the term proceeds
+  grade_weight:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - low
+    - high
+    - none
+    source:
+      anchor: Sequence and conditional policy
+      quote: with low or no grade weight
+constraints:
+  chunk-support:
+    kind: normative
+    require:
+      slot: course_chunks
+      in:
+      - supported
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the course content can be split into chunks that each support a short quiz
+  feedback-available:
+    kind: normative
+    require:
+      slot: feedback_return
+      in:
+      - prompt
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: that someone can return feedback while it still matters
+actions:
+  teach-new-content:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: course_chunks
+      in:
+      - supported
+    source:
+      anchor: Sequence and conditional policy
+      quote: Present the next chunk in whatever format the course already uses.
+    next_observation: Record what was taught, because the quiz must map to it.
+  low-stakes-quiz:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_start
+      - outcome_timing
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Record each item's source unit.
+    guard:
+      all:
+      - slot: quiz_interval
+        in:
+        - one-to-four-weeks
+      - slot: grade_weight
+        in:
+        - low
+        - none
+      - slot: course_chunks
+        in:
+        - supported
+    source:
+      anchor: Sequence and conditional policy
+      quote: Every one to four weeks, give a short test over the just-taught material, with low or no grade weight.
+    evidence:
+    - claim: retrieval-practice-improves-retention
+      marker: +S
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - delayed-retention
+    - claim: testing-benefits-extend-to-classroom
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - classroom
+        - mixed
+    next_observation: Compare the same items when first quizzed with their later scores.
+  cumulative-retrieval:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - cumulative_share
+      - learner_start
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Tag every cumulative item with its unit so that you can see where forgetting concentrates.
+    guard:
+      all:
+      - slot: cumulative_share
+        in:
+        - growing
+      - slot: course_chunks
+        in:
+        - supported
+    source:
+      anchor: Sequence and conditional policy
+      quote: Embed items that require retrieving material from all earlier units.
+    next_observation: Check whether cumulative items crowd out new-unit items.
+  immediate-feedback:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - feedback_return
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Reveal correct answers with explanations right after the quiz
+    guard:
+      all:
+      - slot: feedback_return
+        in:
+        - prompt
+      - slot: grade_weight
+        in:
+        - low
+        - none
+    source:
+      anchor: Sequence and conditional policy
+      quote: Reveal correct answers with explanations right after the quiz, in class or by automated response.
+    evidence:
+    - claim: testing-with-feedback-enhances-recall-over-restudy
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - delayed-retention
+    - claim: retrieval-practice-improves-retention
+      marker: +S
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome_timing
+        in:
+        - delayed
+    next_observation: Check on the next quiz whether recurring items are now answered correctly.
+  restudy-and-reassess:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - learner_start
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Check on the next quiz whether recurring items are now answered correctly.
+    guard:
+      all:
+      - slot: feedback_return
+        in:
+        - prompt
+      - slot: cumulative_share
+        in:
+        - growing
+    source:
+      anchor: Sequence and conditional policy
+      quote: Have learners restudy missed material with [self-testing](../elements/self-testing.md) routines rather than rereading
+        alone.
+    next_observation: Ask a learner to explain the item without notes.
+  classroom-configuration:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: setting
+        in:
+        - classroom
+      - slot: outcome
+        in:
+        - delayed-retention
+        - general-achievement
+    source:
+      anchor: Fitting the design to a situation
+      quote: Quiz after each chunk and add earlier-unit items to each quiz; review the answers in class
+    evidence:
+    - claim: classroom-quizzing-improves-exam-performance-across-grades-and-content
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - classroom
+    - claim: testing-effect-endodontics-final-exam
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - delayed-retention
+        - general-achievement
+    next_observation: Review the answers in class and compare the later comprehensive outcome.
+exits:
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue the repeating course cycle after the quiz, feedback and reassessment.
+  later-observation:
+    kind: unknown
+    asserts_criterion: false
+    note: Use a later comprehensive test or new questions on old units as the observation.
+  declined:
+    kind: decline
+    asserts_criterion: false
+    note: The page says to ask privately what makes the quiz feel risky and check the weight and how results are shown.
+loop:
+  nontermination_possible: true
+  note: The page describes a repeating cycle and gives no course-level stop rule for the cycle itself.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Keep a last cumulative quiz or exam as the observation of the whole.
+diagnoses:
+- observation: Scores on earlier-unit items are lower than on new items
+  rivals:
+  - forgetting of earlier material
+  - differences in study or restudy between units
+  - a difference between the same items at first testing and later testing
+  discriminating: Compare the same items when first quizzed with their later scores. Ask learners which units they re-studied.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare the same items when first quizzed with their later scores. Ask learners which units they re-studied.
+- observation: The same items are missed again after feedback
+  rivals:
+  - the feedback explanation was not read or understood
+  - the underlying idea was not learned
+  - the repeated item form is not supporting transfer
+  discriminating: Ask a learner to explain the item without notes. Check whether the feedback explanation was read and understood.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask a learner to explain the item without notes. Check whether the feedback explanation was read and understood.
+- observation: Quiz scores are high but a later comprehensive test is weak
+  rivals:
+  - familiarity with repeated wording
+  - retrieval that was limited to quiz time
+  - insufficient coverage of old units
+  discriminating: Give a new question on an old unit, answered alone and without notes. Compare with quiz items.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Give a new question on an old unit, answered alone and without notes. Compare with quiz items.
+gaps:
+- No claim in this wiki tests the cycle as a whole.
+- No claim in this wiki tests a particular quiz frequency within the one-to-four-week range.
+- The proportions of cumulative items are an untested proposal.
+- No claim in this wiki tests feedback timing (immediate against delayed).
+- No claim in this wiki tests restudy of missed items as a phase.
+- No claim in this wiki tests growth in cumulative share across a term against a fixed cumulative share.
+- The page gives no course-level stop rule for the repeating cycle.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a classroom course with supported chunks, low-stakes quizzes every two weeks, growing cumulative
+    coverage, prompt feedback and delayed-retention outcome.'
+  values:
+    learner_start: known
+    setting: classroom
+    knowledge_type: concept
+    outcome: delayed-retention
+    outcome_timing: delayed
+    course_chunks: supported
+    feedback_return: prompt
+    quiz_interval: one-to-four-weeks
+    cumulative_share: growing
+    grade_weight: low
+  expect:
+    teach-new-content: untested-default
+    low-stakes-quiz: evidence-supported-in-scope
+    cumulative-retrieval: untested-default
+    immediate-feedback: evidence-supported-in-scope
+    restudy-and-reassess: untested-default
+    classroom-configuration: evidence-supported-in-scope
+- id: no-feedback-brief
+  label: 'Invented opposing test brief: an online-self-paced course where feedback is delayed, quizzes have no grade weight,
+    cumulative coverage is growing and the outcome is immediate performance.'
+  values:
+    learner_start: known
+    setting: online-self-paced
+    knowledge_type: procedure
+    outcome: immediate-performance
+    outcome_timing: immediate
+    course_chunks: supported
+    feedback_return: delayed
+    quiz_interval: one-to-four-weeks
+    cumulative_share: growing
+    grade_weight: none
+  expect:
+    teach-new-content: refuse
+    low-stakes-quiz: refuse
+    cumulative-retrieval: refuse
+    immediate-feedback: refuse
+    restudy-and-reassess: refuse
+    classroom-configuration: refuse
+- id: outside-schedule-brief
+  label: 'Invented opposing test brief: a classroom course with supported chunks, a quiz interval outside the stated range,
+    prompt feedback, no grade weight and delayed retention as the outcome.'
+  values:
+    learner_start: known
+    setting: classroom
+    knowledge_type: verbal-association
+    outcome: delayed-retention
+    outcome_timing: delayed
+    course_chunks: supported
+    feedback_return: prompt
+    quiz_interval: outside-range
+    cumulative_share: fixed
+    grade_weight: none
+  expect:
+    teach-new-content: untested-default
+    low-stakes-quiz: excluded
+    cumulative-retrieval: excluded
+    immediate-feedback: evidence-supported-in-scope
+    restudy-and-reassess: excluded
+    classroom-configuration: evidence-supported-in-scope
+- id: withheld-brief
+  label: Invented test brief withholding the learner, setting, outcome, chunk support, feedback timing, quiz interval, cumulative
+    share and grade weight.
+  values: {}
+  expect:
+    teach-new-content: elicit
+    low-stakes-quiz: elicit
+    cumulative-retrieval: elicit
+    immediate-feedback: elicit
+    restudy-and-reassess: elicit
+    classroom-configuration: elicit

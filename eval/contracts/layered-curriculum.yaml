@@ -1,0 +1,583 @@
+# Contract view of patterns/layered-curriculum.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: layered-curriculum
+view: pattern/layered-curriculum
+role: operation
+revision: c0a6fdc73943611c9e3d627f4af60898f8de0f14
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Preserve unknowns rather than labelling learners `novice` or "unmotivated".
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - known-by-layer
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What learners can already do on each layer''s outcomes: a short ungraded check beats a label.'
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      state: assumption
+      note: The page does not elicit or define a population-band variable; this projection names it as an assumption for a
+        local brief.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-self-paced`, `online-instructor-led`)
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - two-three-lessons
+    - several-lessons
+    - five-weeks
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: The only duration in the cited claims is five weeks of layered-curriculum activities in one study, which is a
+        report of what happened there, not a recommended length.
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: which are `concept`, `procedure` or `skill` targets
+  layer_outcomes:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - defined
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Which outcomes belong in the foundational, applied and higher-order layers
+  work_product:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - inspectable
+    - not-inspectable
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that each layer's outcome can be seen in a work product the teacher can inspect at the gate.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - near-transfer
+    - conceptual-understanding
+    - skill-performance
+    - general-achievement
+    - motivation-affect
+    - learning-time
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'The observation that will show it: work products per layer, an individual assessment taken alone, a problem-solving
+        or transfer task, learner logs'
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` at the end of the unit, or `delayed`)
+  teacher_time:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - enough-for-gates
+    - limited
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: how much teacher time exists for conferences and gate checks
+  information_skill:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    local: true
+    domain:
+    - strong
+    - weak
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: how well learners can find and organise information on their own
+  choice_sequence:
+    dimension: design-variable
+    premise: choice
+    field: comparison
+    local: true
+    domain:
+    - within-layers
+    - across-layers
+    source:
+      anchor: Fitting the design to a situation
+      quote: Fix layer order and let students choose within layers
+  point_threshold:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - set
+    - not-set
+    source:
+      anchor: Sequence and conditional policy
+      quote: assign point values and a threshold per layer
+  gate_status:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - passed
+    - not-passed
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: State what moves a student up (points plus the gate check in step 7) and what happens if the work does not pass.
+  graded_record:
+    dimension: outcome
+    premise: context
+    field: outcome_class
+    local: true
+    domain:
+    - higher-stakes
+    - not-higher-stakes
+    source:
+      anchor: Fitting the design to a situation
+      quote: Points feed a graded record (higher stakes)
+entry:
+  all:
+  - slot: layer_outcomes
+    in:
+    - defined
+  - slot: work_product
+    in:
+    - inspectable
+  - slot: teacher_time
+    in:
+    - enough-for-gates
+constraints:
+  inspectable-layer-outcome:
+    kind: normative
+    require:
+      slot: work_product
+      in:
+      - inspectable
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that each layer's outcome can be seen in a work product the teacher can inspect at the gate.
+  teacher-capacity:
+    kind: normative
+    require:
+      slot: teacher_time
+      in:
+      - enough-for-gates
+    source:
+      anchor: Elements and limits
+      quote: It also needs enough teacher time for conferences and gate checks.
+actions:
+  tier-outcomes:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: layer_outcomes
+      in:
+      - missing
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Rewrite the unit''s objectives into three layers: foundational knowledge, application, and higher-order thinking.'
+    next_observation: A work product showing what the learner can do in each layer.
+  build-within-layer-menus:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: layer_outcomes
+        in:
+        - defined
+      - slot: choice_sequence
+        in:
+        - within-layers
+    source:
+      anchor: Sequence and conditional policy
+      quote: Every option in a layer must lead to the same layer outcome.
+    next_observation: Compare selected activities with the relevant layer outcome.
+  set-progression-rules:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: layer_outcomes
+        in:
+        - defined
+      - slot: point_threshold
+        in:
+        - set
+    source:
+      anchor: Sequence and conditional policy
+      quote: State what moves a student up (points plus the gate check in step 7) and what happens if the work does not pass.
+    next_observation: Record points and whether the gate check supports movement to the next layer.
+  provide-self-paced-choice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - setting
+      - learner_start
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Students work individually through [Independent Study], choosing from the menus.
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+        - classroom
+        - online-instructor-led
+      - slot: choice_sequence
+        in:
+        - within-layers
+    source:
+      anchor: Sequence and conditional policy
+      quote: Students work individually through [Independent Study], choosing from the menus.
+    evidence:
+    - claim: individualized-pacing-reached-game-activity
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: setting
+        in:
+        - online-self-paced
+    next_observation: Record the layer reached and whether the learner's layer goals actually differ by design.
+  scaffold-upper-layer-work:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: information_skill
+        in:
+        - weak
+      - slot: layer_outcomes
+        in:
+        - defined
+    source:
+      anchor: Fitting the design to a situation
+      quote: Provide sources and an organising template; narrow menus and confer more often early
+    evidence:
+    - claim: layered-curriculum-problems-b-a-layers
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+        - conceptual-understanding
+    next_observation: Ask where learners looked for information and how they planned the task.
+  require-essential-practice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      slot: knowledge_type
+      in:
+      - procedure
+      - complex-skill
+    source:
+      anchor: Fitting the design to a situation
+      quote: Put the steps inside the required work of the layer, not as optional extras
+    evidence:
+    - claim: strategy-freedom-skips-unit-substance-steps
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: knowledge_type
+        in:
+        - procedure
+        - complex-skill
+    next_observation: Compare work products against the steps the layer needs.
+  verify-advancement:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - gate_status
+      - work_product
+      - point_threshold
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: the teacher inspects the layer's work and, where the outcome is understanding, adds a short check done alone
+          before approving the move up.
+    guard:
+      all:
+      - slot: work_product
+        in:
+        - inspectable
+      - slot: point_threshold
+        in:
+        - set
+    source:
+      anchor: Sequence and conditional policy
+      quote: the teacher inspects the layer's work and, where the outcome is understanding, adds a short check done alone
+        before approving the move up.
+    next_observation: Inspect the layer work and, where appropriate, give a short check done alone.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The layer outcome is shown in an inspectable work product and the gate supports advancement. This is a local gate
+      criterion, not a mastery certificate.
+    records:
+    - work_product: inspectable
+      gate_status: passed
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The page says to preserve unknowns rather than labelling learners.
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page describes students moving through layers and teacher conferences and gates, but gives no universal stop rule
+    for the full progression.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: before approving the move up
+  - kind: budget-or-consent
+    source:
+      anchor: Fitting the design to a situation
+      quote: how much teacher time exists for conferences and gate checks
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: what happens if the work does not pass
+diagnoses:
+- observation: Most students pick the same easy-looking options and rarely attempt upper-layer tasks
+  rivals:
+  - choices reflect interest
+  - choices reflect feasibility
+  - students are avoiding the layer outcome
+  discriminating: Ask a sample why they chose each task; compare choices with each layer's outcome.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask a sample why they chose each task; compare choices with each layer's outcome.
+- observation: Students stall in the B or A layers
+  rivals:
+  - difficulty organizing information
+  - difficulty accessing information
+  - sources were not supplied
+  discriminating: Ask where they looked for information and how they planned the task; check whether sources were supplied.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask where they looked for information and how they planned the task; check whether sources were supplied.
+- observation: Logs are complete but thin, and gate work is shallow
+  rivals:
+  - the log records completion without understanding
+  - the learner's understanding is present but not captured by the log
+  - the gate work is insufficiently explained
+  discriminating: Ask a student to explain one logged activity aloud, or give a new question alone.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask a student to explain one logged activity aloud, or give a new question alone.
+- observation: Students skip a practice step that matters for later layers
+  rivals:
+  - the step was treated as optional
+  - the step is not understood
+  - the step is not needed for the selected activity
+  discriminating: Compare work products against the steps the layer needs.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare work products against the steps the layer needs.
+gaps:
+- No claim in this wiki tests the full seven-phase pattern against another way of teaching the same unit.
+- No claim in this wiki tests point thresholds, the number of layers, menu size or the teacher gate as components.
+- Dose is an untested proposal; no recommended duration is given.
+- The page gives no point values or threshold.
+- The page gives no universal stop rule for the layer progression.
+- No claim in this wiki isolates choice, points or the gate.
+- No effect size is printed for either cited pre-test to post-test or post-test comparison.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a postsecondary online-self-paced concept unit with defined layer outcomes, inspectable work
+    products, sufficient teacher time, within-layer choice, a set threshold, and weak information-organising skills.'
+  values:
+    expertise: intermediate
+    population_band: postsecondary
+    setting: online-self-paced
+    knowledge_type: concept
+    layer_outcomes: defined
+    work_product: inspectable
+    outcome: conceptual-understanding
+    timing: immediate
+    teacher_time: enough-for-gates
+    information_skill: weak
+    choice_sequence: within-layers
+    point_threshold: set
+    gate_status: unknown
+  expect:
+    tier-outcomes: excluded
+    build-within-layer-menus: untested-default
+    set-progression-rules: untested-default
+    provide-self-paced-choice: evidence-supported-in-scope
+    scaffold-upper-layer-work: evidence-supported-in-scope
+    require-essential-practice: excluded
+    verify-advancement: untested-default
+- id: opposing-brief
+  label: 'Invented opposing test brief: learners choose their own sequence across layers, the outcome is not inspectable by
+    the teacher, and teacher time is limited.'
+  values:
+    expertise: advanced
+    setting: classroom
+    knowledge_type: principle
+    layer_outcomes: defined
+    work_product: not-inspectable
+    teacher_time: limited
+    information_skill: strong
+    choice_sequence: across-layers
+    point_threshold: not-set
+    gate_status: unknown
+  expect:
+    tier-outcomes: refuse
+    build-within-layer-menus: refuse
+    set-progression-rules: refuse
+    provide-self-paced-choice: refuse
+    scaffold-upper-layer-work: refuse
+    require-essential-practice: refuse
+    verify-advancement: refuse
+- id: procedure-brief
+  label: 'Invented test brief: a classroom procedure unit with defined layer outcomes, inspectable work products, enough teacher
+    time, within-layer choice, and essential steps that must be practised.'
+  values:
+    expertise: novice
+    population_band: pre-k-12
+    setting: classroom
+    knowledge_type: procedure
+    layer_outcomes: defined
+    work_product: inspectable
+    outcome: skill-performance
+    timing: immediate
+    teacher_time: enough-for-gates
+    information_skill: unknown
+    choice_sequence: within-layers
+    point_threshold: set
+    gate_status: not-passed
+  expect:
+    tier-outcomes: excluded
+    build-within-layer-menus: untested-default
+    set-progression-rules: untested-default
+    provide-self-paced-choice: extrapolated
+    scaffold-upper-layer-work: excluded
+    require-essential-practice: evidence-supported-in-scope
+    verify-advancement: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, setting, goal, layer outcomes, work product, teacher time, progression
+    rules and gate observation.
+  values: {}
+  expect:
+    tier-outcomes: elicit
+    build-within-layer-menus: elicit
+    set-progression-rules: elicit
+    provide-self-paced-choice: elicit
+    scaffold-upper-layer-work: elicit
+    require-essential-practice: elicit
+    verify-advancement: elicit
+criterion:
+  match:
+  - layer_outcomes
+  - work_product
+  - gate_status
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: Check that each layer's outcome can be seen in a work product the teacher can inspect at the gate.

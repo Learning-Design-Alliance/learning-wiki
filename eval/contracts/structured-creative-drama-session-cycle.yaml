@@ -1,0 +1,555 @@
+# Contract view of patterns/structured-creative-drama-session-cycle.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: structured-creative-drama-session-cycle
+view: pattern/structured-creative-drama-session-cycle
+role: operation
+revision: d804d5a145d45130272139b46af671866a303a88
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - known
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What learners can say or do with the content before the drama: a short written note or a spoken prediction is
+        the cheapest observation.'
+  goal_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - concept
+    - skill
+    - procedure
+    - attitude
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What the enactment is for: a `concept` to be explained in learners'' own words, a `skill` such as social communication
+        or writing, a scene to be performed correctly, or attitude toward a subject.'
+  goal_defined:
+    dimension: goal
+    premise: constraint
+    field: knowledge_type
+    local: true
+    domain:
+    - defined
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A request to "use drama in the lesson" does not specify these inputs. Ask for them before prescribing phase lengths,
+        group size or a number of sessions.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - online-self-paced
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `workplace`), age or stage, class size, space for movement, minutes
+        per session, number of sessions in the unit, how groups are formed, and what materials (music, role cards, scenario
+        text) exist.
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: how many sessions and minutes per session are available
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - near-transfer
+    - delayed-retention
+    - conceptual-understanding
+    - skill-performance
+    - motivation-affect
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'The observation that will show it: an individual written or spoken answer after the scene, a new question answered
+        alone, a rubric on the content of improvised lines, or a delayed test, plus the horizon (`immediate` or `delayed`).'
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: plus the horizon (`immediate` or `delayed`)
+  individual_check:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - included
+    - absent
+    source:
+      anchor: Sequence and conditional policy
+      quote: Where the aim is individual understanding, include at least one observation produced alone.
+  minutes:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - short
+    - 45-60
+    - longer
+    source:
+      anchor: Sequence and conditional policy
+      quote: For a 45–60 minute session, give about 5–10 minutes to the warm-up, the largest share (about half) to improvisation,
+        5–10 to the interim check and 5–10 to the closing
+  support_stage:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - early-support
+    - later-faded-support
+    source:
+      anchor: Sequence and conditional policy
+      quote: In early sessions the teacher leads the warm-up, supplies role cards and a situation, states the goal, and poses
+        the interim questions.
+  support_check:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - can-state-content
+    - cannot-state-content
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Fade only after the interim check shows learners can state the goal's content without prompting. If they cannot,
+        restore the earlier support.
+  delivery_mode:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - in-person
+    - online-instructor-led
+    - online-self-paced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use breakout rooms with role cards, a movement-free warm-up (voice, chat or camera-off gestures) and written
+        checks.
+constraints:
+  goal-and-observation:
+    kind: normative
+    require:
+      slot: goal_defined
+      in:
+      - defined
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask for them before prescribing phase lengths, group size or a number of sessions.
+  individual-observation:
+    kind: normative
+    require:
+      slot: individual_check
+      in:
+      - included
+    source:
+      anchor: Sequence and conditional policy
+      quote: Where the aim is individual understanding, include at least one observation produced alone.
+actions:
+  prepare-structured-warm-up:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: goal_defined
+        in:
+        - defined
+      - slot: setting
+        in:
+        - classroom
+        - online-instructor-led
+        - online-self-paced
+        - workplace-clinical
+        - mixed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Open with music, movement, freeze-animation or another structured play activity.
+    next_observation: Record what was used and how long it took.
+  central-improvisation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: goal_defined
+        in:
+        - defined
+      - slot: goal_type
+        in:
+        - concept
+        - skill
+        - attitude
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners improvise or take roles in small groups around the unit's learning goals.
+    evidence:
+    - claim: improvisation-intellectual-physical-engagement
+      marker: +W
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: goal_type
+        in:
+        - concept
+        - skill
+        - attitude
+    observation:
+      reads:
+      - goal_defined
+      - goal_type
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Circulate and listen to the content of the lines, not only to whether the scene is moving.
+    next_observation: Compare the improvised lines with the learning goal.
+  interim-individual-check:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: goal_defined
+        in:
+        - defined
+      - slot: individual_check
+        in:
+        - included
+    source:
+      anchor: Sequence and conditional policy
+      quote: ask each learner for a one-sentence written answer on the goal
+    observation:
+      reads:
+      - goal_type
+      - individual_check
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: During or after the enactment, observe progress toward the learning goal.
+    next_observation: Give a new question alone and compare it with what the scenes showed.
+  writing-improv-configuration:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: goal_type
+        in:
+        - skill
+      - slot: outcome
+        in:
+        - skill-performance
+        - near-transfer
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use short collaborative improv games in the warm-up and improvisation phases, and have learners write alone in
+        the check or closing.
+    evidence:
+    - claim: improv-games-increase-writing-fluency
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: goal_type
+        in:
+        - skill
+    next_observation: Have learners write alone in the check or closing.
+  direct-teaching-for-procedure:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: goal_type
+        in:
+        - procedure
+      - slot: individual_check
+        in:
+        - included
+    source:
+      anchor: Fitting the design to a situation
+      quote: Teach and practise the procedure directly, then use the drama for the reasons or context; check with a worked
+        item alone.
+    evidence:
+    - claim: soliloquy-perceived-useful-deepening-evaluation
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: goal_type
+        in:
+        - procedure
+    next_observation: Ask learners to carry out a short calculation or procedure alone after the scene.
+  shorten-warm-up:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: minutes
+        in:
+        - 45-60
+        - short
+      - slot: outcome
+        in:
+        - conceptual-understanding
+        - skill-performance
+        - near-transfer
+    source:
+      anchor: Sequence and conditional policy
+      quote: shrink the warm-up if it eats the improvisation
+    next_observation: Compare session time with the plan.
+  fade-support:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    guard:
+      all:
+      - slot: support_stage
+        in:
+        - early-support
+      - slot: support_check
+        in:
+        - can-state-content
+    source:
+      anchor: Sequence and conditional policy
+      quote: In later sessions let learners propose the situation or scene, lead the warm-up, write their own check questions
+        for another group, and run part of the debrief.
+    observation:
+      reads:
+      - support_check
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Fade only after the interim check shows learners can state the goal's content without prompting.
+    next_observation: Repeat the interim check without the earlier support.
+  restore-support:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    guard:
+      slot: support_check
+      in:
+      - cannot-state-content
+    source:
+      anchor: Sequence and conditional policy
+      quote: If they cannot, restore the earlier support.
+    next_observation: Restore the earlier support and repeat the interim check.
+  online-alternative:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: delivery_mode
+        in:
+        - online-self-paced
+      - slot: goal_defined
+        in:
+        - defined
+    source:
+      anchor: Fitting the design to a situation
+      quote: Group improvisation is not available; use solo role-writing or recorded speaking in role, with a written reflective
+        closing.
+    next_observation: Collect the written check or reflective closing.
+exits:
+  observed_learning:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local observation at the stated horizon; the page says not to certify learning because the scene looked lively.
+    records:
+    - individual_check: included
+      outcome: conceptual-understanding
+  continue-cycle:
+    kind: continue
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+  alternate-direct-instruction:
+    kind: alternate_route
+    asserts_criterion: false
+    source:
+      anchor: Elements and limits
+      quote: Procedural fluency and quantitative work need other configurations
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page says to repeat the same four phases each session but gives no general stop rule for the cycle.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: the interim check shows learners can state the goal's content without prompting
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: If they cannot, restore the earlier support.
+diagnoses:
+- observation: Scenes are energetic but the lines do not contain the target content
+  rivals:
+  - the learning goal was not stated clearly
+  - the roles did not require the target content
+  - learners cannot state the concept alone
+  discriminating: Compare the improvised lines with the learning goal; ask two or three learners to state the concept alone.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare the improvised lines with the learning goal; ask two or three learners to state the concept alone.
+- observation: Learners enjoy the sessions but individual answers are weak
+  rivals:
+  - the scene showed performer engagement without individual understanding
+  - the learners need instructor explanation
+  - the individual check does not match the learning goal
+  discriminating: Give a new question alone and compare it with what the scenes showed.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Give a new question alone and compare it with what the scenes showed.
+- observation: Learners say the sessions were confusing or took too long
+  rivals:
+  - the task was unclear
+  - the roles were unclear
+  - the goal was unclear
+  - the session exceeded the plan
+  discriminating: Ask what was unclear (task, roles, goal) and compare session time with the plan.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask what was unclear (task, roles, goal) and compare session time with the plan.
+gaps:
+- No claim tests the four-phase cycle as a whole.
+- No claim tests the warm-up phase, the relaxation or settling phase, or the placement of an interim check inside a drama
+  session.
+- The cycle itself, its phase lengths and its fading policy are an untested design proposal.
+- The claims on duration do not give a number to target.
+- No claim in this wiki states whether the sessions in those studies followed this structure.
+- The page does not give a tested minimum number of sessions.
+- The page does not specify a stop rule for repeating the four phases.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a classroom concept lesson over several weeks, with an individual delayed check and learners
+    able to state the content without prompting.'
+  values:
+    learner_start: known
+    goal_type: concept
+    goal_defined: defined
+    setting: classroom
+    duration: days-weeks
+    outcome: conceptual-understanding
+    timing: delayed
+    individual_check: included
+    minutes: 45-60
+    support_stage: later-faded-support
+    support_check: can-state-content
+    delivery_mode: in-person
+  expect:
+    prepare-structured-warm-up: untested-default
+    central-improvisation: evidence-supported-in-scope
+    interim-individual-check: untested-default
+    writing-improv-configuration: excluded
+    direct-teaching-for-procedure: excluded
+    shorten-warm-up: untested-default
+    fade-support: excluded
+    restore-support: excluded
+    online-alternative: excluded
+- id: procedure-brief
+  label: 'Invented opposing test brief: a classroom procedure lesson with an individual immediate worked-item check.'
+  values:
+    learner_start: known
+    goal_type: procedure
+    goal_defined: defined
+    setting: classroom
+    duration: single-session
+    outcome: skill-performance
+    timing: immediate
+    individual_check: included
+    minutes: 45-60
+    support_stage: early-support
+    support_check: cannot-state-content
+    delivery_mode: in-person
+  expect:
+    prepare-structured-warm-up: untested-default
+    central-improvisation: excluded
+    interim-individual-check: untested-default
+    writing-improv-configuration: excluded
+    direct-teaching-for-procedure: evidence-supported-in-scope
+    shorten-warm-up: untested-default
+    fade-support: excluded
+    restore-support: untested-default
+    online-alternative: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learning goal, setting, outcome, timing, check and support observation.
+  values: {}
+  expect:
+    prepare-structured-warm-up: elicit
+    central-improvisation: elicit
+    interim-individual-check: elicit
+    writing-improv-configuration: elicit
+    direct-teaching-for-procedure: elicit
+    shorten-warm-up: elicit
+    fade-support: elicit
+    restore-support: elicit
+    online-alternative: elicit
+criterion:
+  match:
+  - goal_type
+  - outcome
+  - timing
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: 'The observation that will show it: an individual written or spoken answer after the scene, a new question answered
+      alone, a rubric on the content of improvised lines, or a delayed test, plus the horizon (`immediate` or `delayed`).'

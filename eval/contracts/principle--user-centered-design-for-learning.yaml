@@ -1,0 +1,520 @@
+# Contract view of principles/user-centered-design-for-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--user-centered-design-for-learning
+view: principle/user-centered-design-for-learning
+role: principle
+revision: 8e652eabcec15d59e80a262565821ddff599931a
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  interface_access:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - digital-interface
+    - no-digital-interface
+    source:
+      anchor: Conditional relationship
+      quote: This page owns the interface a learner must operate to reach instruction
+  users_named:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    local: true
+    domain:
+    - named
+    - unstated
+    source:
+      anchor: Fitting the design to a situation
+      quote: Who the users are, and which tasks they must do with the interface.
+  core_tasks_named:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - named
+    - unstated
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Name the users and their tasks before drawing a screen.
+  real_users_available:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 'When a condition is not met: if no real users can be reached before launch, run steps 4 and 9 and treat the
+        first cohort as the first test round (step 10), saying so;'
+  device_context:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - phone
+    - laptop
+    - mixed
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: The device, connection and access needs the users actually have.
+  connection_reliability:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - reliable
+    - unreliable
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: check login, loading time and connectivity in the real setting before testing the design
+  interface_expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Users are `novice` with this kind of interface, or new to digital learning
+  success_outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - usability
+    - immediate-performance
+    - conceptual-understanding
+    - learning-time
+    source:
+      anchor: Conditional relationship
+      quote: The expected change is first in task completion, errors, time and rated usability on those tasks
+  test_rounds:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - one-round
+    - three-rounds
+    - repeated
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: three rounds before launch is a default
+  task_criterion:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - four-of-five-unaided
+    - other
+    - unstated
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move on from a task when four of five users in a round complete it unaided.
+entry:
+  all:
+  - slot: interface_access
+    in:
+    - digital-interface
+  - slot: users_named
+    in:
+    - named
+  - slot: core_tasks_named
+    in:
+    - named
+constraints:
+  digital-interface-required:
+    kind: normative
+    require:
+      slot: interface_access
+      in:
+      - digital-interface
+    source:
+      anchor: Conditional relationship
+      quote: This page owns the interface a learner must operate to reach instruction
+actions:
+  name-users-and-tasks:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      slot: users_named
+      in:
+      - unstated
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Name the users and their tasks before drawing a screen.
+    next_observation: List each kind of user and the five to ten tasks each must do with the interface.
+  watch-representative-users:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - core_tasks_named
+      - device_context
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Spend one to two days observing or interviewing five to eight representative users doing the current version
+          of the tasks
+    guard:
+      all:
+      - slot: users_named
+        in:
+        - named
+      - slot: core_tasks_named
+        in:
+        - named
+      - slot: real_users_available
+        in:
+        - available
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Watch a few users before designing.
+    evidence:
+    - claim: empathy-interviews-adopted-by-improvement-teams
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: real_users_available
+        in:
+        - available
+    - claim: ta-engagement-six-elements-interviews
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: real_users_available
+        in:
+        - available
+    next_observation: Note where users hesitate and the words they use for things.
+  place-information-at-decision:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: core_tasks_named
+        in:
+        - named
+      - slot: success_outcome
+        in:
+        - usability
+        - immediate-performance
+        - conceptual-understanding
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Put information where the user makes the decision it serves.
+    evidence:
+    - claim: star-link-beneath-score-improves-usability
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: success_outcome
+        in:
+        - usability
+    - claim: points-possible-improves-score-understanding
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: success_outcome
+        in:
+        - conceptual-understanding
+    next_observation: Check whether users can find the information and interpret the score or task.
+  test-working-version:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - core_tasks_named
+      - device_context
+      - task_criterion
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: record whether they complete it unaided, the errors, the time, and where they stall
+    guard:
+      all:
+      - slot: users_named
+        in:
+        - named
+      - slot: core_tasks_named
+        in:
+        - named
+      - slot: real_users_available
+        in:
+        - available
+      - slot: test_rounds
+        in:
+        - one-round
+        - three-rounds
+        - repeated
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Test the working version on the real tasks, in rounds.
+    next_observation: Record unaided completion, errors, time and stalls for each core task.
+  fix-plumbing-first:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: connection_reliability
+        in:
+        - unreliable
+      - slot: device_context
+        in:
+        - phone
+        - mixed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Test on the devices and connections users have, and fix the plumbing first.
+    evidence:
+    - claim: mobile-access-increases-report-card-difficulty
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: device_context
+        in:
+        - phone
+        - mixed
+    - claim: technical-issues-barrier-playlist-implementation
+      marker: -M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: connection_reliability
+        in:
+        - unreliable
+    next_observation: Check login, loading time and connectivity in the real setting before testing the design.
+  add-first-session-orientation:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: interface_expertise
+      in:
+      - novice
+    source:
+      anchor: Fitting the design to a situation
+      quote: Add the first-session walk-through (step 9) and test with first-time users
+    next_observation: Observe whether the learner completes each core task once unaided.
+  measure-task-and-usability-separately:
+    status: untested
+    roles:
+    - evidential
+    - informational
+    guard:
+      all:
+      - slot: success_outcome
+        in:
+        - usability
+        - immediate-performance
+        - conceptual-understanding
+      - slot: core_tasks_named
+        in:
+        - named
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Measure usability and the learning task separately, and report the spread.
+    next_observation: Record task success beside the usability rating, including the range of individual ratings and how many
+      users answered.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The local task criterion is met; this does not establish learning or mastery.
+    records:
+    - task_criterion: four-of-five-unaided
+  revise-and-retest:
+    kind: continue
+    asserts_criterion: false
+    note: Fix the worst stalls and test again.
+  no-user-fallback:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Treat the first cohort as the first test round.
+  launch-with-gap:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+    note: The page gives no evidence-supported learning threshold for launch.
+loop:
+  budget_slot: test_rounds
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move on from a task when four of five users in a round complete it unaided.
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Fix the worst stalls and test again
+  note: The page describes rounds of testing and revision; the quantities are untested proposals.
+diagnoses:
+- observation: Learner does not submit an assignment
+  rivals:
+  - Cannot find the submit control
+  - does not know the work is due
+  - chose not to do the work
+  - login or upload failed
+  discriminating: Ask them to show you how they would submit a test file on their own device, and check the server log for
+    a failed upload.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask them to show you how they would submit a test file on their own device, and check the server log for a failed
+      upload.
+- observation: High average usability rating, but some learners keep failing a task
+  rivals:
+  - The mean hides a group with a different device, need or experience
+  - the raters were the users who succeeded
+  discriminating: Compare individual ratings and task success by device and by first-time vs returning user; compare the number
+    who answered with the number who used it.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare individual ratings and task success by device and by first-time vs returning user
+- observation: Learners complete the task but misread the result
+  rivals:
+  - The display is usable but not understandable
+  - the learner lacks the concept the display assumes
+  discriminating: Ask them to say what the number means; give the same information in a second form and see if the reading
+    changes.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask them to say what the number means; give the same information in a second form (points possible, a short note)
+      and see if the reading changes.
+gaps:
+- No usability threshold below which learning suffers.
+- No number of users per round is established as evidence-supported.
+- No number of rounds is established as evidence-supported; three rounds is labelled a default.
+- No claim compares a user-tested interface with an untested one on a learning outcome.
+- No stop rule is given for repeated testing when the local task criterion is not met.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a digital course interface with named users and tasks, available representative users, mixed
+    devices, reliable connections, novice users, usability as the outcome, and three test rounds.'
+  values:
+    interface_access: digital-interface
+    users_named: named
+    core_tasks_named: named
+    real_users_available: available
+    device_context: mixed
+    connection_reliability: reliable
+    interface_expertise: novice
+    success_outcome: usability
+    test_rounds: three-rounds
+    task_criterion: four-of-five-unaided
+  expect:
+    name-users-and-tasks: excluded
+    watch-representative-users: evidence-supported-in-scope
+    place-information-at-decision: evidence-supported-in-scope
+    test-working-version: untested-default
+    fix-plumbing-first: excluded
+    add-first-session-orientation: untested-default
+    measure-task-and-usability-separately: untested-default
+- id: experienced-no-users-brief
+  label: 'Invented opposing test brief: an experienced user population with no real users available before launch, a laptop
+    interface and reliable connection.'
+  values:
+    interface_access: digital-interface
+    users_named: named
+    core_tasks_named: named
+    real_users_available: unavailable
+    device_context: laptop
+    connection_reliability: reliable
+    interface_expertise: advanced
+    success_outcome: immediate-performance
+    test_rounds: one-round
+    task_criterion: other
+  expect:
+    name-users-and-tasks: excluded
+    watch-representative-users: excluded
+    place-information-at-decision: extrapolated
+    test-working-version: excluded
+    fix-plumbing-first: excluded
+    add-first-session-orientation: excluded
+    measure-task-and-usability-separately: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the interface, users, tasks, device, connection, expertise, outcome and testing plan.
+  values: {}
+  expect:
+    name-users-and-tasks: elicit
+    watch-representative-users: elicit
+    place-information-at-decision: elicit
+    test-working-version: elicit
+    fix-plumbing-first: elicit
+    add-first-session-orientation: elicit
+    measure-task-and-usability-separately: elicit
+- id: no-real-users-brief
+  label: 'Invented test brief: a digital interface with named tasks but no real users reachable before launch, requiring the
+    page''s fallback.'
+  values:
+    interface_access: digital-interface
+    users_named: named
+    core_tasks_named: named
+    real_users_available: unavailable
+    device_context: laptop
+    connection_reliability: reliable
+    interface_expertise: novice
+    success_outcome: usability
+    test_rounds: one-round
+    task_criterion: other
+  expect:
+    name-users-and-tasks: excluded
+    watch-representative-users: excluded
+    place-information-at-decision: evidence-supported-in-scope
+    test-working-version: excluded
+    fix-plumbing-first: excluded
+    add-first-session-orientation: untested-default
+    measure-task-and-usability-separately: untested-default
+criterion:
+  match:
+  - success_outcome
+  - task_criterion
+  - device_context
+  values:
+    task_criterion:
+    - four-of-five-unaided
+  source:
+    anchor: Default design, while the relationship is untested
+    quote: Move on from a task when four of five users in a round complete it unaided.

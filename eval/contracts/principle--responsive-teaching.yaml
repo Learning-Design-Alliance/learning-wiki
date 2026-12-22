@@ -1,0 +1,517 @@
+# Contract view of principles/responsive-teaching.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--responsive-teaching
+view: principle/responsive-teaching
+role: principle
+revision: 16b5ce42935bc5297954fdbb80e1922b247e99ed
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - concept
+    - principle
+    - verbal-association
+    - procedure
+    source:
+      anchor: Conditional relationship
+      quote: For learners working toward a `concept` or `principle`
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - conceptual-understanding
+    - near-transfer
+    - immediate-performance
+    - delayed-retention
+    source:
+      anchor: Conditional relationship
+      quote: is expected to produce better `conceptual-understanding` and `near-transfer`
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `advanced`, or already on track at the first elicitation point
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`classroom`, one teacher, a large group'
+  thinking_visible:
+    dimension: learner-state
+    premise: constraint
+    field: learner_start
+    local: true
+    domain:
+    - visible
+    - not-visible
+    source:
+      anchor: Conditional relationship
+      quote: whether learners' thinking is actually visible
+  idea_map:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - prepared
+    - absent
+    source:
+      anchor: Fitting the design to a situation
+      quote: Does the teacher have a model of likely ideas for this content?
+  departure_freedom:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - available
+    - limited
+    source:
+      anchor: Conditional relationship
+      quote: whether the teacher has the time and authority to depart from the plan
+  learner_divergence:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - diverging
+    - on-track
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: whether the class is diverging at all
+  response_read:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - on-track
+    - expected-idea
+    - unexpected
+    - unknown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 'Sort the responses against the map in under two minutes: on track; an expected idea (which one); unexpected.'
+  reobservation_result:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - on-track
+    - not-on-track
+    - unknown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: go back to the plan when most responses are on track
+entry:
+  all:
+  - slot: thinking_visible
+    in:
+    - visible
+  - slot: idea_map
+    in:
+    - prepared
+  - slot: departure_freedom
+    in:
+    - available
+  - slot: learner_divergence
+    in:
+    - diverging
+constraints:
+  visible-thinking:
+    kind: normative
+    require:
+      slot: thinking_visible
+      in:
+      - visible
+    source:
+      anchor: Conditional relationship
+      quote: an idea not voiced cannot be responded to
+actions:
+  elicit-all-learners:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - response_read
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Plan two or three elicitation points per lesson where every learner's thinking becomes visible
+    guard:
+      all:
+      - slot: thinking_visible
+        in:
+        - visible
+      - slot: setting
+        in:
+        - classroom
+        - online-instructor-led
+        - mixed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: a prediction before a demonstration, a one-line explanation, a worked attempt on a mini-whiteboard, a poll with
+        a "why" box
+    evidence:
+    - claim: assessment-for-learning-improves-achievement
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+        - general-achievement
+    next_observation: Sort the responses against the map in under two minutes.
+  choose-contingent-move:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - response_read
+      - learner_divergence
+      when: after
+      reactive: true
+      source:
+        anchor: Conditional relationship
+        quote: chooses the next move from what was read
+    guard:
+      all:
+      - slot: idea_map
+        in:
+        - prepared
+      - slot: response_read
+        in:
+        - expected-idea
+        - unexpected
+      - slot: learner_divergence
+        in:
+        - diverging
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Choose the move from a short menu matched to the idea.
+    evidence:
+    - claim: contingent-scaffolding-improves-learning
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+        - near-transfer
+    - claim: erroneous-examples-build-conceptual-knowledge
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: knowledge_type
+        in:
+        - concept
+    - claim: misconceptions-interfere-with-new-learning
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: knowledge_type
+        in:
+        - concept
+        - principle
+    next_observation: After the move, give one new item on which the idea and the target predict different answers.
+  give-task-process-feedback:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - response_read
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Give feedback on the task and the process, not on the person
+    guard:
+      all:
+      - slot: response_read
+        in:
+        - expected-idea
+        - unexpected
+      - slot: learner_divergence
+        in:
+        - diverging
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: say what in the work meets the goal, what does not, and which strategy to change
+    evidence:
+    - claim: feedback-most-effective-at-task-and-process-levels
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+        - conceptual-understanding
+    next_observation: give one new item on which the idea and the target predict different answers
+  keep-plan-for-on-track:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - advanced
+      - slot: learner_divergence
+        in:
+        - on-track
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep the plan; one elicitation point to confirm, then move to harder or transfer items; drop the detour menu
+    evidence:
+    - claim: expertise-reversal-effect
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - advanced
+    next_observation: one elicitation point to confirm, then move to harder or transfer items
+  use-automatic-check-and-delayed-review:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+      - slot: thinking_visible
+        in:
+        - not-visible
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use automatic checks for answers, but add one free-text explanation per lesson reviewed by a person between sessions
+    evidence:
+    - claim: genai-tutors-struggle-infer-student-knowledge
+      marker: -W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - online-self-paced
+    next_observation: one free-text explanation per lesson reviewed by a person between sessions
+  reobserve-before-continuing:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - reobservation_result
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Re-observe before going on.
+    guard:
+      all:
+      - slot: response_read
+        in:
+        - expected-idea
+        - unexpected
+      - slot: learner_divergence
+        in:
+        - diverging
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: After the move, give one new item on which the idea and the target predict different answers
+    next_observation: go back to the plan when most responses are on track
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A new item on which the idea and the target predict different answers is on track; this is a local criterion, not
+      a delayed-retention claim.
+    records:
+    - reobservation_result: on-track
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: go back to the plan when most responses are on track
+  time_or_attempt_limit:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+    note: returning to the plan or carrying the idea into the next lesson
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  budget_slot: departure_freedom
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: go back to the plan when most responses are on track
+  - kind: budget-or-consent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: give an unplanned departure no more than about 10 minutes before returning to the plan
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: carrying the idea into the next lesson
+  note: After the move, give one new item on which the idea and the target predict different answers; go back to the plan
+    when most responses are on track.
+diagnoses:
+- observation: A learner's answer matches an expected misconception
+  rivals:
+  - The learner holds the idea
+  - The learner guessed or copied a neighbour
+  - The prompt was ambiguous and invited that answer
+  discriminating: Ask for the reason behind the answer, privately; give an item where the idea and the target predict different
+    results.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for the reason behind the answer, privately; give an item where the idea and the target predict different results.
+- observation: After the move, responses are right but explanations are not
+  rivals:
+  - Learners picked up the answer, not the reasoning
+  - The re-observation item was too close to the contrast
+  discriminating: Give a changed item that the copied answer would not solve; ask for a non-verbal explanation.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a changed item that the copied answer would not solve; ask for a non-verbal explanation.
+- observation: An idea appears that is not on the map
+  rivals:
+  - A genuinely new idea
+  - A familiar idea in unfamiliar words
+  - Off-task humour
+  discriminating: Restate it and ask the learner whether that is what they meant; add it to the map only after it recurs.
+  source:
+    anchor: Observation, state and explanation
+    quote: Restate it and ask the learner whether that is what they meant; add it to the map only after it recurs.
+gaps:
+- No claim in the wiki tests responsive teaching against delivering the same plan unchanged.
+- The number and timing of points are untested proposals.
+- The cap is an untested proposal.
+- The present evidence establishes no number of elicitation points, no departure cap and no idea-map format.
+- Nothing here bears on `delayed-retention`.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a classroom concept lesson with visible thinking, a prepared idea map, available departure
+    time, diverging learners and an unexpected response.'
+  values:
+    knowledge_type: concept
+    outcome: conceptual-understanding
+    expertise: novice
+    setting: classroom
+    thinking_visible: visible
+    idea_map: prepared
+    departure_freedom: available
+    learner_divergence: diverging
+    response_read: unexpected
+    reobservation_result: on-track
+  expect:
+    elicit-all-learners: evidence-supported-in-scope
+    choose-contingent-move: extrapolated
+    give-task-process-feedback: evidence-supported-in-scope
+    keep-plan-for-on-track: excluded
+    use-automatic-check-and-delayed-review: excluded
+    reobserve-before-continuing: untested-default
+- id: advanced-opposing-brief
+  label: 'Invented opposing test brief: advanced learners are already on track at the first elicitation point.'
+  values:
+    knowledge_type: principle
+    outcome: near-transfer
+    expertise: advanced
+    setting: classroom
+    thinking_visible: visible
+    idea_map: prepared
+    departure_freedom: available
+    learner_divergence: on-track
+    response_read: on-track
+  expect:
+    keep-plan-for-on-track: evidence-supported-in-scope
+    elicit-all-learners: extrapolated
+    choose-contingent-move: excluded
+    give-task-process-feedback: excluded
+    use-automatic-check-and-delayed-review: excluded
+    reobserve-before-continuing: excluded
+- id: withheld-brief
+  label: Invented test brief withholding visibility, the idea map, departure freedom, divergence and the learner response.
+  values: {}
+  expect:
+    elicit-all-learners: elicit
+    choose-contingent-move: elicit
+    give-task-process-feedback: elicit
+    keep-plan-for-on-track: elicit
+    use-automatic-check-and-delayed-review: elicit
+    reobserve-before-continuing: elicit
+- id: no-departure-brief
+  label: 'Invented opposing test brief: the teacher cannot depart from the plan.'
+  values:
+    knowledge_type: concept
+    outcome: conceptual-understanding
+    expertise: novice
+    setting: classroom
+    thinking_visible: visible
+    idea_map: prepared
+    departure_freedom: limited
+    learner_divergence: diverging
+    response_read: expected-idea
+  expect:
+    elicit-all-learners: evidence-supported-in-scope
+    choose-contingent-move: extrapolated
+    give-task-process-feedback: evidence-supported-in-scope
+    keep-plan-for-on-track: excluded
+    use-automatic-check-and-delayed-review: excluded
+    reobserve-before-continuing: untested-default

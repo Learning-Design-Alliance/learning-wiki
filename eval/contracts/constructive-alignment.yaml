@@ -1,0 +1,471 @@
+# Contract view of patterns/constructive-alignment.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: constructive-alignment
+view: pattern/constructive-alignment
+role: operation
+revision: c1b2b5a2fa9e8911ed894ec4e8b5a7a149b10926
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  intended_outcomes:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - stated-performances
+    - topic-list
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: The outcomes the course actually states, verbatim, with their verbs and conditions.
+  assessed_task:
+    dimension: outcome
+    premise: context
+    field: measure_alignment
+    local: true
+    domain:
+    - representative
+    - non-representative
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Every graded task, its weight, its format, its criteria
+  assessment_control:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - changeable
+    - fixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether the designer can change it
+  practice_before_assessment:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Sequence and conditional policy
+      quote: Give each outcome practice with feedback before it is assessed.
+  practice_level:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - below-assessed
+    - at-or-above-assessed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Practise at or above the assessed level, not below it.
+  feedback_before_assessment:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Sequence and conditional policy
+      quote: At least one activity per outcome in which learners perform it and get feedback before the graded task
+  goal_kind:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - attitude-motivation
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: '`verbal-association`, `concept`, `procedure`, `principle`, `complex-skill` or `attitude-motivation`'
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: expertise on the course's tasks (`novice`, `intermediate`, `advanced`)
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Population band (`pre-k-12`, `postsecondary`, `adult-workplace`)
+  outcome_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    local: true
+    domain:
+    - immediate
+    - later-use
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether a later use (the next course, the workplace) is a target
+  grain:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - course
+    - programme
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Grain and time
+  learner_valued_goal:
+    dimension: valued-goal
+    premise: observation
+    field: valued_goal
+    local: true
+    domain:
+    - pass-or-credential
+    - job-skill-or-interest
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: What learners want from the course (a pass, a credential, a job skill, interest)
+actions:
+  audit-course-alignment:
+    status: untested
+    roles:
+    - informational
+    - evidential
+    observation:
+      reads:
+      - intended_outcomes
+      - assessed_task
+      - practice_before_assessment
+      when: before
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Build a three-column grid with one row per intended outcome
+    guard:
+      all:
+      - slot: intended_outcomes
+        in:
+        - stated-performances
+      - slot: assessed_task
+        in:
+        - representative
+    source:
+      anchor: Sequence and conditional policy
+      quote: Audit before redesigning. Build a three-column grid with one row per intended outcome
+    next_observation: Compare the outcome's verb and conditions, the activities that require that performance, and the assessed
+      items that require it.
+  add-practice-with-feedback:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - practice_before_assessment
+      - feedback_before_assessment
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Give each outcome practice with feedback before it is assessed.
+    guard:
+      all:
+      - slot: practice_before_assessment
+        in:
+        - absent
+      - slot: feedback_before_assessment
+        in:
+        - absent
+        - present
+    source:
+      anchor: Sequence and conditional policy
+      quote: Give each outcome practice with feedback before it is assessed.
+    evidence:
+    - claim: practice-presence-raises-cbi-posttest-achievement
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    next_observation: Compare assessed performance per outcome after practice with feedback.
+  use-active-practice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - practice_before_assessment
+      - goal_kind
+      when: during
+      reactive: true
+      source:
+        anchor: Choosing configurations from evidence
+        quote: It supports activities in which learners perform rather than listen.
+    guard:
+      all:
+      - slot: practice_before_assessment
+        in:
+        - absent
+      - slot: goal_kind
+        in:
+        - concept
+        - procedure
+        - principle
+        - complex-skill
+    source:
+      anchor: Choosing configurations from evidence
+      quote: It supports activities in which learners perform rather than listen.
+    evidence:
+    - claim: active-learning-improves-exam-performance
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    next_observation: Record whether learners perform the outcome in activities rather than listen.
+  practise-above-assessed-level:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - goal_kind
+      - practice_level
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Where the assessment asks for recall or comprehension, practice at a higher level can still serve it
+    guard:
+      all:
+      - slot: goal_kind
+        in:
+        - verbal-association
+      - slot: practice_level
+        in:
+        - below-assessed
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Do not restrict practice to recall: include some questions at a higher level'
+    evidence:
+    - claim: hocs-clickers-improve-locs-exam-performance
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    next_observation: Compare performance on the lower-level assessment after higher-order practice.
+  add-formative-checkpoint:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - assessed_task
+      - feedback_before_assessment
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: One checkpoint per outcome before the graded task, read against the same criteria.
+    guard:
+      all:
+      - slot: feedback_before_assessment
+        in:
+        - absent
+      - slot: assessed_task
+        in:
+        - representative
+        - non-representative
+    source:
+      anchor: Sequence and conditional policy
+      quote: Use some assessment during learning, with low stakes and a revision step.
+    evidence:
+    - claim: assessment-for-learning-improves-achievement
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: Reobserve assessed performance per outcome and ask learners how they prepared.
+  repair-from-fixed-assessment:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: assessment_control
+        in:
+        - fixed
+      - slot: assessed_task
+        in:
+        - representative
+        - non-representative
+    source:
+      anchor: Sequence and conditional policy
+      quote: add explicit practice on the examination's format as a separate, labelled activity, and record the mismatch as
+        a known limit
+    next_observation: Check the assessment's items' levels and record where they fall below the outcomes.
+exits:
+  audited:
+    kind: continue
+    asserts_criterion: false
+    note: The course grid has been compared with the assessed tasks.
+  redesigned:
+    kind: continue
+    asserts_criterion: false
+    note: The outcome, activity and assessment changes have been recorded.
+  observed-gap:
+    kind: alternate_route
+    asserts_criterion: false
+    note: A new representative task or learner-preparation observation shows a gap.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The page requires inputs to be elicited before rewriting outcomes or tasks.
+loop:
+  nontermination_possible: true
+  note: The page describes reobservation and comparison but gives no general stop rule or attempt limit.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: After one run, compare assessed performance per outcome, and ask learners how they prepared.
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: record the mismatch as a known limit
+diagnoses:
+- observation: Learners do well on the graded task but cannot perform the outcome on a new task
+  rivals:
+  - the graded task can be passed by recall
+  - the gap may be integration, not alignment
+  - the outcome is not represented by the graded task
+  discriminating: Give an ungraded task that demands the outcome in a changed context; compare item by item with the graded
+    task.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Learners do well on the graded task but cannot perform the outcome on a new task
+- observation: Learners report studying past papers or memorising, where the outcome asks for analysis
+  rivals:
+  - the assessment rewards memorising
+  - the expectation may come from other courses
+  - the expectation may come from stakes
+  discriminating: Ask what they expect to be asked and how they decided; inspect what the past papers actually reward.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask what they expect to be asked and how they decided; inspect what the past papers actually reward.
+- observation: Activities are active but none demands the outcome's performance
+  rivals:
+  - the activity's verb differs from the outcome's verb
+  - the activity serves engagement but not the outcome
+  - the assessment rewards a different performance
+  discriminating: Compare the verb the activity actually calls for (discuss, list, watch) with the outcome's verb.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare the verb the activity actually calls for (discuss, list, watch) with the outcome's verb.
+gaps:
+- The page gives no dose for the number of practice episodes per outcome.
+- The page gives no number for a short list of outcomes; it says that a figure such as five to eight per course is an untested
+  proposal.
+- The page does not provide a threshold for deciding that a course is aligned.
+- The page gives no general stop rule for the reobserve-and-compare loop.
+- No claim in the wiki tests alignment as such.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a postsecondary course with stated performances, a changeable representative assessment, absent
+    practice and feedback, and a concept goal.'
+  values:
+    intended_outcomes: stated-performances
+    assessed_task: representative
+    assessment_control: changeable
+    practice_before_assessment: absent
+    practice_level: below-assessed
+    feedback_before_assessment: absent
+    goal_kind: concept
+    learner_expertise: novice
+    population_band: postsecondary
+    outcome_horizon: immediate
+    grain: course
+    learner_valued_goal: pass-or-credential
+  expect:
+    audit-course-alignment: untested-default
+    add-practice-with-feedback: evidence-supported-in-scope
+    use-active-practice: evidence-supported-in-scope
+    practise-above-assessed-level: excluded
+    add-formative-checkpoint: extrapolated
+    repair-from-fixed-assessment: excluded
+- id: fixed-assessment-brief
+  label: 'Invented opposing test brief: an adult-workplace programme with a fixed external assessment and a non-representative
+    assessed task.'
+  values:
+    intended_outcomes: stated-performances
+    assessed_task: non-representative
+    assessment_control: fixed
+    practice_before_assessment: absent
+    practice_level: below-assessed
+    feedback_before_assessment: absent
+    goal_kind: complex-skill
+    learner_expertise: intermediate
+    population_band: adult-workplace
+    outcome_horizon: later-use
+    grain: programme
+    learner_valued_goal: job-skill-or-interest
+  expect:
+    audit-course-alignment: excluded
+    add-practice-with-feedback: extrapolated
+    use-active-practice: extrapolated
+    practise-above-assessed-level: excluded
+    add-formative-checkpoint: extrapolated
+    repair-from-fixed-assessment: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the outcomes, assessment, control, practice, feedback, goal, learners and horizon.
+  values: {}
+  expect:
+    audit-course-alignment: elicit
+    add-practice-with-feedback: elicit
+    use-active-practice: elicit
+    practise-above-assessed-level: elicit
+    add-formative-checkpoint: elicit
+    repair-from-fixed-assessment: elicit

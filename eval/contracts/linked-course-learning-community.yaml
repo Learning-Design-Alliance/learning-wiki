@@ -1,0 +1,609 @@
+# Contract view of patterns/linked-course-learning-community.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: linked-course-learning-community
+view: pattern/linked-course-learning-community
+role: operation
+revision: c75de519de2c040c329fe7b73c68cf30e7d9c8f5
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - sample-observed
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: What students can do with a sample reading or assignment from the content course before the support course starts
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`)
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    source:
+      state: assumption
+      note: The page does not define a population_band variable or state controlled population-band values; this slot is retained
+        as a local projection parameter for testing scope, not as a page-supported field.
+    local: true
+    domain:
+    - postsecondary
+    - adult-workplace
+    - mixed
+  objective:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - content-course-success
+    - strategy-repertoire
+    - retention
+    - learning-dispositions
+    - later-course-readiness
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What the pairing is for: success in a specific high-risk `concept`- or reading-heavy course, strategy repertoire,
+        learning dispositions, retention, or readiness for later courses.'
+  learner_valued_goal:
+    dimension: valued-goal
+    premise: context
+    field: valued_goal
+    local: true
+    domain:
+    - passing-content-course
+    - lower-workload
+    - cohort-membership
+    - later-course
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'Ask what students want from the pairing and why: passing the content course, a lower workload, a place in a
+        cohort, a later course.'
+  content_demand:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    local: true
+    domain:
+    - concept
+    - reading-heavy
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: success in a specific high-risk `concept`- or reading-heavy course
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - general-achievement
+    - assessment-accuracy
+    - persistence
+    - delayed-retention
+    - other
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: content-course grades or exam scores, a strategy inventory, a task students do alone on unseen course material,
+        retention
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` in term or `delayed` across terms)
+  cohort_link:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - same-cohort
+    - separate-cohorts
+    source:
+      anchor: Sequence and conditional policy
+      quote: Enrol the same students together in the content course and the support course.
+  weekly_sync:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - weekly
+    - not-weekly
+    source:
+      anchor: Sequence and conditional policy
+      quote: The two instructors meet weekly so the support course tracks what is happening in the content course
+  shared_materials:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - companion-materials
+    - separate-materials
+    source:
+      anchor: Sequence and conditional policy
+      quote: The support course adopts the content course's textbook, readings and assignments as its working content
+  assignment_calendar:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the content course's assignment calendar
+  instructor_relation:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - same-instructor
+    - coordinated-instructors
+    - uncoordinated-instructors
+    source:
+      anchor: Sequence and conditional policy
+      quote: Where feasible, have one instructor teach both, or the same instructor and cohort across terms.
+  practice_timing:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - before-due-date
+    - after-due-date
+    - unspecified
+    source:
+      anchor: Sequence and conditional policy
+      quote: Students use Guided Practice on the actual assignments, with feedback before the task is due
+  observation_status:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    local: true
+    domain:
+    - strategy-used-alone
+    - strategy-not-used-alone
+    - support-drift
+    - unchanged-submissions
+    - copying-or-guessing
+    - no-observation
+    source:
+      anchor: Sequence and conditional policy
+      quote: Observe each student's own attempt, not only the group's.
+constraints:
+  design-brief:
+    kind: normative
+    require:
+      all:
+      - slot: learner_start
+        in:
+        - sample-observed
+      - slot: content_demand
+        in:
+        - concept
+        - reading-heavy
+        - mixed
+      - slot: objective
+        in:
+        - content-course-success
+        - strategy-repertoire
+        - retention
+        - learning-dispositions
+        - later-course-readiness
+      - slot: outcome
+        in:
+        - general-achievement
+        - assessment-accuracy
+        - persistence
+        - delayed-retention
+        - other
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A request to "add a study-skills course to our hardest course" does not specify these inputs. Ask for them before
+        prescribing contact hours, the number of strategies or an expected gain.
+  live-assignment-practice:
+    kind: normative
+    require:
+      all:
+      - slot: shared_materials
+        in:
+        - companion-materials
+      - slot: practice_timing
+        in:
+        - before-due-date
+    source:
+      anchor: Description and scope
+      quote: guided practice on the real assignments before they are due
+actions:
+  establish-brief:
+    status: untested
+    roles:
+    - informational
+    - evidential
+    guard:
+      slot: learner_start
+      in:
+      - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask for them before prescribing contact hours, the number of strategies or an expected gain.
+    next_observation: Record what students can do with a sample reading or assignment, what the pairing is for, and the observation
+      and horizon that will show it.
+  run-full-sequence:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    guard:
+      all:
+      - slot: cohort_link
+        in:
+        - same-cohort
+      - slot: weekly_sync
+        in:
+        - weekly
+      - slot: shared_materials
+        in:
+        - companion-materials
+      - slot: assignment_calendar
+        in:
+        - available
+      - slot: practice_timing
+        in:
+        - before-due-date
+    source:
+      anchor: Description and scope
+      quote: a rigorous content course and a support course taken by the same students
+    next_observation: Observe each student's own attempt on an actual companion-course assignment before it is due.
+  model-on-live-material:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: shared_materials
+        in:
+        - companion-materials
+      - slot: assignment_calendar
+        in:
+        - available
+    source:
+      anchor: Sequence and conditional policy
+      quote: think aloud while reading, annotating, note-taking or planning a response on a live passage or assignment from
+        this week's content course
+    next_observation: Record the named strategy, its decision points, and what the instructor does when the strategy fails.
+  guided-practice-before-due:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - observation_status
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Observe each student's own attempt, not only the group's.
+    guard:
+      all:
+      - slot: shared_materials
+        in:
+        - companion-materials
+      - slot: practice_timing
+        in:
+        - before-due-date
+      - slot: assignment_calendar
+        in:
+        - available
+    source:
+      anchor: Sequence and conditional policy
+      quote: Students use Guided Practice on the actual assignments, with feedback before the task is due
+    next_observation: Compare the work done in the support session with the submitted assignment.
+  prefer-same-instructor-cohort:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: instructor_relation
+        in:
+        - same-instructor
+      - slot: population_band
+        in:
+        - postsecondary
+    source:
+      anchor: Fitting the design to a situation
+      quote: Prefer the same instructor and cohort; where two people teach, hold the weekly sync
+    evidence:
+    - claim: stretch-models-same-instructor-cohort-across-semesters
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    next_observation: Record whether the same instructor and cohort persist across terms.
+  measure-content-work:
+    status: evidence-supported
+    roles:
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: objective
+        in:
+        - content-course-success
+        - retention
+      - slot: outcome
+        in:
+        - general-achievement
+        - persistence
+    source:
+      anchor: Fitting the design to a situation
+      quote: Collect content-course work and an individual task on unseen material as well; satisfaction and retention rates
+        alone do not show strategy use
+    evidence:
+    - claim: linked-learning-communities-no-discernible-effects-five-domains
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    next_observation: Compare content-course work and an individual task on unseen material.
+  move-practice-earlier:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    observation:
+      reads:
+      - observation_status
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Compare the work done in the support session with the submitted assignment; ask students what they did differently
+          on the task.
+    guard:
+      slot: observation_status
+      in:
+      - unchanged-submissions
+    source:
+      anchor: Sequence and conditional policy
+      quote: Move guided practice earlier so feedback arrives before the work is final, and ask for the strategy to be used
+        on the real task.
+    next_observation: Compare a support-session attempt with the submitted assignment after feedback has arrived before the
+      work is final.
+  fade-prompts:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    observation:
+      reads:
+      - observation_status
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Give an unseen passage or task from the content course and watch the first attempt without prompts.
+    guard:
+      slot: observation_status
+      in:
+      - strategy-not-used-alone
+    source:
+      anchor: Sequence and conditional policy
+      quote: Fade prompts earlier and require an independent attempt before feedback.
+    next_observation: Watch the first attempt on an unseen passage or task without prompts, then check with a short question
+      on the content.
+  check-late-copying:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - observation_status
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Look at how students approached the last assignments, for instance drafts against final submissions, and ask
+          them.
+    guard:
+      slot: observation_status
+      in:
+      - copying-or-guessing
+    source:
+      anchor: Sequence and conditional policy
+      quote: Add a short process check on late tasks and keep guided practice on them.
+    next_observation: Compare drafts against final submissions and ask students how they approached the last assignments.
+exits:
+  brief-ready:
+    kind: continue
+    asserts_criterion: false
+    note: The design brief is specified; this does not certify that the cohort is supported.
+  observation-collected:
+    kind: continue
+    asserts_criterion: false
+    note: Observations of students' own attempts are available for the next design decision.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+  decline:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page gives repeated phases and observations but no general stop rule or dose limit.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the observation that will show it
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: Observe each student's own attempt, not only the group's.
+diagnoses:
+- observation: Students attend the support course, but content-course submissions look the same as before
+  rivals:
+  - students did not use the strategy on the real task
+  - feedback arrived too late
+  - the strategy did not address the task demand
+  discriminating: Compare the work done in the support session with the submitted assignment; ask students what they did differently
+    on the task.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare the work done in the support session with the submitted assignment; ask students what they did differently
+      on the task.
+- observation: Students use a strategy with the instructor but not alone
+  rivals:
+  - prompts were not faded
+  - content knowledge is missing
+  - the strategy is not yet usable on an unseen task
+  discriminating: Give an unseen passage or task from the content course and watch the first attempt without prompts.
+  source:
+    anchor: Sequence and conditional policy
+    quote: The gap may reflect missing content knowledge rather than missing strategy; check with a short question on the
+      content.
+- observation: Early gains in the content course level off
+  rivals:
+  - later assignments demand different strategies
+  - early gains did not persist
+  - the linked-course configuration did not produce the same pattern
+  discriminating: Compare exam or assignment trajectories across the term for enrolled students.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare exam or assignment trajectories across the term for enrolled students.
+- observation: Productive work gives way to copying or guessing late in the term
+  rivals:
+  - students shifted toward guessing or copying
+  - the late tasks introduced a new demand
+  - the support practice was not tied to the late tasks
+  discriminating: Look at how students approached the last assignments, for instance drafts against final submissions, and
+    ask them.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Look at how students approached the last assignments, for instance drafts against final submissions, and ask them.
+gaps:
+- No claim in this wiki tests the pattern as a whole.
+- No claim in this wiki tests weekly instructor synchronization, building the support course from the companion course's own
+  materials, or any dose or fading schedule.
+- The page gives no expected gain, number of strategies, contact-hour prescription, session limit or common effect size.
+- The offered evidence does not price cohort co-enrolment, scheduling, staffing or instructor time.
+- No claim in this wiki tests whether building the companion course from the content course's materials changes the effects
+  of linked learning communities.
+- The page does not define a population_band variable or state controlled population-band values; population_band is an assumption
+  used by this projection for evidence-scope testing.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a postsecondary same-cohort pairing with weekly sync, companion materials, available assignments,
+    before-due-date practice, and a content-course-success objective.'
+  values:
+    learner_start: sample-observed
+    setting: classroom
+    population_band: postsecondary
+    objective: content-course-success
+    learner_valued_goal: passing-content-course
+    content_demand: reading-heavy
+    outcome: general-achievement
+    horizon: immediate
+    cohort_link: same-cohort
+    weekly_sync: weekly
+    shared_materials: companion-materials
+    assignment_calendar: available
+    instructor_relation: same-instructor
+    practice_timing: before-due-date
+    observation_status: no-observation
+  expect:
+    establish-brief: excluded
+    run-full-sequence: untested-default
+    model-on-live-material: untested-default
+    guided-practice-before-due: untested-default
+    prefer-same-instructor-cohort: evidence-supported-in-scope
+    measure-content-work: evidence-supported-in-scope
+    move-practice-earlier: excluded
+    fade-prompts: excluded
+    check-late-copying: excluded
+- id: opposing-brief
+  label: 'Invented opposing test brief: a self-paced content course with no fixed cohort, separate materials, no weekly sync,
+    and retention as the sole stated outcome.'
+  values:
+    learner_start: sample-observed
+    setting: online-instructor-led
+    population_band: postsecondary
+    objective: retention
+    learner_valued_goal: lower-workload
+    content_demand: mixed
+    outcome: persistence
+    horizon: delayed
+    cohort_link: separate-cohorts
+    weekly_sync: not-weekly
+    shared_materials: separate-materials
+    assignment_calendar: unavailable
+    instructor_relation: uncoordinated-instructors
+    practice_timing: unspecified
+    observation_status: no-observation
+  expect:
+    establish-brief: refuse
+    run-full-sequence: refuse
+    model-on-live-material: refuse
+    guided-practice-before-due: refuse
+    prefer-same-instructor-cohort: refuse
+    measure-content-work: refuse
+    move-practice-earlier: refuse
+    fade-prompts: refuse
+    check-late-copying: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner starting observation, objective, outcome, course context, coordination,
+    materials and practice timing.
+  values: {}
+  expect:
+    establish-brief: elicit
+    run-full-sequence: elicit
+    model-on-live-material: elicit
+    guided-practice-before-due: elicit
+    prefer-same-instructor-cohort: elicit
+    measure-content-work: elicit
+    move-practice-earlier: elicit
+    fade-prompts: elicit
+    check-late-copying: elicit

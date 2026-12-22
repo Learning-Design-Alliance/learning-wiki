@@ -1,0 +1,488 @@
+# Contract view of patterns/interactive-video-lecture.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: interactive-video-lecture
+view: pattern/interactive-video-lecture
+role: operation
+revision: 7639045fe2b54e0dfae9bffe9fba1884f448aa44
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - complex-skill
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What the video is for: a `concept` to understand, a `procedure` to perform, a `skill` to practise afterwards,
+        or information to be remembered.'
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - online-self-paced
+    - online-instructor-led
+    - classroom
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`online-self-paced`, `online-instructor-led`, `classroom`, `workplace`)
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - not-novice
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What learners can answer about the topic before the video: a short pre-question is the cheapest observation.'
+  feedback_responder:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - automatic
+    - human
+    - learner-triggered
+    - none
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: who can give feedback and when
+  followup_scored:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - individually-scored
+    - not-individually-scored
+    source:
+      anchor: Fitting the design to a situation
+      quote: how the follow-up task will be scored individually
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` after the session or `delayed`)
+  outcome_type:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - near-transfer
+    - skill-performance
+    - assessment-accuracy
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: an individual answer to a new question, a performance of the task, prompt-use logs
+  prompt_use:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - high
+    - low
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Log each response.
+  video_length:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - short-segments
+    - long-recording
+    source:
+      anchor: Sequence and conditional policy
+      quote: Split the content into short segments
+  comparison_interactivity:
+    dimension: design-variable
+    premise: context
+    field: comparison
+    local: true
+    domain:
+    - more-than-video
+    - equivalent
+    - less-than-video
+    - unknown
+    source:
+      anchor: Choosing configurations from evidence
+      quote: no claim in this wiki tests this pattern against a more interactive comparison condition
+constraints:
+  followup-observation:
+    kind: normative
+    require:
+      slot: followup_scored
+      in:
+      - individually-scored
+    source:
+      anchor: Fitting the design to a situation
+      quote: how the follow-up task will be scored individually
+  no-prompt-only-certification:
+    kind: normative
+    require:
+      slot: followup_scored
+      in:
+      - individually-scored
+    source:
+      anchor: Fitting the design to a situation
+      quote: prompts alone do not certify understanding
+actions:
+  prompt-every-segment-with-explanatory-feedback:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - prompt_use
+      when: during
+      reactive: true
+      source:
+        anchor: Description and scope
+        quote: The learner answers before continuing and gets feedback or a rephrased explanation, either automatically or
+          when they signal confusion.
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - concept
+      - slot: learner_start
+        in:
+        - novice
+      - slot: setting
+        in:
+        - online-self-paced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Prompt after every segment, with explanatory feedback, and keep pause and replay available
+    evidence:
+    - claim: interpolated-questions-improve-video-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: knowledge_type
+        in:
+        - concept
+    - claim: guiding-questions-and-video-control-improve-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - online-self-paced
+    next_observation: An individual answer to a new question at the stated horizon.
+  keep-pause-and-replay:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+        - online-instructor-led
+      - slot: comparison_interactivity
+        in:
+        - less-than-video
+        - equivalent
+        - unknown
+    source:
+      anchor: Choosing configurations from evidence
+      quote: They support keeping the learner able to pause and review.
+    evidence:
+    - claim: guiding-questions-and-video-control-improve-learning
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - online-self-paced
+        - online-instructor-led
+    next_observation: Record whether learners pause, replay or select sections to review.
+  build-prompt-completion-into-flow:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - prompt_use
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Check logged prompt use per learner and the time spent on each prompt
+    guard:
+      all:
+      - slot: prompt_use
+        in:
+        - low
+      - slot: outcome_type
+        in:
+        - immediate-performance
+        - delayed-retention
+        - assessment-accuracy
+    source:
+      anchor: Sequence and conditional policy
+      quote: Make prompts part of completion or give them visible feedback.
+    evidence:
+    - claim: engagement-treatment-interaction-predicts-posttest
+      marker: ~M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: prompt_use
+        in:
+        - low
+    next_observation: Monitor prompt use and compare the posttest with prompt use.
+  split-long-recording:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: video_length
+        in:
+        - long-recording
+      - slot: outcome_type
+        in:
+        - immediate-performance
+        - delayed-retention
+    source:
+      anchor: Sequence and conditional policy
+      quote: Split the recording and add a prompt at each break.
+    evidence:
+    - claim: long-recorded-lectures-impeded-focus
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: video_length
+        in:
+        - long-recording
+    next_observation: Compare completion at each point; ask about focus.
+  prewrite-timestamped-clarification:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: feedback_responder
+        in:
+        - automatic
+      - slot: setting
+        in:
+        - online-self-paced
+        - online-instructor-led
+    source:
+      anchor: Sequence and conditional policy
+      quote: Where no human can respond at scale, pre-write the rephrasings against timestamps.
+    next_observation: Compare wrong answers given before and after the feedback.
+  followup-application-task:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - outcome_type
+      - followup_scored
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Scored alone, it is the main individual observation of what the video taught.
+    guard:
+      all:
+      - slot: followup_scored
+        in:
+        - individually-scored
+      - slot: outcome_type
+        in:
+        - immediate-performance
+        - near-transfer
+        - skill-performance
+        - assessment-accuracy
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'After the last segment, give a task done without the video playing: solve a problem, perform the procedure,
+        or discuss a case with a partner.'
+    next_observation: An individual application score on a new item, not the prompt repeated.
+exits:
+  application-observed:
+    kind: continue
+    asserts_criterion: false
+    note: The follow-up task supplies an observation of what the video taught.
+  followup-not-scored:
+    kind: unknown
+    asserts_criterion: false
+    note: The page asks how the follow-up task will be scored individually.
+  learner-declines:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page gives no stop rule for repeated prompt, clarification and re-observation cycles.
+  stops:
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: After the last segment, give a task done without the video playing
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Scored alone, it is the main individual observation of what the video taught.
+diagnoses:
+- observation: Prompts are answered correctly, but the application task is weak
+  rivals:
+  - the prompts observe short-term recall only
+  - prompt accuracy reflects nearby wording in the video
+  - the learner needs guided practice before the unaided task
+  discriminating: Compare the same learners' prompt scores and individual application scores.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare the same learners' prompt scores and individual application scores.
+- observation: Learners skip prompts or answer without thinking
+  rivals:
+  - learners do not understand what the prompt is for
+  - prompt use differs across conditions
+  - the prompt is optional
+  discriminating: Check logged prompt use per learner and the time spent on each prompt; ask a few learners what they took
+    the prompt to be for.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Check logged prompt use per learner and the time spent on each prompt; ask a few learners what they took the prompt
+      to be for.
+- observation: Learners reread the same explanation and repeat the error
+  rivals:
+  - the wording is not understood
+  - the representation is inappropriate
+  - the clarification reassures without teaching
+  discriminating: Compare the wrong answers given before and after the feedback.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare the wrong answers given before and after the feedback.
+gaps:
+- 'No segment length: the page calls a segment of a few minutes an untested proposal.'
+- 'No prompt count: the page states that evidence does not give a number of prompts.'
+- No claim tests the four-phase pattern as a whole, nor the phases as a sequence.
+- No claim tests a delayed horizon for any phase.
+- No stop rule or cycle limit for repeated clarification and re-observation.
+- No claim tests segmentation alone or the added effect of immediate clarification inside a recorded lecture on learning.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a novice learner studies a new concept in an online self-paced video, prompt use is high, the
+    follow-up is individually scored, and the outcome is delayed retention.'
+  values:
+    knowledge_type: concept
+    setting: online-self-paced
+    learner_start: novice
+    feedback_responder: automatic
+    followup_scored: individually-scored
+    outcome_timing: delayed
+    outcome_type: delayed-retention
+    prompt_use: high
+    video_length: short-segments
+    comparison_interactivity: equivalent
+  expect:
+    prompt-every-segment-with-explanatory-feedback: evidence-supported-in-scope
+    keep-pause-and-replay: evidence-supported-in-scope
+    build-prompt-completion-into-flow: excluded
+    split-long-recording: excluded
+    prewrite-timestamped-clarification: untested-default
+    followup-application-task: excluded
+- id: procedure-brief
+  label: 'Invented opposing test brief: a procedure is demonstrated in video and then performed alone with an individually
+    scored follow-up task.'
+  values:
+    knowledge_type: procedure
+    setting: online-self-paced
+    learner_start: intermediate
+    feedback_responder: human
+    followup_scored: individually-scored
+    outcome_timing: immediate
+    outcome_type: skill-performance
+    prompt_use: unknown
+    video_length: short-segments
+    comparison_interactivity: unknown
+  expect:
+    prompt-every-segment-with-explanatory-feedback: excluded
+    keep-pause-and-replay: evidence-supported-in-scope
+    build-prompt-completion-into-flow: excluded
+    split-long-recording: excluded
+    prewrite-timestamped-clarification: excluded
+    followup-application-task: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the knowledge type, setting, learner start, feedback responder, follow-up scoring,
+    outcome, prompt use and video length.
+  values: {}
+  expect:
+    prompt-every-segment-with-explanatory-feedback: elicit
+    keep-pause-and-replay: elicit
+    build-prompt-completion-into-flow: elicit
+    split-long-recording: elicit
+    prewrite-timestamped-clarification: elicit
+    followup-application-task: elicit
+- id: more-interactive-comparison-brief
+  label: 'Invented opposing test brief: the comparison condition offers more interactivity than the video.'
+  values:
+    knowledge_type: concept
+    setting: online-self-paced
+    learner_start: novice
+    feedback_responder: automatic
+    followup_scored: individually-scored
+    outcome_timing: delayed
+    outcome_type: delayed-retention
+    prompt_use: high
+    video_length: short-segments
+    comparison_interactivity: more-than-video
+  expect:
+    prompt-every-segment-with-explanatory-feedback: evidence-supported-in-scope
+    keep-pause-and-replay: excluded
+    build-prompt-completion-into-flow: excluded
+    split-long-recording: excluded
+    prewrite-timestamped-clarification: untested-default
+    followup-application-task: excluded

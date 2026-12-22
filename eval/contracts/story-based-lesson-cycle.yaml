@@ -1,0 +1,546 @@
+# Contract view of patterns/story-based-lesson-cycle.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: story-based-lesson-cycle
+view: pattern/story-based-lesson-cycle
+role: operation
+revision: af13f0292297971911f721a8f8b22b7a148815e1
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  target_skill:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - vocabulary
+    - comprehension-retelling
+    - phonics
+    - spelling
+    - speaking
+    - writing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A `skill` (phonics, spelling, speaking, writing), vocabulary, story comprehension or retelling, interest in reading,
+        or cultural content.
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Preserve unknowns rather than labelling learners `novice` or "weak readers".
+  learner_age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Record age, language of the story and of instruction, decoding level and prior exposure to the vocabulary.
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      state: assumption
+      note: The page asks for learner age, language, and prior ability, but does not define or mention a population_band variable
+        or its domain values; this slot uses the controlled vocabulary as a projection assumption.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`), group size, session length, number of sessions
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: Description and scope
+      quote: The grain is a single lesson, or a weekly cycle in which each lesson repeats the same four moves with a new or
+        revisited story.
+  starting_retell:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - thin
+    - ordered-incomplete
+    - adequate
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What learners can already say about a story in this language: an oral retell or a picture-ordering task on a
+        different story is the cheapest observation.'
+  adult_support:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - teacher-led
+    - recording
+    - talking-book-software
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: who reads aloud (teacher, recording, talking-book software)
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - conceptual-understanding
+    - skill-performance
+    - motivation-affect
+    - other
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'The observation that will show it: an individual oral or written retell, comprehension questions answered alone,
+        a vocabulary test of the target words, a phonics or spelling measure, and the horizon (`immediate` at the end of the
+        lesson, or `delayed`).'
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` at the end of the lesson, or `delayed`).
+  story_fit:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - contains-target
+    - does-not-contain-target
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the story contains the target words and, for a phonics or writing extension, the target patterns
+  phase_order:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - prepare-read-retell-extend
+    - other
+    source:
+      anchor: Description and scope
+      quote: prepare (pre-teach key vocabulary, build anticipation) → interactive read-aloud with pauses for learner talk
+        → retell and check comprehension → extend the story into a target skill
+  cues:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - full-story-grammar
+    - faded
+    - absent
+    source:
+      anchor: Sequence and conditional policy
+      quote: Early on, use the full cue set and have the teacher model a retell; later, remove the cues and ask for retells
+        without them.
+entry:
+  all:
+  - slot: phase_order
+    in:
+    - prepare-read-retell-extend
+  - slot: story_fit
+    in:
+    - contains-target
+actions:
+  prepare-with-key-words-and-predictions:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: phase_order
+        in:
+        - prepare-read-retell-extend
+      - slot: story_fit
+        in:
+        - contains-target
+    source:
+      anchor: Sequence and conditional policy
+      quote: Pre-teach a small set of key words, each with a clear picture or object, and invite predictions from the cover
+        or title.
+    observation:
+      reads:
+      - starting_retell
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Record which words were taught and how the learners' predictions compared with the story afterwards.
+    next_observation: Record which words were taught and how the learners' predictions compared with the story afterwards.
+  interactive-read-aloud-pauses:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: target_skill
+        in:
+        - vocabulary
+        - comprehension-retelling
+      - slot: learner_age
+        in:
+        - child
+      - slot: phase_order
+        in:
+        - prepare-read-retell-extend
+    source:
+      anchor: Sequence and conditional policy
+      quote: Read the story aloud and pause at planned points to ask for a prediction, an inference or a comment on a picture,
+        and to invite learner questions.
+    observation:
+      reads:
+      - starting_retell
+      when: during
+      reactive: true
+      source:
+        anchor: Choosing configurations from evidence
+        quote: This supports planned pauses during the reading.
+    evidence:
+    - claim: embedded-read-aloud-improves-receptive-vocabulary
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        all:
+        - slot: learner_age
+          in:
+          - child
+        - slot: target_skill
+          in:
+          - vocabulary
+    - claim: embedded-read-aloud-improves-oral-comprehension
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        all:
+        - slot: learner_age
+          in:
+          - child
+        - slot: target_skill
+          in:
+          - comprehension-retelling
+    next_observation: Ask individual literal and inferential questions about the same story, separately from the group discussion.
+  story-grammar-retell-cues:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    guard:
+      all:
+      - slot: target_skill
+        in:
+        - comprehension-retelling
+      - slot: starting_retell
+        in:
+        - thin
+        - ordered-incomplete
+      - slot: cues
+        in:
+        - full-story-grammar
+        - faded
+    source:
+      anchor: Sequence and conditional policy
+      quote: Provide story-grammar cues (setting, characters, problem, events, resolution) as icons or a map.
+    observation:
+      reads:
+      - starting_retell
+      - cues
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Record what each learner could say alone, because a group retell shows only the speakers.
+    evidence:
+    - claim: story-mapping-improves-comprehension
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: target_skill
+        in:
+        - comprehension-retelling
+    next_observation: Ask for a retell of a new story with and without the story-grammar cue, and compare which elements appear.
+  targeted-skill-extension:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: story_fit
+        in:
+        - contains-target
+      - slot: target_skill
+        in:
+        - phonics
+        - spelling
+        - speaking
+        - writing
+        - vocabulary
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Choose one follow-up task aimed at the stated objective: sound and spelling work on words from the story, a
+        speaking or drama task, a short written summary, a discussion question, or a story-completion task.'
+    observation:
+      reads:
+      - outcome
+      when: after
+      reactive: true
+      source:
+        anchor: 'Inputs: establish the design brief'
+        quote: The observation that will show it
+    next_observation: 'Use the stated observation: an individual oral or written retell, comprehension questions answered
+      alone, a vocabulary test of the target words, or a phonics or spelling measure.'
+  vocabulary-task-before-writing:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: target_skill
+        in:
+        - vocabulary
+      - slot: setting
+        in:
+        - classroom
+    source:
+      anchor: Fitting the design to a situation
+      quote: Put a shorter, targeted vocabulary activity before or beside the writing
+    evidence:
+    - claim: story-writing-least-effective-vocabulary-activity
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: target_skill
+        in:
+        - vocabulary
+    next_observation: Test the target words after the task and compare with the earlier probe.
+  digital-paused-story:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+      - slot: adult_support
+        in:
+        - recording
+        - talking-book-software
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use a recording or digital story for the read-aloud, place pause questions inside it, and add a retell and a
+        check that the learner answers alone
+    next_observation: Collect the learner's alone retell and check response.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local outcome observation at the stated horizon; not evidence that the whole cycle or its target skill was learned.
+    records:
+    - timing: immediate
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue the lesson cycle with the next phase.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The page requires local observation and does not specify a universal threshold.
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: No claim in this wiki tests any dose or fading schedule; these need local observation.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: The observation that will show it
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: later, remove the cues and ask for retells without them.
+diagnoses:
+- observation: Learners retell events in order but leave out the problem and resolution
+  rivals:
+  - story structure is not yet represented
+  - the cue or map is not accessible
+  - language or expression limits the retell
+  discriminating: Ask for a retell of a new story with and without the story-grammar cue, and compare which elements appear.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask for a retell of a new story with and without the story-grammar cue, and compare which elements appear
+- observation: Learners enjoy the read-aloud but answer comprehension questions poorly
+  rivals:
+  - enjoyment did not produce comprehension
+  - group discussion masked individual understanding
+  - the questions or pause placement did not support inference
+  discriminating: Ask individual literal and inferential questions about the same story, separately from the group discussion.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask individual literal and inferential questions about the same story, separately from the group discussion
+- observation: The group retell is rich, but individual retells are thin
+  rivals:
+  - copying from other speakers
+  - shyness
+  - language
+  discriminating: Ask each learner for a short individual retell, orally or in a drawing.
+  source:
+    anchor: Sequence and conditional policy
+    quote: The cause (copying, shyness, language) is not distinguishable without another probe.
+gaps:
+- No claim in this wiki tests the Story-Based Lesson Cycle as a whole, and none tests the order of its four phases.
+- No claim in this wiki tests pre-teaching vocabulary before the read-aloud against teaching it during.
+- No claim in this wiki tests any dose or fading schedule; these need local observation.
+- The page does not state a universal threshold for the target outcome.
+- The page does not state a stop rule for repeating a weekly cycle.
+- The page does not support predicting delayed retention from lesson-level gains.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a classroom child learner with an incomplete retell, a comprehension-retelling target, a story
+    containing the target material, and the proposed phase order.'
+  values:
+    target_skill: comprehension-retelling
+    learner_expertise: '?'
+    learner_age: child
+    population_band: pre-k-12
+    setting: classroom
+    duration: single-session
+    starting_retell: ordered-incomplete
+    adult_support: teacher-led
+    outcome: conceptual-understanding
+    timing: immediate
+    story_fit: contains-target
+    phase_order: prepare-read-retell-extend
+    cues: full-story-grammar
+  expect:
+    prepare-with-key-words-and-predictions: untested-default
+    interactive-read-aloud-pauses: evidence-supported-in-scope
+    story-grammar-retell-cues: extrapolated
+    targeted-skill-extension: excluded
+    vocabulary-task-before-writing: excluded
+    digital-paused-story: excluded
+- id: phonics-brief
+  label: 'Invented opposing test brief: young EFL child learners in a classroom with a phonics target and a story containing
+    the target patterns.'
+  values:
+    target_skill: phonics
+    learner_expertise: '?'
+    learner_age: child
+    population_band: pre-k-12
+    setting: classroom
+    duration: days-weeks
+    starting_retell: unknown
+    adult_support: teacher-led
+    outcome: skill-performance
+    timing: immediate
+    story_fit: contains-target
+    phase_order: prepare-read-retell-extend
+    cues: faded
+  expect:
+    prepare-with-key-words-and-predictions: untested-default
+    interactive-read-aloud-pauses: excluded
+    story-grammar-retell-cues: excluded
+    targeted-skill-extension: untested-default
+    vocabulary-task-before-writing: excluded
+    digital-paused-story: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the target, learners, setting, story fit, phase order and outcome.
+  values: {}
+  expect:
+    prepare-with-key-words-and-predictions: elicit
+    interactive-read-aloud-pauses: elicit
+    story-grammar-retell-cues: elicit
+    targeted-skill-extension: elicit
+    vocabulary-task-before-writing: elicit
+    digital-paused-story: elicit
+- id: self-paced-brief
+  label: 'Invented opposing test brief: an online-self-paced lesson using a recording, with a vocabulary target and a story
+    containing the target words.'
+  values:
+    target_skill: vocabulary
+    learner_expertise: '?'
+    learner_age: child
+    population_band: pre-k-12
+    setting: online-self-paced
+    duration: single-session
+    starting_retell: unknown
+    adult_support: recording
+    outcome: skill-performance
+    timing: immediate
+    story_fit: contains-target
+    phase_order: prepare-read-retell-extend
+    cues: absent
+  expect:
+    prepare-with-key-words-and-predictions: untested-default
+    interactive-read-aloud-pauses: evidence-supported-in-scope
+    story-grammar-retell-cues: excluded
+    targeted-skill-extension: untested-default
+    vocabulary-task-before-writing: excluded
+    digital-paused-story: untested-default

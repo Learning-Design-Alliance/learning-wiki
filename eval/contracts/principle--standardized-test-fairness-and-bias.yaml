@@ -1,0 +1,497 @@
+# Contract view of principles/standardized-test-fairness-and-bias.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--standardized-test-fairness-and-bias
+view: principle/standardized-test-fairness-and-bias
+role: principle
+revision: 00e0325289b391b09e455e233056d1491fece672
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  decision_type:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - selection
+    - placement
+    source:
+      anchor: Conditional relationship
+      quote: an admissions or scholarship cut-off, a placement, a gifted or enrichment identification, a licensing or programme-entry
+        test
+  groups_recorded:
+    dimension: learner-state
+    premise: constraint
+    field: population_band
+    local: true
+    domain:
+    - recorded
+    - not-recorded
+    source:
+      anchor: Fitting the design to a situation
+      quote: which groups are in the population (sex, race or ethnicity, home language, social class, disability), and roughly
+        how many test-takers in each per cycle?
+  group_size:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    local: true
+    domain:
+    - adequate
+    - small
+    source:
+      anchor: Fitting the design to a situation
+      quote: Prediction checks and DIF statistics need sizeable groups; small groups leave you with content review and second
+        evidence.
+  later_criterion:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Fitting the design to a situation
+      quote: Whether a later outcome is available to check the score against.
+  score_cutoff:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - single-cutoff
+    - no-single-cutoff
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Do not let a single score cut-off decide entry.
+  second_evidence:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Combine the score with at least one other piece of evidence the decision rests on
+  test_control:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - user-controls
+    - external-test
+    source:
+      anchor: Fitting the design to a situation
+      quote: A user of an external test (an admissions office, a gifted programme) can change how the score is combined and
+        where the cut sits, not the items; an item writer or test owner can change the items and the sitting; a teacher preparing
+        learners can change only the preparation.
+  item_screening:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - review-and-dif
+    - absent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: screen them in two ways
+  position_control:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - fixed-or-checked
+    - unchecked
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Keep item positions fixed across forms, or check them.
+  testing_condition:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - neutral-low-stakes
+    - high-stakes-identity-reminder
+    source:
+      anchor: Conditional relationship
+      quote: High-stakes framing, identity reminders before the test (a demographic questionnaire), time pressure and anxiety
+        do not lower one group's scores below what the same learners show under other conditions.
+  outcome_reported:
+    dimension: outcome
+    premise: choice
+    field: outcome_class
+    local: true
+    domain:
+    - by-group-with-uncertainty
+    - aggregate-only
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Report scores and decisions by group, with their uncertainty.
+constraints:
+  decision_scope:
+    kind: normative
+    require:
+      all:
+      - slot: decision_type
+        in:
+        - selection
+        - placement
+      - slot: groups_recorded
+        in:
+        - recorded
+    source:
+      anchor: Conditional relationship
+      quote: This page owns the fairness of a decision made from a standardized test score (an admissions or scholarship cut-off,
+        a placement, a gifted or enrichment identification, a licensing or programme-entry test) across the groups of learners
+        the decision is applied to.
+  no_unsupported_fairness_claim:
+    kind: normative
+    require:
+      slot: outcome_reported
+      in:
+      - by-group-with-uncertainty
+    source:
+      anchor: Observation, state and explanation
+      quote: A group difference in scores is not by itself evidence of bias, and an absence of difference is not evidence
+        of fairness.
+actions:
+  define-decision-groups-criterion:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: decision_type
+        in:
+        - selection
+        - placement
+      - slot: groups_recorded
+        in:
+        - recorded
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Name the decision, the groups and the criterion before using a score.
+    next_observation: Write down what the score will decide, for which groups, and what later outcome the score is supposed
+      to predict.
+  add-second-evidence-near-cut:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: score_cutoff
+        in:
+        - single-cutoff
+      - slot: second_evidence
+        in:
+        - absent
+        - present
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Combine the score with at least one other piece of evidence the decision rests on
+    evidence:
+    - claim: sat-underpredicts-girls-performance
+      marker: ~W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: decision_type
+        in:
+        - selection
+    - claim: mit-lower-sat-math-scores-equal-performance
+      marker: ~W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: decision_type
+        in:
+        - selection
+    - claim: test-scores-gate-gifted-program-entry
+      marker: ~W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: decision_type
+        in:
+        - selection
+    next_observation: Look again at every learner within a band of the cut-off and record the second evidence.
+  local-prediction-check:
+    status: evidence-supported
+    roles:
+    - evidential
+    - informational
+    observation:
+      reads:
+      - later_criterion
+      - groups_recorded
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: When the first-year grades (or other criterion) for an admitted cohort are in, regress the criterion on the
+          score separately for each group
+    guard:
+      all:
+      - slot: later_criterion
+        in:
+        - available
+      - slot: groups_recorded
+        in:
+        - recorded
+      - slot: group_size
+        in:
+        - adequate
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Check differential prediction locally, once the criterion is known.
+    evidence:
+    - claim: sat-underpredicts-girls-performance
+      marker: ~W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: later_criterion
+        in:
+        - available
+    next_observation: Look at both accuracy and direction for each group.
+  content-review-and-dif:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - item_screening
+      - group_size
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Then, with large samples, run a differential item functioning (DIF) analysis with more than one method
+    guard:
+      all:
+      - slot: test_control
+        in:
+        - user-controls
+      - slot: item_screening
+        in:
+        - review-and-dif
+      - slot: group_size
+        in:
+        - adequate
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Have reviewers from varied backgrounds read every item
+    evidence:
+    - claim: male-oriented-item-content-biases-test-scores
+      marker: ~W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: item_screening
+        in:
+        - review-and-dif
+    - claim: icc-and-ldf-methods-identify-different-dif-items
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: item_screening
+        in:
+        - review-and-dif
+    - claim: dif-not-predictable-from-differential-response-times
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: item_screening
+        in:
+        - review-and-dif
+    next_observation: Send every flagged item to a content review before removing it.
+  neutralize-sitting:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: testing_condition
+        in:
+        - high-stakes-identity-reminder
+      - slot: test_control
+        in:
+        - user-controls
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Remove identity reminders and needless high-stakes framing from the sitting.
+    next_observation: Record what preceded the test and compare scores with a sitting under the changed conditions.
+  values-affirmation-trial:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: testing_condition
+        in:
+        - high-stakes-identity-reminder
+      - slot: outcome_reported
+        in:
+        - by-group-with-uncertainty
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Use a values-affirmation exercise only as a trial, and measure it.
+    evidence:
+    - claim: self-affirmation-improves-outcomes
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome_reported
+        in:
+        - by-group-with-uncertainty
+    next_observation: Compare affirmed and control classes on the outcome you care about before adopting it.
+exits:
+  reviewed-decision:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The decision has a named criterion, group-specific evidence and uncertainty recorded; this is a local process criterion,
+      not proof of fairness.
+    records:
+    - outcome_reported: by-group-with-uncertainty
+  insufficient-data:
+    kind: unknown
+    asserts_criterion: false
+    note: The page states that small groups leave the procedure with content review and second evidence.
+  alternate-route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use the other evidence or route named by the local decision.
+loop:
+  budget_slot: group_size
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 'After one year, when outcomes are in: the differential-prediction check'
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A new test, a new population or a new use restarts the cycle at step 1.
+  note: The procedure runs over a decision cycle (preparation, the sitting, the decision, and a check once the outcomes are
+    known).
+diagnoses:
+- observation: One group does worse on a few items than its total scores predict
+  rivals:
+  - The items draw on background or word senses one group meets less
+  - The items sit at a different position in that group's form
+  - A chance flag from one method
+  discriminating: Read the items for outside knowledge and the people shown; re-run with a second DIF method; compare the
+    item's difficulty at the same position; see whether the flag recurs next cycle.
+  source:
+    anchor: Observation, state and explanation
+    quote: Read the items for outside knowledge and the people shown; re-run with a second DIF method; compare the item's
+      difficulty at the same position; see whether the flag recurs next cycle.
+- observation: A group's later grades run above what its scores predicted (under-prediction)
+  rivals:
+  - The test misses capabilities that matter for the criterion
+  - The group's scores were depressed by testing conditions
+  - The criterion is graded differently for that group
+  discriminating: Compare with a second measure taken under low-stakes conditions; check whether the gap holds across courses
+    and graders.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare with a second measure taken under low-stakes conditions; check whether the gap holds across courses and
+      graders.
+- observation: A learner scores much lower on the real sitting than on practice sittings
+  rivals:
+  - Anxiety or high-stakes pressure
+  - An identity reminder at the sitting
+  - A different form or harder positions
+  discriminating: Ask the learner what got in the way; check what preceded the test (forms, instructions); compare with a
+    re-sit under the same conditions as practice.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the learner what got in the way; check what preceded the test (forms, instructions); compare with a re-sit
+      under the same conditions as practice.
+gaps:
+- No claim in the wiki tests the relationship as a whole.
+- The present evidence establishes no acceptable size of prediction gap.
+- The present evidence establishes no DIF method to trust over another.
+- The present evidence establishes no intervention at the sitting that reliably changes a group's scores.
+- The page gives no general stop threshold for declaring a decision fair.
+- The proposed band is the test's reported standard error of measurement either side of the cut.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a selection decision with recorded groups, an available later criterion, adequate groups, a
+    single cut-off, no second evidence yet, and user control of items and sitting.'
+  values:
+    decision_type: selection
+    groups_recorded: recorded
+    group_size: adequate
+    later_criterion: available
+    score_cutoff: single-cutoff
+    second_evidence: absent
+    test_control: user-controls
+    item_screening: review-and-dif
+    position_control: fixed-or-checked
+    testing_condition: high-stakes-identity-reminder
+    outcome_reported: by-group-with-uncertainty
+  expect:
+    define-decision-groups-criterion: untested-default
+    add-second-evidence-near-cut: evidence-supported-in-scope
+    local-prediction-check: evidence-supported-in-scope
+    content-review-and-dif: evidence-supported-in-scope
+    neutralize-sitting: untested-default
+    values-affirmation-trial: evidence-supported-in-scope
+- id: no-control-brief
+  label: 'Invented opposing test brief: an external selection test with no control over items or sitting, a later criterion
+    available, adequate groups, and no single cut-off.'
+  values:
+    decision_type: selection
+    groups_recorded: recorded
+    group_size: adequate
+    later_criterion: available
+    score_cutoff: no-single-cutoff
+    second_evidence: present
+    test_control: external-test
+    item_screening: absent
+    testing_condition: high-stakes-identity-reminder
+    outcome_reported: by-group-with-uncertainty
+  expect:
+    add-second-evidence-near-cut: excluded
+    local-prediction-check: evidence-supported-in-scope
+    content-review-and-dif: excluded
+    neutralize-sitting: excluded
+    values-affirmation-trial: evidence-supported-in-scope
+- id: withheld-brief
+  label: Invented test brief withholding the decision, groups, group size, criterion, cut-off, evidence, test control and
+    testing condition.
+  values: {}
+  expect:
+    define-decision-groups-criterion: elicit
+    add-second-evidence-near-cut: elicit
+    local-prediction-check: elicit
+    content-review-and-dif: elicit
+    neutralize-sitting: elicit
+    values-affirmation-trial: elicit

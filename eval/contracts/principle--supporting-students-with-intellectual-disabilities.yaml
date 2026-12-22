@@ -1,0 +1,598 @@
+# Contract view of principles/supporting-students-with-intellectual-disabilities.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--supporting-students-with-intellectual-disabilities
+view: principle/supporting-students-with-intellectual-disabilities
+role: principle
+revision: bc64e65ed893a78c17d4760e376215525c80f8ae
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - unaided
+    - prompted
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: What the student can do now on this task, and with how much help.
+  support_level:
+    dimension: learner-state
+    premise: context
+    field: learner_start
+    local: true
+    domain:
+    - intermittent
+    - limited
+    - extensive
+    - pervasive
+    source:
+      anchor: Conditional relationship
+      quote: The level of support the student needs (intermittent, limited, extensive or pervasive)
+  target:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - procedure
+    - principle
+    - complex-skill
+    - metacognitive-strategy
+    source:
+      anchor: Conditional relationship
+      quote: The kind of target
+  target_purpose:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - academic-capability
+    - daily-life-routine
+    - class-participation
+    - learner-chosen-goal
+    source:
+      anchor: Objective and learner-valued goal
+      quote: The designer's objective is usually a stated capability
+  population_age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: The student is a child in primary school
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: ordinary class instruction for a student with an intellectual disability
+  practice_time:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - available
+    - unavailable
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: Whether practice time actually exists
+  learner_voice:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - included
+    - absent
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: Whether the student's own voice is in the plan
+  assistance:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - none
+    - prompt
+    - model
+    - physical-help
+    - unknown
+    source:
+      anchor: Observation, state and explanation
+      quote: 'the prompt given (record its level: a gesture, a verbal cue, a model, physical help)'
+  unaided_check:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - success
+    - failure
+    - not-observed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Judge readiness on unaided attempts in the real setting, never on assisted success
+  real_setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - classroom
+    - daily-life
+    - workplace
+    - unknown
+    source:
+      anchor: Observation, state and explanation
+      quote: An attempt in the classroom shows what the student does there; it does not show what they do at the shop or the
+        bus stop.
+entry:
+  all:
+  - slot: learner_start
+    in:
+    - prompted
+    - unaided
+  - slot: target
+    in:
+    - verbal-association
+    - procedure
+    - principle
+    - complex-skill
+    - metacognitive-strategy
+  - slot: practice_time
+    in:
+    - available
+  - slot: setting
+    in:
+    - classroom
+    - workplace-clinical
+    - mixed
+constraints:
+  age-appropriate-target:
+    kind: normative
+    require:
+      slot: target
+      in:
+      - verbal-association
+      - procedure
+      - principle
+      - complex-skill
+      - metacognitive-strategy
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Keep the age-appropriate target
+  no-assisted-readiness-claim:
+    kind: normative
+    require:
+      slot: unaided_check
+      in:
+      - success
+      - failure
+      - not-observed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Judge readiness on unaided attempts in the real setting, never on assisted success
+actions:
+  baseline-task-observation:
+    status: untested
+    roles:
+    - evidential
+    - instructional
+    observation:
+      reads:
+      - learner_start
+      - assistance
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Before planning, observe the student try the target task (or its first step) once, unaided
+    guard:
+      all:
+      - slot: learner_start
+        in:
+        - unaided
+        - prompted
+      - slot: target
+        in:
+        - verbal-association
+        - procedure
+        - principle
+        - complex-skill
+        - metacognitive-strategy
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Start from what the student does now, on the task itself.
+    next_observation: 'Record what they did: which step they completed, where they stopped, what help they asked for.'
+  mastery-paced-small-steps:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - learner_start
+      - assistance
+      - unaided_check
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Move to the next step after three consecutive correct, unaided responses on two different days.
+    guard:
+      all:
+      - slot: practice_time
+        in:
+        - available
+      - slot: target
+        in:
+        - verbal-association
+        - procedure
+        - complex-skill
+      - slot: unaided_check
+        in:
+        - success
+        - failure
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Teach one step at a time, then practise it often and briefly.
+    evidence:
+    - claim: mastery-learning-improves-outcomes
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: target
+        in:
+        - verbal-association
+        - procedure
+        - complex-skill
+    next_observation: Record the next unaided response on the current step.
+  specific-process-feedback:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - unaided_check
+      - assistance
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: What can be observed is an attempt under stated conditions
+    guard:
+      all:
+      - slot: unaided_check
+        in:
+        - success
+        - failure
+      - slot: target
+        in:
+        - verbal-association
+        - procedure
+        - principle
+        - complex-skill
+        - metacognitive-strategy
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Name what the student did, every time it is real.
+    evidence:
+    - claim: feedback-praise-reduces-learning
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: target
+        in:
+        - verbal-association
+        - procedure
+        - principle
+        - complex-skill
+        - metacognitive-strategy
+    next_observation: Observe the student's next attempt after feedback naming what they did.
+  mnemonic-recall-cue:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: target
+        in:
+        - verbal-association
+      - slot: unaided_check
+        in:
+        - success
+        - failure
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: For facts and vocabulary, teach a memory cue.
+    evidence:
+    - claim: mnemonic-instruction-improves-recall-for-students-with-disabilities
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: target
+        in:
+        - verbal-association
+    next_observation: Observe retrieval of the fact or vocabulary through the cue.
+  functional-context-practice:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: target_purpose
+        in:
+        - daily-life-routine
+        - learner-chosen-goal
+      - slot: real_setting
+        in:
+        - daily-life
+        - workplace
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Set the practice inside the student's day.
+    next_observation: Observe the task done for real once, in its setting.
+  inclusive-role-practice:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: setting
+        in:
+        - classroom
+        - mixed
+      - slot: target_purpose
+        in:
+        - class-participation
+        - academic-capability
+      - slot: support_level
+        in:
+        - intermittent
+        - limited
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Plan the student into the whole class, with a role.
+    next_observation: Record whether the defined role is carried out.
+  learner-voice-planning:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: learner_voice
+        in:
+        - included
+      - slot: target_purpose
+        in:
+        - learner-chosen-goal
+        - class-participation
+      - slot: population_age
+        in:
+        - adolescent
+        - adult
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Give the student a voice in their own goals.
+    evidence:
+    - claim: self-directed-iep-increases-student-participation
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: target_purpose
+        in:
+        - class-participation
+        - learner-chosen-goal
+    - claim: self-determination-instruction-improves-outcomes
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: target_purpose
+        in:
+        - learner-chosen-goal
+    next_observation: Record what the student says they are working on and how it is going.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Unaided performance on the target in the stated setting; this is a local criterion, not a claim established for
+      the whole model.
+    records:
+    - unaided_check: success
+      assistance: none
+  continue_practice:
+    kind: continue
+    asserts_criterion: false
+  revise_step_or_cue:
+    kind: alternate_route
+    asserts_criterion: false
+    note: If after two weeks the student is not reaching unaided success on any step, change the steps or cue.
+  unknown_observation:
+    kind: unknown
+    asserts_criterion: false
+  no_time:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+loop:
+  budget_slot: practice_time
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move to the next step after three consecutive correct, unaided responses on two different days.
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If after two weeks the student is not reaching unaided success on any step, make the steps smaller or change
+        the cue, not the target.
+  note: The page gives proposed practice quantities and a proposed moving criterion, but states that the present evidence
+    establishes no practice dose, no step size and no criterion for moving on for students with intellectual disabilities.
+diagnoses:
+- observation: Does the step in class, not in the real setting
+  rivals:
+  - The class version left out a cue the real one needs
+  - Noise, people or time pressure in the real setting
+  - The class prompt carried the step
+  discriminating: Watch one attempt in the real setting with no prompt; then add only the class's picture cue and compare.
+  source:
+    anchor: Observation, state and explanation
+    quote: Watch one attempt in the real setting with no prompt; then add only the class's picture cue and compare.
+- observation: Waits for a prompt before every step, even ones done before
+  rivals:
+  - The prompt has become the cue
+  - Uncertainty about being right
+  - The student has learned that waiting brings help
+  discriminating: Give the step with the prompt delayed by a few seconds; ask the student to show you the next step on the
+    checklist.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give the step with the prompt delayed by a few seconds; ask the student to show you the next step on the checklist.
+- observation: Avoids the task or refuses
+  rivals:
+  - Too large a step, so failure is likely
+  - The task means nothing to the student
+  - Social embarrassment in front of peers
+  discriminating: Offer a step one level down, privately; offer a choice between two tasks with the same target; ask the student
+    what they want to be able to do.
+  source:
+    anchor: Observation, state and explanation
+    quote: Offer a step one level down, privately; offer a choice between two tasks with the same target; ask the student
+      (with pictures if needed) what they want to be able to do.
+gaps:
+- The present evidence establishes no practice dose, no step size and no criterion for moving on for students with intellectual
+  disabilities.
+- No claim in the wiki tests this combination, or compares it with lowered expectations or younger-age materials for students
+  with intellectual disabilities.
+- The page states that no claim measures delayed retention of an academic skill taught this way against another way to students
+  with intellectual disabilities.
+- The page does not establish a stop rule for the broader combined instructional plan.
+briefs:
+- id: full-brief
+  label: 'Invented test case: an adolescent with intermittent support in a classroom, doing a verbal-association target with
+    practice time available, learner voice included, and a learner-chosen goal.'
+  values:
+    learner_start: prompted
+    support_level: intermittent
+    target: verbal-association
+    target_purpose: learner-chosen-goal
+    population_age: adolescent
+    setting: classroom
+    practice_time: available
+    learner_voice: included
+    assistance: prompt
+    unaided_check: failure
+    real_setting: classroom
+  expect:
+    baseline-task-observation: untested-default
+    mastery-paced-small-steps: extrapolated
+    specific-process-feedback: evidence-supported-in-scope
+    mnemonic-recall-cue: evidence-supported-in-scope
+    functional-context-practice: excluded
+    inclusive-role-practice: excluded
+    learner-voice-planning: evidence-supported-in-scope
+- id: opposing-brief
+  label: 'Invented opposing test case: a child with extensive support, no available practice time, a principle target, absent
+    learner voice and no real-world setting.'
+  values:
+    learner_start: prompted
+    support_level: extensive
+    target: principle
+    target_purpose: academic-capability
+    population_age: child
+    setting: classroom
+    practice_time: unavailable
+    learner_voice: absent
+    assistance: model
+    unaided_check: failure
+    real_setting: unknown
+  expect:
+    baseline-task-observation: untested-default
+    mastery-paced-small-steps: excluded
+    specific-process-feedback: evidence-supported-in-scope
+    mnemonic-recall-cue: excluded
+    functional-context-practice: excluded
+    inclusive-role-practice: excluded
+    learner-voice-planning: excluded
+- id: withheld-brief
+  label: Invented test case withholding the learner's current response, support level, target, purpose, setting, practice
+    time and learner voice.
+  values: {}
+  expect:
+    baseline-task-observation: elicit
+    mastery-paced-small-steps: elicit
+    specific-process-feedback: elicit
+    mnemonic-recall-cue: elicit
+    functional-context-practice: elicit
+    inclusive-role-practice: elicit
+    learner-voice-planning: elicit
+- id: no-practice-time-brief
+  label: Invented test case where the learner and target are specified but practice time is unavailable.
+  values:
+    learner_start: unaided
+    support_level: limited
+    target: procedure
+    target_purpose: daily-life-routine
+    population_age: adult
+    setting: workplace-clinical
+    practice_time: unavailable
+    learner_voice: included
+    assistance: none
+    unaided_check: success
+    real_setting: workplace
+  expect:
+    baseline-task-observation: untested-default
+    mastery-paced-small-steps: excluded
+    specific-process-feedback: evidence-supported-in-scope
+    mnemonic-recall-cue: excluded
+    functional-context-practice: untested-default
+    inclusive-role-practice: excluded
+    learner-voice-planning: excluded
+criterion:
+  match:
+  - target
+  - real_setting
+  - unaided_check
+  source:
+    anchor: What would revise this model?
+    quote: Assisted success in practice, unaided performance in class, performance in the real setting, retention over weeks,
+      participation and self-determination are separate claims.

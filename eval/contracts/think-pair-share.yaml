@@ -1,0 +1,578 @@
+# Contract view of patterns/think-pair-share.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: think-pair-share
+view: pattern/think-pair-share
+role: operation
+revision: 16f3bf8be770aa1b94f697e259a98428d8e7587a
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  prompt_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - defensible-answer
+    - open
+    source:
+      anchor: Fitting the design to a situation
+      quote: what kind of prompt it is** (one defensible answer, or open)
+  prompt_support:
+    dimension: goal
+    premise: constraint
+    field: element_interactivity
+    local: true
+    domain:
+    - more-than-one-word
+    - one-word
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: supports more than a one-word answer
+  routine_purpose:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - concept-revision
+    - wider-participation
+    - check-before-moving-on
+    - interpretation
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: wider participation
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - principle
+    - complex-skill
+    - attitude-motivation
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: a `concept` or `principle` to be revised
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Preserve unknowns rather than labelling learners `novice` or "hesitant"
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`)
+  think_note:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - written
+    - oral
+    - silent
+    - absent
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether the think phase is written, oral or silent
+  pair_dynamics:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - balanced
+    - one-dominates
+    - same-answer-no-reasons
+    source:
+      anchor: Sequence and conditional policy
+      quote: One partner dominates the pair
+  share_mode:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - random-pairs
+    - written
+    - digital
+    - volunteers
+    source:
+      anchor: Sequence and conditional policy
+      quote: random selection of a reporter, written or digital submission, or volunteers
+  followup:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - new-question-alone
+    - written-explanation-alone
+    - participation-count
+    - none
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: a new question answered alone
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` in class or `delayed`)
+  individual_accountability:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - individual-answer
+    - group-credit-only
+    source:
+      anchor: Fitting the design to a situation
+      quote: Base any group credit on each learner's individual answer
+  class_size:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - small
+    - large
+    source:
+      anchor: Fitting the design to a situation
+      quote: The class is large and a whole-class share would take too long
+  learner_goal:
+    dimension: valued-goal
+    premise: observation
+    field: valued_goal
+    local: true
+    domain:
+    - stated
+    - disagreement
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask what learners want from the exchange and why
+entry:
+  all:
+  - slot: prompt_support
+    in:
+    - more-than-one-word
+  - slot: routine_purpose
+    in:
+    - concept-revision
+    - wider-participation
+    - check-before-moving-on
+    - interpretation
+constraints:
+  prompt-not-one-word:
+    kind: normative
+    require:
+      slot: prompt_support
+      in:
+      - more-than-one-word
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the prompt supports more than a one-word answer
+  individual-accountability:
+    kind: normative
+    require:
+      slot: individual_accountability
+      in:
+      - individual-answer
+    source:
+      anchor: Fitting the design to a situation
+      quote: Base any group credit on each learner's individual answer
+actions:
+  protect-individual-think-time:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - think_note
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: it is the only individual observation the routine produces before peers influence it
+    guard:
+      all:
+      - slot: prompt_support
+        in:
+        - more-than-one-word
+      - slot: think_note
+        in:
+        - written
+        - oral
+        - silent
+    source:
+      anchor: Sequence and conditional policy
+      quote: Give individual time before anyone speaks, and say how long
+    evidence:
+    - claim: increasing-wait-time-improves-response-quality
+      marker: +W
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: horizon
+        in:
+        - immediate
+    next_observation: Record what was asked and how long the pause was.
+  peer-discussion-with-committed-answer:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - think_note
+      when: during
+      reactive: true
+      source:
+        anchor: Choosing configurations from evidence
+        quote: voting individually, discussing with neighbours, revoting and then answering an isomorphic question alone
+    guard:
+      all:
+      - slot: prompt_type
+        in:
+        - defensible-answer
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+      - slot: think_note
+        in:
+        - written
+        - oral
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Use the Peer Instruction configuration: a committed individual answer, pair discussion, a revote and a new question
+        answered alone'
+    evidence:
+    - claim: peer-discussion-improves-conceptual-understanding
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: prompt_type
+          in:
+          - defensible-answer
+        - slot: horizon
+          in:
+          - immediate
+        - slot: followup
+          in:
+          - new-question-alone
+    next_observation: Answer a new question alone.
+  explain-before-agreeing:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - pair_dynamics
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask each partner to give a reason and to say where the two disagree, not to agree on an answer
+    guard:
+      all:
+      - slot: pair_dynamics
+        in:
+        - same-answer-no-reasons
+      - slot: prompt_type
+        in:
+        - defensible-answer
+        - open
+    source:
+      anchor: Sequence and conditional policy
+      quote: Ask each partner to give a reason and to say where the two disagree, not to agree on an answer
+    next_observation: Ask for a written reason from each learner.
+  teach-before-discussion:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: routine_purpose
+        in:
+        - concept-revision
+        - check-before-moving-on
+    source:
+      anchor: Fitting the design to a situation
+      quote: Give a short explanation or example before the prompt; the think phase needs something to think with
+    evidence:
+    - claim: minimal-guidance-less-effective-for-novices
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    next_observation: Check whether learners can state or use the needed concept before discussing.
+  individual-accountability-followup:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - individual_accountability
+      when: after
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: Base any group credit on each learner's individual answer
+    guard:
+      all:
+      - slot: individual_accountability
+        in:
+        - individual-answer
+      - slot: routine_purpose
+        in:
+        - check-before-moving-on
+        - concept-revision
+    source:
+      anchor: Fitting the design to a situation
+      quote: Base any group credit on each learner's individual answer
+    evidence:
+    - claim: cooperative-learning-group-rewards-and-individual-accountability
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: horizon
+        in:
+        - delayed
+    next_observation: Collect each learner's individual answer.
+  random-pair-share:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: class_size
+        in:
+        - large
+      - slot: share_mode
+        in:
+        - random-pairs
+    source:
+      anchor: Fitting the design to a situation
+      quote: Call on randomly chosen pairs, or collect the share through a poll or written slips
+    next_observation: Record which pairs reported and compare their reports with individual follow-up answers.
+  reobserve-individually:
+    status: untested
+    roles:
+    - evidential
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - followup
+      - horizon
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Where understanding is the aim, follow with a new question or a short written explanation answered alone, at
+          the stated horizon
+    guard:
+      all:
+      - slot: routine_purpose
+        in:
+        - concept-revision
+        - check-before-moving-on
+      - slot: followup
+        in:
+        - new-question-alone
+        - written-explanation-alone
+    source:
+      anchor: Sequence and conditional policy
+      quote: Reobserve individually
+    next_observation: Record the individual follow-up answer at the stated horizon.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The individual follow-up matches the locally chosen target and task at the stated horizon; this does not certify
+      class understanding.
+    records:
+    - followup: new-question-alone
+    - followup: written-explanation-alone
+  revise-design:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Revise the prompt, timing or grouping when observations disagree with the expectation.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The share phase cannot by itself determine whether the class understood.
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: follow with a new question or a short written explanation answered alone, at the stated horizon
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: If observations disagree with the expectation, revise the prompt, timing or grouping rather than the interpretation.
+  note: The page gives no fixed number of prompt, discussion and reobservation cycles or other stop rule.
+diagnoses:
+- observation: Think-phase notes are blank or one word
+  rivals:
+  - the prompt was unclear
+  - the needed concept was not taught
+  - there is nothing to think with
+  discriminating: Ask a few learners privately what they took the prompt to ask; check whether the needed concept was taught.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask a few learners privately what they took the prompt to ask; check whether the needed concept was taught.
+- observation: Pairs report the same answer without reasons
+  rivals:
+  - copying
+  - convergence
+  - shared understanding
+  discriminating: Ask a pair member to explain the partner's reasoning, or ask for a written reason from each learner.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask a pair member to explain the partner's reasoning, or ask for a written reason from each learner.
+- observation: Share sounds strong, individual follow-up is weak
+  rivals:
+  - the share reflects the reporters only
+  - learners adopted a partner's view without understanding
+  - the new question introduces a genuinely different demand
+  discriminating: Compare individual answers on a new question with what the reporting pairs said.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare individual answers on a new question with what the reporting pairs said.
+gaps:
+- The page does not state an optimal think-phase duration.
+- The page does not state an optimal pair-phase duration.
+- The page does not establish the effect of Think-Pair-Share as a whole.
+- The page does not establish the effect of think time placed before pair discussion as a component.
+- The page does not give a fixed stop rule for repeated observation and revision.
+- The page does not specify a threshold for declaring individual understanding.
+- The page does not establish delayed retention from in-class share quality.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a classroom conceptual question with one defensible answer, written individual thinking, a
+    delayed individual follow-up, and individual accountability.'
+  values:
+    prompt_type: defensible-answer
+    prompt_support: more-than-one-word
+    routine_purpose: concept-revision
+    knowledge_type: concept
+    expertise: intermediate
+    setting: classroom
+    think_note: written
+    pair_dynamics: balanced
+    share_mode: random-pairs
+    followup: new-question-alone
+    horizon: delayed
+    individual_accountability: individual-answer
+    class_size: large
+  expect:
+    protect-individual-think-time: extrapolated
+    peer-discussion-with-committed-answer: extrapolated
+    explain-before-agreeing: excluded
+    teach-before-discussion: excluded
+    individual-accountability-followup: evidence-supported-in-scope
+    random-pair-share: untested-default
+    reobserve-individually: untested-default
+- id: open-participation-brief
+  label: 'Invented opposing test brief: an open interpretation prompt for wider participation, with written think time and
+    an immediate written share.'
+  values:
+    prompt_type: open
+    prompt_support: more-than-one-word
+    routine_purpose: wider-participation
+    knowledge_type: concept
+    expertise: mixed
+    setting: classroom
+    think_note: written
+    pair_dynamics: same-answer-no-reasons
+    share_mode: written
+    followup: participation-count
+    horizon: immediate
+    individual_accountability: individual-answer
+    class_size: small
+  expect:
+    protect-individual-think-time: evidence-supported-in-scope
+    peer-discussion-with-committed-answer: excluded
+    explain-before-agreeing: untested-default
+    teach-before-discussion: excluded
+    individual-accountability-followup: excluded
+    random-pair-share: excluded
+    reobserve-individually: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the prompt type, purpose, prompt support, learner state, observations, outcome and
+    share configuration.
+  values: {}
+  expect:
+    protect-individual-think-time: elicit
+    peer-discussion-with-committed-answer: elicit
+    explain-before-agreeing: elicit
+    teach-before-discussion: elicit
+    individual-accountability-followup: elicit
+    random-pair-share: elicit
+    reobserve-individually: elicit
+criterion:
+  match:
+  - target
+  - followup
+  - horizon
+  values:
+    followup:
+    - new-question-alone
+    - written-explanation-alone
+  source:
+    anchor: Sequence and conditional policy
+    quote: follow with a new question or a short written explanation answered alone, at the stated horizon

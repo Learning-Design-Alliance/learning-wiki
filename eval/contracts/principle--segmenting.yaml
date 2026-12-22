@@ -1,0 +1,485 @@
+# Contract view of principles/segmenting.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--segmenting
+view: principle/segmenting
+role: principle
+revision: 687966eb3c6a7adc14f33237fdfe61a5860de9f0
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  material_transient:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - transient
+    - static
+    source:
+      anchor: Conditional relationship
+      quote: 'When the material is transient (it streams past and is gone: a narrated animation, a video, a live demonstration)'
+  element_interactivity:
+    dimension: goal
+    premise: context
+    field: element_interactivity
+    domain:
+    - low
+    - high
+    source:
+      anchor: Conditional relationship
+      quote: it explains something whose steps interact (a process, a causal chain, a multi-step procedure)
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: the learners do not yet know those steps
+  pacing:
+    dimension: conditions
+    premise: choice
+    field: setting
+    local: true
+    domain:
+    - learner-paced
+    - system-paced
+    source:
+      anchor: Default design, while the dose is untested
+      quote: In a learner-paced lesson, a "Continue" control the learner must press; in a system-paced one
+  prior_knowledge:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    local: true
+    domain:
+    - low
+    - high
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: Record prior knowledge and which outcome matters before deciding.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - delayed-retention
+    - near-transfer
+    - learning-time
+    - cognitive-load
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Judge it on retention and transfer
+  session_budget:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - adequate-for-segmenting
+    - continuous-video-length
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Plan the session's minutes with that in mind rather than squeezing the segmented version into the continuous
+        version's slot.
+  segment_dose:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - conceptual-breaks
+    - arbitrary-or-mid-step
+    source:
+      state: assumption
+      note: The page states that timings are untested choices, but does not define a segment-dose variable or explicitly name
+        these two domain values; this projection names them as local decision parameters.
+  prompt_at_break:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - included
+    - omitted
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Optionally, one short prompt at each break
+  learner_response:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - explains-and-predicts
+    - recites-only
+    - presses-continue-immediately
+    - no-improvement
+    source:
+      anchor: Observation, state and explanation
+      quote: Can recite each segment but cannot explain how the steps connect
+actions:
+  segment-transient-complex-novice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_response
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the dose is untested
+        quote: 'When to move a learner on (untested proposal): after a segment, when they can say what happened in that step
+          and why, not when the segment has played.'
+    guard:
+      all:
+      - slot: material_transient
+        in:
+        - transient
+      - slot: element_interactivity
+        in:
+        - high
+      - slot: learner_expertise
+        in:
+        - novice
+      - slot: segment_dose
+        in:
+        - conceptual-breaks
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Cut at conceptual breaks, one step per segment. End each segment where one step of the process, one stage of
+        the causal chain or one sub-procedure ends, never mid-step.
+    evidence:
+    - claim: segmenting-improves-multimedia-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: material_transient
+        in:
+        - transient
+    - claim: segmenting-principle-mayer-2008
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: learner_expertise
+        in:
+        - novice
+    next_observation: After a segment, ask what happened in that step and why.
+  system-paced-designed-breaks:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: material_transient
+        in:
+        - transient
+      - slot: pacing
+        in:
+        - system-paced
+      - slot: segment_dose
+        in:
+        - conceptual-breaks
+    source:
+      anchor: Default design, while the dose is untested
+      quote: In a system-paced one (a lecture, a video played to a class), a pause of a few seconds or a short spoken transition.
+    evidence:
+    - claim: segmenting-effects-confirmed-system-paced
+      marker: +M
+      anchor: Default design, while the dose is untested
+      contrast: causal
+      scope:
+        slot: pacing
+        in:
+        - system-paced
+    next_observation: Record retention or transfer after the system-paced pauses.
+  do-not-segment-simple:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: element_interactivity
+        in:
+        - low
+      - slot: outcome
+        in:
+        - learning-time
+        - cognitive-load
+    source:
+      anchor: Fitting the design to a situation
+      quote: Do not segment for its own sake; spend the time elsewhere
+    evidence:
+    - claim: design-principle-effects-moderated-by-pacing-and-complexity
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: element_interactivity
+        in:
+        - low
+    - claim: easy-task-floor-effect-excluded
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: element_interactivity
+        in:
+        - low
+    next_observation: Check element interactivity and whether the task has a floor before deciding.
+  longer-segments-for-experts:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - learner_response
+      - prior_knowledge
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the dose is untested
+        quote: once a learner explains a segment's step correctly and answers a changed-condition question about it
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - advanced
+      - slot: prior_knowledge
+        in:
+        - high
+      - slot: outcome
+        in:
+        - near-transfer
+      - slot: learner_response
+        in:
+        - explains-and-predicts
+    source:
+      anchor: Fitting the design to a situation
+      quote: Offer longer segments or the continuous version with chapter markers, and check with a changed-condition question
+    evidence:
+    - claim: segmentation-benefits-shrink-with-expertise
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: learner_expertise
+        in:
+        - advanced
+    - claim: learner-paced-beats-system-paced-complex-material
+      marker: ~M
+      anchor: Evidence and qualifications
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - near-transfer
+    next_observation: Ask a changed-condition question at one break.
+  budget-extra-time:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: material_transient
+        in:
+        - transient
+      - slot: session_budget
+        in:
+        - adequate-for-segmenting
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Budget more time. Segmented lessons take longer
+    evidence:
+    - claim: segmenting-increases-learning-time
+      marker: ~M
+      anchor: Default design, while the dose is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - learning-time
+    next_observation: Compare the minutes actually used with the plan.
+  add-break-prompt:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: prompt_at_break
+      in:
+      - included
+    source:
+      anchor: Default design, while the dose is untested
+      quote: 'Untested proposal: no claim in this wiki tests segment-plus-question against segments alone'
+    next_observation: Ask the learner to name the step just shown or predict the next.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The learner can say what happened in the step and why; this is a local criterion, not a mastery claim.
+    records:
+    - learner_response: explains-and-predicts
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue to the next designed segment.
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use a different pacing or segmentation choice when the situation does not fit the branch.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page leaves the interpretation unresolved.
+loop:
+  nontermination_possible: true
+  note: The page gives an untested move-on condition but no fixed number of segments, segment length, or schedule of fading.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the dose is untested
+      quote: after a segment, when they can say what happened in that step and why, not when the segment has played
+  - kind: advance-with-gap
+    source:
+      anchor: Observation, state and explanation
+      quote: Re-cut one stretch at the step boundaries and ask for a "what happens if this step fails" explanation.
+diagnoses:
+- observation: Can recite each segment but cannot explain how the steps connect
+  rivals:
+  - Breaks fell mid-step or fragmented the causal chain
+  - segments too short
+  - the test asked for recall
+  discriminating: Re-cut one stretch at the step boundaries and ask for a "what happens if this step fails" explanation.
+  source:
+    anchor: Observation, state and explanation
+    quote: Re-cut one stretch at the step boundaries and ask for a "what happens if this step fails" explanation.
+- observation: Presses "Continue" immediately every time
+  rivals:
+  - Material already known
+  - the break carries no task
+  - disengagement
+  discriminating: Ask a changed-condition question at one break; if answered, lengthen segments (as for higher prior knowledge).
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask a changed-condition question at one break; if answered, lengthen segments (as for higher prior knowledge).
+- observation: Does no better with segments than without
+  rivals:
+  - Content too simple
+  - learner already knows it
+  - segments arbitrary rather than conceptual
+  - test too easy
+  discriminating: Check element interactivity and prior knowledge; give a harder transfer item before deciding.
+  source:
+    anchor: Observation, state and explanation
+    quote: Check element interactivity and prior knowledge; give a harder transfer item before deciding.
+- observation: Runs out of time in the segmented version
+  rivals:
+  - Segmenting lengthens study
+  - the session was planned at continuous-video length
+  discriminating: Compare the minutes actually used with the plan; reduce scope per session rather than removing breaks.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare the minutes actually used with the plan; reduce scope per session rather than removing breaks.
+gaps:
+- 'No segment length is set: the page says the timings are untested choices.'
+- No number of segments or schedule of fading is set.
+- No magnitude is printed for the increase in learning time.
+- No claim in this wiki sets a delayed testing horizon for segmenting.
+- The prompt at each break is an untested proposal.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a novice learner watches a transient, complex process video with conceptual-break segments
+    in a learner-paced lesson; retention is the outcome and time is adequate.'
+  values:
+    material_transient: transient
+    element_interactivity: high
+    learner_expertise: novice
+    pacing: learner-paced
+    prior_knowledge: low
+    outcome: delayed-retention
+    session_budget: adequate-for-segmenting
+    segment_dose: conceptual-breaks
+    prompt_at_break: omitted
+  expect:
+    segment-transient-complex-novice: evidence-supported-in-scope
+    system-paced-designed-breaks: excluded
+    do-not-segment-simple: excluded
+    longer-segments-for-experts: excluded
+    budget-extra-time: extrapolated
+    add-break-prompt: excluded
+- id: expert-opposing-brief
+  label: 'Invented opposing test brief: an advanced learner with high prior knowledge wants efficient transfer from complex
+    transient material and can explain and predict at the breaks.'
+  values:
+    material_transient: transient
+    element_interactivity: high
+    learner_expertise: advanced
+    pacing: learner-paced
+    prior_knowledge: high
+    outcome: near-transfer
+    session_budget: adequate-for-segmenting
+    segment_dose: conceptual-breaks
+    prompt_at_break: omitted
+    learner_response: explains-and-predicts
+  expect:
+    segment-transient-complex-novice: excluded
+    system-paced-designed-breaks: excluded
+    do-not-segment-simple: excluded
+    longer-segments-for-experts: extrapolated
+    budget-extra-time: extrapolated
+    add-break-prompt: excluded
+- id: simple-material-brief
+  label: 'Invented opposing test brief: the content is simple with few interacting steps and the design is watching learning
+    time.'
+  values:
+    material_transient: transient
+    element_interactivity: low
+    learner_expertise: mixed
+    pacing: system-paced
+    prior_knowledge: unknown
+    outcome: learning-time
+    session_budget: continuous-video-length
+    segment_dose: conceptual-breaks
+    prompt_at_break: omitted
+  expect:
+    segment-transient-complex-novice: excluded
+    system-paced-designed-breaks: evidence-supported-in-scope
+    do-not-segment-simple: evidence-supported-in-scope
+    longer-segments-for-experts: excluded
+    budget-extra-time: excluded
+    add-break-prompt: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the material, complexity, expertise, pacing, outcome and time budget.
+  values: {}
+  expect:
+    segment-transient-complex-novice: elicit
+    system-paced-designed-breaks: elicit
+    do-not-segment-simple: elicit
+    longer-segments-for-experts: elicit
+    budget-extra-time: elicit
+    add-break-prompt: elicit

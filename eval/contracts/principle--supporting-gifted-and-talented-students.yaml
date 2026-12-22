@@ -1,0 +1,624 @@
+# Contract view of principles/supporting-gifted-and-talented-students.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--supporting-gifted-and-talented-students
+view: principle/supporting-gifted-and-talented-students
+role: principle
+revision: d570a3199b9b59c019c0bb6c07eaa3f7e83f6a69
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  unit_response:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - already-done-unaided
+    - not-yet-done
+    source:
+      anchor: Conditional relationship
+      quote: whose response to the unit's own work before or early in teaching shows the target already done unaided
+  next_unit_response:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - does-well
+    - does-not-do-well
+    - unknown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If the student also does the next unit's pre-check well
+  target_kind:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    local: true
+    domain:
+    - procedure
+    - principle
+    - complex-skill
+    - other
+    source:
+      anchor: Conditional relationship
+      quote: Acceleration suits cumulative subjects where the next unit builds on this one (`procedure`, `principle`); enrichment
+        suits targets that open outwards (`complex-skill`, a talent in music, art or writing).
+  harder_work_available:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Fitting the design to a situation
+      quote: Acceleration needs a next unit, a next course or adaptive material to move into; enrichment needs a task the
+        teacher or a mentor can follow.
+  teacher_can_follow:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Choose enrichment the teacher (or a named mentor) can read, question and give feedback on
+  student_goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - go-faster
+    - go-deeper
+    - stay-with-friends
+    - not-more-work
+    - not-elicited
+    source:
+      anchor: Objective and learner-valued goal
+      quote: 'Elicit separately what the student wants: to go faster, to go deeper into one interest, to stay with friends,
+        not to be singled out, not to be given more work for finishing early.'
+  label_status:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    local: true
+    domain:
+    - labelled
+    - not-labelled
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Give the pre-check and the enrichment option to every student, and let any student who shows the response take
+        the replacement work, labelled or not.
+  shared_work:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - part-of-week
+    - none
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Keep the student in the class's shared work for part of each week.
+  progress_outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - general-achievement
+    - near-transfer
+    - motivation-affect
+    - persistence
+    source:
+      anchor: Conditional relationship
+      quote: continued progress on the subject (`general-achievement`, `near-transfer`) and continued engagement (`motivation-affect`,
+        `persistence`)
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: What would revise this model?
+      quote: Progress on the next unit, progress on enrichment work, retention over time, engagement and social adjustment
+        are separate claims.
+  behaviour_signal:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - bored-or-underachieving
+    - no-such-signal
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Watch for boredom and underachievement as signals of a mismatch.
+  response_access:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    local: true
+    domain:
+    - shows-response
+    - does-not-show-response
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Open the door by response, not only by label.
+entry:
+  all:
+  - slot: unit_response
+    in:
+    - already-done-unaided
+  - slot: response_access
+    in:
+    - shows-response
+constraints:
+  response_before_label:
+    kind: normative
+    require:
+      slot: unit_response
+      in:
+      - already-done-unaided
+    source:
+      anchor: Conditional relationship
+      quote: chosen from that response rather than from the label alone
+  no_busywork:
+    kind: normative
+    require:
+      slot: harder_work_available
+      in:
+      - available
+    source:
+      anchor: Conditional relationship
+      quote: Whether the replacement work is harder or only more
+  followable_enrichment:
+    kind: normative
+    require:
+      slot: teacher_can_follow
+      in:
+      - true
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: The earlier page's constraint is that enrichment the teacher cannot engage with reads as busywork.
+actions:
+  compact-practice:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - unit_response
+      - response_access
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: At the start of each unit give every student the same short pre-check built from the unit's end-of-unit task
+    guard:
+      all:
+      - slot: unit_response
+        in:
+        - already-done-unaided
+      - slot: response_access
+        in:
+        - shows-response
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: where a student does at least four in five of the pre-check's items unaided, excuse them from the practice on
+        those parts
+    next_observation: Keep any part the student missed and give the unit's end-of-unit check.
+  choose-acceleration:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - unit_response
+      - next_unit_response
+      - target_kind
+      - harder_work_available
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: If the student also does the next unit's pre-check well and the subject is cumulative, move them on in that
+          subject
+    guard:
+      all:
+      - slot: unit_response
+        in:
+        - already-done-unaided
+      - slot: next_unit_response
+        in:
+        - does-well
+      - slot: target_kind
+        in:
+        - procedure
+        - principle
+      - slot: harder_work_available
+        in:
+        - available
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Untested proposal. [Adaptive learning](../claims/adaptive-learning-improves-outcomes.md) [+M] (tutoring systems
+        that adjust difficulty to performance beat teacher-led large-group instruction in meta-analyses; general populations,
+        not gifted students) supports running in-class acceleration through work that adjusts to the student's responses.
+    next_observation: Check the student's work on the next unit or next course with a teacher check each week.
+  choose-enrichment:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - unit_response
+      - target_kind
+      - teacher_can_follow
+      - harder_work_available
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Choose acceleration, enrichment or both from the response and the subject.
+    guard:
+      all:
+      - slot: unit_response
+        in:
+        - already-done-unaided
+      - slot: target_kind
+        in:
+        - complex-skill
+        - other
+      - slot: teacher_can_follow
+        in:
+        - true
+      - slot: harder_work_available
+        in:
+        - available
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: give enrichment that is harder, not more
+    next_observation: Check the extension product against its standard and record what the student did when the work became
+      hard.
+  shared-work-with-role:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - shared_work
+      - unit_response
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Plan whole-class discussions, labs and group tasks where the student takes a role that stretches them
+    guard:
+      all:
+      - slot: shared_work
+        in:
+        - part-of-week
+      - slot: unit_response
+        in:
+        - already-done-unaided
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Keep the student in the class's shared work for part of each week.
+    evidence:
+    - claim: cooperative-learning-gifted-students
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: shared_work
+        in:
+        - part-of-week
+    next_observation: Record the student's role and their mastery or higher-level reasoning in the shared work.
+  feedback-names-strategy:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - unit_response
+      when: after
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Feedback names the strategy, effort or choice
+    guard:
+      all:
+      - slot: unit_response
+        in:
+        - already-done-unaided
+      - slot: behaviour_signal
+        in:
+        - bored-or-underachieving
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Feedback names the strategy, effort or choice
+    evidence:
+    - claim: feedback-praise-reduces-learning
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: progress_outcome
+        in:
+        - motivation-affect
+        - persistence
+    next_observation: Record the student's strategy and effort on a harder task.
+  open-by-response:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - response_access
+      - label_status
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Give the pre-check and the enrichment option to every student
+    guard:
+      all:
+      - slot: response_access
+        in:
+        - shows-response
+      - slot: label_status
+        in:
+        - not-labelled
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: let any student who shows the response take the replacement work, labelled or not
+    evidence:
+    - claim: gifted-underrepresentation-diverse-students
+      marker: ~W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: label_status
+        in:
+        - not-labelled
+    - claim: teacher-underreferral-diverse-gifted
+      marker: ~W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: label_status
+        in:
+        - not-labelled
+    next_observation: Compare who is in gifted provision with the school's enrolment by group.
+  mismatch-check:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - behaviour_signal
+      - unit_response
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: check first whether the work is below their level
+    guard:
+      all:
+      - slot: behaviour_signal
+        in:
+        - bored-or-underachieving
+      - slot: unit_response
+        in:
+        - already-done-unaided
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Watch for boredom and underachievement as signals of a mismatch.
+    evidence:
+    - claim: extracurriculars-mentoring-reverse-underachievement
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: progress_outcome
+        in:
+        - persistence
+        - motivation-affect
+    next_observation: Give a harder version of the same task for a week and record behaviour.
+exits:
+  replacement_work:
+    kind: continue
+    asserts_criterion: false
+    note: Continue with acceleration or enrichment after the response-based decision.
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The student passed the local pre-check criterion on the stated task; this is not evidence that acceleration or enrichment
+      causes better outcomes.
+    records:
+    - unit_response: already-done-unaided
+      response_access: shows-response
+  keep_unit_teaching:
+    kind: alternate_route
+    asserts_criterion: false
+    note: If no time is freed because the student did not pass the pre-check, keep them in the class's teaching on the parts
+      they missed.
+  decline:
+    kind: decline
+    asserts_criterion: false
+    note: A student who values being with friends may refuse a pull-out group or a grade-skip.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: A pre-check shows what the student did on those items that day.
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 'At the next unit, start again from the pre-check: a student who compacted one unit does not automatically compact
+        the next.'
+  - kind: no-decision-change
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If after two weeks the student is still finishing everything easily, raise the level
+  note: The page specifies a recurring next-unit pre-check and a two-week level-raising rule, but does not establish a validated
+    dose or stopping threshold for the overall provision.
+diagnoses:
+- observation: Passes the pre-check easily, every unit
+  rivals:
+  - Ahead in this subject
+  - the pre-check is too easy or does not sample the hardest part of the unit
+  - the student learned the material outside school
+  discriminating: Add items from the next unit and a transfer item in a new form; ask the student to explain one answer.
+  source:
+    anchor: Observation, state and explanation
+    quote: Add items from the next unit and a transfer item in a new form; ask the student to explain one answer.
+- observation: Finishes class work fast, then disrupts or switches off
+  rivals:
+  - Work below the student's level
+  - work at the right level but without meaning to the student
+  - a social or attention difficulty unrelated to level
+  discriminating: Give a harder version of the same task for a week and record behaviour; ask the student what they would
+    rather be working on.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a harder version of the same task for a week and record behaviour; ask the student what they would rather
+      be working on.
+- observation: A student not identified as gifted does the pre-check as well as identified students
+  rivals:
+  - Identification missed the student (referral, a test, language)
+  - the student developed since identification
+  discriminating: Offer the same replacement work; record it, and review the identification route.
+  source:
+    anchor: Observation, state and explanation
+    quote: Offer the same replacement work; record it, and review the identification route.
+gaps:
+- 'No pre-check criterion: the page states that the four-in-five rule is an untested number.'
+- 'No validated amount of time to free: the page calls the roughly a third to a half estimate untested.'
+- No tested rule for choosing acceleration over enrichment.
+- No claim tests acceleration, enrichment or compacting against grade-level instruction for gifted students.
+- No established dose or stopping threshold for the overall provision.
+- No effect estimate for progress or boredom under acceleration or enrichment.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a student has done the unit unaided, does the next-unit pre-check well, studies a cumulative
+    principle, and harder work is available.'
+  values:
+    unit_response: already-done-unaided
+    response_access: shows-response
+    next_unit_response: does-well
+    target_kind: principle
+    harder_work_available: available
+    teacher_can_follow: true
+    student_goal: go-faster
+    label_status: labelled
+    shared_work: part-of-week
+    progress_outcome: general-achievement
+    timing: delayed
+    behaviour_signal: no-such-signal
+  expect:
+    compact-practice: untested-default
+    choose-acceleration: untested-default
+    choose-enrichment: excluded
+    shared-work-with-role: evidence-supported-in-scope
+    feedback-names-strategy: excluded
+    open-by-response: excluded
+    mismatch-check: excluded
+- id: enrichment-opposing-brief
+  label: 'Invented opposing test brief: a student has done the unit unaided, the target is an outward-opening complex skill,
+    harder work is available, and the teacher can follow it.'
+  values:
+    unit_response: already-done-unaided
+    response_access: shows-response
+    next_unit_response: does-not-do-well
+    target_kind: complex-skill
+    harder_work_available: available
+    teacher_can_follow: true
+    student_goal: go-deeper
+    label_status: not-labelled
+    shared_work: part-of-week
+    progress_outcome: motivation-affect
+    timing: delayed
+    behaviour_signal: bored-or-underachieving
+  expect:
+    compact-practice: untested-default
+    choose-acceleration: excluded
+    choose-enrichment: untested-default
+    shared-work-with-role: evidence-supported-in-scope
+    feedback-names-strategy: evidence-supported-in-scope
+    open-by-response: evidence-supported-in-scope
+    mismatch-check: evidence-supported-in-scope
+- id: no-response-brief
+  label: 'Invented opposing test brief: the student has not shown the unit target unaided.'
+  values:
+    unit_response: not-yet-done
+    response_access: does-not-show-response
+    next_unit_response: unknown
+    target_kind: principle
+    harder_work_available: available
+    teacher_can_follow: true
+    student_goal: not-elicited
+    label_status: labelled
+    shared_work: part-of-week
+    progress_outcome: general-achievement
+    timing: immediate
+    behaviour_signal: no-such-signal
+  expect:
+    compact-practice: refuse
+    choose-acceleration: refuse
+    choose-enrichment: refuse
+    shared-work-with-role: refuse
+    feedback-names-strategy: refuse
+    open-by-response: refuse
+    mismatch-check: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the student's response, subject, available harder work, teacher capacity, goals and
+    outcomes.
+  values: {}
+  expect:
+    compact-practice: elicit
+    choose-acceleration: elicit
+    choose-enrichment: elicit
+    shared-work-with-role: elicit
+    feedback-names-strategy: elicit
+    open-by-response: elicit
+    mismatch-check: elicit
+criterion:
+  match:
+  - target
+  - horizon
+  - response_task
+  source:
+    anchor: Objective and learner-valued goal
+    quote: measured on a stated task at a stated time

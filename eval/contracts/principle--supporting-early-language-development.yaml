@@ -1,0 +1,441 @@
+# Contract view of principles/supporting-early-language-development.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--supporting-early-language-development
+view: principle/supporting-early-language-development
+role: principle
+revision: 9f514d819853a7bcecb3964616918c032c01dbff
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  age_band:
+    dimension: learner-state
+    premise: context
+    field: age
+    local: true
+    domain:
+    - infant
+    - 2-to-3
+    - 4-to-5
+    source:
+      anchor: Fitting the design to a situation
+      quote: An infant who points but does not yet speak, a two-year-old with a few hundred words, a four-year-old who tells
+        stories
+  current_language:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - preverbal
+    - emerging-talk
+    - conversational
+    source:
+      anchor: Fitting the design to a situation
+      quote: what do they say now (single words, short phrases, stories)
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: young children
+  language_outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - skill-performance
+    - conceptual-understanding
+    source:
+      anchor: Conditional relationship
+      quote: The outcome is the child's oral language measured shortly after a period of weeks of such interaction (`immediate-performance`
+        on vocabulary and language measures)
+  target_domain:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - expressive-language
+    - receptive-language
+    - phonological-processing
+    - letter-knowledge
+    source:
+      anchor: Fitting the design to a situation
+      quote: Expressive vocabulary and the child's own talk are where the tested gain lies; receptive vocabulary, phonological
+        awareness, letter knowledge and later reading need other or additional teaching.
+  delivery_agent:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - parent-caregiver
+    - teacher
+    - researcher-coach
+    - volunteer
+    source:
+      anchor: Fitting the design to a situation
+      quote: Parents at home, an early-years teacher with a full room, a home visitor, or volunteers
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`classroom` with one teacher for 15–20 children'
+  coaching_available:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Fitting the design to a situation
+      quote: can anyone watch them do it once and give feedback?
+  group_size:
+    dimension: conditions
+    premise: choice
+    field: setting
+    local: true
+    domain:
+    - one-to-one
+    - small-group
+    - whole-class
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: One adult with one child, or with up to four or five children
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A working default is one dialogic session of about 10 minutes a day, at least five days a week, for 6 to 8 weeks
+  routine_frequency:
+    dimension: conditions
+    premise: observation
+    field: duration
+    local: true
+    domain:
+    - most-days
+    - infrequent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: what the evidence says is only that frequency matters
+  response_pattern:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - silent
+    - one-word
+    - expanded
+    source:
+      anchor: Observation, state and explanation
+      quote: what the child said or did (words, gestures, sounds)
+constraints:
+  language-target:
+    kind: normative
+    require:
+      slot: target_domain
+      in:
+      - expressive-language
+      - receptive-language
+      - phonological-processing
+      - letter-knowledge
+    source:
+      anchor: Fitting the design to a situation
+      quote: receptive vocabulary, phonological awareness, letter knowledge and later reading need other or additional teaching
+actions:
+  run-dialogic-reading:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: age_band
+        in:
+        - 2-to-3
+        - 4-to-5
+      - slot: target_domain
+        in:
+        - expressive-language
+      - slot: group_size
+        in:
+        - one-to-one
+        - small-group
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Run shared reading as a conversation (dialogic reading).
+    evidence:
+    - claim: dialogic-reading-improves-language-outcomes
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: age_band
+        in:
+        - 2-to-3
+        - 4-to-5
+    - claim: dialogic-reading-improves-language-outcomes
+      marker: ~S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: delivery_agent
+        in:
+        - teacher
+    next_observation: Count child turns and expansions during a session, then measure expressive language after a period of
+      weeks.
+  coach-adults-by-practice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: coaching_available
+        in:
+        - true
+      - slot: delivery_agent
+        in:
+        - parent-caregiver
+        - teacher
+        - volunteer
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Train the adults by doing, with feedback.
+    evidence:
+    - claim: parent-coaching-outperforms-information-only
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: delivery_agent
+        in:
+        - parent-caregiver
+        - teacher
+        - volunteer
+    next_observation: Check whether the child talked on most pages and whether the child's answer was expanded.
+  follow-child-and-expand:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    observation:
+      reads:
+      - response_pattern
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Notice what the child is looking at, pointing to, babbling or saying
+    guard:
+      all:
+      - slot: current_language
+        in:
+        - preverbal
+        - emerging-talk
+        - conversational
+      - slot: response_pattern
+        in:
+        - silent
+        - one-word
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Pitch language just above the child's, and expand it.
+    next_observation: Record what the child said, how long the adult waited, and what the adult did with the child's turn.
+  add-code-focused-teaching:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      slot: target_domain
+      in:
+      - phonological-processing
+      - letter-knowledge
+    source:
+      anchor: Fitting the design to a situation
+      quote: Add explicit code-focused activities; dialogic reading alone will not produce them
+    evidence:
+    - claim: dialogic-reading-no-phonological-processing-effects
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: target_domain
+        in:
+        - phonological-processing
+    next_observation: Measure phonological skills or letter knowledge separately from the child's own talk.
+exits:
+  expressive-language-observed:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Expressive language is observed after the intended period; this is a local outcome observation, not a mastery claim.
+    records:
+    - target_domain: expressive-language
+      language_outcome: immediate-performance
+  outcome-not-separated:
+    kind: unknown
+    asserts_criterion: false
+    note: The page distinguishes child talk, vocabulary on taught words, general expressive language, receptive language,
+      phonological skills and later reading.
+  alternate-teaching:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Add other or additional teaching when the target is not reached by responsive talk or dialogic reading.
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page gives no stop rule for repeated observation and adaptation.
+  stops:
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Within any 6- to 8-week block, move a child to harder prompts when the child answers most prompts on a familiar
+        book unaided
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: return to completion prompts and shorter books when the child mostly stays silent
+diagnoses:
+- observation: Child stays silent when prompted during reading
+  rivals:
+  - prompts pitched too high
+  - unfamiliar adult or group
+  - the book's language is not the child's strongest
+  - a hearing or language difficulty
+  discriminating: Try completion prompts on a familiar book, one-to-one, with a familiar adult and in the home language; ask
+    caregivers how much the child talks at home; arrange a hearing check if silence is general.
+  source:
+    anchor: Observation, state and explanation
+    quote: Try completion prompts on a familiar book, one-to-one, with a familiar adult and in the home language; ask caregivers
+      how much the child talks at home; arrange a hearing check if silence is general.
+- observation: Adults report doing the routine, but children's talk does not change
+  rivals:
+  - sessions happen less often than reported
+  - adults read with questions bolted on but do not wait or expand
+  - the outcome measure does not capture the child's talk
+  discriminating: Watch or record one session (with consent) and count child turns and expansions; compare with the logged
+    frequency.
+  source:
+    anchor: Observation, state and explanation
+    quote: Watch or record one session (with consent) and count child turns and expansions; compare with the logged frequency.
+- observation: Gains on words from the books, none on a general language test
+  rivals:
+  - the gain is specific to taught or read words
+  - too little time for general growth
+  - the test measures receptive language while the routine trains production
+  discriminating: Test with items from the books and with an expressive measure; extend the block and retest.
+  source:
+    anchor: Observation, state and explanation
+    quote: Test with items from the books and with an expressive measure; extend the block and retest.
+gaps:
+- 'No dose: the page says the 10-minute, five-days-a-week, 6-to-8-week numbers are untested proposals.'
+- 'No group-size threshold: group sizes are untested proposals.'
+- No age at which to change routines.
+- No evidence that gains last after the intervention ends.
+- No stop rule for repeated elicit-interpret-act-reobserve cycles.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: typically developing two-year-olds receive small-group dialogic reading for expressive language,
+    with adult coaching available.'
+  values:
+    age_band: 2-to-3
+    current_language: emerging-talk
+    population_band: pre-k-12
+    language_outcome: immediate-performance
+    target_domain: expressive-language
+    delivery_agent: teacher
+    setting: classroom
+    coaching_available: true
+    group_size: small-group
+    duration: days-weeks
+    routine_frequency: most-days
+    response_pattern: one-word
+  expect:
+    run-dialogic-reading: evidence-supported-in-scope
+    coach-adults-by-practice: evidence-supported-in-scope
+    follow-child-and-expand: untested-default
+    add-code-focused-teaching: excluded
+- id: phonological-opposing-brief
+  label: 'Invented opposing test brief: the target is phonological processing rather than expressive language.'
+  values:
+    age_band: 2-to-3
+    current_language: emerging-talk
+    population_band: pre-k-12
+    language_outcome: immediate-performance
+    target_domain: phonological-processing
+    delivery_agent: teacher
+    setting: classroom
+    coaching_available: true
+    group_size: small-group
+    duration: days-weeks
+    routine_frequency: most-days
+    response_pattern: one-word
+  expect:
+    run-dialogic-reading: excluded
+    coach-adults-by-practice: evidence-supported-in-scope
+    follow-child-and-expand: untested-default
+    add-code-focused-teaching: evidence-supported-in-scope
+- id: delayed-age-brief
+  label: 'Invented opposing test brief: four-to-five-year-olds are expected to show the same expressive-language gain from
+    reading alone.'
+  values:
+    age_band: 4-to-5
+    current_language: conversational
+    population_band: pre-k-12
+    language_outcome: immediate-performance
+    target_domain: expressive-language
+    delivery_agent: teacher
+    setting: classroom
+    coaching_available: false
+    group_size: small-group
+    duration: days-weeks
+    routine_frequency: most-days
+    response_pattern: expanded
+  expect:
+    run-dialogic-reading: evidence-supported-in-scope
+    coach-adults-by-practice: excluded
+    follow-child-and-expand: excluded
+    add-code-focused-teaching: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner age, language outcome, target, delivery agent, coaching, group size and
+    response.
+  values: {}
+  expect:
+    run-dialogic-reading: elicit
+    coach-adults-by-practice: elicit
+    follow-child-and-expand: elicit
+    add-code-focused-teaching: elicit

@@ -1,0 +1,416 @@
+# Contract view of principles/scaffolding.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--scaffolding
+view: principle/scaffolding
+role: principle
+revision: 459cf687227ebb72427b210ecd8b6e5b78221f33
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_task_start:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: The relationship is bounded by the learner's starting response on *this* task (`novice` for the task, not for
+        the domain)
+  support_present:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Conditional relationship
+      quote: A learner who cannot yet complete a task alone may learn more from attempting it **with support** than from attempting
+        it unsupported.
+  support_kind:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - hints-prompts
+    - models-partial-structures
+    - tutor-questions
+    - direct-solutions
+    source:
+      anchor: Conditional relationship
+      quote: Support here means hints, prompts, models, partial structures or tutor questions given during the attempt.
+  outcome_support_removed:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - removed
+    - present
+    source:
+      anchor: Conditional relationship
+      quote: whether the outcome is measured with the support removed
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - lab
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: the setting (most evidence is one-to-one tutoring or computer-based support in STEM problem solving; little is
+        `classroom`
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - near-transfer
+    - conceptual-understanding
+    - skill-performance
+    - cognitive-load
+    - motivation-affect
+    - other
+    source:
+      anchor: Conditional relationship
+      quote: The expected change is in later cognitive outcomes on the target task (`immediate-performance`, `near-transfer`,
+        `conceptual-understanding`)
+  unassisted_observation:
+    dimension: outcome
+    premise: observation
+    field: outcome_class
+    local: true
+    domain:
+    - observed
+    - not-observed
+    source:
+      anchor: Fitting the design to a situation
+      quote: what the learner does on the task without support
+  support_use_known:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - known
+    - unknown
+    source:
+      anchor: Observation, state and explanation
+      quote: whether the learner used it
+entry:
+  all:
+  - slot: learner_task_start
+    in:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+  - slot: support_use_known
+    in:
+    - known
+constraints:
+  support_not_solution:
+    kind: normative
+    require:
+      slot: support_kind
+      in:
+      - hints-prompts
+      - models-partial-structures
+      - tutor-questions
+    source:
+      anchor: Fitting the design to a situation
+      quote: Limit it to hints and questions rather than solutions, and test without it
+actions:
+  provide-task-support-and-test-later:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_task_start
+      - support_kind
+      - support_use_known
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: what the learner attempted, which support was available or given (record its kind and how much of the task
+          it did), whether the learner used it
+    guard:
+      all:
+      - slot: learner_task_start
+        in:
+        - novice
+      - slot: support_kind
+        in:
+        - hints-prompts
+        - models-partial-structures
+        - tutor-questions
+      - slot: outcome_support_removed
+        in:
+        - removed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Give support during the attempt (prompts, partial structures, models) rather than leaving them to attempt it
+        unsupported, and judge learning on a later task without the support
+    evidence:
+    - claim: scaffolding-improves-learning
+      marker: +S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+        - near-transfer
+        - conceptual-understanding
+    next_observation: A later task without the support
+  computer-stem-conceptual-scaffold:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+      - slot: outcome
+        in:
+        - conceptual-understanding
+        - near-transfer
+      - slot: support_kind
+        in:
+        - hints-prompts
+        - models-partial-structures
+    source:
+      anchor: Fitting the design to a situation
+      quote: Build conceptual, strategic or metacognitive scaffolds into the tasks; do not rely on motivational messages alone
+    evidence:
+    - claim: computer-based-scaffolding-positive-cognitive-outcomes-stem
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: setting
+        in:
+        - online-self-paced
+    next_observation: Unsupported performance on a target task
+  remove-redundant-support:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - unassisted_observation
+      - support_use_known
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: Offer the task with support optional; record whether it is used and whether accuracy or time changes.
+    guard:
+      all:
+      - slot: unassisted_observation
+        in:
+        - observed
+      - slot: learner_task_start
+        in:
+        - intermediate
+        - advanced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Make the support optional or remove it; guidance that helps novices can become redundant
+    evidence:
+    - claim: expertise-reversal-effect
+      marker: ~S
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: learner_task_start
+        in:
+        - novice
+        - intermediate
+        - advanced
+        - mixed
+        - '?'
+    next_observation: A matched task with support optional, recording use and accuracy or time
+  test-unsupported-performance:
+    status: untested
+    roles:
+    - evidential
+    guard:
+      all:
+      - slot: outcome_support_removed
+        in:
+        - removed
+      - slot: unassisted_observation
+        in:
+        - not-observed
+    source:
+      anchor: Fitting the design to a situation
+      quote: judge learning on a later task without the support
+    next_observation: A comparable later task without the scaffold
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Later cognitive outcome observed on the target task with the support removed. This is a local observation, not a
+      general mastery claim.
+    records:
+    - outcome_support_removed: removed
+      unassisted_observation: observed
+  unsupported_result_unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page says a probe is practice and can change the state it measures.
+  alternate_support:
+    kind: alternate_route
+    asserts_criterion: false
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page says to keep explanations open rather than choosing the one whose name fits, but gives no general attempt
+    or time limit.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Observation, state and explanation
+      quote: Give the group a comparable later task without the scaffold and record whether solution evaluation and solution
+        quality hold
+  - kind: advance-with-gap
+    source:
+      anchor: Observation, state and explanation
+      quote: Keep the explanations that remain open rather than choosing the one whose name fits.
+diagnoses:
+- observation: Fails the task unsupported, succeeds with a prompt
+  rivals:
+  - The prompt cued knowledge the learner already had
+  - The prompt supplied the missing step
+  - The unsupported attempt failed for a reason unrelated to the step (instructions, access, time)
+  discriminating: Give a matched task with a weaker cue (a question, not the step) and record which level is enough; check
+    the unsupported attempt's instructions and response mode.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a matched task with a weaker cue (a question, not the step) and record which level is enough; check the unsupported
+      attempt's instructions and response mode.
+- observation: Fails even with support
+  rivals:
+  - The task is too far beyond the learner's current knowledge for this support to bridge
+  - The support is the wrong kind (structuring when the gap is a concept)
+  - The learner did not read or use it
+  discriminating: Ask the learner to say what the support tells them to do; try a different kind of support on a simpler component
+    of the same task.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the learner to say what the support tells them to do; try a different kind of support on a simpler component
+      of the same task.
+- observation: Succeeds with support but cannot explain the result
+  rivals:
+  - The support did the reasoning and the learner followed it
+  - The learner has the procedure without its rationale
+  - A language or expression barrier
+  discriminating: Ask for an explanation in an accessible mode, and pose a changed case the followed steps would not solve.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for an explanation in an accessible mode, and pose a changed case the followed steps would not solve.
+gaps:
+- No general dose, duration or number of support prompts is stated.
+- No threshold is given for deciding when a learner is `novice` for a task.
+- No general stop rule or attempt limit is given for repeated probes.
+- The page states that the relationship is bounded by setting and outcome measurement, but does not provide a complete scope
+  for every setting and outcome combination.
+- The page states that support may be contingent and withdrawn on the narrower Scaffolding and Fading page, but does not settle
+  whether support must be contingent and must fade.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a novice learner receives prompts during an online self-paced STEM task, and later conceptual
+    understanding is checked without support.'
+  values:
+    learner_task_start: novice
+    support_present: present
+    support_kind: hints-prompts
+    outcome_support_removed: removed
+    setting: online-self-paced
+    outcome: conceptual-understanding
+    unassisted_observation: not-observed
+    support_use_known: known
+  expect:
+    provide-task-support-and-test-later: evidence-supported-in-scope
+    computer-stem-conceptual-scaffold: evidence-supported-in-scope
+    remove-redundant-support: excluded
+    test-unsupported-performance: untested-default
+- id: advanced-opposing-brief
+  label: 'Invented opposing test brief: an advanced learner performs as well without support, and the support is still present
+    during an immediate performance measure.'
+  values:
+    learner_task_start: advanced
+    support_present: present
+    support_kind: models-partial-structures
+    outcome_support_removed: present
+    setting: classroom
+    outcome: immediate-performance
+    unassisted_observation: observed
+    support_use_known: known
+  expect:
+    provide-task-support-and-test-later: excluded
+    computer-stem-conceptual-scaffold: excluded
+    remove-redundant-support: extrapolated
+    test-unsupported-performance: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner's task-specific starting response, support kind, setting, outcome horizon
+    and support use.
+  values: {}
+  expect:
+    provide-task-support-and-test-later: elicit
+    computer-stem-conceptual-scaffold: elicit
+    remove-redundant-support: elicit
+    test-unsupported-performance: elicit
+- id: unsupported-check-brief
+  label: 'Invented test brief: a novice learner used prompts during an online self-paced STEM task, but unsupported performance
+    has not yet been observed.'
+  values:
+    learner_task_start: novice
+    support_present: present
+    support_kind: hints-prompts
+    outcome_support_removed: removed
+    setting: online-self-paced
+    outcome: near-transfer
+    unassisted_observation: not-observed
+    support_use_known: known
+  expect:
+    provide-task-support-and-test-later: evidence-supported-in-scope
+    computer-stem-conceptual-scaffold: evidence-supported-in-scope
+    remove-redundant-support: excluded
+    test-unsupported-performance: untested-default

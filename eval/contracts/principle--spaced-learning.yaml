@@ -1,0 +1,439 @@
+# Contract view of principles/spaced-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--spaced-learning
+view: principle/spaced-learning
+role: principle
+revision: fa8098fff9dac740d1d542b00b4103f5d80e4c7b
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - complex-skill
+    source:
+      anchor: Fitting the design to a situation
+      quote: The goal is retention of facts, terms, vocabulary or procedures over weeks or a course
+  retention_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    local: true
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Learner state, objective and valued goal
+      quote: Define the intended capability, a representative assessment task and scoring instrument, the criterion chosen
+        for this design, and the assessment horizon.
+  session_count:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - single-session
+    - several-sessions
+    source:
+      anchor: Fitting the design to a situation
+      quote: how many sessions the learners will have
+  retrieval_possible:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Fitting the design to a situation
+      quote: whether each return to the material can be a recall attempt rather than a reread
+  practice_amount:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - same-total
+    - different-total
+    source:
+      anchor: Conditional relationship
+      quote: spaced against massed practice of the same amount
+  learner_age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: The learners are preschool children (about age 4)
+  schedule_form:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - massed
+    - spaced
+    - expanding
+    - equal
+    - contracting
+    source:
+      anchor: Evidence-bounded expectation
+      quote: At matched total nominal spacing, expanding, equal and contracting arrangements did not differ detectably
+actions:
+  split-total-study-time:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - verbal-association
+        - concept
+        - procedure
+      - slot: retention_horizon
+        in:
+        - delayed
+      - slot: session_count
+        in:
+        - several-sessions
+      - slot: practice_amount
+        in:
+        - same-total
+      - slot: schedule_form
+        in:
+        - spaced
+        - expanding
+        - equal
+        - contracting
+    source:
+      anchor: Fitting the design to a situation
+      quote: Split the same total study time into several sessions on different days instead of one block
+    evidence:
+    - claim: spaced-practice-improves-retention
+      marker: +S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: retention_horizon
+        in:
+        - delayed
+    - claim: spacing-improves-final-test-performance
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: retention_horizon
+        in:
+        - delayed
+    next_observation: Check recall at the stated delayed assessment horizon.
+  spaced-retrieval-with-feedback:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - retrieval_possible
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: Each return to the material can be a quiz or recall prompt
+    guard:
+      all:
+      - slot: retrieval_possible
+        in:
+        - true
+      - slot: retention_horizon
+        in:
+        - delayed
+      - slot: schedule_form
+        in:
+        - spaced
+        - expanding
+        - equal
+        - contracting
+    source:
+      anchor: Fitting the design to a situation
+      quote: Make the spaced sessions retrieval with feedback, not rereading.
+    evidence:
+    - claim: spaced-retrieval-improves-retention
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: retention_horizon
+        in:
+        - delayed
+    - claim: retrieval-practice-improves-retention
+      marker: +S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: retrieval_possible
+        in:
+        - true
+    next_observation: Record retrieval opportunities, corrective feedback and actual gaps.
+  use-short-gaps-for-near-test:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: retention_horizon
+        in:
+        - immediate
+      - slot: schedule_form
+        in:
+        - spaced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Short within-day gaps still beat massing, but expect a smaller gain
+    evidence:
+    - claim: spacing-benefit-short-retention-no-peterson-paradox
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: retention_horizon
+        in:
+        - immediate
+    next_observation: Add a later check if retention beyond the test matters.
+  avoid-day-scale-spacing-for-preschool-within-session:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: learner_age
+        in:
+        - child
+      - slot: session_count
+        in:
+        - single-session
+      - slot: retention_horizon
+        in:
+        - immediate
+    source:
+      anchor: Fitting the design to a situation
+      quote: Rely on repetition itself and do not expect spreading the repetitions within a session to add to it
+    evidence:
+    - claim: preschoolers-no-spacing-effect-free-recall
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: learner_age
+        in:
+        - child
+    - claim: grade-by-spacing-interaction-free-recall
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: learner_age
+        in:
+        - child
+    next_observation: Check recall at a delay before claiming a spacing gain.
+  choose-equal-gaps:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: schedule_form
+        in:
+        - equal
+      - slot: retention_horizon
+        in:
+        - delayed
+      - slot: practice_amount
+        in:
+        - same-total
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use equal gaps if they are simpler to run; at matched total spacing, expanding schedules have not reliably beaten
+        equal ones.
+    evidence:
+    - claim: total-retrieval-spacing-beats-massed-but-relative-schedule-not-distinguished
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: practice_amount
+        in:
+        - same-total
+    - claim: spaced-retrieval-outperforms-restudy
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: schedule_form
+        in:
+        - equal
+        - expanding
+    next_observation: Compare delayed performance while retaining total practice and final-test horizon.
+  retain-delayed-check:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    guard:
+      all:
+      - slot: retention_horizon
+        in:
+        - delayed
+      - slot: schedule_form
+        in:
+        - spaced
+        - expanding
+        - equal
+        - contracting
+    source:
+      anchor: Observation and adaptation
+      quote: Maintain the delayed check rather than count fluency as retained learning; revise the schedule only after collecting
+        later evidence.
+    next_observation: Use an unassisted check after the target delay.
+exits:
+  delayed_observation:
+    kind: continue
+    asserts_criterion: false
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local delayed-performance criterion, not a universal mastery threshold.
+  unknown_schedule_effect:
+    kind: unknown
+    asserts_criterion: false
+    note: The page describes a conditional explanatory model, not a universal individual forecast.
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page names no limit for repeated delayed checks and schedule revisions.
+diagnoses:
+- observation: An item is not recalled
+  rivals:
+  - weak initial encoding
+  - loss of access across the gap
+  discriminating: Check comprehension/recognition with a cue and whether the learner can explain the association; retest unassisted
+    after relearning and an interval.
+  source:
+    anchor: Observation and adaptation
+    quote: Weak initial encoding and loss of access across the gap are different possibilities. Check comprehension/recognition
+      with a cue and whether the learner can explain the association; retest unassisted after relearning and an interval.
+- observation: Immediate recall is fluent
+  rivals:
+  - recent repetition
+  - durable retrieval
+  discriminating: Use an unassisted check after the target delay.
+  source:
+    anchor: Observation and adaptation
+    quote: Recent repetition and durable retrieval both predict this. Use an unassisted check after the target delay.
+- observation: Words are recalled but not used appropriately
+  rivals:
+  - item retrieval
+  - contextual language use
+  discriminating: Ask for meaning and use in a new conversational context.
+  source:
+    anchor: Observation and adaptation
+    quote: Item retrieval and contextual language use are different capabilities; ask for meaning and use in a new conversational
+      context.
+gaps:
+- 'No universal calendar gap: the page says the gap that helps depends on the delay to the test.'
+- 'No universal mastery threshold: criteria are local decisions, not universal mastery thresholds.'
+- 'No validated scheduling algorithm: the diagnostic policy is described as a design proposal.'
+- No stop rule or attempt limit for repeated delayed checks and schedule revisions.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: delayed retention of procedures, several sessions, the same total practice, spaced retrieval
+    with feedback, and equal gaps.'
+  values:
+    knowledge_type: procedure
+    retention_horizon: delayed
+    session_count: several-sessions
+    retrieval_possible: true
+    practice_amount: same-total
+    learner_age: adult
+    schedule_form: equal
+  expect:
+    split-total-study-time: evidence-supported-in-scope
+    spaced-retrieval-with-feedback: evidence-supported-in-scope
+    use-short-gaps-for-near-test: excluded
+    avoid-day-scale-spacing-for-preschool-within-session: excluded
+    choose-equal-gaps: evidence-supported-in-scope
+    retain-delayed-check: untested-default
+- id: immediate-massed-brief
+  label: 'Invented opposing test brief: an immediate assessment after one massed session with no retrieval prompt.'
+  values:
+    knowledge_type: verbal-association
+    retention_horizon: immediate
+    session_count: single-session
+    retrieval_possible: false
+    practice_amount: same-total
+    learner_age: adult
+    schedule_form: massed
+  expect:
+    split-total-study-time: excluded
+    spaced-retrieval-with-feedback: excluded
+    use-short-gaps-for-near-test: excluded
+    avoid-day-scale-spacing-for-preschool-within-session: excluded
+    choose-equal-gaps: excluded
+    retain-delayed-check: excluded
+- id: preschool-brief
+  label: 'Invented opposing test brief: preschool children receive repeated items within one session and are checked immediately.'
+  values:
+    knowledge_type: verbal-association
+    retention_horizon: immediate
+    session_count: single-session
+    retrieval_possible: false
+    practice_amount: same-total
+    learner_age: child
+    schedule_form: spaced
+  expect:
+    split-total-study-time: excluded
+    spaced-retrieval-with-feedback: excluded
+    use-short-gaps-for-near-test: evidence-supported-in-scope
+    avoid-day-scale-spacing-for-preschool-within-session: evidence-supported-in-scope
+    choose-equal-gaps: excluded
+    retain-delayed-check: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the target, horizon, session count, retrieval conditions, practice amount, learner
+    age and schedule.
+  values: {}
+  expect:
+    split-total-study-time: elicit
+    spaced-retrieval-with-feedback: elicit
+    use-short-gaps-for-near-test: elicit
+    avoid-day-scale-spacing-for-preschool-within-session: elicit
+    choose-equal-gaps: elicit
+    retain-delayed-check: elicit

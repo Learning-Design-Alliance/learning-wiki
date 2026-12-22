@@ -1,0 +1,436 @@
+# Contract view of patterns/peer-instruction.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: peer-instruction
+view: pattern/peer-instruction
+role: operation
+revision: 6da4fe0632d34b1bb943ff4ffe2fc17b82b1cfce
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - concept
+    - principle
+    - procedure
+    - complex-skill
+    - verbal-association
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: The concept or principle targeted
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - lab
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`)
+  objective_defined:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - defined
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: The concept or principle targeted, the misconception or alternative the question is built to separate
+  first_vote:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - split
+    - near-unanimous-correct
+    - near-unanimous-incorrect
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Use the distribution as one observation, not a rule
+  learner_reason:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - recorded
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Each learner's individual answer and, where possible, confidence and a one-line reason
+  aim:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - understanding
+    - answering-question-type
+    - explaining
+    - applying-unfamiliar-case
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether the aim is answering this kind of question, explaining it, or applying it to an unfamiliar case
+  isomorphic_check:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Sequence and conditional policy
+      quote: follow with a new isomorphic question answered alone
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` in-class, or `delayed`)
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - conceptual-understanding
+    - immediate-performance
+    - delayed-retention
+    - near-transfer
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: An individual answer on a new isomorphic question, a justification rubric
+  response_mode:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - clickers
+    - cards
+    - digital-poll
+    - written
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: response mode (clickers, cards, digital poll, written)
+  question_bank:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - exists
+    - missing
+    source:
+      anchor: Fitting the design to a situation
+      quote: whether a bank of conceptual questions with diagnostic distractors exists
+entry:
+  all:
+  - slot: objective_defined
+    in:
+    - defined
+  - slot: question_bank
+    in:
+    - exists
+constraints:
+  defensible-question:
+    kind: normative
+    require:
+      slot: objective_defined
+      in:
+      - defined
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the question has one defensible answer
+  conceptual-scope:
+    kind: normative
+    require:
+      slot: knowledge_type
+      in:
+      - concept
+      - principle
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to conceptual questions with a defensible answer.
+actions:
+  run-discussion-revote:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - first_vote
+      - learner_reason
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Record the distribution and, if feasible, confidence and reasons.
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+      - slot: setting
+        in:
+        - classroom
+        - online-instructor-led
+      - slot: first_vote
+        in:
+        - split
+    source:
+      anchor: Sequence and conditional policy
+      quote: Run peer discussion, then revote and an isomorphic question.
+    evidence:
+    - claim: peer-discussion-improves-conceptual-understanding
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: knowledge_type
+        in:
+        - concept
+        - principle
+    - claim: peer-discussion-improves-conceptual-understanding
+      marker: +M
+      anchor: The evidence by question
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+    next_observation: Collect a second individual answer and a new isomorphic question answered alone.
+  isomorphic-individual-check:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - aim
+      - isomorphic_check
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Where the aim is understanding, follow with a new isomorphic question answered alone
+    guard:
+      all:
+      - slot: aim
+        in:
+        - understanding
+        - applying-unfamiliar-case
+      - slot: isomorphic_check
+        in:
+        - present
+    source:
+      anchor: Choosing configurations from evidence
+      quote: supports following the revote with a new isomorphic question answered alone
+    evidence:
+    - claim: peer-discussion-improves-conceptual-understanding
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+    next_observation: Compare the revote with the new isomorphic question answered alone.
+  explain-and-recheck:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - first_vote
+      - learner_reason
+      - isomorphic_check
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: If observations disagree with the expectation, revise the question, grouping or explanation rather than the
+          interpretation.
+    guard:
+      all:
+      - slot: objective_defined
+        in:
+        - defined
+      - slot: isomorphic_check
+        in:
+        - present
+    source:
+      anchor: Sequence and conditional policy
+      quote: Explain why the stronger reasoning is stronger, address the distractors chosen, and recheck at the stated horizon.
+    next_observation: Recheck at the stated horizon.
+  explain-or-harder-question:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: first_vote
+        in:
+        - near-unanimous-correct
+      - slot: learner_reason
+        in:
+        - recorded
+    source:
+      anchor: Fitting the design to a situation
+      quote: Explain briefly and move to a harder or changed question
+    next_observation: Ask for a justification or pose an isomorphic question with changed surface features.
+exits:
+  revised-understanding:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A new isomorphic question answered alone at the stated horizon; this is a local criterion, not certification of
+      class understanding.
+    records:
+    - isomorphic_check: present
+      outcome: conceptual-understanding
+  continue:
+    kind: continue
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The page does not provide a threshold for declaring understanding from a revote.
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: follow with a new isomorphic question answered alone
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: recheck at the stated horizon
+  note: The page gives no fixed cycle limit or correct-answer threshold; it says any threshold is a local choice.
+diagnoses:
+- observation: Revote converges, isomorphic question does not improve
+  rivals:
+  - possible copying
+  - revised reasoning
+  - social convergence without improved reasoning
+  discriminating: Compare who changed answers with who spoke first or most confidently in each group.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Treat the revote gain as possible copying; add instructor explanation and another isomorphic check rather than
+      declaring understanding.
+- observation: Few answer correctly on the first vote
+  rivals:
+  - the needed concept was never taught
+  - learners took the question to be asking something else
+  - discussion among learners who share one misconception may reinforce it
+  discriminating: Ask what learners took the question to be asking; check whether the needed concept was ever taught.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask what learners took the question to be asking; check whether the needed concept was ever taught.
+- observation: Some groups talk little or one member dominates
+  rivals:
+  - group composition limits participation
+  - response mode suppresses individual reasoning
+  - one member dominates the discussion
+  discriminating: Ask privately or in writing for each learner's reasoning; vary group composition on the next question.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask privately or in writing for each learner's reasoning; vary group composition on the next question.
+gaps:
+- 'No correct-answer threshold for deciding whether to discuss: the page says, "Any threshold is a local choice; the evidence
+  here does not set one."'
+- 'No fixed cycle length: the page asks for "time per cycle" but does not state a duration.'
+- No stop rule for repeated explanation and rechecking.
+- 'No evidence-based expectation for delayed or transfer outcomes: "its effect on delayed or transfer outcomes remain to be
+  tested with learners."'
+- 'No pooled evidence isolating peer instruction from other active-learning formats: "Peer instruction is one of many formats
+  pooled; the synthesis does not isolate it."'
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a classroom conceptual question with a split first vote, recorded reasons, an isomorphic check,
+    and an immediate conceptual-understanding outcome.'
+  values:
+    knowledge_type: concept
+    setting: classroom
+    objective_defined: defined
+    first_vote: split
+    learner_reason: recorded
+    aim: understanding
+    isomorphic_check: present
+    timing: immediate
+    outcome: conceptual-understanding
+    response_mode: clickers
+    question_bank: exists
+  expect:
+    run-discussion-revote: extrapolated
+    isomorphic-individual-check: extrapolated
+    explain-and-recheck: untested-default
+    explain-or-harder-question: excluded
+- id: no-discussion-brief
+  label: 'Invented opposing test brief: a procedural task with a near-unanimous correct first vote and no isomorphic check.'
+  values:
+    knowledge_type: procedure
+    setting: classroom
+    objective_defined: defined
+    first_vote: near-unanimous-correct
+    learner_reason: recorded
+    aim: answering-question-type
+    isomorphic_check: absent
+    timing: immediate
+    outcome: immediate-performance
+    response_mode: cards
+    question_bank: exists
+  expect:
+    run-discussion-revote: refuse
+    isomorphic-individual-check: refuse
+    explain-and-recheck: refuse
+    explain-or-harder-question: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the conceptual target, setting, first vote, aim, isomorphic check and outcome.
+  values: {}
+  expect:
+    run-discussion-revote: elicit
+    isomorphic-individual-check: elicit
+    explain-and-recheck: elicit
+    explain-or-harder-question: elicit
+criterion:
+  match:
+  - knowledge_type
+  - aim
+  - timing
+  - isomorphic_check
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: An individual answer on a new isomorphic question, a justification rubric, and the horizon (`immediate` in-class,
+      or `delayed`)

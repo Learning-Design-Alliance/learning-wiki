@@ -1,0 +1,512 @@
+# Contract view of patterns/cognitive-apprenticeship.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: cognitive-apprenticeship
+view: pattern/cognitive-apprenticeship
+role: operation
+revision: b40bfa13b39f2b6d25373ea847de336f52c75519
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A professional or graduate learner can still be a `novice` for this task.
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - unassisted-attempt-recorded
+    - unassisted-attempt-missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: an unassisted attempt at a representative task, with the learner's reasoning, errors and confidence
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - complex-skill
+    - procedure
+    - metacognitive-strategy
+    - concept
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: The capability (`complex-skill`, `procedure`, `metacognitive-strategy`)
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - lab
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (one-to-one, small group, whole class, `online-self-paced`, `workplace-clinical`)
+  coaching_scale:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - one-to-one-or-small-group
+    - whole-online-cohort
+    source:
+      anchor: Fitting the design to a situation
+      quote: One-to-one or small-group coaching is possible
+  outcome_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: immediate and delayed horizons
+  outcome_measure:
+    dimension: outcome
+    premise: choice
+    field: outcome_class
+    domain:
+    - standardized-achievement
+    - researcher-designed
+    - course-assessment
+    - other
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether a standardised or researcher-made measure is used
+  support_response:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - failure
+    - success
+    - copied
+    - applied
+    - ignored
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Record each level given and whether the learner applied, copied or ignored it.
+  unaided_performance:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - adequate
+    - inadequate
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: If the learner already produces adequate unaided reasoning on varied cases, shorten or skip modeling
+  phase_length:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - fixed
+    - performance-dependent
+    source:
+      anchor: Fitting the design to a situation
+      quote: Move learners between phases on their unaided performance instead; no phase length is established
+entry:
+  all:
+  - slot: learner_start
+    in:
+    - unassisted-attempt-recorded
+  - slot: outcome_measure
+    in:
+    - standardized-achievement
+    - researcher-designed
+    - course-assessment
+    - other
+constraints:
+  required-brief:
+    kind: normative
+    require:
+      slot: learner_start
+      in:
+      - unassisted-attempt-recorded
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A request to "use cognitive apprenticeship" does not specify these. Ask for them before fixing the length of
+        each phase, a fading schedule or an expected gain.
+actions:
+  elicit-unassisted-attempt:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - learner_start
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask for an unassisted attempt and the learner's reasoning before any modeling. Keep it short; it is a probe,
+          not a treatment. Record it.
+    guard:
+      slot: learner_start
+      in:
+      - unassisted-attempt-missing
+    source:
+      anchor: Sequence and conditional policy
+      quote: Ask for an unassisted attempt and the learner's reasoning before any modeling.
+    next_observation: Record the learner's reasoning, errors and confidence.
+  model-before-attempt:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - expertise
+      - knowledge_type
+      - unaided_performance
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: If the learner already produces adequate unaided reasoning on varied cases, shorten or skip modeling
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: knowledge_type
+        in:
+        - procedure
+        - complex-skill
+      - slot: unaided_performance
+        in:
+        - inadequate
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Put modelling first: a worked or narrated example, then the learner''s attempt, rather than starting with a
+        problem'
+    evidence:
+    - claim: worked-example-problem-sequences
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    - claim: worked-examples-with-practice-improve-transfer
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    next_observation: Ask the learner to attempt a comparable task after the narrated example.
+  contingent-coaching:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - support_response
+      - coaching_scale
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Raise support after a failure and lower it after a success
+    guard:
+      all:
+      - slot: coaching_scale
+        in:
+        - one-to-one-or-small-group
+      - slot: support_response
+        in:
+        - failure
+        - success
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Coach contingently: least help first, more after a failure, less after a success'
+    evidence:
+    - claim: contingent-scaffolding-improves-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: coaching_scale
+        in:
+        - one-to-one-or-small-group
+    next_observation: Record each support level and whether the learner applied, copied or ignored it.
+  fade-support:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - support_response
+      - unaided_performance
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Before removing a support, ask the learner to do or explain the next step without it.
+    guard:
+      all:
+      - slot: support_response
+        in:
+        - success
+        - applied
+      - slot: unaided_performance
+        in:
+        - adequate
+    source:
+      anchor: Fitting the design to a situation
+      quote: Fade from complete to incomplete examples to independent problems across the cases, not in one step
+    evidence:
+    - claim: fading-support-promotes-transfer-of-responsibility
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: support_response
+        in:
+        - success
+        - applied
+    next_observation: Ask the learner to do or explain the next step without the support, then withdraw it gradually.
+  shorten-for-expertise:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - advanced
+      - slot: unaided_performance
+        in:
+        - adequate
+    source:
+      anchor: Fitting the design to a situation
+      quote: Shorten or skip modelling and coaching for that learner and move to articulation and exploration
+    evidence:
+    - claim: worked-examples-less-effective-with-expertise
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: expertise
+        in:
+        - advanced
+    next_observation: Ask the learner to articulate reasoning and apply the skill to a changed problem.
+  explore-changed-problem:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - outcome_horizon
+      - unaided_performance
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Pose a changed problem with minimal guidance, under the agreed aids and at the stated horizon.
+    guard:
+      all:
+      - slot: unaided_performance
+        in:
+        - adequate
+      - slot: outcome_horizon
+        in:
+        - immediate
+        - delayed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Pose a changed problem with minimal guidance, under the agreed aids and at the stated horizon.
+    next_observation: Record the unassisted response at the stated horizon.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local criterion may be met on the agreed task and horizon; this is not evidence that the whole sequence improves
+      independent performance.
+    records:
+    - unaided_performance: adequate
+      outcome_horizon: immediate
+    - unaided_performance: adequate
+      outcome_horizon: delayed
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue to the next phase when the observed response supports doing so.
+  revise-configuration:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Revise the interpretation or the configuration when the response disagrees with the expectation.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: Help use alone is not evidence of competence or of its absence.
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: no-decision-change
+    source:
+      anchor: Sequence and conditional policy
+      quote: If the response disagrees with the expectation, revise the interpretation or the configuration, not only the
+        learner's label.
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Pose a changed problem with minimal guidance
+  note: The page gives no fixed duration for each phase and no general attempt or time limit.
+diagnoses:
+- observation: Cannot start after watching the model
+  rivals:
+  - the learner can name the reason but cannot act on it
+  - the learner cannot name the reason
+  - the learner has not learned the relevant decision point
+  discriminating: Ask what the expert did first and why; give a matched task with a first-step cue only.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask what the expert did first and why; give a matched task with a first-step cue only.
+- observation: Succeeds only at the support level last given
+  rivals:
+  - the lower support level is sufficient
+  - the learner needs the current support level
+  - the case rather than the support level is causing the difficulty
+  discriminating: Present the next comparable step at one level lower, such as a cue instead of a hint.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Present the next comparable step at one level lower (a cue instead of a hint).
+- observation: Correct answer, but copied rather than applied
+  rivals:
+  - copied performance
+  - understanding that can transfer to a changed case
+  - support not yet taken up
+  discriminating: Ask for an explanation, and pose a changed case the copied move would not solve.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask for an explanation, and pose a changed case the copied move would not solve.
+- observation: Fluent with the expert's model, poor on a changed problem
+  rivals:
+  - surface imitation without transfer
+  - a relevant condition was not understood
+  - the learner needs articulation and comparison
+  discriminating: Vary one relevant condition, not only surface details; ask what changes and why.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Vary one relevant condition, not only surface details; ask what changes and why.
+gaps:
+- No fixed duration for each phase is established.
+- No fading rate or individual fading cut-off is established.
+- No general attempt or time limit is stated.
+- The whole six-phase arc and its response-dependent policy are an untested design proposal.
+- No claim here tests the full sequence against an alternative.
+- No individual cut-off is given for when guidance becomes redundant.
+- The page does not specify a universal outcome threshold or cut score.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a novice nursing learner with an inadequate unassisted attempt, a complex skill, one-to-one
+    coaching, immediate researcher-designed assessment, and an observed successful support response.'
+  values:
+    expertise: novice
+    learner_start: unassisted-attempt-recorded
+    knowledge_type: complex-skill
+    setting: workplace-clinical
+    coaching_scale: one-to-one-or-small-group
+    outcome_horizon: immediate
+    outcome_measure: researcher-designed
+    support_response: success
+    unaided_performance: inadequate
+    phase_length: performance-dependent
+  expect:
+    elicit-unassisted-attempt: excluded
+    model-before-attempt: evidence-supported-in-scope
+    contingent-coaching: extrapolated
+    fade-support: excluded
+    shorten-for-expertise: excluded
+    explore-changed-problem: excluded
+- id: advanced-opposing-brief
+  label: 'Invented opposing test brief: an advanced learner with adequate unaided performance on a complex skill, a whole
+    online cohort, and a delayed standardized assessment.'
+  values:
+    expertise: advanced
+    learner_start: unassisted-attempt-recorded
+    knowledge_type: complex-skill
+    setting: online-instructor-led
+    coaching_scale: whole-online-cohort
+    outcome_horizon: delayed
+    outcome_measure: standardized-achievement
+    support_response: success
+    unaided_performance: adequate
+    phase_length: performance-dependent
+  expect:
+    elicit-unassisted-attempt: excluded
+    model-before-attempt: excluded
+    contingent-coaching: excluded
+    fade-support: extrapolated
+    shorten-for-expertise: evidence-supported-in-scope
+    explore-changed-problem: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the learner's starting observation, expertise, task type, coaching scale, outcome
+    and support response.
+  values: {}
+  expect:
+    elicit-unassisted-attempt: elicit
+    model-before-attempt: elicit
+    contingent-coaching: elicit
+    fade-support: elicit
+    shorten-for-expertise: elicit
+    explore-changed-problem: elicit
+- id: fixed-length-brief
+  label: Invented test brief with a fixed phase length and a missing unassisted starting observation.
+  values:
+    phase_length: fixed
+    outcome_measure: course-assessment
+  expect:
+    elicit-unassisted-attempt: elicit
+    model-before-attempt: elicit
+    contingent-coaching: elicit
+    fade-support: elicit
+    shorten-for-expertise: elicit
+    explore-changed-problem: elicit

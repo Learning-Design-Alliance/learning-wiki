@@ -1,0 +1,499 @@
+# Contract view of patterns/4cid-four-component-instructional-design.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: 4cid-four-component-instructional-design
+view: pattern/4cid-four-component-instructional-design
+role: operation
+revision: 70390eba35332b06ce127d3e238646383d9f8c66
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  goal_knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - complex-skill
+    - procedure
+    - concept
+    - verbal-association
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: its knowledge type (usually complex-skill)
+  learner_expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Task-specific experience for each task class
+  transfer_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: immediate, delayed and near/far-transfer horizons as separate outcomes
+  whole_tasks_possible:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - possible
+    - impossible
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether real or simulated tasks are possible
+  routine_status:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - fluent
+    - slow-or-error-prone
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: which routines are already fluent.
+  support_response:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - success
+    - failure
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Succeeds with full examples or completion tasks, fails without
+  support_level:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - high
+    - reduced
+    source:
+      anchor: Sequence and conditional policy
+      quote: Begin with high support
+  rubric_agreed:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - agreed
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A representative whole task scored by an agreed rubric
+entry:
+  all:
+  - slot: goal_knowledge_type
+    in:
+    - complex-skill
+  - slot: whole_tasks_possible
+    in:
+    - possible
+  - slot: rubric_agreed
+    in:
+    - agreed
+constraints:
+  complex-skill-fit:
+    kind: normative
+    require:
+      slot: goal_knowledge_type
+      in:
+      - complex-skill
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to complex skills where whole-task transfer is the objective; it is excessive for single
+        facts or one-step procedures
+  whole-task-feasibility:
+    kind: normative
+    require:
+      slot: whole_tasks_possible
+      in:
+      - possible
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether real or simulated tasks are possible
+actions:
+  organise-whole-task-progression:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: goal_knowledge_type
+        in:
+        - complex-skill
+      - slot: transfer_horizon
+        in:
+        - immediate
+        - delayed
+      - slot: whole_tasks_possible
+        in:
+        - possible
+    source:
+      anchor: Fitting the design to a situation
+      quote: Organise the programme around whole tasks in classes from simple to complex, with varied tasks within each class
+    evidence:
+    - claim: whole-task-performance-improves-transfer
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: goal_knowledge_type
+        in:
+        - complex-skill
+    - claim: task-variety-enables-transfer-same-task-type
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: goal_knowledge_type
+        in:
+        - complex-skill
+    next_observation: Present an unsupported, varied task of the current class under the agreed rubric.
+  add-isolated-entry-practice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - novice
+      - slot: goal_knowledge_type
+        in:
+        - complex-skill
+    source:
+      anchor: Fitting the design to a situation
+      quote: Start with brief practice on isolated elements, then move to the whole task
+    evidence:
+    - claim: part-task-practice-reduces-load-for-novices
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: learner_expertise
+          in:
+          - novice
+        - slot: goal_knowledge_type
+          in:
+          - complex-skill
+    next_observation: Attempt the simplest representative whole task with reasoning and every help.
+  fade-support-within-class:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    guard:
+      all:
+      - slot: support_level
+        in:
+        - high
+      - slot: support_response
+        in:
+        - success
+    source:
+      anchor: Fitting the design to a situation
+      quote: Fade support from worked examples to completion tasks to independent tasks
+    evidence:
+    - claim: fading-support-promotes-transfer-of-responsibility
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: transfer_horizon
+        in:
+        - delayed
+    next_observation: Give one unsupported varied task of the same class; ask which relation licenses each step.
+  adjust-support-to-response:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - support_response
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Move to a more complex class, stay, or adjust support provisionally
+    guard:
+      all:
+      - slot: support_response
+        in:
+        - success
+        - failure
+      - slot: whole_tasks_possible
+        in:
+        - possible
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Adjust support to the last response: more after a failure, less after a success'
+    evidence:
+    - claim: contingent-scaffolding-improves-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: transfer_horizon
+        in:
+        - immediate
+        - delayed
+    next_observation: Reobserve the learner on the next varied task at the stated delay.
+  add-selective-routine-practice:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: routine_status
+        in:
+        - slow-or-error-prone
+      - slot: goal_knowledge_type
+        in:
+        - complex-skill
+    source:
+      anchor: Fitting the design to a situation
+      quote: Add short part-task practice or a job aid for that routine only
+    next_observation: Time the routine on its own and inside the whole task; vary whether a job aid is available.
+  reduce-guidance-for-expertise:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - advanced
+      - slot: support_level
+        in:
+        - high
+    source:
+      anchor: Fitting the design to a situation
+      quote: Start in a later task class or with less support; full guidance becomes redundant
+    evidence:
+    - claim: worked-examples-less-effective-with-expertise
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        all:
+        - slot: learner_expertise
+          in:
+          - advanced
+        - slot: support_level
+          in:
+          - high
+    next_observation: Present a task from the next class and a changed condition within the current one.
+  reobserve-before-moving:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    observation:
+      reads:
+      - support_response
+      - rubric_agreed
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Reobserve before moving on
+    guard:
+      all:
+      - slot: rubric_agreed
+        in:
+        - agreed
+      - slot: support_response
+        in:
+        - success
+        - failure
+    source:
+      anchor: Sequence and conditional policy
+      quote: Move to a more complex class, stay, or adjust support provisionally
+    next_observation: Present an unsupported, varied task of the current class under the agreed rubric.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: An unsupported, varied task of the current class under the agreed rubric; this is a local criterion, not a mastery
+      certificate.
+    records:
+    - support_response: success
+      rubric_agreed: agreed
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Stay in the class or adjust support provisionally.
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Consider brief isolated-element practice before the whole task.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: Hint use and effort alone do not establish the learner's state.
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Fluent, unsupported success across varied tasks of the class
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: Move to a more complex class, stay, or adjust support provisionally
+  note: The page gives reobservation and movement conditions but no fixed number of task classes, fading schedule or part-task
+    dose.
+diagnoses:
+- observation: Cannot start even the simplest whole task
+  rivals:
+  - the task needs mutually referring information integrated
+  - an interacting element needs pre-teaching
+  - brief isolated-element practice is needed
+  discriminating: Present the same task with mutually referring information integrated and one interacting element pre-taught;
+    ask for the first decision and why.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Present the same task with mutually referring information integrated and one interacting element pre-taught; ask
+      for the first decision and why.
+- observation: Succeeds with full examples or completion tasks, fails without
+  rivals:
+  - support was faded too quickly
+  - the learner cannot explain which relation licenses each step
+  - one failure is being overinterpreted
+  discriminating: Give one unsupported varied task of the same class; ask which relation licenses each step.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Give one unsupported varied task of the same class; ask which relation licenses each step.
+- observation: Correct whole-task reasoning but slow or error-prone on one routine
+  rivals:
+  - the routine itself is blocking whole-task performance
+  - a job aid is sufficient
+  - the objective allows the routine to be looked up
+  discriminating: Time the routine on its own and inside the whole task; vary whether a job aid is available.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Time the routine on its own and inside the whole task; vary whether a job aid is available.
+gaps:
+- The page leaves the number of task classes unstated.
+- The page leaves a fading schedule unstated.
+- The page leaves the part-task dose unstated.
+- The exact point for moving to a more complex class is not established.
+- No study recorded in this wiki tests the four components together.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an adult novice learning a complex skill with whole tasks possible, an agreed rubric, delayed
+    transfer horizon, and a successful supported response.'
+  values:
+    goal_knowledge_type: complex-skill
+    learner_expertise: novice
+    transfer_horizon: delayed
+    whole_tasks_possible: possible
+    routine_status: fluent
+    support_response: success
+    support_level: high
+    rubric_agreed: agreed
+  expect:
+    organise-whole-task-progression: evidence-supported-in-scope
+    add-isolated-entry-practice: evidence-supported-in-scope
+    fade-support-within-class: extrapolated
+    adjust-support-to-response: extrapolated
+    add-selective-routine-practice: excluded
+    reduce-guidance-for-expertise: excluded
+    reobserve-before-moving: untested-default
+- id: advanced-brief
+  label: 'Invented opposing test brief: an advanced learner in a complex skill is still receiving high support, with whole
+    tasks possible and an agreed rubric.'
+  values:
+    goal_knowledge_type: complex-skill
+    learner_expertise: advanced
+    transfer_horizon: immediate
+    whole_tasks_possible: possible
+    routine_status: fluent
+    support_response: success
+    support_level: high
+    rubric_agreed: agreed
+  expect:
+    organise-whole-task-progression: evidence-supported-in-scope
+    add-isolated-entry-practice: excluded
+    fade-support-within-class: extrapolated
+    adjust-support-to-response: extrapolated
+    add-selective-routine-practice: excluded
+    reduce-guidance-for-expertise: evidence-supported-in-scope
+    reobserve-before-moving: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the goal, learner expertise, transfer horizon, task feasibility, response, support
+    and rubric.
+  values: {}
+  expect:
+    organise-whole-task-progression: elicit
+    add-isolated-entry-practice: elicit
+    fade-support-within-class: elicit
+    adjust-support-to-response: elicit
+    add-selective-routine-practice: elicit
+    reduce-guidance-for-expertise: elicit
+    reobserve-before-moving: elicit
+- id: simple-procedure-brief
+  label: 'Invented opposing test brief: a learner is being taught a one-step procedure rather than a complex skill.'
+  values:
+    goal_knowledge_type: procedure
+    learner_expertise: novice
+    transfer_horizon: immediate
+    whole_tasks_possible: possible
+    routine_status: slow-or-error-prone
+    support_response: unknown
+    support_level: high
+    rubric_agreed: agreed
+  expect:
+    organise-whole-task-progression: refuse
+    add-isolated-entry-practice: refuse
+    fade-support-within-class: refuse
+    adjust-support-to-response: refuse
+    add-selective-routine-practice: refuse
+    reduce-guidance-for-expertise: refuse
+    reobserve-before-moving: refuse
+criterion:
+  match:
+  - goal_knowledge_type
+  - transfer_horizon
+  - rubric_agreed
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: A representative whole task scored by an agreed rubric; immediate, delayed and near/far-transfer horizons as separate
+      outcomes

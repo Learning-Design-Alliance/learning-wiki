@@ -1,0 +1,537 @@
+# Contract view of patterns/professional-development.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: professional-development
+view: pattern/professional-development
+role: operation
+revision: d209234840fa9d3adbf3babdebeecd62857fe062
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  target_defined:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - defined
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Name one practice specific enough to observe in a lesson
+  target_practice:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - observable-specific
+    - broad-aim
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: The practice
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - observed
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Before any session, observe or video one lesson per teacher
+  content_familiarity:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    local: true
+    domain:
+    - known
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Record content familiarity in the subject the practice serves
+  learner_role:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    local: true
+    domain:
+    - new-teacher
+    - experienced-teacher
+    - faculty-member
+    - teaching-assistant
+    - volunteer
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: role (new teacher, experienced teacher, faculty member, teaching assistant, volunteer)
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, mixed in-room and remote)
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: span (`single-session`, `days-weeks`, `term-plus`)
+  coach_time:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - sustained
+    - scarce
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: coach or facilitator hours available per teacher per month
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - skill-performance
+    - general-achievement
+    - motivation-affect
+    source:
+      anchor: Description and scope
+      quote: The intended change is in observed teaching practice (`skill-performance`)
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: again at least six weeks after support ends
+  support_stage:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - early
+    - middle
+    - late
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Early cycles: the coach models in the teacher''s class or co-teaches'
+  participation:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - voluntary
+    - required
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether participation is voluntary
+  evaluation_link:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - separate
+    - linked
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether the PD is linked to performance evaluation
+entry:
+  all:
+  - slot: target_defined
+    in:
+    - defined
+  - slot: target_practice
+    in:
+    - observable-specific
+  - slot: learner_start
+    in:
+    - observed
+constraints:
+  specific-observable-target:
+    kind: normative
+    require:
+      slot: target_practice
+      in:
+      - observable-specific
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to changing one observable teaching practice through enactment and feedback over a term
+        or more.
+  observed-practice-outcome:
+    kind: normative
+    require:
+      slot: outcome
+      in:
+      - skill-performance
+    source:
+      anchor: Description and scope
+      quote: The intended change is in observed teaching practice (`skill-performance`)
+actions:
+  diagnose-starting-point:
+    status: untested
+    roles:
+    - informational
+    - evidential
+    observation:
+      reads:
+      - learner_start
+      - content_familiarity
+      - participation
+      when: before
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Observe or film one lesson per teacher with the look-for list; look at a sample of student work; ask each teacher
+          what they want from the PD.
+    guard:
+      all:
+      - slot: target_defined
+        in:
+        - defined
+      - slot: learner_start
+        in:
+        - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Use the result to set each teacher's first target and the coaching intensity.
+    next_observation: Record content familiarity in the subject the practice serves, role (new teacher, experienced teacher,
+      faculty member, teaching assistant, volunteer), and whether participation is voluntary.
+  model-practice-and-reasoning:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: target_practice
+        in:
+        - observable-specific
+      - slot: setting
+        in:
+        - classroom
+        - online-instructor-led
+        - mixed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Show the practice live, on video or by think-aloud, with the reasoning for each decision, and present the rationale
+        for it.
+    evidence:
+    - claim: skill-training-effective-techniques
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: target_practice
+        in:
+        - observable-specific
+    next_observation: Teachers pick apart the modeled practice against student work, agreeing on what the look-for list will
+      count.
+  rehearse-with-colleagues:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: target_practice
+        in:
+        - observable-specific
+      - slot: duration
+        in:
+        - days-weeks
+        - term-plus
+    source:
+      anchor: Sequence and conditional policy
+      quote: Teachers try the practice with peers acting as students and get feedback before using it with their classes.
+    evidence:
+    - claim: skill-training-effective-techniques
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: target_practice
+        in:
+        - observable-specific
+    next_observation: Teachers enact it with their own students while a coach or peer observes (live or on video).
+  enact-with-coached-feedback:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - learner_start
+      - target_practice
+      - outcome
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: the teacher teaches with the practice while the coach observes live or the teacher films the lesson
+    guard:
+      all:
+      - slot: target_practice
+        in:
+        - observable-specific
+      - slot: setting
+        in:
+        - classroom
+        - online-instructor-led
+        - mixed
+      - slot: coach_time
+        in:
+        - sustained
+    source:
+      anchor: Sequence and conditional policy
+      quote: Feedback is about the enacted practice and students' responses, not about the teacher as a person.
+    evidence:
+    - claim: coaching-pooled-instruction-effect-0-49-sd
+      marker: +M
+      anchor: Description and scope
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    - claim: coaching-academic-task-fidelity-higher-quality
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: target_practice
+        in:
+        - observable-specific
+    next_observation: Feedback on that enactment, tied to the practice and to what students did.
+  reflect-iterate-and-fade:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    guard:
+      all:
+      - slot: support_stage
+        in:
+        - late
+      - slot: target_practice
+        in:
+        - observable-specific
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Late cycles: the teacher chooses the video segment and the focus, a colleague observes instead of the coach,
+        and the coach meets monthly.'
+    evidence:
+    - claim: contingent-scaffolding-improves-learning
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: support_stage
+        in:
+        - late
+    - claim: fading-support-promotes-transfer-of-responsibility
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: support_stage
+        in:
+        - late
+    next_observation: Move a teacher on to the next practice, or to peer-only support, when the practice is seen at the agreed
+      level in two consecutive observed lessons
+  sustain-and-check-maintenance:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: duration
+        in:
+        - term-plus
+      - slot: outcome_timing
+        in:
+        - delayed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Observe again at least six weeks after coaching stops, with the same look-for list.
+    next_observation: check later that it is still in use
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Observed practice at the end and again at least six weeks after support ends. A local observed-practice criterion,
+      not a claim that the pattern outperforms a workshop.
+    records:
+    - target_practice: observable-specific
+      outcome: skill-performance
+      outcome_timing: delayed
+  continue:
+    kind: continue
+    asserts_criterion: false
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  budget_slot: duration
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: when the practice is seen at the agreed level in two consecutive observed lessons
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: Move a teacher on to the next practice, or to peer-only support
+  - kind: budget-or-consent
+    source:
+      anchor: Sequence and conditional policy
+      quote: Sustain and check maintenance
+  note: Repeat the enact-and-feedback cycle with support withdrawn as the practice holds.
+diagnoses:
+- observation: The teacher describes the practice well in sessions but it does not appear in the observed lesson
+  rivals:
+  - the gap is in how to do it
+  - something blocks it
+  - the practice was not sufficiently modeled in the teacher's class
+  discriminating: Ask the teacher to plan the next lesson's use of it aloud, and ask what got in the way last time (time,
+    class behavior, materials, a scheme of work).
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask the teacher to plan the next lesson's use of it aloud, and ask what got in the way last time (time, class behavior,
+      materials, a scheme of work).
+- observation: The practice appears, but in a changed form
+  rivals:
+  - the adaptation keeps the practice's purpose
+  - time pressure has turned it into something else
+  - teachers synthesize PD practices with their context
+  discriminating: Ask what they changed and why; check whether the change keeps the practice's purpose
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask what they changed and why; check whether the change keeps the practice's purpose
+- observation: The practice appears, but students' responses do not change
+  rivals:
+  - few students take part
+  - the teacher's content knowledge is the gap
+  - the task is the gap, not the routine
+  discriminating: 'Look at what students did in the filmed segment: who spoke, what they produced.'
+  source:
+    anchor: Sequence and conditional policy
+    quote: 'Look at what students did in the filmed segment: who spoke, what they produced.'
+- observation: 'Low uptake: missed meetings, no filming, polite agreement and no change'
+  rivals:
+  - the PD is seen as evaluation
+  - the cost is time
+  - the teacher does not value it
+  discriminating: Ask privately what the teacher wants from this and what it costs them; check whether it is tied to their
+    evaluation.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask privately what the teacher wants from this and what it costs them; check whether it is tied to their evaluation.
+gaps:
+- No tested threshold for coach or facilitator hours per teacher per month.
+- The doses are labelled proposals.
+- No claim here compares it with one-off workshops.
+- No stop rule is stated for every coaching cycle beyond the proposed two consecutive observed lessons.
+- Whether this configuration changes practice and student outcomes more than a workshop of the same content remains to be
+  tested here.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an observable classroom practice, baseline observation, sustained coach time, term-plus duration,
+    and delayed observed-practice outcome.'
+  values:
+    target_defined: defined
+    target_practice: observable-specific
+    learner_start: observed
+    content_familiarity: known
+    setting: classroom
+    duration: term-plus
+    coach_time: sustained
+    outcome: skill-performance
+    outcome_timing: delayed
+    support_stage: late
+  expect:
+    diagnose-starting-point: excluded
+    model-practice-and-reasoning: evidence-supported-in-scope
+    rehearse-with-colleagues: evidence-supported-in-scope
+    enact-with-coached-feedback: evidence-supported-in-scope
+    reflect-iterate-and-fade: extrapolated
+    sustain-and-check-maintenance: untested-default
+- id: single-session-brief
+  label: 'Invented opposing test brief: one narrow observable practice is available for a single session, with scarce coach
+    time and an immediate outcome.'
+  values:
+    target_defined: defined
+    target_practice: observable-specific
+    learner_start: observed
+    setting: classroom
+    duration: single-session
+    coach_time: scarce
+    outcome: skill-performance
+    outcome_timing: immediate
+    support_stage: early
+  expect:
+    diagnose-starting-point: excluded
+    model-practice-and-reasoning: evidence-supported-in-scope
+    rehearse-with-colleagues: excluded
+    enact-with-coached-feedback: excluded
+    reflect-iterate-and-fade: excluded
+    sustain-and-check-maintenance: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the target, starting observation, setting, duration, coach time and outcome.
+  values: {}
+  expect:
+    diagnose-starting-point: elicit
+    model-practice-and-reasoning: elicit
+    rehearse-with-colleagues: elicit
+    enact-with-coached-feedback: elicit
+    reflect-iterate-and-fade: elicit
+    sustain-and-check-maintenance: elicit
+criterion:
+  match:
+  - target_practice
+  - outcome
+  - outcome_timing
+  values:
+    outcome:
+    - skill-performance
+    outcome_timing:
+    - delayed
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: An observation instrument for the practice (a look-for checklist or coded video), used at baseline, during, at
+      the end, and again at least six weeks after support ends

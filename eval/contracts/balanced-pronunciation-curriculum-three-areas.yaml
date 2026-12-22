@@ -1,0 +1,509 @@
+# Contract view of patterns/balanced-pronunciation-curriculum-three-areas.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: balanced-pronunciation-curriculum-three-areas
+view: pattern/balanced-pronunciation-curriculum-three-areas
+role: operation
+revision: b08a40c1ffa47470cd6bc4d5cd9fef0aa7859d3c
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  spontaneous_sample:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - present
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A recorded sample of each learner's spontaneous speech (one to two minutes on a familiar topic)
+  perception_check:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - present
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: and a perception check (can the learner hear the difference between, for example, stressed and unstressed syllables,
+        or a minimal pair).
+  diagnosed_features:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - identified
+    - unidentified
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Which of the seven central features (or the target language's equivalents) the samples show as disrupting understanding
+  feature_areas:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - all-three
+    - fewer-than-three
+    source:
+      anchor: Sequence and conditional policy
+      quote: with at least one from each area (one suprasegmental, one segmental, one fluency feature)
+  selected_feature:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - segmental
+    - suprasegmental
+    - fluency
+    source:
+      anchor: Sequence and conditional policy
+      quote: Pick three to five features for the term
+  feedback_available:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Sequence and conditional policy
+      quote: with feedback from the teacher, a peer or a tool
+  devices_available:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether learners have devices for ASR or recording
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are beginners (`novice`) with limited vocabulary
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - online-self-paced
+    - workplace-clinical
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`, `workplace-clinical`
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - single-session
+    - one-term
+    source:
+      anchor: Sequence and conditional policy
+      quote: The default arc runs over **one term of about 10–12 weeks
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - skill-performance
+    - near-transfer
+    - immediate-performance
+    - delayed-retention
+    source:
+      anchor: Description and scope
+      quote: The intended change is in intelligibility and comprehensibility of spontaneous speech (`skill-performance`, `near-transfer`)
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: immediate and `delayed` (some weeks after the strand ends)
+  criterion:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - spontaneous-speech
+    - drilled-items
+    source:
+      anchor: Sequence and conditional policy
+      quote: Move a learner off a feature when it is accurate in their spontaneous speech on two consecutive samples, not
+        when it is accurate in drills
+actions:
+  diagnose-spontaneous-speech:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - spontaneous_sample
+      - perception_check
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Record each learner's spontaneous sample, read-aloud and perception check
+    guard:
+      all:
+      - slot: spontaneous_sample
+        in:
+        - present
+      - slot: perception_check
+        in:
+        - present
+    source:
+      anchor: Sequence and conditional policy
+      quote: Listen for the seven central features, note which errors stop you understanding, and note the learner's first
+        language.
+    next_observation: A diagnosed feature list and the learner's perception of the target contrasts.
+  choose-short-list:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - diagnosed_features
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Pick three to five features for the term
+    guard:
+      all:
+      - slot: diagnosed_features
+        in:
+        - identified
+      - slot: feature_areas
+        in:
+        - all-three
+    source:
+      anchor: Sequence and conditional policy
+      quote: Rank by how much the error disrupts understanding
+    next_observation: A short feature list ranked by how much each error disrupts understanding.
+  teach-explicit-feature:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - selected_feature
+      - feedback_available
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: 'say it under control (4–5 minutes: phrases and sentences, with feedback from the teacher, a peer or a tool)'
+    guard:
+      all:
+      - slot: selected_feature
+        in:
+        - segmental
+        - suprasegmental
+        - fluency
+      - slot: feedback_available
+        in:
+        - available
+    source:
+      anchor: Sequence and conditional policy
+      quote: Teach one feature at a time in a two- to three-week cycle, with explicit attention.
+    evidence:
+    - claim: explicit-communicative-pronunciation-instruction-works
+      marker: +S
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+        - near-transfer
+    - claim: explicit-communicative-pronunciation-instruction-works
+      marker: +S
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    next_observation: A controlled production attempt followed by a guided exchange.
+  asr-segmental-practice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - selected_feature
+      - devices_available
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Learners read target sentences to the tool, compare the transcript with the text, and repeat the words it misrecognises.
+    guard:
+      all:
+      - slot: selected_feature
+        in:
+        - segmental
+      - slot: devices_available
+        in:
+        - available
+    source:
+      anchor: Sequence and conditional policy
+      quote: Run the segmental feature through self-practice with ASR or other CAPT where devices allow
+    evidence:
+    - claim: asr-guided-practice-improves-overall-pronunciation-accuracy
+      marker: +S
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: selected_feature
+        in:
+        - segmental
+    next_observation: A teacher-confirmed comparison between the target sentence and the tool's transcript.
+  communicative-feature-use:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - selected_feature
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: The listener's task makes intelligibility the criterion.
+    guard:
+      all:
+      - slot: selected_feature
+        in:
+        - segmental
+        - suprasegmental
+        - fluency
+      - slot: outcome
+        in:
+        - skill-performance
+        - near-transfer
+    source:
+      anchor: Sequence and conditional policy
+      quote: Put every feature into meaning-focused communication
+    evidence:
+    - claim: form-and-meaning-focus-beats-form-only
+      marker: +W
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+        - near-transfer
+    next_observation: A listener acts on an information-gap task, role-play or short talk.
+  reobserve-and-revise:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - spontaneous_sample
+      - diagnosed_features
+      - outcome_timing
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Re-observe spontaneous speech (weeks 5–6 and the final week) with the same prompt type as the baseline
+    guard:
+      all:
+      - slot: spontaneous_sample
+        in:
+        - present
+      - slot: diagnosed_features
+        in:
+        - identified
+      - slot: criterion
+        in:
+        - spontaneous-speech
+    source:
+      anchor: Sequence and conditional policy
+      quote: Move a learner off a feature when it is accurate in their spontaneous speech on two consecutive samples
+    next_observation: A spontaneous sample rated by listeners on the listed features and overall ease of understanding.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A feature is accurate in spontaneous speech on two consecutive samples; this is a local criterion, not evidence
+      that the balanced curriculum works.
+    records:
+    - criterion: spontaneous-speech
+      spontaneous_sample: present
+      diagnosed_features: identified
+  continue:
+    kind: continue
+    asserts_criterion: false
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+  decline:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Move a learner off a feature when it is accurate in their spontaneous speech on two consecutive samples
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: then add the next feature from their diagnosis
+  note: The page specifies re-observation and revision but does not state a complete stop rule for the feature-list loop.
+diagnoses:
+- observation: Feature accurate in drills and read-aloud, absent in spontaneous speech
+  rivals:
+  - the feature is known but not yet automatic
+  - the learner does not perceive the slip
+  - the wrong feature was listed
+  discriminating: Give a short unscripted task with a listener who must act on what is said; record and replay the moment
+    it slipped.
+  source:
+    anchor: Sequence and conditional policy
+    quote: 'If the learner hears the slip on replay, the feature is known but not yet automatic: more communicative repetition
+      and self-monitoring. If they do not hear it, return to perception work.'
+- observation: Learner cannot produce the feature even under control
+  rivals:
+  - the learner cannot hear the contrast
+  - the learner hears it but cannot produce it
+  - an articulatory or rhythmic support is needed
+  discriminating: Perception check on the same contrast (same/different, or mark the stressed syllable).
+  source:
+    anchor: Sequence and conditional policy
+    quote: If they cannot hear it, teach perception first. If they hear it but cannot say it, give articulatory or rhythmic
+      support
+- observation: Listeners still struggle although the listed features improved
+  rivals:
+  - the list missed the disruptive feature
+  - the listener or prompt changed
+  - drill improvement did not carry into spontaneous speech
+  discriminating: Have a new listener transcribe a sample; mark where the transcript fails.
+  source:
+    anchor: Sequence and conditional policy
+    quote: The list may have missed the disruptive feature; re-diagnose rather than drill harder.
+gaps:
+- No claim in this wiki tests a balanced three-area curriculum against a segmental-only course, a prosody-first course or
+  anything else.
+- No claim tests diagnosis-based selection of features against a fixed list.
+- The default arc's quantities are proposals.
+- The page does not state a complete stop rule for repeated diagnosis and re-observation.
+- The page does not state a validated threshold for listener-rated intelligibility or comprehensibility.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a classroom term with a present spontaneous sample and perception check, an identified list
+    spanning all three areas, available feedback and devices, and spontaneous-speech outcomes.'
+  values:
+    spontaneous_sample: present
+    perception_check: present
+    diagnosed_features: identified
+    feature_areas: all-three
+    selected_feature: segmental
+    feedback_available: available
+    devices_available: available
+    learner_expertise: mixed
+    setting: classroom
+    duration: one-term
+    outcome: skill-performance
+    outcome_timing: delayed
+    criterion: spontaneous-speech
+  expect:
+    diagnose-spontaneous-speech: untested-default
+    choose-short-list: untested-default
+    teach-explicit-feature: evidence-supported-in-scope
+    asr-segmental-practice: evidence-supported-in-scope
+    communicative-feature-use: evidence-supported-in-scope
+    reobserve-and-revise: untested-default
+- id: advanced-fluency-brief
+  label: 'Invented opposing test brief: advanced learners in an online-instructor-led setting seek fluency and ease of understanding,
+    with no ASR devices but available human feedback.'
+  values:
+    spontaneous_sample: present
+    perception_check: present
+    diagnosed_features: identified
+    feature_areas: all-three
+    selected_feature: fluency
+    feedback_available: available
+    devices_available: unavailable
+    learner_expertise: advanced
+    setting: online-instructor-led
+    duration: one-term
+    outcome: skill-performance
+    outcome_timing: delayed
+    criterion: spontaneous-speech
+  expect:
+    diagnose-spontaneous-speech: untested-default
+    choose-short-list: untested-default
+    teach-explicit-feature: evidence-supported-in-scope
+    asr-segmental-practice: excluded
+    communicative-feature-use: evidence-supported-in-scope
+    reobserve-and-revise: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the learner sample, perception check, diagnosis, feature list, feedback, devices,
+    setting, duration, outcome and criterion.
+  values: {}
+  expect:
+    diagnose-spontaneous-speech: elicit
+    choose-short-list: elicit
+    teach-explicit-feature: elicit
+    asr-segmental-practice: elicit
+    communicative-feature-use: elicit
+    reobserve-and-revise: elicit
+criterion:
+  match:
+  - criterion
+  - spontaneous_sample
+  - diagnosed_features
+  source:
+    anchor: Sequence and conditional policy
+    quote: scored by listeners on the features in the list and on overall ease of understanding

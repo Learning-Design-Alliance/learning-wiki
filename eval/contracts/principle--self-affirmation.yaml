@@ -1,0 +1,530 @@
+# Contract view of principles/self-affirmation.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--self-affirmation
+view: principle/self-affirmation
+role: principle
+revision: 146e308da13b02242898a74915fcc2a7d6666e16
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  threat_identified:
+    dimension: diagnosis
+    premise: context
+    field: rival_explanations
+    local: true
+    domain:
+    - identified
+    - not-identified
+    source:
+      anchor: Default design
+      quote: Decide first whether there is a threat to buffer.
+  threat_present:
+    dimension: diagnosis
+    premise: observation
+    field: discriminating_observation
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Conditional relationship
+      quote: effects are expected only where the learner actually experiences threat
+  threat_timing:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - before-threat
+    - after-threat
+    - unclear
+    source:
+      anchor: Fitting the design to a situation
+      quote: The exercise is placed before them.
+  privacy:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - private-unjudged
+    - read-or-graded
+    source:
+      anchor: Conditional relationship
+      quote: the writing is presented as an ordinary class activity, not graded, not read for quality, and not given only
+        to a group singled out as needing help
+  delivery_scope:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - whole-class
+    - singled-out-group
+    source:
+      anchor: Default design
+      quote: Give it to everyone in the class, framed as an ordinary writing activity.
+  writing_duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - 10-15-minutes
+    - other
+    source:
+      anchor: Default design
+      quote: 'Run the exercise: 2–3 minutes choosing, 10–15 minutes writing.'
+  administration_timing:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - early-course-before-evaluation
+    - later-or-after-evaluation
+    source:
+      anchor: Default design
+      quote: Place the first administration early, before the first major evaluation.
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Evidence and qualifications
+      quote: Both studies are `adolescent`, `classroom`, `term-plus`, outcome course grades.
+  age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Evidence and qualifications
+      quote: Both studies are `adolescent`, `classroom`, `term-plus`, outcome course grades.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - classroom
+    - online-self-paced
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `adolescent`, in a `classroom` with one teacher
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - general-achievement
+    - immediate-performance
+    - persistence
+    - motivation-affect
+    - other
+    source:
+      anchor: Conditional relationship
+      quote: protect later performance in that domain (`general-achievement` as course grades, `immediate-performance` on
+        the assessment)
+  test_anxiety:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - main-problem
+    - not-main-problem
+    source:
+      anchor: Fitting the design to a situation
+      quote: The brief's main problem is test anxiety (worry about the exam itself) rather than what a result says about the
+        learner
+constraints:
+  identifiable-threat:
+    kind: normative
+    require:
+      slot: threat_identified
+      in:
+      - identified
+    source:
+      anchor: Default design
+      quote: If you cannot name one, do not run the exercise; use the time for instruction.
+  private-unjudged-writing:
+    kind: normative
+    require:
+      slot: privacy
+      in:
+      - private-unjudged
+    source:
+      anchor: Conditional relationship
+      quote: 'Framing and privacy: the writing is presented as an ordinary class activity, not graded, not read for quality,
+        and not given only to a group singled out as needing help.'
+actions:
+  run-whole-class-affirmation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: threat_present
+        in:
+        - true
+      - slot: threat_timing
+        in:
+        - before-threat
+      - slot: privacy
+        in:
+        - private-unjudged
+      - slot: delivery_scope
+        in:
+        - whole-class
+      - slot: writing_duration
+        in:
+        - 10-15-minutes
+    source:
+      anchor: Conditional relationship
+      quote: writing for about 10–15 minutes about a personally important value unrelated to the evaluated domain, shortly
+        before the threat and early in the course
+    evidence:
+    - claim: self-affirmation-improves-outcomes
+      marker: ~S
+      anchor: Conditional relationship
+      contrast: causal
+      scope:
+        slot: age
+        in:
+        - adolescent
+    observation:
+      reads:
+      - threat_present
+      - threat_timing
+      - privacy
+      - delivery_scope
+      - writing_duration
+      when: before
+      reactive: false
+      source:
+        anchor: Observation, state and explanation
+        quote: 'What can be observed: whether the learner completed the exercise and named a value; when it was done relative
+          to the evaluation'
+    next_observation: Record whether the learner completed the exercise and named a value, when it was done, and the grades
+      or scores on the evaluations that followed.
+  skip-and-use-instruction:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: threat_present
+        in:
+        - false
+      - slot: threat_identified
+        in:
+        - not-identified
+    source:
+      anchor: Default design
+      quote: If you cannot name one, do not run the exercise; use the time for instruction.
+    evidence:
+    - claim: self-affirmation-improves-outcomes
+      marker: ~S
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: age
+        in:
+        - adolescent
+    next_observation: Observe later performance or attendance after using the time for instruction.
+  administer-to-everyone:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: threat_present
+        in:
+        - true
+      - slot: delivery_scope
+        in:
+        - whole-class
+      - slot: privacy
+        in:
+        - private-unjudged
+    source:
+      anchor: Default design
+      quote: Every learner writes; nobody is told it is for students who struggle, or for their group.
+    evidence:
+    - claim: self-affirmation-improves-outcomes
+      marker: ~S
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: age
+        in:
+        - adolescent
+    next_observation: Record whether the activity was given to everyone and whether the writing was private and unjudged.
+  change-environment:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: threat_present
+        in:
+        - true
+      - slot: privacy
+        in:
+        - private-unjudged
+    source:
+      anchor: Default design
+      quote: Change the threat as well as the learner's response to it.
+    evidence:
+    - claim: belonging-interventions-improve-outcomes
+      marker: ~M
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - persistence
+        - general-achievement
+    next_observation: Record whether the environment continues sending the threatening message and whether learners are afforded
+      opportunities to belong.
+  use-expressive-writing-for-test-anxiety:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: test_anxiety
+        in:
+        - main-problem
+      - slot: outcome
+        in:
+        - immediate-performance
+    source:
+      anchor: Fitting the design to a situation
+      quote: Replace or follow the affirmation with 10 minutes writing about their worries immediately before the exam
+    evidence:
+    - claim: expressive-writing-improves-exam-performance
+      marker: ~S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    next_observation: Record the learner's report of test anxiety and the score on the exam.
+  repeat-before-high-stakes-points:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    guard:
+      all:
+      - slot: threat_present
+        in:
+        - true
+      - slot: administration_timing
+        in:
+        - early-course-before-evaluation
+    source:
+      anchor: Default design
+      quote: Across a term, repeat it before the next two or three high-stakes points, shorter each time.
+    next_observation: Compare the timing of repeats with the timing of later performance changes.
+  check-locally:
+    status: untested
+    roles:
+    - evidential
+    - informational
+    guard:
+      all:
+      - slot: threat_identified
+        in:
+        - identified
+      - slot: outcome
+        in:
+        - general-achievement
+        - immediate-performance
+        - persistence
+    source:
+      anchor: Default design
+      quote: Check what happens, locally.
+    next_observation: Compare the expected-to-be-under-threat group with the previous cohort or a comparable section.
+exits:
+  run:
+    kind: continue
+    asserts_criterion: false
+    note: The exercise is administered; the page expects a small, unpredictable effect and local checking.
+  no-threat:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use the time for instruction or feedback when there is no identifiable threat.
+  local-observation:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local observation record exists for completion, timing and later outcome; this is not a causal or mastery claim.
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page proposes repeated administrations but does not state a stop rule for the repetition; it says, "Stop after
+    the gateway assessments of the course; do not turn it into a weekly routine."
+  stops:
+  - kind: budget-or-consent
+    source:
+      anchor: Default design
+      quote: Stop after the gateway assessments of the course; do not turn it into a weekly routine.
+diagnoses:
+- observation: A learner leaves the sheet blank or writes one line
+  rivals:
+  - Did not see the point
+  - the values list does not fit them
+  - distrust of who will read it
+  - low literacy or language
+  discriminating: Ask privately whether the list had something that mattered to them; offer the spoken or first-language version;
+    repeat the privacy assurance.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask privately whether the list had something that mattered to them; offer the spoken or first-language version;
+      repeat the privacy assurance.
+- observation: The group expected to be under threat does no better than last year's cohort
+  rivals:
+  - No effect in this setting
+  - the threat was not present
+  - the threat came from the environment and is still there
+  - the comparison cohort differed
+  discriminating: Compare with a parallel section in the same term; ask learners how threatening the course felt; look at
+    what else changed.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare with a parallel section in the same term; ask learners how threatening the course felt; look at what else
+      changed.
+- observation: Grades of the target group improve early but fall again later in term
+  rivals:
+  - Effect fading
+  - later threats were not preceded by a repeat
+  - new difficulty in the material
+  discriminating: Look at the timing of repeats against the timing of the drop; check whether the drop is shared by all learners.
+  source:
+    anchor: Observation, state and explanation
+    quote: Look at the timing of repeats against the timing of the drop; check whether the drop is shared by all learners.
+gaps:
+- The page does not state a reliable dose or effect threshold beyond the tested 10–15 minute protocol.
+- The page does not establish whether repeated administrations help, harm or dilute effects.
+- The page does not provide evidence for adults outside school, children under 12, or repeated administrations compared with
+  one.
+- The page does not provide an individual-level rule for deciding whether a learner was helped.
+- The page does not give a general effect estimate for values affirmation; it says effects are small and unpredictable.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an adolescent classroom cohort faces an identified threat before a major evaluation; the activity
+    is private, whole-class and 10–15 minutes, with course grades as the outcome.'
+  values:
+    threat_identified: identified
+    threat_present: true
+    threat_timing: before-threat
+    privacy: private-unjudged
+    delivery_scope: whole-class
+    writing_duration: 10-15-minutes
+    administration_timing: early-course-before-evaluation
+    population_band: pre-k-12
+    age: adolescent
+    setting: classroom
+    outcome: general-achievement
+    test_anxiety: not-main-problem
+  expect:
+    run-whole-class-affirmation: evidence-supported-in-scope
+    skip-and-use-instruction: excluded
+    administer-to-everyone: evidence-supported-in-scope
+    change-environment: evidence-supported-in-scope
+    use-expressive-writing-for-test-anxiety: excluded
+    repeat-before-high-stakes-points: untested-default
+    check-locally: untested-default
+- id: no-threat-brief
+  label: 'Invented opposing test brief: an adolescent classroom cohort has no identifiable threat and low stakes.'
+  values:
+    threat_identified: not-identified
+    threat_present: false
+    threat_timing: unclear
+    privacy: private-unjudged
+    delivery_scope: whole-class
+    writing_duration: 10-15-minutes
+    administration_timing: early-course-before-evaluation
+    population_band: pre-k-12
+    age: adolescent
+    setting: classroom
+    outcome: general-achievement
+    test_anxiety: not-main-problem
+  expect:
+    run-whole-class-affirmation: refuse
+    skip-and-use-instruction: refuse
+    administer-to-everyone: refuse
+    change-environment: refuse
+    use-expressive-writing-for-test-anxiety: refuse
+    repeat-before-high-stakes-points: refuse
+    check-locally: refuse
+- id: test-anxiety-brief
+  label: 'Invented opposing test brief: university learners report test anxiety as the main problem before an immediate exam-performance
+    outcome.'
+  values:
+    threat_identified: identified
+    threat_present: true
+    threat_timing: before-threat
+    privacy: private-unjudged
+    delivery_scope: whole-class
+    writing_duration: 10-15-minutes
+    administration_timing: early-course-before-evaluation
+    population_band: postsecondary
+    age: adult
+    setting: classroom
+    outcome: immediate-performance
+    test_anxiety: main-problem
+  expect:
+    run-whole-class-affirmation: extrapolated
+    skip-and-use-instruction: excluded
+    administer-to-everyone: extrapolated
+    change-environment: extrapolated
+    use-expressive-writing-for-test-anxiety: evidence-supported-in-scope
+    repeat-before-high-stakes-points: untested-default
+    check-locally: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the threat, timing, privacy, delivery, population, setting and outcome.
+  values: {}
+  expect:
+    run-whole-class-affirmation: elicit
+    skip-and-use-instruction: elicit
+    administer-to-everyone: elicit
+    change-environment: elicit
+    use-expressive-writing-for-test-anxiety: elicit
+    repeat-before-high-stakes-points: elicit
+    check-locally: elicit

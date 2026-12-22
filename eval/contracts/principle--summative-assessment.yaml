@@ -1,0 +1,474 @@
+# Contract view of principles/summative-assessment.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--summative-assessment
+view: principle/summative-assessment
+role: principle
+revision: a6085f0e3584697a14a48722d11a9c44f249bd45
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    source:
+      anchor: Conditional relationship
+      quote: any `knowledge_type`, from a `procedure` or `concept` to a `complex-skill`
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - general-achievement
+    - skill-performance
+    - assessment-accuracy
+    - immediate-performance
+    source:
+      anchor: Conditional relationship
+      quote: The outcomes are `general-achievement` and `skill-performance` on the end-point measure, and how far a learner's
+        result reflects their capability rather than the format (`assessment-accuracy`).
+  sample_level:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - aligned
+    - misaligned
+    source:
+      anchor: Conditional relationship
+      quote: It samples the capability at the level the outcome names
+  several_tasks:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - several
+    - one
+    source:
+      anchor: Conditional relationship
+      quote: with several tasks, not one
+  criteria_cut:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - set-in-advance
+    - set-after
+    source:
+      anchor: Conditional relationship
+      quote: The criteria and the cut are set before the work is judged
+  practice_before:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - same-thinking-with-feedback
+    - absent-or-different
+    source:
+      anchor: Conditional relationship
+      quote: Learners have met the kind of thinking it asks for in low-stakes practice first
+  added_demand:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - none
+    - speed-anxiety-or-single-sitting
+    source:
+      anchor: Conditional relationship
+      quote: The stakes and conditions do not add a demand the capability does not include
+  scorer_check:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - checked
+    - unchecked
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Check the scorers before releasing results.
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: adult-workplace
+constraints:
+  capability-alignment:
+    kind: normative
+    require:
+      all:
+      - slot: sample_level
+        in:
+        - aligned
+      - slot: criteria_cut
+        in:
+        - set-in-advance
+    source:
+      anchor: Conditional relationship
+      quote: an end-of-sequence judgment is expected to report that capability fairly
+  no-unintended-demand:
+    kind: normative
+    require:
+      slot: added_demand
+      in:
+      - none
+    source:
+      anchor: Conditional relationship
+      quote: The stakes and conditions do not add a demand the capability does not include
+actions:
+  blueprint-sample:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - knowledge_type
+      - outcome
+      - sample_level
+      - several_tasks
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Make a two-way table of outcomes by level and decide what share of marks each cell carries.
+    guard:
+      all:
+      - slot: sample_level
+        in:
+        - aligned
+      - slot: several_tasks
+        in:
+        - several
+        - one
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Blueprint the sample before writing items.
+    evidence:
+    - claim: exam-questions-concentrate-lower-bloom-levels
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    - claim: criterion-referenced-items-should-represent-essential-skills-in-a-teaching-hierarchy
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: sample_level
+        in:
+        - aligned
+    next_observation: Check the draft against the outcomes and cognitive levels it is meant to sample.
+  set-criteria-and-cut:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - criteria_cut
+      - outcome
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Write the criteria (a rubric for performances, a mark scheme for items) and the standard for each grade before
+          marking
+    guard:
+      all:
+      - slot: criteria_cut
+        in:
+        - set-in-advance
+        - set-after
+      - slot: outcome
+        in:
+        - general-achievement
+        - skill-performance
+        - assessment-accuracy
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Set criteria and the cut in advance, against the capability.
+    evidence:
+    - claim: criterion-referenced-tests-measure-mastery-not-relative-standing
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: criteria_cut
+        in:
+        - set-in-advance
+    - claim: grade-cutoffs-arbitrary-adjacent-scores
+      marker: ~W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: criteria_cut
+        in:
+        - set-in-advance
+    next_observation: Review results just either side of the cut before deciding.
+  low-stakes-retrieval:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - practice_before
+      - outcome
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Run low-stakes retrieval in every session before the end-point.
+    guard:
+      all:
+      - slot: practice_before
+        in:
+        - same-thinking-with-feedback
+        - absent-or-different
+      - slot: outcome
+        in:
+        - general-achievement
+        - skill-performance
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Five to ten minutes of quiz questions (clickers, paper or software) on earlier and current material each session,
+        with answers given, counting for little or nothing.
+    evidence:
+    - claim: classroom-quizzing-improves-exam-performance-across-grades-and-content
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - general-achievement
+    - claim: students-report-classroom-retrieval-practice-helps-learning-and-reduces-exam-nervousness
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: practice_before
+        in:
+        - same-thinking-with-feedback
+    next_observation: Compare later end-point performance with the outcomes and levels practised.
+  include-whole-task:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - complex-skill
+      - slot: several_tasks
+        in:
+        - several
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: For a complex goal, include at least one whole task.
+    next_observation: Check the integrated performance alongside shorter component items.
+  check-scorers:
+    status: evidence-supported
+    roles:
+    - informational
+    - evidential
+    observation:
+      reads:
+      - scorer_check
+      - outcome
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: have two scorers mark a sample of the same scripts against the rubric, compare, and settle differences before
+          marking the rest
+    guard:
+      all:
+      - slot: scorer_check
+        in:
+        - checked
+        - unchecked
+      - slot: outcome
+        in:
+        - skill-performance
+        - assessment-accuracy
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Check the scorers before releasing results.
+    evidence:
+    - claim: engineering-rubric-low-scoring-reliability
+      marker: -W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    next_observation: Compare scorer marks on the same scripts and settle differences before marking the rest.
+exits:
+  capability-reported:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A criterion-referenced end-point result reported against the capability; it is not a mastery certificate.
+    records:
+    - sample_level: aligned
+      several_tasks: several
+      criteria_cut: set-in-advance
+  reassessment-planned:
+    kind: alternate_route
+    asserts_criterion: false
+    note: The page permits a reassessment route for a learner who fails one.
+  single-sitting-limited:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+    note: The page states that a single sitting can add a demand the capability does not include.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A learner moves on to the next unit when every outcome is reached
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: or has a recorded plan for reassessment
+  note: The page names reassessment opportunities but gives no general limit on reassessment attempts.
+diagnoses:
+- observation: High scores on recall items, low on application or analysis items
+  rivals:
+  - The capability at that level was not reached
+  - Higher-level questions were not practised
+  - The higher-level items were badly worded or longer to read
+  discriminating: Compare with class tasks at the same level; give one higher-level item orally and ask for reasoning; check
+    item wording with a colleague.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare with class tasks at the same level; give one higher-level item orally and ask for reasoning; check item
+      wording with a colleague.
+- observation: Much lower on the final than on coursework and quizzes
+  rivals:
+  - Anxiety or time pressure on the day
+  - Disengaged answering (rapid guessing) on a test that carries little for the learner
+  - Coursework was easier or helped
+  - The final sampled different outcomes
+  - Forgetting since the unit
+  discriminating: Compare item by item with coursework on the same outcomes; look at response times on a computer-delivered
+    test for runs of implausibly fast answers; offer a reassessment under lower stakes; ask the learner what happened in the
+    sitting.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare item by item with coursework on the same outcomes; look at response times on a computer-delivered test
+      for runs of implausibly fast answers; offer a reassessment under lower stakes; ask the learner what happened in the
+      sitting.
+- observation: Two scorers give the same script different grades
+  rivals:
+  - Criteria are vague
+  - Scorers read a criterion differently
+  - The script is genuinely between levels
+  discriminating: Have both scorers explain their mark against each criterion; score three anchor scripts together and re-mark.
+  source:
+    anchor: Observation, state and explanation
+    quote: Have both scorers explain their mark against each criterion; score three anchor scripts together and re-mark.
+gaps:
+- The present evidence sets no number of items or occasions.
+- The present evidence sets no share of higher-order marks.
+- The present evidence sets no scorer-agreement threshold.
+- The dose of five to ten minutes is an untested proposal.
+- The practice run itself is untested.
+- The page gives no general limit on reassessment attempts.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a postsecondary complex-skill course with an aligned multi-task sample, advance criteria, prior
+    same-level practice and scorer checks.'
+  values:
+    knowledge_type: complex-skill
+    outcome: skill-performance
+    sample_level: aligned
+    several_tasks: several
+    criteria_cut: set-in-advance
+    practice_before: same-thinking-with-feedback
+    added_demand: none
+    scorer_check: checked
+    population_band: postsecondary
+  expect:
+    blueprint-sample: evidence-supported-in-scope
+    set-criteria-and-cut: evidence-supported-in-scope
+    low-stakes-retrieval: extrapolated
+    include-whole-task: untested-default
+    check-scorers: evidence-supported-in-scope
+- id: opposing-brief
+  label: 'Invented opposing test brief: a single-sitting general-achievement test with criteria set after marking, no prior
+    same-level practice and an unchecked scorer.'
+  values:
+    knowledge_type: concept
+    outcome: general-achievement
+    sample_level: misaligned
+    several_tasks: one
+    criteria_cut: set-after
+    practice_before: absent-or-different
+    added_demand: speed-anxiety-or-single-sitting
+    scorer_check: unchecked
+    population_band: pre-k-12
+  expect:
+    blueprint-sample: refuse
+    set-criteria-and-cut: refuse
+    low-stakes-retrieval: refuse
+    include-whole-task: refuse
+    check-scorers: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the outcome, sample, criteria, practice, stakes, scorer status and learner goal.
+  values: {}
+  expect:
+    blueprint-sample: elicit
+    set-criteria-and-cut: elicit
+    low-stakes-retrieval: elicit
+    include-whole-task: elicit
+    check-scorers: elicit
+criterion:
+  match:
+  - outcome
+  - sample_level
+  - criteria_cut
+  source:
+    anchor: Conditional relationship
+    quote: against the capability (criterion-referenced), not against the rank of other learners

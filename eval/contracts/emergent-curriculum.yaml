@@ -1,0 +1,639 @@
+# Contract view of patterns/emergent-curriculum.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: emergent-curriculum
+view: pattern/emergent-curriculum
+role: operation
+revision: a2ebccb16f8fe6609803ecfaee0c76d9f4af51bc
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `novice` on the content the thread leads into
+  age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Age or stage (`child`, `adolescent`, `adult`)
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Description and scope
+      quote: The approach's track record, on the earlier page, is concentrated in early childhood and the first years of school
+        (`child`, `pre-k-12`)
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - known
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: what the learners already know of the likely topics and of the moves the thread will need
+  expressed_interest:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - passing
+    - sustained
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: An interest is "sustained" when several learners return to it unprompted on at least two separate days (proposal).
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`, `workplace-clinical`)
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: how much timetable is free to follow a thread (`single-session`, `days-weeks`, `term-plus`)
+  adults_available:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - one
+    - multiple
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: How many adults are present and how much of their time is free.
+  required_content:
+    dimension: goal
+    premise: constraint
+    field: knowledge_type
+    local: true
+    domain:
+    - specified
+    - unspecified
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Which standards, outcomes or programme goals must still be covered this term or year
+  valued_goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - recorded
+    - unrecorded
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: What the learners want to find out, make or do with the topic
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - principle
+    - complex-skill
+    - attitude-motivation
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Which capability the thread is meant to build
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - motivation-affect
+    - persistence
+    - conceptual-understanding
+    - skill-performance
+    - assessment-accuracy
+    - other
+    source:
+      anchor: Description and scope
+      quote: The intended change is in the depth of engagement and in learner-initiated questioning and problem-solving (`motivation-affect`,
+        `persistence`)
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: and when (end of thread, end of term)
+  closing_product:
+    dimension: outcome
+    premise: observation
+    field: outcome_class
+    local: true
+    domain:
+    - present
+    - absent
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: learners make, show or tell what they found
+constraints:
+  curriculum_responsibility:
+    kind: normative
+    require:
+      slot: required_content
+      in:
+      - specified
+    source:
+      anchor: Description and scope
+      quote: while the teacher keeps responsibility for what is learned through it
+actions:
+  offer-planned-entry-point:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: setting
+      in:
+      - classroom
+      - online-self-paced
+      - online-instructor-led
+      - workplace-clinical
+    source:
+      anchor: Sequence and conditional policy
+      quote: Start from a planned activity or topic (a read-aloud, a set of materials, an object, a visit) chosen because
+        it has several directions a question could go.
+    next_observation: Learners' questions, comments and what they keep returning to during the entry activity.
+  observe-and-record-interest:
+    status: untested
+    roles:
+    - informational
+    - evidential
+    observation:
+      reads:
+      - expressed_interest
+      when: during
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: During ordinary activity, write down learners' questions, comments and what they return to, with the date and
+          who said it.
+    guard:
+      all:
+      - slot: setting
+        in:
+        - classroom
+        - online-instructor-led
+      - slot: learner_start
+        in:
+        - known
+        - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Observe and record continuously.
+    next_observation: Whether several learners return to the interest unprompted on at least two separate days.
+  web-interest-to-content:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - expressed_interest
+      - required_content
+      - valued_goal
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Mark on the web the target ideas the thread is for, and which required standards or outcomes each branch reaches.
+    guard:
+      all:
+      - slot: expressed_interest
+        in:
+        - sustained
+      - slot: required_content
+        in:
+        - specified
+    source:
+      anchor: Sequence and conditional policy
+      quote: Web the interest to content worth learning.
+    evidence:
+    - claim: co-design-tools-support-balancing-standards-and-student-interests
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: Whether the opening activity raises questions that lead to the target ideas or into dead ends.
+  follow-thread-with-guidance:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - expressed_interest
+      - expertise
+      - required_content
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: the adult asks questions, models, supplies tools and keeps the activity aimed at the webbed ideas
+    guard:
+      all:
+      - slot: expressed_interest
+        in:
+        - sustained
+      - slot: adults_available
+        in:
+        - one
+        - multiple
+      - slot: required_content
+        in:
+        - specified
+    source:
+      anchor: Sequence and conditional policy
+      quote: Set the plan aside and follow the thread, with an adult guiding.
+    evidence:
+    - claim: spontaneous-authenticity-in-pbl-deepens-student-directed-inquiry
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    - claim: choice-rich-infrastructure-supports-productive-deviation-and-learning
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    - claim: play-based-learning-improves-outcomes
+      marker: ~M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        all:
+        - slot: age
+          in:
+          - child
+        - slot: population_band
+          in:
+          - pre-k-12
+    - claim: minimal-guidance-less-effective-for-novices
+      marker: ~S
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    next_observation: Learners' predictions, solutions, explanations and whether the activity remains aimed at the webbed
+      ideas.
+  redraw-web-and-assess:
+    status: untested
+    roles:
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - expressed_interest
+      - closing_product
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Keep observing and redraw the web as the topic evolves
+    guard:
+      slot: duration
+      in:
+      - days-weeks
+      - term-plus
+    source:
+      anchor: Sequence and conditional policy
+      quote: treating the notes and products as ongoing assessment of what each learner is learning
+    next_observation: Each learner's questions, products and explanations, and whether the webbed ideas are appearing.
+  close-thread-and-offer-entry:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - expressed_interest
+      - required_content
+      - closing_product
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: the teacher records which webbed ideas and standards each learner showed, and a new entry point is offered
+    guard:
+      any:
+      - slot: expressed_interest
+        in:
+        - passing
+      - slot: closing_product
+        in:
+        - present
+      - slot: required_content
+        in:
+        - specified
+    source:
+      anchor: Sequence and conditional policy
+      quote: Close the thread when interest has fallen in the notes for two or three sessions running, or the webbed ideas
+        have been reached, or the product is finished
+    next_observation: The closing product or shared account, the webbed ideas and standards shown by each learner, and what
+      learners want to find out next.
+  add-conceptual-frame:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - knowledge_type
+      - closing_product
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask learners to explain why something happens or why they chose it
+    guard:
+      all:
+      - slot: required_content
+        in:
+        - specified
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Add a conceptual frame: a question that requires the idea, a visitor who brings it, a comparison.'
+    evidence:
+    - claim: community-projects-need-conceptual-framing-to-avoid-narrowing-the-learning-object
+      marker: ~W
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: Whether learners explain why something happens or connect activity to the target idea.
+  teach-content-inside-thread:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - expertise
+      - knowledge_type
+      when: during
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: Keep the topic theirs but teach the content inside it explicitly
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: required_content
+        in:
+        - specified
+    source:
+      anchor: Fitting the design to a situation
+      quote: short demonstrations, worked examples or a visitor's explanation at the point learners need them, with feedback
+        on what they make
+    evidence:
+    - claim: minimal-guidance-less-effective-for-novices
+      marker: ~S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    next_observation: Learners' explanations or products after the demonstration, worked example or explanation.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Each learner showed the webbed ideas and required standards in the closing product or account. This is a local observation,
+      not evidence against a planned curriculum.
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue observing and redraw the web as the topic evolves.
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use a research-question route or interest-based contexts when the situation calls for it.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page does not provide a comparison or a general test of emergent curriculum.
+  declined:
+    kind: decline
+    asserts_criterion: false
+    note: Do not run an emergent curriculum when the page's stated conditions cannot be established.
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: the webbed ideas have been reached
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: interest has fallen in the notes for two or three sessions running
+  - kind: budget-or-consent
+    source:
+      anchor: Sequence and conditional policy
+      quote: or the product is finished
+  note: The page gives proposed thread lengths and closing conditions, but does not provide a tested stop rule.
+diagnoses:
+- observation: Several learners ask about something unplanned during the entry activity
+  rivals:
+  - a sustained interest
+  - a passing interest
+  - an entry point that did not raise further questions
+  discriminating: Put a related book or material out the next day without comment; see who returns to it and what they ask.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Put a related book or material out the next day without comment; see who returns to it and what they ask.
+- observation: The thread is lively but a few vocal learners are driving it; others drift
+  rivals:
+  - whole-class interest
+  - a few learners' interest
+  - learners lacking an entry point
+  discriminating: 'Look at the notes by learner: who has spoken, made or asked anything in the last few sessions? Ask a quieter
+    learner privately what they would like to try.'
+  source:
+    anchor: Sequence and conditional policy
+    quote: 'Look at the notes by learner: who has spoken, made or asked anything in the last few sessions? Ask a quieter learner
+      privately what they would like to try.'
+- observation: Activity continues, but it has narrowed to making, collecting or a single easy goal
+  rivals:
+  - the webbed ideas are appearing
+  - the activity has narrowed without conceptual learning
+  - learners lack the knowledge or moves to go further
+  discriminating: Ask learners to explain why something happens or why they chose it; check the notes for any question about
+    the target idea.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask learners to explain why something happens or why they chose it; check the notes for any question about the
+      target idea.
+gaps:
+- No claim in this wiki tests emergent curriculum as such against a planned curriculum or anything else.
+- No claim measures coverage of required content under emergent curriculum.
+- No claim follows learners beyond a thread.
+- No claim gives the proposed doses for webbing, daily blocks or thread length.
+- The page does not provide a tested stop rule.
+- The page does not state a threshold for deciding when an interest is real beyond the proposal that several learners return
+  unprompted on at least two separate days.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: child learners in a classroom, a sustained interest, specified required content, an adult available,
+    and a days-weeks thread targeting conceptual understanding.'
+  values:
+    expertise: novice
+    age: child
+    population_band: pre-k-12
+    learner_start: known
+    expressed_interest: sustained
+    setting: classroom
+    duration: days-weeks
+    adults_available: multiple
+    required_content: specified
+    valued_goal: recorded
+    knowledge_type: concept
+    outcome: conceptual-understanding
+    outcome_timing: immediate
+    closing_product: present
+  expect:
+    offer-planned-entry-point: untested-default
+    observe-and-record-interest: untested-default
+    web-interest-to-content: evidence-supported-in-scope
+    follow-thread-with-guidance: extrapolated
+    redraw-web-and-assess: untested-default
+    close-thread-and-offer-entry: untested-default
+    add-conceptual-frame: evidence-supported-in-scope
+    teach-content-inside-thread: evidence-supported-in-scope
+- id: fixed-content-opposing-brief
+  label: 'Invented opposing test brief: a single-session setting with no sustained interest, no required content, and no adult
+    guidance available.'
+  values:
+    expertise: advanced
+    age: adolescent
+    population_band: postsecondary
+    learner_start: unknown
+    expressed_interest: passing
+    setting: online-self-paced
+    duration: single-session
+    adults_available: unknown
+    required_content: unspecified
+    valued_goal: unrecorded
+    knowledge_type: complex-skill
+    outcome: skill-performance
+    outcome_timing: immediate
+    closing_product: absent
+  expect:
+    offer-planned-entry-point: refuse
+    observe-and-record-interest: refuse
+    web-interest-to-content: refuse
+    follow-thread-with-guidance: refuse
+    redraw-web-and-assess: refuse
+    close-thread-and-offer-entry: refuse
+    add-conceptual-frame: refuse
+    teach-content-inside-thread: refuse
+- id: withheld-brief
+  label: Invented test brief withholding learner state, interest, setting, duration, adult availability, required content,
+    goal and outcome.
+  values: {}
+  expect:
+    offer-planned-entry-point: elicit
+    observe-and-record-interest: elicit
+    web-interest-to-content: elicit
+    follow-thread-with-guidance: elicit
+    redraw-web-and-assess: elicit
+    close-thread-and-offer-entry: elicit
+    add-conceptual-frame: elicit
+    teach-content-inside-thread: elicit
+criterion:
+  match:
+  - knowledge_type
+  - required_content
+  - closing_product
+  source:
+    anchor: Sequence and conditional policy
+    quote: the teacher records which webbed ideas and standards each learner showed

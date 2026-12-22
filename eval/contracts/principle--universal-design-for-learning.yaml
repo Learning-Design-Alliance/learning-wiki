@@ -1,0 +1,517 @@
+# Contract view of principles/universal-design-for-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--universal-design-for-learning
+view: principle/universal-design-for-learning
+role: principle
+revision: 12cc73d2d214b3c658f6d7fd4e2b9e50433a3e13
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  goal_defined:
+    dimension: goal
+    premise: constraint
+    field: knowledge_type
+    local: true
+    domain:
+    - defined
+    - missing
+    source:
+      anchor: Conditional relationship
+      quote: while the goal and its success criteria stay the same for everyone
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `novice` on this content
+  learner_population:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `adult` or professionals, including older beginners or learners with disabilities
+  barrier_known:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - known
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'If unstated, ask: who has struggled with this unit before, what accommodations are on record, and which languages
+        and devices do learners use?'
+  representation_routes:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - one
+    - two-or-more
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Give core content at least two coordinated routes, each carrying part of the meaning.
+  expression_formats:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - one
+    - two-or-three
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Where the format of a product is not the goal, offer two or three formats against one rubric.
+  shared_criteria:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - shared
+    - not-shared
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Score every format with the same criteria
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - conceptual-understanding
+    - motivation-affect
+    - persistence
+    - delayed-retention
+    - near-transfer
+    source:
+      anchor: Conditional relationship
+      quote: The expected change is in how many learners meet the shared criterion (`immediate-performance`, `conceptual-understanding`)
+        and in voluntary engagement (`motivation-affect`, `persistence`).
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: Whether the gain lasts (`delayed-retention`) or carries to new tasks (`near-transfer`) is a separate claim.
+  option_burden:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - manageable
+    - burdensome
+    source:
+      anchor: Conditional relationship
+      quote: how many options the learners can manage
+  targeted_support:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - kept
+    - absent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Keep individual accommodations alongside the universal options.
+entry:
+  all:
+  - slot: goal_defined
+    in:
+    - defined
+  - slot: shared_criteria
+    in:
+    - shared
+constraints:
+  fixed-goal:
+    kind: normative
+    require:
+      slot: goal_defined
+      in:
+      - defined
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Fix the goal and its criteria first, and name what is not the goal.
+  shared-rigour:
+    kind: normative
+    require:
+      slot: shared_criteria
+      in:
+      - shared
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Score every format with the same criteria
+  no-style-matching:
+    kind: normative
+    require:
+      slot: barrier_known
+      in:
+      - known
+      - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: Do not; offer the routes to everyone and let content decide the primary mode
+actions:
+  coordinated-representations:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - goal_defined
+      - barrier_known
+      - representation_routes
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: For each activity, ask what a learner must be able to see, hear, read, remember, physically do and want to
+          do
+    guard:
+      all:
+      - slot: goal_defined
+        in:
+        - defined
+      - slot: representation_routes
+        in:
+        - two-or-more
+      - slot: barrier_known
+        in:
+        - known
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Give core content at least two coordinated routes, each carrying part of the meaning.
+    evidence:
+    - claim: multiple-representations-improve-learning
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+        - immediate-performance
+    - claim: dual-coding-improves-learning
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+    next_observation: Record which route the learner used and whether the shared criterion was met.
+  bounded-choice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - learner_expertise
+      - option_burden
+      - outcome
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: What the learners can manage choosing.
+    guard:
+      all:
+      - slot: option_burden
+        in:
+        - manageable
+      - slot: outcome
+        in:
+        - motivation-affect
+        - persistence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Offer one bounded choice per session, with a reason for the work that is not negotiable.
+    evidence:
+    - claim: autonomy-supports-intrinsic-motivation
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - motivation-affect
+        - persistence
+    - claim: learner-paced-beats-system-paced-complex-material
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - motivation-affect
+        - persistence
+    next_observation: Record the option chosen, the learner's reason, and subsequent engagement.
+  equivalent-expression-formats:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: goal_defined
+        in:
+        - defined
+      - slot: expression_formats
+        in:
+        - two-or-three
+      - slot: shared_criteria
+        in:
+        - shared
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Where the format of a product is not the goal, offer two or three formats against one rubric.
+    next_observation: Mark one anchor sample in each format and check whether the criteria travel.
+  task-process-feedback:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - shared_criteria
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Say what the work does and does not yet meet and what strategy would close the gap
+    guard:
+      all:
+      - slot: shared_criteria
+        in:
+        - shared
+      - slot: goal_defined
+        in:
+        - defined
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Give feedback on the task and the process, against the shared criteria, whatever the format.
+    evidence:
+    - claim: feedback-most-effective-at-task-and-process-levels
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+        - conceptual-understanding
+    next_observation: Observe whether the next product meets more of the shared criteria.
+  retain-targeted-accommodations:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: targeted_support
+        in:
+        - kept
+      - slot: learner_population
+        in:
+        - adult-workplace
+        - mixed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Keep individual accommodations alongside the universal options.
+    evidence:
+    - claim: modifications-essential-for-vulnerable-learners
+      marker: ~W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: learner_population
+        in:
+        - adult-workplace
+        - mixed
+    next_observation: After the first week, check who still meets a barrier the options did not remove.
+exits:
+  met_shared_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The shared criterion was met in the selected route or format; this is not evidence that UDL as a framework caused
+      the result.
+    records:
+    - goal_defined: defined
+      shared_criteria: shared
+  revise_for_next_cohort:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Change the design after reviewing which demand stopped the learner.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page states repeated review and adaptation but gives no general stop rule for the design-review cycle.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move a learner from curated to open choice when they meet the criteria on two consecutive products in their chosen
+        format and can say why they chose it.
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: change the design for the next cohort, not only for that learner.
+diagnoses:
+- observation: A learner uses none of the supports offered and does not reach the criterion
+  rivals:
+  - Did not know the supports existed or how to use them
+  - using them is visible to peers and embarrassing
+  - the barrier is one the supports do not address
+  discriminating: Show the support privately and ask the learner to try one item with it; ask what stopped them on the activity.
+  source:
+    anchor: Observation, state and explanation
+    quote: Show the support privately and ask the learner to try one item with it; ask what stopped them on the activity.
+- observation: Work in an alternative format meets fewer criteria than written work
+  rivals:
+  - The format makes some criteria hard to show
+  - markers apply the criteria less consistently across formats
+  - the learner understood less
+  discriminating: Mark the same learner's explanation in two formats against the same rubric; have a second marker score anchor
+    samples.
+  source:
+    anchor: Observation, state and explanation
+    quote: Mark the same learner's explanation in two formats against the same rubric; have a second marker score anchor samples.
+- observation: Many options offered, little work completed
+  rivals:
+  - Time spent choosing
+  - too many options for novices
+  - options not tied to the goal
+  discriminating: Halve the options for a week and compare completion; time how long choosing takes.
+  source:
+    anchor: Observation, state and explanation
+    quote: Halve the options for a week and compare completion; time how long choosing takes.
+gaps:
+- The page leaves the one-to-two-hour barrier-audit duration as a proposal.
+- The page leaves the five-to-ten-minute video, one-page text, four-to-eight-week unit, and week-six transition as untested
+  proposals.
+- The page states that the arc's durations and thresholds are untested proposals.
+- No general stop rule is stated for repeated barrier audits and design revisions.
+- No claim in the wiki tests Universal Design for Learning as a framework.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a mixed cohort with a defined conceptual goal, known barriers, two coordinated representation
+    routes, shared criteria, manageable options, and a conceptual-understanding outcome.'
+  values:
+    goal_defined: defined
+    learner_expertise: mixed
+    learner_population: mixed
+    barrier_known: known
+    representation_routes: two-or-more
+    expression_formats: two-or-three
+    shared_criteria: shared
+    outcome: conceptual-understanding
+    outcome_timing: immediate
+    option_burden: manageable
+    targeted_support: kept
+  expect:
+    coordinated-representations: evidence-supported-in-scope
+    bounded-choice: excluded
+    equivalent-expression-formats: untested-default
+    task-process-feedback: evidence-supported-in-scope
+    retain-targeted-accommodations: evidence-supported-in-scope
+- id: motivation-brief
+  label: 'Invented opposing test brief: a mixed cohort with a defined goal, manageable options, shared criteria, and persistence
+    as the outcome.'
+  values:
+    goal_defined: defined
+    learner_expertise: intermediate
+    learner_population: mixed
+    barrier_known: known
+    representation_routes: two-or-more
+    expression_formats: one
+    shared_criteria: shared
+    outcome: persistence
+    outcome_timing: delayed
+    option_burden: manageable
+    targeted_support: absent
+  expect:
+    coordinated-representations: extrapolated
+    bounded-choice: extrapolated
+    equivalent-expression-formats: excluded
+    task-process-feedback: extrapolated
+    retain-targeted-accommodations: excluded
+- id: no-shared-criteria-brief
+  label: 'Invented opposing test brief: a defined goal but formats do not yet use shared criteria.'
+  values:
+    goal_defined: defined
+    learner_expertise: novice
+    learner_population: postsecondary
+    barrier_known: known
+    representation_routes: two-or-more
+    expression_formats: two-or-three
+    shared_criteria: not-shared
+    outcome: conceptual-understanding
+    outcome_timing: immediate
+    option_burden: burdensome
+    targeted_support: kept
+  expect:
+    coordinated-representations: refuse
+    bounded-choice: refuse
+    equivalent-expression-formats: refuse
+    task-process-feedback: refuse
+    retain-targeted-accommodations: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the goal, learner state, barriers, routes, criteria, outcome and supports.
+  values: {}
+  expect:
+    coordinated-representations: elicit
+    bounded-choice: elicit
+    equivalent-expression-formats: elicit
+    task-process-feedback: elicit
+    retain-targeted-accommodations: elicit
+criterion:
+  match:
+  - goal_defined
+  - shared_criteria
+  - outcome
+  source:
+    anchor: Default design, while the relationship is untested
+    quote: Fix the goal and its criteria first, and name what is not the goal.

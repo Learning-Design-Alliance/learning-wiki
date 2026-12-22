@@ -1,0 +1,580 @@
+# Contract view of patterns/mentored-small-group-research-projects.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: mentored-small-group-research-projects
+view: pattern/mentored-small-group-research-projects
+role: operation
+revision: 9a219d265715e8126158ad4e08e3884807725b97
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - observed-capable
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What learners can already do on a research task: pose a question, plan a measurement, analyse data, present.'
+  learner_expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `novice` at the topic or the method
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - complex-skill
+    - procedure
+    - verbal-association
+    - principle
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A `skill` (teamwork, data analysis, presentation), a `concept`, an experience of the research process, or progress
+        toward a real result.
+  valued_goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - skills
+    - result
+    - credential
+    - research-career
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'Ask what learners want from the project and why: skills, a result, a credential, a research career.'
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`)
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: total hours
+  mentor_availability:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - sufficient
+    - insufficient
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that mentors are available and prepared; the design depends on them.
+  mentor_preparation:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - prepared
+    - unprepared
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: who the mentors are (near-peers, staff, researchers), mentor-to-group ratio, mentor preparation
+  group_size:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - four
+    - other
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: Default to teams of four, and avoid odd sizes where work imbalance is a concern
+  topic_source:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - mentor-set
+    - group-adapted
+    - group-proposed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Mentors pose open, authentic topics, often from their own work, and groups adopt or adapt one.
+  objective:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - skill
+    - concept
+    - research-experience
+    - real-result
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A `skill` (teamwork, data analysis, presentation), a `concept`, an experience of the research process, or progress
+        toward a real result.
+  outcome_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` at the presentation, or `delayed`).
+  individual_observation:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - included
+    - missing
+    source:
+      anchor: Sequence and conditional policy
+      quote: Add individual questioning during or after the presentation, so that each member's understanding is observable.
+  fading_schedule:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - staged
+    - not-stated
+    source:
+      anchor: Sequence and conditional policy
+      quote: Withdraw mentor direction in stages.
+  project_share:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - majority
+    - less-than-majority
+    - unknown
+    source:
+      anchor: Description and scope
+      quote: replaces most taught time with open-ended group research
+entry:
+  all:
+  - slot: mentor_availability
+    in:
+    - sufficient
+  - slot: learner_start
+    in:
+    - observed-capable
+  - slot: individual_observation
+    in:
+    - included
+constraints:
+  mentor-feasibility:
+    kind: normative
+    require:
+      slot: mentor_availability
+      in:
+      - sufficient
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that mentors are available and prepared; the design depends on them.
+  outcome-observation:
+    kind: normative
+    require:
+      slot: individual_observation
+      in:
+      - included
+    source:
+      anchor: Description and scope
+      quote: Use the pattern to organise observations of what groups decide and understand, not to certify that learning occurred
+        because a presentation took place.
+actions:
+  set-mentor-posed-topics:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: topic_source
+        in:
+        - mentor-set
+      - slot: learner_expertise
+        in:
+        - novice
+        - intermediate
+        - mixed
+        - '?'
+    source:
+      anchor: Sequence and conditional policy
+      quote: Mentors pose open, authentic topics, often from their own work, and groups adopt or adapt one.
+    evidence:
+    - claim: ure-goals-provided-by-mentors
+      marker: ~M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: topic_source
+        in:
+        - mentor-set
+    next_observation: Ask the group what they would change about the question and what could go wrong with the data.
+  form-stable-groups:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    source:
+      anchor: Sequence and conditional policy
+      quote: Organise learners into small stable groups, each supported by a near-peer mentor-leader.
+    guard:
+      all:
+      - slot: mentor_availability
+        in:
+        - sufficient
+      - slot: group_size
+        in:
+        - four
+        - other
+    next_observation: Record how groups were formed, their sizes and the mentor-to-group ratio.
+  guided-investigation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - learner_start
+      - objective
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Mentors ask about plans, evidence and analysis.
+    guard:
+      all:
+      - slot: mentor_availability
+        in:
+        - sufficient
+      - slot: objective
+        in:
+        - skill
+        - concept
+        - research-experience
+        - real-result
+      - slot: project_share
+        in:
+        - majority
+    source:
+      anchor: Sequence and conditional policy
+      quote: The group plans, collects data and analyses it.
+    evidence:
+    - claim: lssds-time-allocation-lectures-labs-projects
+      marker: ~W
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: project_share
+        in:
+        - majority
+    next_observation: Require a written analysis question and an analysis checkpoint, not just data collection.
+  prepare-and-guide-mentors:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: mentor_preparation
+        in:
+        - unprepared
+      - slot: mentor_availability
+        in:
+        - sufficient
+    source:
+      anchor: Sequence and conditional policy
+      quote: Give mentors question prompts and an agreed fading schedule.
+    evidence:
+    - claim: group-level-scaffolding-training-increases-teacher-process-support-and-student-participation
+      marker: ~M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: mentor_preparation
+        in:
+        - unprepared
+    next_observation: Sample meetings and note who proposes each next step.
+  default-teams-of-four:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: group_size
+        in:
+        - other
+      - slot: mentor_availability
+        in:
+        - insufficient
+        - sufficient
+    source:
+      anchor: Fitting the design to a situation
+      quote: Default to teams of four, and avoid odd sizes where work imbalance is a concern
+    evidence:
+    - claim: teams-of-four-reduce-mentoring-load-cure
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: group_size
+        in:
+        - other
+    next_observation: Ask each member privately to describe their own contribution and the group's last decision.
+  release-responsibility:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    observation:
+      reads:
+      - fading_schedule
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Record, at each meeting, who proposed the next step.
+    guard:
+      all:
+      - slot: fading_schedule
+        in:
+        - staged
+      - slot: mentor_availability
+        in:
+        - sufficient
+    source:
+      anchor: Sequence and conditional policy
+      quote: Withdraw mentor direction in stages.
+    next_observation: Record, at each meeting, who proposed the next step.
+  report-and-individual-question:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - individual_observation
+      - outcome_horizon
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Add individual questioning during or after the presentation, so that each member's understanding is observable.
+    guard:
+      all:
+      - slot: individual_observation
+        in:
+        - included
+      - slot: outcome_horizon
+        in:
+        - immediate
+        - delayed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Each group produces a written report or poster and presents it publicly.
+    next_observation: Ask individual members to explain a choice or a result without the slides.
+exits:
+  report-delivered:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The report or presentation is completed and individual understanding has been observed; this is not evidence that
+      learning occurred.
+    records:
+    - individual_observation: included
+      outcome_horizon: immediate
+  support-restored:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Restore a specific piece of support when groups stall.
+  mentor-or-time-limit:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+    note: The page does not specify a numerical time or attempt limit.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The page leaves the relevant observation or decision unresolved.
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page describes regular mentor meetings and progressive fading but gives no general stop rule for the investigation
+    loop.
+  stops:
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: Late, the group sets its own agenda and the mentor attends, answers on request and does not direct.
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Each group produces a written report or poster and presents it publicly.
+diagnoses:
+- observation: Groups collect data but analysis is thin
+  rivals:
+  - the group lacks an analysis question
+  - members think obtaining data completes the study
+  - the mentor's guidance is insufficient
+  discriminating: Ask for the analysis question before data collection and check whether members think obtaining data completes
+    the study.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask for the analysis question before data collection and check whether members think obtaining data completes the
+      study.
+- observation: Mentor does the thinking, or mentors are unsure how much to help
+  rivals:
+  - the mentor is doing the project for the group
+  - the group lacks a specific method skill
+  - the fading schedule is unclear
+  discriminating: Sample meetings and note who proposes each next step.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Sample meetings and note who proposes each next step.
+- observation: The presentation is polished, but members cannot explain the work individually
+  rivals:
+  - the group presentation was produced by one member
+  - members understand the work but cannot use the slides as support
+  - members did not understand the group's choices
+  discriminating: Ask individual members to explain a choice or a result without the slides.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask individual members to explain a choice or a result without the slides.
+- observation: One member does most of the work, or work is imbalanced
+  rivals:
+  - the group is too large or poorly structured
+  - roles and contributions are not visible
+  - members differ in preparation or available time
+  discriminating: Ask each member privately to describe their own contribution and the group's last decision.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask each member privately to describe their own contribution and the group's last decision.
+gaps:
+- No claim in this wiki tests the whole pattern.
+- No claim tests the fading schedule or the public report as components of group research projects.
+- No claim tests one project share or length against another.
+- No claim tests near-peer mentors against other mentors on learning.
+- The dose and fading schedules below are untested proposals.
+- The page gives no general numerical stop rule for the investigation loop.
+- The page does not specify a threshold for judging the report, poster or individual explanation.
+- The page does not establish that a public presentation demonstrates learning.
+briefs:
+- id: full-brief
+  label: 'Invented test case: a classroom course with observed learner capability, sufficient prepared mentors, majority project
+    time, staged fading and individual questioning.'
+  values:
+    learner_start: observed-capable
+    learner_expertise: intermediate
+    knowledge_type: complex-skill
+    valued_goal: skills
+    setting: classroom
+    duration: term-plus
+    mentor_availability: sufficient
+    mentor_preparation: prepared
+    group_size: four
+    topic_source: mentor-set
+    objective: skill
+    outcome_horizon: immediate
+    individual_observation: included
+    fading_schedule: staged
+    project_share: majority
+  expect:
+    set-mentor-posed-topics: evidence-supported-in-scope
+    form-stable-groups: untested-default
+    guided-investigation: evidence-supported-in-scope
+    prepare-and-guide-mentors: excluded
+    default-teams-of-four: excluded
+    release-responsibility: untested-default
+    report-and-individual-question: untested-default
+- id: advanced-group-proposed-brief
+  label: 'Invented opposing test case: advanced learners bring their own interests, groups propose topics, mentors are sufficient
+    and the objective is a concept.'
+  values:
+    learner_start: observed-capable
+    learner_expertise: advanced
+    knowledge_type: concept
+    valued_goal: research-career
+    setting: online-instructor-led
+    duration: days-weeks
+    mentor_availability: sufficient
+    mentor_preparation: prepared
+    group_size: other
+    topic_source: group-proposed
+    objective: concept
+    outcome_horizon: delayed
+    individual_observation: included
+    fading_schedule: staged
+    project_share: majority
+  expect:
+    set-mentor-posed-topics: excluded
+    form-stable-groups: untested-default
+    guided-investigation: evidence-supported-in-scope
+    prepare-and-guide-mentors: excluded
+    default-teams-of-four: evidence-supported-in-scope
+    release-responsibility: untested-default
+    report-and-individual-question: untested-default
+- id: withheld-brief
+  label: Invented test case withholding the learner observation, objective, mentor capacity, group configuration, fading schedule
+    and outcome observation.
+  values: {}
+  expect:
+    set-mentor-posed-topics: elicit
+    form-stable-groups: elicit
+    guided-investigation: elicit
+    prepare-and-guide-mentors: elicit
+    default-teams-of-four: elicit
+    release-responsibility: elicit
+    report-and-individual-question: elicit

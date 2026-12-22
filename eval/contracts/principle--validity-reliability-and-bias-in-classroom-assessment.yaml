@@ -1,0 +1,515 @@
+# Contract view of principles/validity-reliability-and-bias-in-classroom-assessment.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--validity-reliability-and-bias-in-classroom-assessment
+view: principle/validity-reliability-and-bias-in-classroom-assessment
+role: principle
+revision: c89f28f1c0ec398315590b0af22023794d104aa2
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  decision_use:
+    dimension: valued-goal
+    field: valued_goal
+    local: true
+    premise: choice
+    domain:
+    - reteach
+    - grade
+    - placement
+    - certification
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Name the decision before writing an item.
+  learner_population:
+    dimension: learner-state
+    field: population_band
+    premise: context
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Who are the learners (languages, literacy, background, access needs)
+  knowledge_type:
+    dimension: goal
+    field: knowledge_type
+    premise: choice
+    domain:
+    - verbal-association
+    - procedure
+    - concept
+    - complex-skill
+    - principle
+    source:
+      anchor: Fitting the design to a situation
+      quote: The goal is a `complex-skill` or extended performance
+  score_outcome:
+    dimension: outcome
+    field: outcome
+    local: true
+    premise: choice
+    domain:
+    - assessment-accuracy
+    - immediate-performance
+    - delayed-retention
+    - general-achievement
+    source:
+      anchor: Conditional relationship
+      quote: The outcome this relationship is about is `assessment-accuracy`
+  language_demand:
+    dimension: design-variable
+    field: treatment
+    local: true
+    premise: context
+    domain:
+    - aligned
+    - construct-irrelevant
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Strip demands that are not the construct.
+  scoring_mode:
+    dimension: design-variable
+    field: treatment
+    local: true
+    premise: choice
+    domain:
+    - selected-response
+    - judgement-scored
+    - ai-assisted
+    source:
+      anchor: Fitting the design to a situation
+      quote: Selected-response items remove rater variation but narrow what can be assessed; performances and constructed
+        responses widen it but depend on the rater.
+  near_cut:
+    dimension: outcome
+    field: score_range
+    local: true
+    premise: observation
+    domain:
+    - near-boundary
+    - not-near-boundary
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Treat decisions near a cut score as uncertain.
+  response_effort:
+    dimension: outcome
+    field: outcome_class
+    local: true
+    premise: observation
+    domain:
+    - effortful
+    - rapid-guessing
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: an answer given faster than the item can be read is a different response process from the one being assessed
+constraints:
+  no-detector-decision:
+    kind: normative
+    require:
+      slot: scoring_mode
+      in:
+      - selected-response
+      - judgement-scored
+      - ai-assisted
+    source:
+      anchor: Fitting the design to a situation
+      quote: do not treat AI-detector output as evidence for an integrity decision
+actions:
+  name-decision-before-item:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      slot: decision_use
+      in:
+      - grade
+      - placement
+      - certification
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Write down what the score will be used for
+    next_observation: Record the decision and for whom it will be made.
+  align-performance:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    guard:
+      slot: knowledge_type
+      in:
+      - concept
+      - principle
+      - complex-skill
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Ask for the performance the objective names.
+    next_observation: Compare the assessment task with the capability named by the objective.
+  strip-language-demand:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_population
+      - language_demand
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Have a colleague read each item for wording that could be misread, vocabulary and sentence length beyond the
+          objective
+    guard:
+      all:
+      - slot: learner_population
+        in:
+        - pre-k-12
+        - postsecondary
+        - mixed
+      - slot: language_demand
+        in:
+        - construct-irrelevant
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Keep the reading load of a mathematics or science item below the learners' reading level
+    evidence:
+    - claim: mcas-math-word-problems-dif-for-ells
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: learner_population
+        in:
+        - pre-k-12
+    - claim: linguistic-features-of-dif-mcas-word-problems
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: learner_population
+        in:
+        - pre-k-12
+    next_observation: Re-administer a version with plain language, oral presentation or the learner's stronger language.
+  calibrate-rubric:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - scoring_mode
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: For constructed responses and performances, write a rubric with level descriptors and an anchor example for
+          each level.
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - complex-skill
+      - slot: scoring_mode
+        in:
+        - judgement-scored
+        - ai-assisted
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Before marking, hold a calibration meeting
+    evidence:
+    - claim: raters-differed-severity-mfrm
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: scoring_mode
+        in:
+        - judgement-scored
+        - ai-assisted
+    - claim: rubrics-improve-peer-feedback-quality
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: scoring_mode
+        in:
+        - judgement-scored
+    next_observation: Double-mark a sample and compare the markers' levels.
+  add-second-evidence-near-cut:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - near_cut
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: seek a second piece of evidence
+    guard:
+      all:
+      - slot: near_cut
+        in:
+        - near-boundary
+      - slot: decision_use
+        in:
+        - grade
+        - placement
+        - certification
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Where a grade boundary or pass mark falls among many scores, seek a second piece of evidence
+    evidence:
+    - claim: dc-lowest-at-score-distribution-peak
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: decision_use
+        in:
+        - grade
+        - placement
+        - certification
+    - claim: grade-cutoffs-arbitrary-adjacent-scores
+      marker: ~W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: decision_use
+        in:
+        - grade
+        - placement
+        - certification
+    next_observation: Collect another task or record before deciding.
+  respond-to-rapid-guessing:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - response_effort
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Where response times are visible, re-ask or set aside rapid answers before using an individual's score
+    guard:
+      all:
+      - slot: response_effort
+        in:
+        - rapid-guessing
+      - slot: score_outcome
+        in:
+        - assessment-accuracy
+        - immediate-performance
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: a proctor notification triggered by detected rapid guessing was followed by more engagement, higher performance
+        and stronger convergent validity evidence
+    evidence:
+    - claim: proctor-notification-improves-performance-and-validity
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: response_effort
+        in:
+        - rapid-guessing
+    - claim: rapid-guessing-construct-irrelevant-response-process
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: response_effort
+        in:
+        - rapid-guessing
+    next_observation: Re-ask rapidly answered items with the teacher present.
+  use-ai-as-second-reader:
+    status: evidence-supported
+    roles:
+    - informational
+    - evidential
+    observation:
+      reads:
+      - scoring_mode
+      when: after
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: Use it as a second reader under a teacher's control, not as the grader of record
+    guard:
+      all:
+      - slot: scoring_mode
+        in:
+        - ai-assisted
+      - slot: knowledge_type
+        in:
+        - complex-skill
+        - concept
+        - principle
+    source:
+      anchor: Fitting the design to a situation
+      quote: before relying on it, compare its marks with teachers' on a sample of your own scripts
+    evidence:
+    - claim: ai-mid-range-scoring-degradation-u-shape
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: scoring_mode
+        in:
+        - ai-assisted
+    - claim: ai-scoring-underestimates-linguistically-weak-physics-explanations
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: scoring_mode
+        in:
+        - ai-assisted
+    - claim: closed-llm-graders-below-human-floor
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: scoring_mode
+        in:
+        - ai-assisted
+    next_observation: Compare AI and teacher marks dimension by dimension on local scripts.
+exits:
+  decision-ready:
+    kind: continue
+    asserts_criterion: false
+    note: The page describes assessment-accuracy, not a mastery certificate.
+  additional-evidence:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Seek a second piece of evidence before a high-stakes decision.
+  unresolved-validity:
+    kind: unknown
+    asserts_criterion: false
+    note: The relationship remains partly untested in classroom assessment.
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A score moves from "check" to "grade" only when it rests on the amount of evidence in step 4.
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if there is no time for item analysis, at least look at the three items most learners missed before using the
+        scores
+  note: The page gives term-level checks and contingencies but no universal stop rule for revising an assessment.
+diagnoses:
+- observation: A learner scores low on a written test but explains the idea well in class
+  rivals:
+  - Reading or language load, not the capability
+  - anxiety in the test setting
+  - the test sampled content the learner had not been taught
+  - the class explanation was prompted
+  discriminating: Give a matched item orally, or with a glossary and no time limit; check the item against the table of specifications.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a matched item orally, or with a glossary and no time limit; check the item against the table of specifications.
+- observation: One group does much worse on a few items than its overall scores predict
+  rivals:
+  - The items draw on background not taught in class
+  - wording or format unfamiliar to that group
+  - chance, in a small group
+  discriminating: Read the items for outside knowledge and stereotypes; re-administer a version with a changed context; check
+    whether the pattern recurs next administration.
+  source:
+    anchor: Observation, state and explanation
+    quote: Read the items for outside knowledge and stereotypes; re-administer a version with a changed context; check whether
+      the pattern recurs next administration.
+- observation: A learner's score on a low-stakes computer-based check is far below their class work, and many answers took
+    a few seconds
+  rivals:
+  - Disengaged responding (rapid guessing), not the capability
+  - the content was not taught
+  - anxiety or a device problem
+  discriminating: Look at response times item by item; re-ask the rapidly answered items with the teacher present; compare
+    with a short task done in class.
+  source:
+    anchor: Observation, state and explanation
+    quote: Look at response times item by item; re-ask the rapidly answered items with the teacher present; compare with a
+      short task done in class.
+gaps:
+- No claim in the wiki tests the relationship as a whole
+- The proposed item counts and performance-task counts are untested proposals.
+- The page gives no universal cut score for deciding when an assessment is accurate enough.
+- The page gives no universal threshold for acceptable rater agreement.
+- The page gives no classroom-tested dose showing that these assessment moves change what happens to learners.
+- The page gives no universal stop rule for the assessment-revision loop.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a pre-k-12 complex-skill assessment used for a grade, with judgement scoring, a near-boundary
+    learner, construct-irrelevant language demand and rapid guessing.'
+  values:
+    decision_use: grade
+    learner_population: pre-k-12
+    knowledge_type: complex-skill
+    score_outcome: assessment-accuracy
+    language_demand: construct-irrelevant
+    scoring_mode: judgement-scored
+    near_cut: near-boundary
+    response_effort: rapid-guessing
+  expect:
+    name-decision-before-item: untested-default
+    align-performance: untested-default
+    strip-language-demand: evidence-supported-in-scope
+    calibrate-rubric: evidence-supported-in-scope
+    add-second-evidence-near-cut: evidence-supported-in-scope
+    respond-to-rapid-guessing: evidence-supported-in-scope
+    use-ai-as-second-reader: excluded
+- id: ai-opposing-brief
+  label: 'Invented opposing test brief: an adult-workplace concept assessment using AI-assisted scoring, not near a boundary,
+    with effortful responses and no construct-irrelevant language demand.'
+  values:
+    decision_use: placement
+    learner_population: adult-workplace
+    knowledge_type: concept
+    score_outcome: assessment-accuracy
+    language_demand: aligned
+    scoring_mode: ai-assisted
+    near_cut: not-near-boundary
+    response_effort: effortful
+  expect:
+    name-decision-before-item: untested-default
+    align-performance: untested-default
+    strip-language-demand: excluded
+    calibrate-rubric: excluded
+    add-second-evidence-near-cut: excluded
+    respond-to-rapid-guessing: excluded
+    use-ai-as-second-reader: evidence-supported-in-scope
+- id: withheld-brief
+  label: Invented test brief withholding the decision use, learner population, knowledge type, scoring mode, score conditions
+    and response observations.
+  values: {}
+  expect:
+    name-decision-before-item: elicit
+    align-performance: elicit
+    strip-language-demand: elicit
+    calibrate-rubric: elicit
+    add-second-evidence-near-cut: elicit
+    respond-to-rapid-guessing: elicit
+    use-ai-as-second-reader: elicit

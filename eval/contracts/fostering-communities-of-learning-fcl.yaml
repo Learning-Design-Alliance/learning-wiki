@@ -1,0 +1,602 @@
+# Contract view of patterns/fostering-communities-of-learning-fcl.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: fostering-communities-of-learning-fcl
+view: pattern/fostering-communities-of-learning-fcl
+role: operation
+revision: f68c225a22f33cbcab8043d3c6b70f9e6ddf9801
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise_start:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Preserve unknowns rather than labelling learners `novice`.
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      state: assumption
+      note: The page gives contextual examples such as `primary` school, `upper secondary`, `postsecondary`, and `workplace-clinical`,
+        but does not define or explicitly name the controlled `population_band` field.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`, `workplace-clinical`)
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: time available (`single-session`, `days-weeks`, `term-plus`)
+  theme_parts:
+    dimension: goal
+    premise: constraint
+    field: element_interactivity
+    local: true
+    domain:
+    - meaningfully-dependent
+    - independent
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: If the parts do not depend on one another, learners have no reason to learn from each other.
+  objective:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - whole-theme-understanding
+    - own-part-depth
+    - strategy-use
+    - shared-product
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'Which target the assessment will weigh: understanding of the whole theme, depth on one''s own part, the reading
+        and questioning strategies themselves, or the shared product.'
+  assessment:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - conceptual-understanding
+    - delayed-retention
+    - skill-performance
+    - motivation-affect
+    - other
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: An individual test of every subtopic, scored by part
+  learner_reading:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Whether learners can learn a subtopic from the sources well enough to teach it.
+  cycles:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - single-cycle
+    - multiple-cycles
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to a class or cohort that researches the parts of a shared theme and teaches them to one
+        another, over several weeks.
+  guidance:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - teacher-guided
+    - student-led
+    source:
+      anchor: Sequence and conditional policy
+      quote: Guidance at the start follows the [inquiry evidence](../claims/teacher-guided-inquiry-outperforms-student-led.md)
+        [+M] that teacher-led inquiry in school science showed larger effects than student-led inquiry.
+  accountability:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - individual-checks-and-group-recognition
+    - no-individual-checks
+    source:
+      anchor: Sequence and conditional policy
+      quote: Check every learner on every part, and make the group's recognition depend on it (proposal for the check; claim
+        for the principle).
+  support_level:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - modelled-and-supported
+    - withdrawn-support
+    source:
+      anchor: Sequence and conditional policy
+      quote: A group moves to less support when most of its members score at least 70–80% on parts taught by peers and can
+        lead a reading discussion without the teacher prompting each move (proposal).
+entry:
+  all:
+  - slot: theme_parts
+    in:
+    - meaningfully-dependent
+  - slot: assessment
+    in:
+    - conceptual-understanding
+    - delayed-retention
+    - skill-performance
+  - slot: accountability
+    in:
+    - individual-checks-and-group-recognition
+constraints:
+  whole-theme-fit:
+    kind: normative
+    require:
+      slot: theme_parts
+      in:
+      - meaningfully-dependent
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: a theme that splits into 3–5 subtopics that are each learnable from available sources and that all matter for
+        one shared task
+  individual-accountability:
+    kind: normative
+    require:
+      slot: accountability
+      in:
+      - individual-checks-and-group-recognition
+    source:
+      anchor: Description and scope
+      quote: individual checks and reflection decide the next cycle
+  sustained-cycle:
+    kind: feasibility
+    require:
+      slot: cycles
+      in:
+      - multiple-cycles
+    source:
+      anchor: Fitting the design to a situation
+      quote: The handover from teacher to learners, and the reading routine, need several sessions to take hold.
+actions:
+  launch-theme-and-starting-check:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - assessment
+      - objective
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: give the individual starting check (inputs, above).
+    guard:
+      all:
+      - slot: guidance
+        in:
+        - teacher-guided
+        - student-led
+      - slot: assessment
+        in:
+        - conceptual-understanding
+        - delayed-retention
+        - skill-performance
+    source:
+      anchor: Sequence and conditional policy
+      quote: Introduce the theme with a short teacher-led overview and a question the whole class must answer at the end;
+        give the individual starting check
+    next_observation: A short individual check on the whole theme
+  guided-research-with-reciprocal-teaching:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - learner_reading
+      - guidance
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: In the first cycle the teacher models each move on a common text and leads a group; by the second or third
+          cycle a learner leads the discussion and the teacher circulates.
+    guard:
+      all:
+      - slot: learner_reading
+        in:
+        - novice
+        - intermediate
+        - mixed
+      - slot: guidance
+        in:
+        - teacher-guided
+    source:
+      anchor: Sequence and conditional policy
+      quote: Groups read their sources with the four reciprocal-teaching moves (predict, question, clarify, summarise).
+    evidence:
+    - claim: teacher-guided-inquiry-outperforms-student-led
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    - claim: reciprocal-teaching-improves-reading-comprehension
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: assessment
+        in:
+        - conceptual-understanding
+    next_observation: Record who performs each of the four moves across a session.
+  structured-peer-teaching:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - accountability
+      - support_level
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: 'each expert teaches their part, with a structured protocol: explain, give an example, ask the group two questions,
+          check understanding before moving on.'
+    guard:
+      all:
+      - slot: theme_parts
+        in:
+        - meaningfully-dependent
+      - slot: accountability
+        in:
+        - individual-checks-and-group-recognition
+    source:
+      anchor: Sequence and conditional policy
+      quote: Re-form groups so each holds one expert per subtopic; each expert teaches their part, with a structured protocol
+    evidence:
+    - claim: structured-peer-tutoring-outperforms-unstructured
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: assessment
+        in:
+        - conceptual-understanding
+        - skill-performance
+    - claim: learning-by-teaching-improves-tutor-learning
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: objective
+        in:
+        - own-part-depth
+        - whole-theme-understanding
+    next_observation: Record the protocol used, questions asked and whether understanding was checked.
+  individual-check-and-group-recognition:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - assessment
+      - accountability
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: A short individual quiz or explanation on all subtopics, scored by part
+    guard:
+      all:
+      - slot: accountability
+        in:
+        - individual-checks-and-group-recognition
+      - slot: assessment
+        in:
+        - conceptual-understanding
+        - delayed-retention
+        - skill-performance
+    source:
+      anchor: Sequence and conditional policy
+      quote: recognise teams on members' improvement over the starting check.
+    evidence:
+    - claim: cooperative-learning-group-rewards-and-individual-accountability
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: Compare individual scores by part, including own-part and peer-taught parts.
+  shared-task-and-next-cycle:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - assessment
+      - cycles
+      - objective
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Learners then compare their final check with their starting check and name what they still cannot explain,
+          which seeds the next cycle's theme.
+    guard:
+      all:
+      - slot: cycles
+        in:
+        - multiple-cycles
+      - slot: objective
+        in:
+        - whole-theme-understanding
+        - strategy-use
+        - shared-product
+    source:
+      anchor: Sequence and conditional policy
+      quote: Use the knowledge in a shared task, then reflect and set the next question (1–2 sessions, proposal).
+    next_observation: Compare the final with the starting check against a stated target.
+  direct-support-for-novices:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: expertise_start
+        in:
+        - novice
+      - slot: learner_reading
+        in:
+        - novice
+        - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Teach the core ideas directly before research; give each research group a short, pre-selected source pack and
+        a note frame; check each group's understanding before jigsaw.
+    evidence:
+    - claim: minimal-guidance-less-effective-for-novices
+      marker: ~S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise_start
+        in:
+        - novice
+    next_observation: Before jigsaw, ask each research group to explain its part to the teacher in two minutes.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Individual understanding of every part at the stated assessment horizon is observed. No claim tests Fostering Communities
+      of Learning as a whole.
+    records:
+    - assessment: conceptual-understanding
+      accountability: individual-checks-and-group-recognition
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: The individual check and reflection seed the next cycle.
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page proposes two or three cycles per term but does not state a general stop rule for the research-and-teach cycle.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Description and scope
+      quote: individual checks and reflection decide the next cycle
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: name what they still cannot explain, which seeds the next cycle's theme
+diagnoses:
+- observation: Learners score well on their own part, poorly on parts taught by peers
+  rivals:
+  - the expert's teaching plan was thin
+  - the listener did not take up the explanation
+  - the individual accountability mechanism is missing
+  discriminating: Ask a learner to re-explain a peer's part; ask the expert what they planned to say.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask a learner to re-explain a peer's part; ask the expert what they planned to say.
+- observation: An expert teaches a misconception to the jigsaw group
+  rivals:
+  - the research group converged on an error
+  - the expert understood the part but explained it inaccurately
+  - the listeners misunderstood an accurate explanation
+  discriminating: Before jigsaw, ask each research group to explain its part to the teacher in two minutes.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Before jigsaw, ask each research group to explain its part to the teacher in two minutes.
+- observation: The shared product is good, individual checks are weak
+  rivals:
+  - the product was carried by a subset of members
+  - learners understand the shared product without individual understanding of every part
+  - the individual check does not align with the product
+  discriminating: Compare individual scores with the product grade, by member.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare individual scores with the product grade, by member.
+- observation: The class reports enjoying the community but the delayed check shows no gain over the starting check
+  rivals:
+  - the community is working as a social structure and not as instruction
+  - the assessment horizon reveals forgetting
+  - the research-and-teach cycle did not produce understanding of parts learners did not research
+  discriminating: Compare delayed scores by part and by learner.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare delayed scores by part and by learner.
+gaps:
+- No claim in this wiki tests Fostering Communities of Learning as a whole.
+- Whether the full research-and-teach cycle produces better individual understanding than its components alone, or than direct
+  teaching of the same content, remains to be tested.
+- Durations, group sizes and thresholds are proposals unless a claim is linked.
+- The page does not state a general stop rule for the research-and-teach cycle.
+- The page does not specify a dose for the individual check beyond a short individual quiz or explanation on all subtopics.
+- The page does not establish a threshold for deciding that the complete pattern has succeeded.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a pre-k-12 classroom with dependent subtopics, teacher-guided research, multiple cycles, individual
+    checks and a conceptual-understanding outcome.'
+  values:
+    expertise_start: mixed
+    population_band: pre-k-12
+    setting: classroom
+    duration: days-weeks
+    theme_parts: meaningfully-dependent
+    objective: whole-theme-understanding
+    assessment: conceptual-understanding
+    learner_reading: mixed
+    cycles: multiple-cycles
+    guidance: teacher-guided
+    accountability: individual-checks-and-group-recognition
+    support_level: modelled-and-supported
+  expect:
+    launch-theme-and-starting-check: untested-default
+    guided-research-with-reciprocal-teaching: evidence-supported-in-scope
+    structured-peer-teaching: extrapolated
+    individual-check-and-group-recognition: evidence-supported-in-scope
+    shared-task-and-next-cycle: untested-default
+    direct-support-for-novices: excluded
+- id: opposing-brief
+  label: 'Invented opposing test brief: a single-session online-self-paced activity with independent parts, student-led research
+    and no individual checks.'
+  values:
+    expertise_start: novice
+    population_band: postsecondary
+    setting: online-self-paced
+    duration: single-session
+    theme_parts: independent
+    objective: shared-product
+    assessment: other
+    learner_reading: novice
+    cycles: single-cycle
+    guidance: student-led
+    accountability: no-individual-checks
+    support_level: withdrawn-support
+  expect:
+    launch-theme-and-starting-check: refuse
+    guided-research-with-reciprocal-teaching: refuse
+    structured-peer-teaching: refuse
+    individual-check-and-group-recognition: refuse
+    shared-task-and-next-cycle: refuse
+    direct-support-for-novices: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the theme structure, learner state, assessment, duration, guidance and accountability.
+  values: {}
+  expect:
+    launch-theme-and-starting-check: elicit
+    guided-research-with-reciprocal-teaching: elicit
+    structured-peer-teaching: elicit
+    individual-check-and-group-recognition: elicit
+    shared-task-and-next-cycle: elicit
+    direct-support-for-novices: elicit
+- id: single-session-brief
+  label: 'Invented test brief: a classroom has one session only but has dependent parts and an individual conceptual-understanding
+    check.'
+  values:
+    expertise_start: intermediate
+    population_band: pre-k-12
+    setting: classroom
+    duration: single-session
+    theme_parts: meaningfully-dependent
+    objective: whole-theme-understanding
+    assessment: conceptual-understanding
+    learner_reading: intermediate
+    cycles: single-cycle
+    guidance: teacher-guided
+    accountability: individual-checks-and-group-recognition
+    support_level: modelled-and-supported
+  expect:
+    launch-theme-and-starting-check: refuse
+    guided-research-with-reciprocal-teaching: refuse
+    structured-peer-teaching: refuse
+    individual-check-and-group-recognition: refuse
+    shared-task-and-next-cycle: refuse
+    direct-support-for-novices: refuse
+criterion:
+  match:
+  - objective
+  - assessment
+  - cycles
+  source:
+    anchor: Description and scope
+    quote: individual checks and reflection decide the next cycle

@@ -1,0 +1,497 @@
+# Contract view of principles/wise-feedback-across-difference.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--wise-feedback-across-difference
+view: principle/wise-feedback-across-difference
+role: principle
+revision: d6fd77c36a3ddf848be48b62323c908659a9fc17
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: It is proposed for `adolescent` and `adult` learners and for `child` learners in spoken form
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - workplace-clinical
+    - online-self-paced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: in `classroom`, `online-instructor-led` and `workplace-clinical` settings
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - days-weeks
+    - term-plus
+    - single-session
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: over `days-weeks` to `term-plus`
+  intent_doubt:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    local: true
+    domain:
+    - present
+    - absent
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: Whether the learner has reason to doubt the giver's intent.
+  critique_usable:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - specific-and-usable
+    - grade-or-general-praise
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: The framing is a frame around specific critique the learner can act on.
+  assurance_stated:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - stated
+    - implied
+    - absent
+    source:
+      anchor: Conditional relationship
+      quote: on the assurance being stated rather than left to inference
+  next_attempt:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - revision-or-reattempt
+    - no-next-attempt
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: Whether the learner gets a next attempt
+  conduct_consistent:
+    dimension: conditions
+    premise: observation
+    field: setting
+    local: true
+    domain:
+    - consistent
+    - contradictory
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: the giver's other conduct agrees
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - skill-performance
+    - persistence
+    - motivation-affect
+    - delayed-retention
+    - general-achievement
+    source:
+      anchor: Conditional relationship
+      quote: 'the learner is expected to trust the critique more and act on it (revise, re-attempt, keep going: `persistence`,
+        `motivation-affect`), and the revised work to improve (`skill-performance` on a draft-and-revise product)'
+  feedback_level:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - task-or-process
+    - self-focused
+    source:
+      anchor: Evidence and qualifications
+      quote: effectiveness declines as feedback moves attention towards the self
+  revision_date:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - set
+    - not-set
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Give a revision or re-attempt, with a date.
+entry:
+  all:
+  - slot: critique_usable
+    in:
+    - specific-and-usable
+  - slot: next_attempt
+    in:
+    - revision-or-reattempt
+  - slot: conduct_consistent
+    in:
+    - consistent
+constraints:
+  specific_usable_critique:
+    kind: normative
+    require:
+      slot: critique_usable
+      in:
+      - specific-and-usable
+    source:
+      anchor: Fitting the design to a situation
+      quote: If the feedback is a grade, a mark or general praise, fix that first.
+  actionable_next_attempt:
+    kind: normative
+    require:
+      slot: next_attempt
+      in:
+      - revision-or-reattempt
+    source:
+      anchor: Conditional relationship
+      quote: on the learner having a chance to act on the critique
+actions:
+  write_task_level_critique:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: critique_usable
+        in:
+        - specific-and-usable
+      - slot: feedback_level
+        in:
+        - task-or-process
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Write the critique first, to the criteria, as if no framing were coming.
+    evidence:
+    - claim: feedback-improves-learning
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: feedback_level
+        in:
+        - task-or-process
+    next_observation: Record what in the work falls short of which criterion, and what to do next.
+  name_work_or_strategy_strength:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: learner_age
+        in:
+        - child
+        - adolescent
+        - adult
+        - mixed
+        - '?'
+      - slot: feedback_level
+        in:
+        - task-or-process
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Name one thing the work does well, at the level of the work or the strategy, not the person.
+    evidence:
+    - claim: feedback-praise-reduces-learning
+      marker: -M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: learner_age
+        in:
+        - child
+    next_observation: Record the specific feature of the work or strategy named.
+  state_standard_and_assurance:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    guard:
+      all:
+      - slot: assurance_stated
+        in:
+        - stated
+      - slot: intent_doubt
+        in:
+        - present
+        - unknown
+      - slot: critique_usable
+        in:
+        - specific-and-usable
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: State the assurance explicitly and ground it in evidence.
+    next_observation: Ask what the learner took the main comment to mean and what they will change.
+  offer_revision_or_reattempt:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - next_attempt
+      - revision_date
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Give a revision or re-attempt, with a date.
+    guard:
+      all:
+      - slot: next_attempt
+        in:
+        - revision-or-reattempt
+      - slot: revision_date
+        in:
+        - set
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: check the revised work on the criteria named in step 1
+    next_observation: Check the revised work on the criteria named in step 1.
+  check_how_it_landed:
+    status: untested
+    roles:
+    - informational
+    - evidential
+    observation:
+      reads:
+      - assurance_stated
+      - intent_doubt
+      when: after
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: 'After returning the work, ask the learner one question: what they took the main comment to mean, and what
+          they will change.'
+    guard:
+      all:
+      - slot: assurance_stated
+        in:
+        - stated
+      - slot: next_attempt
+        in:
+        - revision-or-reattempt
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Check how it landed, privately.
+    next_observation: Record what the learner says the comment meant.
+  shorten_assurance_when_trust_established:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: intent_doubt
+        in:
+        - absent
+      - slot: critique_usable
+        in:
+        - specific-and-usable
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep the critique and the named standard; shorten the assurance to one clause
+    next_observation: Record whether the learner already trusts the giver.
+exits:
+  revised_work_checked:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The revised work is checked on the named criteria. This is a local criterion, not evidence that wise feedback caused
+      the improvement.
+    records:
+    - next_attempt: revision-or-reattempt
+      revision_date: set
+  advice_for_next_piece:
+    kind: alternate_route
+    asserts_criterion: false
+    note: When there is no chance to revise, give the critique as advice for the next comparable piece.
+  no_next_attempt:
+    kind: unknown
+    asserts_criterion: false
+    note: The page says an assurance with no revision has nothing to stand on.
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  budget_slot: duration
+  stops:
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move a learner to the self-assessment stage when they have revised on at least two consecutive pieces without
+        prompting.
+  - kind: budget-or-consent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: from the first piece of graded work (in the first two or three weeks)
+  note: The page gives a term arc and a transition condition, but does not specify a general attempt or time limit for revisions.
+diagnoses:
+- observation: Does not revise, or revises nothing the critique named
+  rivals:
+  - Read the critique as a low expectation
+  - the critique was not clear enough to act on
+  - no time
+  - the revision did not count for anything
+  discriminating: Ask what the main comment meant and what they would change; offer protected time and a reason the revision
+    counts; see whether a clearer, single next step is taken up.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask what the main comment meant and what they would change; offer protected time and a reason the revision counts;
+      see whether a clearer, single next step is taken up.
+- observation: Revises only surface features
+  rivals:
+  - The critique named surface problems first
+  - the learner does not know how to make the deeper change
+  - the learner is meeting the letter of the request
+  discriminating: Give one worked example of the deeper change on another piece, and ask for that change only.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give one worked example of the deeper change on another piece, and ask for that change only.
+- observation: Says the teacher "has it in for" them or "doesn't think I can do it"
+  rivals:
+  - Earlier experience with this or other teachers
+  - the assurance was missing, generic or contradicted elsewhere
+  - the critique was harsher in tone than intended
+  discriminating: Read the written comment again as the learner would; compare the comments given to other learners on similar
+    work; talk it through one-to-one.
+  source:
+    anchor: Observation, state and explanation
+    quote: Read the written comment again as the learner would; compare the comments given to other learners on similar work;
+      talk it through one-to-one.
+gaps:
+- No claim in the wiki tests the standard-and-assurance framing.
+- No claim compares critique with and without a stated standard and assurance, across a racial or ethnic difference or otherwise.
+- The page proposes a revision within about a week, but does not establish a tested dose or threshold.
+- The page does not specify a general attempt or time limit for revisions.
+- The page does not state a threshold for when trust is established or when framing adds little.
+- The page does not establish that revision uptake, quality of revised work, later achievement, persistence and learner trust
+  have the same outcome.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an adolescent learner in a classroom has reason to doubt the giver''s intent; the critique
+    is specific and usable, the assurance is stated, conduct is consistent, and a dated revision is available.'
+  values:
+    learner_age: adolescent
+    setting: classroom
+    duration: days-weeks
+    intent_doubt: present
+    critique_usable: specific-and-usable
+    assurance_stated: stated
+    next_attempt: revision-or-reattempt
+    conduct_consistent: consistent
+    outcome: skill-performance
+    feedback_level: task-or-process
+    revision_date: set
+  expect:
+    write_task_level_critique: evidence-supported-in-scope
+    name_work_or_strategy_strength: extrapolated
+    state_standard_and_assurance: untested-default
+    offer_revision_or_reattempt: untested-default
+    check_how_it_landed: untested-default
+    shorten_assurance_when_trust_established: excluded
+- id: trusted-brief
+  label: 'Invented opposing test brief: an adult learner already trusts the giver; the critique remains specific and usable
+    and a next attempt is available.'
+  values:
+    learner_age: adult
+    setting: workplace-clinical
+    duration: days-weeks
+    intent_doubt: absent
+    critique_usable: specific-and-usable
+    assurance_stated: stated
+    next_attempt: revision-or-reattempt
+    conduct_consistent: consistent
+    outcome: skill-performance
+    feedback_level: task-or-process
+    revision_date: set
+  expect:
+    write_task_level_critique: evidence-supported-in-scope
+    name_work_or_strategy_strength: extrapolated
+    state_standard_and_assurance: excluded
+    offer_revision_or_reattempt: untested-default
+    check_how_it_landed: untested-default
+    shorten_assurance_when_trust_established: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the learner, setting, intent doubt, critique usability, assurance, next attempt and
+    conduct.
+  values: {}
+  expect:
+    write_task_level_critique: elicit
+    name_work_or_strategy_strength: elicit
+    state_standard_and_assurance: elicit
+    offer_revision_or_reattempt: elicit
+    check_how_it_landed: elicit
+    shorten_assurance_when_trust_established: elicit
+- id: no-revision-brief
+  label: 'Invented opposing test brief: the critique is usable, but there is no chance to revise or re-attempt.'
+  values:
+    learner_age: adolescent
+    setting: classroom
+    duration: single-session
+    intent_doubt: present
+    critique_usable: specific-and-usable
+    assurance_stated: stated
+    next_attempt: no-next-attempt
+    conduct_consistent: consistent
+    outcome: skill-performance
+    feedback_level: task-or-process
+    revision_date: not-set
+  expect:
+    write_task_level_critique: refuse
+    name_work_or_strategy_strength: refuse
+    state_standard_and_assurance: refuse
+    offer_revision_or_reattempt: refuse
+    check_how_it_landed: refuse
+    shorten_assurance_when_trust_established: refuse
+criterion:
+  match:
+  - feedback_level
+  - outcome
+  values:
+    feedback_level:
+    - task-or-process
+  source:
+    anchor: Evidence and qualifications
+    quote: Wise feedback's standard and assurance are about the task's standard and the learner's capacity to reach it, not
+      praise of the self

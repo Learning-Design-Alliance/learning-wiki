@@ -1,0 +1,513 @@
+# Contract view of principles/social-presence.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--social-presence
+view: principle/social-presence
+role: principle
+revision: 56f0f020f3422f4803da554a50565975a37953ac
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: usually `adult` and `postsecondary`, often `online-instructor-led` or blended
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: over `days-weeks` or a `term-plus`
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`novice` learners on the content'
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: usually `adult` and `postsecondary`
+  group_duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - one-session
+    - one-week
+    - two-to-three-weeks
+    - four-or-more-weeks
+    source:
+      anchor: Fitting the design to a situation
+      quote: Trust between peers needs repeated contact with the same people
+  discussion_participation:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - thin-or-guarded
+    - open
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: whose part in shared discussion or group work is thin or guarded
+  disclosure_norm:
+    dimension: learner-state
+    premise: context
+    field: learner_start
+    local: true
+    domain:
+    - optional-and-private
+    - encouraged-publicly
+    - unknown
+    source:
+      anchor: Objective and learner-valued goal
+      quote: to keep their private life private
+  shared_task:
+    dimension: goal
+    premise: constraint
+    field: knowledge_type
+    local: true
+    domain:
+    - needs-open-discussion
+    - does-not-need-open-discussion
+    source:
+      anchor: Conditional relationship
+      quote: on there being a shared task that needs open discussion
+  social_activity_purpose:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - tied-to-task
+    - untied-to-task
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Tie every social activity to the task within a week or two.
+  presence_observation:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - posts-and-replies
+    - attendance
+    - persistence
+    - individual-performance
+    - presence-rating
+    source:
+      anchor: Observation, state and explanation
+      quote: 'What can be observed is behaviour in the course: who posts, replies and attends live sessions'
+  target_outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - persistence
+    - satisfaction
+    - conceptual-understanding
+    - general-achievement
+    - engagement
+    source:
+      anchor: Objective and learner-valued goal
+      quote: the designer's objective is that she can analyse a change proposal with the course's framework
+  target_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: judge learning on an individual task at the horizon the objective sets
+  medium_liveness:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - asynchronous-text-only
+    - some-live
+    - mostly-live
+    - classroom
+    source:
+      anchor: Fitting the design to a situation
+      quote: The medium, and how much of it is live.
+constraints:
+  no_claim_tests_design:
+    kind: normative
+    require:
+      slot: social_activity_purpose
+      in:
+      - tied-to-task
+      - untied-to-task
+    source:
+      anchor: Conditional relationship
+      quote: No claim in the wiki tests it.
+  protect_private_disclosure:
+    kind: normative
+    require:
+      slot: disclosure_norm
+      in:
+      - optional-and-private
+      - encouraged-publicly
+      - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: The learner controls what is shared and who sees it
+actions:
+  course_tied_introductions:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-instructor-led
+        - mixed
+      - slot: group_duration
+        in:
+        - two-to-three-weeks
+        - four-or-more-weeks
+      - slot: disclosure_norm
+        in:
+        - optional-and-private
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Open with introductions tied to the course, in the first week.
+    next_observation: Record who posts and replies, and whether the replies name classmates and connect with their experience.
+  visible_instructor:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-instructor-led
+        - mixed
+      - slot: medium_liveness
+        in:
+        - asynchronous-text-only
+        - some-live
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Make the instructor visible as a person from day one.
+    next_observation: Record whether the instructor's named messages and replies are followed by open participation.
+  structured_named_replies:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - discussion_participation
+      - presence_observation
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: whether replies name peers and build, question or merely agree
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-instructor-led
+        - online-self-paced
+        - mixed
+      - slot: shared_task
+        in:
+        - needs-open-discussion
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Structure replies, not only posts.
+    evidence:
+    - claim: interaction-quantity-correlates-posttest-online-groups
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - online-instructor-led
+        - online-self-paced
+        - mixed
+    next_observation: Record whether replies build on posts, ask real questions, or connect to the replier's experience.
+  synchronous_contact:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-instructor-led
+        - mixed
+      - slot: medium_liveness
+        in:
+        - asynchronous-text-only
+        - some-live
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Add synchronous contact, about once a fortnight.
+    evidence:
+    - claim: web-conferences-support-online-community
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - online-instructor-led
+    next_observation: Record attendance and whether the open discussion is reported as engaging and community-forming.
+  low_risk_first_contact:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: disclosure_norm
+        in:
+        - optional-and-private
+      - slot: discussion_participation
+        in:
+        - thin-or-guarded
+    source:
+      anchor: Fitting the design to a situation
+      quote: Offer a private, low-risk first contact
+    evidence:
+    - claim: belonging-interventions-improve-outcomes
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: target_outcome
+        in:
+        - persistence
+        - general-achievement
+    next_observation: Ask privately what would make posting easier and record which lower-risk mode the learner takes up.
+  judge_presence_and_learning_separately:
+    status: evidence-supported
+    roles:
+    - informational
+    - evidential
+    observation:
+      reads:
+      - presence_observation
+      - target_outcome
+      - target_horizon
+      when: after
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Judge the design on participation and learning separately.
+    guard:
+      all:
+      - slot: target_outcome
+        in:
+        - persistence
+        - satisfaction
+        - conceptual-understanding
+        - general-achievement
+        - engagement
+      - slot: target_horizon
+        in:
+        - immediate
+        - delayed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A high rating of social presence is not evidence that learners learned more
+    evidence:
+    - claim: social-presence-strongest-metacognition-association-cbi
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: presence_observation
+        in:
+        - presence-rating
+    next_observation: Record participation and presence ratings, then assess learning on an individual task at the stated
+      horizon.
+exits:
+  design_applied:
+    kind: continue
+    asserts_criterion: false
+    note: The selected presence-building activity is applied and observations are recorded.
+  target_observed:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local observation criterion has been met; this does not establish that designing for social presence caused learning.
+    records:
+    - presence_observation: individual-performance
+      target_horizon: immediate
+    - presence_observation: individual-performance
+      target_horizon: delayed
+  insufficient_time:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+    note: The course is short or the available time does not support the full default.
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: A lower-risk, private, paired, text or audio route is used.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page proposes repeated observation and adaptation but gives no general stop rule for the design cycle.
+  stops:
+  - kind: advance-with-gap
+    source:
+      anchor: What would revise this model?
+      quote: If forced or public disclosure lowers participation for some groups, those steps should be made private by default.
+diagnoses:
+- observation: A learner reads every thread but rarely posts
+  rivals:
+  - Fear of public error or of being judged
+  - no time
+  - does not see what posting gives them
+  - language or literacy barrier
+  discriminating: Ask privately what would make posting easier and offer a lower-risk mode (small group, audio, draft first);
+    compare their private answer with the group's level and see which mode they take up.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask privately what would make posting easier and offer a lower-risk mode (small group, audio, draft first)
+- observation: Introductions are warm, but later discussion is polite agreement
+  rivals:
+  - Norms reward agreement
+  - the prompts have one obvious answer
+  - learners do not know each other well enough yet to disagree
+  discriminating: Pose a question with two defensible answers and, separately, model a respectful challenge; see which, if
+    either, brings questioning replies.
+  source:
+    anchor: Observation, state and explanation
+    quote: Pose a question with two defensible answers and, separately, model a respectful challenge
+- observation: Presence ratings high, individual test results unchanged
+  rivals:
+  - Presence supports satisfaction rather than learning here
+  - the discussion targets a different capability from the test
+  - others carried the reasoning
+  discriminating: Give an individual probe on the reasoning discussed; check whether the test and the discussion target the
+    same capability.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give an individual probe on the reasoning discussed; check whether the test and the discussion target the same
+      capability.
+gaps:
+- No claim in the wiki tests a social-presence design on participation, persistence or learning.
+- The present evidence does not establish how much social presence is enough.
+- The present evidence does not establish how long a group must stay together.
+- The page gives no general stop rule for the design cycle.
+- The page says reply timing is on Instructor Accessibility.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an online instructor-led adult course over four or more weeks, with thin discussion, optional
+    private disclosure, a shared task, some live contact, and delayed individual performance as the target.'
+  values:
+    setting: online-instructor-led
+    duration: term-plus
+    expertise: mixed
+    population_band: adult-workplace
+    group_duration: four-or-more-weeks
+    discussion_participation: thin-or-guarded
+    disclosure_norm: optional-and-private
+    shared_task: needs-open-discussion
+    social_activity_purpose: tied-to-task
+    presence_observation: posts-and-replies
+    target_outcome: conceptual-understanding
+    target_horizon: delayed
+    medium_liveness: some-live
+  expect:
+    course_tied_introductions: untested-default
+    visible_instructor: untested-default
+    structured_named_replies: evidence-supported-in-scope
+    synchronous_contact: evidence-supported-in-scope
+    low_risk_first_contact: extrapolated
+    judge_presence_and_learning_separately: extrapolated
+- id: classroom-opposing-brief
+  label: 'Invented opposing test brief: a face-to-face classroom with open participation, no shared online discussion task,
+    and immediate individual performance.'
+  values:
+    setting: classroom
+    duration: days-weeks
+    expertise: novice
+    population_band: pre-k-12
+    group_duration: one-week
+    discussion_participation: open
+    disclosure_norm: optional-and-private
+    shared_task: does-not-need-open-discussion
+    social_activity_purpose: untied-to-task
+    presence_observation: individual-performance
+    target_outcome: general-achievement
+    target_horizon: immediate
+    medium_liveness: classroom
+  expect:
+    course_tied_introductions: excluded
+    visible_instructor: excluded
+    structured_named_replies: excluded
+    synchronous_contact: excluded
+    low_risk_first_contact: excluded
+    judge_presence_and_learning_separately: extrapolated
+- id: withheld-brief
+  label: Invented test brief withholding the setting, duration, learner state, participation, disclosure norm, task, outcome
+    and observation.
+  values: {}
+  expect:
+    course_tied_introductions: elicit
+    visible_instructor: elicit
+    structured_named_replies: elicit
+    synchronous_contact: elicit
+    low_risk_first_contact: elicit
+    judge_presence_and_learning_separately: elicit

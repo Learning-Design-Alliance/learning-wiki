@@ -1,0 +1,505 @@
+# Contract view of patterns/real-time-data-representation.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: real-time-data-representation
+view: pattern/real-time-data-representation
+role: operation
+revision: ed82006dac07f082743a31d2f6c239fe3d5fb262
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  event_measurable:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to events that can be measured and rendered during the lesson.
+  representation_status:
+    dimension: goal
+    premise: constraint
+    field: knowledge_type
+    local: true
+    domain:
+    - canonical
+    - noncanonical
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the display's representation is the one the course wants students to master
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - can-read-representation
+    - cannot-read-representation
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What learners can already do with the target representation before the event: sketch a graph of a described
+        motion, name the axes, say what a slope means.'
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `novice` with the representation
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`, `workplace`)
+  goal_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - concept
+    - procedure
+    - skill
+    - engagement-with-data
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A `concept` (what a graph feature means physically), a `skill` (reading or producing the representation unaided),
+        a `procedure` (using the instrument), or engagement with data.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - conceptual-understanding
+    - skill-performance
+    - learning-time
+    - immediate-performance
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'The observation that will show it: a graph sketch or interpretation task answered alone and without the live
+        display'
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` in class or `delayed`)
+  run_count:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - one
+    - several
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: how many runs are possible
+  support:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - fixed-by-instructor
+    - learner-chosen
+    source:
+      anchor: Sequence and conditional policy
+      quote: in later sessions learners choose axes, conditions and the next run
+  prompt_status:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - explicit
+    - absent
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Prompt the links explicitly: ask "what was happening when the line turned here?"'
+  numeric_table:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - hidden
+    - shown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Hide the numeric table at first
+  valued_goal:
+    dimension: valued-goal
+    premise: observation
+    field: valued_goal
+    local: true
+    domain:
+    - understanding-phenomenon
+    - passing-assessment
+    - technical-skill
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask what learners want from the lesson and why
+entry:
+  all:
+  - slot: event_measurable
+    in:
+    - true
+  - slot: representation_status
+    in:
+    - canonical
+constraints:
+  measurable-canonical-event:
+    kind: normative
+    require:
+      all:
+      - slot: event_measurable
+        in:
+        - true
+      - slot: representation_status
+        in:
+        - canonical
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to events that can be measured and rendered during the lesson.
+actions:
+  predict-display-interpret-resolve-rerun:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - learner_start
+      - prompt_status
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Learners compare the trace with their written prediction, say where and why they differ, and revise the idea,
+          not only the sketch.
+    guard:
+      all:
+      - slot: event_measurable
+        in:
+        - true
+      - slot: representation_status
+        in:
+        - canonical
+      - slot: run_count
+        in:
+        - several
+    source:
+      anchor: Description and scope
+      quote: The sequence is predict → capture and display → interpret and link → resolve discrepancy → vary and re-run.
+    next_observation: An individual graph sketch or interpretation task answered alone and without the live display.
+  shared-live-plot:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: setting
+        in:
+        - classroom
+      - slot: representation_status
+        in:
+        - canonical
+    source:
+      anchor: Fitting the design to a situation
+      quote: Show one shared live plot built from learners' own device data
+    evidence:
+    - claim: real-time-lecture-hall-network-experiment
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - classroom
+    next_observation: Check whether learners can tie features of the shared display to moments of the event.
+  capture-live-for-efficiency:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: run_count
+        in:
+        - several
+      - slot: outcome
+        in:
+        - learning-time
+    source:
+      anchor: Fitting the design to a situation
+      quote: Capture live to free time for interpretation and re-runs, and spend the freed time on the predict and resolve
+        steps, not extra content
+    evidence:
+    - claim: real-time-data-collection-increases-lab-efficiency
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - learning-time
+    next_observation: Record the available time for interpretation and re-runs.
+  plan-several-cycles-after-one-session-limit:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: setting
+        in:
+        - classroom
+      - slot: goal_type
+        in:
+        - concept
+      - slot: run_count
+        in:
+        - one
+      - slot: expertise
+        in:
+        - novice
+    source:
+      anchor: Fitting the design to a situation
+      quote: Do not expect a graph-interpretation gain from one short episode; plan several cycles and recurrence, and measure
+        with an unaided task
+    evidence:
+    - claim: robot-kinematic-activity-no-tug-k-effect
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+    next_observation: Give an unaided individual graph-interpretation task.
+  explicit-linking-prompt:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: prompt_status
+        in:
+        - explicit
+      - slot: learner_start
+        in:
+        - can-read-representation
+        - cannot-read-representation
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Prompt the links explicitly: ask "what was happening when the line turned here?"'
+    next_observation: Ask for the link without prompting, then with a prompt, and compare.
+  hide-numeric-table:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: numeric_table
+        in:
+        - hidden
+      - slot: representation_status
+        in:
+        - canonical
+    source:
+      anchor: Sequence and conditional policy
+      quote: Hide the numeric table at first and require each feature to be tied to a moment of the event.
+    next_observation: Mark a point on the trace and ask what the object was doing then.
+  unaided-skill-check:
+    status: untested
+    roles:
+    - evidential
+    guard:
+      all:
+      - slot: goal_type
+        in:
+        - concept
+        - procedure
+      - slot: outcome
+        in:
+        - conceptual-understanding
+        - skill-performance
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: a graph sketch or interpretation task answered alone and without the live display
+    next_observation: An explanation of a new event or a standard graph-interpretation test.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local criterion shown by an unaided task; the page says not to use a display that looked right to certify understanding.
+    records:
+    - outcome: conceptual-understanding
+      outcome_timing: immediate
+    - outcome: skill-performance
+      outcome_timing: delayed
+  continue:
+    kind: continue
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Withdraw support only after an unaided prediction or interpretation shows learners can do it.
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: If the representation itself is unfamiliar, teach it before the run.
+  note: The page proposes several cycles and recurrence but does not state how many cycles or sessions are enough.
+diagnoses:
+- observation: Predictions are blank, or only "it goes up"
+  rivals:
+  - the representation itself is unfamiliar
+  - the learner cannot yet identify the axes
+  - the learner has not understood the event
+  discriminating: Ask a few learners privately to sketch one segment of the event and say what the axes are.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask a few learners privately to sketch one segment of the event and say what the axes are.
+- observation: Learners watch the display but do not link it to the event
+  rivals:
+  - the learner needs an explicit prompt
+  - the display is not being interpreted as a representation of the event
+  - the learner lacks the target representation
+  discriminating: Ask for the link without prompting, then with a prompt, and compare.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask for the link without prompting, then with a prompt, and compare.
+- observation: Trace contradicts prediction and learners blame the sensor
+  rivals:
+  - the instrument is miscalibrated
+  - the prediction is wrong
+  - the trace is being misread
+  discriminating: Repeat the same event once; ask what would have to be true for the instrument to be wrong.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Repeat the same event once; ask what would have to be true for the instrument to be wrong.
+- observation: Learners report confidence after many runs but cannot perform unaided
+  rivals:
+  - confidence is mistaken for competence
+  - the live display is providing support
+  - the representation has not been learned unaided
+  discriminating: Give an individual task without the live display.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Give an individual task without the live display.
+gaps:
+- The page leaves how many cycles or sessions are enough without support.
+- The page gives no threshold for an unaided prediction or interpretation that would justify withdrawing support.
+- The page leaves the minutes available and the number of runs to be elicited from the design brief.
+- No claim tests Real-Time Data Representation as a whole, or prediction before a live display, or the predict-display-interpret-resolve-vary
+  sequence, as a component.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an in-person concept lesson with a canonical measurable event, several runs, explicit prompts,
+    and an unaided conceptual-understanding outcome.'
+  values:
+    event_measurable: true
+    representation_status: canonical
+    learner_start: can-read-representation
+    expertise: intermediate
+    setting: classroom
+    goal_type: concept
+    outcome: conceptual-understanding
+    outcome_timing: delayed
+    run_count: several
+    support: fixed-by-instructor
+    prompt_status: explicit
+    numeric_table: hidden
+    valued_goal: understanding-phenomenon
+  expect:
+    predict-display-interpret-resolve-rerun: untested-default
+    shared-live-plot: evidence-supported-in-scope
+    capture-live-for-efficiency: excluded
+    plan-several-cycles-after-one-session-limit: excluded
+    explicit-linking-prompt: untested-default
+    hide-numeric-table: untested-default
+    unaided-skill-check: untested-default
+- id: one-session-robot-brief
+  label: 'Invented opposing test brief: a classroom concept lesson for novice non-science learners with one short lab episode
+    and graph-interpretation as the outcome.'
+  values:
+    event_measurable: true
+    representation_status: canonical
+    learner_start: cannot-read-representation
+    expertise: novice
+    setting: classroom
+    goal_type: concept
+    outcome: conceptual-understanding
+    outcome_timing: immediate
+    run_count: one
+    support: fixed-by-instructor
+    prompt_status: absent
+    numeric_table: shown
+    valued_goal: passing-assessment
+  expect:
+    predict-display-interpret-resolve-rerun: excluded
+    shared-live-plot: evidence-supported-in-scope
+    capture-live-for-efficiency: excluded
+    plan-several-cycles-after-one-session-limit: evidence-supported-in-scope
+    explicit-linking-prompt: excluded
+    hide-numeric-table: excluded
+    unaided-skill-check: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the event, representation, learner starting observation, setting, goal, outcome,
+    run count and prompts.
+  values: {}
+  expect:
+    predict-display-interpret-resolve-rerun: elicit
+    shared-live-plot: elicit
+    capture-live-for-efficiency: elicit
+    plan-several-cycles-after-one-session-limit: elicit
+    explicit-linking-prompt: elicit
+    hide-numeric-table: elicit
+    unaided-skill-check: elicit

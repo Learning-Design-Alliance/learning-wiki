@@ -1,0 +1,558 @@
+# Contract view of patterns/competency-based-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: competency-based-learning
+view: pattern/competency-based-learning
+role: operation
+revision: e0f910ffb313477235ceec4a6b23ed3b8d898408
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  competency_map:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - defined
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'The competency map: each competency, its knowledge type (`procedure`, `principle`, `complex-skill`, `metacognitive-strategy`,
+        ...), which competencies depend on which, the representative performance that would show each, the criterion and its
+        justification'
+  starting_response:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - criterion-referenced
+    - self-report-only
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A criterion-referenced response on each competency in the map (or a placement probe)
+  criterion:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - stated
+    - missing
+    source:
+      anchor: Sequence and conditional policy
+      quote: Name each competency, its representative performance, criterion, permitted aids and dependencies.
+  parallel_form:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - exists
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that each competency's performance samples what the competency names, that a parallel form exists for reassessment
+  integrated_task:
+    dimension: goal
+    premise: constraint
+    field: knowledge_type
+    local: true
+    domain:
+    - exists
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: that some task requires competencies to be integrated
+  pacing:
+    dimension: conditions
+    premise: choice
+    field: setting
+    local: true
+    domain:
+    - group-paced
+    - self-paced
+    source:
+      anchor: Sequence and conditional policy
+      quote: Decide how far pace may vary, whether learners move as a group with individual correction or individually
+  deadline_rule:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - stated
+    - missing
+    source:
+      anchor: Sequence and conditional policy
+      quote: what checkpoints or deadlines apply, and what happens when time runs out
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Use `expertise` (`novice`, `intermediate`, `advanced`, `mixed`), `age` and `population_band` values where known
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - general-achievement
+    - skill-performance
+    - delayed-retention
+    - persistence
+    - learning-time
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Competency-check performance, an independent course or programme examination (`general-achievement`), integrated
+        or whole-task performance (`skill-performance`), delayed retention or transfer if targeted, completion (`persistence`)
+        and time to criterion (`learning-time`)
+  support:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - teacher-or-mentor
+    - peer
+    - ai-tutor
+    - none
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: what support is available between attempts (teacher, mentor or coach and their caseload and response time, peer,
+        AI tutor, AI role-play partner, worked examples)
+  human_advancement_decision:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - person-confirmed
+    - ai-only
+    - unspecified
+    source:
+      anchor: Fitting the design to a situation
+      quote: who makes the advancement decision
+entry:
+  all:
+  - slot: competency_map
+    in:
+    - defined
+  - slot: criterion
+    in:
+    - stated
+  - slot: starting_response
+    in:
+    - criterion-referenced
+constraints:
+  valid-competency-evidence:
+    kind: normative
+    require:
+      all:
+      - slot: criterion
+        in:
+        - stated
+      - slot: parallel_form
+        in:
+        - exists
+    source:
+      anchor: Sequence and conditional policy
+      quote: Name each competency, its representative performance, criterion, permitted aids and dependencies.
+  integrated-evidence:
+    kind: normative
+    require:
+      slot: integrated_task
+      in:
+      - exists
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: that some task requires competencies to be integrated
+actions:
+  map-competencies:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      slot: competency_map
+      in:
+      - defined
+    source:
+      anchor: Sequence and conditional policy
+      quote: Name each competency, its representative performance, criterion, permitted aids and dependencies. Include at
+        least one integrated task that requires several competencies together.
+    next_observation: Record the competency map, dependencies, representative performances, criteria and integrated task.
+  place-by-performance:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - starting_response
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Place each learner by a criterion-referenced response on the competencies, not by self-report alone.
+    guard:
+      all:
+      - slot: competency_map
+        in:
+        - defined
+      - slot: starting_response
+        in:
+        - criterion-referenced
+    source:
+      anchor: Sequence and conditional policy
+      quote: Record what the learner already shows and what remains unknown.
+    next_observation: Give a parallel task with a changed relevant condition and compare it with the learner's account of
+      where they learned it.
+  criterion-gated-progression:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - criterion
+      - starting_response
+      - parallel_form
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Score responses against the criterion and record the reasoning or error, not only the score.
+    guard:
+      all:
+      - slot: criterion
+        in:
+        - stated
+      - slot: parallel_form
+        in:
+        - exists
+      - slot: starting_response
+        in:
+        - criterion-referenced
+    source:
+      anchor: Choosing configurations from evidence
+      quote: It supports criterion-based progression as a candidate and makes the degree of self-pacing a decision to take
+        with completion in view.
+    evidence:
+    - claim: mastery-learning-improves-outcomes
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - general-achievement
+    next_observation: Give a parallel task with changed surface features and at least one relevant condition, then record
+      the advancement decision.
+  self-paced-checkpoints:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: pacing
+        in:
+        - self-paced
+      - slot: deadline_rule
+        in:
+        - stated
+      - slot: population_band
+        in:
+        - postsecondary
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep checkpoints or deadlines and monitor who stalls; self-paced mastery courses lost more students
+    evidence:
+    - claim: self-paced-mastery-programs-reduce-college-course-completion
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - persistence
+    next_observation: Record time and attempts per competency and compare progress on a scheduled checkpoint with progress
+      without one.
+  contingent-support:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - support
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Direct instruction, practice and support at those competencies. Record what each learner actually received
+    guard:
+      all:
+      - slot: support
+        in:
+        - teacher-or-mentor
+      - slot: starting_response
+        in:
+        - criterion-referenced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Make the support depend on the learner's last response rather than a fixed sequence of hints
+    evidence:
+    - claim: contingent-scaffolding-improves-learning
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+        - delayed-retention
+    next_observation: Change the form of support and observe the next response.
+  integrated-and-delayed-recheck:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - integrated_task
+      - outcome
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Re-observe competencies in the integrated task and at a stated delayed horizon
+    guard:
+      all:
+      - slot: integrated_task
+        in:
+        - exists
+      - slot: outcome
+        in:
+        - skill-performance
+        - delayed-retention
+    source:
+      anchor: Sequence and conditional policy
+      quote: a sequence of single-competency passes is not yet evidence of integrated performance.
+    next_observation: Record the integrated task response and the delayed re-observation.
+  human-confirmed-advancement:
+    status: untested
+    roles:
+    - evidential
+    - informational
+    observation:
+      reads:
+      - human_advancement_decision
+      when: after
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: who makes the advancement decision
+    guard:
+      all:
+      - slot: human_advancement_decision
+        in:
+        - person-confirmed
+      - slot: criterion
+        in:
+        - stated
+    source:
+      anchor: Fitting the design to a situation
+      quote: for the advancement decision, have a person confirm, double-score a sample, and compare AI and human scores by
+        group
+    next_observation: Record the person's confirmation, any second score and the comparison by group.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A criterion-referenced performance and a parallel-form recheck were recorded. This is a local criterion, not a certification
+      that the learner is competent.
+    records:
+    - starting_response: criterion-referenced
+      criterion: stated
+      parallel_form: exists
+  advanced_at_limit:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+    note: Advance by the agreed rule when the attempt or time limit is reached, recording any unresolved gap.
+  integrated_gap:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Add integration practice or widen the earlier checks.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  budget_slot: deadline_rule
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Advance on criterion
+  - kind: budget-or-consent
+    source:
+      anchor: Sequence and conditional policy
+      quote: by the agreed rule when the attempt or time limit is reached
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: recording any unresolved gap
+diagnoses:
+- observation: Learner shows a competency on placement
+  rivals:
+  - a parallel task would not hold
+  - recognition or narrow practice
+  - the learner's account does not identify the relevant learning
+  discriminating: Give a parallel task with a changed relevant condition; compare with the learner's account of where they
+    learned it.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Give a parallel task with a changed relevant condition; compare with the learner's account of where they learned
+      it.
+- observation: Passes each competency check, struggles on the integrated task
+  rivals:
+  - the failed step draws on a competency whose check was too narrow
+  - forgetting
+  - a genuinely new demand of integration
+  discriminating: Compare which competency the failed step draws on with what its check sampled; give a smaller task combining
+    two competencies.
+  source:
+    anchor: Sequence and conditional policy
+    quote: a narrow check, forgetting and a genuinely new demand of integration each lead to a different action, and one observation
+      does not separate them.
+- observation: Repeated attempts on one competency without reaching criterion
+  rivals:
+  - the form of support is not appropriate
+  - an earlier competency in the map is missing
+  - the criterion is unsuitable
+  discriminating: Change the form of support and observe; probe an earlier competency in the map; check how other learners
+    fare on the same item set.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Change the form of support and observe; probe an earlier competency in the map; check how other learners fare on
+      the same item set.
+gaps:
+- The page does not specify an optimal degree of self-pacing.
+- The page does not specify a criterion, a number of attempts or a unit size.
+- The page does not establish that a competency-based course outperforms a time-based one.
+- The page has no claim on credit for prior learning or prior-learning assessment.
+- The page has no claim in which an AI's judgement alone certified a competency.
+- The page does not give a forecast for an individual learner.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an adult-workplace course has a competency map, criterion-referenced placement, stated criteria,
+    parallel forms, an integrated task, group pacing and a general-achievement outcome.'
+  values:
+    competency_map: defined
+    starting_response: criterion-referenced
+    criterion: stated
+    parallel_form: exists
+    integrated_task: exists
+    pacing: group-paced
+    deadline_rule: stated
+    population_band: adult-workplace
+    outcome: general-achievement
+    support: teacher-or-mentor
+    human_advancement_decision: person-confirmed
+  expect:
+    map-competencies: untested-default
+    place-by-performance: untested-default
+    criterion-gated-progression: extrapolated
+    self-paced-checkpoints: excluded
+    contingent-support: extrapolated
+    integrated-and-delayed-recheck: excluded
+    human-confirmed-advancement: untested-default
+- id: self-paced-brief
+  label: 'Invented opposing test brief: a self-paced postsecondary course watches persistence, has stated criteria and deadlines,
+    and uses criterion-referenced placement.'
+  values:
+    competency_map: defined
+    starting_response: criterion-referenced
+    criterion: stated
+    parallel_form: exists
+    integrated_task: exists
+    pacing: self-paced
+    deadline_rule: stated
+    population_band: postsecondary
+    outcome: persistence
+    support: teacher-or-mentor
+    human_advancement_decision: person-confirmed
+  expect:
+    map-competencies: untested-default
+    place-by-performance: untested-default
+    criterion-gated-progression: extrapolated
+    self-paced-checkpoints: evidence-supported-in-scope
+    contingent-support: extrapolated
+    integrated-and-delayed-recheck: excluded
+    human-confirmed-advancement: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the competency map, starting response, criterion, parallel form, pacing, deadline
+    and outcome.
+  values: {}
+  expect:
+    map-competencies: elicit
+    place-by-performance: elicit
+    criterion-gated-progression: elicit
+    self-paced-checkpoints: elicit
+    contingent-support: elicit
+    integrated-and-delayed-recheck: elicit
+    human-confirmed-advancement: elicit
+- id: ai-only-brief
+  label: 'Invented opposing test brief: an AI-only advancement decision is proposed for a mapped competency course with a
+    stated criterion.'
+  values:
+    competency_map: defined
+    starting_response: criterion-referenced
+    criterion: stated
+    parallel_form: exists
+    integrated_task: exists
+    pacing: group-paced
+    deadline_rule: stated
+    population_band: postsecondary
+    outcome: skill-performance
+    support: ai-tutor
+    human_advancement_decision: ai-only
+  expect:
+    human-confirmed-advancement: excluded
+    criterion-gated-progression: extrapolated
+    map-competencies: untested-default
+    place-by-performance: untested-default
+    self-paced-checkpoints: excluded
+    contingent-support: excluded
+    integrated-and-delayed-recheck: untested-default
+criterion:
+  match:
+  - competency_map
+  - criterion
+  - integrated_task
+  source:
+    anchor: Sequence and conditional policy
+    quote: Re-observe competencies in the integrated task and at a stated delayed horizon; a sequence of single-competency
+      passes is not yet evidence of integrated performance.

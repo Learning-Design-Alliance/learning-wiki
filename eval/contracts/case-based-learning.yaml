@@ -1,0 +1,407 @@
+# Contract view of patterns/case-based-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: case-based-learning
+view: pattern/case-based-learning
+role: operation
+revision: 64deaa7afb5209b57fa154631e2e4d2925c395ad
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Age band and task-specific starting knowledge (`novice`, `intermediate`, `advanced`, or `?`)
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - online-self-paced
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `workplace-clinical`, ...)
+  goal_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - principle
+    - complex-skill
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: The principle, concept or judgement (`principle`, `concept`, `complex-skill`)
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - factual-recall
+    - near-transfer
+    - far-transfer
+    - decision-or-product
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Separate instruments for factual recall, use of the principle in a new case (`near-transfer`, `far-transfer`)
+        and, where it matters, a decision or product
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: individual as well as group measures; immediate and delayed horizons
+  work_mode:
+    dimension: conditions
+    premise: choice
+    field: setting
+    local: true
+    domain:
+    - group
+    - individual
+    source:
+      anchor: Fitting the design to a situation
+      quote: will learners work in groups or alone?
+  domain_structure:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    local: true
+    domain:
+    - well-structured
+    - ill-structured
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether the domain is well structured (one principle applies the same way across cases) or ill structured (the
+        concept plays out differently case by case)
+  comparison_configuration:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - side-by-side
+    - sequential
+    source:
+      anchor: Sequence and conditional policy
+      quote: Have learners compare, not just read. Present the cases together
+  principle_timing:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - after-comparison
+    - before-comparison
+    source:
+      anchor: Sequence and conditional policy
+      quote: Make the principle explicit after the comparison
+  case_target_match:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - verified
+    - unverified
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check first that each case actually instantiates the target principle
+  new_case_observed:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - principle-used
+    - principle-not-used
+    source:
+      anchor: Sequence and conditional policy
+      quote: Reobserve individually on a new case
+entry:
+  all:
+  - slot: case_target_match
+    in:
+    - verified
+constraints:
+  target-principle-match:
+    kind: normative
+    require:
+      slot: case_target_match
+      in:
+      - verified
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check first that each case actually instantiates the target principle
+actions:
+  compare-contrasting-cases:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - comparison_configuration
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Present the cases together and prompt for what is the same, what differs and why.
+    guard:
+      all:
+      - slot: comparison_configuration
+        in:
+        - side-by-side
+      - slot: goal_type
+        in:
+        - principle
+        - concept
+      - slot: outcome
+        in:
+        - near-transfer
+        - far-transfer
+    source:
+      anchor: Sequence and conditional policy
+      quote: Select at least two cases that share the target principle. Choose cases whose surface details differ while the
+        principle stays the same
+    evidence:
+    - claim: comparing-contrasting-cases-improves-learning
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - near-transfer
+        - far-transfer
+    next_observation: Record what learners say is the same, what differs and why.
+  state-principle-after-comparison:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - principle_timing
+      - comparison_configuration
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: State the principle, connected to what learners found in the cases; correct a principle that learners have
+          abstracted wrongly.
+    guard:
+      all:
+      - slot: principle_timing
+        in:
+        - after-comparison
+      - slot: comparison_configuration
+        in:
+        - side-by-side
+    source:
+      anchor: Sequence and conditional policy
+      quote: Make the principle explicit after the comparison.
+    evidence:
+    - claim: comparing-contrasting-cases-improves-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: timing
+        in:
+        - immediate
+    next_observation: Record the principle statement connected to what learners found in the cases.
+  revisit-multiple-perspectives:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    guard:
+      all:
+      - slot: domain_structure
+        in:
+        - ill-structured
+      - slot: outcome
+        in:
+        - far-transfer
+    source:
+      anchor: Fitting the design to a situation
+      quote: Revisit several short cases under different themes; expect better transfer essays, and plan separate work for
+        factual recall, which drill did better
+    evidence:
+    - claim: cognitive-flexibility-theory-multiple-cases
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: domain_structure
+        in:
+        - ill-structured
+    next_observation: Measure transfer separately from factual recall.
+  individual-new-case-probe:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - new_case_observed
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Use a case with new surface details, scored separately for recall and for use of the principle, at the agreed
+          horizon.
+    guard:
+      all:
+      - slot: outcome
+        in:
+        - near-transfer
+        - far-transfer
+      - slot: work_mode
+        in:
+        - individual
+    source:
+      anchor: Sequence and conditional policy
+      quote: Reobserve individually on a new case.
+    next_observation: Score the individual analysis of a changed case separately for recall and use of the principle.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The learner uses the principle on an individually analysed new case at the agreed horizon. This is a local criterion,
+      not certification that a learner can reason from cases.
+    records:
+    - new_case_observed: principle-used
+  revise-configuration:
+    kind: alternate_route
+    asserts_criterion: false
+    note: If the response disagrees with the expectation, revise the interpretation or the configuration.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page gives no attempt or time limit for revising the interpretation or configuration after reobservation.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Reobserve individually on a new case
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: If the response disagrees with the expectation, revise the interpretation or the configuration.
+diagnoses:
+- observation: Learner retells the case but names no principle
+  rivals:
+  - the learner lacks the concept the cases presuppose
+  - the comparison did not release a principle
+  - the learner focused on case details rather than the target relation
+  discriminating: Ask what would change the outcome of the case; give a second case and ask what the two have in common.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask what would change the outcome of the case; give a second case and ask what the two have in common.
+- observation: Lively discussion, but individual answers on a new case do not use the principle
+  rivals:
+  - group work produced the apparent benefit
+  - the learner can discuss the principle but cannot transfer it
+  - the individual new case differs in demand from the discussion
+  discriminating: Individual analysis of a changed case, matched in demand to the discussion.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Individual analysis of a changed case, matched in demand to the discussion.
+- observation: Correct on an immediate new case, not at a delay
+  rivals:
+  - the immediate response reflected temporary availability
+  - the principle was not retained
+  - the delayed case introduced a different demand
+  discriminating: A matched new case after the agreed interval.
+  source:
+    anchor: Sequence and conditional policy
+    quote: A matched new case after the agreed interval.
+gaps:
+- The page does not set how many cases are enough.
+- The page does not set the agreed delay for a delayed probe.
+- The page does not provide a stop rule for revising the interpretation or configuration.
+- The page does not establish how the proposed diagnostic branches perform with actual learners.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an individual far-transfer lesson in an ill-structured domain, with verified cases, side-by-side
+    comparison and the principle stated after comparison.'
+  values:
+    expertise: novice
+    setting: classroom
+    goal_type: principle
+    outcome: far-transfer
+    timing: immediate
+    work_mode: individual
+    domain_structure: ill-structured
+    comparison_configuration: side-by-side
+    principle_timing: after-comparison
+    case_target_match: verified
+  expect:
+    compare-contrasting-cases: evidence-supported-in-scope
+    state-principle-after-comparison: evidence-supported-in-scope
+    revisit-multiple-perspectives: extrapolated
+    individual-new-case-probe: untested-default
+- id: sequential-recall-brief
+  label: 'Invented opposing test brief: a group lesson using sequential cases for immediate factual recall, with the principle
+    stated before comparison.'
+  values:
+    expertise: intermediate
+    setting: classroom
+    goal_type: concept
+    outcome: factual-recall
+    timing: immediate
+    work_mode: group
+    domain_structure: well-structured
+    comparison_configuration: sequential
+    principle_timing: before-comparison
+    case_target_match: verified
+  expect:
+    compare-contrasting-cases: excluded
+    state-principle-after-comparison: excluded
+    revisit-multiple-perspectives: excluded
+    individual-new-case-probe: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner expertise, setting, goal, outcome, timing, work mode, domain structure,
+    configuration and case-principle match.
+  values: {}
+  expect:
+    compare-contrasting-cases: elicit
+    state-principle-after-comparison: elicit
+    revisit-multiple-perspectives: elicit
+    individual-new-case-probe: elicit

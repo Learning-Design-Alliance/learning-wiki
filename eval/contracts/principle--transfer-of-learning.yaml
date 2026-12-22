@@ -1,0 +1,485 @@
+# Contract view of principles/transfer-of-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--transfer-of-learning
+view: principle/transfer-of-learning
+role: principle
+revision: 27ee2ad97bffa0ef6c9cc1475af6894dcf9b1194
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    source:
+      anchor: Conditional relationship
+      quote: The target is a `principle`, `concept`, `procedure` or `complex-skill` whose structure can appear in more than
+        one surface form.
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `novice` on this task, or the task is high in element interactivity
+  transfer_distance:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - near-transfer
+    - far-transfer
+    source:
+      anchor: Conditional relationship
+      quote: produces more `near-transfer` to new cases of the same kind
+  original_learning:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - secure
+    - insecure
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Before the first transfer item, the learner should do the taught task unaided and explain one step.
+  target_setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Whether the target setting supports the use.
+  delay:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Give at least one at a delay of a week or more.
+  case_variety:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - single-context
+    - varied-contexts
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Teach each principle through at least two, preferably three, cases that differ in surface and share the structure.
+  assistance:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - unassisted
+    - hinted
+    source:
+      anchor: Observation, state and explanation
+      quote: Record whether the learner was told that an earlier case was relevant.
+entry:
+  all:
+  - slot: original_learning
+    in:
+    - secure
+  - slot: transfer_distance
+    in:
+    - near-transfer
+    - far-transfer
+constraints:
+  transfer-requires-original-learning:
+    kind: normative
+    require:
+      slot: original_learning
+      in:
+      - secure
+    source:
+      anchor: Fitting the design to a situation
+      quote: A learner who cannot do the taught case unaided has nothing to transfer
+actions:
+  secure-original-learning:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - original_learning
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Before the first transfer item, the learner should do the taught task unaided and explain one step.
+    guard:
+      slot: original_learning
+      in:
+      - insecure
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Secure the original learning before asking for transfer.
+    next_observation: The learner does the taught task unaided and explains one step.
+  compare-varied-cases:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - case_variety
+      - original_learning
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Put the cases side by side and ask what corresponds and what is the same, then state the principle.
+    guard:
+      all:
+      - slot: original_learning
+        in:
+        - secure
+      - slot: case_variety
+        in:
+        - varied-contexts
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Teach each principle through at least two, preferably three, cases that differ in surface and share the structure.
+    evidence:
+    - claim: comparing-contrasting-cases-improves-learning
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: transfer_distance
+        in:
+        - near-transfer
+    - claim: encoding-variability-decontextualization-transfer
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: transfer_distance
+        in:
+        - near-transfer
+    next_observation: Ask the learner to name what the cases share and apply the principle to a changed case.
+  prompt-principle-and-critical-attributes:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    observation:
+      reads:
+      - assistance
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: Success with that hint shows that the learner can apply the principle, not that they can recognise when it
+          applies.
+    guard:
+      all:
+      - slot: original_learning
+        in:
+        - secure
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+        - procedure
+      - slot: assistance
+        in:
+        - hinted
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Name the critical attributes and where the structure does not apply.
+    next_observation: Give a pair of look-alike cases with different structures to sort and ask why the principle does not
+      fit.
+  retrieve-on-changed-items:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - original_learning
+      - assistance
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Practise retrieval on changed items, not the same ones.
+    guard:
+      all:
+      - slot: original_learning
+        in:
+        - secure
+      - slot: assistance
+        in:
+        - unassisted
+      - slot: transfer_distance
+        in:
+        - near-transfer
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Ask application and inference questions in a changed format rather than repeating the taught items.
+    evidence:
+    - claim: retrieval-practice-improves-transfer
+      marker: ~S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: transfer_distance
+        in:
+        - near-transfer
+    next_observation: Judge performance on an application or inference question in a changed format.
+  add-target-domain-cases:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: transfer_distance
+        in:
+        - far-transfer
+      - slot: original_learning
+        in:
+        - secure
+    source:
+      anchor: Fitting the design to a situation
+      quote: Add cases from the target domain itself rather than relying on transfer from another
+    evidence:
+    - claim: far-transfer-floor-effect-and-equal-time
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: transfer_distance
+        in:
+        - far-transfer
+    - claim: germane-load-gains-limited-to-identical-and-near-transfer-problems
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: transfer_distance
+        in:
+        - far-transfer
+    next_observation: Assess on representative target tasks after a delay.
+  keep-whole-task-visible:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - complex-skill
+      - slot: original_learning
+        in:
+        - secure
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Keep the whole task visible when the target is a complex skill.
+    next_observation: Observe an integrated task that keeps the structure of later performance.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Unaided performance on a new case at the stated distance and delay. A local transfer criterion, not a general transfer
+      certificate.
+    records:
+    - assistance: unassisted
+      transfer_distance: near-transfer
+    - assistance: unassisted
+      transfer_distance: far-transfer
+  continue:
+    kind: continue
+    asserts_criterion: false
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+  target-domain-route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Far-transfer results remain limited; teaching in the target domain is an alternate route.
+loop:
+  nontermination_possible: true
+  note: The page gives an arc and stage-transition criterion but does not state a general stopping rule for repeated transfer
+    probes.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move a learner on from one stage to the next when they solve two of three unprompted near cases in a new surface
+        form and can name the shared structure.
+  - kind: budget-or-consent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: a unit of about four to six sessions
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If learners cannot yet do the taught task, transfer items will only measure that.
+diagnoses:
+- observation: Solves the taught items, fails a new case with a different surface
+  rivals:
+  - Learning bound to the taught surface
+  - original learning shallower than it looked
+  - the new case also differs in structure
+  discriminating: Give a new case with the taught surface and new numbers, then one with a new surface and the same structure;
+    ask what the case is "like".
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a new case with the taught surface and new numbers, then one with a new surface and the same structure; ask
+      what the case is "like".
+- observation: Solves the new case only when told "this is like the earlier one"
+  rivals:
+  - Principle held but not retrieved spontaneously
+  - the hint gave away the method
+  discriminating: Give matched new cases with and without the hint, and one that looks like the earlier case but needs a different
+    principle.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give matched new cases with and without the hint, and one that looks like the earlier case but needs a different
+      principle.
+- observation: Applies the taught method to a case it does not fit
+  rivals:
+  - Surface similarity triggered it (negative transfer)
+  - critical attributes not learned
+  - only one method available
+  discriminating: Ask what would have to be true for the method to work here; give a pair of look-alike cases with different
+    structures to sort.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask what would have to be true for the method to work here; give a pair of look-alike cases with different structures
+      to sort.
+- observation: Transfers at the end of the unit, not a week later
+  rivals:
+  - Little consolidation
+  - the transfer item was close to practice items
+  - interference from later work
+  discriminating: Re-test with a fresh case at the delay and record all practice in between.
+  source:
+    anchor: Observation, state and explanation
+    quote: Re-test with a fresh case at the delay and record all practice in between.
+gaps:
+- 'No number of cases is settled: the page says "at least two, preferably three" and that "The number of cases is not settled."'
+- 'No session dose is established: the page calls the four-to-six-session arc "an untested proposal".'
+- No general criterion for moving on is established beyond the stated two-of-three near-case proposal.
+- Far-transfer evidence remains limited to the cited studies; the page says "far transfer stayed at floor where it was measured."
+- No claim tests varied-context instruction directly against single-context instruction with a transfer test.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a secure learner studies a principle through varied cases, then performs unassisted near-transfer
+    retrieval immediately in a classroom.'
+  values:
+    knowledge_type: principle
+    expertise: intermediate
+    transfer_distance: near-transfer
+    original_learning: secure
+    target_setting: classroom
+    delay: immediate
+    case_variety: varied-contexts
+    assistance: unassisted
+  expect:
+    secure-original-learning: excluded
+    compare-varied-cases: evidence-supported-in-scope
+    prompt-principle-and-critical-attributes: excluded
+    retrieve-on-changed-items: evidence-supported-in-scope
+    add-target-domain-cases: excluded
+    keep-whole-task-visible: excluded
+- id: far-transfer-brief
+  label: 'Invented opposing test brief: a secure advanced learner is expected to transfer a complex skill to a different domain
+    after a delay.'
+  values:
+    knowledge_type: complex-skill
+    expertise: advanced
+    transfer_distance: far-transfer
+    original_learning: secure
+    target_setting: workplace-clinical
+    delay: delayed
+    case_variety: varied-contexts
+    assistance: unassisted
+  expect:
+    secure-original-learning: excluded
+    compare-varied-cases: excluded
+    prompt-principle-and-critical-attributes: excluded
+    retrieve-on-changed-items: excluded
+    add-target-domain-cases: evidence-supported-in-scope
+    keep-whole-task-visible: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the learning state, transfer distance, knowledge type, setting, delay and assistance.
+  values: {}
+  expect:
+    secure-original-learning: elicit
+    compare-varied-cases: elicit
+    prompt-principle-and-critical-attributes: elicit
+    retrieve-on-changed-items: elicit
+    add-target-domain-cases: elicit
+    keep-whole-task-visible: elicit
+- id: insecure-brief
+  label: 'Invented test brief: the learner cannot yet do the taught task unaided before transfer is requested.'
+  values:
+    knowledge_type: procedure
+    expertise: novice
+    transfer_distance: near-transfer
+    original_learning: insecure
+    target_setting: classroom
+    delay: immediate
+    case_variety: single-context
+    assistance: hinted
+  expect:
+    secure-original-learning: refuse
+    compare-varied-cases: refuse
+    prompt-principle-and-critical-attributes: refuse
+    retrieve-on-changed-items: refuse
+    add-target-domain-cases: refuse
+    keep-whole-task-visible: refuse
+criterion:
+  match:
+  - transfer_distance
+  - delay
+  - assistance
+  values:
+    assistance:
+    - unassisted
+  source:
+    anchor: Objective and learner-valued goal
+    quote: The designer's objective is usually unaided performance on a new case of a stated kind (near or far), with stated
+      aids, at a stated delay.

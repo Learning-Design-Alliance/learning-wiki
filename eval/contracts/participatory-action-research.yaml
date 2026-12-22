@@ -1,0 +1,606 @@
+# Contract view of patterns/participatory-action-research.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: participatory-action-research
+view: pattern/participatory-action-research
+role: operation
+revision: 026757b3e036c761ee14decfadb6d058c645f0d4
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: What youth can already do and say about research
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: age
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Youth have little research experience (`novice`)
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, after-school, community site)
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - short-unit
+    - standard-unit
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: one unit of about 10–14 weeks with one or two sessions a week
+  adult_time:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - available
+    - unavailable
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: who the adult allies are and how much time they have
+  issue:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - youth-selected
+    - adult-selected
+    - unspecified
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask youth which issue matters to them and why
+  valued_success:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - stated
+    - unstated
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: what change they would count as success
+  audience_power:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - willing-and-able
+    - willing-not-able
+    - absent
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that someone with power over the issue is willing to receive the findings.
+  objective:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - research-skills
+    - local-issue-understanding
+    - civic-agency
+    - community-change
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What the unit is for: research skills, understanding a local issue, civic agency, a specific school or community
+        change.'
+  outcome_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Record the horizon (`immediate` at unit end, or `delayed`).
+  voice_status:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    local: true
+    domain:
+    - speaks-up
+    - quiet
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: who rarely speaks in group decisions
+  group_values:
+    dimension: diagnosis
+    premise: observation
+    field: rival_explanations
+    local: true
+    domain:
+    - aligned
+    - conflicting
+    - unknown
+    source:
+      anchor: Choosing configurations from evidence
+      quote: Plan for varied purposes and for unresolved disagreement.
+  agenda_source:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - adult-led
+    - shared
+    - youth-led
+    source:
+      anchor: Sequence and conditional policy
+      quote: Late, they act as advisors and door-openers to decision-makers while youth lead the sessions.
+entry:
+  all:
+  - slot: issue
+    in:
+    - youth-selected
+    - adult-selected
+  - slot: audience_power
+    in:
+    - willing-and-able
+  - slot: adult_time
+    in:
+    - available
+constraints:
+  real-issue:
+    kind: normative
+    require:
+      slot: issue
+      in:
+      - youth-selected
+      - adult-selected
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to a unit with a real issue, a willing audience and adult allies with time to coach.
+  willing-audience:
+    kind: normative
+    require:
+      slot: audience_power
+      in:
+      - willing-and-able
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Without that, the action phase has nothing to work on.
+  adult-allies:
+    kind: normative
+    require:
+      slot: adult_time
+      in:
+      - available
+    source:
+      anchor: Elements and limits
+      quote: adult allies with time to coach
+  not-consultation:
+    kind: normative
+    require:
+      slot: issue
+      in:
+      - youth-selected
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A request that only wants student opinions collected is a consultation brief, not this pattern.
+actions:
+  establish-design-brief:
+    status: untested
+    roles:
+    - informational
+    - evidential
+    observation:
+      reads:
+      - learner_start
+      - voice_status
+      when: before
+      reactive: false
+      source:
+        anchor: 'Inputs: establish the design brief'
+        quote: Preserve unknowns rather than labelling learners `novice` or "disengaged".
+    guard:
+      all:
+      - slot: issue
+        in:
+        - youth-selected
+        - adult-selected
+      - slot: objective
+        in:
+        - research-skills
+        - local-issue-understanding
+        - civic-agency
+        - community-change
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask for them before prescribing the issue, phase lengths or an expected change.
+    next_observation: A short drawing or flowchart of "how we would find out" made alone.
+  phased-inquiry-cycle:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - learner_start
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Record each learner's starting flowchart or explanation of the research process
+    guard:
+      all:
+      - slot: objective
+        in:
+        - research-skills
+        - local-issue-understanding
+        - civic-agency
+        - community-change
+      - slot: duration
+        in:
+        - short-unit
+        - standard-unit
+    source:
+      anchor: Choosing configurations from evidence
+      quote: These support a phased structure in which data collection is followed by interpretation.
+    evidence:
+    - claim: five-general-inquiry-phases-identified
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: objective
+        in:
+        - research-skills
+        - local-issue-understanding
+    - claim: investigation-exploration-experimentation-data-interpretation
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: objective
+        in:
+        - research-skills
+        - local-issue-understanding
+    next_observation: The questions youth wrote, the data and analyses they produced, and a pre/post individual measure such
+      as a flowchart of the research process.
+  bring-youth-into-data-analysis:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - agenda_source
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Later, youth analyze first and adults ask what else could explain the pattern.
+    guard:
+      all:
+      - slot: agenda_source
+        in:
+        - shared
+        - youth-led
+      - slot: objective
+        in:
+        - research-skills
+        - local-issue-understanding
+        - civic-agency
+        - community-change
+    source:
+      anchor: Choosing configurations from evidence
+      quote: This supports bringing youth into analysis and sharing
+    evidence:
+    - claim: students-as-partners-in-data-use
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: objective
+        in:
+        - research-skills
+        - local-issue-understanding
+    next_observation: Ask youth what each chart or quote means for the cause of the issue.
+  preserve-competing-framings:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - group_values
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask each to state what they value about the issue and what they would change
+    guard:
+      slot: group_values
+      in:
+      - conflicting
+    source:
+      anchor: Sequence and conditional policy
+      quote: Allow competing framings to stay visible in the report, or pursue parallel actions.
+    evidence:
+    - claim: differing-values-no-agreed-environmental-decision
+      marker: -M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: group_values
+        in:
+        - conflicting
+    next_observation: Record whether the group retains more than one framing or action.
+  collect-written-voice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - voice_status
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Compare written, anonymous input with what is said aloud
+    guard:
+      slot: voice_status
+      in:
+      - quiet
+    source:
+      anchor: Fitting the design to a situation
+      quote: Collect issue and question choices in writing first and give youth the agenda
+    evidence:
+    - claim: student-voice-reluctance-power-structure
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: voice_status
+        in:
+        - quiet
+    next_observation: Compare written, anonymous input with what is said aloud.
+  shift-adult-support:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - agenda_source
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Adult support changes across the unit.
+    guard:
+      all:
+      - slot: agenda_source
+        in:
+        - adult-led
+        - shared
+      - slot: duration
+        in:
+        - standard-unit
+    source:
+      anchor: Sequence and conditional policy
+      quote: Early, adults model methods, offer a short menu of issues and set the agenda.
+    next_observation: Count agenda items by source in session notes.
+  take-action:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - audience_power
+      - valued_success
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Plan a check on whether the action happened and what followed.
+    guard:
+      all:
+      - slot: audience_power
+        in:
+        - willing-and-able
+      - slot: valued_success
+        in:
+        - stated
+    source:
+      anchor: Sequence and conditional policy
+      quote: Youth plan and carry out actions and advocate for change.
+    next_observation: Ask decision-makers what they heard and what they can change; ask youth what they planned next.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local outcome record, not certification that participation was genuine.
+    records:
+    - outcome_horizon: immediate
+  continue-cycle:
+    kind: continue
+    asserts_criterion: false
+    note: Return to earlier phases when the data do not answer the question.
+  unresolved-disagreement:
+    kind: alternate_route
+    asserts_criterion: false
+    note: No agreed action may be an honest outcome rather than a failure of the design.
+  no-audience:
+    kind: decline
+    asserts_criterion: false
+    note: The pattern does not suit settings where no one can act on the findings.
+  unknown-outcome:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: Expect to return to phases 2–3 when the data do not answer the question.
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Plan a check on whether the action happened and what followed.
+  note: The page gives no complete stop rule for every cycle; it states that phases 2–3 may be revisited.
+diagnoses:
+- observation: Issue and questions match what adults suggested; youth shrug when asked why
+  rivals:
+  - deference
+  - indifference
+  - real agreement
+  discriminating: Check the log of who proposed each; ask youth privately which question they care most about
+  source:
+    anchor: Sequence and conditional policy
+    quote: Quiet agreement may be deference, indifference or real agreement; one probe cannot say which.
+- observation: Youth do not voice opinions in group decisions
+  rivals:
+  - power
+  - habit
+  - language
+  discriminating: Compare written, anonymous input with what is said aloud
+  source:
+    anchor: Sequence and conditional policy
+    quote: The cause (power, habit, language) is not known.
+gaps:
+- The dose and support schedule below are **untested proposals**.
+- No claim in this wiki tests the effect of the whole cycle, of the adult-to-youth shift in support, of any phase length,
+  or of acting on findings, on youth learning or on the issue.
+- The page gives no threshold for deciding that participation was genuine.
+- The page gives no complete stop rule for the full cycle.
+- The page does not specify a required group size, number of adult hours, or number of sessions beyond the proposed unit schedule.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a classroom unit with a youth-selected issue, willing decision-makers, available adult allies,
+    a standard duration, and conflicting group values.'
+  values:
+    learner_start: novice
+    population_band: pre-k-12
+    expertise: novice
+    setting: classroom
+    duration: standard-unit
+    adult_time: available
+    issue: youth-selected
+    valued_success: stated
+    audience_power: willing-and-able
+    objective: research-skills
+    outcome_horizon: immediate
+    voice_status: speaks-up
+    group_values: conflicting
+    agenda_source: adult-led
+  expect:
+    establish-design-brief: untested-default
+    phased-inquiry-cycle: extrapolated
+    bring-youth-into-data-analysis: excluded
+    preserve-competing-framings: evidence-supported-in-scope
+    collect-written-voice: excluded
+    shift-adult-support: untested-default
+    take-action: untested-default
+- id: adult-selected-opposing-brief
+  label: 'Invented opposing test brief: adults select the issue and only want student views gathered for adults to act on.'
+  values:
+    learner_start: unknown
+    population_band: pre-k-12
+    expertise: intermediate
+    setting: classroom
+    duration: standard-unit
+    adult_time: available
+    issue: adult-selected
+    valued_success: stated
+    audience_power: willing-and-able
+    objective: community-change
+    outcome_horizon: immediate
+    voice_status: quiet
+    group_values: aligned
+    agenda_source: adult-led
+  expect:
+    establish-design-brief: refuse
+    phased-inquiry-cycle: refuse
+    bring-youth-into-data-analysis: refuse
+    preserve-competing-framings: refuse
+    collect-written-voice: refuse
+    shift-adult-support: refuse
+    take-action: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the issue, audience, adult time, objective, learner starting observation, duration
+    and outcome horizon.
+  values: {}
+  expect:
+    establish-design-brief: elicit
+    phased-inquiry-cycle: elicit
+    bring-youth-into-data-analysis: elicit
+    preserve-competing-framings: elicit
+    collect-written-voice: elicit
+    shift-adult-support: elicit
+    take-action: elicit
+criterion:
+  match:
+  - objective
+  - outcome_horizon
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: These need different observations.

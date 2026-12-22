@@ -1,0 +1,551 @@
+# Contract view of patterns/experience-with-languaging-activities.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: experience-with-languaging-activities
+view: pattern/experience-with-languaging-activities
+role: operation
+revision: ce14a05983af56836a157e9c81b73eaf6cd11436
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  experience_bounded:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - bounded
+    - unbounded
+    source:
+      anchor: Sequence and conditional policy
+      quote: Choose a bounded experience and name the content idea.
+  content_idea_named:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - principle
+    - procedure
+    - verbal-association
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: which one or two content ideas the "what have you learned" answers should reach
+  learner_can_make_sense:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Fitting the design to a situation
+      quote: whether learners can already make sense of the experience or text
+  content_prompt:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - specific
+    - generic
+    source:
+      anchor: Sequence and conditional policy
+      quote: with a content-specific prompt ("What does this show about how X causes Y?"), not a generic one ("What did you
+        learn today?")
+  content_answer_checked:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - checked
+    - unchecked
+    source:
+      anchor: Sequence and conditional policy
+      quote: The teacher or a model answer checks it against the criterion named in step 1, and corrects it.
+  question_generation_support:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - modelled-and-prompted
+    - unsupported
+    source:
+      anchor: Sequence and conditional policy
+      quote: Early on, give stems ("Why does…?", "What would happen if…?", "How does this connect to…?")
+  answer_mode:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - written
+    - spoken
+    - typed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether answers are spoken, written or typed
+  outcome_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: immediate or `delayed`
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-self-paced`, `online-instructor-led`, `workplace-clinical`)
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Adults in work settings (`adult-workplace`, `workplace-clinical`)
+  learner_expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `novice` in the content, or the text is hard for them
+  facilitator_available:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - teacher-present
+    - no-teacher
+    source:
+      anchor: Fitting the design to a situation
+      quote: whether the "what have you learned" prompt can be made content-specific, and who checks it
+constraints:
+  checked-content-criterion:
+    kind: normative
+    require:
+      slot: content_answer_checked
+      in:
+      - checked
+    source:
+      anchor: Choosing configurations from evidence
+      quote: Make the "what have you learned" prompt specific and checked.
+  named-content-idea:
+    kind: normative
+    require:
+      slot: content_idea_named
+      in:
+      - concept
+      - principle
+      - procedure
+      - verbal-association
+    source:
+      anchor: Sequence and conditional policy
+      quote: Write down the one or two ideas the "what have you learned" answers must reach, so the routine has a criterion.
+actions:
+  bounded-experience-with-criterion:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: experience_bounded
+        in:
+        - bounded
+      - slot: content_idea_named
+        in:
+        - concept
+        - principle
+        - procedure
+        - verbal-association
+    source:
+      anchor: Sequence and conditional policy
+      quote: A passage of one to three pages, a 5–10 minute demonstration or video, a single lab result or one work incident.
+    next_observation: Record whether the learner's account of what they read or saw matches the source.
+  checked-account:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_can_make_sense
+      - learner_expertise
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Each learner gives a short account (2–3 sentences, 2–3 minutes), then checks it against the source with a partner
+          or the text.
+    guard:
+      all:
+      - slot: experience_bounded
+        in:
+        - bounded
+      - slot: learner_can_make_sense
+        in:
+        - true
+    source:
+      anchor: Sequence and conditional policy
+      quote: So the account is only useful if the next steps use it and correct it.
+    evidence:
+    - claim: activation-improves-learning
+      marker: ~S
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: learner_expertise
+        in:
+        - novice
+        - intermediate
+        - advanced
+        - mixed
+        - '?'
+    - claim: prior-knowledge-activation-little-effect-on-retention
+      marker: ~M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: outcome_horizon
+        in:
+        - delayed
+    next_observation: Record whether the account matches the source and whether later steps use and correct it.
+  content-specific-reflection:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - content_prompt
+      - content_answer_checked
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: The teacher or a model answer checks it against the criterion named in step 1, and corrects it.
+    guard:
+      all:
+      - slot: content_prompt
+        in:
+        - specific
+      - slot: content_answer_checked
+        in:
+        - checked
+      - slot: content_idea_named
+        in:
+        - concept
+        - principle
+    source:
+      anchor: Choosing configurations from evidence
+      quote: Make the "what have you learned" prompt specific and checked.
+    evidence:
+    - claim: reflective-practice-improves-outcomes-when-structured
+      marker: +S
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome_horizon
+        in:
+        - immediate
+        - delayed
+    - claim: guided-reflection-yields-more-higher-order-paragraphs-than-free
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: answer_mode
+        in:
+        - written
+    - claim: writing-to-learn-improves-understanding
+      marker: +S
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: answer_mode
+        in:
+        - written
+    next_observation: Record whether the learned answer reaches the named idea and whether it was corrected.
+  generated-question-with-stems:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - question_generation_support
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Each learner writes one question they cannot yet answer (1–2 minutes).
+    guard:
+      all:
+      - slot: question_generation_support
+        in:
+        - modelled-and-prompted
+      - slot: content_idea_named
+        in:
+        - concept
+        - principle
+        - procedure
+        - verbal-association
+    source:
+      anchor: Sequence and conditional policy
+      quote: Early on, give stems ("Why does…?", "What would happen if…?", "How does this connect to…?")
+    evidence:
+    - claim: self-questioning-improves-comprehension
+      marker: +S
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: Record whether the learner's question is answerable from the next source.
+  model-and-correct-novice:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - novice
+      - slot: learner_can_make_sense
+        in:
+        - false
+    source:
+      anchor: Fitting the design to a situation
+      quote: Give the meaning of key terms and the gist first; make step 2 a checked account (compare with the text) rather
+        than free recall
+    next_observation: Record whether the learner can say in one sentence what the experience showed.
+  utility-response:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: content_idea_named
+        in:
+        - concept
+        - principle
+      - slot: answer_mode
+        in:
+        - written
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Weight step 3 towards usefulness: "How could this matter to you or to people you know?", two sentences, ungraded.'
+    evidence:
+    - claim: task-value-increases-motivation-and-engagement
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome_horizon
+        in:
+        - immediate
+    next_observation: Record the personal response offered and preserve the learner's stated purpose.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The step 4 answer reaches the named content idea on the local check; this is not a claim about the four-question
+      routine as a whole.
+    records:
+    - content_prompt: specific
+      content_answer_checked: checked
+  continue_to_next_source:
+    kind: continue
+    asserts_criterion: false
+    note: The learner writes one question they cannot yet answer and carries it into the next session.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+  declined_personal_response:
+    kind: decline
+    asserts_criterion: false
+    note: If the topic is sensitive or they decline, make this step private or skip it; do not grade it.
+loop:
+  budget_slot: outcome_horizon
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Move on (drop a stem, or let a step go implicit) when a learner's "learned" answer states the named content idea
+        accurately on two consecutive sessions and their "what more" question is answerable from the next source.
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: collect the questions and open the next session with two or three of them, answered from the next experience
+        or text.
+  note: The page specifies a proposed progression across sessions, but states that every dose, fading step and move-on rule
+    is an untested proposal.
+diagnoses:
+- observation: The "What have you learned?" answer is a retelling of the experience.
+  rivals:
+  - the prompt was too generic
+  - the content may not be visible in the experience to the learner
+  - the learner needs the content taught first
+  discriminating: Ask "What does that show about [the named idea]?" If they can then state the idea, switch to a content-specific
+    stem; if they cannot, give the idea directly and ask them to find it in the experience.
+  source:
+    anchor: Sequence and conditional policy
+    quote: 'If they can then state the idea, the prompt was too generic: switch to a content-specific stem. If they cannot,
+      the content may not be visible in the experience to them: give the idea directly and ask them to find it in the experience.'
+- observation: A confident "learned" answer is wrong.
+  rivals:
+  - the answer comes from prior belief rather than the source
+  - the learner cannot point to the relevant part of the text or experience
+  - the answer was copied
+  discriminating: Ask for the part of the text or experience that shows it, then ask for a revised answer.
+  source:
+    anchor: Sequence and conditional policy
+    quote: 'If they cannot point to it, the answer may come from prior belief rather than the source: correct it directly
+      and ask for a revised answer'
+- observation: '"What more" questions are trivial or unanswerable.'
+  rivals:
+  - question generation needs longer use of stems
+  - the learner has not seen modelled question generation
+  - the question is not connected to the next source
+  discriminating: Ask which of three stems their question fits, or show two contrasting learner questions and ask which would
+    teach more.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Keep stems longer and model question generation again; the self-questioning claim's reviews used modelled and prompted
+      question generation.
+gaps:
+- The page does not define the point below which the activity becomes an ordinary reading or language-arts exercise.
+- The page does not test the routine as a whole against reading or discussion without the question sequence.
+- Every dose, fading step and move-on rule is an untested proposal.
+- The page gives no general threshold for the content check beyond stating that answers should reach the named content idea.
+- The page does not state how much facilitator time is sufficient to read answers.
+- The page does not measure the time cost of the routine.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a postsecondary classroom uses a bounded experience, a specific checked prompt for a concept,
+    written answers, modelled question generation, and a delayed outcome.'
+  values:
+    experience_bounded: bounded
+    content_idea_named: concept
+    learner_can_make_sense: true
+    content_prompt: specific
+    content_answer_checked: checked
+    question_generation_support: modelled-and-prompted
+    answer_mode: written
+    outcome_horizon: delayed
+    setting: classroom
+    population_band: postsecondary
+    learner_expertise: intermediate
+    facilitator_available: teacher-present
+  expect:
+    bounded-experience-with-criterion: untested-default
+    checked-account: evidence-supported-in-scope
+    content-specific-reflection: evidence-supported-in-scope
+    generated-question-with-stems: extrapolated
+    model-and-correct-novice: excluded
+    utility-response: extrapolated
+- id: generic-unchecked-brief
+  label: 'Invented opposing test brief: a bounded experience is followed by a generic, unchecked prompt and unsupported question
+    generation.'
+  values:
+    experience_bounded: bounded
+    content_idea_named: concept
+    learner_can_make_sense: true
+    content_prompt: generic
+    content_answer_checked: unchecked
+    question_generation_support: unsupported
+    answer_mode: spoken
+    outcome_horizon: immediate
+    setting: classroom
+    population_band: postsecondary
+    learner_expertise: intermediate
+    facilitator_available: teacher-present
+  expect:
+    bounded-experience-with-criterion: refuse
+    checked-account: refuse
+    content-specific-reflection: refuse
+    generated-question-with-stems: refuse
+    model-and-correct-novice: refuse
+    utility-response: refuse
+- id: novice-brief
+  label: 'Invented test brief: novice learners cannot yet make sense of the experience, so key terms and gist are supplied
+    before a checked account.'
+  values:
+    experience_bounded: bounded
+    content_idea_named: principle
+    learner_can_make_sense: false
+    content_prompt: specific
+    content_answer_checked: checked
+    question_generation_support: modelled-and-prompted
+    answer_mode: written
+    outcome_horizon: immediate
+    setting: classroom
+    population_band: pre-k-12
+    learner_expertise: novice
+    facilitator_available: teacher-present
+  expect:
+    bounded-experience-with-criterion: untested-default
+    checked-account: excluded
+    content-specific-reflection: evidence-supported-in-scope
+    generated-question-with-stems: evidence-supported-in-scope
+    model-and-correct-novice: untested-default
+    utility-response: evidence-supported-in-scope
+- id: withheld-brief
+  label: Invented test brief withholding the experience, content idea, learner sense-making, prompt, checking, question support,
+    mode and horizon.
+  values: {}
+  expect:
+    bounded-experience-with-criterion: elicit
+    checked-account: elicit
+    content-specific-reflection: elicit
+    generated-question-with-stems: elicit
+    model-and-correct-novice: elicit
+    utility-response: elicit
+criterion:
+  match:
+  - content_idea_named
+  - content_prompt
+  - content_answer_checked
+  source:
+    anchor: Sequence and conditional policy
+    quote: The teacher or a model answer checks it against the criterion named in step 1, and corrects it.

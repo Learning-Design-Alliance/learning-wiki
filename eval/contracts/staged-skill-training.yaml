@@ -1,0 +1,519 @@
+# Contract view of patterns/staged-skill-training.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: staged-skill-training
+view: pattern/staged-skill-training
+role: operation
+revision: 7a7da45e84288e5be1323f912f534a58c9530064
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - below-standard
+    - at-standard
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What each learner can do on the skill now: a pre-training checklist attempt on the trainer is the cheapest observation.'
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`novice` learners, a complex multi-step `procedure`'
+  skill_complexity:
+    dimension: goal
+    premise: context
+    field: element_interactivity
+    domain:
+    - low
+    - high
+    source:
+      anchor: Fitting the design to a situation
+      quote: what the skill is and how complex (few steps or many, risk to patients)
+  checklist:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - exists
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that a checklist of observable steps exists for the skill; the Prove phase needs one, and without it the
+        sequence cannot be gated.
+  passing_standard:
+    dimension: outcome
+    premise: choice
+    field: score_range
+    local: true
+    domain:
+    - fixed
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Fix the passing standard before training starts.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - workplace-clinical
+    - online-self-paced
+    - online-instructor-led
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `workplace`, `online-self-paced`, `online-instructor-led`)
+  real_case_access:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Fitting the design to a situation
+      quote: what real-case access and supervision exist
+  outcome_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate`, weeks, months)
+  goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - safe-performance
+    - credential
+    - retention
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask what learners want from the training (independence on the ward, a credential, less fear of harming a patient)
+        and why.
+entry:
+  all:
+  - slot: checklist
+    in:
+    - exists
+  - slot: passing_standard
+    in:
+    - fixed
+constraints:
+  observable-checklist:
+    kind: normative
+    require:
+      slot: checklist
+      in:
+      - exists
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: without it the sequence cannot be gated
+  fixed-standard:
+    kind: normative
+    require:
+      slot: passing_standard
+      in:
+      - fixed
+    source:
+      anchor: Sequence and conditional policy
+      quote: scored against a minimum passing standard set in advance
+actions:
+  practice-with-checklist-feedback:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_start
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Keep every attempt scored against the checklist so the trend is visible.
+    guard:
+      all:
+      - slot: checklist
+        in:
+        - exists
+      - slot: learner_start
+        in:
+        - below-standard
+        - at-standard
+    source:
+      anchor: Sequence and conditional policy
+      quote: Use [Simulation](../elements/simulation.md) on a task trainer or simulator, with the checklist as the feedback
+        frame.
+    evidence:
+    - claim: bpsl-immediate-checklist-superiority
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome_horizon
+        in:
+        - immediate
+    - claim: bpsl-faster-performance-time
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome_horizon
+        in:
+        - immediate
+    - claim: bpsl-more-competent-global-rating
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome_horizon
+        in:
+        - immediate
+    next_observation: Keep every attempt scored against the checklist so the trend is visible.
+  complex-substep-demonstration:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: skill_complexity
+        in:
+        - high
+      - slot: expertise
+        in:
+        - novice
+        - intermediate
+    source:
+      anchor: Sequence and conditional policy
+      quote: Demonstrate the more complex sub-steps separately, since that is where one demonstration format showed an advantage
+        (see below).
+    evidence:
+    - claim: video-4-step-complex-subparts-item-analysis
+      marker: ~M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: skill_complexity
+        in:
+        - high
+    next_observation: Compare checklist item scores across learners to see whether the failures cluster.
+  fixed-standard-prove:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - checklist
+      - passing_standard
+      - learner_start
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: A learner below the standard returns to Practice on the failed items and retests; do not lower the standard
+          for the individual.
+    guard:
+      all:
+      - slot: checklist
+        in:
+        - exists
+      - slot: passing_standard
+        in:
+        - fixed
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Use [Performance-Based Assessment](../elements/performance-based-assessment.md): a checklist-based performance
+        with no coaching, scored against a minimum passing standard set in advance.'
+    evidence:
+    - claim: sbml-cricothyrotomy-mastery-standard-attainment
+      marker: +W
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: goal
+        in:
+        - safe-performance
+        - credential
+    next_observation: Record the number of attempts to pass.
+  supervised-real-case:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - real_case_access
+      - checklist
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: lower the level only on observed performance against the same checklist
+    guard:
+      all:
+      - slot: real_case_access
+        in:
+        - available
+      - slot: checklist
+        in:
+        - exists
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Do: perform on real cases under supervision.'
+    evidence:
+    - claim: skills-lab-transfer-to-clinical-practice
+      marker: +W
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - workplace-clinical
+    - claim: cadaver-training-reduced-sl-cricothyroidotomy
+      marker: +W
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - workplace-clinical
+    next_observation: Compare the supervisor's observations with the checklist; ask which conditions differed (patient, time
+      pressure, equipment).
+  periodic-refreshers:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - outcome_horizon
+      - checklist
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Score the refresher on the original checklist and see which items dropped.
+    guard:
+      all:
+      - slot: checklist
+        in:
+        - exists
+      - slot: outcome_horizon
+        in:
+        - delayed
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Maintain: schedule refreshers. Use [Spaced Repetition](../elements/spaced-repetition.md): a short unassisted
+        checklist attempt on the trainer at planned intervals, with practice on whatever has slipped.'
+    evidence:
+    - claim: skill-decline-nearly-all-students
+      marker: ~M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome_horizon
+        in:
+        - delayed
+    - claim: practice-based-vad-training-superior-retention
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome_horizon
+        in:
+        - delayed
+    next_observation: Score the refresher on the original checklist and see which items dropped.
+  revise-plateaued-practice:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - learner_start
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Repeated attempts but scores plateau below the standard
+    guard:
+      all:
+      - slot: learner_start
+        in:
+        - below-standard
+      - slot: checklist
+        in:
+        - exists
+    source:
+      anchor: Sequence and conditional policy
+      quote: Change the feedback or add a part-task drill for that step rather than adding more identical repetitions.
+    next_observation: Ask the learner to talk through that step.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Passed a checklist-based performance against the fixed local standard. The page says not to use completion of every
+      step to certify competence.
+    records:
+    - checklist: exists
+      passing_standard: fixed
+  return-to-practice:
+    kind: continue
+    asserts_criterion: false
+    note: A learner below the standard returns to Practice on the failed items and retests.
+  supervised-performance:
+    kind: continue
+    asserts_criterion: false
+    note: Perform on real cases under supervision.
+  maintenance-recheck:
+    kind: continue
+    asserts_criterion: false
+    note: Schedule periodic refresher practice to retain proficiency.
+  no-real-case-route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Where the real setting is not available, a cadaver or high-fidelity model is a stand-in; record that it is a stand-in.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  budget_slot: learner_start
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: scored against a minimum passing standard set in advance
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: A learner below the standard returns to Practice on the failed items and retests
+  note: The dose and branching policy below is an untested design proposal.
+diagnoses:
+- observation: Learners watch the demonstration but fail the same sub-steps in Practice
+  rivals:
+  - the demonstration format is inadequate for complex sub-steps
+  - the failure is concentrated in a particular checklist item
+  - the learner lacks prerequisite knowledge
+  discriminating: Compare checklist item scores across learners to see whether the failures cluster.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare checklist item scores across learners to see whether the failures cluster.
+- observation: Passes Prove on the trainer but performs poorly on real cases
+  rivals:
+  - patient, time pressure or equipment conditions differed
+  - the trainer assessment overstated transfer
+  - the supervision level was lowered too early
+  discriminating: Compare the supervisor's observations with the checklist; ask which conditions differed (patient, time pressure,
+    equipment).
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare the supervisor's observations with the checklist; ask which conditions differed (patient, time pressure,
+      equipment).
+- observation: Refresher scores fall below the standard
+  rivals:
+  - decay is concentrated in particular items
+  - the whole skill has declined
+  - the refresher conditions differ from the original assessment
+  discriminating: Score the refresher on the original checklist and see which items dropped.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Score the refresher on the original checklist and see which items dropped.
+gaps:
+- No claim in this wiki tests the six-step sequence as a whole, or the ordering of its phases.
+- No claim in this wiki tests a duration, number of repetitions or refresher interval for any phase.
+- No claim in this wiki tests the supervision step-down rule.
+- The page does not prescribe a passing score, session count or refresher interval.
+- No claim in this wiki tests the full sequence outside clinical training or on skills with no checklist.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a novice learner training on a complex workplace procedure with a checklist, fixed standard,
+    real-case access and a delayed retention goal.'
+  values:
+    learner_start: below-standard
+    expertise: novice
+    skill_complexity: high
+    checklist: exists
+    passing_standard: fixed
+    setting: workplace-clinical
+    real_case_access: available
+    outcome_horizon: delayed
+    goal: safe-performance
+  expect:
+    practice-with-checklist-feedback: extrapolated
+    complex-substep-demonstration: evidence-supported-in-scope
+    fixed-standard-prove: evidence-supported-in-scope
+    supervised-real-case: evidence-supported-in-scope
+    periodic-refreshers: evidence-supported-in-scope
+    revise-plateaued-practice: untested-default
+- id: simple-opposing-brief
+  label: 'Invented opposing test brief: an advanced learner practising a simple classroom skill with no real-case access and
+    an immediate outcome.'
+  values:
+    learner_start: at-standard
+    expertise: advanced
+    skill_complexity: low
+    checklist: exists
+    passing_standard: fixed
+    setting: classroom
+    real_case_access: unavailable
+    outcome_horizon: immediate
+    goal: credential
+  expect:
+    practice-with-checklist-feedback: evidence-supported-in-scope
+    complex-substep-demonstration: excluded
+    fixed-standard-prove: evidence-supported-in-scope
+    supervised-real-case: excluded
+    periodic-refreshers: excluded
+    revise-plateaued-practice: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner observation, expertise, complexity, checklist, standard, setting, access
+    and outcome.
+  values: {}
+  expect:
+    practice-with-checklist-feedback: elicit
+    complex-substep-demonstration: elicit
+    fixed-standard-prove: elicit
+    supervised-real-case: elicit
+    periodic-refreshers: elicit
+    revise-plateaued-practice: elicit
+criterion:
+  match:
+  - checklist
+  - passing_standard
+  - outcome_horizon
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: a checklist score by a trained rater, a global rating, time to complete, assistance needed, supervision level on
+      real cases, and the horizon (`immediate`, weeks, months). Fix the passing standard before training starts.

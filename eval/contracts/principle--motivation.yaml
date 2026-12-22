@@ -1,0 +1,552 @@
+# Contract view of principles/motivation.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--motivation
+view: principle/motivation
+role: principle
+revision: ae7956395536261f580c42254628f0df6e7c63dd
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  component_low:
+    dimension: diagnosis
+    premise: observation
+    field: rival_explanations
+    local: true
+    domain:
+    - expectancy
+    - value
+    - ownership
+    - belonging
+    - unidentified
+    source:
+      anchor: Conditional relationship
+      quote: the component that is low for this learner on this task
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `novice` on the task and withdraw after early failure
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: First year of college, a new school, or learners from groups who are often told they do not belong
+  participation:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - voluntary
+    - required
+    source:
+      anchor: Fitting the design to a situation
+      quote: Whether taking part is voluntary
+  target_learning:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - metacognitive-strategy
+    - attitude-motivation
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: a task that requires thinking with the target
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - general-achievement
+    - motivation-affect
+    - persistence
+    - learning-time
+    source:
+      anchor: Conditional relationship
+      quote: Raised motivation is expected to raise learning of the target (`immediate-performance`, `general-achievement`)
+  outcome_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: only on the horizon the effort lasts
+  behaviour_observed:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - starts
+    - stops
+    - finishes
+    - returns
+    - unknown
+    source:
+      anchor: Observation, state and explanation
+      quote: whether and when a learner starts, how long they continue after a difficulty, whether they finish, whether they
+        return to optional work
+  probe_learning:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - rises
+    - unchanged
+    - unknown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Record the behaviour from step 1 and a short probe of the target.
+constraints:
+  matched-component:
+    kind: normative
+    require:
+      all:
+      - slot: component_low
+        in:
+        - expectancy
+        - value
+        - ownership
+        - belonging
+    source:
+      anchor: Conditional relationship
+      quote: A move aimed at the wrong component is expected to do little
+  effort-through-thinking:
+    kind: normative
+    require:
+      all:
+      - slot: target_learning
+        in:
+        - verbal-association
+        - concept
+        - procedure
+        - principle
+        - complex-skill
+        - metacognitive-strategy
+        - attitude-motivation
+    source:
+      anchor: Conditional relationship
+      quote: only when the extra effort goes into a task that requires thinking with the target
+actions:
+  diagnose-low-component:
+    status: untested
+    roles:
+    - informational
+    - evidential
+    observation:
+      reads:
+      - behaviour_observed
+      - component_low
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: 'If unstated, ask: what does the learner do when the task starts, and what do they say when asked why they
+          stopped or why they did it at all?'
+    guard:
+      slot: component_low
+      in:
+      - unidentified
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Find which component is low before changing anything.
+    next_observation: Ask the four short questions, compare the confidence answer with the attempt, and record one behaviour.
+  repair-expectancy:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - component_low
+      - behaviour_observed
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Start with an item the learner can complete with the help available
+    guard:
+      all:
+      - slot: component_low
+        in:
+        - expectancy
+      - slot: expertise
+        in:
+        - novice
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If expectancy is low, arrange success the learner can own.
+    evidence:
+    - claim: process-goals-outperform-outcome-goals-for-novices
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    - claim: self-efficacy-predicts-academic-persistence
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - persistence
+    - claim: feedback-praise-reduces-learning
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: component_low
+        in:
+        - expectancy
+    next_observation: Compare the learner's confidence answer with the attempt and record whether the learner continues after
+      difficulty.
+  repair-value:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - component_low
+      - participation
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Then ask each learner to write two or three sentences on how it connects to something they want
+    guard:
+      all:
+      - slot: component_low
+        in:
+        - value
+      - slot: participation
+        in:
+        - required
+        - voluntary
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If value is low, make the reason visible, let the learner make the connection, and lower the cost.
+    evidence:
+    - claim: task-value-increases-motivation-and-engagement
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - motivation-affect
+    - claim: interesting-science-instruction-associated-emotional-engagement
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - motivation-affect
+    next_observation: Record whether the learner starts, finishes, or returns to optional work.
+  repair-ownership:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - component_low
+      - participation
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Offer two or three options for topic, product or order, all aimed at the same objective
+    guard:
+      all:
+      - slot: component_low
+        in:
+        - ownership
+      - slot: participation
+        in:
+        - required
+        - voluntary
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If ownership is low, support autonomy rather than adding pressure or prizes.
+    evidence:
+    - claim: autonomy-supports-intrinsic-motivation
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - motivation-affect
+    - claim: rewards-undermine-intrinsic-motivation
+      marker: ~S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - motivation-affect
+    next_observation: Remove the incentive for one optional task but keep the structure and a stated reason, and record voluntary
+      return.
+  repair-belonging:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - component_low
+      - population_band
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Greet or message each learner by name each session.
+    guard:
+      all:
+      - slot: component_low
+        in:
+        - belonging
+      - slot: population_band
+        in:
+        - pre-k-12
+        - postsecondary
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If belonging is low, start with contact, and at a transition normalise difficulty.
+    evidence:
+    - claim: belonging-interventions-improve-outcomes
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    - claim: teacher-support-strongest-predictor-school-belonging
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    - claim: sense-of-belonging-predicts-persistence-intentions
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - persistence
+    next_observation: Check that the setting gives learners real ways to take part and repeat personal contact across the
+      year.
+  judge-two-outcomes:
+    status: untested
+    roles:
+    - evidential
+    observation:
+      reads:
+      - behaviour_observed
+      - probe_learning
+      when: after
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Record the behaviour from step 1 and a short probe of the target.
+    guard:
+      all:
+      - slot: outcome
+        in:
+        - immediate-performance
+        - general-achievement
+        - motivation-affect
+        - persistence
+        - learning-time
+      - slot: probe_learning
+        in:
+        - rises
+        - unchanged
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Judge the design on two outcomes, not one.
+    next_observation: If the probe shows no learning while the behaviour has risen, change the task, not the motivation supports.
+exits:
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue while the design is being adjusted from the behaviour and the probe.
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The behaviour has held for three consecutive sessions and the probe has not fallen; this is an untested local threshold.
+    records:
+    - behaviour_observed: starts
+      probe_learning: rises
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: If the probe shows no learning while the behaviour has risen, change the task.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: Keep the explanations open rather than choosing the one whose name fits.
+loop:
+  budget_slot: outcome_horizon
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: withdraw a support when the behaviour has held for three consecutive sessions and the probe has not fallen
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If the probe shows no learning while the behaviour has risen, change the task, not the motivation supports.
+  note: Thresholds are untested proposals.
+diagnoses:
+- observation: Starts, then stops at the first difficulty
+  rivals:
+  - low expectancy
+  - the task is too hard
+  - no reason to push through
+  - frustration aimed at the teacher or the course rather than at the problem
+  discriminating: Give an easier next item and see whether the learner continues; ask what they think the difficulty means
+    and, after a success, what they think made it work.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give an easier next item and see whether the learner continues; ask what they think the difficulty means and, after
+      a success, what they think made it work
+- observation: Does the work only when it is graded or rewarded
+  rivals:
+  - low ownership
+  - low value
+  - cannot do the task without the incentive's structure
+  discriminating: Remove the incentive for one optional task but keep the structure and a stated reason, and record voluntary
+    return; give a short unaided probe.
+  source:
+    anchor: Observation, state and explanation
+    quote: Remove the incentive for one optional task but keep the structure and a stated reason, and record voluntary return;
+      give a short unaided probe.
+- observation: Says the work is pointless, but succeeds when made to do it
+  rivals:
+  - low value, with expectancy intact
+  - the stated reason does not connect to anything the learner wants
+  - cost
+  discriminating: Ask what the learner wants to be able to do; offer a choice of topic tied to it; make the first attempt
+    private and compare.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask what the learner wants to be able to do; offer a choice of topic tied to it; make the first attempt private
+      and compare.
+gaps:
+- No claim in the wiki tests this relationship as a whole.
+- None diagnoses which component is low and compares a matched move with an unmatched one.
+- The page gives no validated threshold for when a component is low.
+- The page gives no validated dose for the matching interventions.
+- The page says the moving-on thresholds are untested proposals.
+- No pattern page instantiates this principle.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a novice learner withdraws after early failure, expectancy is identified as low, participation
+    is required, and a delayed performance probe is planned.'
+  values:
+    component_low: expectancy
+    expertise: novice
+    participation: required
+    target_learning: procedure
+    outcome: immediate-performance
+    outcome_horizon: delayed
+    behaviour_observed: stops
+    population_band: postsecondary
+  expect:
+    diagnose-low-component: excluded
+    repair-expectancy: extrapolated
+    repair-value: excluded
+    repair-ownership: excluded
+    repair-belonging: excluded
+    judge-two-outcomes: elicit
+- id: value-opposing-brief
+  label: 'Invented opposing test brief: a learner says the work is pointless, participation is required, and motivation-affect
+    is the observed outcome.'
+  values:
+    component_low: value
+    expertise: intermediate
+    participation: required
+    target_learning: concept
+    outcome: motivation-affect
+    outcome_horizon: immediate
+    behaviour_observed: stops
+    population_band: mixed
+  expect:
+    diagnose-low-component: excluded
+    repair-expectancy: excluded
+    repair-value: evidence-supported-in-scope
+    repair-ownership: excluded
+    repair-belonging: excluded
+    judge-two-outcomes: elicit
+- id: withheld-brief
+  label: Invented test brief withholding the low component, learner state, participation, outcome and observation.
+  values: {}
+  expect:
+    diagnose-low-component: elicit
+    repair-expectancy: elicit
+    repair-value: elicit
+    repair-ownership: elicit
+    repair-belonging: elicit
+    judge-two-outcomes: elicit
+criterion:
+  match:
+  - outcome
+  - outcome_horizon
+  - probe_learning
+  source:
+    anchor: Default design, while the relationship is untested
+    quote: Record the behaviour from step 1 and a short probe of the target.
